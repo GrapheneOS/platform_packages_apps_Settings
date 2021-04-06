@@ -3857,6 +3857,8 @@
     <string name="fcc_equipment_id">Equipment ID</string>
     <!-- About phone screen,  setting option name  [CHAR LIMIT=40] -->
     <string name="baseband_version">Baseband version</string>
+    <string name="bootloader_version">Bootloader version</string>
+    <string name="bootloader_version_purpose" translatable="false">The bootloader version of the device</string>
     <!-- About phone screen,  setting option name  [CHAR LIMIT=40] -->
     <string name="kernel_version">Kernel version</string>
     <!-- About phone screen,  setting option name  [CHAR LIMIT=40] -->
