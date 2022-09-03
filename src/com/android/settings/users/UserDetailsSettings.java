@@ -109,7 +109,7 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
     private static final int DIALOG_REVOKE_LAST_ADMIN = 9;
 
     /** Whether to enable the app_copying fragment. */
-    private static final boolean SHOW_APP_COPYING_PREF = false;
+    private static final boolean SHOW_APP_COPYING_PREF = true;
     private static final int MESSAGE_PADDING = 20;
     @VisibleForTesting
     static final int REQUEST_CONFIRM_REMOVE = 1;
@@ -650,7 +650,6 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
             } else {
                 mPhonePref.setChecked(!mUserManager.hasUserRestriction(
                         UserManager.DISALLOW_OUTGOING_CALLS, new UserHandle(userId)));
-                removePreference(KEY_APP_COPYING);
             }
 
             // Remove preference KEY_REMOVE_USER if DISALLOW_REMOVE_USER restriction is set
