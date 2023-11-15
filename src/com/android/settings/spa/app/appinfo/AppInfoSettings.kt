@@ -246,6 +246,7 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             AppExploitProtectionCompatModeSwitchPreference(app, packageInfoPresenter)
             com.android.settings.applications.AppHardenedMallocPreference(app)
             com.android.settings.applications.AppExtendedVaSpacePreference(app)
+            com.android.settings.applications.AppNativeDebuggingPreference(app)
         }
 
         AppInstallerInfoCategory(app, isRegisteredAppStore)

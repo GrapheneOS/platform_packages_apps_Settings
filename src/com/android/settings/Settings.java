@@ -1315,6 +1315,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class AppNativeDebuggingActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class ContactsStorageSettingsActivity extends SettingsActivity {
         /* empty */
     }
