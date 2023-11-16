@@ -1311,6 +1311,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class AppHardenedMallocActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class ContactsStorageSettingsActivity extends SettingsActivity {
         /* empty */
     }
