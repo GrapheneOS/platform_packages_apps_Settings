@@ -1315,6 +1315,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class AppMemoryDynCodeLoadingActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class AppHardenedMallocActivity extends SettingsActivity {
         /* empty */
     }
