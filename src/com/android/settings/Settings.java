@@ -1327,6 +1327,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class AppStorageDynCodeLoadingActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class ContactsStorageSettingsActivity extends SettingsActivity {
         /* empty */
     }
