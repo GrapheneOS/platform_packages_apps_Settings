@@ -558,6 +558,11 @@
     <dimen name="sud_progress_bar_margin_top">
         @dimen/sud_progress_bar_margin_top_material_you
     </dimen>
+    <dimen name="setup_design_card_view_intrinsic_height">0dp</dimen>
+    <dimen name="setup_design_card_view_intrinsic_width">0dp</dimen>
+    <dimen name="setup_compat_footer_button_radius">
+        @dimen/sud_footer_bar_button_radius_material_you
+    </dimen>
 
     <!-- Zen Modes -->
     <dimen name="zen_mode_header_size">136dp</dimen>
