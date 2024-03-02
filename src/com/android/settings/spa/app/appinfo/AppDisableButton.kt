@@ -33,6 +33,7 @@ import com.android.settingslib.spa.widget.dialog.AlertDialogButton
 import com.android.settingslib.spa.widget.dialog.rememberAlertDialogPresenter
 import com.android.settingslib.spaprivileged.framework.common.devicePolicyManager
 import com.android.settingslib.spaprivileged.framework.common.userManager
+import com.android.settingslib.spaprivileged.model.app.installed
 import com.android.settingslib.spaprivileged.model.app.isDisabledUntilUsed
 import com.android.settingslib.spaprivileged.model.app.userId
 
@@ -47,7 +48,7 @@ class AppDisableButton(private val packageInfoPresenter: PackageInfoPresenter) {
 
     @Composable
     fun getActionButton(app: ApplicationInfo): ActionButton? {
-        if (!app.isSystemApp) return null
+        if (!app.installed) return null
 
         return when {
             app.enabled && !app.isDisabledUntilUsed -> {
@@ -63,6 +64,8 @@ class AppDisableButton(private val packageInfoPresenter: PackageInfoPresenter) {
         when {
             // Don't allow changing protected packages.
             packageManager.isPackageStateProtected(packageName, userId) -> false
+
+            !isSystemApp -> appButtonRepository.isAllowUninstallOrArchive(context, this)
 
             // Try to prevent the user from bricking their phone by not allowing disabling of apps
             // signed with the system certificate.
@@ -100,7 +103,12 @@ class AppDisableButton(private val packageInfoPresenter: PackageInfoPresenter) {
             // Currently we apply the same device policy for both the uninstallation and disable
             // button.
             if (!appButtonRepository.isUninstallBlockedByAdmin(app)) {
-                dialogPresenter.open()
+                if (app.isSystemApp) {
+                    dialogPresenter.open()
+                } else {
+                    packageInfoPresenter.disable()
+                }
+
             }
         }
     }
