@@ -242,6 +242,9 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             UsageDataAppListProvider.InfoPageEntryItem(app)
         }
 
+        Category(title = stringResource(R.string.exploit_protection_category_title)) {
+        }
+
         AppInstallerInfoCategory(app, isRegisteredAppStore)
 
         appInfoProvider.FooterAppVersion()
