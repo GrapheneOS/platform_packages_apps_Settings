@@ -1331,6 +1331,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class ExploitProtectionActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class NotificationSummarizationActivity extends SettingsActivity {
         /* empty */
     }
