@@ -89,6 +89,7 @@ public class ScreenLockSettings extends DashboardFragment
         controllers.add(new AutoPinConfirmPreferenceController(
                 context, MY_USER_ID, lockPatternUtils, parent));
         controllers.add(new OwnerInfoPreferenceController(context, parent));
+        controllers.add(new PinScramblingPrefController(context, UserHandle.of(MY_USER_ID)));
         return controllers;
     }
 

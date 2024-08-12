@@ -827,6 +827,7 @@ public class ChooseLockGeneric extends SettingsActivity {
             mUnlockSettingsControllers.add(mPowerButtonInstantLockPreferenceController);
             mUnlockSettingsControllers.add(mLockAfterTimeoutPreferenceController);
             mUnlockSettingsControllers.add(mAutoPinConfirmPreferenceController);
+            mUnlockSettingsControllers.add(new com.android.settings.security.screenlock.PinScramblingPrefController(requireContext(), UserHandle.of(mUserId)));
 
             mUnlockSettingsControllers.add(new KeyguardCameraPrefController(requireContext(),
                     "allow_keyguard_camera", UserHandle.of(mUserId), mLockPatternUtils));
