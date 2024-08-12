@@ -28,6 +28,11 @@
         settings:attentionLevel="medium"
         settings:controller="com.android.settings.security.simprotection.ScreenLockMissingBannerPreferenceController" />
 
+    <SwitchPreferenceCompat
+        android:key="sim_scramble_pin_layout"
+        android:title="@string/scramble_pin_title"
+        settings:boolSettingField="android.ext.settings.PinScramblingSettings SIM_PIN" />
+
     <!-- First SIM Slot (slot_index = 0) -->
     <PreferenceCategory android:key="category_sim_card_slot_0">
         <SwitchPreferenceCompat
