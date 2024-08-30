@@ -1307,6 +1307,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class AppMemtagActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class HearingDevicesPairingActivity extends SettingsActivity {
         /* empty */
     }
