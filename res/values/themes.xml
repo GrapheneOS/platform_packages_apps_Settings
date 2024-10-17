@@ -277,6 +277,10 @@
     <style name="SettingsSudThemeGlif.Light" parent="@style/SudThemeGlif.Light">
     </style>
 
+    <style name="Theme.DeviceDefault.DayNight.NoEdgeToEdge" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+
     <style name="IdentityCheckPromoCardActivityTheme" parent="@style/Theme.MaterialComponents.DayNight">
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:windowNoTitle">true</item>
