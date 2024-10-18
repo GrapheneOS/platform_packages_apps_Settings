@@ -404,6 +404,11 @@ public class WifiConfigControllerTest {
     }
 
     @Test
+    public void newNetwork_doesNotSendDhcpHostname() {
+        assertThat(mController.getConfig().isSendDhcpHostnameEnabled()).isFalse();
+    }
+
+    @Test
     public void loadSavedDhcpValue_true() {
         checkSavedDhcpValue(true);
     }
