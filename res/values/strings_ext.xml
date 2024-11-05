@@ -222,4 +222,15 @@ Duress PIN works the same way duress password does."</string>
     <string name="app_play_integrity_api_not_blocked">Not blocked</string>
     <string name="app_play_integrity_see_all_apps">Show apps that used the Play Integrity API</string>
 
+    <string name="network_location_title">Network location</string>
+    <string name="network_location_footer">
+"Network location is a method of determining your device’s location by using various nearby signals, such as Wi-Fi networks, Bluetooth devices, and cell towers. Your device scans for these signals and sends their identifiers to a server, which then provides positioning data that your device uses to estimate its location. Currently, Wi-Fi networks and cell towers are used.
+
+This method can be particularly useful when GNSS is unavailable or unreliable, such as indoors or in areas with poor satellite reception. Network location provides a quicker way to determine your location before a GNSS lock is acquired or when GNSS signals are weak."
+    </string>
+    <string name="network_location_enabled_grapheneos_apple_proxy">GrapheneOS Apple proxy</string>
+    <string name="network_location_enabled_apple">Apple server</string>
+    <string name="network_location_enabled_apple_china">Apple China server (required for China data)</string>
+    <string name="network_location_disabled">Off</string>
+
 </resources>
