@@ -1331,6 +1331,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class AppManagePlayIntegrityApiActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class ContactsStorageSettingsActivity extends SettingsActivity {
         /* empty */
     }
