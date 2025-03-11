@@ -16,7 +16,9 @@
 
 package com.android.settings.development.linuxterminal;
 
+import android.content.ContentResolver;
 import android.content.Context;
+import android.provider.Settings;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
@@ -42,9 +44,17 @@ public class LinuxTerminalPreferenceController extends DeveloperOptionsPreferenc
         mPreferenceUtils = preferenceUtils;
     }
 
+    public boolean mIsInSystemSettings;
+
     @Override
     public boolean isAvailable() {
-        return mPreferenceUtils.isAvailable(mContext);
+        boolean res =  mPreferenceUtils.isAvailable(mContext);
+        if (res && mIsInSystemSettings) {
+            ContentResolver cr = mContext.getContentResolver();
+            String key = Settings.Global.DEVELOPMENT_SETTINGS_ENABLED;
+            res = Settings.Global.getInt(cr, key, 0) == 1;
+        }
+        return res;
     }
 
     @Override
