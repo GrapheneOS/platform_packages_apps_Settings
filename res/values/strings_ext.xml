@@ -256,5 +256,13 @@ This method can be particularly useful when GNSS is unavailable or unreliable, s
         This allows locking to work like end session to full secondary users
         where strong authentication is required to unlock the storage.
     </string>
+    
+    <string name="geocoder_title">Geocoder</string>
+    <string name="geocoder_footer">
+"Forward and reverse geocoding are processes used to convert between geographic coordinates and human-readable addresses, respectively. Forward geocoding returns the coordinates for a given address, while reverse geocoding returns the address or addresses near a given set of coordinates. Apps can choose to use the geocoder selected here, which performs these lookups using a network-based service."
+    </string>
+    <string name="geocoder_enabled_grapheneos_proxy">GrapheneOS proxy</string>
+    <string name="geocoder_enabled_nominatim_server">Nominatim server</string>
+    <string name="geocoder_disabled">Off</string>
 
 </resources>
