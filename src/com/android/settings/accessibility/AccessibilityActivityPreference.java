@@ -58,7 +58,6 @@ public class AccessibilityActivityPreference extends TwoTargetPreference {
         setTitle(mLabel);
         setSummary(a11yShortcutInfo.loadSummary(mPm));
         setFragment(TARGET_FRAGMENT);
-        setIconSize(ICON_SIZE_MEDIUM);
         setIconSpaceReserved(true);
         setPersistent(false); // Disable SharedPreferences.
         setOrder(FIRST_PREFERENCE_IN_CATEGORY_INDEX);
