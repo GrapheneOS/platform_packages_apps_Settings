@@ -265,4 +265,53 @@ This method can be particularly useful when GNSS is unavailable or unreliable, s
     <string name="geocoder_enabled_nominatim_server">Nominatim server</string>
     <string name="geocoder_disabled">Off</string>
 
+    <string name="carrier_settings_override_gos_title">Carrier settings overrides</string>
+    <string name="carrier_settings_override_intro_text">
+Override device carrier settings for this SIM. Choose your overrides first before enabling.
+    </string>
+    <string name="carrier_settings_override_footer">
+These local overrides may reveal hidden IMS options for your SIM, but functionality depends on carrier support and provisioning.
+May cause unreliable service. Use at your own risk.
+    </string>
+    <string name="carrier_settings_override_intro_text_expand">Expand</string>
+    <string name="carrier_settings_override_intro_text_collapse">Collapse</string>
+    <string name="carrier_settings_override_error_title">Error</string>
+    <string name="carrier_settings_override_error_unable_to_connect_to_config__s">Unable to connect to subscription service (%1$s)</string>
+    <string name="carrier_settings_override_no_override_selected_title">Cannot enable overrides</string>
+    <string name="carrier_settings_override_no_override_selected_message">No overrides are active. All settings are at their defaults.</string>
+    <string name="carrier_settings_override_main_switch_title">Enable overrides</string>
+    <string name="carrier_settings_override_active_title">Overrides active</string>
+    <string name="carrier_settings_override_unrecognized_category_title">Unknown overrides</string>
+    <string name="carrier_settings_override_unrecognized_warning_title">Warning</string>
+    <string name="carrier_settings_override_unrecognized_warning_summary">These carrier config overrides are not set from this screen.</string>
+    <string name="carrier_settings_override_active_summary">Disable overrides to make changes</string>
+    <string name="carrier_settings_override_apply_button">Apply carrier config override</string>
+    <string name="carrier_settings_override_clear_button">Clear all carrier config overrides</string>
+    <string name="carrier_settings_default_bool_true">Available</string>
+    <string name="carrier_settings_default_bool_false">Unavailable</string>
+    <string name="carrier_settings_default_unknown">Unknown</string>
+    <string name="carrier_settings_override_bool_true">Forced available</string>
+    <string name="carrier_settings_override_bool_false">Forced unavailable</string>
+    <string name="carrier_settings_override_default__s">No override (Default: %1$s)</string>
+    <string name="carrier_settings_override_volte_availability">VoLTE / Vo4G availability</string>
+    <string name="carrier_settings_override_volte_availability_description">Depends on carrier provisioning, availability, etc.</string>
+    <string name="carrier_settings_override_vonr_enable">VoNR / Vo5G availability</string>
+    <string name="carrier_settings_override_vonr_enable_description">Depends on carrier provisioning, availability, etc.</string>
+    <string name="carrier_settings_override_5g_title">5G capabilities</string>
+    <string name="carrier_settings_override_5g_description">Override carrier 5G NR availability for the non-standalone (NSA) and the standalone (SA) modes of 5G NR</string>
+    <string name="carrier_settings_override_5g_enabled_all_modes">Force NSA and SA</string>
+    <string name="carrier_settings_override_5g_default_all_modes">NSA and SA</string>
+    <string name="carrier_settings_override_5g_enabled_nsa">Force NSA</string>
+    <string name="carrier_settings_override_5g_default_nsa">NSA</string>
+    <string name="carrier_settings_override_5g_enabled_sa">Force SA</string>
+    <string name="carrier_settings_override_5g_default_sa">SA</string>
+    <string name="carrier_settings_override_5g_disabled">Force disabled</string>
+    <string name="carrier_settings_default_5g_disabled">Disabled</string>
+    <string name="carrier_settings_override_wfc_availability">Wi-Fi calling availability</string>
+    <string name="carrier_settings_override_wfc_availability_description">Depends on carrier provisioning, availability etc. VoLTE / Vo4G should be set to available to use this.</string>
+    <string name="carrier_settings_override_wfc_availability_on_summary">Includes Wi-Fi calling while roaming</string>
+    <string name="carrier_settings_override_wfc_availability_enabled_not_editable">Available but state uneditable</string>
+    <string name="carrier_settings_override_wfc_availability_enabled_roaming_not_editable">Available but roaming not editable</string>
+    <string name="carrier_settings_override_cross_sim">Cross SIM calling / backup calling availability</string>
+    <string name="carrier_settings_override_cross_sim_description">Only for dual SIM setups. If enabled, then when the SIM is roaming or out of service and Wi‑Fi isn\’t available, calls can be made over another SIM’s data connection. Wi-Fi calling should be set to available to use this.</string>
 </resources>
