@@ -57,7 +57,6 @@ public final class DeviceLockPreferenceController extends BasePreferenceControll
                     // if kiosk apps present on the device, the device is provisioned by Device Lock
                     boolean isDeviceProvisionedByDeviceLock = result != null && !result.isEmpty();
                     Log.d(TAG, "Set preference visibility to " + isDeviceProvisionedByDeviceLock);
-                    // TODO(b/282179089): find alternatives instead of calling setVisible
                     preference.setVisible(isDeviceProvisionedByDeviceLock);
                 });
     }
