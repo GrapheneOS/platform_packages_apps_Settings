@@ -180,8 +180,10 @@ open class SupervisionDashboardScreen :
 
     override fun isAvailable(context: Context) = !Utils.shouldHideSupervisionInDemoMode(context)
 
+    // TODO this screen is unavailable on GrapheneOS already, it's probably a bug that it's being
+    //  indexed and shown in search when `indexable` is `true`
     override val indexable
-        get() = true
+        get() = false
 
     override val keywords: Int
         get() = R.string.keywords_supervision_settings
