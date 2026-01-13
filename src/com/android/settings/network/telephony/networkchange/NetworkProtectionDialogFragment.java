@@ -16,8 +16,6 @@
 
 package com.android.settings.network.telephony.networkchange;
 
-import static com.android.settings.network.telephony.Enable2gPreferenceController.REQUEST_KEY;
-
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
 import android.content.DialogInterface;
@@ -31,33 +29,37 @@ import androidx.fragment.app.FragmentManager;
 import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 
-public class NetworkProtectionDialogFragment extends InstrumentedDialogFragment
-        implements DialogInterface.OnClickListener {
+public class NetworkProtectionDialogFragment extends InstrumentedDialogFragment {
 
+    public static final String REQUEST_KEY = "request_key";
+    public static final String BUTTON_ACTION_KEY = "button_action_key";
     private static final String TAG = "NetworkProtectionDialogFragment";
     private static final String DIALOG_DESC_BUNDLE_KEY = "arg_key_dialog_desc";
     private static final String DIALOG_TITLE_BUNDLE_KEY = "arg_key_dialog_title";
     private static final String DIALOG_POSITIVE_BTN_TXT_BUNDLE_KEY = "arg_key_dialog_positive_btn";
+    private static final String REQUEST_KEY_BUNDLE_KEY = "arg_key_request_key";
 
     /**
      * Start the dialog and display it on screen.
      */
-    public static void show(@NonNull Fragment host, @NonNull String dialogTitle,
-                            @NonNull String dialogDesc, @NonNull String positiveBtnTxt) {
-        show(host.getParentFragmentManager(), dialogTitle, dialogDesc, positiveBtnTxt);
+    public static void show(@NonNull Fragment host, @NonNull String requestKey,
+                            @NonNull String dialogTitle, @NonNull String dialogDesc,
+                            @NonNull String positiveBtnTxt) {
+        show(host.getParentFragmentManager(), requestKey, dialogTitle, dialogDesc, positiveBtnTxt);
     }
 
     /**
      * Start the dialog and display it on screen.
      */
     public static void show(@NonNull FragmentManager childFragmentManager,
-                            @NonNull String dialogTitle, @NonNull String dialogDesc,
-                            @NonNull String positiveBtnTxt) {
+                            @NonNull String requestKey, @NonNull String dialogTitle,
+                            @NonNull String dialogDesc, @NonNull String positiveBtnTxt) {
         if (childFragmentManager.findFragmentByTag(TAG) == null) {
             final Bundle bundle = new Bundle();
             bundle.putString(DIALOG_TITLE_BUNDLE_KEY, dialogTitle);
             bundle.putString(DIALOG_DESC_BUNDLE_KEY, dialogDesc);
             bundle.putString(DIALOG_POSITIVE_BTN_TXT_BUNDLE_KEY, positiveBtnTxt);
+            bundle.putString(REQUEST_KEY_BUNDLE_KEY, requestKey);
             final NetworkProtectionDialogFragment dialog = new NetworkProtectionDialogFragment();
             dialog.setArguments(bundle);
             dialog.show(childFragmentManager, TAG);
@@ -75,20 +77,22 @@ public class NetworkProtectionDialogFragment extends InstrumentedDialogFragment
         final String dialogTitle = bundle.getString(DIALOG_TITLE_BUNDLE_KEY);
         final String dialogDesc = bundle.getString(DIALOG_DESC_BUNDLE_KEY);
         final String positiveBtnTxt = bundle.getString(DIALOG_POSITIVE_BTN_TXT_BUNDLE_KEY);
-
+        final String requestKey = bundle.getString(REQUEST_KEY_BUNDLE_KEY);
         final AlertDialog.Builder builder = new AlertDialog.Builder(getActivity())
-                .setTitle(dialogTitle).setMessage(dialogDesc)
-                .setPositiveButton(positiveBtnTxt, this)
-                .setNegativeButton(R.string.cancel, this);
+                .setTitle(dialogTitle)
+                .setMessage(dialogDesc)
+                .setPositiveButton(positiveBtnTxt, (dialog, id) -> onClick(dialog, id, requestKey))
+                .setNegativeButton(R.string.cancel, (dialog, id) -> onClick(dialog, id,
+                        requestKey));
         AlertDialog dialog = builder.create();
         setCancelable(false);
         return dialog;
     }
 
-    @Override
-    public void onClick(DialogInterface dialog, int id) {
+    private void onClick(DialogInterface dialog, int id, String requestKey) {
         Bundle bundle = new Bundle();
-        bundle.putInt(REQUEST_KEY, id);
+        bundle.putInt(BUTTON_ACTION_KEY, id);
+        bundle.putString(REQUEST_KEY, requestKey);
         getParentFragmentManager().setFragmentResult(REQUEST_KEY, bundle);
         dialog.dismiss();
     }

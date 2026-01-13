@@ -16,7 +16,6 @@
 package com.android.settings.network.telephony;
 
 import static android.app.NotificationManager.IMPORTANCE_HIGH;
-import static android.telephony.TelephonyManager.EXTRA_SUBSCRIPTION_ID;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -84,8 +83,6 @@ public final class NetworkChangeNotificationTest {
         when(mContext.getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE)).thenReturn(
                 mSubscriptionManager);
         when(mContext.getResources()).thenReturn(mResources);
-        when(mResources.getText(R.string.network_protection_2g_on_notification_title)).thenReturn(
-                mFakeNotificationTitle);
         when(mResources.getText(
                 R.string.network_protection_2g_notification_channel_title)).thenReturn(
                 mFakeNotificationChannelTitle);
@@ -105,9 +102,11 @@ public final class NetworkChangeNotificationTest {
     }
 
     @Test
-    public void onReceive_with2gDisabledByCarrierAction_invalidSubId() {
+    public void onReceive_invalidSubId() {
         Intent intent = new Intent(TelephonyManager.ACTION_2G_DISABLED_BY_CARRIER);
-        intent.putExtra(EXTRA_SUBSCRIPTION_ID, SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+
+        intent.putExtra(SubscriptionManager.EXTRA_SUBSCRIPTION_INDEX,
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
 
         mNetworkChangeNotification.onReceive(mContext, intent);
 
@@ -115,9 +114,18 @@ public final class NetworkChangeNotificationTest {
     }
 
     @Test
-    public void onReceive_with2gDisabledByCarrierAction_inActiveSubscriptionId() {
+    public void onReceive_withoutSubId() {
         Intent intent = new Intent(TelephonyManager.ACTION_2G_DISABLED_BY_CARRIER);
-        intent.putExtra(EXTRA_SUBSCRIPTION_ID, SUB_ID);
+
+        mNetworkChangeNotification.onReceive(mContext, intent);
+
+        verify(mSubscriptionManager, never()).isActiveSubscriptionId(SUB_ID);
+    }
+
+    @Test
+    public void onReceive_inActiveSubscriptionId() {
+        Intent intent = new Intent(TelephonyManager.ACTION_2G_DISABLED_BY_CARRIER);
+        intent.putExtra(SubscriptionManager.EXTRA_SUBSCRIPTION_INDEX, SUB_ID);
 
         mNetworkChangeNotification.onReceive(mContext, intent);
 
@@ -125,9 +133,10 @@ public final class NetworkChangeNotificationTest {
     }
 
     @Test
-    public void onReceive_with2gDisabledByCarrierAction_not2gSupported() {
+    public void onReceive_not2gSupported() {
         Intent intent = new Intent(TelephonyManager.ACTION_2G_DISABLED_BY_CARRIER);
-        intent.putExtra(EXTRA_SUBSCRIPTION_ID, SUB_ID);
+        intent.putExtra(SubscriptionManager.EXTRA_SUBSCRIPTION_INDEX, SUB_ID);
+        when(mSubscriptionManager.isActiveSubscriptionId(SUB_ID)).thenReturn(true);
         when(mTelephonyManager.createForSubscriptionId(SUB_ID)).thenReturn(mTelephonyManager);
         when(mTelephonyManager.getSupportedRadioAccessFamily()).thenReturn(
                 TelephonyManager.NETWORK_TYPE_BITMASK_LTE);
@@ -138,9 +147,10 @@ public final class NetworkChangeNotificationTest {
     }
 
     @Test
-    public void onReceive_with2gDisabledByCarrierAction_notRadioInterfaceCapabilitySupported() {
+    public void onReceive_notRadioInterfaceCapabilitySupported() {
         Intent intent = new Intent(TelephonyManager.ACTION_2G_DISABLED_BY_CARRIER);
-        intent.putExtra(EXTRA_SUBSCRIPTION_ID, SUB_ID);
+        intent.putExtra(SubscriptionManager.EXTRA_SUBSCRIPTION_INDEX, SUB_ID);
+        when(mSubscriptionManager.isActiveSubscriptionId(SUB_ID)).thenReturn(true);
         when(mTelephonyManager.createForSubscriptionId(SUB_ID)).thenReturn(mTelephonyManager);
         when(mTelephonyManager.getSupportedRadioAccessFamily()).thenReturn(
                 TelephonyManager.NETWORK_TYPE_BITMASK_GPRS);
@@ -154,12 +164,55 @@ public final class NetworkChangeNotificationTest {
     @Test
     public void onReceive_with2gDisabledByCarrierAction_notificationShouldSend() {
         Intent intent = new Intent(TelephonyManager.ACTION_2G_DISABLED_BY_CARRIER);
-        intent.putExtra(EXTRA_SUBSCRIPTION_ID, SUB_ID);
+        intent.putExtra(SubscriptionManager.EXTRA_SUBSCRIPTION_INDEX, SUB_ID);
         when(mTelephonyManager.createForSubscriptionId(SUB_ID)).thenReturn(mTelephonyManager);
         when(mTelephonyManager.getSupportedRadioAccessFamily()).thenReturn(
                 TelephonyManager.NETWORK_TYPE_BITMASK_GPRS);
         when(mTelephonyManager.isRadioInterfaceCapabilitySupported(any())).thenReturn(true);
         when(mSubscriptionManager.isActiveSubscriptionId(SUB_ID)).thenReturn(true);
+        when(mResources.getText(R.string.network_protection_2g_on_notification_title)).thenReturn(
+                mFakeNotificationTitle);
+        when(mResources.getString(R.string.network_protection_2g_on_notification_summary))
+                .thenReturn(mFakeNotificationSummary);
+
+        mNetworkChangeNotification.onReceive(mContext, intent);
+
+        // Capture the notification channel created and verify its fields.
+        ArgumentCaptor<NotificationChannel> nc = ArgumentCaptor.forClass(NotificationChannel.class);
+        verify(mNotificationManager).createNotificationChannel(nc.capture());
+
+        assertThat(nc.getValue().getId()).isEqualTo(
+                mNetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_CHANNEL);
+        assertThat(nc.getValue().getName().toString()).isEqualTo(
+                mResources.getText(R.string.network_protection_2g_notification_channel_title)
+                          .toString());
+        assertThat(nc.getValue().getImportance()).isEqualTo(IMPORTANCE_HIGH);
+
+        // Capture the notification it notifies and verify its fields.
+        ArgumentCaptor<Notification> notification = ArgumentCaptor.forClass(Notification.class);
+        verify(mNotificationManager).notify(
+                eq(mNetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + SUB_ID),
+                notification.capture());
+        assertThat(notification.getValue().extras.getCharSequence(Notification.EXTRA_TITLE)
+                                          .toString()).isEqualTo(mFakeNotificationTitle.toString());
+        assertThat(notification.getValue().extras.getCharSequence(
+                Notification.EXTRA_BIG_TEXT).toString()).isEqualTo(mFakeNotificationSummary);
+        assertThat(notification.getValue().contentIntent).isNotNull();
+    }
+    @Test
+    public void onReceive_with2gEnableForEmergencyCallingAction_notificationShouldSend() {
+        Intent intent = new Intent(TelephonyManager.ACTION_2G_ENABLED_FOR_EMERGENCY_CALLING);
+        intent.putExtra(SubscriptionManager.EXTRA_SUBSCRIPTION_INDEX, SUB_ID);
+        when(mTelephonyManager.createForSubscriptionId(SUB_ID)).thenReturn(mTelephonyManager);
+        when(mTelephonyManager.getSupportedRadioAccessFamily()).thenReturn(
+                TelephonyManager.NETWORK_TYPE_BITMASK_GPRS);
+        when(mTelephonyManager.isRadioInterfaceCapabilitySupported(any())).thenReturn(true);
+        when(mSubscriptionManager.isActiveSubscriptionId(SUB_ID)).thenReturn(true);
+        when(mResources.getText(R.string.network_protection_2g_off_notification_title)).thenReturn(
+                mFakeNotificationTitle);
+        when(mResources.getString(
+                R.string.network_protection_2g_off_notification_summary)).thenReturn(
+                mFakeNotificationSummary);
 
         mNetworkChangeNotification.onReceive(mContext, intent);
 
