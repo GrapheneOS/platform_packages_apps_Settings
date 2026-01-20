@@ -14245,6 +14245,11 @@
         <item quantity="other"><xliff:g id="first">%1$s</xliff:g>, <xliff:g id="second">%2$s</xliff:g></item>
     </plurals>
 
+    <!-- Lock screen tile privacy preference title. Clicking quick setting tiles will require authentication. [CHAR LIMIT=None] -->
+    <string name="lockscreen_privacy_tiles_switch_title">Require unlock for Quick Settings</string>
+    <!-- Lock screen tile privacy preference summary. Clicking quick setting tiles will require authentication.  [CHAR LIMIT=None] -->
+    <string name="lockscreen_privacy_tiles_switch_summary">To prevent unauthorized changes, you must unlock your device to use any Quick Settings tile except the Flashlight</string>
+
     <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_title"></string>
     <!-- Subtext for the RTT settings that explains what RTT settings is [CHAR LIMIT=NONE]-->
