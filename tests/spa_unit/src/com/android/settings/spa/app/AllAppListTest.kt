@@ -19,8 +19,14 @@ package com.android.settings.spa.app
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.content.pm.UserInfo
+import android.content.pm.UserProperties
+import android.os.UserHandle
+import android.os.UserManager
 import android.graphics.drawable.Drawable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
@@ -37,6 +43,8 @@ import com.android.settingslib.spaprivileged.template.app.AppListItemModel
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.runTest
+import org.junit.After
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -45,6 +53,9 @@ import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
+import com.android.dx.mockito.inline.extended.ExtendedMockito
+import org.mockito.MockitoSession
+import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
 class AllAppListTest {
@@ -55,10 +66,36 @@ class AllAppListTest {
     private val packageManager =
         mock<PackageManager> { on { getPackagesForUid(USER_ID) } doReturn arrayOf(PACKAGE_NAME) }
 
+    private val userManager = mock<UserManager> {
+        on { getUserProfiles() } doReturn listOf(UserHandle.of(UserHandle.myUserId()))
+        on { userProfiles } doReturn listOf(UserHandle.of(UserHandle.myUserId()))
+        on { getProfiles(any()) } doReturn listOf(android.content.pm.UserInfo(UserHandle.myUserId(), "Owner", 0))
+        on { getUserProperties(any()) } doReturn UserProperties.Builder().build()
+    }
+
     private val context: Context =
         spy(ApplicationProvider.getApplicationContext()) {
             on { packageManager } doReturn packageManager
+            on { getSystemService(UserManager::class.java) } doReturn userManager
         }
+
+    private lateinit var mockitoSession: MockitoSession
+
+    @Before
+    fun startSession() {
+        mockitoSession =
+            ExtendedMockito.mockitoSession()
+                .strictness(Strictness.LENIENT)
+                .initMocks(this)
+                .mockStatic(UserManager::class.java)
+                .startMocking()
+        mockIsMultipleAdminEnabled(false)
+    }
+
+    @After
+    fun closeSession() {
+        mockitoSession.finishMocking()
+    }
 
     @Test
     fun allAppListPageProvider_name() {
@@ -83,15 +120,21 @@ class AllAppListTest {
 
     private fun setInjectEntry() {
         composeTestRule.setContent {
-            fakeNavControllerWrapper.Wrapper {
-                AllAppListPageProvider.buildInjectEntry().build().UiLayout()
+            CompositionLocalProvider(LocalContext provides context) {
+                fakeNavControllerWrapper.Wrapper {
+                    AllAppListPageProvider.buildInjectEntry().build().UiLayout()
+                }
             }
         }
     }
 
     @Test
     fun title_displayed() {
-        composeTestRule.setContent { AllAppListPage {} }
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) {
+                AllAppListPage {}
+            }
+        }
 
         composeTestRule.onNodeWithText(context.getString(R.string.all_apps)).assertIsDisplayed()
     }
@@ -144,7 +187,9 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            }
         }
 
         assertThat(summary()).isEqualTo(SUMMARY)
@@ -156,7 +201,9 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            }
         }
 
         assertThat(summary()).isEqualTo(context.getPlaceholder())
@@ -174,8 +221,10 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            }
         }
 
         assertThat(summary()).isEqualTo("$SUMMARY${System.lineSeparator()}Disabled")
@@ -193,8 +242,10 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            }
         }
 
         assertThat(summary())
@@ -209,8 +260,10 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = notInstalledApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = notInstalledApp))
+            }
         }
 
         assertThat(summary())
@@ -229,14 +282,16 @@ class AllAppListTest {
             on { getApplicationInfoAsUser(PACKAGE_NAME, 0, USER_ID) } doReturn app
         }
         composeTestRule.setContent {
-            fakeNavControllerWrapper.Wrapper {
-                with(AllAppListModel(context)) {
-                    AppListItemModel(
-                            record = AppRecordWithSize(app = app),
-                            label = LABEL,
-                            summary = { SUMMARY },
-                        )
-                        .AppItem()
+            CompositionLocalProvider(LocalContext provides context) {
+                fakeNavControllerWrapper.Wrapper {
+                    with(AllAppListModel(context)) {
+                        AppListItemModel(
+                                record = AppRecordWithSize(app = app),
+                                label = LABEL,
+                                summary = { SUMMARY },
+                            )
+                            .AppItem()
+                    }
                 }
             }
         }
@@ -255,29 +310,41 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = archivedApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = archivedApp))
+            }
         }
 
         assertThat(summary()).isEqualTo(SUMMARY)
     }
 
+    private fun mockIsMultipleAdminEnabled(value: Boolean) {
+        ExtendedMockito.doReturn(value).`when`(UserManager::isMultipleAdminEnabled)
+    }
+
     private fun getAppListInput(): AppListInput<AppRecordWithSize> {
         lateinit var input: AppListInput<AppRecordWithSize>
-        composeTestRule.setContent { AllAppListPage { SideEffect { input = this } } }
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) {
+                AllAppListPage { SideEffect { input = this } }
+            }
+        }
         return input
     }
 
     private fun setItemContent() {
         composeTestRule.setContent {
-            fakeNavControllerWrapper.Wrapper {
-                with(AllAppListModel(context)) {
-                    AppListItemModel(
-                            record = AppRecordWithSize(app = APP),
-                            label = LABEL,
-                            summary = { SUMMARY },
-                        )
-                        .AppItem()
+            CompositionLocalProvider(LocalContext provides context) {
+                fakeNavControllerWrapper.Wrapper {
+                    with(AllAppListModel(context)) {
+                        AppListItemModel(
+                                record = AppRecordWithSize(app = APP),
+                                label = LABEL,
+                                summary = { SUMMARY },
+                            )
+                            .AppItem()
+                    }
                 }
             }
         }

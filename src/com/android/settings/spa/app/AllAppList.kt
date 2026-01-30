@@ -19,6 +19,7 @@ package com.android.settings.spa.app
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
+import android.os.UserManager
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
 import androidx.compose.ui.platform.LocalContext
@@ -74,11 +75,12 @@ fun AllAppListPage(
     appList: @Composable AppListInput<AppRecordWithSize>.() -> Unit = { AppList() },
 ) {
     val resetAppDialogPresenter = rememberResetAppDialogPresenter()
+    val matchAnyUser = !rememberContext(::AllAppListModel).dontShowOtherUsersAppsToAdmin()
     AppListPage(
         title = stringResource(R.string.all_apps),
         listModel = rememberContext(::AllAppListModel),
         showInstantApps = true,
-        matchAnyUserForAdmin = (!android.multiuser.Flags.dontShowOtherUsersAppsToAdmin()),
+        matchAnyUserForAdmin = matchAnyUser,
         moreOptions = { ResetAppPreferences(resetAppDialogPresenter::open) },
         appList = appList,
     )
@@ -140,9 +142,11 @@ class AllAppListModel(
             if (storageSummaryValue.isNotBlank()) {
                 summaryList += storageSummaryValue
             }
-            when {
-                !android.multiuser.Flags.dontShowOtherUsersAppsToAdmin() && !record.app.installed && !record.app.isArchived -> {
-                    summaryList += context.getString(R.string.not_installed)
+                when {
+                     !record.app.installed && !record.app.isArchived -> {
+                             if (!dontShowOtherUsersAppsToAdmin()) {
+                                 summaryList += context.getString(R.string.not_installed)
+                     }
                 }
 
                 isDisabled(record) -> {
@@ -166,6 +170,10 @@ class AllAppListModel(
             onClick = if (enabled) AppInfoSettingsProvider.navigator(app = record.app) else null,
             enabled = enabled,
         )
+    }
+
+    fun dontShowOtherUsersAppsToAdmin(): Boolean {
+        return (android.multiuser.Flags.dontShowOtherUsersAppsToAdmin() && UserManager.isMultipleAdminEnabled())
     }
 }
 
