@@ -35,6 +35,7 @@ import static org.mockito.Mockito.withSettings;
 import static org.robolectric.Shadows.shadowOf;
 
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.content.Intent;
 import android.content.res.Resources;
 import android.net.IpConfiguration;
@@ -63,6 +64,9 @@ import android.widget.Spinner;
 import android.widget.TextView;
 
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import androidx.fragment.app.FragmentActivity;
+import androidx.lifecycle.LifecycleOwner;
+import androidx.lifecycle.LifecycleRegistry;
 
 import com.android.settings.R;
 import com.android.settings.flags.Flags;
@@ -87,6 +91,7 @@ import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.Shadows;
@@ -1344,6 +1349,8 @@ public class WifiConfigController2Test {
         assertThat(intent.getAction()).isEqualTo(ACTION_INSTALL_CERTS);
         assertThat(intent.getExtra(KEY_INSTALL_CERTIFICATE, ""))
                 .isEqualTo(INSTALL_CERTIFICATE_VALUE);
+        assertThat((intent.getFlags() & Intent.FLAG_ACTIVITY_NEW_TASK))
+                .isEqualTo(Intent.FLAG_ACTIVITY_NEW_TASK);
     }
 
     @Test
@@ -1635,6 +1642,53 @@ public class WifiConfigController2Test {
         when(sub.getDisplayName()).thenReturn(displayName);
         when(sub.getCarrierId()).thenReturn(carrierId);
         return sub;
+    }
+
+    @Test
+    public void constructor_withLifecycleOwnerContext_shouldRegisterObserver() {
+        FragmentActivity activity = Robolectric.setupActivity(FragmentActivity.class);
+        ContextWrapper wrappedContext = new ContextWrapper(activity);
+
+        WifiConfigUiBase2 mockConfigUi = mock(WifiConfigUiBase2.class);
+        when(mockConfigUi.getContext()).thenReturn(wrappedContext);
+
+        LifecycleRegistry lifecycle = (LifecycleRegistry) activity.getLifecycle();
+        int initialObservers = lifecycle.getObserverCount();
+
+        new WifiConfigController2(
+                mockConfigUi, mView, mWifiEntry,
+                WifiConfigUiBase2.MODE_CONNECT, false, mWifiManager, mAndroidKeystoreAliasLoader);
+
+        assertThat(lifecycle.getObserverCount()).isEqualTo(initialObservers + 1);
+    }
+
+    @Test
+    public void onResume_shouldRefreshKeystore() {
+        createController(mWifiEntry, WifiConfigUiBase2.MODE_CONNECT, false);
+
+        mController.onResume(mock(LifecycleOwner.class));
+
+        verify(mAndroidKeystoreAliasLoader).refresh();
+    }
+
+    @Test
+    public void destroy_shouldRemoveObserver() {
+        FragmentActivity activity = Robolectric.setupActivity(FragmentActivity.class);
+        ContextWrapper wrappedContext = new ContextWrapper(activity);
+
+        WifiConfigUiBase2 mockConfigUi = mock(WifiConfigUiBase2.class);
+        when(mockConfigUi.getContext()).thenReturn(wrappedContext);
+
+        WifiConfigController2 controller = new WifiConfigController2(
+                mockConfigUi, mView, mWifiEntry,
+                WifiConfigUiBase2.MODE_CONNECT, false, mWifiManager, mAndroidKeystoreAliasLoader);
+
+        LifecycleRegistry lifecycle = (LifecycleRegistry) activity.getLifecycle();
+        int observersAfterInit = lifecycle.getObserverCount();
+
+        controller.destroy();
+
+        assertThat(lifecycle.getObserverCount()).isEqualTo(observersAfterInit - 1);
     }
 
     /*
