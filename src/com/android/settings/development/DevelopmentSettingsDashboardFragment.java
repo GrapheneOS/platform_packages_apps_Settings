@@ -676,6 +676,7 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
         controllers.add(new ForceEnableNotesRolePreferenceController(context));
         controllers.add(new GrammaticalGenderPreferenceController(context));
         controllers.add(new SensitiveContentProtectionPreferenceController(context));
+        controllers.add(new ForceScreenshotSecureWindowsPreferenceController(context));
         controllers.add(new ShadeDisplayAwarenessPreferenceController(context));
 
         return controllers;
