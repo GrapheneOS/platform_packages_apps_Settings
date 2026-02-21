@@ -16,7 +16,6 @@
 
 package com.android.settings.inputmethod;
 
-import static com.android.settings.flags.Flags.actionCornerCustomization;
 import static com.android.settings.inputmethod.InputPeripheralsSettingsUtils.isMouse;
 import static com.android.settings.inputmethod.InputPeripheralsSettingsUtils.isTouchpad;
 
@@ -36,7 +35,7 @@ public class ActionCornerPreferenceController extends BasePreferenceController {
 
     @Override
     public int getAvailabilityStatus() {
-        return (actionCornerCustomization() && (isMouse() || isTouchpad()))
+        return (isMouse() || isTouchpad())
                 ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
     }
 }
