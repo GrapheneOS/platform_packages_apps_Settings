@@ -19,9 +19,14 @@ package com.android.settings.development;
 import android.content.Context;
 import android.content.res.Resources;
 import android.view.View;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import com.android.settings.R;
+import com.android.settingslib.development.AdbUtils;
+
+import java.util.List;
 
 /**
  * The class for allowing UIs like {@link AdbWirelessDialog} and {@link AdbWirelessDialogUiBase} to
@@ -38,7 +43,12 @@ public class AdbWirelessDialogController {
     // The dialog for showing the six-digit code
     private TextView mPairingCodeTitle;
     private TextView mSixDigitCode;
-    private TextView mIpAddr;
+    private TextView mDeviceAddrLabel;
+    private TextView mDeviceAddress;
+    private View mAdditionalAddressesHeader;
+    private ImageView mAdditionalAddressesArrow;
+    private LinearLayout mAdditionalAddressesContent;
+    private boolean mDeviceAddrCollapsed = true;
 
     // The dialog for showing pairing failed message
     private TextView mFailedMsg;
@@ -55,7 +65,18 @@ public class AdbWirelessDialogController {
         final Resources res = mContext.getResources();
 
         mSixDigitCode = mView.findViewById(R.id.pairing_code);
-        mIpAddr = mView.findViewById(R.id.ip_addr);
+        mDeviceAddrLabel = mView.findViewById(R.id.device_addr_label);
+        mDeviceAddress = mView.findViewById(R.id.device_addr);
+        mAdditionalAddressesHeader = mView.findViewById(R.id.l_additional_device_addr_header);
+        mAdditionalAddressesArrow = mView.findViewById(R.id.additional_device_addr_arrow);
+        mAdditionalAddressesContent = mView.findViewById(R.id.l_additional_device_addr_content);
+
+        if (mAdditionalAddressesHeader != null) {
+            mAdditionalAddressesHeader.setOnClickListener(v -> {
+                mDeviceAddrCollapsed = !mDeviceAddrCollapsed;
+                updateAdditionalAddressesVisibility();
+            });
+        }
 
         switch (mMode) {
             case AdbWirelessDialogUiBase.MODE_PAIRING:
@@ -97,12 +118,46 @@ public class AdbWirelessDialogController {
         mSixDigitCode.setText(code);
     }
 
-    /**
-     * Set the Ip address UI text field to ipAddr.
-     *
-     * @param ipAddr the ip address string
-     */
-    public void setIpAddr(String ipAddr) {
-        mIpAddr.setText(ipAddr);
+    void setDeviceAddresses(List<AdbUtils.AdbWirelessAddressInfo> addressesInfo,
+            int port) {
+        if (addressesInfo.isEmpty()) {
+            return;
+        }
+
+        AdbUtils.AdbWirelessAddressInfo mainInfo = addressesInfo.get(0);
+        mDeviceAddrLabel.setText(AdbUtils.getAddressTypeTitle(mainInfo.type));
+        mDeviceAddress.setText(AdbUtils.formatAddressAndPort(
+                mainInfo.address, port));
+
+        if (addressesInfo.size() > 1) {
+            mView.findViewById(R.id.l_additional_device_addr).setVisibility(View.VISIBLE);
+            mAdditionalAddressesContent.removeAllViews();
+            for (int i = 1; i < addressesInfo.size(); i++) {
+                addAddressToContent(addressesInfo.get(i), port);
+            }
+            updateAdditionalAddressesVisibility();
+        } else {
+            mView.findViewById(R.id.l_additional_device_addr).setVisibility(View.GONE);
+        }
+    }
+
+    private void addAddressToContent(AdbUtils.AdbWirelessAddressInfo info, int port) {
+        View item = mUi.getLayoutInflater().inflate(
+                R.layout.adb_wireless_dialog_address_item, mAdditionalAddressesContent, false);
+        ((TextView) item.findViewById(R.id.label)).setText(
+                AdbUtils.getAddressTypeTitle(info.type));
+        ((TextView) item.findViewById(R.id.address)).setText(
+                AdbUtils.formatAddressAndPort(info.address, port));
+        mAdditionalAddressesContent.addView(item);
+    }
+
+    private void updateAdditionalAddressesVisibility() {
+        if (mAdditionalAddressesContent == null) {
+            return;
+        }
+        mAdditionalAddressesContent.setVisibility(mDeviceAddrCollapsed ? View.GONE : View.VISIBLE);
+        mAdditionalAddressesArrow.setImageResource(mDeviceAddrCollapsed
+                ? R.drawable.ic_settings_expand_more
+                : R.drawable.ic_settings_expand_less);
     }
 }

@@ -52,20 +52,66 @@
                     style="@style/adb_wireless_item_content" />
 
                 <TextView
+                        android:id="@+id/device_addr_label"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        style="@style/adb_wireless_item_label"
+                        style="@style/adb_wireless_address_label"
                         android:text="@string/adb_wireless_ip_addr_preference_title"
                         android:textDirection="locale"
-                        android:paddingTop="8dip"/>
+                        android:paddingTop="16dip"/>
 
-                <TextView
-                        android:id="@+id/ip_addr"
-                        android:layout_width="wrap_content"
+                <HorizontalScrollView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none">
+                    <TextView
+                            android:id="@+id/device_addr"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/adb_wireless_item_label"
+                            android:textDirection="locale"
+                            android:singleLine="true" />
+                </HorizontalScrollView>
+
+                <LinearLayout
+                    android:id="@+id/l_additional_device_addr"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:id="@+id/l_additional_device_addr_header"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        style="@style/adb_wireless_item_label"
-                        android:text="@string/summary_placeholder"
-                        android:textDirection="locale" />
+                        android:orientation="horizontal"
+                        android:paddingTop="16dip"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            style="@style/adb_wireless_item_label"
+                            android:text="@string/adb_wireless_additional_device_addresses"
+                            android:textColor="?android:attr/colorAccent"
+                            android:paddingStart="0dp"/>
+                        <ImageView
+                            android:id="@+id/additional_device_addr_arrow"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/ic_settings_expand_more"
+                            android:tint="?android:attr/colorControlNormal"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/l_additional_device_addr_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+                    </LinearLayout>
+                </LinearLayout>
             </LinearLayout>
         </LinearLayout>
 
