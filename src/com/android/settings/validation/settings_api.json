@@ -1249,6 +1249,16 @@
       ]
     },
     {
+      "screenKey": "scr_gesture_double_tap_screen_to_sleep",
+      "purpose": "Allows the user to locate the double tap to sleep gesture settings page.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support double tap to sleep via system resource configs."
+      ]
+    },
+    {
       "screenKey": "screen_pinning_settings",
       "purpose": "Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.",
       "parameters": [],
@@ -4719,6 +4729,28 @@
         ]
       },
       "set": null
+    },
+    {
+      "screenKey": "scr_gesture_double_tap_screen_to_sleep",
+      "prefKey": "prf_gesture_double_tap_screen_to_sleep_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Allows the user to enable or disable the feature that turns the screen off when double tapping an empty space on the lock screen or home screen.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support double tap to sleep via system resource configs."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must support double tap to sleep via system resource configs."
+        ]
+      }
     },
     {
       "screenKey": "screen_pinning_settings",

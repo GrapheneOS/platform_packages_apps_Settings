@@ -12675,6 +12675,13 @@
     <!-- Search keyword for double tap power button gesture wallet launch action [CHAR LIMIT=NONE] -->
     <string name="keywords_double_tap_power_wallet_action">pay, payments</string>
 
+    <!-- Title text for double tap screen to sleep gesture. [CHAR LIMIT=80] -->
+    <string name="double_tap_screen_to_sleep_title">Double tap to turn off screen</string>
+    <!-- Summary text for double tap screen to sleep gesture. [CHAR LIMIT=160] -->
+    <string name="double_tap_screen_to_sleep_summary">Double tap an empty space on the home or lock screen to turn off the screen.</string>
+    <!-- List of synonyms for Double tap to turn off screen. [CHAR LIMIT = 100] -->
+    <string name="keywords_double_tap_screen_to_sleep">double tap to sleep, lock screen, home screen</string>
+
     <!-- Title text for double twist for camera mode [CHAR LIMIT=60]-->
     <string name="double_twist_for_camera_mode_title">Flip camera for selfie</string>
 

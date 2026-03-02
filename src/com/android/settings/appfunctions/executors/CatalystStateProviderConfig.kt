@@ -152,6 +152,7 @@ import com.android.settings.gestures.ButtonNavigationSettingsScreen
 import com.android.settings.gestures.DoubleTapApiScreen
 import com.android.settings.gestures.DoubleTapPowerApiFirstScreen
 import com.android.settings.gestures.DoubleTapPowerScreen
+import com.android.settings.gestures.DoubleTapScreenToSleepApiScreen
 import com.android.settings.gestures.DoubleTwistGestureApiFirstScreen
 import com.android.settings.gestures.GestureNavigationDemoApiScreen
 import com.android.settings.gestures.GestureNavigationSettingsApiScreen
@@ -931,6 +932,7 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = SwipeToNotificationApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PickupGestureApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = TapScreenGestureApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = DoubleTapScreenToSleepApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DoubleTapApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = WifiDirectApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ContactsStorageApiScreen.KEY),
