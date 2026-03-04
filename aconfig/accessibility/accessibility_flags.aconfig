@@ -104,6 +104,16 @@ flag {
 }
 
 flag {
+  name: "enable_a11y_menu_survey"
+  namespace: "accessibility"
+  description: "Allows a11y menu users to take survey."
+  bug: "487717690"
+  metadata {
+      purpose: PURPOSE_BUGFIX
+    }
+}
+
+flag {
     name: "enable_edt_app_exceptions"
     namespace: "accessibility"
     description: "Allow users to opt-out selected apps from Expanded Dark Theme."
