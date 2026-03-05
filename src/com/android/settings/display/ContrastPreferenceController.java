@@ -27,7 +27,6 @@ import android.content.Context;
 import androidx.annotation.NonNull;
 
 import com.android.settings.R;
-import com.android.settings.accessibility.Flags;
 import com.android.settings.core.BasePreferenceController;
 
 import java.util.Map;
@@ -44,7 +43,7 @@ public class ContrastPreferenceController extends BasePreferenceController {
 
     @Override
     public int getAvailabilityStatus() {
-        return Flags.enableColorContrastControl() ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
+        return AVAILABLE;
     }
 
     @Override

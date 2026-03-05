@@ -19,13 +19,9 @@ package com.android.settings.display;
 import static com.google.common.truth.Truth.assertThat;
 
 import android.content.Context;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.test.core.app.ApplicationProvider;
 
-import com.android.settings.accessibility.Flags;
 import com.android.settings.core.BasePreferenceController;
 
 import org.junit.Before;
@@ -37,8 +33,6 @@ import org.robolectric.RobolectricTestRunner;
 /** Tests for {@link ContrastPreferenceController}. */
 @RunWith(RobolectricTestRunner.class)
 public class ContrastPreferenceControllerTest {
-
-    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final String PREFERENCE_KEY = "preference_key";
 
@@ -52,16 +46,8 @@ public class ContrastPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_COLOR_CONTRAST_CONTROL)
-    public void getAvailabilityStatus_flagsEnabled_shouldReturnAvailable() {
+    public void getAvailabilityStatus_shouldReturnAvailable() {
         assertThat(mController.getAvailabilityStatus())
                 .isEqualTo(BasePreferenceController.AVAILABLE);
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_COLOR_CONTRAST_CONTROL)
-    public void getAvailabilityStatus_flagsDisabled_shouldReturnUnsupported() {
-        assertThat(mController.getAvailabilityStatus())
-                .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE);
     }
 }
