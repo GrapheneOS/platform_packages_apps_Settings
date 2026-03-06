@@ -1359,6 +1359,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class AppClipboardReadActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class ExploitProtectionActivity extends SettingsActivity {
         /* empty */
     }
