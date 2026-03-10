@@ -18,14 +18,12 @@ package com.android.settings.development;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.ContentResolver;
 import android.content.Context;
 import android.debug.IAdbManager;
-import android.os.RemoteException;
 import android.provider.Settings.Global;
 
 import androidx.lifecycle.LifecycleOwner;
@@ -72,7 +70,7 @@ public class AdbWirelessDebuggingPreferenceControllerTest {
         mContentResolver = mContext.getContentResolver();
         mLifecycleOwner = () -> mLifecycle;
         mLifecycle = new Lifecycle(mLifecycleOwner);
-        mController = new AdbWirelessDebuggingPreferenceController(mContext, mLifecycle);
+        mController = new AdbWirelessDebuggingPreferenceController(mContext, mFragment, mLifecycle);
         when(mScreen.findPreference(mController.getPreferenceKey())).thenReturn(mPreference);
         Global.putInt(mContentResolver, Global.ADB_WIFI_ENABLED, 0);
         // Now using the external shadow for isAvailable as well.
@@ -115,9 +113,17 @@ public class AdbWirelessDebuggingPreferenceControllerTest {
     }
 
     @Test
-    public void onPreferenceChange_turnOn_adbWifiEnabledTrue() {
+    public void onPreferenceChange_turnOn_shouldShowDialog() {
         ShadowWirelessDebuggingPreferenceController.setIsWifiConnected(true);
-        mController.onPreferenceChange(null, true);
+        boolean result = mController.onPreferenceChange(null, true);
+
+        assertThat(result).isTrue();
+        assertThat(Global.getInt(mContentResolver, Global.ADB_WIFI_ENABLED, -1)).isEqualTo(0);
+    }
+
+    @Test
+    public void onAdbWirelessDialogConfirmed_shouldSetAdbWifiEnabledTrue() {
+        mController.onAdbWirelessDialogConfirmed();
 
         assertThat(Global.getInt(mContentResolver, Global.ADB_WIFI_ENABLED, -1)).isEqualTo(1);
     }

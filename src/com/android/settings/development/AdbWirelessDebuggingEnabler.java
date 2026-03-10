@@ -43,18 +43,20 @@ public class AdbWirelessDebuggingEnabler implements SwitchWidgetController.OnSwi
     private Context mContext;
     private boolean mListeningToOnSwitchChange = false;
     private OnEnabledListener mListener;
+    private final AdbWirelessDebuggingFragment mAdbWirelessDebuggingFragment;
     private final ContentResolver mContentResolver;
     private final ContentObserver mSettingsObserver;
     private final Handler mHandler = new Handler(Looper.getMainLooper());
 
     public AdbWirelessDebuggingEnabler(Context context, SwitchWidgetController switchWidget,
-            OnEnabledListener listener, Lifecycle lifecycle) {
+            AdbWirelessDebuggingFragment adbWirelessDebuggingFragment, Lifecycle lifecycle) {
         mContext = context;
         mSwitchWidget = switchWidget;
         mSwitchWidget.setListener(this);
         mSwitchWidget.setupView();
 
-        mListener = listener;
+        mAdbWirelessDebuggingFragment = adbWirelessDebuggingFragment;
+        mListener = adbWirelessDebuggingFragment;
         if (lifecycle != null) {
             lifecycle.addObserver(this);
         }
@@ -114,21 +116,46 @@ public class AdbWirelessDebuggingEnabler implements SwitchWidgetController.OnSwi
         }
     }
 
-    protected void writeAdbWifiSetting(boolean enabled) {
-        Settings.Global.putInt(mContext.getContentResolver(),
+    /**
+     * ADB monitors Settings.Global.ADB_WIFI_ENABLED. By setting it, we are able to
+     * enable/disable adb Wi-Fi.
+     */
+    public static void setAdbWifi(Context context, boolean enabled) {
+        Settings.Global.putInt(context.getContentResolver(),
                 Settings.Global.ADB_WIFI_ENABLED, enabled ? AdbPreferenceController.ADB_SETTING_ON
-                : AdbPreferenceController.ADB_SETTING_OFF);
+                        : AdbPreferenceController.ADB_SETTING_OFF);
     }
 
     @Override
     public boolean onSwitchToggled(boolean isChecked) {
-        if (isChecked && !AdbWirelessDebuggingPreferenceController.isWifiConnected(mContext)) {
+        if (!isChecked) {
+            setAdbWifi(mContext, false);
+        } else if (!isAdbWifiEnabled()) {
+            // onResume() calls setChecked() when the user opens the wireless debugging screen, the
+            // isAdbWifiEnabled() check is to show the warning dialog only when adb Wi-Fi was
+            // disabled and the user is actually enabling adb Wi-Fi.
+            AdbWirelessEnableWarningDialog.show(mAdbWirelessDebuggingFragment);
+        }
+        return true;
+    }
+
+    /**
+     * Called when the user confirms the wireless debugging warning dialog.
+     */
+    void onAdbWirelessDialogConfirmed() {
+        if (!AdbWirelessDebuggingPreferenceController.isWifiConnected(mContext)) {
             Toast.makeText(mContext, com.android.settingslib.R.string.adb_wireless_no_network_msg,
                             Toast.LENGTH_LONG)
                     .show();
         }
-        writeAdbWifiSetting(isChecked);
-        return true;
+        setAdbWifi(mContext, true);
+    }
+
+    /**
+     * Called when the user dismisses the wireless debugging warning dialog.
+     */
+    void onAdbWirelessDialogDismissed() {
+        mSwitchWidget.setChecked(isAdbWifiEnabled());
     }
 
     /**

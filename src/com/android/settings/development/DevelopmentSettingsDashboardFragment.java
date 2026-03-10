@@ -85,7 +85,7 @@ import java.util.List;
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFragment
         implements OnCheckedChangeListener, OemUnlockDialogHost, AdbDialogHost,
-        AdbClearKeysDialogHost, LogPersistDialogHost,
+        AdbWirelessDialogHost, AdbClearKeysDialogHost, LogPersistDialogHost,
         NfcRebootDialog.OnNfcRebootDialogConfirmedListener {
 
     private static final String TAG = "DevSettingsDashboard";
@@ -351,6 +351,20 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
     }
 
     @Override
+    public void onEnableAdbWirelessDialogConfirmed() {
+        final AdbWirelessDebuggingPreferenceController controller = getDevelopmentOptionsController(
+                AdbWirelessDebuggingPreferenceController.class);
+        controller.onAdbWirelessDialogConfirmed();
+    }
+
+    @Override
+    public void onEnableAdbWirelessDialogDismissed() {
+        final AdbWirelessDebuggingPreferenceController controller = getDevelopmentOptionsController(
+                AdbWirelessDebuggingPreferenceController.class);
+        controller.onAdbWirelessDialogDismissed();
+    }
+
+    @Override
     public void onAdbClearKeysDialogConfirmed() {
         final ClearAdbKeysPreferenceController controller = getDevelopmentOptionsController(
                 ClearAdbKeysPreferenceController.class);
@@ -538,7 +552,8 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
         controllers.add(new SelectDSUPreferenceController(context));
         controllers.add(new AdbPreferenceController(context, fragment));
         controllers.add(new ClearAdbKeysPreferenceController(context, fragment));
-        controllers.add(new AdbWirelessDebuggingPreferenceController(context, lifecycle));
+        controllers.add(new AdbWirelessDebuggingPreferenceController(context, fragment,
+                lifecycle));
         controllers.add(new AdbAuthorizationTimeoutPreferenceController(context));
         controllers.add(new LocalTerminalPreferenceController(context));
         controllers.add(new LinuxTerminalPreferenceController(context));

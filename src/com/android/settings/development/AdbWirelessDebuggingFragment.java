@@ -61,7 +61,8 @@ import java.util.Map;
  */
 @SearchIndexable
 public class AdbWirelessDebuggingFragment extends DashboardFragment
-        implements AdbWirelessDebuggingEnabler.OnEnabledListener, DeveloperOptionAwareMixin {
+        implements AdbWirelessDebuggingEnabler.OnEnabledListener, AdbWirelessDialogHost,
+        DeveloperOptionAwareMixin {
 
     private static final String TAG = AdbWirelessDebuggingFragment.class.getSimpleName();
 
@@ -321,6 +322,16 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
         showDebuggingPreferences();
         mAdbManager = IAdbManager.Stub.asInterface(ServiceManager.getService(Context.ADB_SERVICE));
         updateUI();
+    }
+
+    @Override
+    public void onEnableAdbWirelessDialogConfirmed() {
+        mWifiDebuggingEnabler.onAdbWirelessDialogConfirmed();
+    }
+
+    @Override
+    public void onEnableAdbWirelessDialogDismissed() {
+        mWifiDebuggingEnabler.onAdbWirelessDialogDismissed();
     }
 
     private void updateUI() {

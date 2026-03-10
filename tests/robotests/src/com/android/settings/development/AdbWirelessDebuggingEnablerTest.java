@@ -50,7 +50,7 @@ public class AdbWirelessDebuggingEnablerTest {
     @Mock
     private SwitchWidgetController mSwitchWidgetController;
     @Mock
-    private AdbWirelessDebuggingEnabler.OnEnabledListener mListener;
+    private AdbWirelessDebuggingFragment mFragment;
 
     private AdbWirelessDebuggingEnabler mAdbWirelessDebuggingEnabler;
     private Context mContext;
@@ -63,7 +63,7 @@ public class AdbWirelessDebuggingEnablerTest {
         LifecycleOwner mLifecycleOwner = () -> mLifecycle;
         mLifecycle = new Lifecycle(mLifecycleOwner);
         mAdbWirelessDebuggingEnabler = spy(new AdbWirelessDebuggingEnabler(
-                mContext, mSwitchWidgetController, mListener, mLifecycle));
+                mContext, mSwitchWidgetController, mFragment, mLifecycle));
     }
 
     @After
@@ -91,7 +91,7 @@ public class AdbWirelessDebuggingEnablerTest {
         mAdbWirelessDebuggingEnabler.onResume();
 
         verify(mSwitchWidgetController).setChecked(false);
-        verify(mListener).onEnabled(false);
+        verify(mFragment).onEnabled(false);
 
         Global.putInt(mContext.getContentResolver(),
                 Global.ADB_WIFI_ENABLED, 1 /* setting enabled */);
@@ -101,7 +101,7 @@ public class AdbWirelessDebuggingEnablerTest {
 
         verify(mSwitchWidgetController).setChecked(true);
         // Should also get a callback
-        verify(mListener).onEnabled(true);
+        verify(mFragment).onEnabled(true);
     }
 
     @Test
@@ -111,7 +111,7 @@ public class AdbWirelessDebuggingEnablerTest {
         mAdbWirelessDebuggingEnabler.onResume();
 
         verify(mSwitchWidgetController).setChecked(true);
-        verify(mListener).onEnabled(true);
+        verify(mFragment).onEnabled(true);
 
         Global.putInt(mContext.getContentResolver(),
                 Global.ADB_WIFI_ENABLED, 0 /* setting disabled */);
@@ -121,20 +121,29 @@ public class AdbWirelessDebuggingEnablerTest {
 
         verify(mSwitchWidgetController).setChecked(false);
         // Should also get a callback
-        verify(mListener).onEnabled(false);
+        verify(mFragment).onEnabled(false);
     }
 
     @Test
-    public void onSwitchToggled_true_shouldSetAdbWifiEnabledTrue() {
+    public void onSwitchToggled_true_shouldNotSetAdbWifiEnabledTrue() {
         ShadowWirelessDebuggingPreferenceController.setIsWifiConnected(true);
         Global.putInt(mContext.getContentResolver(),
                 Global.ADB_WIFI_ENABLED, 0 /* setting disabled */);
         mAdbWirelessDebuggingEnabler.onResume();
 
         verify(mSwitchWidgetController).setChecked(false);
-        verify(mListener).onEnabled(false);
+        verify(mFragment).onEnabled(false);
 
-        mAdbWirelessDebuggingEnabler.onSwitchToggled(true);
+        boolean result = mAdbWirelessDebuggingEnabler.onSwitchToggled(true);
+
+        assertThat(result).isTrue();
+        assertThat(Global.getInt(mContext.getContentResolver(),
+                Global.ADB_WIFI_ENABLED, -1)).isEqualTo(0);
+    }
+
+    @Test
+    public void onAdbWirelessDialogConfirmed_shouldSetAdbWifiEnabledTrue() {
+        mAdbWirelessDebuggingEnabler.onAdbWirelessDialogConfirmed();
 
         assertThat(Global.getInt(mContext.getContentResolver(),
                 Global.ADB_WIFI_ENABLED, -1)).isEqualTo(1);
@@ -148,7 +157,7 @@ public class AdbWirelessDebuggingEnablerTest {
         mAdbWirelessDebuggingEnabler.onResume();
 
         verify(mSwitchWidgetController).setChecked(true);
-        verify(mListener).onEnabled(true);
+        verify(mFragment).onEnabled(true);
 
         mAdbWirelessDebuggingEnabler.onSwitchToggled(false);
 
@@ -164,7 +173,7 @@ public class AdbWirelessDebuggingEnablerTest {
         mAdbWirelessDebuggingEnabler.onResume();
 
         verify(mSwitchWidgetController).setChecked(true);
-        verify(mListener).onEnabled(true);
+        verify(mFragment).onEnabled(true);
 
         mAdbWirelessDebuggingEnabler.onSwitchToggled(false);
 
