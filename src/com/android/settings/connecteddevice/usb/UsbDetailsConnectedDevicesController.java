@@ -20,6 +20,7 @@ import static android.hardware.usb.flags.Flags.enablePersistentUsbDevicePermissi
 
 import android.content.Context;
 import android.hardware.usb.UsbDevice;
+import android.os.Bundle;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
@@ -28,6 +29,7 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.internal.annotations.Initializer;
 import com.android.settings.R;
+import com.android.settings.core.SubSettingLauncher;
 
 /** This class displays and controls connected {@link UsbDevice}s. */
 public class UsbDetailsConnectedDevicesController extends UsbDetailsController {
@@ -91,6 +93,18 @@ public class UsbDetailsConnectedDevicesController extends UsbDetailsController {
         preference.setTitle(mUsbBackend.getDeviceName(usbDevice));
         preference.setIcon(R.drawable.ic_usb);
         preference.setKey(createDevicePreferenceKey(usbDevice));
+        preference.setOnPreferenceClickListener(
+                (Preference p) -> {
+                    final Bundle args = new Bundle();
+                    args.putParcelable(UsbDeviceDetailsFragment.EXTRA_USB_DEVICE, usbDevice);
+
+                    new SubSettingLauncher(mFragment.getContext())
+                            .setDestination(UsbDeviceDetailsFragment.class.getName())
+                            .setArguments(args)
+                            .setSourceMetricsCategory(mFragment.getMetricsCategory())
+                            .launch();
+                    return true;
+                });
 
         return preference;
     }

@@ -11278,6 +11278,9 @@
          [CHAR LIMIT=NONE] -->
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id">Unknown device [<xliff:g id="vendor_id" example="8087">%1$04x</xliff:g>:<xliff:g id="product_id" example="0033">%2$04x</xliff:g>]</string>
 
+    <!-- Settings screen title for USB device details preference [CHAR LIMIT=28]-->
+    <string name="usb_device_details_preference">Device details</string>
+
     <!-- Settings item title for background check prefs [CHAR LIMIT=35] -->
     <string name="background_check_pref">Background check</string>
 

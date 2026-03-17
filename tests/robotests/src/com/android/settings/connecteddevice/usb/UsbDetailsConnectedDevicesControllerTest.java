@@ -24,21 +24,28 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
+import static org.robolectric.Shadows.shadowOf;
 
+import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
 import android.graphics.Bitmap;
 import android.hardware.usb.UsbDevice;
+import android.os.Bundle;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.core.graphics.drawable.IconCompat;
+import androidx.fragment.app.FragmentActivity;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
+import com.android.settings.SettingsActivity;
+import com.android.settings.SubSettings;
 import com.android.settings.Utils;
 
 import org.junit.After;
@@ -48,8 +55,8 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
-import org.robolectric.RuntimeEnvironment;
 
 import java.util.Map;
 
@@ -69,7 +76,10 @@ public class UsbDetailsConnectedDevicesControllerTest {
     public void setUp() {
         mOpenMocks = MockitoAnnotations.openMocks(this);
 
-        mContext = RuntimeEnvironment.getApplication();
+        mContext = Robolectric.setupActivity(FragmentActivity.class);
+
+        when(mFragment.getContext()).thenReturn(mContext);
+
         mScreen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
 
         mUsbDetailsConnectedDevicesController =
@@ -173,5 +183,36 @@ public class UsbDetailsConnectedDevicesControllerTest {
             assertThat(preferenceTitle).isNotNull();
             assertThat(preferenceTitle.toString()).isEqualTo(expectedTitle);
         }
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_PERSISTENT_USB_DEVICE_PERMISSIONS)
+    public void connectedUsbDevicesPreferences_onClick_launchesFragment() {
+        final UsbDevice usbDevice = mock(UsbDevice.class);
+        final String usbDeviceName = "usbDeviceName";
+
+        when(mUsbBackend.getDeviceName(usbDevice)).thenReturn(usbDeviceName);
+        when(mUsbBackend.getUsbDevices()).thenReturn(Map.of(usbDeviceName, usbDevice));
+
+        mUsbDetailsConnectedDevicesController.displayPreference(mScreen);
+        final PreferenceCategory preferenceCategory =
+                mScreen.findPreference(mUsbDetailsConnectedDevicesController.getPreferenceKey());
+        assertThat(preferenceCategory).isNotNull();
+        assertThat(preferenceCategory.getPreferenceCount()).isEqualTo(1);
+
+        final Preference preference = preferenceCategory.getPreference(0);
+        preference.performClick();
+
+        final Intent intent = shadowOf((Activity) mContext).getNextStartedActivity();
+        assertThat(intent).isNotNull();
+        assertThat(intent.getComponent()).isNotNull();
+        assertThat(intent.getComponent().getClassName()).isEqualTo(SubSettings.class.getName());
+        assertThat(intent.getStringExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT))
+                .isEqualTo(UsbDeviceDetailsFragment.class.getName());
+
+        final Bundle bundle = intent.getBundleExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS);
+        assertThat(bundle).isNotNull();
+        assertThat(bundle.getParcelable(UsbDeviceDetailsFragment.EXTRA_USB_DEVICE, UsbDevice.class))
+                .isEqualTo(usbDevice);
     }
 }
