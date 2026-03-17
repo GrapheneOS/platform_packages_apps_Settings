@@ -160,7 +160,6 @@ class BluetoothDevelopmentSettingsFragment :
                 SnoopLogFilterProfilePbapPreferenceController(context),
                 SnoopLogFilterProfileMapPreferenceController(context),
                 DeviceNoNamePreferenceController(context),
-                AbsoluteVolumePreferenceController(context),
                 AvrcpVersionPreferenceController(context),
                 MapVersionPreferenceController(context),
                 LeAudioModePreferenceController(context, fragment),
