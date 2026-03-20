@@ -21,9 +21,9 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.content.pm.UserInfo
 import android.content.pm.UserProperties
+import android.graphics.drawable.Drawable
 import android.os.UserHandle
 import android.os.UserManager
-import android.graphics.drawable.Drawable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.platform.LocalContext
@@ -33,6 +33,8 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.dx.mockito.inline.extended.ExtendedMockito
+import com.android.modules.utils.testing.ExtendedMockitoRule
 import com.android.settings.R
 import com.android.settingslib.spa.framework.compose.stateOf
 import com.android.settingslib.spa.testutils.FakeNavControllerWrapper
@@ -43,8 +45,6 @@ import com.android.settingslib.spaprivileged.template.app.AppListItemModel
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.runTest
-import org.junit.After
-import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -53,13 +53,15 @@ import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
-import com.android.dx.mockito.inline.extended.ExtendedMockito
-import org.mockito.MockitoSession
-import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
 class AllAppListTest {
     @get:Rule val composeTestRule = createComposeRule()
+
+    @Rule
+    @JvmField
+    val extendedMockitoRule: ExtendedMockitoRule =
+        ExtendedMockitoRule.Builder(this).mockStatic(UserManager::class.java).build()
 
     private val fakeNavControllerWrapper = FakeNavControllerWrapper()
 
@@ -78,24 +80,6 @@ class AllAppListTest {
             on { packageManager } doReturn packageManager
             on { getSystemService(UserManager::class.java) } doReturn userManager
         }
-
-    private lateinit var mockitoSession: MockitoSession
-
-    @Before
-    fun startSession() {
-        mockitoSession =
-            ExtendedMockito.mockitoSession()
-                .strictness(Strictness.LENIENT)
-                .initMocks(this)
-                .mockStatic(UserManager::class.java)
-                .startMocking()
-        mockIsMultipleAdminEnabled(false)
-    }
-
-    @After
-    fun closeSession() {
-        mockitoSession.finishMocking()
-    }
 
     @Test
     fun allAppListPageProvider_name() {
