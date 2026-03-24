@@ -22,4 +22,7 @@
         android:layout="@layout/usb_device_entity_header"
         android:selectable="false"/>
 
+    <PreferenceCategory
+        android:key="usb_device_details_apps_with_permission"/>
+
 </PreferenceScreen>
