@@ -15,31 +15,151 @@
  */
 package com.android.settings.gestures
 
+import android.content.Context
+import android.os.SystemProperties
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
+import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q3
+import com.android.settings.gestures.OneHandedApiScreen.SwipeDownState
+import com.android.settings.gestures.OneHandedSettingsUtils.SUPPORT_ONE_HANDED_MODE
 import com.android.settings.testutils2.ApiTester
 import com.google.common.truth.Truth.assertThat
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class OneHandedApiScreenTest {
+    private val context: Context = ApplicationProvider.getApplicationContext()
     private val tester = ApiTester(OneHandedApiScreen())
-    @get:Rule val setFlagsRule = SetFlagsRule()
+    private val utils = OneHandedSettingsUtils(context)
+
+    @get:Rule
+    val setFlagsRule = SetFlagsRule()
+
+    @Before
+    fun setUp() {
+        SystemProperties.set(SUPPORT_ONE_HANDED_MODE, "true")
+    }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreen_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
 
     @Test
-    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getMainSwitch_disabled() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, false)
+        assertThat(tester.get<Boolean>("gesture_one_handed_mode_enabled_main_switch"))
+            .isEqualTo(false)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun setMainSwitch_disabled() {
+        tester.set("gesture_one_handed_mode_enabled_main_switch", false)
+        assertThat(OneHandedSettingsUtils.isOneHandedModeEnabled(context)).isEqualTo(false)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getMainSwitch_enabled() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        assertThat(tester.get<Boolean>("gesture_one_handed_mode_enabled_main_switch"))
+            .isEqualTo(true)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun setMainSwitch_enabled() {
+        tester.set("gesture_one_handed_mode_enabled_main_switch", true)
+        assertThat(OneHandedSettingsUtils.isOneHandedModeEnabled(context)).isEqualTo(true)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getShortcut_enabled() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, true)
+        assertThat(tester.get<Boolean>("one_handed_shortcuts_preference"))
+            .isEqualTo(true)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun setShortcut_enabled() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, true)
+        assertThat(OneHandedSettingsUtils.getShortcutEnabled(context)).isEqualTo(true)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getShortcut_disabled() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, false)
+        assertThat(tester.get<Boolean>("one_handed_shortcuts_preference"))
+            .isEqualTo(false)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun setShortcut_disabled() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, false)
+        assertThat(OneHandedSettingsUtils.getShortcutEnabled(context)).isEqualTo(false)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getSwipeDown_pullScreenDown() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, true)
+        OneHandedSettingsUtils.setSwipeDownNotificationEnabled(context, false)
+        assertThat(tester.get<SwipeDownState>("gesture_one_handed_mode_swipe_down"))
+            .isEqualTo(SwipeDownState.PULL_SCREEN_DOWN.asApiValue)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun setSwipeDown_pullScreenDown() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, true)
+        tester.set("gesture_one_handed_mode_swipe_down", SwipeDownState.PULL_SCREEN_DOWN.asApiValue)
+        assertThat(OneHandedSettingsUtils.isSwipeDownNotificationEnabled(context)).isEqualTo(false)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun getSwipeDown_showNotifications() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, true)
+        OneHandedSettingsUtils.setSwipeDownNotificationEnabled(context, true)
+        assertThat(tester.get<SwipeDownState>("gesture_one_handed_mode_swipe_down"))
+            .isEqualTo(SwipeDownState.SHOW_NOTIFICATIONS.asApiValue)
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    fun setSwipeDown_showNotifications() {
+        OneHandedSettingsUtils.setOneHandedModeEnabled(context, true)
+        utils.setShortcutEnabled(context, true)
+        tester.set(
+            "gesture_one_handed_mode_swipe_down",
+            SwipeDownState.SHOW_NOTIFICATIONS.asApiValue
+        )
+        assertThat(OneHandedSettingsUtils.isSwipeDownNotificationEnabled(context)).isEqualTo(true)
     }
 }

@@ -668,6 +668,9 @@
     <string name="wifi_direct_screen_purpose" translatable="false">Allows users to manage peer-to-peer Wi-Fi connections and view the device name for Wi-Fi Direct.</string>
     <string name="contacts_storage_settings_purpose" translatable="false">Allow users to manage their default account for storing and syncing contacts, or to choose to store contents only on the device.</string>
     <string name="one_handed_pref_screen_purpose" translatable="false">Allow users to manage the one-handed system gesture which pulls down the top half of the screen</string>
+    <string name="one_handed_pref_screen_main_switch_purpose" translatable="false">Toggles the one-handed system gesture which pulls down the top half of the screen</string>
+    <string name="one_handed_pref_screen_shortcut_purpose" translatable="false">Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture</string>
+    <string name="one_handed_pref_screen_swipe_down_purpose" translatable="false">Sets the behavior for swiping down, whether to move the screen down or to show notifications</string>
     <string name="manage_accounts_purpose" translatable="false">manage_accounts_pref</string>
     <string name="accounts_category_purpose" translatable="false">accounts_category</string>
     <string name="backup_category_purpose" translatable="false">backup_category</string>

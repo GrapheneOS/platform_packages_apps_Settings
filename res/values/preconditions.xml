@@ -140,6 +140,10 @@
     <string name="auto_brightness_unavailable" translatable="false">Auto-brightness is not supported on this device.</string>
     <string name="screen_resolution_preconditions" translatable="false">The device must support screen resolution configuration.</string>
     <string name="screen_resolution_unsupported" translatable="false">Screen resolution configuration is not supported on this device.</string>
+    <string name="one_handed_mode_preconditions" translatable="false">This device must support One-handed mode.</string>
+    <string name="one_handed_mode_unsupported" translatable="false">This device does not support One-handed mode.</string>
+    <string name="one_handed_mode_shortcut_switch_disabled" translatable="false">One-handed mode is not enabled.</string>
+    <string name="one_handed_mode_swipe_down_disabled_3_button" translatable="false">One-handed mode swipe behavior not available in 3-button navigation mode.</string>
     <string name="daltonizer_mode_selector_preconditions" translatable="false">Color correction must be on.</string>
     <string name="daltonizer_mode_selector_invalid_preference" translatable="false">Color correction is turned off.</string>
     <string name="auto_brightness_disallowed" translatable="false">Auto-brightness has disabled by device administrator.</string>
