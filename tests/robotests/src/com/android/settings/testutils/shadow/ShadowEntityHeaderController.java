@@ -27,7 +27,7 @@ import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 import org.robolectric.annotation.Resetter;
 
-@Implements(value = EntityHeaderController.class, callThroughByDefault = false)
+@Implements(value = EntityHeaderController.class)
 public class ShadowEntityHeaderController {
 
     private static EntityHeaderController sMockController;

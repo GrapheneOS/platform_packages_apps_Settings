@@ -25,7 +25,7 @@ import org.robolectric.annotation.Resetter;
 
 import java.util.Collections;
 
-@Implements(value = LocalMediaManager.class, callThroughByDefault = false)
+@Implements(value = LocalMediaManager.class)
 public class ShadowLocalMediaManager {
 
     private static LocalMediaManager sMockManager;
