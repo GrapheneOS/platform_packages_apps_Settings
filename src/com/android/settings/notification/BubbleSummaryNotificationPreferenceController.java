@@ -45,4 +45,5 @@ public class BubbleSummaryNotificationPreferenceController extends BasePreferenc
     }
 
 }
-// LINT.ThenChange(BubbleNotificationScreen.kt)
+// LINT.ThenChange(BubbleNotificationScreen.kt, BubbleNotificationSettingsApiScreen.kt,
+// BubbleNotificationSettings.java)

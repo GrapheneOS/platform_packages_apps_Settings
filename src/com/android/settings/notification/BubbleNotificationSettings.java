@@ -28,6 +28,11 @@ import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.search.SearchIndexable;
 
+
+/**
+ * This is the settings screen for the global preference of enabling bubbles, i.e. if this is
+ * turned off, users won't see the bubble button on notifications.
+ */
 // LINT.IfChange
 @SearchIndexable
 public class BubbleNotificationSettings extends DashboardFragment implements
@@ -60,4 +65,4 @@ public class BubbleNotificationSettings extends DashboardFragment implements
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
             new BaseSearchIndexProvider(R.xml.bubble_notification_settings);
 }
-// LINT.ThenChange(BubbleNotificationScreen.kt)
+// LINT.ThenChange(BubbleNotificationScreen.kt, BubbleNotificationSettingsApiScreen.kt)
