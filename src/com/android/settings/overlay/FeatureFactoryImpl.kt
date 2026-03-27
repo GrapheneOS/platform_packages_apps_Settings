@@ -66,6 +66,8 @@ import com.android.settings.network.telephony.TelephonyFeatureProviderImpl
 import com.android.settings.notification.syncacrossdevices.SyncAcrossDevicesFeatureProvider
 import com.android.settings.notification.syncacrossdevices.SyncAcrossDevicesFeatureProviderImpl
 import com.android.settings.panel.PanelFeatureProviderImpl
+import com.android.settings.password.LockSettingsFeatureProvider
+import com.android.settings.password.LockSettingsFeatureProviderImpl
 import com.android.settings.privatespace.PrivateSpaceLoginFeatureProvider
 import com.android.settings.privatespace.PrivateSpaceLoginFeatureProviderImpl
 import com.android.settings.search.SearchFeatureProvider
@@ -225,5 +227,9 @@ open class FeatureFactoryImpl : FeatureFactory() {
 
     override val telephonyFeatureProvider: TelephonyFeatureProvider by lazy {
         TelephonyFeatureProviderImpl(appContext)
+    }
+
+    override val lockSettingsFeatureProvider: LockSettingsFeatureProvider by lazy {
+        LockSettingsFeatureProviderImpl()
     }
 }

@@ -52,6 +52,7 @@ import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.overlay.SupportFeatureProvider;
 import com.android.settings.overlay.SurveyFeatureProvider;
 import com.android.settings.panel.PanelFeatureProvider;
+import com.android.settings.password.LockSettingsFeatureProvider;
 import com.android.settings.privatespace.PrivateSpaceLoginFeatureProvider;
 import com.android.settings.search.SearchFeatureProvider;
 import com.android.settings.security.SecurityFeatureProvider;
@@ -115,6 +116,7 @@ public class FakeFeatureFactory extends FeatureFactory {
     public RegionalCustomizationFeatureProvider mRegionalCustomizationFeatureProvider;
     public UsbFeatureProvider mUsbFeatureProvider;
     public TelephonyFeatureProvider mTelephonyFeatureProvider;
+    public LockSettingsFeatureProvider mLockSettingsFeatureProvider;
 
     /**
      * Call this in {@code @Before} method of the test class to use fake factory.
@@ -169,6 +171,7 @@ public class FakeFeatureFactory extends FeatureFactory {
         mSyncAcrossDevicesFeatureProvider = mock(SyncAcrossDevicesFeatureProvider.class);
         mAudioSharingFeatureProvider = mock(AudioSharingFeatureProvider.class);
         mTelephonyFeatureProvider = mock(TelephonyFeatureProvider.class);
+        mLockSettingsFeatureProvider = mock(LockSettingsFeatureProvider.class);
     }
 
     @Override
@@ -385,5 +388,10 @@ public class FakeFeatureFactory extends FeatureFactory {
     @Override
     public @NotNull TelephonyFeatureProvider getTelephonyFeatureProvider() {
         return mTelephonyFeatureProvider;
+    }
+
+    @Override
+    public @NotNull LockSettingsFeatureProvider getLockSettingsFeatureProvider() {
+        return mLockSettingsFeatureProvider;
     }
 }

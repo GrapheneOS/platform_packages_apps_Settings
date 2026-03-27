@@ -47,6 +47,7 @@ import com.android.settings.notification.syncacrossdevices.SyncAcrossDevicesFeat
 import com.android.settings.overlay.DockUpdaterFeatureProvider
 import com.android.settings.overlay.FeatureFactory
 import com.android.settings.panel.PanelFeatureProvider
+import com.android.settings.password.LockSettingsFeatureProvider
 import com.android.settings.privatespace.PrivateSpaceLoginFeatureProvider
 import com.android.settings.search.SearchFeatureProvider
 import com.android.settings.security.SecurityFeatureProvider
@@ -169,4 +170,7 @@ class FakeFeatureFactory : FeatureFactory() {
 
     override val telephonyFeatureProvider: TelephonyFeatureProvider =
         mock<TelephonyFeatureProvider>()
+
+    override val lockSettingsFeatureProvider: LockSettingsFeatureProvider =
+        mock<LockSettingsFeatureProvider>()
 }
