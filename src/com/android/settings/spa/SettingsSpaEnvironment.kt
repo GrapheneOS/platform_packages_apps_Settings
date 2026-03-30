@@ -42,6 +42,7 @@ import com.android.settings.spa.app.specialaccess.MediaManagementAppsAppListProv
 import com.android.settings.spa.app.specialaccess.MediaRoutingControlAppListProvider
 import com.android.settings.spa.app.specialaccess.ModifySystemSettingsAppListProvider
 import com.android.settings.spa.app.specialaccess.NfcTagAppsSettingsProvider
+import com.android.settings.spa.app.specialaccess.PeripheralCustomizationAppListProvider
 import com.android.settings.spa.app.specialaccess.PictureInPictureListProvider
 import com.android.settings.spa.app.specialaccess.SpecialAppAccessPageProvider
 import com.android.settings.spa.app.specialaccess.TurnScreenOnAppsAppListProvider
@@ -51,6 +52,7 @@ import com.android.settings.spa.app.specialaccess.WifiControlAppListProvider
 import com.android.settings.spa.app.specialaccess.WriteSystemPreferencesAppListProvider
 import com.android.settings.spa.app.specialaccess.runIfComputerControlEnabled
 import com.android.settings.spa.app.specialaccess.runIfHidAccessEnabled
+import com.android.settings.spa.app.specialaccess.runIfPeripheralCustomizationEnabled
 import com.android.settings.spa.app.storage.StorageAppListPageProvider
 import com.android.settings.spa.core.instrumentation.SpaLogMetricsProvider
 import com.android.settings.spa.development.UsageStatsPageProvider
@@ -91,8 +93,10 @@ open class SettingsSpaEnvironment(context: Context) : SpaEnvironment(context) {
                 TurnScreenOnAppsAppListProvider,
                 WriteSystemPreferencesAppListProvider,
                 UsageDataAppListProvider,
+                PeripheralCustomizationAppListProvider,
             )
             .runIfHidAccessEnabled { plus(HidAccessAppListProvider) }
+            .runIfPeripheralCustomizationEnabled { plus(PeripheralCustomizationAppListProvider) }
     }
 
     override val pageProviderRepository = lazy {
