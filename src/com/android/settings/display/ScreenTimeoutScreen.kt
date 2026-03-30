@@ -30,7 +30,6 @@ import com.android.settingslib.metadata.preferenceHierarchy
 import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 
-// TODO(b/368359967): The entry point logic is not yet migrated
 @ProvidePreferenceScreen(ScreenTimeoutScreen.KEY)
 open class ScreenTimeoutScreen : PreferenceScreenMixin {
     override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED)
