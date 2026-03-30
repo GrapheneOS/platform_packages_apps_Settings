@@ -16,6 +16,8 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.nmContextualDisplayLaunch;
+
 import android.content.ComponentName;
 import android.content.Context;
 import android.os.UserHandle;
@@ -29,12 +31,14 @@ import com.android.settings.core.TogglePreferenceController;
 
 import com.google.common.annotations.VisibleForTesting;
 
-public class NotificationAssistantPreferenceController extends TogglePreferenceController {
+public class NotificationAssistantPreferenceController extends TogglePreferenceController
+        implements UpdateNotificationAssistant {
     private static final String TAG = "NASPreferenceController";
     static final String KEY_NAS = "notification_assistant";
 
     private Fragment mFragment;
     private int mUserId = UserHandle.myUserId();
+    private Preference mPreference;
 
     @VisibleForTesting
     protected NotificationBackend mNotificationBackend;
@@ -49,7 +53,7 @@ public class NotificationAssistantPreferenceController extends TogglePreferenceC
 
     @Override
     public int getAvailabilityStatus() {
-        return AVAILABLE;
+        return nmContextualDisplayLaunch() ? CONDITIONALLY_UNAVAILABLE : AVAILABLE;
     }
 
     @Override
@@ -79,17 +83,20 @@ public class NotificationAssistantPreferenceController extends TogglePreferenceC
         return R.string.menu_key_notifications;
     }
 
-    protected void setNotificationAssistantGranted(ComponentName cn) {
+    public void setNotificationAssistantGranted(ComponentName cn) {
         if (Settings.Secure.getIntForUser(mContext.getContentResolver(),
                 Settings.Secure.NAS_SETTINGS_UPDATED, 0, mUserId) == 0) {
             mNotificationBackend.setNASMigrationDoneAndResetDefault(mUserId, cn != null);
         }
         mNotificationBackend.setNotificationAssistantGranted(cn);
+        if (mPreference != null) {
+            updateState(mPreference);
+        }
     }
 
     protected void showDialog(ComponentName cn) {
         NotificationAssistantDialogFragment dialogFragment =
-                NotificationAssistantDialogFragment.newInstance(mFragment, cn);
+                new NotificationAssistantDialogFragment(mFragment, cn, this);
         dialogFragment.show(mFragment.getFragmentManager(), TAG);
     }
 
@@ -115,6 +122,7 @@ public class NotificationAssistantPreferenceController extends TogglePreferenceC
     @Override
     public void updateState(Preference preference) {
         super.updateState(preference);
+        mPreference = preference;
         if (mDefaultNASComponent == null) {
             preference.setEnabled(false);
         }

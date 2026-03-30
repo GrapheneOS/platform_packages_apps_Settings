@@ -45,20 +45,28 @@
         </Preference>
 
         <Preference
-            android:fragment="com.android.settings.notification.SummarizationPreferenceFragment"
-            android:key="summarization_notifications_preference"
+            android:fragment="com.android.settings.notification.IntelligencePreferenceFragment"
+            android:key="intelligence_notifications_preference"
             android:order="3"
             android:persistent="false"
+            android:title="@string/notification_intelligence_title"
+            settings:controller="com.android.settings.notification.IntelligencePreferenceController"/>
+
+        <Preference
+            android:fragment="com.android.settings.notification.SummarizationPreferenceFragment"
+            android:key="summarization_notifications_preference"
+            android:order="4"
+            android:persistent="false"
             android:title="@string/notification_summarization_title"
-            settings:controller="com.android.settings.notification.SummarizationPreferenceController" />
+            settings:controller="com.android.settings.notification.SummarizationPreferenceController"/>
 
         <Preference
             android:fragment="com.android.settings.notification.BundlePreferenceFragment"
             android:key="bundle_notifications_preference"
             android:persistent="false"
-            android:order="4"
+            android:order="5"
             android:title="@string/notification_bundle_title"
-            settings:controller="com.android.settings.notification.BundlePreferenceController" />
+            settings:controller="com.android.settings.notification.BundlePreferenceController"/>
     </PreferenceCategory>
 
     <PreferenceCategory

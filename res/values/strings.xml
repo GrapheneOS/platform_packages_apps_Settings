@@ -9598,6 +9598,22 @@
     <!-- Notification summarization: text to be displayed when there are no messaging apps excluded from being summarized -->
     <string name="notification_summarization_no_apps_desc">All applicable apps are currently using notification summaries</string>
 
+    <string name="notification_intelligence_title">Notification intelligence</string>
+    <string name="notification_intelligence_summary">Summaries, organizer, and other AI features</string>
+    <string name="notification_intelligence_summary_long">Summaries, organizer, and other AI features</string>
+    <string name="notification_intelligence_switch">Use notification intelligence</string>
+    <string name="notification_organizer_title">Notification organizer</string>
+    <string name="notification_organizer_summary">Bundle and highlight notifications</string>
+    <string name="notification_organizer_summary_long">Bundle lower priority notifications and highlight urgent notifications</string>
+    <string name="notification_organizer_switch">Use notification organizer</string>
+    <string name="notification_bundle_rule_title">Bundle lower priority notifications</string>
+    <string name="notification_rules_title">Notification rules</string>
+    <string name="notification_rules_summary">Customize notification behavior</string>
+
+    <string name="notification_system_highlight_rule_title">Highlight time-sensitive notifications</string>
+    <!-- Notification bundling: text to be displayed when there are no apps excluded from the system highlight rule -->
+    <string name="notification_system_highlight_no_apps_desc">No apps are exempt from this rule</string>
+
     <!-- App Info > Notifications: Title for section controlling whether this app may show notifications in a promoted format [CHAR LIMIT=80] -->
     <string name="live_notifications">Live notifications</string>
     <!-- App Info > Notifications: Text on the switch to enable or disable an app from showing notifications in a live/promoted format [CHAR LIMIT=50] -->

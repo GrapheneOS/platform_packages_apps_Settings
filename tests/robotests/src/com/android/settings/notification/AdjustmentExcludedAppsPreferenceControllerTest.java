@@ -16,6 +16,8 @@
 
 package com.android.settings.notification;
 
+import static android.app.NotificationRule.RESERVED_ID_IMPORTANT_NOTIFICATIONS;
+import static android.service.notification.Adjustment.KEY_NOTIFICATION_RULES;
 import static android.service.notification.Adjustment.KEY_SUMMARIZATION;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -23,11 +25,13 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
+import android.app.Flags;
 import android.app.INotificationManager;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
 import android.os.UserHandle;
 import android.os.UserManager;
+import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.fragment.app.Fragment;
@@ -168,5 +172,72 @@ public class AdjustmentExcludedAppsPreferenceControllerTest {
     public void testUpdateAppList_nullApps() {
         mController.updateAppList(null);
         assertThat(mController.mPreferenceCategory.getPreferenceCount()).isEqualTo(0);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
+    public void testUpdateAppList_systemHighlights()  {
+        mController.onAttach(null, mock(Fragment.class), mBackend, KEY_NOTIFICATION_RULES);
+        // GIVEN there are four apps for user 0, and two for user 10, and
+        //   - for user 0, two are exempt
+        //   - for user 10, one is exempt, and the other has the same package name
+        //     as one of the disallowed packages for the main user
+        ApplicationsState.AppEntry canUser0 =
+                mock(ApplicationsState.AppEntry.class);
+        canUser0.info = new ApplicationInfo();
+        canUser0.info.packageName = "canUser0";
+        canUser0.info.uid = UserHandle.getUid(0, 1);
+
+        ApplicationsState.AppEntry canUser0a = mock(ApplicationsState.AppEntry.class);
+        canUser0a.info = new ApplicationInfo();
+        canUser0a.info.packageName = "canUser0a";
+        canUser0a.info.uid = UserHandle.getUid(0, 2);
+
+        ApplicationsState.AppEntry canOnlyOnProfile = mock(ApplicationsState.AppEntry.class);
+        canOnlyOnProfile.info = new ApplicationInfo();
+        canOnlyOnProfile.info.packageName = "cannot";  // same package, different user
+        canOnlyOnProfile.info.uid = UserHandle.getUid(10, 3);
+
+        ApplicationsState.AppEntry cannotUser0 = mock(ApplicationsState.AppEntry.class);
+        cannotUser0.info = new ApplicationInfo();
+        cannotUser0.info.packageName = "cannot";
+        cannotUser0.info.uid = UserHandle.getUid(0, 3);
+
+        ApplicationsState.AppEntry cannotUser0a = mock(ApplicationsState.AppEntry.class);
+        cannotUser0a.info = new ApplicationInfo();
+        cannotUser0a.info.packageName = "cannotUser0a";
+        cannotUser0a.info.uid = UserHandle.getUid(0, 4);
+
+        ApplicationsState.AppEntry profileCannot = mock(ApplicationsState.AppEntry.class);
+        profileCannot.info = new ApplicationInfo();
+        profileCannot.info.packageName = "profileCannot";
+        profileCannot.info.uid = UserHandle.getUid(10, 5);
+
+        when(mBackend.getNotificationRuleExemptPackages(/* userId= */ 0,
+                RESERVED_ID_IMPORTANT_NOTIFICATIONS)).thenReturn(List.of(profileCannot.info.uid,
+                cannotUser0a.info.uid, cannotUser0.info.uid));
+
+        List<ApplicationsState.AppEntry> appEntries = new ArrayList<>();
+        appEntries.add(canUser0);
+        appEntries.add(canUser0a);
+        appEntries.add(canOnlyOnProfile);
+        appEntries.add(cannotUser0);
+        appEntries.add(cannotUser0a);
+        appEntries.add(profileCannot);
+
+        // WHEN the controller updates the app list with the app entries
+        mController.updateAppList(appEntries);
+
+        // THEN only the 'cannot' entries make it to the app list
+        assertThat(mController.mPreferenceCategory.getPreferenceCount()).isEqualTo(3);
+        assertThat((Preference) mController.mPreferenceCategory.findPreference(
+                AdjustmentExcludedAppsPreferenceController.getKey(
+                        cannotUser0.info.packageName, cannotUser0.info.uid))).isNotNull();
+        assertThat((Preference) mController.mPreferenceCategory.findPreference(
+                AdjustmentExcludedAppsPreferenceController.getKey(
+                        cannotUser0a.info.packageName, cannotUser0a.info.uid))).isNotNull();
+        assertThat((Preference) mController.mPreferenceCategory.findPreference(
+                AdjustmentExcludedAppsPreferenceController.getKey(
+                        profileCannot.info.packageName, profileCannot.info.uid))).isNotNull();
     }
 }

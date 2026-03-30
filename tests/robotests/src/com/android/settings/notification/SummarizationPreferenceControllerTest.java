@@ -41,6 +41,7 @@ import org.robolectric.RuntimeEnvironment;
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
+@DisableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
 public class SummarizationPreferenceControllerTest {
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
