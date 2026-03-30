@@ -440,16 +440,8 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
             mSwitchUserPref.setSelectable(mUserCaps.mUserSwitcherEnabled);
             mSwitchUserPref.setOnPreferenceClickListener(this);
         }
-        if (android.multiuser.Flags.unicornModeRefactoringForHsumReadOnly()) {
-            if (isChangingAdminStatusRestricted()) {
-                removePreference(KEY_GRANT_ADMIN);
-            }
-        } else {
-            if (mUserInfo.isMain() || mUserInfo.isGuest() || !UserManager.isMultipleAdminEnabled()
-                    || mUserManager.hasUserRestrictionForUser(UserManager.DISALLOW_GRANT_ADMIN,
-                    mUserInfo.getUserHandle()) || !mUserManager.isAdminUser()) {
-                removePreference(KEY_GRANT_ADMIN);
-            }
+        if (isChangingAdminStatusRestricted()) {
+            removePreference(KEY_GRANT_ADMIN);
         }
 
         if (mUserManager.isAdminUser() || canRemoveSelf()) {

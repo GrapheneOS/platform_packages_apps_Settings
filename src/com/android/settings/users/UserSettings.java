@@ -1049,12 +1049,8 @@ public class UserSettings extends SettingsPreferenceFragment
      * @return {@code true} if creating a new admin is allowed, {@code false} otherwise.
      */
     private boolean canCreateAdminUser() {
-        if (Flags.unicornModeRefactoringForHsumReadOnly()) {
-            return UserManager.isMultipleAdminEnabled()
-                    && !mUserManager.hasUserRestriction(UserManager.DISALLOW_GRANT_ADMIN);
-        } else {
-            return UserManager.isMultipleAdminEnabled();
-        }
+        return UserManager.isMultipleAdminEnabled()
+                && !mUserManager.hasUserRestriction(UserManager.DISALLOW_GRANT_ADMIN);
     }
 
     private boolean canEditUserInfo() {
