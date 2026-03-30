@@ -10020,6 +10020,8 @@
     <!-- Label for switch enabling notification bundles to never show as expanded -->
     <string name="notification_bundle_expand_never_title">Never expand</string>
 
+    <string name="notification_system_highlight_manage_excluded_apps_title">Manage apps for highlights</string>
+
     <!-- Label for switch enabling notification adjustments (notification organizer, summaries) for work profile -->
     <string name="notification_adjustment_work_switch_title">Apply to work profile apps</string>
 

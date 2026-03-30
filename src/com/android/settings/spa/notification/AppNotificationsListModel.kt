@@ -119,7 +119,8 @@ class AppNotificationsListModel(
             options.add(1, SpinnerItem.MostFrequent)
         }
         if (!listType.equals(ListType.ExcludeSummarization)
-            && !listType.equals(ListType.ExcludeClassification)) {
+            && !listType.equals(ListType.ExcludeClassification)
+            && !listType.equals(ListType.ExcludeSystemHighlight)) {
             options.add(SpinnerItem.TurnedOff)
         }
 
@@ -151,6 +152,13 @@ class AppNotificationsListModel(
                 )
             }
             ListType.ExcludeClassification -> {
+                AppListSwitchItem(
+                    checked = record.controller.isAllowed.observeAsCallback(),
+                    changeable = { true },
+                    onCheckedChange = record.controller::setAllowed,
+                )
+            }
+            ListType.ExcludeSystemHighlight -> {
                 AppListSwitchItem(
                     checked = record.controller.isAllowed.observeAsCallback(),
                     changeable = { true },

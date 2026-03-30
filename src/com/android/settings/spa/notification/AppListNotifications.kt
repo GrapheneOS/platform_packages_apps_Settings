@@ -58,6 +58,10 @@ sealed class AppListNotificationsPageProvider(private val type: ListType) : Sett
     object ExcludeClassification : AppListNotificationsPageProvider(ListType.ExcludeClassification) {
         override val name = "NotificationsExcludeClassification"
     }
+
+    object ExcludeSystemHighlight : AppListNotificationsPageProvider(ListType.ExcludeSystemHighlight) {
+        override val name = "NotificationsExcludeSystemHighlight"
+    }
 }
 
 @Composable
@@ -84,5 +88,8 @@ sealed class ListType(
     )
     object ExcludeClassification : ListType(
         titleResource = R.string.notification_bundle_manage_excluded_apps_title,
+    )
+    object ExcludeSystemHighlight : ListType(
+        titleResource = R.string.notification_system_highlight_manage_excluded_apps_title,
     )
 }

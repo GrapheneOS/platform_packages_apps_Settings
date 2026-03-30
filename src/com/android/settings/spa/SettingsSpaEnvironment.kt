@@ -116,6 +116,7 @@ open class SettingsSpaEnvironment(context: Context) : SpaEnvironment(context) {
                 AppListNotificationsPageProvider.AllApps,
                 AppListNotificationsPageProvider.ExcludeClassification,
                 AppListNotificationsPageProvider.ExcludeSummarization,
+                AppListNotificationsPageProvider.ExcludeSystemHighlight,
                 SystemMainPageProvider,
                 LanguageAndInputPageProvider,
                 AppLanguagesPageProvider,

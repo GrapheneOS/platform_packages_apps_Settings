@@ -32,6 +32,7 @@ import com.android.settings.Settings.MediaManagementAppsActivity
 import com.android.settings.Settings.NotificationAppListActivity
 import com.android.settings.Settings.NotificationExcludeClassificationActivity
 import com.android.settings.Settings.NotificationExcludeSummarizationActivity
+import com.android.settings.Settings.NotificationExcludeSystemHighlightActivity
 import com.android.settings.Settings.NotificationReviewPermissionsActivity
 import com.android.settings.Settings.OverlaySettingsActivity
 import com.android.settings.Settings.StorageUseActivity
@@ -55,6 +56,7 @@ import com.android.settings.applications.manageapplications.ManageApplications.L
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_NOTIFICATION
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_NOTIFICATION_EXCLUDE_CLASSIFICATION
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_NOTIFICATION_EXCLUDE_SUMMARIZATION
+import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_NOTIFICATION_EXCLUDE_SYSTEM_HIGHLIGHT
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_OVERLAY
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_STORAGE
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_TURN_SCREEN_ON
@@ -107,6 +109,8 @@ object ManageApplicationsUtil {
                 LIST_TYPE_NOTIFICATION_EXCLUDE_SUMMARIZATION,
             NotificationExcludeClassificationActivity::class to
                 LIST_TYPE_NOTIFICATION_EXCLUDE_CLASSIFICATION,
+            NotificationExcludeSystemHighlightActivity::class to
+                    LIST_TYPE_NOTIFICATION_EXCLUDE_SYSTEM_HIGHLIGHT,
         )
 
     @JvmField val LIST_TYPE_MAP = LIST_TYPE_CLASS_MAP.mapKeys { it.key.java.name }
@@ -140,6 +144,8 @@ object ManageApplicationsUtil {
                 AppListNotificationsPageProvider.ExcludeSummarization.name
             LIST_TYPE_NOTIFICATION_EXCLUDE_CLASSIFICATION ->
                 AppListNotificationsPageProvider.ExcludeClassification.name
+            LIST_TYPE_NOTIFICATION_EXCLUDE_SYSTEM_HIGHLIGHT ->
+                AppListNotificationsPageProvider.ExcludeSystemHighlight.name
             else -> null
         }
     }
