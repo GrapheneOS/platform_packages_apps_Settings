@@ -26,6 +26,7 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Answers.RETURNS_DEEP_STUBS;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -52,6 +53,8 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 
 import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
 
 @RunWith(RobolectricTestRunner.class)
 public class UsbBackendTest {
@@ -325,5 +328,54 @@ public class UsbBackendTest {
                         usbDevice.getProductId());
 
         assertThat(usbBackend.getDeviceName(usbDevice)).isEqualTo(expected);
+    }
+
+    @Test
+    public void isUsbDeviceConnected_deviceInList_returnsTrue() {
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+
+        final UsbDevice usbDevice = mock(UsbDevice.class);
+        final String usbDeviceName = "usbDeviceName";
+        when(usbDevice.getDeviceName()).thenReturn(usbDeviceName);
+
+        final UsbDevice anotherUsbDevice = mock(UsbDevice.class);
+        final String anotherUsbDeviceName = "anotherUsbDeviceName";
+
+        when(mUsbManager.getDeviceList())
+                .thenReturn(
+                        new HashMap<>(
+                                Map.of(
+                                        anotherUsbDeviceName,
+                                        anotherUsbDevice,
+                                        usbDeviceName,
+                                        usbDevice)));
+
+        assertThat(usbBackend.isUsbDeviceConnected(usbDevice)).isTrue();
+    }
+
+    @Test
+    public void isUsbDeviceConnected_deviceNotInList_returnsFalse() {
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+
+        final UsbDevice firstUsbDevice = mock(UsbDevice.class);
+        final String firstUsbDeviceName = "firstUsbDeviceName";
+
+        final UsbDevice secondUsbDevice = mock(UsbDevice.class);
+        final String secondUsbDeviceName = "secondUsbDeviceName";
+
+        final UsbDevice usbDevice = mock(UsbDevice.class);
+        final String usbDeviceName = "usbDeviceName";
+        when(usbDevice.getDeviceName()).thenReturn(usbDeviceName);
+
+        when(mUsbManager.getDeviceList())
+                .thenReturn(
+                        new HashMap<>(
+                                Map.of(
+                                        firstUsbDeviceName,
+                                        firstUsbDevice,
+                                        secondUsbDeviceName,
+                                        secondUsbDevice)));
+
+        assertThat(usbBackend.isUsbDeviceConnected(usbDevice)).isFalse();
     }
 }

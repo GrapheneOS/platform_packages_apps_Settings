@@ -190,6 +190,17 @@ public class UsbBackend {
     }
 
     /**
+     * Checks if a specific {@link UsbDevice} is currently connected.
+     *
+     * @param usbDevice - {@link UsbDevice} to check for connection status.
+     * @return {@code true} if the device is currently connected and recognized by the system;
+     *     {@code false} otherwise.
+     */
+    public boolean isUsbDeviceConnected(@NonNull UsbDevice usbDevice) {
+        return getUsbDevices().containsKey(usbDevice.getDeviceName());
+    }
+
+    /**
      * Returns the list of packages that have permission to access the given {@link UsbDevice}.
      *
      * @param device - {@link UsbDevice} to check for permissions.
