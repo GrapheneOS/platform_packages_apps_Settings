@@ -84,16 +84,6 @@ flag {
 }
 
 flag {
-  name: "check_prebundled_is_preinstalled"
-  namespace: "accessibility"
-  description: "Checks that all 'prebundled' components, used for grouping, are also preinstalled"
-  bug: "353888087"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
-}
-
-flag {
   name: "desktop_magnification_settings_polish"
   namespace: "accessibility"
   description: "Enables polish of magnification settings related to input form factors (touch and keyboard)."
@@ -160,16 +150,6 @@ flag {
     metadata {
       purpose: PURPOSE_BUGFIX
     }
-}
-
-flag {
-  name: "never_restrict_accessibility_activity"
-  namespace: "accessibility"
-  description: "Stops possibly restricting AccessibilityActivityPreferences"
-  bug: "331990900"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
 }
 
 flag {
