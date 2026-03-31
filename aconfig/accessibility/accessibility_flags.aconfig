@@ -104,13 +104,6 @@ flag {
 }
 
 flag {
-  name: "enable_color_contrast_control"
-  namespace: "accessibility"
-  description: "Allows users to control color contrast in the Accessibility settings page."
-  bug: "246577325"
-}
-
-flag {
     name: "enable_edt_app_exceptions"
     namespace: "accessibility"
     description: "Allow users to opt-out selected apps from Expanded Dark Theme."
