@@ -58,6 +58,10 @@
             android:key="hearing_device_ringtone_alarm_routing"
             android:title="@string/accessibility_hearing_device_ringtone_alarm_routing_title"
             settings:controller="com.android.settings.accessibility.HearingDeviceRingtoneAlarmRoutingSwitchPreferenceController" />
+        <SwitchPreferenceCompat
+            android:key="hearing_device_media_routing"
+            android:title="@string/accessibility_hearing_device_media_routing_title"
+            settings:controller="com.android.settings.accessibility.HearingDeviceMediaRoutingSwitchPreferenceController" />
     </PreferenceCategory>
 
     <PreferenceCategory

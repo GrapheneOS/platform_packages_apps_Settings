@@ -6437,6 +6437,8 @@
     <string name="accessibility_hearing_device_control">Hearing device controls</string>
     <!-- Title for the preference category containing the controls of the audio routing. [CHAR LIMIT=35] -->
     <string name="accessibility_hearing_device_routing_title">Sounds</string>
+    <!-- Title for the "Media" toggle in the Sounds category. [CHAR LIMIT=35] -->
+    <string name="accessibility_hearing_device_media_routing_title">Media</string>
     <!-- Title for the "Notifications" toggle in the Sounds category. [CHAR LIMIT=35] -->
     <string name="accessibility_hearing_device_notification_routing_title">Notifications</string>
     <!-- Summary for when audio is routed to the hearing device. [CHAR LIMIT=NONE] -->
