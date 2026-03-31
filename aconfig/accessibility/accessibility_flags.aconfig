@@ -198,3 +198,11 @@ flag {
     purpose: PURPOSE_BUGFIX
   }
 }
+
+flag {
+    name: "hearing_devices_granular_output_routing_media"
+    namespace: "accessibility"
+    description: "Enables separate routing controls for Media"
+    bug: "497710669"
+}
+
