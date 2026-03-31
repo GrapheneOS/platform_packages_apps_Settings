@@ -24,7 +24,6 @@ import static org.mockito.Mockito.when;
 
 import android.app.time.TimeCapabilitiesAndConfig;
 import android.app.time.TimeManager;
-import android.content.Context;
 
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedPreference;
@@ -33,14 +32,11 @@ import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
-import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
-import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
-public class TimePreferenceControllerTest {
+public class TimePreferenceControllerTest extends PreferenceControllerTest {
 
-    private Context mContext;
     @Mock
     private TimePreferenceController.TimePreferenceHost mHost;
     @Mock
@@ -51,8 +47,6 @@ public class TimePreferenceControllerTest {
 
     @Before
     public void setUp() {
-        MockitoAnnotations.initMocks(this);
-        mContext = spy(RuntimeEnvironment.application);
         when(mContext.getSystemService(TimeManager.class)).thenReturn(mTimeManager);
         mPreference = new RestrictedPreference(mContext);
         mController = new TimePreferenceController(mContext, "test_key");
@@ -65,8 +59,7 @@ public class TimePreferenceControllerTest {
         mPreference.setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) null);
 
         TimeCapabilitiesAndConfig capabilitiesAndConfig =
-                DatePreferenceControllerTest.createCapabilitiesAndConfig(/* suggestManualAllowed= */
-                        false);
+                createTimeCapabilitiesAndConfig(/* suggestManualAllowed= */false);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         mController.updateState(mPreference);
 
@@ -79,8 +72,7 @@ public class TimePreferenceControllerTest {
         mPreference.setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) null);
 
         TimeCapabilitiesAndConfig capabilitiesAndConfig =
-                DatePreferenceControllerTest.createCapabilitiesAndConfig(/* suggestManualAllowed= */
-                        true);
+                createTimeCapabilitiesAndConfig(/* suggestManualAllowed= */true);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         mController.updateState(mPreference);
 

@@ -1,0 +1,104 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.datetime;
+
+import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.when;
+
+import android.app.admin.DevicePolicyIdentifiers;
+import android.app.admin.DevicePolicyManager;
+import android.app.admin.DevicePolicyResourcesManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
+import android.app.time.Capabilities;
+import android.app.time.TimeCapabilities;
+import android.app.time.TimeCapabilitiesAndConfig;
+import android.app.time.TimeConfiguration;
+import android.content.Context;
+import android.os.UserHandle;
+import android.platform.test.flag.junit.SetFlagsRule;
+import com.android.settings.testutils.DevicePolicyUtils;
+
+import com.android.settingslib.RestrictedPreferenceHelper;
+
+import java.util.List;
+import org.junit.Rule;
+import org.mockito.Mock;
+import org.mockito.MockitoAnnotations;
+import org.robolectric.RuntimeEnvironment;
+
+abstract class PreferenceControllerTest {
+
+    @Mock
+    protected DevicePolicyManager mDpm;
+    @Mock
+    protected DevicePolicyResourcesManager mResources;
+    @Mock
+    protected  RestrictedPreferenceHelper mPreferenceHelper;
+
+    protected Context mContext;
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
+    public PreferenceControllerTest() {
+        MockitoAnnotations.initMocks(this);
+        mContext = spy(RuntimeEnvironment.application);
+        when(mContext.getSystemService(DevicePolicyManager.class)).thenReturn(mDpm);
+        when(mDpm.getResources()).thenReturn(mResources);
+    }
+
+    public static TimeCapabilitiesAndConfig createTimeCapabilitiesAndConfig(boolean autoSupported,
+            boolean autoEnabled) {
+        int configureAutoDetectionEnabledCapability =
+                autoSupported ? Capabilities.CAPABILITY_POSSESSED
+                        : Capabilities.CAPABILITY_NOT_SUPPORTED;
+        TimeCapabilities capabilities = new TimeCapabilities.Builder(UserHandle.SYSTEM)
+                .setConfigureAutoDetectionEnabledCapability(configureAutoDetectionEnabledCapability)
+                .setSetManualTimeCapability(Capabilities.CAPABILITY_POSSESSED)
+                .build();
+        TimeConfiguration config = new TimeConfiguration.Builder()
+                .setAutoDetectionEnabled(autoEnabled)
+                .build();
+        return new TimeCapabilitiesAndConfig(capabilities, config);
+    }
+
+    static TimeCapabilitiesAndConfig createTimeCapabilitiesAndConfig(
+            boolean suggestManualAllowed) {
+        int suggestManualCapability = suggestManualAllowed ? Capabilities.CAPABILITY_POSSESSED
+                : Capabilities.CAPABILITY_NOT_SUPPORTED;
+        TimeCapabilities capabilities = new TimeCapabilities.Builder(UserHandle.SYSTEM)
+                .setConfigureAutoDetectionEnabledCapability(Capabilities.CAPABILITY_POSSESSED)
+                .setSetManualTimeCapability(suggestManualCapability)
+                .build();
+        TimeConfiguration config = new TimeConfiguration.Builder()
+                .setAutoDetectionEnabled(!suggestManualAllowed)
+                .build();
+        return new TimeCapabilitiesAndConfig(capabilities, config);
+    }
+
+    public EnforcingAdmin setupEnforcingAdminForAutoTimePolicy() {
+        return setupEnforcingAdminForPolicy(DevicePolicyIdentifiers.AUTO_TIME_POLICY);
+    }
+
+    private EnforcingAdmin setupEnforcingAdminForPolicy(String policyIdentifier) {
+        EnforcingAdmin admin = DevicePolicyUtils.DPC_ADMIN;
+        when(mDpm.getEnforcingAdminsForPolicy(
+                policyIdentifier,
+                UserHandle.myUserId())).thenReturn(new PolicyEnforcementInfo(List.of(admin)));
+        return admin;
+    }
+}
