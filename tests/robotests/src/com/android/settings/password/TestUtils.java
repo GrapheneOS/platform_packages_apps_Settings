@@ -25,6 +25,9 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.ServiceInfo;
 import android.os.Bundle;
+import android.view.InputDevice;
+import android.view.MotionEvent;
+import android.view.View;
 
 import com.android.security.SecureBox;
 import com.android.settings.R;
@@ -120,6 +123,32 @@ public final class TestUtils {
             ConfirmDeviceCredentialBaseActivity activity) {
         return (ConfirmDeviceCredentialBaseFragment)
                 activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+    }
+
+    /**
+     * Simulates a mouse click on a view at the specified row and column.
+     */
+    public static void mouseClick(View view, int row, int col) {
+        if (view.getWidth() == 0 && view.getHeight() == 0) {
+            view.layout(0, 0, 400, 400);
+        }
+        float width = view.getWidth();
+        float height = view.getHeight();
+        float x = (col + 0.5f) * (width / 3.0f);
+        float y = (row + 0.5f) * (height / 3.0f);
+        mouseClick(view, x, y);
+    }
+
+    /**
+     * Simulates a mouse click on a view at the specified coordinates.
+     */
+    public static void mouseClick(View view, float x, float y) {
+        MotionEvent event = MotionEvent.obtain(0, 0, MotionEvent.ACTION_DOWN, x, y, 1);
+        event.setSource(InputDevice.SOURCE_MOUSE);
+        view.onTouchEvent(event);
+        event = MotionEvent.obtain(0, 0, MotionEvent.ACTION_UP, x, y, 1);
+        event.setSource(InputDevice.SOURCE_MOUSE);
+        view.onTouchEvent(event);
     }
 
 }

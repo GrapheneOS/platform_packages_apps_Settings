@@ -31,6 +31,7 @@ import static com.android.settings.password.TestUtils.buildConfirmDeviceCredenti
 import static com.android.settings.password.TestUtils.createPackageInfoWithService;
 import static com.android.settings.password.TestUtils.createRemoteLockscreenValidationIntent;
 import static com.android.settings.password.TestUtils.getConfirmDeviceCredentialBaseFragment;
+import static com.android.settings.password.TestUtils.mouseClick;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -40,6 +41,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoInteractions;
 
 import android.Manifest;
+import android.app.Activity;
 import android.app.KeyguardManager;
 import android.app.admin.ManagedSubscriptionsPolicy;
 import android.content.ComponentName;
@@ -49,8 +51,6 @@ import android.os.UserHandle;
 import android.service.remotelockscreenvalidation.IRemoteLockscreenValidationCallback;
 import android.service.remotelockscreenvalidation.RemoteLockscreenValidationClient;
 import android.util.FeatureFlagUtils;
-import android.view.InputDevice;
-import android.view.MotionEvent;
 import android.view.View;
 import android.widget.Button;
 
@@ -83,6 +83,7 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowApplicationPackageManager;
+import org.robolectric.shadows.ShadowLooper;
 import org.robolectric.util.ReflectionHelpers;
 
 import java.time.Duration;
@@ -142,6 +143,7 @@ public class ConfirmLockPatternTest {
     public void tearDown() {
         ShadowLockPatternUtils.reset();
         SettingsShadowResources.reset();
+        ConfirmLockPatternFragment.setPatternInputClickSupportedForTesting(false);
     }
 
     @Test
@@ -378,6 +380,33 @@ public class ConfirmLockPatternTest {
         clearButton.performClick();
         assertThat(lockPatternView.isEmpty()).isTrue();
     }
+
+    @Test
+    public void clickMode_confirmFlowTest_withCorrectPattern_finishesActivity() {
+        // 1. Setup activity and fragment
+        ConfirmLockPattern activity = Robolectric.buildActivity(
+                 ConfirmLockPattern.class, new Intent()).setup().get();
+
+        // 2. Simulate entering the pattern via clicks
+        LockPatternView lockPatternView = activity.findViewById(R.id.lockPattern);
+        mouseClick(lockPatternView, 0, 0);
+        mouseClick(lockPatternView, 0, 1);
+        mouseClick(lockPatternView, 1, 1);
+        mouseClick(lockPatternView, 1, 0);
+
+        // 3. Click Next
+        final PartnerCustomizationLayout layout = activity.findViewById(R.id.setup_wizard_layout);
+        final Button nextButton = layout.getMixin(FooterBarMixin.class).getPrimaryButtonView();
+        nextButton.performClick();
+
+        // 4. Handle async check
+        ShadowLooper.idleMainLooper();
+
+        // 5. Verify activity finished successfully
+        assertThat(activity.isFinishing()).isTrue();
+        assertThat(Shadows.shadowOf(activity).getResultCode()).isEqualTo(Activity.RESULT_OK);
+    }
+
     @Test
     public void checkPatternTransfer_bothHideConfigsFalse_checkboxIsVisible() throws Exception {
         SettingsShadowResources.overrideResource(
@@ -446,14 +475,5 @@ public class ConfirmLockPatternTest {
         List<LockPatternView.Cell> pattern = List.of(LockPatternView.Cell.of(0, 0));
         lockPatternView.setPattern(LockPatternView.DisplayMode.Correct, pattern);
         ReflectionHelpers.callInstanceMethod(lockPatternView, "notifyPatternDetected");
-    }
-
-    private void mouseClick(View view, float x, float y) {
-        MotionEvent event = MotionEvent.obtain(0, 0, MotionEvent.ACTION_DOWN, x, y, 1);
-        event.setSource(InputDevice.SOURCE_MOUSE);
-        view.onTouchEvent(event);
-        event = MotionEvent.obtain(0, 0, MotionEvent.ACTION_UP, x, y, 1);
-        event.setSource(InputDevice.SOURCE_MOUSE);
-        view.onTouchEvent(event);
     }
 }
