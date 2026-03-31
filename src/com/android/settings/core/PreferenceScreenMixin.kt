@@ -25,6 +25,7 @@ import com.android.settings.utils.makeLaunchpadIntent
 import com.android.settingslib.core.instrumentation.Instrumentable
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA_LAUNCH_SCREEN
 import com.android.settingslib.preference.PreferenceScreenCreator
 
 /** Mixin for settings preference screen. */
@@ -37,7 +38,9 @@ interface PreferenceScreenMixin : PreferenceScreenCreator, Instrumentable {
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?): Intent? {
         return if (CatalystFlagProviderFactory.catalystUseKeyParameters() && keyParameters != null) {
-            makeLaunchpadIntent(context, key, keyParameters!!, metadata?.key)
+            makeLaunchpadIntent(context, key, keyParameters!!, metadata?.key).apply {
+                launchScreenExtra?.let { putExtra(EXTRA_LAUNCH_SCREEN, it) }
+            }
         } else if (arguments != null) {
             makeLaunchpadIntent(context, key, arguments!!, metadata?.key)
         } else {
