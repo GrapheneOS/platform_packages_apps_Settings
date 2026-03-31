@@ -19,6 +19,7 @@ package com.android.settings.privatespace;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.UserInfo;
 import android.os.UserManager;
 import android.safetycenter.SafetyEvent;
 import android.safetycenter.SafetySourceData;
@@ -56,11 +57,19 @@ public final class PrivateSpaceSafetySource {
             }
         }
 
-        // Check the profile type - we don't want to show this for anything other than primary
-        // user.
-        if (userManager != null && !userManager.isMainUser()) {
-            Log.i(TAG, "setSafetySourceData not main user");
-            return;
+        if (android.multiuser.Flags.privateProfilesForAll() && userManager != null) {
+            UserInfo user = userManager.getUserInfo(context.getUserId());
+            if (user == null || !user.canHaveProfile(UserManager.USER_TYPE_PROFILE_PRIVATE)) {
+                Log.i(TAG, "setSafetySourceData user cannot have private profile");
+                return;
+            }
+        } else {
+            // Check the profile type - we don't want to show this for anything other than primary
+            // user.
+            if (userManager != null && !userManager.isMainUser()) {
+                Log.i(TAG, "setSafetySourceData not main user");
+                return;
+            }
         }
 
         PendingIntent pendingIntent = getPendingIntentForPsDashboard(context);
