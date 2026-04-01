@@ -97,6 +97,7 @@ import com.android.settings.datausage.DataSaverSummary;
 import com.android.settings.datausage.DataUsageList;
 import com.android.settings.datausage.DataUsageSummary;
 import com.android.settings.datetime.DateTimeSettings;
+import com.android.settings.datetime.timezone.HomeTimeZoneSettings;
 import com.android.settings.deletionhelper.AutomaticStorageManagerSettings;
 import com.android.settings.development.DevelopmentSettingsDashboardFragment;
 import com.android.settings.deviceinfo.PrivateVolumeForget;
@@ -245,6 +246,7 @@ public class SettingsGateway {
             DataSaverSummary.class.getName(),
             DateTimeSettings.class.getName(),
             LocaleListEditor.class.getName(),
+            HomeTimeZoneSettings.class.getName(),
             LanguageAndRegionSettings.class.getName(),
             AvailableKeyboardAppsFragment.class.getName(),
             KeyboardSettings.class.getName(),
