@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Телефонның "<b>"ішкі жадынан"</b>" барлық дерек өшеді, соның ішінде:\n\n"<li>"Google аккаунтыңыз;"</li>\n<li>"жүйе мен қолданба деректері және параметрлері;"</li>\n<li>"жүктеп алынған қолданбалар;"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Мұндайда құрылғыңыздың "<b>"ішкі жадынан"</b>" барлық дерек өшеді, соның ішінде:\n\n"<li>"Google аккаунтыңыз;"</li>\n<li>"жүйе мен қолданба деректері және параметрлері;"</li>\n<li>"жүктеп алынған қолданбалар."</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Сіз келесі аккаунттарға кірдіңіз:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nСіз келесі аккаунтқа кірдіңіз:\n}other{\n\nСіз келесі аккаунттарға кірдіңіз:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Бұл құрылғыны басқа да пайдаланушылар қолдана алады.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Музыканы, фотосуреттерді және басқа деректерді өшіру үшін "<b>"USB жады"</b>" тазартылуы қажет."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Музыканы, фотосуреттерді және басқа пайдаланушы деректерін өшіру үшін "<b>"SD картасы"</b>" тазартылуы тиіс."</string>

@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"ეს ქმედება თქვენი ტელეფონის "<b>"შიდა მეხსიერებიდან"</b>" წაშლის ყველა ისეთ მონაცემს, როგორიცაა:\n\n"<li>"თქვენი Google ანგარიში"</li>\n<li>"სისტემის/აპების მონაცემები და პარამეტრები"</li>\n<li>"ჩამოტვირთული აპები"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"ამით თქვენი მოწყობილობის "<b>"შიდა მეხსიერებიდან"</b>" ამოიშლება ყველა მონაცემი, მათ შორის:\n\n"<li>"თქვენი Google ანგარიში"</li>\n<li>"სისტემისა და აპის მონაცემები და პარამეტრები"</li>\n<li>"ჩამოტვირთული აპები"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"ამჟამად შესული ხართ შემდეგ ანგარიშებში:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nამჟამად შესული ხართ შემდეგ ანგარიშებში:\n}other{\n\nამჟამად შესული ხართ შემდეგ ანგარიშებში:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n" ამ მოწყობილობაზე წარმოდგენილია სხვა მომხმარებლები. \n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"მუსიკის, ფოტოების და მომხმარებლის სხვა მონაცემების წასაშლელად საჭიროა "<b>"USB მეხსიერების"</b>" წაშლა."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"მუსიკის, სურათებისა და მომხმარებლის სხვა მონაცემების წასაშლელად უნდა წაიშალოს "<b>"SD ბარათი"</b>"."</string>
