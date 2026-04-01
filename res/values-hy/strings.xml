@@ -1518,17 +1518,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM քարտի PIN կոդը կառավարվում է Android-ի կողմից"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Հեռախոսն օգտագործելու համար պահանջվում է PIN կոդ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM քարտի ավտոմատ պաշտպանության համար պահանջվում է կողպէկրան, այժմ հասանելի է միայն ձեռքով պաշտպանությունը"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Մուտքագրեք SIM քարտի ընթացիկ PIN կոդը"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Մուտքագրեք SIM քարտի ընթացիկ PIN կոդը"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Օգտագործել օպերատորի կոդը"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Ընտրեք SIM քարտի պաշտպանության ռեժիմը"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Ձեռքով"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Ավտոմատ (կառավարվում է Android-ի կողմից)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"SIM քարտի նոր PIN կոդը"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Հաստատեք SIM քարտի նոր PIN կոդը"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN կոդերն իրար չեն համապատասխանում։ Հաստատեք SIM քարտի նոր PIN կոդը։"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN կոդը սխալ է։ Մնացել է <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> փորձ"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Մուտքագրեք SIM քարտի ընթացիկ PIN կոդը"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Առաջին SIM քարտի բնիկ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Երկրորդ SIM քարտի բնիկ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Անցնե՞լ <xliff:g id="CARRIER">%1$s</xliff:g>-ի բջջային ինտերնետին"</string>
@@ -1624,7 +1633,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Համակարգը ներառում է ֆայլեր, որոնք անհրաժեշտ են Android-ի <xliff:g id="VERSION">%s</xliff:g> տարբերակի աշխատանքի համար"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Սա ներառում է քեշը և այլ ժամանակավոր ֆայլեր, որոնք անհրաժեշտ են ձեր օպերացիոն համակարգին։ Ժամանակի ընթացքում հնարավոր է, որ նկատեք օգտագործվող տարածքի չափսի փոփոխություններ։"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Համակարգ"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Հյուրի ռեժիմում հնարավոր չէ ֆորմատավորել SD քարտը"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g>-ի ձևաչափում…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Չհեռացնեք հիշասարքը (<xliff:g id="NAME">^1</xliff:g>) ֆորմատավորման ընթացքում:"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g>ը ֆորմատավորվեց"</string>
@@ -2226,8 +2236,7 @@
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Վերականգնե՞լ կանխադրված տարբերակը"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Բարձակի բոլոր կարգավորումները կվերականգնվեն"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"Զրոյացնել"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"ընթացիկ գործողությունը՝ <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"Հպահարթակ"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Հպահարթակ և մկնիկ"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Մկնիկ"</string>
@@ -2433,10 +2442,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Գործառույթների դրոշներ"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"Միացնել Bluetooth սթեքի մատյանը"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"Փոխել Bluetooth սթեքի գրանցման մակարդակը (այս կարգավորումը փոխելուց հետո միացրեք Bluetooth-ը)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"Միացնել Bluetooth HCI-ի հետագծման մատյանի բնիկը"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"Հասանելի դարձնել Bluetooth HCI-ի հետագծման մատյանը լոկալ բնիկում"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"Զտում Bluetooth HCI-ի snoop մատյաններում"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"Սահմանեք զտիչներ"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"Անջատեք և միացրեք Bluetooth-ը, որպեսզի փոփոխություններն ուժի մեջ մտնեն"</string>
@@ -4644,7 +4651,8 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> հավելվածին հասանելի չէ էկրանի ավտոմատացումը"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Միայն կանխադրված թվային օգնականը կարող է օգտագործել էկրանի ավտոմատացումը"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Փոխել օգնականը"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3654765139735229178">"Այս հավելվածները կարող են տեսնել ձեր թույլատրած հավելվածների՝ էկրանին ցուցադրվող բովանդակությունը և փոխազդել այդ բովանդակության հետ՝ օգնելու ձեզ առաջադրանքներ կատարել"</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
+    <skip />
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Դուք չեք տեղադրել հավելվածներ, որոնք կարող են օգտագործել էկրանի ավտոմատացումը"</string>
     <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
     <skip />
@@ -5204,8 +5212,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Փորձնական գործառույթ․ միացնել ANGLE-ը"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Նախազգուշացում․ միացրեք ANGLE-ը որպես կանխադրված OpenGL ES դրայվեր։ Այս գործառույթը փորձարկման փուլում է և կարող է համատեղելի չլինել տեսանյութերի ստեղծման և տեսախցիկի որոշ հավելվածների հետ։ Նախքան փոխանջատիչը միացնելը պահուստավորեք սարքի տվյալները։"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Համակարգի OpenGL ES դրայվերը փոխելու համար պահանջվում է վերաբեռնում։ Վերաբեռնումից առաջ պահուստավորեք ձեր սարքի տվյալները։ Եթե չհաջողվի վերաբեռնել, սարքը վերականգնելու համար անհրաժեշտ է վերականգնել գործարանային կարգավորումները"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Հավելվածների համատեղելիության փոփոխություններ"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Թաքցնել/ցուցադրել հավելվածների համատեղելիության փոփոխությունները"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Ըստ կանխադրման միացված փոփոխություններ"</string>
@@ -6104,6 +6114,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Որոնման արդյունքներ"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Զտել մեծահասակների համար նախատեսված որոնման արդյունքները"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Միացված է # հավելված}one{Միացված է # հավելված}other{Միացված է # հավելված}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Իմանալ ավելին"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Երբ այս կարգավորումներն անջատված են, հաշվի այլ կարգավորումներ նախկինի պես կարող են կիրառվել։"</string>

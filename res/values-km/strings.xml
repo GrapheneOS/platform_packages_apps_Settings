@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"អ្នកបានភ្ជាប់ទៅបណ្ដាញ WEP។ ប្រសិនបើអ្នកបញ្ឈប់ការអនុញ្ញាតបណ្ដាញទាំងនេះ អ្នកនឹងត្រូវបានផ្ដាច់។"</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"ជម្រើស​កម្រិត​ខ្ពស់"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"ជម្រើស​កម្រិតខ្ពស់​នៃបញ្ជីធ្លាក់ចុះ"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"ពង្រីក"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"បង្រួម"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"ឈ្មោះ​បណ្ដាញ*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"បញ្ចូល SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"សុវត្ថិភាព"</string>
@@ -1518,21 +1516,28 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"កូដ PIN របស់ស៊ីមដែលគ្រប់គ្រងដោយ Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"តម្រូវឱ្យផ្ដល់កូដ PIN ដើម្បីប្រើទូរសព្ទ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"តម្រូវឱ្យមានអេក្រង់ចាក់សោសម្រាប់ការការពារស៊ីមដោយស្វ័យប្រវត្តិ ឥឡូវនេះមានតែការការពារដោយផ្ទាល់ដៃប៉ុណ្ណោះ"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"បញ្ចូលកូដ PIN របស់ស៊ីមបច្ចុប្បន្ន"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"បញ្ចូលកូដ PIN បច្ចុប្បន្នរបស់ស៊ីមកាត"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ប្រើលំនាំដើមរបស់ក្រុមហ៊ុន​សេវាទូរសព្ទ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ជ្រើសរើសមុខងារការពារស៊ីម"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ដោយផ្ទាល់ដៃ"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ស្វ័យប្រវត្តិ (គ្រប់គ្រងដោយ Android)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"កូដ PIN ស៊ីម​កាត​ថ្មី"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"បញ្ជាក់កូដ PIN របស់ស៊ីមថ្មី"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"កូដ PIN មិន​ត្រូវគ្នាទេ។ សូមបញ្ជាក់កូដ PIN ស៊ីមថ្មី។"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"កូដ PIN ខុស។ នៅសល់​ការព្យាយាម៖ <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> ដង"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"បញ្ចូលកូដ PIN បច្ចុប្បន្នរបស់ស៊ីមកាត"</string>
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
     <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"រន្ធស៊ីមកាតទីមួយ"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"រន្ធស៊ីមកាតទីពីរ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ប្រើ <xliff:g id="CARRIER">%1$s</xliff:g> ទិន្នន័យទូរសព្ទចល័ត?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"អ្នក​កំពុង​ប្រើប្រាស់ <xliff:g id="CARRIER2_0">%2$s</xliff:g> សម្រាប់​ទិន្នន័យ​ទូរសព្ទចល័ត។ ប្រសិនបើប្ដូរទៅ <xliff:g id="CARRIER1">%1$s</xliff:g> <xliff:g id="CARRIER2_1">%2$s</xliff:g> នឹងមិនត្រូវបានប្រើ​សម្រាប់ទិន្នន័យទូរសព្ទចល័ត​ទៀតទេ។"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"ប្រើ <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1626,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"ប្រព័ន្ធរាប់បញ្ចូលឯកសារដែលបាន​ប្រើ​ដើម្បី​ដំណើរការ​កំណែ Android <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"ចំណុចនេះរួមមានឃ្លាំងបម្រុង និងឯកសារបណ្ដោះអាសន្នផ្សេងៗទៀតដែលចាំបាច់សម្រាប់ប្រព័ន្ធ​ប្រតិបត្តិការរបស់អ្នក។ អ្នកអាចនឹងសម្គាល់ឃើញមានការផ្លាស់ប្ដូរមកលើទំហំផ្ទុកដែលបានប្រើទៅតាមពេលវេលាកន្លងទៅ។"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"ប្រព័ន្ធ"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"អ្នក​ប្រើប្រាស់មុខងារភ្ញៀវមិនអាចឈូសកាត SD បានទេ"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"កំពុងសម្អាត <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"កុំ​យក <xliff:g id="NAME">^1</xliff:g> ចេញ ខណៈពេល​កំពុង​ធ្វើ​ការ​សម្អាត។"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"បានឈូស​<xliff:g id="NAME">^1</xliff:g>"</string>
@@ -2211,37 +2217,24 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"ប្ដូរសកម្មភាពដែលបើកដំណើរការដោយប៊ូតុងរបស់ឧបករណ៍បញ្ជាអ្នកតាមបំណង"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"ប៊ូតុង"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"ទិសដៅ"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"ប៊ូតុង A"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"ប៊ូតុង B"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"ប៊ូតុង X"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"ប៊ូតុង Y"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"ប៊ូតុង L1"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"ប៊ូតុង R1"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"ប៊ូតុង L2"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"ប៊ូតុង R2"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"ការចុចដងបញ្ជាខាងឆ្វេង"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"ការចុចដងបញ្ជាខាងស្ដាំ"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"ឌីផេត"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"ដងបញ្ជាខាងឆ្វេង"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"ដងបញ្ជាខាងស្ដាំ"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"កំណត់​ឡើងវិញទៅជាលំនាំដើម"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"កំណត់​ឡើងវិញទៅជាលំនាំដើមឬ?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"ការកំណត់ឧបករណ៍បញ្ជាទាំងអស់របស់អ្នកនឹងត្រូវបានកំណត់ឡើងវិញទៅលំនាំដើម"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"កំណត់​ឡើងវិញ"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"បច្ចុប្បន្ន​បាន​កំណត់​ទៅ <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"ផ្ទាំង​ប៉ះ"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"ផ្ទាំងប៉ះ និងម៉ៅស៍"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"ម៉ៅស៍"</string>
@@ -2447,10 +2440,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ទង់​មុខងារ"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"បើក​កំណត់ហេតុ​បង្គរ​ប៊្លូធូស"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"ប្ដូរ​កម្រិត​កំណត់ហេតុ​នៃ​ការកត់ត្រា​បង្គរ​ប៊្លូធូស (បិទ/បើក​ប៊្លូធូស បន្ទាប់ពីប្ដូរ​ការកំណត់​នេះ)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"បើករន្ធកំណត់ហេតុ snoop HCI ប៊្លូធូស"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"ធ្វើឱ្យ​កំណត់ហេតុ snoop HCI ប៊្លូធូស​អាចប្រើបាន​នៅលើ​រន្ធ​លើឧបករណ៍"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"ការត្រងកំណត់ហេតុ snoop HCI ប៊្លូធូស"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"កំណត់តម្រង"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"បិទ រួចបើកប៊្លូធូស ដើម្បីឱ្យការផ្លាស់ប្ដូរមានប្រសិទ្ធភាព"</string>
@@ -3656,12 +3647,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"ឧបករណ៍"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ផ្ទាំងប៉ះ ក្ដារចុច ផ្ទាំងអេក្រង់ សំឡេង"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ពន្លឺ ពណ៌ ទម្រង់រចនាងងឹត អេក្រង់ចាក់សោ អក្សរ"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ពន្លឺ ពណ៌ ទម្រង់រចនាងងឹត អេក្រង់ចាក់សោ អក្សរ ការចុច"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"ពន្លឺ ពណ៌ ទម្រង់រចនាងងឹត អេក្រង់ចាក់សោ អក្សរ ផ្ទាំងអេក្រង់ដែលបានភ្ជាប់"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"ពន្លឺ ពណ៌ ទម្រង់រចនាងងឹត អេក្រង់ចាក់សោ អក្សរ ការចុច ផ្ទាំងអេក្រង់ដែលបានភ្ជាប់"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"ការជ្រើសរើសក្ដារចុច ឧបករណ៍"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"ល្បឿនទស្សន៍ទ្រនិច ការប្ដូរប៊ូតុងតាមបំណង ការរំកិល"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"កម្រិតសំឡេង ឧបករណ៍បំពងសំឡេង មីក្រូហ្វូន"</string>
@@ -4634,53 +4622,34 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"អនុញ្ញាតឱ្យ​កម្មវិធី​នេះ​អាន កែសម្រួល និងលុប​ឯកសារ​ទាំងអស់​នៅលើ​ឧបករណ៍​នេះ ឬឧបករណ៍ផ្ទុកទាំងឡាយ​ដែលបានភ្ជាប់។ ប្រសិនបើ​ផ្ដល់​ការអនុញ្ញាត កម្មវិធីនេះ​អាច​ចូលប្រើ​ឯកសារ ដោយ​មិនឱ្យ​អ្នកដឹង។"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"អាច​ចូលប្រើ​ឯកសារ​ទាំងអស់​បាន"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ស្វ័យប្រវត្តិកម្មអេក្រង់"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"កម្មវិធីនេះនឹងអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីផ្សេងទៀត ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា ទោះបីជាកម្មវិធីស្ថិតនៅផ្ទៃខាងក្រោយក៏ដោយ។"</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> អាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីដែលអ្នកបានអនុញ្ញាតឱ្យជួយអ្នកបំពេញកិច្ចការ។"</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"កម្មវិធីដែលអ្នកបានជ្រើសរើស &lt;strong&gt;\"អនុញ្ញាតជានិច្ច\"&lt;/strong&gt; នៅក្នុងការអនុញ្ញាតបង្ហាញនៅទីនេះ។ កម្មវិធីដែលអ្នកបានអនុញ្ញាត &lt;strong&gt;\"លើកនេះតែប៉ុណ្ណោះ\"&lt;/strong&gt; ឬមិនបានអនុញ្ញាត មិនបង្ហាញទេ។"</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"ប្រសិនបើអ្នកមិនអនុញ្ញាតស្វ័យប្រវត្តិកម្មអេក្រង់ទេ <xliff:g id="ID_1">%1$s</xliff:g> ប្រហែលជានៅតែអាចធ្វើអន្តរកម្មជាមួយកម្មវិធីដែលបានភ្ជាប់ជាមួយ <xliff:g id="ID_2">%1$s</xliff:g> តាមវិធីផ្សេងទៀតបានដដែល។"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"នៅពេលអ្នកដកកម្មវិធីនៅលើអេក្រង់នេះចេញ <xliff:g id="ID_1">%1$s</xliff:g> ប្រហែលជានៅតែអាចធ្វើអន្តរកម្មជាមួយកម្មវិធីដែលបានភ្ជាប់ជាមួយ <xliff:g id="ID_2">%1$s</xliff:g> តាមវិធីផ្សេងទៀតបានដដែល។"</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"អនុញ្ញាតឱ្យកម្មវិធីជួយអ្នកបំពេញកិច្ចការដោយធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីផ្សេងទៀត"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"អនុញ្ញាតឱ្យកម្មវិធីមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់ ដើម្បីជួយអ្នកបំពេញកិច្ចការ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"សួរគ្រប់ពេល"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"អនុញ្ញាត​ជានិច្ច"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"មិនអនុញ្ញាត"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"កម្មវិធីដែលអ្នកបានអនុញ្ញាត"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"អ្នកមិនទាន់បានអនុញ្ញាតកម្មវិធីណាមួយនៅឡើយទេ"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"មានតែកម្មវិធីដែលអ្នកបានកំណត់ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នកប៉ុណ្ណោះ ទើបអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បាន។"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"បានដកកម្មវិធីចេញ"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"បានដកកម្មវិធីទាំងអស់ចេញ"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ការ​កំណត់ Google Assistant"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{បាន​អនុញ្ញាត​កម្មវិធី 1}other{បានអនុញ្ញាត​កម្មវិធី #}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{បាន​អនុញ្ញាត​កម្មវិធី 1}other{បានអនុញ្ញាត​កម្មវិធី #}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"គ្មានកម្មវិធីដែលបានទទួល​ការអនុញ្ញាតទេ"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ដកកម្មវិធីទាំងអស់ចេញ"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ជំនួយការឌីជីថលលំនាំដើម"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> មិនអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បានទេ"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"មានតែជំនួយការឌីជីថលលំនាំដើមរបស់អ្នកប៉ុណ្ណោះ ទើបអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បាន"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ប្ដូរជំនួយ​ការ"</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"អ្នកមិនបានដំឡើងកម្មវិធីដែលអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់ទេ"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"កម្មវិធីទាំងនេះអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់ <xliff:g id="ID_1">%1$s</xliff:g> ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ការជូនដំណឹងពេញអេក្រង់"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"អនុញ្ញាតការជូនដំណឹងពេញអេក្រង់ពីកម្មវិធីនេះ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"អនុញ្ញាតឱ្យកម្មវិធីនេះបង្ហាញការជូនដំណឹងពេញអេក្រង់ នៅពេលឧបករណ៍ត្រូវបានចាក់សោ។ កម្មវិធីអាចប្រើការជូនដំណឹងទាំងនេះ ដើម្បីរំលេចម៉ោងរោទ៍ ការហៅចូល ឬការជូនដំណឹងបន្ទាន់ផ្សេងទៀត។"</string>
@@ -5237,8 +5206,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"ពិសោធន៍៖ បើក ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"សូមប្រុងប្រយ័ត្ន៖ បើក ANGLE ជាដ្រាយវើ OpenGL ES លំនាំដើម។ មុខងារនេះស្ថិតក្នុងការពិសោធ និងប្រហែលមិនត្រូវគ្នាជាមួយកម្មវិធីវីដេអូ និងកាមេរ៉ាមួយចំនួនទេ។ សូមបម្រុងទុកទិន្នន័យឧបករណ៍របស់អ្នក មុនពេលបើកប៊ូតុងបិទ/បើក"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"តម្រូវឱ្យ​ចាប់ផ្ដើមឡើងវិញ ដើម្បីប្ដូរ​ដ្រាយវើ OpenGL ES របស់ប្រព័ន្ធ។ សូមបម្រុងទុកទិន្នន័យឧបករណ៍របស់អ្នក មុនពេលចាប់ផ្ដើមឡើងវិញ។ ក្នុងករណីដែលការចាប់ផ្ដើមឡើងវិញមិនបានសម្រេច អ្នកត្រូវកំណត់​ដូច​ចេញ​ពី​រោងចក្រ ដើម្បីស្ដារឧបករណ៍"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ការផ្លាស់ប្ដូរ​ចំពោះ​ភាពត្រូវគ្នា​នៃ​កម្មវិធី"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"បិទ/បើក​ការផ្លាស់ប្ដូរ​ភាពត្រូវគ្នា​នៃ​កម្មវិធី"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ការផ្លាស់ប្ដូរ​ដែលបានបើក​តាម​លំនាំដើម"</string>
@@ -5865,8 +5836,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"លុប​កម្មវិធី"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}other{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}other{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"សិទ្ធិចូលប្រើអេក្រង់"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"ជំនួយសកម្មជាមុន"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"ជ្រើសរើសថាតើកម្មវិធីនេះអាចចូលរួមចំណែកផ្ដល់ព័ត៌មាន ដើម្បីបង្កើតការណែនាំឬអត់"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"សមាមាត្រ"</string>
@@ -5887,8 +5857,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"កម្មវិធីនេះ​នឹងចាប់ផ្ដើមឡើងវិញ នៅពេលអ្នកប្ដូរសមាមាត្រ។ អ្នកអាចនឹងបាត់បង់​ការផ្លាស់ប្ដូរ​ដែលមិនបានរក្សាទុក។ កម្មវិធីមួយចំនួនប្រហែលជាមិនស័ក្ដិសមសម្រាប់សមាមាត្រជាក់លាក់ទេ។"</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"បទពិសោធ"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"ដៃហ្គេមនិម្មិត"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"ចាប់ផ្ដើមហ្គេមរបស់អ្នកឡើងវិញ ដើម្បីបញ្ជាក់ការផ្លាស់ប្ដូរ"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"សេនស័រចាប់ស្នាមម្រាមដៃ"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"ការជូនដំណឹងបាញ់ពន្លឺ"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"អំពីការជូនដំណឹងបាញ់ពន្លឺ"</string>
@@ -6137,6 +6106,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"លទ្ធផលស្វែងរក"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"ត្រងចេញនូវលទ្ធផល​ស្វែងរកស្ដែងជ្រុល"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{នៅលើកម្មវិធី #}other{នៅលើកម្មវិធី #}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"ស្វែងយល់បន្ថែម"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"នៅពេលការកំណត់ទាំងនេះត្រូវបានបិទ ការ​កំណត់​គណនីផ្សេងទៀតនៅតែអាចអនុវត្ត។"</string>

@@ -1518,17 +1518,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN-i Android tərəfindən idarə olunur"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Telefondan istifadə etmək üçün PIN tələb olunur"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Avtomatik SIM qoruması üçün kilid ekranı tələb olunur, hazırda yalnız manual forması əlçatandır"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Cari SIM PIN-ini daxil edin"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"SIM kartın cari PIN-ini daxil edin"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operator defoltundan istifadə edin"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM qoruma rejimini seçin"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manual"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Avtomatik (Android tərəfindən idarə olunur)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"Yeni SIM PIN-i"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Yeni SIM PIN-ni təsdiq edin"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-lər eyni deyil. Yeni SIM PIN-ni təsdiq edin."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN səhvdir. Qalan cəhd sayı: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"SIM kartın cari PIN kodunu daxil edin"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
     <skip />
     <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
@@ -1626,7 +1635,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Sistem Android <xliff:g id="VERSION">%s</xliff:g> versiyasını istifadə etmək üçün lazım olan fayllardan ibarətdir"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Buraya əməliyyat sisteminiz üçün lazım olan keş və digər müvəqqəti fayllar daxildir. Zamanla istifadə edilən yaddaşın həcmində dəyişiklikləri görə bilərsiniz."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Sistem"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Qonaq rejimi istifadəçiləri SD kartları formatlaya bilməz"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> formatlanır…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Formatlama zamanı <xliff:g id="NAME">^1</xliff:g> silinməməlidir."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> formatlandı"</string>
@@ -4672,7 +4682,7 @@
     <skip />
     <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
     <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
     <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
     <skip />
@@ -5234,8 +5244,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Təcrübi: ANGLE-ı aktivləşdirin"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Xəbərdarlıq: ANGLE-ı defolt OpenGL ES drayveri kimi aktivləşdirin. Bu funksiya təcrübidir. Bəzi kamera və video tətbiqləri ilə uyğun olmaya bilər. Keçiricini yandırmazdan əvvəl cihaz datasını yedəkləyin"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Sistemin OpenGL ES drayverini dəyişmək üçün yenidən başlatma tələb edilir. Yenidən başlatmazdan əvvəl cihaz datasını yedəkləyin. Yenidən başlatma alınmadıqda cihazı bərpa etmək üçün zavod sıfırlaması tələb olunur"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Tətbiq uyğunluğu dəyişiklikləri"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Tətbiq uyğunluğu ayarlarına dəyişiklik göstərilsin"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Dəyişikliklər standart olaraq aktivdir"</string>
@@ -6134,6 +6146,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Axtarış nəticələri"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Açıq-saçıq axtarış nəticələrini filtrləyin"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# tətbiqdə}other{# tətbiqdə}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Ətraflı məlumat"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Bu ayarlar deaktiv olduqda digər hesab ayarları hələ də tətbiq oluna bilər."</string>
