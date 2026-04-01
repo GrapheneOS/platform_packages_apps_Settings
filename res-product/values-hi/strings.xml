@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"आपके फ़ोन के "<b>"स्टोरेज"</b>" से पूरा डेटा हमेशा के लिए मिट जाएगा. इसमें यह भी शामिल है:\n\n"<li>"आपका Google खाता"</li>\n<li>"सिस्टम और ऐप्लिकेशन से जुड़ा डेटा और सेटिंग"</li>\n<li>"डाउनलोड किए गए ऐप्लिकेशन"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"इससे आपके "<b>"डिवाइस के स्टोरेज"</b>" पर मौजूद सारा डेटा हमेशा के लिए मिट जाएगा. इस डेटा में ये शामिल हैं:\n\n"<li>"आपका Google खाता"</li>\n<li>"सिस्टम और ऐप्लिकेशन का डेटा और सेटिंग"</li>\n<li>"डाउनलोड किए गए ऐप"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"आपने फ़िलहाल इन खातों में साइन इन किया हुआ है:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nफ़िलहाल, आपने इस खाते में साइन इन किया हुआ है:\n}one{\n\nफ़िलहाल, आपने इस खाते में साइन इन किया हुआ है:\n}other{\n\nफ़िलहाल, आपने इन खातों में साइन इन किया हुआ है:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"इस डिवाइस पर अन्य उपयोगकर्ता मौजूद हैं.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"संगीत, तस्वीर, और उपयोगकर्ता का अन्य डेटा मिटाने के लिए "<b>"यूएसबी स्टोरेज"</b>" के डेटा को हमेशा के लिए मिटाना होगा."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"संगीत, तस्वीर, और उपयोगकर्ता का अन्य डेटा मिटाने के लिए "<b>"एसडी कार्ड"</b>" के डेटा को हमेशा के लिए मिटाना होगा."</string>

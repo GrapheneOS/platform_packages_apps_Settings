@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Телефонуңуздун "<b>"ички сактагычындагы"</b>" бардык нерселер өчүрүлөт, тактап айтканда:\n\n"<li>"Google аккаунтуңуз"</li>\n<li>"Системанын жана колдонмолордун парамерлери жана андагы нерселер"</li>\n<li>"Жүктөлүп алынган колдонмолор"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Түзмөгүңүздүн "<b>"ички сактагычындагы"</b>" бардык нерселер өчүрүлөт, тактап айтканда:\n\n"<li>"Google аккаунтуңуз"</li>\n<li>"Системанын жана колдонмолордун парамерлери жана андагы нерселер"</li>\n<li>"Жүктөлүп алынган колдонмолор"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Учурда төмөнкү аккаунттарга кирип турасыз:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nУчурда төмөнкү аккаунтка кирип турасыз:\n}other{\n\nУчурда төмөнкү аккаунттарга кирип турасыз:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Бул түзмөктө башка колдонуучулар бар.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Музыканы, сүрөттөрдү, жана колдонуучунун башка дайындарын өчүрүү үчүн "<b>"USB эстутумун"</b>" тазалоо керек."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Музыканы, сүрөттөрдү, жана колдонуучунун башка дайындарын өчүрүү үчүн "<b>"SD-картаны"</b>" тазалоо керек."</string>

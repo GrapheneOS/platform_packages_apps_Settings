@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Будут удалены все данные из "<b>"внутренней памяти"</b>" телефона, в том числе:\n\n"<li>"ваш аккаунт Google;"</li>\n<li>"данные и настройки системы и приложений;"</li>\n<li>"скачанные приложения;"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Из "<b>"внутренней памяти"</b>" устройства будут удалены все данные, в том числе:\n\n"<li>"ваш аккаунт Google;"</li>\n<li>"настройки и данные системы и приложений;"</li>\n<li>"скачанные приложения"</li>"."</string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Аккаунты на этом устройстве:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nВы вошли в следующий аккаунт:\n}one{\n\nВы вошли в следующие аккаунты:\n}few{\n\nВы вошли в следующие аккаунты:\n}many{\n\nВы вошли в следующие аккаунты:\n}other{\n\nВы вошли в следующие аккаунты:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"На этом устройстве есть другие аккаунты пользователей.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Чтобы удалить музыку, изображения и другие пользовательские данные, необходимо очистить "<b>"USB-накопитель"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Чтобы удалить музыку, фотографии и другие пользовательские данные, необходимо очистить "<b>"SD-карту"</b>"."</string>

@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Această acțiune va șterge toate datele din "<b>"memoria internă"</b>" a telefonului, inclusiv:\n\n"<li>"Contul tău Google,"</li>\n<li>"datele și setările sistemului și ale aplicațiilor,"</li>\n<li>"aplicațiile descărcate,"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Se vor șterge toate datele din "<b>"memoria internă"</b>" a dispozitivului, inclusiv:\n\n"<li>"Contul Google"</li>\n<li>"Datele și setările sistemului și ale aplicațiilor"</li>\n<li>"Aplicațiile descărcate"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Te-ai conectat la următoarele conturi:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nTe-ai conectat la următorul cont:\n}few{\n\nTe-ai conectat la următoarele conturi:\n}other{\n\nTe-ai conectat la următoarele conturi:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Pe acest dispozitiv sunt prezenți și alți utilizatori.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Pentru a șterge muzică, imagini și alte date ale utilizatorului, "<b>"stocarea USB"</b>" trebuie să fie ștearsă."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Pentru a șterge muzică, imagini și alte date ale utilizatorului, "<b>"cardul SD"</b>" trebuie să fie șters."</string>
