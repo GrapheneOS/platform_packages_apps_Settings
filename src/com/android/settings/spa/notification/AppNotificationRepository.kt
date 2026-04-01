@@ -18,10 +18,12 @@ package com.android.settings.spa.notification
 
 import android.Manifest
 import android.annotation.IntRange
+import android.app.ActivityManager
 import android.app.INotificationManager
 import android.app.NotificationChannel
 import android.app.NotificationManager.IMPORTANCE_NONE
 import android.app.NotificationManager.IMPORTANCE_UNSPECIFIED
+import android.app.NotificationRule
 import android.app.admin.DevicePolicyManager
 import android.app.usage.IUsageStatsManager
 import android.app.usage.UsageEvents
@@ -151,6 +153,34 @@ class AppNotificationRepository(
             Boolean {
         return try {
             notificationManager.setAdjustmentSupportedForPackage(app.userId, key, app.packageName, enabled)
+            true
+        } catch (e: Exception) {
+            Log.w(TAG, "Error calling INotificationManager", e)
+            false
+        }
+    }
+
+    fun isRuleAllowedForPackage(app: ApplicationInfo, ruleId: Int) : Boolean =
+        !isRuleDeniedForPackage(app, ruleId)
+
+    fun isRuleDeniedForPackage(app: ApplicationInfo, ruleId: Int) : Boolean =
+        notificationManager.getNotificationRule(ActivityManager.getCurrentUser(), ruleId)
+            .filters.firstOrNull()?.excludedPackageUids?.contains(app.uid) ?: false
+
+    fun setRuleAllowedForPackage(app: ApplicationInfo, ruleId: Int, enabled: Boolean):
+            Boolean {
+        return try {
+            val rule = notificationManager.getNotificationRule(
+                ActivityManager.getCurrentUser(), ruleId)
+            if (enabled) {
+                rule.filters.firstOrNull()?.excludedPackageUids?.remove(app.uid)
+            } else {
+                if (rule.filters.isEmpty()) {
+                    rule.filters.add(NotificationRule.Filter.Builder().build())
+                }
+                rule.filters.first().excludedPackageUids.add(app.uid)
+            }
+            notificationManager.updateNotificationRule(ActivityManager.getCurrentUser(), rule);
             true
         } catch (e: Exception) {
             Log.w(TAG, "Error calling INotificationManager", e)

@@ -16,12 +16,11 @@
 
 package com.android.settings.spa.notification
 
+import android.app.NotificationRule.RESERVED_ID_IMPORTANT_NOTIFICATIONS
 import android.content.pm.ApplicationInfo
 import android.service.notification.Adjustment
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
-import com.android.settings.spa.app.storage.StorageAppListModel
-import com.android.settings.spa.app.storage.StorageType
 
 class AppNotificationController(
     private val repository: AppNotificationRepository,
@@ -71,6 +70,12 @@ class AppNotificationController(
                     _isAllowed.postValue(enabled)
                 }
             }
+            ListType.ExcludeSystemHighlight -> {
+                if (repository.setRuleAllowedForPackage(
+                        app, RESERVED_ID_IMPORTANT_NOTIFICATIONS, enabled)) {
+                    _isAllowed.postValue(enabled)
+                }
+            }
             else -> {}
         }
     }
@@ -85,6 +90,10 @@ class AppNotificationController(
                 ListType.ExcludeClassification -> {
                     postValue(repository.isAdjustmentSupportedForPackage(
                         app, Adjustment.KEY_TYPE))
+                }
+                ListType.ExcludeSystemHighlight -> {
+                    postValue(!repository.isRuleDeniedForPackage(
+                        app, RESERVED_ID_IMPORTANT_NOTIFICATIONS))
                 }
                 else -> {}
             }
@@ -103,6 +112,12 @@ class AppNotificationController(
             ListType.ExcludeClassification -> {
                 value ?: repository.isAdjustmentSupportedForPackage(
                     app, Adjustment.KEY_TYPE).also {
+                    postValue(it)
+                }
+            }
+            ListType.ExcludeSystemHighlight -> {
+                value ?: !repository.isRuleDeniedForPackage(
+                    app, RESERVED_ID_IMPORTANT_NOTIFICATIONS).also {
                     postValue(it)
                 }
             }
