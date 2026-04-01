@@ -24,6 +24,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.Settings.ColorModeActivity
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
@@ -89,5 +90,13 @@ class ColorModeScreenTest {
     fun isAvailable_deviceColorManagedAccessibilityFeaturesDisabled_returnsTrue() {
         mockColorDisplayManager.stub { on { isDeviceColorManaged } doReturn true }
         assertThat(preferenceScreenCreator.isAvailable(context)).isEqualTo(true)
+    }
+
+    @Test
+    fun colorModeScreenPreference_sensitivityLevel_isNoSensitivity() {
+        // Verifies that the sensitivity level for ColorModeScreenPreference is NO_SENSITIVITY
+        val preference = ColorModeScreen.ColorModeScreenPreference(preferenceScreenCreator)
+
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.NO_SENSITIVITY)
     }
 }
