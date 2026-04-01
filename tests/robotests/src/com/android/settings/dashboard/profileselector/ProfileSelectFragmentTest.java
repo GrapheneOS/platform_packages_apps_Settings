@@ -98,6 +98,13 @@ public class ProfileSelectFragmentTest {
         when(mFragment.getContext()).thenReturn(mContext);
         when(mFragment.getActivity()).thenReturn(mActivity);
         mUserManager = ShadowUserManager.getShadow();
+
+        ViewPager2 viewPager = new ViewPager2(mContext);
+        ViewPagerAdapter viewPagerAdapter =
+                new TestViewPagerAdapter(mFragmentManager, mLifecycle, mFragment);
+        when(mFragmentManager.beginTransaction()).thenReturn(mFragmentTransaction);
+        viewPager.setAdapter(viewPagerAdapter);
+        mFragment.setViewPager(viewPager);
     }
 
     @Test
@@ -109,16 +116,6 @@ public class ProfileSelectFragmentTest {
     public void getTabId_setArgumentWork_setCorrectTab() {
         final Bundle bundle = new Bundle();
         bundle.putInt(SettingsActivity.EXTRA_SHOW_FRAGMENT_TAB, WORK_TAB);
-        ViewPager2 viewPager = new ViewPager2(mContext);
-        TestProfileSelectFragment profileSelectFragment = new TestProfileSelectFragment();
-        ViewPagerAdapter viewPagerAdapter =
-                new TestViewPagerAdapter(mFragmentManager, mLifecycle, profileSelectFragment);
-
-        when(mFragmentManager.beginTransaction()).thenReturn(mFragmentTransaction);
-        viewPager.setAdapter(viewPagerAdapter);
-        mFragment.setViewPager(viewPager);
-        profileSelectFragment.setViewPager(viewPager);
-        mFragmentManager.beginTransaction().add(profileSelectFragment, "tag");
 
         // The expected position '2' comes from the order in which fragments are added in
         // TestProfileSelectFragment#getFragments()
@@ -129,16 +126,6 @@ public class ProfileSelectFragmentTest {
     public void getTabId_setArgumentPrivate_setCorrectTab() {
         final Bundle bundle = new Bundle();
         bundle.putInt(SettingsActivity.EXTRA_SHOW_FRAGMENT_TAB, PRIVATE_TAB);
-        ViewPager2 viewPager = new ViewPager2(mContext);
-        TestProfileSelectFragment profileSelectFragment = new TestProfileSelectFragment();
-        ViewPagerAdapter viewPagerAdapter =
-                new TestViewPagerAdapter(mFragmentManager, mLifecycle, profileSelectFragment);
-
-        when(mFragmentManager.beginTransaction()).thenReturn(mFragmentTransaction);
-        viewPager.setAdapter(viewPagerAdapter);
-        mFragment.setViewPager(viewPager);
-        profileSelectFragment.setViewPager(viewPager);
-        mFragmentManager.beginTransaction().add(profileSelectFragment, "tag");
 
         // The expected position '1' comes from the order in which fragments are added in
         // TestProfileSelectFragment#getFragments()
@@ -149,18 +136,8 @@ public class ProfileSelectFragmentTest {
     public void getTabId_setArgumentPersonal_setCorrectTab() {
         final Bundle bundle = new Bundle();
         bundle.putInt(SettingsActivity.EXTRA_SHOW_FRAGMENT_TAB, PERSONAL_TAB);
-        ViewPager2 viewPager = new ViewPager2(mContext);
-        TestProfileSelectFragment profileSelectFragment = new TestProfileSelectFragment();
-        ViewPagerAdapter viewPagerAdapter =
-                new TestViewPagerAdapter(mFragmentManager, mLifecycle, profileSelectFragment);
 
-        when(mFragmentManager.beginTransaction()).thenReturn(mFragmentTransaction);
-        viewPager.setAdapter(viewPagerAdapter);
-        mFragment.setViewPager(viewPager);
-        profileSelectFragment.setViewPager(viewPager);
-        mFragmentManager.beginTransaction().add(profileSelectFragment, "tag");
-
-        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(PERSONAL_TAB);
+        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(0);
     }
 
     @Test
@@ -171,7 +148,7 @@ public class ProfileSelectFragmentTest {
         profileIds.add(10);
         mUserManager.setManagedProfiles(profileIds);
 
-        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(WORK_TAB);
+        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(2);
     }
 
     @Test
@@ -180,7 +157,7 @@ public class ProfileSelectFragmentTest {
         bundle.putInt(EXTRA_USER_ID, 11);
         mUserManager.setPrivateProfile(11, "private", 0);
 
-        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(PRIVATE_TAB);
+        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(1);
     }
 
     @Test
@@ -188,7 +165,7 @@ public class ProfileSelectFragmentTest {
         final Bundle bundle = new Bundle();
         bundle.putInt(EXTRA_USER_ID, 0);
 
-        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(PERSONAL_TAB);
+        assertThat(mFragment.getTabId(mActivity, bundle)).isEqualTo(0);
     }
 
     @Test
@@ -200,7 +177,7 @@ public class ProfileSelectFragmentTest {
         when(intent.getContentUserHint()).thenReturn(10);
         when(mActivity.getIntent()).thenReturn(intent);
 
-        assertThat(mFragment.getTabId(mActivity, null)).isEqualTo(WORK_TAB);
+        assertThat(mFragment.getTabId(mActivity, null)).isEqualTo(2);
     }
 
     @Test
@@ -217,7 +194,7 @@ public class ProfileSelectFragmentTest {
         final int tabId = mFragment.getTabId(mActivity, new Bundle());
 
         // Assert: The returned tab should be the work tab.
-        assertThat(tabId).isEqualTo(WORK_TAB);
+        assertThat(tabId).isEqualTo(2);
     }
 
     @Test

@@ -151,7 +151,9 @@ public abstract class ProfileSelectFragment extends DashboardFragment {
         tabContainer.setVisibility(View.VISIBLE);
         final int selectedTab = getTabId(activity, getArguments());
         final TabLayout.Tab tab = tabs.getTabAt(selectedTab);
-        tab.select();
+        if (tab != null) {
+            tab.select();
+        }
 
         final FrameLayout listContainer = mContentView.findViewById(android.R.id.list_container);
         listContainer.setLayoutParams(new LinearLayout.LayoutParams(
@@ -226,33 +228,33 @@ public abstract class ProfileSelectFragment extends DashboardFragment {
 
     @VisibleForTesting
     int getTabId(Activity activity, Bundle bundle) {
+        ViewPagerAdapter adapter = (ViewPagerAdapter) mViewPager.getAdapter();
         if (bundle != null) {
             final int extraTab = bundle.getInt(SettingsActivity.EXTRA_SHOW_FRAGMENT_TAB, -1);
             if (extraTab != -1) {
-                return ((ViewPagerAdapter) mViewPager.getAdapter())
-                        .getPositionForProfileTab(extraTab);
+                return adapter.getPositionForProfileTab(extraTab);
             }
             final int userId = bundle.getInt(EXTRA_USER_ID, activity.getUserId());
             final boolean isWorkProfile = UserManager.get(activity).isManagedProfile(userId);
             if (isWorkProfile) {
-                return WORK_TAB;
+                return adapter.getPositionForProfileTab(WORK_TAB);
             }
             UserInfo userInfo = UserManager.get(activity).getUserInfo(userId);
             if (userInfo != null && userInfo.isPrivateProfile()) {
-                return PRIVATE_TAB;
+                return adapter.getPositionForProfileTab(PRIVATE_TAB);
             }
         }
         // Start intent from a specific user eg: adb shell --user 10
         final int intentUser = activity.getIntent().getContentUserHint();
         if (UserManager.get(activity).isManagedProfile(intentUser)) {
-            return WORK_TAB;
+            return adapter.getPositionForProfileTab(WORK_TAB);
         }
         UserInfo userInfo = UserManager.get(activity).getUserInfo(intentUser);
         if (userInfo != null && userInfo.isPrivateProfile()) {
-            return PRIVATE_TAB;
+            return adapter.getPositionForProfileTab(PRIVATE_TAB);
         }
 
-        return PERSONAL_TAB;
+        return adapter.getPositionForProfileTab(PERSONAL_TAB);
     }
 
     private CharSequence getPageTitle(int position) {
