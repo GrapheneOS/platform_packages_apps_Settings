@@ -81,7 +81,8 @@ public class SafetySourceBroadcastReceiverTest {
     @Parameters(name = "{0}")
     public static List<FlagsParameterization> getParams() {
         return FlagsParameterization.allCombinationsOf(
-                Flags.FLAG_MOVE_SAFETY_SOURCE_REFRESH_TO_BACKGROUND);
+                Flags.FLAG_MOVE_SAFETY_SOURCE_REFRESH_TO_BACKGROUND,
+                Flags.FLAG_BACKGROUND_REFRESH_WITHOUT_PENDING_RESULT);
     }
 
     public SafetySourceBroadcastReceiverTest(FlagsParameterization flags) {
