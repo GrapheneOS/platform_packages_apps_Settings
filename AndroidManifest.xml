@@ -6266,8 +6266,7 @@
             android:name=".appfunctions.DeviceStateAppFunctionService"
             android:permission="android.permission.BIND_APP_FUNCTION_SERVICE"
             android:exported="true"
-            android:enabled="@bool/config_device_state_app_functions_enabled"
-            android:featureFlag="com.android.settings.flags.device_state">
+            android:enabled="@bool/config_device_state_app_functions_enabled">
             <property android:name="android.app.appfunctions"
                 android:value="appfunctions.xml"/>
             <intent-filter>
