@@ -50,6 +50,7 @@ import com.android.settings.core.RoundCornerPreferenceAdapter;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.overlay.FeatureFactory;
+import com.android.settings.overlay.SupportFeatureProvider;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.support.SupportPreferenceController;
 import com.android.settings.utils.DesktopSettingsUtils;
@@ -68,7 +69,9 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
 
     private static final String TAG = "TopLevelSettings";
     private static final String SAVED_HIGHLIGHT_MIXIN = "highlight_mixin";
-    private static final String PREF_KEY_SUPPORT = "top_level_support";
+
+    @VisibleForTesting
+    static final String PREF_KEY_SUPPORT = "top_level_support";
 
     private boolean mIsEmbeddingActivityEnabled;
     private TopLevelHighlightMixin mHighlightMixin;
@@ -292,8 +295,13 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
 
     /** Highlight a preference with specified preference key */
     public void setHighlightPreferenceKey(String prefKey) {
-        // Skip Tips & support since it's full screen
-        if (mHighlightMixin != null && !TextUtils.equals(prefKey, PREF_KEY_SUPPORT)) {
+        SupportFeatureProvider supportFeatureProvider =
+                FeatureFactory.getFeatureFactory().getSupportFeatureProvider();
+        // Skip Support unless it is two-pane.
+        if (mHighlightMixin != null
+                && (!TextUtils.equals(prefKey, PREF_KEY_SUPPORT)
+                        || (supportFeatureProvider != null
+                                && supportFeatureProvider.isSupportTwoPane(getContext())))) {
             mHighlightMixin.setHighlightPreferenceKey(prefKey);
         }
     }
