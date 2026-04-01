@@ -29,6 +29,7 @@ import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
 
 import com.android.settings.R;
+import com.android.settingslib.utils.StringUtil;
 
 
 /**
@@ -219,8 +220,9 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         if (mAttemptsRemaining == 0) {
             builder.setMessage(mDialogMessageResource);
         } else {
-            builder.setMessage(getContext().getResources().getString(mDialogMessageResource,
-                    mAttemptsRemaining));
+            builder.setMessage(
+                    StringUtil.getIcuPluralsString(getContext(), mAttemptsRemaining,
+                    mDialogMessageResource));
         }
 
         builder.setView(R.layout.dialog_provide_sim_pin_entry);

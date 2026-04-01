@@ -243,22 +243,44 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     public void onPinEntered_manualEnrollment_incorrectPin() {
         configureControllerForUiTest();
 
-        when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(true), anyInt())).thenReturn(
-                Futures.immediateFuture(new PinResult(PinResult.PIN_RESULT_TYPE_INCORRECT, 2)));
-
-        mController.onPinEntered("1234");
-        shadowOf(Looper.getMainLooper()).idle();
+        configureHelperToReturnIncorrectPin(2);
 
         assertThat(mSimPinTogglePreference.isChecked()).isFalse();
         assertThat(mSimPinTogglePreference.getSummary()).isEqualTo(
                 mContext.getResources().getString(R.string.sim_pin_enable_failed));
 
+        assertDialogShowsAndHasMessage("Wrong PIN. 2 attempts left.");
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void onPinEntered_manualEnrollment_incorrectPin_singleAttemptLeft() {
+        configureControllerForUiTest();
+
+        configureHelperToReturnIncorrectPin(1);
+
+        assertThat(mSimPinTogglePreference.isChecked()).isFalse();
+        assertThat(mSimPinTogglePreference.getSummary()).isEqualTo(
+                mContext.getResources().getString(R.string.sim_pin_enable_failed));
+
+        assertDialogShowsAndHasMessage("Wrong PIN. 1 attempt left.");
+    }
+
+    private void configureHelperToReturnIncorrectPin(int numAttemptsRemaining) {
+        when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(true), anyInt())).thenReturn(
+                Futures.immediateFuture(
+                        new PinResult(PinResult.PIN_RESULT_TYPE_INCORRECT, numAttemptsRemaining)));
+
+        mController.onPinEntered("1234");
+        shadowOf(Looper.getMainLooper()).idle();
+    }
+
+    private void assertDialogShowsAndHasMessage(String message) {
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage()).isEqualTo(
-                mContext.getResources().getString(R.string.enter_current_sim_pin_after_mismatch,
-                        2));
+        assertThat(shadowDialog.getMessage()).isEqualTo(message);
         assertThat(shadowDialog.getTitle()).isEqualTo(
                 mContext.getResources().getString(R.string.provide_current_sim_pin_title));
     }

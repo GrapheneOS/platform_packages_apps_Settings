@@ -3563,13 +3563,13 @@
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is platform-managed. [CHAR LIMIT=NONE] -->
     <string name="sim_protection_mode_protected_by_platform">SIM PIN managed by Android</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is manually managed. [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_mode_manually_managed">PIN required to use phone</string>
+    <string name="sim_protection_mode_manually_managed">Require PIN to use phone</string>
     <!-- Automatic SIM card lock protection screen, preference summary when there is no lockscreen so the feature cannot be turned on. [CHAR LIMIT=NONE] -->
     <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
     <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=40] -->
     <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM lock</string>
     <!-- Enrollment into automatic SIM PIN management dialog or manual SIM PIN, text. [CHAR LIMIT=NONE] -->
-    <string name="provide_current_sim_pin">Enter your SIM PIN to continue</string>
+    <string name="provide_current_sim_pin">Enter your current SIM PIN to continue</string>
     <!-- Unenrollment from manual SIM PIN dialog, title. [CHAR LIMIT=40] -->
     <string name="turn_off_manual_sim_pin_title">Enter PIN to turn off SIM lock</string>
     <!-- Enrollment into automatic SIM PIN management dialog, button for using carrier default PIN. [CHAR LIMIT=25] -->
@@ -3589,7 +3589,11 @@
     <!-- Error message shown to the user if the confirmed PIN does not match the new PIN entered. [CHAR LIMIT=NONE] -->
     <string name="confirm_new_sim_pin_after_mismatch">PINs do not match. Confirm the new SIM PIN.</string>
     <!-- Error message shown to the user if the current PIN provided is wrong. [CHAR LIMIT=NONE] -->
-    <string name="enter_current_sim_pin_after_mismatch">Wrong PIN. Attempts remaining: <xliff:g id="num_attempts">%1$d</xliff:g></string>
+    <string name="enter_current_sim_pin_after_mismatch">{count, plural,
+        =1 {Wrong PIN. # attempt left.}
+        other {Wrong PIN. # attempts left.}
+        }
+    </string>
     <!-- Accessibility hint - tell the user they should be entering the currend SIM card PIN. [CHAR LIMIT=NONE] -->
     <string name="enter_current_sim_pin_hint">Enter a PIN code for the SIM card</string>
     <!-- The title for the first SIM card slot preference. [CHAR LIMIT=NONE] -->
