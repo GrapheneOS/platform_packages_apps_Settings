@@ -14,14 +14,34 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- Dark theme customization for Face Education lottie illustration. Not translatable. -->
+    <!-- Dark theme customization for lottie illustration. Not translatable. -->
     <string-array name="face_education_illustration" translatable="false">
         <item>.surfaceContainer:@sud_system_surface_container_dark</item>
+        <item>.onSurface:@sud_system_on_surface_dark</item>
+        <item>.surface:@sud_system_surface_dark</item>
+        <item>.surfaceDim:@sud_system_surface_dim_dark</item>
+        <item>.surfaceBright:@sud_system_surface_bright_dark</item>
         <item>.primary:@sud_system_primary_dark</item>
+        <item>.primaryFixed:@sud_system_primary_fixed_dark</item>
         <item>.primaryContainer:@sud_system_primary_container_dark</item>
-        <item>.outline:@sud_system_outline_dark</item>
+        <item>.onPrimary:@sud_system_on_primary_dark</item>
+        <item>.sContainerLowest:@sud_system_surface_container_lowest_dark</item>
+        <item>.sContainerHigh:@sud_system_surface_container_high_dark</item>
+        <item>.sContainerHighest:@sud_system_surface_container_highest_dark</item>
+        <item>.secondary:@sud_system_secondary_dark</item>
+        <item>.secondaryContainer:@sud_system_secondary_container_dark</item>
+        <item>.onSecondary:@sud_system_on_secondary_dark</item>
         <item>.onSecondaryContainer:@sud_system_on_secondary_container_dark</item>
+        <item>.secondaryFixed:@sud_system_secondary_fixed_dark</item>
+        <item>.onTertiary:@sud_system_on_tertiary_dark</item>
         <item>.tertiary:@sud_system_tertiary_dark</item>
+        <item>.tertiaryContainer:@sud_system_tertiary_container_dark</item>
+        <item>.tertiaryFixed:@sud_system_tertiary_fixed_dark</item>
+        <item>.tertiaryFixedDim:@sud_system_tertiary_fixed_dim_dark</item>
         <item>.inversePrimary:@sud_system_primary_inverse_dark</item>
+        <item>.inverseSurface:@sud_system_surface_inverse_dark</item>
+        <item>.inverseOnSurface:@sud_system_on_surface_inverse_dark</item>
+        <item>.outline:@sud_system_outline_dark</item>
+        <item>.outlineVariant:@sud_system_outline_variant_dark</item>
     </string-array>
 </resources>

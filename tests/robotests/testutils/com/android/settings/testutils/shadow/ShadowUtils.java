@@ -77,6 +77,7 @@ public class ShadowUtils {
 
     public static void reset() {
         sFingerprintManager = null;
+        sFaceManager = null;
         sIsUserAMonkey = false;
         sIsDemoUser = false;
         sResultLinks = new ArraySet<>();
