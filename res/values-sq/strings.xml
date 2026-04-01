@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Je lidhur me një rrjet WEP. Nëse nuk i lejon këto rrjete, do të shkëputesh."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Opsionet e përparuara"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Opsionet e përparuara të listës me lëshim poshtë"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"zgjero"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"palos"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Emri i rrjetit*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Fut SSID-në"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Siguria"</string>
@@ -1518,21 +1516,28 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-i i kartës SIM menaxhohet nga Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Kërkohet kodi PIN për të përdorur telefonin"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Ekrani i kyçjes kërkohet për mbrojtjen automatike të kartës SIM. Mbrojtja manuale ofrohet vetëm tani"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Fut kodin aktual PIN të kartës SIM"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Fut kodin aktual PIN të kartës SIM"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Përdor parazgjedhjen e operatorit celular"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Zgjidh modalitetin e mbrojtjes së kartës SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manuale"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automatike (menaxhohet nga Android)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"PIN-i i ri i kartës SIM"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Konfirmo kodin e ri PIN të kartës SIM"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Kodet PIN nuk përputhen. Konfirmo kodin e ri PIN të kartës SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Kod PIN i gabuar. Përpjekje të mbetura: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Fut kodin aktual PIN të kartës SIM"</string>
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
     <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Foleja e parë e kartës SIM"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Foleja e dytë e kartës SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Do të përdorësh <xliff:g id="CARRIER">%1$s</xliff:g> për të dhënat celulare?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Po përdor <xliff:g id="CARRIER2_0">%2$s</xliff:g> për të dhënat celulare. Nëse kalon te <xliff:g id="CARRIER1">%1$s</xliff:g>, <xliff:g id="CARRIER2_1">%2$s</xliff:g> nuk do të përdoret më për të dhënat celulare."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Përdor <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1626,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Sistemi përfshin skedarët që përdoren për ekzekutimin e versionit <xliff:g id="VERSION">%s</xliff:g> të Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Kjo përfshin memorien specifike dhe skedarët e tjera të përkohshëm që nevojiten nga sistemi yt operativ. Mund të vësh re ndryshime në sasinë e hapësirës ruajtëse të përdorur me kalimin e kohës."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Sistemi"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Përdoruesit në modalitetin \"vizitor\" nuk mund t\'i formatojnë kartat SD"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> po formatohet..."</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Mos e hiq <xliff:g id="NAME">^1</xliff:g> gjatë formatimit."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> u formatua"</string>
@@ -2211,37 +2217,24 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Personalizo veprimet e aktivizuara nga butonat e kontrolluesit"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Butonat"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Drejtimet"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"Butoni A"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"Butoni B"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"Butoni X"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Butoni Y"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"Butoni L1"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"Butoni R1"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"Butoni L2"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"Butoni R2"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Klikimi me shkopin e majtë"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Klikimi me shkopin e djathtë"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"Blloku i drejtimit"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Shkopi i majtë"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Shkopi i djathtë"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Rivendos te parazgjedhja"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Të rivendosen te parazgjedhja?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Të gjitha cilësimet e tua të kontrolluesit do të rivendosen te parazgjedhja"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"Rivendos"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"caktuar aktualisht në <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"Blloku me prekje"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Blloku me prekje dhe miu"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Miu"</string>
@@ -2447,10 +2440,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Raportimet e veçorive"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"Aktivizo evidencën e grumbullit të Bluetooth-it"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"Ndrysho nivelin e evidencës: regjistrim grumbulli të Bluetooth (ndiz/fik Bluetooth pas ndryshimit)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"Aktivizo socket-in e rrjetit të Bluetooth HCI snoop log"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"Bëj të disponueshëm Bluetooth HCI snoop log në një socket lokal të rrjetit"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"Filtrimi i identifikimit të përgjimit të Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"Cakto filtrat"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"Çaktivizo dhe aktivizo Bluetooth që ndryshimet të zbatohen"</string>
@@ -3656,12 +3647,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"Pajisja"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Blloku me prekje, tastiera, ekrani, tingulli"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti, prekja"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti, ekrani i lidhur"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti, prekja, ekrani i lidhur"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Zgjedhja e tastierës, veglat"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Shpejtësia e kursorit, personalizimi i butonave, lëvizja"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volumi, altoparlantët, mikrofonat"</string>
@@ -4634,53 +4622,34 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Lejo që ky aplikacion të lexojë, modifikojë dhe fshijë të gjithë skedarët në këtë pajisje ose në çdo volum hapësire ruajtjeje të lidhur. Nëse lejohet, aplikacioni mund të ketë qasje te skedarët pa dijeninë tënde të qartë."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mund të ketë qasje te të gjithë skedarët"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizimi i ekranit"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Ky aplikacion do të jetë në gjendje të shikojë dhe të ndërveprojë me përmbajtjet e ekranit të aplikacioneve të tjera për të të ndihmuar të përfundosh detyrat, edhe kur aplikacionet janë në sfond."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> mund të shikojë dhe të ndërveprojë me përmbajtjet e ekranit të aplikacioneve që ke lejuar për të të ndihmuar të përfundosh detyrat."</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aplikacionet për të cilat ke zgjedhur &lt;strong&gt;Lejo gjithmonë&lt;/strong&gt; te lejet shfaqen këtu. Aplikacionet që i ke lejuar &lt;strong&gt;Vetëm këtë herë&lt;/strong&gt; ose që nuk i ke lejuar nuk shfaqen."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Nëse nuk e lejon automatizimin e ekranit, <xliff:g id="ID_1">%1$s</xliff:g> mund të jetë përsëri në gjendje të ndërveprojë me aplikacionet që janë të lidhura me <xliff:g id="ID_2">%1$s</xliff:g> në mënyra të tjera."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kur heq një aplikacion në këtë ekran, <xliff:g id="ID_1">%1$s</xliff:g> mund të jetë përsëri në gjendje të ndërveprojë me aplikacionet që janë të lidhura me <xliff:g id="ID_2">%1$s</xliff:g> në mënyra të tjera."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Lejo që aplikacionet të të ndihmojnë të përfundosh detyrat duke ndërvepruar me përmbajtjet e ekranit të aplikacioneve të tjera"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Lejo që aplikacionet të shikojnë dhe të ndërveprojnë me përmbajtjet e ekranit për të të ndihmuar të përfundosh detyrat"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Pyet çdo herë"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Lejo gjithmonë"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Mos lejo"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplikacionet që ke lejuar"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Nuk ke lejuar ende asnjë aplikacion"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Vetëm aplikacioni që ke caktuar si asistentin dixhital të parazgjedhur mund të përdorë automatizimin e ekranit."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikacioni u hoq"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Të gjitha aplikacionet u hoqën"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Cilësimet e \"Asistentit\""</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 aplikacion i lejuar}other{# aplikacione të lejuara}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 aplikacion i lejuar}other{# aplikacione të lejuara}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nuk lejohet asnjë aplikacion"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Hiq të gjitha aplikacionet"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Asistenti dixhital i parazgjedhur"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nuk mund të përdorë automatizimin e ekranit"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Vetëm asist. dixhital i parazgjedh. përdor automat. e ekranit"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Ndrysho asistentin"</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Nuk ke instaluar asnjë aplikacion që mund të përdorë automatizimin e ekranit"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Këto aplikacione mund të shikojnë dhe të ndërveprojnë me përmbajtjet e ekranit të <xliff:g id="ID_1">%1$s</xliff:g> për të të ndihmuar të përfundosh detyrat."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Njoftimet në ekran të plotë"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Të lejohen njoftimet në ekran të plotë nga ky aplikacion"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Lejo këtë aplikacion të shfaqë njoftime që zënë ekranin e plotë kur pajisja është e kyçur. Aplikacionet mund t’i përdorin këto për të vendosur në fokus alarmet, telefonatat hyrëse apo njoftimet e tjera urgjente."</string>
@@ -5237,8 +5206,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Eksperimentale: Aktivizo ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Paralajmërim: Aktivizo ANGLE si drejtues të parazgjedhur OpenGL ES. Kjo veçori është në eksperiment dhe mund të mos jetë e përputhshme me disa aplikacione të kamerave dhe videove. Rezervo të dhënat e pajisjes para se të aktivizosh ndryshimin"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Kërkohet rindezja për të ndryshuar drejtuesin e OpenGL ES për sistemin. Rezervo të dhënat e pajisjes para se ta rindezësh. Në rast se rindezja dështon, të duhet një rivendosje në gjendje fabrike për të restauruar pajisjen"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Ndryshimet e pajtueshmërisë së aplikacionit"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Aktivizo ose çaktivizo ndryshimet e përputhshmërisë së aplikacionit"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Ndryshimet të aktivizuara si parazgjedhje"</string>
@@ -5865,8 +5836,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Çinstalo aplikacionin"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplikacionet e instaluara në # muajin e fundit}other{Aplikacionet e instaluara në # muajt e fundit}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplikacionet e instaluara më shumë se # muaj më parë}other{Aplikacionet e instaluara më shumë se # muaj më parë}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"Qasja tek ekrani"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"Ndihma proaktive"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Zgjidh nëse ky aplikacion mund të kontribuojë me informacione për të prodhuar sugjerime"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Raporti i pamjes"</string>
@@ -5887,8 +5857,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"Aplikacioni do të riniset kur të ndryshosh raportin e pamjes. Mund t\'i humbasësh ndryshimet e paruajtura. Disa aplikacione mund të mos jenë të optimizuara për raporte të caktuara të pamjes."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Përvoja"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Kontrollori virtual i lojës"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"Rinis lojën për të konfirmuar ndryshimet"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Sensori i gjurmës së gishtit"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Njoftimet me blic"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Rreth njoftimeve me blic"</string>
@@ -6137,6 +6106,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Rezultatet e kërkimit"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Filtro rezultatet e papërshtatshme të kërkimit"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Në # aplikacion}other{Në # aplikacione}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Mëso më shumë"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kur këto cilësime janë joaktive, cilësimet e tjera të llogarisë mund të zbatohen përsëri."</string>

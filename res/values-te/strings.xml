@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"మీరు WEP నెట్‌వర్క్‌కు కనెక్ట్ అయ్యారు. మీరు ఈ నెట్‌వర్క్‌లను అనుమతించడం ఆపివేస్తే, డిస్‌కనెక్ట్ అవుతారు."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"అడ్వాన్స్‌డ్ ఆప్షన్‌లు"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"డ్రాప్-డౌన్ లిస్ట్‌ అధునాతన ఎంపికలు"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"విస్తరించండి"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"కుదించండి"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"నెట్‌వర్క్ పేరు*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"SSIDని ఎంటర్ చేయండి"</string>
     <string name="wifi_security" msgid="9095934643631406913">"సెక్యూరిటీ"</string>
@@ -1518,17 +1516,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ద్వారా మేనేజ్ అయ్యే SIM PIN"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ఫోన్‌ను ఉపయోగించడానికి PIN అవసరం"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ఆటోమేటిక్ SIM రక్షణ కోసం లాక్‌స్క్రీన్ అవసరం, మాన్యువల్ మాత్రమే ఇప్పుడు అందుబాటులో ఉంది"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"ప్రస్తుత SIM PINను ఎంటర్ చేయండి"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"SIM కార్డ్ ప్రస్తుత PINను ఎంటర్ చేయండి"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"క్యారియర్ డిఫాల్ట్ వాడండి"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM రక్షణ మోడ్‌ను ఎంచుకోండి"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"మాన్యువల్"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ఆటోమేటిక్ (Android ద్వారా మేనేజ్ చేయబడింది)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"కొత్త SIM కార్డ్ PIN"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"కొత్త SIM PINను నిర్ధారించండి"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINలు మ్యాచ్ కాలేదు. కొత్త SIM PINను నిర్ధారించండి."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"పిన్ తప్పు. మిగిలిన ప్రయత్నాలు: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"SIM కార్డ్ ప్రస్తుత PIN కోడ్‌ను ఎంటర్ చేయండి"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"మొదటి SIM కార్డ్ స్లాట్"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"రెండవ SIM కార్డ్ స్లాట్"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"మొబైల్ డేటా కోసం <xliff:g id="CARRIER">%1$s</xliff:g> ఉపయోగించాలా?"</string>
@@ -1624,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"సిస్టమ్‌లో Android వెర్షన్ <xliff:g id="VERSION">%s</xliff:g>ను రన్ చేయడానికి అవసరమైన ఫైళ్లు ఉంటాయి"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"ఇందులో మీ ఆపరేటింగ్ సిస్టమ్‌కు అవసరమైన కాష్‌, ఇతర టెంపరరీ ఫైల్స్‌ ఉంటాయి. కాలక్రమంలో ఎంత స్టోరేజ్‌ను ఉపయోగించారు అనే విషయంలో మార్పులను మీరు గమనించవచ్చు."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"సిస్టమ్"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"గెస్ట్ మోడ్ యూజర్స్ SD కార్డ్‌లను ఫార్మాట్ చేయలేరు"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g>ని ఫార్మాట్ చేస్తోంది…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g>ని ఫార్మాట్ చేసే సమయంలో దీనిని తీసివేయవద్దు."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ఫార్మాట్ చేయబడింది"</string>
@@ -2297,8 +2305,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"నోటిఫికేషన్‌లు"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"క్విక్ సెట్టింగ్స్"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"గమనిక"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"డెస్క్‌టాప్‌ను చూడండి/చూడకండి"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> కోసం షార్ట్‌కట్‌ను ఎంచుకోండి"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"దిగువ ఎడమ వైపున మూల"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"దిగువ కుడి వైపున మూల"</string>
@@ -4614,16 +4621,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ఈ డివైజ్‌లో, లేదా కనెక్ట్ చేయబడిన ఏవైనా స్టోరేజ్ వాల్యూమ్‌ల్లో, అన్ని ఫైళ్లను రీడ్ చేయడానికి, మార్చడానికి, తొలగించడానికి ఈ యాప్‌నకు అనుమతిని ఇవ్వండి. అటువంటి అనుమతిని మీరు మంజూరు చేస్తే, మీకు ప్రత్యేకంగా తెలియపరచకుండానే మీ ఫైళ్లను ఈ యాప్ యాక్సెస్ చేయవచ్చు."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"అన్ని ఫైళ్లను యాక్సెస్ చేయగలవు"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"స్క్రీన్ ఆటోమేషన్"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"యాప్‌లు బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పటికీ, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి, ఈ యాప్ ఇతర యాప్‌ల స్క్రీన్ కంటెంట్‌ను చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"మీరు టాస్క్‌లను పూర్తి చేయడంలో సహాయపడటానికి అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను <xliff:g id="ID_1">%1$s</xliff:g> చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"మీరు అనుమతులలో &lt;strong&gt;ఎల్లప్పుడూ అనుమతించండి&lt;/strong&gt;ని ఎంచుకున్న యాప్‌లు ఇక్కడ చూపబడతాయి. మీరు &lt;strong&gt;ఈసారి మాత్రమే&lt;/strong&gt; అనుమతించిన లేదా అనుమతించని యాప్‌లు చూపబడవు."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"మీరు స్క్రీన్ ఆటోమేషన్‌ను అనుమతించకపోయినా, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"మీరు ఈ స్క్రీన్‌లో యాప్‌ను తీసివేసినప్పుడు, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ఇతర యాప్‌ల స్క్రీన్ కంటెంట్‌తో ఇంటరాక్ట్ అవ్వడం ద్వారా, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి యాప్‌లను అనుమతించండి"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి స్క్రీన్ కంటెంట్‌ను చూడటానికి, ఇంటరాక్ట్ అవ్వడానికి యాప్‌లను అనుమతించండి"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ప్రతిసారి అడగాలి"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ఎల్లవేళలా అనుమతించండి"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"అనుమతించవద్దు"</string>
@@ -4641,10 +4645,10 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించలేదు"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"డిఫాల్ట్ డిజిటల్ అసిస్టెంట్ మాత్రమే స్క్రీన్ ఆటోమేషన్ వాడగలదు"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"అసిస్టెంట్‌ను మార్చండి"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3654765139735229178">"మీరు అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను ఈ యాప్‌లు చూడగలవు, ఇంటరాక్ట్ అవ్వగలవు, తద్వారా టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడతాయి."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"మీరు స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగల యాప్‌లు ఏవీ ఇన్‌స్టాల్ చేయలేదు"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"మీరు స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగల యాప్‌లు ఏవీ ఇన్‌స్టాల్ చేయలేదు"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి ఈ యాప్‌లు <xliff:g id="ID_1">%1$s</xliff:g> స్క్రీన్ కంటెంట్‌ను చూడగలవు, ఇంటరాక్ట్ అవ్వగలవు."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ఫుల్ స్క్రీన్ నోటిఫికేషన్‌లు"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ఈ యాప్ నుండి ఫుల్ స్క్రీన్ నోటిఫికేషన్‌లను అనుమతించండి"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"పరికరం లాక్‌లో ఉన్నప్పుడు నోటిఫికేషన్లను చూపడానికి ఈ యాప్‌ను అనుమతించండి. ఈ నోటిఫికేషన్లు ఫుల్ స్క్రీన్‌లో కనిపిస్తాయి. అలారాలు, ఇన్‌కమింగ్ కాల్స్ లేదా ఇతర అత్యవసర నోటిఫికేషన్‌లను హైలైట్ చేయడానికి యాప్‌లు వీటిని ఉపయోగించవచ్చు."</string>
@@ -5201,8 +5205,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"ప్రయోగాత్మకం: ANGLEను ఎనేబుల్ చేయండి"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"హెచ్చరిక: ఆటోమేటిక్ సెట్టింగ్ OpenGL ES డ్రైవర్‌గా ANGLEను ఎనేబుల్ చేయండి. ఈ ఫీచర్ ప్రయోగ దశలో ఉంది, కొన్ని కెమెరా, వీడియో యాప్‌లకు అనుకూలంగా ఉండకపోవచ్చు. దయచేసి స్విచ్‌ను ఆన్ చేసే ముందు మీ డివైజ్ డేటాను బ్యాకప్ చేయండి"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"సిస్టమ్ OpenGL ES డ్రైవర్‌ను మార్చడానికి రీబూట్ చేయడం అవసరం. రీబూట్ చేయడానికి ముందు దయచేసి మీ డివైజ్ డేటాను బ్యాకప్ చేయండి. రీబూట్ విఫలమైతే, డివైజ్‌ను రీస్టోర్ చేయడానికి మీరు ఫ్యాక్టరీ రీసెట్ చేయాలి"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"యాప్ అనుకూలత మార్పులు"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"యాప్ అనుకూలత మార్పులను టోగుల్ చేయడం"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ఆటోమేటిక్‌గా ఎనేబుల్ చేయబడిన మార్పులు"</string>
@@ -5829,8 +5835,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"యాప్‌ను అన్‌ఇన్‌స్టాల్ చేయండి"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{గత # నెలలో ఇన్‌స్టాల్ చేసిన యాప్‌లు}other{గత # నెలలలో ఇన్‌స్టాల్ చేసిన యాప్‌లు}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ఇన్‌స్టాల్ చేసి # నెలకు పైగా అయిన యాప్‌లు}other{ఇన్‌స్టాల్ చేసి # నెలలకు పైగా అయిన యాప్‌లు}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"స్క్రీన్ యాక్సెస్"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"ప్రోయాక్టివ్ అసిస్ట్"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"సూచనలను రూపొందించడానికి ఈ యాప్ సమాచారాన్ని అందించవచ్చో లేదో ఎంచుకోండి"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ఆకార నిష్పత్తి"</string>
@@ -5851,8 +5856,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"మీరు ఆకార నిష్పత్తిని మార్చినప్పుడు యాప్ రీస్టార్ట్ అవుతుంది. మీరు సేవ్ చేయని మార్పులను కోల్పోవచ్చు. కొన్ని యాప్‌లు నిర్దిష్ట ఆకార నిష్పత్తులకు ఆప్టిమైజ్ చేయబడకపోవచ్చు."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"ఎక్స్‌పీరియన్స్‌"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"వర్చువల్ గేమ్‌ప్యాడ్"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"మార్పులను నిర్ధారించడానికి మీ గేమ్‌ను రీస్టార్ట్ చేయండి"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"వేలిముద్ర సెన్సార్"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"ఫ్లాష్ నోటిఫికేషన్‌లు"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ఫ్లాష్ నోటిఫికేషన్‌ల గురించి పరిచయం"</string>
@@ -6102,6 +6106,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"సెర్చ్ ఫలితాలు"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"అందరికీ తగని సెర్చ్ ఫలితాలను ఫిల్టర్ చేయండి"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# యాప్ ఆన్‌లో ఉంది}other{# యాప్‌లు ఆన్‌లో ఉన్నాయి}}"</string>
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# యాప్‌తో}other{# యాప్‌లతో}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"మరింత తెలుసుకోండి"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"ఈ సెట్టింగ్‌లు ఆఫ్‌లో ఉన్నప్పటికీ, ఇతర ఖాతా సెట్టింగ్‌లు వర్తించే అవకాశం ఉంది."</string>

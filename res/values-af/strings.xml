@@ -1518,17 +1518,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-PIN word deur Android bestuur"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"PIN word vereis om foon te gebruik"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Sluitskerm word vir outomatiese SIM-beskerming vereis; slegs handmatig is nou beskikbaar"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Voer huidige SIM-PIN in"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Voer die SIM-kaart se huidige PIN in"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gebruik diensverskaffer se verstek"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Kies SIM-beskermingmodus"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Handmatig"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Outomaties (Android-bestuur)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"Nuwe SIM-PIN"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Bevestig nuwe SIM-PIN"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN\'s stem nie ooreen nie. Bevestig die nuwe SIM-PIN."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Verkeerde PIN. Pogings wat oorbly: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Voer die huidige PIN-kode van die SIM-kaart in"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
     <skip />
     <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
@@ -1626,7 +1635,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Stelsel sluit lêers in wat gebruik word om Android-weergawe <xliff:g id="VERSION">%s</xliff:g> te laat loop"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Dit sluit kasgeheue en ander tydelike lêers in wat deur jou bedryfstelsel benodig word. Jy kan veranderinge opmerk aan die hoeveelheid berging wat oor ’n tydperk gebruik word."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Stelsel"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Gasmodusgebruikers kan nie SD-kaarte formateer nie"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Formateer tans <xliff:g id="NAME">^1</xliff:g> …"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Moenie die <xliff:g id="NAME">^1</xliff:g> verwyder terwyl dit geformateer word nie."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> is geformateer"</string>
@@ -2240,8 +2250,7 @@
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Stel terug na verstek?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Al jou beheerderinstellings sal na verstek teruggestel word"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"Stel terug"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"Tans toegewys aan <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"Raakpaneel"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Raakpaneel en muis"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Muis"</string>
@@ -2447,10 +2456,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Kenmerkvlae"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"Aktiveer Bluetooth-stapelloglêer"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"Verander loglêervlak van Bluetooth-stapelloglêer (wissel Bluetooth ná verandering van hierdie instelling)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"Aktiveer Bluetooth HCI-snuffelloglêersok"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"Maak die Bluetooth HCI-snuffelloglêer op ’n plaaslike sok beskikbaar"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"Bluetooth HCI-snuffelloglêerfiltrering"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"Stel filters"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"Deaktiveer en aktiveer Bluetooth sodat die veranderinge in werking kan tree"</string>
@@ -4675,7 +4682,7 @@
     <skip />
     <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
     <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
     <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
     <skip />
@@ -5237,8 +5244,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Eksperimenteel: aktiveer ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Waarskuwing: aktiveer ANGLE as verstek-OpenGL ES-drywer. Hierdie kenmerk is eksperimenteel en sal dalk nie met sommige kamera- en videoapps versoenbaar wees nie. Rugsteun jou toesteldata voordat jy die skakelaar aanskakel"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"’n Herselflaai word vereis om die stelsel-OpenGL ES-drywer te verander. Rugsteun asseblief jou toesteldata voordat jy herlaai. In geval die herlaai misluk het, het jy ’n fabriekterugstelling nodig om die toestel terug te stel"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Veranderinge aan appversoenbaarheid"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Wissel veranderinge aan appversoenbaarheid"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Veranderinge aan by verstek geaktiveer"</string>
@@ -6137,6 +6146,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Soekresultate"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Filtreer eksplisiete soekresultate uit"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Op # app}other{Op # apps}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Meer inligting"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Wanneer hierdie instellings af is, kan ander rekeninginstellings steeds van toepassing wees."</string>

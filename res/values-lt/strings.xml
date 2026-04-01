@@ -1518,17 +1518,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"„Android“ tvarko SIM kortelės PIN kodą"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Norint naudoti telefoną, reikia PIN kodo"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Norint naudoti automatinę SIM kortelės apsaugą, reikalingas užrakinimo ekranas; dabar pasiekiama tik neautomatinė apsauga"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Įveskite dabartinį SIM kortelės PIN kodą"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Įveskite dabartinį SIM kortelės PIN kodą"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Naudoti numatytąjį operatoriaus nustatymą"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Pasirinkite SIM kortelės apsaugos režimą"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Neautomatinis"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automatinis („Android“ tvarkomas)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"Naujas SIM kortelės PIN kodas"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Patvirtinkite naują SIM kortelės PIN kodą"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN kodai nesutampa. Patvirtinkite naują SIM kortelės PIN kodą."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Netinkamas PIN kodas. Liko bandymų: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Įveskite dabartinį SIM kortelės PIN kodą"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmas SIM kortelės lizdas"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Antras SIM kortelės lizdas"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Naudoti „<xliff:g id="CARRIER">%1$s</xliff:g>“ mob. ryšio duomen.?"</string>
@@ -1624,7 +1633,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Sistema apima failus, naudojamus vykdant <xliff:g id="VERSION">%s</xliff:g> versijos „Android“"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Įtraukiami talpyklos ir kiti laikinieji failai, reikalingi jūsų operacinei sistemai. Galite pastebėti naudojamos saugyklos kiekio pokyčių per laiką."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Sistema"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Svečio režimu SD kortelių formatuoti negalima"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Formatuojama <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Neatjunkite saugyklos (<xliff:g id="NAME">^1</xliff:g>), kol ji formatuojama."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"„<xliff:g id="NAME">^1</xliff:g>“ suformatuota"</string>
@@ -4641,7 +4651,8 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"„<xliff:g id="ID_1">%1$s</xliff:g>“ negali naudoti ekrano automatizavimo"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Tik numatytasis skaitmeninis asistentas gali naudoti ekrano automatizavimą"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Pakeisti padėjėją"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3654765139735229178">"Šios programos gali peržiūrėti programų, kurias leidote, ekrano turinį ir sąveikauti su juo, kad padėtų jums atlikti užduotis."</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
+    <skip />
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Neįdiegėte jokių programų, kurios galėtų naudoti ekrano automatizavimą"</string>
     <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
     <skip />
@@ -5201,8 +5212,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Eksperimentas: ANGLE įgalinimas"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Perspėjimas: įgalinkite ANGLE kaip numatytąją „OpenGL ES“ tvarkyklę. Ši funkcija yra eksperimentinė ir gali būti nesuderinama su kai kuriomis fotoaparato ir vaizdo įrašų programomis. Prieš įjungdami jungiklį sukurkite atsarginę įrenginio duomenų kopiją"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Norint pakeisti sistemos „OpenGL ES“ tvarkyklę, būtina paleisti iš naujo. Prieš paleisdami įrenginį iš naujo sukurkite atsarginę įrenginio duomenų kopiją. Jei nepavyko paleisti iš naujo, turite atkurti gamyklinius nustatymus, kad atkurtumėte įrenginį"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Programos suderinamumo pakeitimai"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Perjungti programos suderinamumo pakeitimus"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Numatytieji įgalinti pakeitimai"</string>
@@ -6104,6 +6117,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Paieškos rezultatai"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Filtruoti nepadorius paieškos rezultatus"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Įjungta # programa}one{Įjungta # programa}few{Įjungtos # programos}many{Įjungta # programos}other{Įjungta # programų}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+ <xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Sužinokite daugiau"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kai šie nustatymai išjungti, gali būti taikomi kiti paskyros nustatymai."</string>

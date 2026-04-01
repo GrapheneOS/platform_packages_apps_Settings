@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"‏התחברת לרשת WEP. אם לא תינתן הרשאה לרשתות האלה, החשבון שלך יתנתק."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"אפשרויות מתקדמות"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"רשימה נפתחת של אפשרויות מתקדמות"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"הרחבה"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"כיווץ"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"שם הרשת*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"‏כאן מזינים את ה-SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"אבטחה"</string>
@@ -1518,17 +1516,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏הקוד הסודי של כרטיס ה-SIM מנוהל על ידי Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"נדרש קוד סודי כדי להשתמש בטלפון"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏כדי להשתמש בהגנה אוטומטית על כרטיס ה-SIM, צריך להגדיר נעילת מסך. כרגע אפשר להשתמש רק בהגנה ידנית"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"‏צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"‏צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"שימוש בברירת מחדל של הספק"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"‏בחירת מצב ההגנה של כרטיס ה-SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ידני"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"‏אוטומטי (מנוהל על ידי Android)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"‏קוד סודי חדש לכרטיס SIM"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"‏אישור הקוד הסודי החדש לכרטיס ה-SIM"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏הקודים הסודיים לא תואמים. צריך לאשר את הקוד הסודי החדש של כרטיס ה-SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"הקוד הסודי שגוי. מספר הניסיונות שנשארו: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"‏צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
     <skip />
     <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
@@ -1626,7 +1633,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"‏המערכת כוללת קבצים שמשמשים להפעלת גרסה <xliff:g id="VERSION">%s</xliff:g> של Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"האחסון כולל את המטמון וקבצים זמניים אחרים שדרושים למערכת ההפעלה שלך. נפח האחסון המנוצל משתנה עם הזמן."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"מערכת"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"‏משתמשים במצב אורח לא יכולים לפרמט כרטיסי SD"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"פרמוט <xliff:g id="NAME">^1</xliff:g> מתבצע…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"אין להסיר את <xliff:g id="NAME">^1</xliff:g> במהלך הפרמוט."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"הפירמוט של <xliff:g id="NAME">^1</xliff:g> הושלם"</string>
@@ -2240,8 +2248,7 @@
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"לאפס לברירת המחדל?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"כל הגדרות הבקר יאופסו לברירת המחדל"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"איפוס"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"הערך שמוקצה כרגע הוא <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"לוח מגע"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"לוח מגע ועכבר"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"עכבר"</string>
@@ -2447,10 +2454,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"סימוני תכונות"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"‏הפעלת Bluetooth stack log"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"‏שינוי רמת היומן של יומן מקבץ Bluetooth (החלפת המצב של ה-Bluetooth לאחר שינוי ההגדרה הזו)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"‏הפעלת שקע של Bluetooth HCI snoop log"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"‏הפעלת Bluetooth HCI snoop log בשקע מקומי"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"‏סינון Bluetooth HCI Snoop Log"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"הגדרת מסננים"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"‏צריך להשבית ולהפעיל את ה-Bluetooth כדי שהשינויים ייכנסו לתוקף"</string>
@@ -2621,7 +2626,7 @@
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"רגיל"</string>
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"עיצוב כהה רגיל"</string>
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"העיצוב הכהה יופעל במכשיר ובאפליקציות שתומכות בו."</string>
-    <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"בכל האפליקציות במכשיר"</string>
+    <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"מורחב"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"עיצוב כהה מורחב"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"כדי לשפר את הנגישות, העיצוב הכהה יופעל אוטומטית ברוב האפליקציות שלא תומכות בו"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"אם נתקלת בבעיות באפשרות המורחבת, עליך להפעיל את האפשרות הרגילה."</string>
@@ -4634,10 +4639,8 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"לאפליקציה הזו תהיה הרשאה לקרוא, לשנות ולמחוק את כל הקבצים במכשיר הזה או בכל אחסון שמחובר אליו. אם ההרשאה ניתנת, האפליקציה תורשה לגשת לקבצים מבלי ליידע אותך במפורש."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"יכולת גישה לכל הקבצים"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"אוטומציה של המסך"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"האפליקציה הזו תוכל לראות את תוכן המסך של אפליקציות אחרות ולקיים איתו אינטראקציה כדי לעזור לך במשימות, גם כשהאפליקציות פועלות ברקע."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"האפליקציה <xliff:g id="ID_1">%1$s</xliff:g> יכולה לראות את תוכן המסך של אפליקציות שנתת להן הרשאה לעזור לך במשימות, וגם לקיים איתו אינטראקציה."</string>
     <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
     <skip />
     <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
@@ -4646,8 +4649,7 @@
     <skip />
     <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
     <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"מתן הרשאה לאפליקציות לראות את תוכן המסך ולקיים איתו אינטראקציה כדי לעזור לך במשימות"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"אני רוצה לבחור בכל פעם"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"בלי הגבלת שימוש"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"אין אישור"</string>
@@ -4675,12 +4677,11 @@
     <skip />
     <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
     <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
     <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
     <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"האפליקציות האלה יכולות לראות את תוכן המסך של <xliff:g id="ID_1">%1$s</xliff:g> ולקיים איתו אינטראקציה כדי לעזור לך במשימות."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"התראות במסך מלא"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"מתן הרשאה להצגת התראות במסך מלא מהאפליקציה הזו"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"מתן הרשאה לאפליקציה הזו להציג התראות במסך מלא כשהמכשיר נעול. אפליקציות יכולות להשתמש בהרשאה הזו כדי להציג התראות, שיחות נכנסות או הודעות דחופות אחרות."</string>
@@ -5237,8 +5238,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"‏ניסיוני: הפעלת ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"‏אזהרה: להפעיל את ANGLE כברירת מחדל של הדרייבר OpenGL ES? התכונה הזו ניסיונית ויכול להיות שלא תתאים לחלק מאפליקציות המצלמה והסרטונים. לפני שמפעילים את המתג, צריך לגבות את הנתונים במכשיר."</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"‏כדי לשנות את דרייבר OpenGL ES של המערכת, צריך להפעיל את המכשיר מחדש. לפני ההפעלה מחדש, צריך לגבות את הנתונים במכשיר. אם ההפעלה מחדש נכשלה, צריך לאפס את המכשיר להגדרות המקוריות כדי לשחזר אותו."</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"שינויים בתאימות האפליקציה"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"החלפת המצב של שינויים בתאימות של אפליקציות"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"השינויים מופעלים כברירת מחדל"</string>
@@ -5866,8 +5869,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"הסרת האפליקציה"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{אפליקציות שהותקנו במהלך החודש האחרון}one{אפליקציות שהותקנו במהלך # החודשים האחרונים}two{האפליקציות הותקנו במהלך החודשיים האחרונים}other{אפליקציות שהותקנו במהלך # החודשים האחרונים}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{האפליקציות הותקנו לפני יותר מחודש אחד (#)}one{האפליקציות הותקנו לפני יותר מ-# חודשים}two{האפליקציות הותקנו לפני יותר מחודשיים (#)}other{האפליקציות הותקנו לפני יותר מ-# חודשים}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"גישה למסך"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"עזרה פרואקטיבית"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"אפשר לבחור אם האפליקציה הזו יכולה לתרום מידע שישמש ליצירת הצעות"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"יחס גובה-רוחב"</string>
@@ -5888,8 +5890,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"אחרי שמשנים את יחס הגובה-רוחב האפליקציה מופעלת מחדש. אם שינויים לא יישמרו לפני ההפעלה מחדש, יכול להיות שהם יימחקו. אפליקציות מסוימות לא יעבדו בצורה אופטימלית בחלק מיחסי הגובה-רוחב."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"חוויית השימוש"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"שלט משחק וירטואלי"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"כדי לאשר את השינויים, צריך להפעיל מחדש את המשחק"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"חיישן טביעות אצבע"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"הבהוב על התראות"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"מידע על הבהוב על התראות"</string>
@@ -6138,6 +6139,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"תוצאות חיפוש"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"סינון תוצאות חיפוש בוטות"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{באפליקציה אחת}one{ב-# אפליקציות}two{ב-# אפליקציות}other{ב-# אפליקציות}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"מידע נוסף"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"גם אם ההגדרות האלה מושבות, יכול להיות שהגדרות אחרות בחשבון עדיין בתוקף."</string>

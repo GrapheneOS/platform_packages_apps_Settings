@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"আপনি WEP নেটওয়ার্কে কানেক্ট করে আছেন। এইসব নেটওয়ার্ককে অনুমতি দেওয়া বন্ধ করলে, আপনি ডিসকানেক্ট হয়ে যাবেন।"</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"উন্নত বিকল্প"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"ড্রপ-ডাউন তালিকায় থাকা উন্নত বিকল্প"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"বড় করুন"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"আড়াল করুন"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"নেটওয়ার্কের নাম*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"SSID লিখুন"</string>
     <string name="wifi_security" msgid="9095934643631406913">"নিরাপত্তা"</string>
@@ -1518,17 +1516,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android-এর ম্যানেজ করা সিম কার্ড পিন"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ফোন ব্যবহারের জন্য পিন প্রয়োজন"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"অটোমেটিক সিম কার্ডের সুরক্ষার জন্য লকস্ক্রিন প্রয়োজন, এখন শুধু ম্যানুয়ালি উপলভ্য"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"বর্তমান সিম কার্ডের পিন লিখুন"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"সিম কার্ডের বর্তমান পিন লিখুন"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ক্যারিয়ার ডিফল্ট পিন দিন"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"সিম কার্ডের সুরক্ষা মোড বেছে নিন"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ম্যানুয়াল"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"অটোমেটিক (Android-managed)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"নতুন সিম পিন"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"নতুন সিম পিন কনফার্ম করুন"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"পিনগুলি মিলছে না৷ নতুন সিম পিন কনফার্ম করুন।"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"ভুল পিন লেখা হয়েছে আর <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> বার চেষ্টা করতে পারবেন"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"সিম কার্ডের বর্তমান পিন কোড লিখুন"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"প্রথম সিম কার্ড স্লট"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"দ্বিতীয় সিম কার্ড স্লট"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ডেটার জন্য <xliff:g id="CARRIER">%1$s</xliff:g> ব্যবহার করবেন?"</string>
@@ -1624,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"সিস্টেমের মধ্যে Android ভার্সন <xliff:g id="VERSION">%s</xliff:g> চালানোর জন্য ফাইলগুলি সামিল থাকে"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"এর মধ্যে আপনার অপারেটিং সিস্টেমের জন্য প্রয়োজনীয় ক্যাশে ও অন্যান্য অস্থায়ী ফাইল অন্তর্ভুক্ত। আপনি হয়ত সময়ের সাথে স্টোরেজ ব্যবহারের পরিমাণে পরিবর্তন দেখতে পাবেন।"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"সিস্টেম"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"\'গেস্ট মোড\'-এ থাকা ব্যবহারকারীরা এসডি কার্ড ফর্ম্যাট করতে পারবেন না"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> ফর্ম্যাট করা হচ্ছে…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"ফরম্যাট করার সময় <xliff:g id="NAME">^1</xliff:g> সরাবেন না।"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ফর্ম্যাট করা হয়েছে"</string>
@@ -2226,8 +2234,7 @@
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"ডিফল্টে রিসেট করবেন?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"আপনার সব কন্ট্রোলার সেটিংস ডিফল্টে রিসেট হয়ে যাবে"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"রিসেট করুন"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"<xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>-কে সম্প্রতি অ্যাসাইন করা হয়েছে"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"টাচপ্যাড"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"টাচপ্যাড ও মাউস"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"মাউস"</string>
@@ -2433,10 +2440,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ফিচারের ফ্ল্যাগ"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"ব্লুটুথ স্ট্যাক লগ চালু করুন"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"ব্লুটুথ স্ট্যাক লগিংয়ের লগ লেভেল পরিবর্তন করুন (এই সেটিং পরিবর্তন করার পরে ব্লুটুথ টগল করুন)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"ব্লুটুথ HCI স্নুপ লগ সকেট চালু করুন"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"লোকাল সকেটে ব্লুটুথ HCI স্নুপ লগ উপলভ্য করে"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"ব্লুটুথ HCI স্নুপ লগ ফিল্টারিং"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"ফিল্টার করুন"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"পরিবর্তনগুলি প্রয়োগ করার জন্য ব্লুটুথ বন্ধ করে চালু করুন"</string>
@@ -4617,16 +4622,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"এই ডিভাইস অথবা এতে কানেক্ট রয়েছে এমন যেকোনও স্টোরেজে থাকা সব ফাইল পড়তে, পরিবর্তন করতে এবং মুছতে এই অ্যাপকে অনুমতি দিন। অনুমতি দিলে এই অ্যাপ আপনাকে না জানিয়েই ফাইলগুলি অ্যাক্সেস করতে পারবে।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"সব ফাইল অ্যাক্সেস করতে পারে"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"স্ক্রিন অটোমেশন"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"আপনাকে টাস্ক সম্পূর্ণ করার ব্যাপারে সাহায্য করতে, এই অ্যাপকে অন্যান্য অ্যাপের স্ক্রিন কন্টেন্ট দেখা ও এমনকি অ্যাপ ব্যাকগ্রাউন্ডে থাকলেও, সেগুলির সাথে ইন্টার‍্যাক্ট করার অনুমতি দিন।"</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"টাস্ক সম্পূর্ণ করার ব্যাপারে সাহায্য পেতে আপনি যেসব অ্যাপের জন্য অনুমতি দিয়েছেন, <xliff:g id="ID_1">%1$s</xliff:g> শুধু সেইসব অ্যাপের স্ক্রিন কন্টেন্ট দেখতে ও সেগুলির সাথে ইন্টার‍্যাক্ট করতে পারবে।"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"যেসব অ্যাপের জন্য আপনি অনুমতিতে &lt;strong&gt;সবসময় অনুমতি দিন&lt;/strong&gt; বিকল্প বেছে নিয়েছেন সেগুলি এখানে দেখানো হয়। যেসব অ্যাপকে আপনি &lt;strong&gt;শুধুমাত্র এখন&lt;/strong&gt; অনুমতি দিয়েছেন অথবা অনুমতি দেননি সেগুলি দেখানো হয় না।"</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"আপনি স্ক্রিন অটোমেশন করার অনুমতি না দিলেও, <xliff:g id="ID_1">%1$s</xliff:g> এখনও অন্যান্য উপায়ে <xliff:g id="ID_2">%1$s</xliff:g>-এর সাথে কানেক্ট করা অ্যাপের সাথে ইন্টার‍্যাক্ট করতে পারবে।"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"আপনি এই স্ক্রিন থেকে কোনও অ্যাপ সরিয়ে দিলেও, <xliff:g id="ID_1">%1$s</xliff:g> এখনও অন্যান্য উপায়ে <xliff:g id="ID_2">%1$s</xliff:g>-এর সাথে কানেক্ট করা অ্যাপের সাথে ইন্টার‍্যাক্ট করতে পারবে।"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"অন্যান্য অ্যাপের স্ক্রিন কন্টেন্টের সাথে ইন্টার‍্যাক্ট করার মাধ্যমে টাস্ক সম্পূর্ণ করতে সাহায্য করার জন্য অ্যাপকে অনুমতি দিন"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"টাস্ক সম্পূর্ণ করার ব্যাপারে সাহায্য পেতে, অ্যাপকে স্ক্রিন কন্টেন্ট দেখা ও সেগুলির সাথে ইন্টার‍্যাক্ট করার অনুমতি দিন"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"প্রত্যেকবার জিজ্ঞাসা করো"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"সবসময়ের জন্য অনুমতি দিন"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"অনুমতি দেবে না"</string>
@@ -4644,10 +4646,10 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> স্ক্রিন অটোমেশন ব্যবহার করতে পারবে না"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"শুধু ডিফল্ট ডিজিটাল অ্যাসিস্ট্যান্ট স্ক্রিন অটোমেশন ব্যবহার করতে পারবে"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"অ্যাসিস্ট্যান্ট পরিবর্তন করুন"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3654765139735229178">"এইসব অ্যাপ, আপনাকে টাস্ক সম্পূর্ণ করতে সাহায্য করার জন্য আপনার অনুমতি দেওয়া অ্যাপের স্ক্রিন কন্টেন্ট দেখতে ও সেগুলির সাথে ইন্টার‍্যাক্ট করতে পারবে।"</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"আপনি এমন কোনও অ্যাপ ইনস্টল করেননি, যা স্ক্রিন অটোমেশন ব্যবহার করতে পারে"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"আপনি এমন কোনও অ্যাপ ইনস্টল করেননি, যা স্ক্রিন অটোমেশন ব্যবহার করতে পারে"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"এইসব অ্যাপ আপনাকে টাস্ক সম্পূর্ণ করার ব্যাপারে সাহায্য করতে, <xliff:g id="ID_1">%1$s</xliff:g>-এর স্ক্রিন কন্টেন্ট দেখতে ও সেগুলির সাথে ইন্টার‍্যাক্ট করতে পারবে।"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ফুল-স্ক্রিন বিজ্ঞপ্তি"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"এই অ্যাপকে ফুল-স্ক্রিনে বিজ্ঞপ্তি দেখানোর অনুমতি দিন"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ডিভাইস লক থাকার সময় এই অ্যাপকে ফুল স্ক্রিন জুড়ে বিজ্ঞপ্তি দেখানোর অনুমতি দিন। অ্যালার্ম, ইনকামিং কল অথবা অন্যান্য জরুরি বিজ্ঞপ্তি হাইলাইট করতে, অ্যাপ এগুলি ব্যবহার করতে পারে।"</string>
@@ -5204,8 +5206,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"এক্সপেরিমেন্ট হিসেবে উপলভ্য: ANGLE চালু করুন"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"সতর্কতা: ডিফল্ট OpenGL ES ড্রাইভার হিসেবে ANGLE চালু করুন। এই ফিচারটি এক্সপেরিমেন্ট পর্যায়ে থাকায় এটি কিছু ক্যামেরা ও ভিডিও অ্যাপে ব্যবহারের উপযুক্ত নাও হতে পারে। সুইচ চালু করার আগে আপনার ডিভাইস ডেটার ব্যাক-আপ নিন"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"সিস্টেম OpenGL ES ড্রাইভার পরিবর্তন করার জন্য রিবুট করতে হবে। রিবুট করার আগে আপনার ডিভাইস ডেটার ব্যাক-আপ নিন। কোনও কারণে রিবুট কাজ না করলে, ডিভাইস আগের অবস্থায় ফেরাতে আপনাকে ফ্যাক্টরি রিসেট করতে হবে"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ডিভাইসে অ্যাপ মানানসই করা সম্পর্কিত পরিবর্তন"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"অ্যাপ মানানসই করা সম্পর্কিত পরিবর্তন টগল করুন"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ডিফল্ট হিসেবে চালু করা পরিবর্তন"</string>
@@ -5832,8 +5836,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"অ্যাপ আনইনস্টল করুন"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{শেষ # মাসের মধ্যে ইনস্টল করা অ্যাপ}one{শেষ # মাসের মধ্যে ইনস্টল করা অ্যাপ}other{শেষ # মাসের মধ্যে ইনস্টল করা অ্যাপ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# মাসেরও বেশি সময় আগে অ্যাপ ইনস্টল করা হয়েছে}one{# মাসেরও বেশি সময় আগে অ্যাপ ইনস্টল করা হয়েছে}other{# মাসেরও বেশি সময় আগে অ্যাপ ইনস্টল করা হয়েছে}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"স্ক্রিন অ্যাক্সেস"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"প্রোঅ্যাক্টিভ সহায়তা"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"সাজেশন তৈরি করার জন্য এই অ্যাপ তথ্য কন্ট্রিবিউট করতে পারবে কিনা তা বেছে নিন"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"অ্যাস্পেক্ট রেশিও"</string>
@@ -5854,8 +5857,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"আপনি অ্যাস্পেক্ট রেশিও পরিবর্তন করলে, অ্যাপ রিস্টার্ট হবে। সেভ না করা পরিবর্তন আপনি হারাতে পারেন। নির্দিষ্ট কোনও অ্যাস্পেক্ট রেশিওতে কিছু অ্যাপ অপ্টিমাইজ করা নাও যেতে পারে।"</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"অভিজ্ঞতা"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"ভার্চুয়াল গেমপ্যাড"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"পরিবর্তন কনফার্ম করতে আপনার গেম রিস্টার্ট করুন"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"ফিঙ্গারপ্রিন্ট সেন্সর"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"ফ্ল্যাশ নোটিফিকেশন"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ফ্ল্যাশ বিজ্ঞপ্তি সম্পর্কে"</string>
@@ -6105,6 +6107,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"সার্চ ফলাফল"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"অনুপযুক্ত সার্চ ফলাফল ফিল্টার করুন"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{#টি অ্যাপে}one{#টি অ্যাপে}other{#টি অ্যাপে}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"আরও জানুন"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"এই সেটিংস বন্ধ করা থাকলেও, অন্যান্য অ্যাকাউন্ট সেটিংস এরপরেও প্রযোজ্য হতে পারে।"</string>

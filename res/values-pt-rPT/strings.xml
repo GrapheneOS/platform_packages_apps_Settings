@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Tem ligação a uma rede WEP. Se parar de permitir estas redes, a ligação é terminada."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Opções avançadas"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Lista pendente: Opções avançadas"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"expandir"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"reduzir"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Nome da rede*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Introduza o SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Segurança"</string>
@@ -1518,21 +1516,28 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN do SIM gerido pelo Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"É necessário o PIN para usar o telemóvel"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"O ecrã de bloqueio é necessário para a proteção automática do SIM. Atualmente, só está disponível a opção manual"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Introduza o PIN atual do SIM"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Introduza o PIN atual do cartão SIM"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar predef. da operadora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Escolha o modo de proteção do SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manual"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automático (gerido pelo Android)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"Novo PIN do SIM"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Confirme o novo PIN do SIM"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Os PINs não coincidem. Confirme o novo PIN do SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN incorreto. Tentativas restantes: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Introduza o código PIN atual do cartão SIM"</string>
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
     <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primeira ranhura para cartão SIM"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segunda ranhura para cartão SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Usar <xliff:g id="CARRIER">%1$s</xliff:g> para dados móveis?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Está a utilizar o operador <xliff:g id="CARRIER2_0">%2$s</xliff:g> para dados móveis. Se mudar para o operador <xliff:g id="CARRIER1">%1$s</xliff:g>, o operador <xliff:g id="CARRIER2_1">%2$s</xliff:g> deixa de ser utilizado para dados móveis."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Usar <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1626,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"O sistema inclui ficheiros usados para executar a versão <xliff:g id="VERSION">%s</xliff:g> do Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Isto inclui a cache e outros ficheiros temporários de que o sistema operativo precisa. Pode verificar alterações na quantidade de armazenamento usada ao longo do tempo."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Sistema"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Não pode formatar cartões SD no Modo convidado"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"A formatar <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Não remova o <xliff:g id="NAME">^1</xliff:g> enquanto estiver a decorrer a formatação."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> formatado"</string>
@@ -2211,31 +2217,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Personalize as ações acionadas pelos botões do comando"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Botões"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Direções"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"Botão A"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"Botão B"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"Botão X"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Botão Y"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"Botão L1"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"Botão R1"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"Botão L2"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"Botão R2"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Clique no stick esquerdo"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Clique no stick direito"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"Teclado direcional"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Stick esquerdo"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Stick direito"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Repor predefinição"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Repor predefinição?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Todas as predefinições do comando vão ser repostas"</string>
@@ -2311,8 +2305,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificações"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Definições rápidas"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Nota"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Ver/ocultar ambiente de trabalho"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Escolha um atalho para o <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"canto inferior esquerdo"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"canto inferior direito"</string>
@@ -3653,12 +3646,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"Dispositivo"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, teclado, ecrã e som"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brilho, cor, tema escuro, ecrã de bloqueio e texto"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brilho, cor, tema escuro, ecrã de bloqueio, texto, toque"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Brilho, cor, tema escuro, ecrã de bloqueio, texto, ecrã ligado"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Brilho, cor, tema escuro, ecrã de bloqueio, texto, toque, ecrã ligado"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Seleção de teclado e ferramentas"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Velocidade do cursor, personalização dos botões e deslocamento"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volume, altifalantes e microfones"</string>
@@ -4631,53 +4621,34 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permita que esta app leia, modifique e elimine todos os ficheiros neste dispositivo ou em qualquer volume de armazenamento ligado. Se a autorização for concedida, a app poderá aceder aos ficheiros sem o seu conhecimento explícito."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pode aceder a todos os ficheiros"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatização do ecrã"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Esta app vai poder ver e interagir com o conteúdo do ecrã de outras apps para ajudar a concluir tarefas, mesmo quando as apps estão em segundo plano."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"A app <xliff:g id="ID_1">%1$s</xliff:g> pode ver e interagir com o conteúdo do ecrã das apps que autorizou para ajudar a concluir tarefas."</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"As apps para as quais escolheu &lt;strong&gt;Permitir sempre&lt;/strong&gt; nas autorizações são apresentadas aqui. As apps que permitiu &lt;strong&gt;Apenas desta vez&lt;/strong&gt; ou não permitiu não são apresentadas."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Se não permitir a automatização do ecrã, a app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com as apps associadas à app <xliff:g id="ID_2">%1$s</xliff:g> de outras formas."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Quando remove uma app neste ecrã, a app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com as apps associadas à app <xliff:g id="ID_2">%1$s</xliff:g> de outras formas."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Permita que as apps ajudem a concluir tarefas interagindo com o conteúdo do ecrã de outras apps"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Permita que as apps vejam e interajam com o conteúdo do ecrã para ajudar a concluir tarefas"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Perguntar sempre"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Permitir sempre"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Não permitir"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps que permitiu"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Ainda não permitiu nenhuma app"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Apenas a app que definiu como assistente digital predefinido pode usar a automatização do ecrã."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App removida"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Todas as apps removidas"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Definições do Assistente"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app permitida}other{# apps permitidas}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app permitida}other{# apps permitidas}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nenhuma app permitida"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Remover todas as apps"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Assistente digital predefinido"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"A app <xliff:g id="ID_1">%1$s</xliff:g> não pode usar a automatização do ecrã"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Só o assistente digital predef. pode usar a automat. do ecrã."</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Alterar assistente"</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Não instalou nenhuma app que possa usar a automatização do ecrã"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Estas apps podem ver e interagir com o conteúdo do ecrã da app <xliff:g id="ID_1">%1$s</xliff:g> para ajudar a concluir tarefas."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Notificações em ecrã inteiro"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Permitir notificações desta app em ecrã inteiro"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Permita que esta app mostre notificações que ocupam o ecrã inteiro quando o dispositivo está bloqueado. As apps podem usá-las para destacar alarmes, chamadas recebidas ou outras notificações urgentes."</string>
@@ -5210,7 +5181,7 @@
     <string name="install_type_instant" msgid="7685381859060486009">"App instantânea"</string>
     <string name="automatic_storage_manager_deactivation_warning" msgid="4905106133215702099">"Desativar o gestor de armazenamento?"</string>
     <string name="zen_suggestion_title" msgid="4555260320474465668">"Atualizar o modo Não incomodar"</string>
-    <string name="zen_suggestion_summary" msgid="1984990920503217">"Coloque as notificações em pausa para se manter concentrado."</string>
+    <string name="zen_suggestion_summary" msgid="1984990920503217">"Coloque as notificações em pausa para manter a concentração"</string>
     <string name="disabled_feature" msgid="7151433782819744211">"Funcionalidade não disponível."</string>
     <string name="show_first_crash_dialog" msgid="1696584857732637389">"Mostrar sempre a caixa de diálogo de falhas"</string>
     <string name="show_first_crash_dialog_summary" msgid="4692334286984681111">"Mostre a caixa de diálogo sempre que uma app falhar"</string>
@@ -5224,7 +5195,7 @@
     <string name="graphics_driver_app_preference_title" msgid="3133255818657706857">"Selecione a placa gráfica"</string>
     <string name="graphics_driver_app_preference_default" msgid="764432460281859855">"Predefinição"</string>
     <string name="graphics_driver_app_preference_production_driver" msgid="1515874802568434915">"Controlador de jogos"</string>
-    <string name="graphics_driver_app_preference_prerelease_driver" msgid="7355929161805829480">"Placa gráfica para programadores"</string>
+    <string name="graphics_driver_app_preference_prerelease_driver" msgid="7355929161805829480">"Controlador para programadores"</string>
     <string name="graphics_driver_app_preference_system" msgid="3754748149113184126">"Controlador da placa gráfica do sistema"</string>
     <!-- no translation found for graphics_driver_all_apps_preference_values:0 (8039644515855740879) -->
     <!-- no translation found for graphics_driver_all_apps_preference_values:1 (157748136905839375) -->
@@ -5234,8 +5205,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Experimental: ativar ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Aviso: ative o ANGLE como controlador predefinido do OpenGL ES. Esta funcionalidade é uma experiência e pode não ser compatível com algumas apps de câmara e vídeo. Faça uma cópia de segurança dos dados do dispositivo antes de ativar o switch"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"É necessário reiniciar para alterar o controlador do OpenGL ES do sistema. Faça uma cópia de segurança dos dados do dispositivo antes de o reiniciar. Caso o reinício tenha falhado, precisa de uma reposição de fábrica para restaurar o dispositivo"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Alterações de compatibilidade da aplicação"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Ativar/desativar alterações de compatibilidade das apps"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Alterações ativadas predefinidas"</string>
@@ -5862,8 +5835,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Desinstalar app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instaladas há # mês}other{Apps instaladas nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instaladas há mais de # mês}other{Apps instaladas há mais de # meses}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"Acesso ao ecrã"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"Assistência proativa"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Escolha se esta app pode contribuir com informações para produzir sugestões"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Formato"</string>
@@ -5884,8 +5856,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"A app vai reiniciar quando alterar o formato. Pode perder alterações não guardadas. Algumas apps podem não estar otimizadas para determinados formatos."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Experiência"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Gamepad virtual"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"Reinicie o jogo para confirmar as alterações"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Sensor de impressões digitais"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Notificações com flash"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Acerca das notificações com flash"</string>
@@ -6134,6 +6105,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Resultados da pesquisa"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Filtrar resultados da pesquisa explícitos"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Em # app}other{Em # apps}}"</string>
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{Com # app}other{Com # apps}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"Mais <xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Saber mais"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Quando estas definições estão desativadas, podem continuar a aplicar-se outras definições da conta."</string>

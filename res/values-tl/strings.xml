@@ -589,7 +589,7 @@
     <string name="security_settings_require_screen_on_to_auth_title" msgid="1641621458536715518">"Pindutin para i-unlock anumang oras"</string>
     <string name="security_settings_require_screen_on_to_auth_description" msgid="4158414711168345398">"Pindutin ang sensor para i-unlock, kahit naka-off ang screen. Dahil dito, magiging mas posibleng mangyari ang hindi sinasadyang pag-unlock."</string>
     <string name="security_settings_require_screen_on_to_auth_keywords" msgid="5557869560397089603">"Screen, I-unlock"</string>
-    <string name="security_settings_fingerprint_enroll_enrolling_skip" msgid="3004786457919122854">"Gawin ito sa ibang pagkakataon"</string>
+    <string name="security_settings_fingerprint_enroll_enrolling_skip" msgid="3004786457919122854">"Gawin sa ibang oras"</string>
     <string name="security_settings_udfps_tip_fingerprint_help" msgid="7580784640741217494">"Iangat, pagkatpaos ay pindutin ulit"</string>
     <string name="security_settings_udfps_side_fingerprint_help" msgid="2567232481013195191">"Ilagay ang gilid ng iyong fingerprint sa sensor nang matagal, pagkatapos ay ang kabilang gilid"</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_title" msgid="352947044008973812">"Laktawan ang pag-set up ng fingerprint?"</string>
@@ -1518,21 +1518,28 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Pinapamahalaan ng Android ang PIN ng SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Nagre-require ng PIN para magamit ang telepono"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Kinakailangan ang lockscreen para sa awtomatikong proteksyon ng SIM, manual lang ang available ngayon"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Ilagay ang kasalukuyang PIN ng SIM"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Ilagay ang kasalukuyang PIN ng SIM card"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gamit ang carrier default"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Piliin ang protection mode ng SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manual"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Awtomatiko (Pinapamahalaan ng Android)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"Bagong PIN ng SIM"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Kumpirmahin ang bagong PIN ng SIM"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Hindi nagtutugma ang mga PIN. Kumpirmahin ang bagong PIN ng SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Maling PIN. Natitirang attempt: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Ilagay ang kasalukuyang PIN code ng SIM card"</string>
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
     <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Unang SIM card slot"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Pangalawang SIM card slot"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Gamitin ang <xliff:g id="CARRIER">%1$s</xliff:g> sa mobile data?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Ginagamit mo ang <xliff:g id="CARRIER2_0">%2$s</xliff:g> para sa mobile data. Kung lilipat ka sa <xliff:g id="CARRIER1">%1$s</xliff:g>, hindi na gagamitin ang <xliff:g id="CARRIER2_1">%2$s</xliff:g> para sa mobile data."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Gamitin ang <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1626,7 +1633,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Kasama sa system ang mga file na ginagamit para patakbuhin ang bersyon <xliff:g id="VERSION">%s</xliff:g> ng Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Kabilang dito ang cache at iba pang pansamantalang file na kailangan ng iyong operating system. Posibleng may mapansin kang mga pagbabago sa dami ng ginagamit na storage sa paglipas ng panahon."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"System"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Hindi makakapag-format ng SD card kapag guest mode"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Pino-format ang <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Huwag alisin ang <xliff:g id="NAME">^1</xliff:g> habang fino-format ito."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"Na-format ang <xliff:g id="NAME">^1</xliff:g>"</string>
@@ -2211,37 +2219,24 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"I-customize ang mga aksyon na nati-trigger ng mga button ng iyong controller"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Mga Button"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Mga Direksyon"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"A button"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"B button"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"X button"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Y button"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"L1 button"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"R1 button"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"L2 button"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"R2 button"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Pag-click sa kaliwang stick"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Pag-click sa kanang stick"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"D-pad"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Kaliwang stick"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Kanang stick"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"I-reset sa default"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"I-reset sa default?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Ire-reset sa default ang lahat ng setting ng controller mo"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"I-reset"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"kasalukuyang nakatalaga sa <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"Touchpad"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Touchpad at mouse"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Mouse"</string>
@@ -2447,10 +2442,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Mga flag ng feature"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"I-enable ang log ng pag-stack ng Bluetooth"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"Palitan ang level ng log ng Bluetooth Stack Logging (I-toggle ang Bluetooth pagkatapos baguhin ito)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"I-enable ang socket ng snoop log ng Bluetooth HCI"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"Gawing available ang snoop log ng Bluetooth HCI sa lokal na socket"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"Pag-filter ng snoop log ng Bluetooth HCI"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"Magtakda ng mga filter"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"I-disable at i-enable ang Bluetooth para magkabisa ang mga pagbabago"</string>
@@ -3656,12 +3649,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"Device"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, keyboard, display, tunog"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Liwanag, kulay, dark theme, lock screen, text"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Liwanag, kulay, dark theme, lock screen, text, pagpindot"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Liwanag, kulay, dark theme, lock screen, text, nakakonektang display"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Liwanag, kulay, dark theme, lock screen, text, pagpindot, nakakonektang display"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Pagpili ng keyboard, mga tool"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Bilis ng cursor, pag-customize ng button, pag-scroll"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volume, mga speaker, mga mikropono"</string>
@@ -4638,47 +4628,32 @@
     <skip />
     <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
     <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ipinapakita rito ang mga app kung saan pinili mo ang &lt;strong&gt;Palaging Payagan&lt;/strong&gt; sa mga pahintulot. Hindi ipinapakita ang mga app na pinayagan mo &lt;strong&gt;Ngayon lang&lt;/strong&gt; o hindi mo pinayagan."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Kung hindi mo papayagan ang screen automation, posibleng makipag-interact pa rin ang <xliff:g id="ID_1">%1$s</xliff:g> sa mga app na nakakonekta sa <xliff:g id="ID_2">%1$s</xliff:g> sa ibang paraan."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kapag nag-alis ka ng app sa screen na ito, posibleng makipag-interact pa rin ang <xliff:g id="ID_1">%1$s</xliff:g> sa mga app na nakakonekta sa <xliff:g id="ID_2">%1$s</xliff:g> sa ibang paraan."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Payagan ang mga app na tulungan kang kumumpleto ng mga gawain sa pamamagitan ng pakikipag-interact sa content ng screen ng ibang app"</string>
     <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
     <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Magtanong palagi"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Palaging payagan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Huwag payagan"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Mga app na pinayagan mo"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Wala ka pang pinapayagang app"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Ang app lang na na-set mo bilang iyong default na digital na assistant ang makakagamit ng screen automation."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Inalis ang app"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Inalis ang lahat ng app"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Mga setting ng Assistant"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app ang pinapayagan}one{# app ang pinapayagan}other{# na app ang pinapayagan}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app ang pinapayagan}one{# app ang pinapayagan}other{# na app ang pinapayagan}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Walang pinayagang app"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alisin ang lahat ng app"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Default na digital na assistant"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"Hindi magamit ng <xliff:g id="ID_1">%1$s</xliff:g> ang screen automation"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Ang iyong default na digital na assistant lang ang puwedeng gumamit ng screen automation"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Baguhin ang assistant"</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Wala ka pang nai-install na app na puwedeng gumamit ng screen automation"</string>
     <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
     <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Mga full-screen na notification"</string>
@@ -5237,8 +5212,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Pang-eksperimento: I-enable ang ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Babala: I-enable ang ANGLE bilang default na OpenGL ES driver. Eksperimento pa ang feature na ito at posibleng hindi ito compatible sa ilang camera at video app. I-back up ang data ng device mo bago i-on ang switch"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Kinakailangang mag-reboot para mabago ang OpenGL ES driver ng system. I-back up ang data ng device mo bago i-reboot. Kung sakaling hindi nakapag-reboot, kailangan mong mag-factory reset para ma-restore ang device"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Mga Pagbabago sa Compatibility ng App"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"I-toggle ang mga pagbabago sa compatibility ng app"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Mga default na naka-enable na pagbabago"</string>
@@ -6137,6 +6114,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Mga resulta ng paghahanap"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"I-filter ang mga explicit na resulta ng paghahanap"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Naka-on sa # app}one{Naka-on sa # app}other{Naka-on sa # na app}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Matuto pa"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kapag naka-off ang mga setting na ito, posibleng nalalapat pa rin ang ibang setting ng account."</string>

@@ -1518,17 +1518,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android மூலம் சிம் பின் நிர்வகிக்கப்படுகிறது"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"தானியங்கு சிம் பாதுகாப்புக்கு பூட்டுத் திரை தேவை. இப்போது நேரடியாக மட்டுமே பூட்ட முடியும்."</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"தற்போதைய சிம் பின்னை டைப் செய்யுங்கள்"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"சிம் கார்டின் தற்போதைய பின்னை (PIN) டைப் செய்யுங்கள்"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"கேரியர் பின்னை உபயோகி"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"சிம் பாதுகாப்பு மோடைத் தேர்வுசெய்யுங்கள்"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"நேரடி"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"தானியங்கு (Android நிர்வகிப்பது)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"புதிய சிம் பின்"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"புதிய சிம் பின்னை உறுதிசெய்யுங்கள்"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"பின்கள் பொருந்தவில்லை. புதிய சிம் பின்னை உறுதிசெய்யுங்கள்."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"தவறான பின். மீதமுள்ள வாய்ப்புகள்: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"சிம் கார்டின் தற்போதைய பின் (PIN) குறியீட்டை டைப் செய்யுங்கள்"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
     <skip />
     <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
@@ -1626,7 +1635,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Android <xliff:g id="VERSION">%s</xliff:g> பதிப்பை இயக்குவதற்குப் பயன்படுத்தப்படும் ஃபைல்களும் சிஸ்டத்தில் அடங்கும்"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"இதில் உங்கள் ஆப்ரேட்டிங் சிஸ்டத்திற்குத் தேவையான தற்காலிகச் சேமிப்பும் பிற தற்காலிக ஃபைல்களும் உள்ளன. காலப்போக்கில் சேமிப்பக உபயோகத்தின் அளவு மாறுவதை நீங்கள் பார்க்கக்கூடும்."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"சிஸ்டம்"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"கெஸ்ட் பயனர்கள் SD கார்டை ஃபார்மேட் செய்ய முடியாது"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> வடிவமைக்கப்படுகிறது"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g> ஃபார்மேட் செய்யப்படும்போது அகற்ற வேண்டாம்."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ஃபார்மேட் செய்யப்பட்டது"</string>
@@ -2240,8 +2250,7 @@
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"இயல்புநிலைக்கு மீட்டமைக்கவா?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"உங்கள் கன்ட்ரோலர் அமைப்புகள் அனைத்தும் இயல்புநிலைக்கு மீட்டமைக்கப்படும்"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"மீட்டமை"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"தற்போது <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>க்கு ஒதுக்கப்பட்டுள்ளது"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"டச்பேட்"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"டச்பேட் &amp; மவுஸ்"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"மவுஸ்"</string>
@@ -2447,10 +2456,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"அம்சங்களை மாற்றுதல்"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"புளூடூத் ஸ்டாக் லாகை இயக்குதல்"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"புளூடூத் ஸ்டாக் லாகிங்கிற்கான லாக் நிலையை மாற்றலாம் (அமைப்பை மாற்றியதும் புளூடூத்தை நிலைமாற்றலாம்)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"புளூடூத் HCI ரெக்கார்டிங் பதிவு சாக்கெட்டை இயக்குதல்"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"புளூடூத் HCI ரெக்கார்டிங் பதிவை உங்கள் சாதனத்திலுள்ள சாக்கெட்டில் கிடைக்கும்படி செய்தல்"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"புளூடூத் HCI snoop log வடிகட்டுதல்"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"வடிப்பான்களை அமைக்கலாம்"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"மாற்றங்களைச் செயல்படுத்த, புளூடூத்தை முடக்கி இயக்கலாம்"</string>
@@ -4675,7 +4682,7 @@
     <skip />
     <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
     <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
     <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
     <skip />
@@ -5237,8 +5244,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"பரிசோதனை: ANGLEளை இயக்குதல்"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"எச்சரிக்கை: இயல்புநிலை OpenGL ES இயக்கியாக ANGLEளை இயக்கவும். இந்த அம்சம் பரிசோதனைக் கட்டத்தில் உள்ளது, சில கேமரா மற்றும் வீடியோ ஆப்ஸுடன் இணங்காமல் போகலாம். சுவிட்ச்சை ஆன் செய்வதற்கு முன்பு உங்கள் சாதனத் தரவைக் காப்புப் பிரதியெடுக்கவும்."</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"சிஸ்டத்தின் OpenGL ES இயக்கியை மாற்ற மறுபடி தொடங்க வேண்டும். மறுபடி தொடங்குவதற்கு முன்பு உங்கள் சாதனத் தரவைக் காப்புப் பிரதி எடுக்கவும். மறுபடி தொடங்குதல் தோல்வியடைந்தால், சாதனத்தை மீட்டெடுக்க ஆரம்பநிலைக்கு மீட்டமைக்க வேண்டும்."</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ஆப்ஸ் இணக்கத்தன்மை தொடர்பான மாற்றங்கள்"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"ஆப்ஸ் இணக்கத்தன்மை தொடர்பான மாற்றங்களை நிலைமாற்றும்"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"இயல்புநிலை இயக்கப்பட்டது தொடர்பான மாற்றங்கள்"</string>
@@ -6137,6 +6146,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"தேடல் முடிவுகள்"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"வெளிப்படையான தேடல் முடிவுகளை ஃபில்டர் செய்தல்"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# ஆப்ஸில்}other{# ஆப்ஸில்}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"மேலும் அறிக"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"இந்த அமைப்புகள் ஆஃப்                   செய்யப்பட்டிருந்தாலும், பிற கணக்கு அமைப்புகளில் பயன்படுத்தப்படலாம்."</string>

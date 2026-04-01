@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"ನೀವು WEP ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಕನೆಕ್ಟ್ ಆಗಿದ್ದೀರಿ. ನೀವು ಈ ನೆಟ್‌ವರ್ಕ್‌ಗಳಿಗೆ ಅನುಮತಿ ನೀಡುವುದನ್ನು ನಿಲ್ಲಿಸಿದರೆ, ನೀವು ಡಿಸ್‌ಕನೆಕ್ಟ್ ಆಗುತ್ತೀರಿ."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"ಸುಧಾರಿತ ಆಯ್ಕೆಗಳು"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"ಡ್ರಾಪ್-ಡೌನ್ ಪಟ್ಟಿಯ ಸುಧಾರಿತ ಆಯ್ಕೆಗಳು"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"ವಿಸ್ತೃತಗೊಳಿಸಿ"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"ಕುಗ್ಗಿಸಿ"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"ನೆಟ್‌ವರ್ಕ್‌ ಹೆಸರು*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"SSID ನಮೂದಿಸಿ"</string>
     <string name="wifi_security" msgid="9095934643631406913">"ಭದ್ರತೆ"</string>
@@ -1518,17 +1516,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM ಪಿನ್ ಅನ್ನು Android ನಿರ್ವಹಿಸುತ್ತದೆ"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ಫೋನ್ ಬಳಸಲು ಪಿನ್ ಅಗತ್ಯವಿದೆ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ಸ್ವಯಂಚಾಲಿತ SIM ರಕ್ಷಣೆಗಾಗಿ ಲಾಕ್‌ಸ್ಕ್ರೀನ್‌ ಅಗತ್ಯವಿದೆ, ಹಸ್ತಚಾಲಿತ ಮಾತ್ರ ಈಗ ಲಭ್ಯವಿದೆ"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"ಪ್ರಸ್ತುತ SIM ಪಿನ್ ಅನ್ನು ನಮೂದಿಸಿ"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"SIM ಕಾರ್ಡ್‌ನ ಪ್ರಸ್ತುತ ಪಿನ್ ಅನ್ನು ನಮೂದಿಸಿ"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ವಾಹಕದ ಡೀಫಾಲ್ಟ್ ಅನ್ನು ಬಳಸಿ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM ರಕ್ಷಣೆಯ ಮೋಡ್‌ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ಹಸ್ತಚಾಲಿತ"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ಸ್ವಯಂಚಾಲಿತ (Android-ನಿರ್ವಹಿತ)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"ಹೊಸ ಸಿಮ್‌ ಪಿನ್‌"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"ಹೊಸ SIM ಪಿನ್‌ ಅನ್ನು ದೃಢೀಕರಿಸಿ"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ಪಿನ್‌ಗಳು ಹೊಂದಾಣಿಕೆಯಾಗುವುದಿಲ್ಲ. ಹೊಸ SIM ಪಿನ್‌ ಅನ್ನು ದೃಢೀಕರಿಸಿ."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"ಪಿನ್‌ ತಪ್ಪಾಗಿದೆ. ಉಳಿದ ಪ್ರಯತ್ನಗಳು: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"SIM ಕಾರ್ಡ್‌ನ ಪ್ರಸ್ತುತ ಪಿನ್ ಕೋಡ್ ಅನ್ನು ನಮೂದಿಸಿ"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ಮೊದಲ SIM ಕಾರ್ಡ್ ಸ್ಲಾಟ್"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ಎರಡನೇ SIM ಕಾರ್ಡ್ ಸ್ಲಾಟ್"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ಮೊಬೈಲ್ ಡೇಟಾಗಾಗಿ <xliff:g id="CARRIER">%1$s</xliff:g> ಬಳಸುವುದೇ?"</string>
@@ -1624,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Android ಆವೃತ್ತಿ <xliff:g id="VERSION">%s</xliff:g> ರನ್ ಮಾಡಲು ಬಳಸುವ ಫೈಲ್‌ಗಳು ಈ ಸಿಸ್ಟಂನಲ್ಲಿವೆ"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"ಇದು ನಿಮ್ಮ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್‌ಗೆ ಅಗತ್ಯವಿರುವ ಕ್ಯಾಷ್ ಮತ್ತು ಇತರ ತಾತ್ಕಾಲಿಕ ಫೈಲ್‌ಗಳನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ. ಕಾಲಾನಂತರದಲ್ಲಿ ಬಳಸಿದ ಸಂಗ್ರಹಣೆಯ ಪ್ರಮಾಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಆದ ಬದಲಾವಣೆಗಳನ್ನು ನೀವು ಗಮನಿಸಬಹುದು."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"ಸಿಸ್ಟಂ"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"ಅತಿಥಿ ಮೋಡ್ ಬಳಕೆದಾರರು SD ಕಾರ್ಡ್‌ಗಳನ್ನು ಫಾರ್ಮ್ಯಾಟ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> ಅನ್ನು ಫಾರ್ಮ್ಯಾಟ್ ಮಾಡಲಾಗುತ್ತಿದೆ…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g> ಫಾರ್ಮ್ಯಾಟ್ ಆಗುತ್ತಿರುವಾಗ ಅದನ್ನು ತೆಗೆದುಹಾಕಬೇಡಿ."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ಫಾರ್ಮ್ಯಾಟ್ ಮಾಡಲಾಗಿದೆ"</string>
@@ -4614,16 +4622,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ಈ ಸಾಧನ ಅಥವಾ ಕನೆಕ್ಟ್ ಮಾಡಿದ ಶೇಖರಣಾ ವಾಲ್ಯೂಮ್‌ಗಳಲ್ಲಿ ಎಲ್ಲಾ ಫೈಲ್‌ಗಳನ್ನು ಓದಲು, ಮಾರ್ಪಡಿಸಲು ಮತ್ತು ಅಳಿಸಲು ಈ ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ. ಅನುಮತಿಸಿದರೆ, ಬಳಕೆದಾರರ ಪೂರ್ವಾನುಮತಿ ಇಲ್ಲದೆ ಆ್ಯಪ್‌ಗಳು ಫೈಲ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಬಹುದು."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ಎಲ್ಲಾ ಫೈಲ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಬಹುದು"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ಈ ಆ್ಯಪ್‌ಗೆ ಇತರ ಆ್ಯಪ್‌ಗಳು ಹಿನ್ನೆಲೆಯಲ್ಲಿರುವಾಗಲೂ ಸಹ ಅವುಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ಅನುಮತಿಗಳಲ್ಲಿ ನೀವು &lt;strong&gt;ಯಾವಾಗಲೂ ಅನುಮತಿಸಿ&lt;/strong&gt; ಎಂಬುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಇಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ. ನೀವು &lt;strong&gt;ಈ ಬಾರಿ ಮಾತ್ರ&lt;/strong&gt; ಎಂಬುದಾಗಿ ಅನುಮತಿಸಿದ ಅಥವಾ ಅನುಮತಿಸದ ಆ್ಯಪ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"ನೀವು ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಅನ್ನು ಅನುಮತಿಸದಿದ್ದರೆ, <xliff:g id="ID_2">%1$s</xliff:g> ಗೆ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ಗಳ ಜೊತೆ ಇತರ ವಿಧಾನಗಳಲ್ಲಿ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಆಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ಈ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೀವು ಆ್ಯಪ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿದಾಗ, <xliff:g id="ID_2">%1$s</xliff:g> ಗೆ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ಗಳ ಜೊತೆ ಇತರ ವಿಧಾನಗಳಲ್ಲಿ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಆಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ಇತರ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್‌ನೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸುವ ಮೂಲಕ ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ಪ್ರತಿ ಬಾರಿ ಕೇಳಿ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ಯಾವಾಗಲೂ ಅನುಮತಿಸಿ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ಅನುಮತಿಸಬೇಡಿ"</string>
@@ -4641,10 +4646,10 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಬಳಸಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಮಾತ್ರ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಬಳಸಬಲ್ಲದು"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ಅಸಿಸ್ಟೆಂಟ್ ಅನ್ನು ಬದಲಾಯಿಸಿ"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3654765139735229178">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಈ ಆ್ಯಪ್‌ಗಳಿಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಅನ್ನು ಬಳಸಬಲ್ಲ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ನೀವು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿಲ್ಲ"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಅನ್ನು ಬಳಸಬಲ್ಲ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ನೀವು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿಲ್ಲ"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, <xliff:g id="ID_1">%1$s</xliff:g> ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಈ ಆ್ಯಪ್‌ಗಳಿಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ಫುಲ್ ಸ್ಕ್ರೀನ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ಈ ಆ್ಯಪ್‌ನಿಂದ ಫುಲ್-ಸ್ಕ್ರೀನ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ಸಾಧನ ಲಾಕ್ ಆಗಿರುವಾಗ ಫುಲ್ ಸ್ಕ್ರೀನ್ ಅನ್ನು ಆವರಿಸಿಕೊಳ್ಳುವ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ತೋರಿಸಲು ಈ ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ. ಅಲಾರಾಂಗಳು, ಒಳಬರುವ ಕರೆಗಳು ಅಥವಾ ಇತರ ತುರ್ತಿನ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಹೈಲೈಟ್ ಮಾಡಲು ಆ್ಯಪ್‌ಗಳು ಇವುಗಳನ್ನು ಬಳಸಬಹುದು."</string>
@@ -5201,8 +5206,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"ಪ್ರಾಯೋಗಿಕ: ANGLE ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"ಎಚ್ಚರಿಕೆ: ANGLE ಅನ್ನು ಡೀಫಾಲ್ಟ್ OpenGL ES ಡ್ರೈವರ್ ಆಗಿ ಸಕ್ರಿಯಗೊಳಿಸಿ. ಈ ಫೀಚರ್ ಪ್ರಯೋಗದಲ್ಲಿದೆ ಮತ್ತು ಇದು ಕೆಲವು ಕ್ಯಾಮರಾ ಹಾಗೂ ವೀಡಿಯೊ ಆ್ಯಪ್‌ಗಳ ಜೊತೆ ಹೊಂದಾಣಿಕೆಯಾಗದಿರಬಹುದು. ಸ್ವಿಚ್ ಅನ್ನು ಆನ್ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಸಾಧನದ ಡೇಟಾವನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡಿ"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"ಸಿಸ್ಟಂ OpenGL ES ಡ್ರೈವರ್ ಅನ್ನು ಬದಲಾಯಿಸಲು ರೀಬೂಟ್ ಮಾಡುವ ಅಗತ್ಯವಿದೆ. ರೀಬೂಟ್ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಸಾಧನದ ಡೇಟಾವನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡಿ. ರೀಬೂಟ್ ವಿಫಲವಾದರೆ, ಸಾಧನವನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ನಿಮಗೆ ಫ್ಯಾಕ್ಟರಿ ರೀಸೆಟ್ ಮಾಡುವ ಅಗತ್ಯವಿದೆ"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ಆ್ಯಪ್‌ ಹೊಂದಾಣಿಕೆಗೆ ಬದಲಾವಣೆಗಳು"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"ಆ್ಯಪ್ ಹೊಂದಾಣಿಕೆ ಬದಲಾವಣೆಗಳನ್ನು ಟಾಗಲ್ ಮಾಡಿ"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ಸಕ್ರಿಯಗೊಳಿಸಲಾದ ಬದಲಾವಣೆಗಳ ಡೀಫಾಲ್ಟ್"</string>
@@ -5829,8 +5836,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"ಆ್ಯಪ್‌ ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ಕಳೆದ # ತಿಂಗಳಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು}one{ಕಳೆದ # ತಿಂಗಳಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು}other{ಕಳೆದ # ತಿಂಗಳಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# ತಿಂಗಳ ಹಿಂದೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿದೆ}one{# ತಿಂಗಳುಗಳ ಹಿಂದೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿದೆ}other{# ತಿಂಗಳುಗಳ ಹಿಂದೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿದೆ}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"ಸ್ಕ್ರೀನ್ ಆ್ಯಕ್ಸೆಸ್"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"ಪ್ರೊಆ್ಯಕ್ಟಿವ್ ಅಸಿಸ್ಟ್"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"ಸಲಹೆಗಳನ್ನು ರಚಿಸಲು ಈ ಆ್ಯಪ್ ಮಾಹಿತಿಯನ್ನು ಕೊಡುಗೆ ನೀಡಬಹುದೇ ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ದೃಶ್ಯಾನುಪಾತ"</string>
@@ -5851,8 +5857,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"ನೀವು ದೃಶ್ಯಾನುಪಾತವನ್ನು ಬದಲಾಯಿಸಿದಾಗ ಆ್ಯಪ್ ಮರುಪ್ರಾರಂಭವಾಗುತ್ತದೆ. ಸೇವ್ ಮಾಡದಿರುವ ಬದಲಾವಣೆಗಳನ್ನು ನೀವು ಕಳೆದುಕೊಳ್ಳಬಹುದು. ಕೆಲವು ಆ್ಯಪ್‌ಗಳನ್ನು ನಿರ್ದಿಷ್ಟ ದೃಶ್ಯಾನುಪಾತಗಳಿಗಾಗಿ ಆಪ್ಟಿಮೈಸ್ ಮಾಡಿಲ್ಲದಿರಬಹುದು."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"ಅನುಭವ"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Virtual ಗೇಮ್‌ಪ್ಯಾಡ್‌"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"ಬದಲಾವಣೆಗಳನ್ನು ದೃಢೀಕರಿಸಲು ನಿಮ್ಮ ಗೇಮ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಸೆನ್ಸರ್"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"ಫ್ಲ್ಯಾಶ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ಫ್ಲ್ಯಾಶ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳ ಕುರಿತು"</string>
@@ -6102,6 +6107,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳು"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"ಅಶ್ಲೀಲ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# ಆ್ಯಪ್‌ನಲ್ಲಿ}one{# ಆ್ಯಪ್‌ಗಳಲ್ಲಿ}other{# ಆ್ಯಪ್‌ಗಳಲ್ಲಿ}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಆಫ್ ಆಗಿರುವಾಗ, ಇತರ ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಇನ್ನೂ ಅನ್ವಯಿಸಬಹುದು."</string>

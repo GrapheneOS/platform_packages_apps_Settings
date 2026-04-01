@@ -1516,17 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN managed by Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"PIN required to use phone"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Lockscreen required for automatic SIM protection, manual only available now"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Enter current SIM PIN"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Enter the SIM card current PIN"</string>
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Enter PIN to turn on SIM lock"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Enter your SIM PIN to continue"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Enter PIN to turn off SIM lock"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Use carrier default"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Choose SIM protection mode"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manual"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automatic (Android-managed)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"New SIM PIN"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Confirm new SIM PIN"</string>
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Set a new SIM PIN"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN must be 4 to 8 digits"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Re-enter your SIM PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINs do not match. Confirm the new SIM PIN."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Wrong PIN. Attempts remaining: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Enter the current PIN code of the SIM card"</string>
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Enter a PIN code for the SIM card"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"First SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Second SIM card slot"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Use <xliff:g id="CARRIER">%1$s</xliff:g> for mobile data?"</string>
@@ -1622,7 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"System includes files used to run Android version <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"This includes cache and other temporary files that are needed by your operating system. You may notice changes to the amount of storage used over time."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"System"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Guest mode users cannot format SD cards"</string>
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"Only admins can format SD cards"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Formatting <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Don’t remove the <xliff:g id="NAME">^1</xliff:g> while it’s being formatted."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> formatted"</string>
@@ -2295,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notifications"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Quick settings"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Note"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Peek/unpeek desktop"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Choose a shortcut for the <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"bottom-left corner"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"bottom-right corner"</string>
@@ -4636,7 +4637,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> can’t use screen automation"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Only your default digital assistant can use screen automation"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Change assistant"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3654765139735229178">"These apps can see and interact with the screen content of apps you’ve allowed, to help you complete tasks."</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"These apps can see and interact with the screen content of apps you’ve allowed to help you complete tasks."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"You haven’t installed any apps that can use screen automation"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"These apps can see and interact with <xliff:g id="ID_1">%1$s</xliff:g> screen content to help you complete tasks."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Full-screen notifications"</string>
@@ -5195,8 +5196,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Experimental: Enable ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Warning: Enable ANGLE as default OpenGL ES driver. This feature is in experiment and may not be compatible with some camera and video apps. Please backup your device data before turning on the switch"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"A reboot is required to change the system OpenGL ES driver. Please back up your device data before rebooting. In case the reboot failed, you need a factory reset to restore the device"</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Warning: ANGLE will be set as the default OpenGL ES driver. This feature is experimental and may not be compatible with some camera or video apps. Back up any important data before turning this on."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"To change the system OpenGL ES driver, the device will restart. Back up any important data before restarting. If restarting fails, a factory reset will be needed to use the device."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"App Compatibility Changes"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Toggle app compatibility changes"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Default enabled changes"</string>
@@ -6093,6 +6094,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Search results"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Filter out explicit search results"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{On # app}other{On # apps}}"</string>
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{With # app}other{With # apps}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Learn more"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"When these settings are off, other account settings may still apply."</string>

@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Je bent verbonden met een WEP-netwerk. Als je deze netwerken niet meer toestaat, wordt de verbinding verbroken."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Geavanceerde opties"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Dropdownmenu \'Geavanceerde opties\'"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"uitvouwen"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"samenvouwen"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Netwerknaam*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Voer de SSID in"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Beveiliging"</string>
@@ -1518,21 +1516,28 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Pincode voor simkaart beheerd door Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Pincode vereist voor gebruik van telefoon"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Vergrendelscherm vereist voor automatische simkaartbeveiliging, nu alleen handmatig beschikbaar"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Voer huidige pincode van simkaart in"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Voer de huidige pincode van de simkaart in"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Standaard van provider gebruiken"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Simkaartbeveiligingsmodus kiezen"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Handmatig"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automatisch (beheerd door Android)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"Nieuwe pincode voor simkaart"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Nieuwe pincode voor simkaart bevestigen"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"De pincodes komen niet overeen. Bevestig de nieuwe pincode voor de simkaart."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Onjuiste pincode. Resterende pogingen: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Voer de huidige pincode van de simkaart in"</string>
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
     <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Eerste simkaartsleuf"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Tweede simkaartsleuf"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"<xliff:g id="CARRIER">%1$s</xliff:g> gebruiken voor mobiele data?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Je gebruikt <xliff:g id="CARRIER2_0">%2$s</xliff:g> voor mobiele data. Als je overschakelt naar <xliff:g id="CARRIER1">%1$s</xliff:g>, wordt <xliff:g id="CARRIER2_1">%2$s</xliff:g> niet meer gebruikt voor mobiele data."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> gebruiken"</string>
@@ -1626,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Systeem bevat bestanden die worden gebruikt voor Android-versie <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Dit omvat bestanden in het cachegeheugen en andere tijdelijke bestanden die nodig zijn voor je besturingssysteem. Misschien merk je in de loop van de tijd veranderingen op in de hoeveelheid gebruikte opslagruimte."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Systeem"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Gebruikers van de gastmodus kunnen geen SD-kaarten formatteren"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> formatteren…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Verwijder de <xliff:g id="NAME">^1</xliff:g> niet tijdens het formatteren."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> is geformatteerd"</string>
@@ -2211,31 +2217,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Pas de acties aan die worden geactiveerd door de knoppen van je controller"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Knoppen"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Richting"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"A-knop"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"B-knop"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"X-knop"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Y-knop"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"L1-knop"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"R1-knop"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"L2-knop"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"R2-knop"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Klikken met de linkerstick"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Klikken met de rechterstick"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"D-pad"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Linkerstick"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Rechterstick"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Naar standaard resetten"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Naar standaard resetten?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Al je controllerinstellingen worden teruggezet op de standaardwaarden"</string>
@@ -3653,12 +3647,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"Apparaat"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, toetsenbord, scherm, geluid"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Helderheid, kleur, donker thema, vergrendelscherm, tekst"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Helderheid, kleur, donker thema, vergrendelscherm, tekst, aanraking"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Helderheid, kleur, donker thema, vergrendelscherm, tekst, verbonden scherm"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Helderheid, kleur, donker thema, vergrendelscherm, tekst, aanraking, verbonden scherm"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Toetsenbordselectie, tools"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Cursorsnelheid, knopaanpassing, scrollen"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Volume, speakers, microfoons"</string>
@@ -4631,53 +4622,34 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sta toe dat deze app alle bestanden op dit apparaat of gekoppelde opslagvolumes kan lezen, aanpassen of verwijderen. Als je dit toestaat, kan de app zonder jouw medeweten toegang tot bestanden krijgen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mag toegang tot alle bestanden hebben"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Schermautomatisering"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Deze app kan de schermcontent van andere apps bekijken en er interactie mee hebben om je te helpen taken uit te voeren, zelfs als de apps op de achtergrond worden uitgevoerd."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> kan de schermcontent van apps die je hebt toegestaan, bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier worden apps getoond waarvoor je &lt;strong&gt;Altijd toestaan&lt;/strong&gt; in de rechten hebt gekozen. Apps die je &lt;strong&gt;Alleen deze keer&lt;/strong&gt; hebt toegestaan of niet hebt toegestaan, worden niet getoond."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Als je schermautomatisering niet toestaat, kan <xliff:g id="ID_1">%1$s</xliff:g> nog steeds op andere manieren interactie hebben met apps die zijn verbonden met <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Als je een app op dit scherm verwijdert, kan <xliff:g id="ID_1">%1$s</xliff:g> nog steeds op andere manieren interactie hebben met apps die zijn verbonden met <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Sta apps toe om je te helpen taken uit te voeren door interactie te hebben met de schermcontent van andere apps"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Sta apps toe om schermcontent te bekijken en er interactie mee te hebben om je te helpen taken uit te voeren"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Altijd vragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Altijd toestaan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Niet toestaan"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps die je hebt toegestaan"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Je hebt nog geen apps toegestaan"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Alleen de app die je als je standaard digitale assistent hebt ingesteld, kan schermautomatisering gebruiken."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App verwijderd"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps verwijderd"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellingen"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app toegestaan}other{# apps toegestaan}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app toegestaan}other{# apps toegestaan}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Geen apps toegestaan"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle apps verwijderen"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standaard digitale assistent"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> kan schermautomatisering niet gebruiken"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Alleen je standaard digitale assistent kan schermautomatisering gebruiken"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Assistent wijzigen"</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Je hebt geen apps geïnstalleerd die schermautomatisering kunnen gebruiken"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Deze apps kunnen de schermcontent van <xliff:g id="ID_1">%1$s</xliff:g> bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Meldingen op volledig scherm"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Meldingen op volledig scherm van deze app toestaan"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Sta toe dat deze app meldingen op het volledige scherm toont als het apparaat is vergrendeld. Apps kunnen zo wekkers, inkomende gesprekken of andere urgente meldingen onder de aandacht brengen."</string>
@@ -5234,8 +5206,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Experimenteel: ANGLE aanzetten"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Waarschuwing: Zet ANGLE aan als standaard OpenGL ES-stuurprogramma. Deze functie is in een experimentele fase en werkt misschien niet met bepaalde camera- en video-apps. Maak een back-up van je apparaatgegevens voordat je de schakelaar aanzet."</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Je moet opnieuw opstarten om het OpenGL ES-stuurprogramma van het systeem te wijzigen. Maak een back-up van je apparaatgegevens voordat je opnieuw opstart. Als het opnieuw opstarten is mislukt, moet je de fabrieksinstellingen terugzetten om het apparaat te herstellen."</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"App-compatibiliteitswijzigingen"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Zet app-compatibiliteitswijzigingen aan of uit"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Standaard aangezette wijzigingen"</string>
@@ -5862,8 +5836,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"App verwijderen"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps in de afgelopen # maand geïnstalleerd}other{Apps in de afgelopen # maanden geïnstalleerd}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps meer dan # maand geleden geïnstalleerd}other{Apps meer dan # maanden geleden geïnstalleerd}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"Schermtoegang"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"Proactieve hulp"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Kies of deze app informatie mag bijdragen om suggesties te genereren"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Beeldverhouding"</string>
@@ -5884,8 +5857,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"De app wordt opnieuw opgestart als je de beeldverhouding wijzigt. Niet-opgeslagen wijzigingen kunnen verloren gaan. Sommige apps zijn misschien niet geoptimaliseerd voor bepaalde beeldverhoudingen."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Functionaliteit"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Virtuele gamepad"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"Start je game opnieuw op om de wijzigingen te bevestigen"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Vingerafdruksensor"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Meldingen met flits"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Over meldingen met flits"</string>
@@ -6134,6 +6106,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Zoekresultaten"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Expliciete zoekresultaten filteren"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Op # app}other{Op # apps}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Meer informatie"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Als deze instellingen uitstaan, kunnen er nog steeds andere accountinstellingen van toepassing zijn."</string>

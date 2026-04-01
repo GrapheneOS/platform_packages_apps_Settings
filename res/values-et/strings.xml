@@ -1516,17 +1516,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-i PIN-koodi haldab Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Telefoni kasutamiseks on vaja PIN-koodi"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automaatse SIM-kaardi kaitse jaoks on vaja lukustuskuva, praegu on saadaval ainult käsitsi määratav kaitse."</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"Sisestage praegune SIM-i PIN-kood"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"Sisestage SIM-kaardi praegune PIN-kood"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Kasuta operaatori vaikeseadet"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Valige SIM-kaardi kaitse režiim"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Käsitsi"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automaatne (Androidi hallatav)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"SIM-kaardi uus PIN-kood"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Kinnitage uus SIM-kaardi PIN-kood"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-koodid ei ühti. Kinnitage uus SIM-i PIN-kood."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Vale PIN-kood. Jäänud katsete arv: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"Sisestage SIM-kaardi praegune PIN-kood"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
     <skip />
     <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
@@ -1624,7 +1633,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Jaotis Süsteem hõlmab Androidi versiooni <xliff:g id="VERSION">%s</xliff:g> käitamiseks vajalikke faile"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"See hõlmab vahemälu ja teisi teie operatsioonisüsteemi puhul vajalikke ajutisi faile. Aja jooksul võite märgata kasutatavas salvestusruumi mahus muudatusi."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Süsteem"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Külalisrež. kasutajad ei saa SD-kaarte vormindada"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Üksuse <xliff:g id="NAME">^1</xliff:g> vormindamine …"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Ärge eemaldage üksust <xliff:g id="NAME">^1</xliff:g> vormindamise ajal."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> on vormindatud"</string>
@@ -2238,8 +2248,7 @@
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Kas lähtestada vaikeseadetele?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Kõik teie kontrolleri seaded lähtestatakse vaikeväärtustele."</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"Lähtesta"</string>
-    <!-- no translation found for game_controller_remapping_preference_content_description (4483442504610146166) -->
-    <skip />
+    <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"praegu määratud väärtusele <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g>"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"Puuteplaat"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Puuteplaat ja hiir"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Hiir"</string>
@@ -2445,10 +2454,8 @@
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Funktsiooni märgistamised"</string>
     <string name="bt_stack_log_level" msgid="6527899271926969296">"Luba Bluetoothi virna logi"</string>
     <string name="bt_stack_log_level_summary" msgid="3769107713334448285">"Muuda Bluetoothi virnalogimise logitaset (pärast selle seade muutmist lülitage Bluetooth sisse)"</string>
-    <!-- no translation found for bt_hci_snoop_log_socket_title (8799637279242376944) -->
-    <skip />
-    <!-- no translation found for bt_hci_snoop_log_socket_summary (4349486848576844956) -->
-    <skip />
+    <string name="bt_hci_snoop_log_socket_title" msgid="8799637279242376944">"Bluetoothi HCI jälgimislogi pistikupesa"</string>
+    <string name="bt_hci_snoop_log_socket_summary" msgid="4349486848576844956">"Bluetoothi HCI jälgimislogi kättesaadavaks muutmine kohalikus pistikupesas"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_title" msgid="401330708633716596">"Bluetooth HCI jälgimise logi filtreerimine"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_summary" msgid="1319792184194176235">"Filtrite määramine"</string>
     <string name="bt_hci_snoop_log_filters_dashboard_footer" msgid="4158945851818483666">"Muudatuste jõustumiseks keelake ja lubage Bluetooth"</string>
@@ -4670,7 +4677,7 @@
     <skip />
     <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
     <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
     <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
     <skip />
@@ -5231,8 +5238,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Katseline: luba ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Hoiatus: selle seadega lubate ANGLE-i OpenGL ES-i vaikedraiverina. See funktsioon on katseline ning ei pruugi mõne kaamera- ja videorakendusega ühilduda. Enne sisselülitamist varundage oma seadme andmed."</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Süsteemi OpenGL ES-i draiveri muutmiseks on vajalik taaskäivitamine. Enne taaskäivitamist varundage oma seadme andmed. Kui taaskäivitamine ebaõnnestub, peate seadme taastamiseks selle tehaseseadetele lähtestama."</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Rakenduste ühilduvuse muudatused"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Rakenduse ühilduvuse muudatuste lüliti"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Vaikimisi lubatud rakenduste muudatused"</string>
@@ -6129,6 +6138,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Otsingutulemused"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Vulgaarsete otsingutulemuste filtreerimine"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# rakenduses}other{# rakenduses}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Lisateave"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kui need seaded on välja lülitatud, võivad muud konto seaded siiski kehtida."</string>

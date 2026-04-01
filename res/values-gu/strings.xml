@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"તમે કોઈ WEP નેટવર્ક સાથે કનેક્ટેડ છો. જો તમે આ નેટવર્કને મંજૂરી આપવાનું રોકો, તો તમે ડિસ્કનેક્ટ થઈ જશો."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"વિગતવાર વિકલ્પો"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"વિગતવાર વિકલ્પોની ડ્રૉપ-ડાઉન સૂચિ"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"મોટું કરો"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"નાનું કરો"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"નેટવર્કનું નામ*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"SSID દાખલ કરો"</string>
     <string name="wifi_security" msgid="9095934643631406913">"સુરક્ષા"</string>
@@ -1518,21 +1516,28 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android દ્વારા મેનેજ કરવામાં આવતો સિમ કાર્ડનો પિન"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ફોનનો ઉપયોગ કરવા માટે પિન હોવો જરૂરી છે"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"સિમ કાર્ડના ઑટોમૅટિક સંરક્ષણ માટે લૉકસ્ક્રીન જરૂરી છે, હાલમાં માત્ર મેન્યુઅલ સંરક્ષણ ઉપલબ્ધ છે"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"વર્તમાન સિમ કાર્ડનો પિન દાખલ કરો"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"સિમ કાર્ડનો વર્તમાન પિન દાખલ કરો"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ડિફૉલ્ટ મોબાઇલ ઑપરેટરનો ઉપયોગ કરો"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"સિમ કાર્ડ સંરક્ષણ મોડ પસંદ કરો"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"મેન્યુઅલ"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ઑટોમૅટિક (Android દ્વારા મેનેજ કરવામાં આવે છે)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"નવો સિમ કાર્ડ પિન"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"નવો સિમ કાર્ડ પિન કન્ફર્મ કરો"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"પિન મેળ ખાતા નથી. નવો સિમ કાર્ડ પિન કન્ફર્મ કરો."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"ખોટો પિન. બાકી રહેલા પ્રયાસો: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"સિમ કાર્ડનો વર્તમાન પિન કોડ દાખલ કરો"</string>
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
     <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"પહેલા સિમ કાર્ડનો સ્લૉટ"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"બીજા સિમ કાર્ડનો સ્લૉટ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"મોબાઇલ ડેટા માટે <xliff:g id="CARRIER">%1$s</xliff:g>નો ઉપયોગ કરીએ?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"તમે મોબાઇલ ડેટા માટે <xliff:g id="CARRIER2_0">%2$s</xliff:g>નો ઉપયોગ કરી રહ્યા છો. જો તમે બદલીને <xliff:g id="CARRIER1">%1$s</xliff:g> કરશો, તો મોબાઇલ ડેટા માટે <xliff:g id="CARRIER2_1">%2$s</xliff:g>નો ઉપયોગ નહીં થઈ શકે."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g>નો ઉપયોગ કરો"</string>
@@ -1626,7 +1631,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"સિસ્ટમમાં એવી ફાઇલો છે કે જેનો ઉપયોગ Android વર્ઝન <xliff:g id="VERSION">%s</xliff:g> ચલાવવા માટે કરવામાં આવે છે"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"આમાં કૅશ મેમરીમાંની અને અન્ય હંગામી ફાઇલોનો સમાવેશ થાય છે, જેની તમારી ઑપરેટિંગ સિસ્ટમને જરૂર છે. તમે સમય જતાં વપરાતા સ્ટોરેજની માત્રામાં ફેરફાર જોશો."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"સિસ્ટમ"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"અતિથિ મોડના વપરાશકર્તાઓ SD કાર્ડ ફૉર્મેટ ન કરી શકે"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> ને ફોર્મેટ કરી રહ્યાં છે…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g>ને તે ફોર્મેટ થઈ રહ્યું હોય તે વખતે દૂર કરશો નહીં."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ફોર્મેટ કર્યું"</string>
@@ -2211,31 +2217,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"તમારા નિયંત્રકના બટન દ્વારા ટ્રિગર થતી ક્રિયાઓને કસ્ટમાઇઝ કરો"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"બટન"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"દિશાનિર્દેશો"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"A બટન"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"B બટન"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"X બટન"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Y બટન"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"L1 બટન"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"R1 બટન"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"L2 બટન"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"R2 બટન"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"ડાબી સ્ટિક ક્લિક"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"જમણી સ્ટિક ક્લિક"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"ડી-પૅડ"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"ડાબી સ્ટિક"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"જમણી સ્ટિક"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"ડિફૉલ્ટ પર રીસેટ કરો"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"ડિફૉલ્ટ પર રીસેટ કરીએ?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"તમારા કન્ટ્રોલરના બધા સેટિંગ ડિફૉલ્ટ પર રીસેટ કરવામાં આવશે"</string>
@@ -3653,12 +3647,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"ડિવાઇસ"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ટચપૅડ, કીબોર્ડ, ડિસ્પ્લે, સાઉન્ડ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"બ્રાઇટનેસ, રંગ, ડાર્ક થીમ, લૉક સ્ક્રીન, ટેક્સ્ટ"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"બ્રાઇટનેસ, રંગ, ડાર્ક થીમ, લૉક સ્ક્રીન, ટેક્સ્ટ, ટચ"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"બ્રાઇટનેસ, રંગ, ડાર્ક થીમ, લૉક સ્ક્રીન, ટેક્સ્ટ, કનેક્ટેડ ડિસ્પ્લે"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"બ્રાઇટનેસ, રંગ, ડાર્ક થીમ, લૉક સ્ક્રીન, ટેક્સ્ટ, ટચ, કનેક્ટેડ ડિસ્પ્લે"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"કીબોર્ડની પસંદગી, ટૂલ"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"કર્સરની સ્પીડ, બટન કસ્ટમાઇઝેશન, સ્ક્રોલિંગ"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"વૉલ્યૂમ, સ્પીકર, માઇક્રોફોન"</string>
@@ -4631,53 +4622,34 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"આ ઍપને આ ડિવાઇસ અથવા કોઈપણ કનેક્ટેડ સ્ટોરેજ વૉલ્યૂમ પરની બધી ફાઇલો વાંચવા, ફેરફાર કરવા અને ડિલીટ કરવાની મંજૂરી આપો. જો મંજૂરી આપવામાં આવે, તો ઍપ તમને જાણ કર્યા વિના ફાઇલોને ઍક્સેસ કરી શકે છે."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"બધી ફાઇલો ઍક્સેસ કરી શકે છે"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"સ્ક્રીન ઑટોમેશન"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"જ્યારે ઍપ બૅકગ્રાઉન્ડમાં હોય ત્યારે પણ, કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે આ ઍપ અન્ય ઍપની સ્ક્રીન પરનું કન્ટેન્ટ જોઈ શકશે અને તેની સાથે ક્રિયાપ્રતિક્રિયા કરી શકશે."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે <xliff:g id="ID_1">%1$s</xliff:g> તમે મંજૂરી આપેલી ઍપની સ્ક્રીન પરનું કન્ટેન્ટ જોઈ શકે છે અને તેની સાથે ક્રિયાપ્રતિક્રિયા કરી શકે છે."</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"જે ઍપ માટે તમે પરવાનગીઓમાં &lt;strong&gt;હંમેશાં માટે મંજૂરી આપો&lt;/strong&gt; પસંદ કર્યું છે તે અહીં બતાવવામાં આવે છે. તમે &lt;strong&gt;માત્ર આ વખતે&lt;/strong&gt; મંજૂરી આપેલી અથવા મંજૂરી ન આપેલી ઍપ બતાવવામાં આવતી નથી."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"જો તમે સ્ક્રીન ઑટોમેશનને મંજૂરી ન આપો, તો પણ <xliff:g id="ID_1">%1$s</xliff:g> અન્ય રીતે <xliff:g id="ID_2">%1$s</xliff:g> સાથે કનેક્ટ થયેલી ઍપ સાથે ક્રિયાપ્રતિક્રિયા કરી શકે છે."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"જ્યારે તમે આ સ્ક્રીન પરથી કોઈ ઍપ કાઢી નાખો, ત્યારે પણ <xliff:g id="ID_1">%1$s</xliff:g> અન્ય રીતે <xliff:g id="ID_2">%1$s</xliff:g> સાથે કનેક્ટ થયેલી ઍપ સાથે ક્રિયાપ્રતિક્રિયા કરી શકે છે."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"અન્ય ઍપના સ્ક્રીન કન્ટેન્ટ સાથે ક્રિયાપ્રતિક્રિયા કરીને કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે ઍપને મંજૂરી આપો"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે, ઍપને સ્ક્રીન પરનું કન્ટેન્ટ જોવાની અને તેની સાથે ક્રિયાપ્રતિક્રિયા કરવાની મંજૂરી આપો"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"દર વખતે પૂછો"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"હંમેશાં મંજૂરી આપો"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"મંજૂરી આપશો નહીં"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"તમે મંજૂરી આપેલી ઍપ"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"તમે હજી સુધી કોઈ ઍપને મંજૂરી આપી નથી"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"તમે તમારી ડિફૉલ્ટ ડિજિટલ આસિસ્ટન્ટ તરીકે સેટ કરેલી ઍપ જ સ્ક્રીન ઑટોમેશનનો ઉપયોગ કરી શકે છે."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ઍપ કાઢી નાખવામાં આવી છે"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"બધી ઍપ કાઢી નાખવામાં આવી"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"આસિસ્ટન્ટના સેટિંગ"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 ઍપને મંજૂરી છે}one{# ઍપને મંજૂરી છે}other{# ઍપને મંજૂરી છે}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ઍપને મંજૂરી છે}one{# ઍપને મંજૂરી છે}other{# ઍપને મંજૂરી છે}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"કોઈ ઍપને મંજૂરી નથી"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"બધી ઍપ કાઢી નાખો"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ડિફૉલ્ટ ડિજિટલ આસિસ્ટન્ટ"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> સ્ક્રીન ઑટોમેશનનો ઉપયોગ કરી શકશે નહીં"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"માત્ર તમારું ડિફૉલ્ટ ડિજિટલ આસિસ્ટન્ટ સ્ક્રીન ઑટોમેશનનો ઉપયોગ કરી શકે છે"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"આસિસ્ટન્ટ બદલો"</string>
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"તમે સ્ક્રીન ઑટોમેશનનો ઉપયોગ કરી શકે તેવી કોઈ ઍપ ઇન્સ્ટૉલ કરી નથી"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે, આ ઍપ <xliff:g id="ID_1">%1$s</xliff:g>ની સ્ક્રીન પરનું કન્ટેન્ટ જોઈ શકશે અને તેની સાથે ક્રિયાપ્રતિક્રિયા કરી શકશે."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"પૂર્ણ-સ્ક્રીન નોટિફિકેશન"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"આ ઍપના પૂર્ણ-સ્ક્રીન નોટિફિકેશનને મંજૂરી આપો"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"જ્યારે ડિવાઇસ લૉક કરેલું હોય, ત્યારે આ ઍપને પૂર્ણ સ્ક્રીનમાં નોટિફિકેશન બતાવવાની મંજૂરી આપો. ઍપ આનો ઉપયોગ અલાર્મ, ઇનકમિંગ કૉલ અથવા અન્ય તાકીદના નોટિફિકેશન હાઇલાઇટ કરવા માટે કરી શકે છે."</string>
@@ -5234,8 +5206,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"પ્રાયોગિક: ANGLE ચાલુ કરો"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"ચેતવણી: ANGLEને ડિફૉલ્ટ OpenGL ES ડ્રાઇવર તરીકે ચાલુ કરો. આ સુવિધા પ્રયોગાત્મક તબક્કામાં છે અને તે અમુક કૅમેરા અને વીડિયો ઍપ સાથે સુસંગત ન હોય તેવું બની શકે છે. સ્વિચ ચાલુ કરતા પહેલાં કૃપા કરીને તમારા ડિવાઇસના ડેટાનું બૅકઅપ લો"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"સિસ્ટમ OpenGL ES ડ્રાઇવરને બદલવા માટે રીબૂટ કરવું જરૂરી છે. રીબૂટ કરતા પહેલાં, કૃપા કરીને તમારા ડિવાઇસના ડેટાનું બૅકઅપ લો. જો રીબૂટ કરવાનું નિષ્ફળ જાય, તો ડિવાઇસને રિસ્ટોર કરવા માટે તમારે ફેક્ટરી રીસેટ કરવું જરૂરી છે"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ઍપની સુસંગતતામાં ફેરફારો"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"ઍપ સુસંગતતાના ફેરફારો ટૉગલ કરો"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ડિફૉલ્ટ રીતે ચાલુ કરેલા ફેરફારો"</string>
@@ -5862,8 +5836,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"ઍપ અનઇન્સ્ટૉલ કરો"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{છેલ્લા # મહિનામાં ઇન્સ્ટૉલ કરેલી ઍપ}one{છેલ્લા # મહિનામાં ઇન્સ્ટૉલ કરેલી ઍપ}other{છેલ્લા # મહિનામાં ઇન્સ્ટૉલ કરેલી ઍપ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# મહિના કરતાં વધુ સમય પહેલાં ઇન્સ્ટૉલ કરેલી ઍપ}one{# મહિના કરતાં વધુ સમય પહેલાં ઇન્સ્ટૉલ કરેલી ઍપ}other{# મહિના કરતાં વધુ સમય પહેલાં ઇન્સ્ટૉલ કરેલી ઍપ}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
-    <skip />
+    <string name="ai_assist_category" msgid="6115635022788919643">"સ્ક્રીનનો ઍક્સેસ"</string>
     <string name="personal_context_title" msgid="6639623956831710453">"પ્રોઍક્ટિવ આસિસ્ટ"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"સૂચનો જનરેટ કરવા માટે આ ઍપ માહિતીનું યોગદાન આપી શકે કે નહીં તે પસંદ કરો"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"સાપેક્ષ ગુણોત્તર"</string>
@@ -5884,8 +5857,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"જ્યારે તમે સાપેક્ષ ગુણોત્તરમાં ફેરફાર કરશો ત્યારે ઍપ ફરી શરૂ થશે. તમે સાચવ્યા ન હોય એવા ફેરફારો ગુમાવો એમ બને. ચોક્કસ સાપેક્ષ ગુણોત્તર માટે કેટલીક ઍપ ઑપ્ટિમાઇઝ કરવામાં આવે નહીં એમ બની શકે છે."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"અનુભવ"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"વર્ચ્યુઅલ ગેમપૅડ"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"ફેરફારો કન્ફર્મ કરવા માટે તમારી ગેમ ફરી શરૂ કરો"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"ફિંગરપ્રિન્ટ સેન્સર"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"ફ્લૅશ નોટિફિકેશન"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ફ્લૅશ નોટિફિકેશન વિશે"</string>
@@ -6135,6 +6107,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"શોધ પરિણામો"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"અયોગ્ય શોધ પરિણામોને ફિલ્ટર કરો"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# ઍપ પર}one{# ઍપ પર}other{# ઍપ પર}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"વધુ જાણો"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"જ્યારે આ સેટિંગ બંધ હોય, ત્યારે અન્ય એકાઉન્ટ સેટિંગ હજી પણ લાગુ થઈ શકે છે."</string>

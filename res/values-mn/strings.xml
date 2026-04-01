@@ -1518,17 +1518,26 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-н ПИН-г Android-с удирддаг"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Утсыг ашиглахад ПИН шаардагдана"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM-н автомат хамгаалалтад түгжээтэй дэлгэц шаардлагатай бөгөөд одоогоор зөвхөн гараар удирдах боломжтой"</string>
-    <string name="provide_current_sim_pin_title" msgid="4164416887125189306">"SIM-н одоогийн ПИН-г оруулна уу"</string>
-    <string name="provide_current_sim_pin" msgid="2805396981527525822">"SIM картын одоогийн ПИН-г оруулна уу"</string>
+    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <skip />
+    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
+    <skip />
+    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Оператор компанийн өгөгдмөлийг ашиглах"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM-н хамгаалалтын горимыг сонгох"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Гар"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Автомат (Android-н удирддаг)"</string>
-    <string name="provide_new_sim_pin_title" msgid="7858611936347465648">"Шинэ SIM-н ПИН"</string>
-    <string name="confirm_new_sim_pin_title" msgid="8260672663421256888">"Шинэ SIM-н ПИН-г баталгаажуулах"</string>
+    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
+    <skip />
+    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
+    <skip />
+    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
+    <skip />
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ПИН-үүд тохирохгүй байна. Шинэ SIM-н ПИН-г баталгаажуулна уу."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"ПИН буруу байна. Үлдсэн оролдлогын тоо: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <string name="enter_current_sim_pin_hint" msgid="5079349481153303213">"SIM картын одоогийн ПИН кодыг оруулна уу"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <skip />
     <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
     <skip />
     <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
@@ -1626,7 +1635,8 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Систем Андройдын <xliff:g id="VERSION">%s</xliff:g> хувилбарыг ажиллуулахад ашигладаг файлуудыг агуулдаг"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Үүнд таны үйлдлийн системд шаардлагатай завсрын санах ой болон бусад түр зуурын файл багтдаг. Та цаг хугацааны явцад ашигласан хадгалах сангийн хэмжээ өөрчлөгдсөнийг анзаарч магадгүй."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Систем"</string>
-    <string name="storage_wizard_guest" msgid="5813419895687733649">"Зочны горимын хэрэглэгчид SD картыг форматлах боломжгүй"</string>
+    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
+    <skip />
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g>-ыг хэлбэршүүлж байна..."</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g>-г форматалж байх үед нэрийг бүү устгана уу."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g>-г форматаллаа"</string>
@@ -4672,7 +4682,7 @@
     <skip />
     <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
     <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3654765139735229178) -->
+    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
     <skip />
     <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
     <skip />
@@ -5234,8 +5244,10 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Туршилтын: ANGLE-г идэвхжүүлэх"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Сануулга: ANGLE-г өгөгдмөл OpenGL ES драйвер байдлаар идэвхжүүлнэ үү. Энэ онцлогийг туршиж байгаа бөгөөд зарим камер, видео апптай тохиромжгүй байж болзошгүй. Сэлгүүрийг асаахаасаа өмнө төхөөрөмжийн өгөгдлөө нөөцөлнө үү"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Системийн OpenGL ES драйверыг өөрчлөхийн тулд дахин асаах шаардлагатай. Дахин асаахаасаа өмнө төхөөрөмжийн өгөгдлөө хуулбарлана уу. Дахин асааж чадаагүй тохиолдолд та төхөөрөмжийг сэргээхийн тулд үйлдвэрийн тохиргоонд шинэчлэх шаардлагатай"</string>
+    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
+    <skip />
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Аппын тохирох байдлын өөрчлөлт"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Аппын тохирох байдлын өөрчлөлтийг идэвхгүй болгох/идэвхжүүлэх"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Өгөгдмөл тохиргоогоор идэвхжүүлсэн өөрчлөлт"</string>
@@ -6134,6 +6146,8 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Хайлтын илэрц"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Насанд хүрэгчдийн хайлтын илэрцийг шүүх"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# апп дээр}other{# апп дээр}}"</string>
+    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
+    <skip />
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Нэмэлт мэдээлэл авах"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Эдгээр тохиргоог унтраалттай үед бүртгэлийн бусад тохиргоо хэрэгжсээр байж магадгүй."</string>
