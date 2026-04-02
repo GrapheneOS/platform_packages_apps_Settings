@@ -72,6 +72,43 @@ class DateTimePolicyHelper {
         }
     }
 
+    /**
+     * Checks the auto time zone policy and sets the disabled by admin state on the preference if
+     * enforced by policy value.
+     *
+     * <p>If the policy is not enforcing, the preference will be disabled by {@link
+     * UserManager#DISALLOW_CONFIG_DATE_TIME} user restriction (if set).
+     *
+     * @param preference The preference to set the disabled by admin state on.
+     */
+    static void checkAutoTimeZonePolicyAndSetDisabledIfRequired(
+            Context context, Preference preference) {
+        final @Nullable DevicePolicyManager dpm =
+                context.getSystemService(DevicePolicyManager.class);
+        final int userId = UserHandle.myUserId();
+        if (dpm == null) {
+            Log.w(TAG, "Unable to find DevicePolicyManager for the given context");
+            return;
+        }
+
+        final RestrictedPreferenceHelper preferenceHelper =
+                getRestrictedPreferenceHelper(preference);
+        if (preferenceHelper == null) {
+            return;
+        }
+
+        EnforcingAdmin enforcingAdmin = getEnforcingAdminForAutoTimeZone(dpm, userId);
+        if (enforcingAdmin != null) {
+            preferenceHelper.setDisabledByEnforcingAdmin(enforcingAdmin);
+        } else {
+            // If no policy or policy is not enforcing, check for user restrictions. Ensure not
+            // disabled by a previous admin state.
+            preferenceHelper.setDisabledByEnforcingAdmin(null);
+            preferenceHelper.checkRestrictionAndSetDisabled(
+                    UserManager.DISALLOW_CONFIG_DATE_TIME, userId);
+        }
+    }
+
     private static @Nullable EnforcingAdmin getEnforcingAdminForAutoTime(
             DevicePolicyManager dpm, int userId) {
         final Integer autoTimePolicyValue =
@@ -88,6 +125,27 @@ class DateTimePolicyHelper {
             case PolicyIdentifier.AUTO_TIME_USER_CHOICE:
             case PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED:
             case PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED:
+            default:
+                return null;
+        }
+    }
+
+    private static @Nullable EnforcingAdmin getEnforcingAdminForAutoTimeZone(
+            DevicePolicyManager dpm, int userId) {
+        final Integer autoTimeZonePolicyValue =
+                dpm.getResolvedDeviceWidePolicy(PolicyIdentifier.AUTO_TIME_ZONE);
+        if (autoTimeZonePolicyValue == null) {
+            return null;
+        }
+        switch (autoTimeZonePolicyValue) {
+            case PolicyIdentifier.AUTO_TIME_ZONE_ENABLED:
+            case PolicyIdentifier.AUTO_TIME_ZONE_DISABLED:
+                return dpm.getEnforcingAdminsForPolicy(
+                                DevicePolicyIdentifiers.AUTO_TIMEZONE_POLICY, userId)
+                        .getMostImportantEnforcingAdmin();
+            case PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE:
+            case PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED:
+            case PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED:
             default:
                 return null;
         }
