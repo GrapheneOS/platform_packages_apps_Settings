@@ -14641,8 +14641,8 @@
 
     <!-- [CHAR LIMIT=40] Label for category for AI Assistance settings for an app. -->
     <string name="ai_assist_category">Screen access</string>
-    <!-- [CHAR LIMIT=60] Title for preference controlling app participation in Personal Context. -->
-    <string name="personal_context_title">Proactive assist</string>
+    <!-- [CHAR LIMIT=60] [SCREENSHOT=snipit/6weXHxB24rEtai9] Title for preference controlling app participation in Personal Context. -->
+    <string name="personal_context_title">Screen context</string>
     <!-- [CHAR LIMIT=NONE] Personal Context summary to toggle whether app content contributed. -->
     <string name="personal_context_switch_summary">Choose whether this app can contribute info to produce suggestions</string>
 
