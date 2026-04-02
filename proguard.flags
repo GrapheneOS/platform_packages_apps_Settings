@@ -80,3 +80,7 @@
 
 # Keep the device state AppFunction schema
 -keep class com.google.android.appfunctions.schema.common.v1.devicestate.** { *; }
+
+# Keep LockSettingsFeatureProvider used by reflection or test factories.
+-keep class com.android.settings.password.LockSettingsFeatureProvider { *; }
+-keep class com.android.settings.password.LockSettingsFeatureProviderImpl { *; }

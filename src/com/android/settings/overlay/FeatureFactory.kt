@@ -47,6 +47,7 @@ import com.android.settings.notification.syncacrossdevices.SyncAcrossDevicesFeat
 import com.android.settings.onboarding.OnboardingFeatureProvider
 import com.android.settings.overlay.FeatureFactory.Companion.setFactory
 import com.android.settings.panel.PanelFeatureProvider
+import com.android.settings.password.LockSettingsFeatureProvider
 import com.android.settings.privatespace.PrivateSpaceLoginFeatureProvider
 import com.android.settings.search.SearchFeatureProvider
 import com.android.settings.security.SecurityFeatureProvider
@@ -171,6 +172,9 @@ abstract class FeatureFactory {
 
     /** Gets implementation for Telephony related feature. */
     abstract val telephonyFeatureProvider: TelephonyFeatureProvider
+
+    /** Retrieves implementation for lock settings feature. */
+    abstract val lockSettingsFeatureProvider: LockSettingsFeatureProvider
 
     companion object {
         private var _factory: FeatureFactory? = null
