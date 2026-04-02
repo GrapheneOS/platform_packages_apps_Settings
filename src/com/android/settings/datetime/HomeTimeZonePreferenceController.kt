@@ -16,10 +16,12 @@
 
 package com.android.settings.datetime
 
+import android.app.admin.flags.Flags as AdminFlags
 import android.content.Context
 import android.provider.Settings
 import android.text.TextUtils
 import android.timezone.flags.Flags
+import androidx.preference.Preference;
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
 import com.android.settingslib.datetime.ZoneGetter
@@ -42,6 +44,14 @@ class HomeTimeZonePreferenceController(context: Context, preferenceKey: String) 
             )
         } else {
             mContext.getString(R.string.home_time_zone_summary)
+        }
+    }
+
+    override fun updateState(preference: Preference) {
+        super.updateState(preference);
+        if (AdminFlags.policyStreamliningAutoTimeZone()) {
+            DateTimePolicyHelper.checkAutoTimeZonePolicyAndSetDisabledIfRequired(
+                    mContext, preference);
         }
     }
 
