@@ -85,6 +85,11 @@
             android:title="@string/enable_16k_pages"
             android:summary="@string/enable_16k_pages_summary"/>
 
+        <SwitchPreferenceCompat
+            android:key="disable_userspace_aoa"
+            android:title="@string/disable_userspace_aoa_title"
+            android:summary="@string/disable_userspace_aoa_summary" />
+
         <Preference
             android:key="running_apps"
             android:title="@string/runningservices_settings_title"

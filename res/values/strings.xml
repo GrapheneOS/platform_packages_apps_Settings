@@ -14040,6 +14040,13 @@
     <string name="enable_16k_app_compat_title">Run app with page size compat mode</string>
     <string name="enable_16k_app_compat_details">App will be stopped and run in page size compatibility mode on 16 KB device when toggled.</string>
 
+    <!-- Title for Disable Userspace Android Open Accessory in Developer Options [CHAR LIMIT=60] -->
+    <string name="disable_userspace_aoa_title">Disable Userspace AOA</string>
+    <!-- Summary for Disable Userspace Android Open Accessory in Developer Options [CHAR LIMIT=NONE] -->
+    <string name="disable_userspace_aoa_summary">Stops the userspace Android Open Accessory daemon from managing connections. Requires a reboot to take effect.</string>
+    <!-- Dialog body text used to explain a reboot is required after modifying Userspace Android Open Accessory option. [CHAR LIMIT=NONE] -->
+    <string name="reboot_dialog_disable_userspace_aoa">A reboot is required for changes to the Userspace Android Open Accessory daemon to take effect.</string>
+
     <string name="stop_app_dlg_title">Stop app?</string>
     <!-- [CHAR LIMIT=200] Manage applications, text for dialog when killing persistent apps-->
     <string name="stop_app_dlg_text">Application will be stopped to apply page size compat setting.</string>

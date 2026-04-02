@@ -24,3 +24,6 @@ per-file TouchpadVisualizerPreferenceController.java=file:platform/frameworks/ba
 
 # TextCursorBlinkRatePreferenceController
 per-file TextCursorBlinkRatePreferenceController.kt=file:platform/packages/apps/Settings:/src/com/android/settings/accessibility/OWNERS
+
+# DisableUserspaceAoaPreferenceController
+per-file DisableUserspaceAoaPreferenceController.java=file:platform/system/usb:/OWNERS
