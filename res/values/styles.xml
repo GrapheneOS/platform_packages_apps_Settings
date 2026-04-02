@@ -424,6 +424,7 @@
         <item name="android:textAppearance">?android:attr/textAppearanceMedium</item>
         <item name="android:textColor">@color/materialColorOnSurface</item>
         <item name="android:textSize">20sp</item>
+        <item name="android:accessibilityHeading">true</item>
     </style>
 
     <style name="BiometricEnrollIntroMessage">
