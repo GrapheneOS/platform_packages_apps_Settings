@@ -92,27 +92,18 @@ public class TopLevelStoragePreferenceController extends BasePreferenceControlle
     }
 
     private String getSummary(long usedBytes, long totalBytes) {
+
+        NumberFormat percentageFormat = NumberFormat.getPercentInstance();
+        double usedFraction = totalBytes == 0L ? 0.0 : ((double) usedBytes / totalBytes);
+        String percentage = percentageFormat.format(usedFraction);
+
         if (Flags.storageSummaryPercentageAlignment()) {
-            NumberFormat numberFormat = NumberFormat.getIntegerInstance();
-            int percentValue = totalBytes == 0L ? 0
-                    : (int) ((((double) usedBytes) / totalBytes) * 100);
-            String localizedDigits = numberFormat.format(percentValue);
-
-            // Wrap digits in the dedicated percentage formatting resource
-            // This allows the L10n team to control sign placement visually.
-            String formattedPercentage = mContext.getString(R.string.storage_percentage_format,
-                    localizedDigits);
-            String fileSize = Formatter.formatFileSize(mContext, totalBytes - usedBytes);
-
-            return mContext.getString(R.string.storage_toplevel_summary,
-                    formattedPercentage, fileSize);
-        } else {
-            NumberFormat percentageFormat = NumberFormat.getPercentInstance();
-
-            return mContext.getString(R.string.storage_toplevel_summary,
-                    totalBytes == 0L ? "0"
-                            : percentageFormat.format(((double) usedBytes) / totalBytes),
-                    Formatter.formatFileSize(mContext, totalBytes - usedBytes));
+            // Apply the ALM fix for Persian/Arabic/Urdu to ensure the % sign
+            // correctly renders on the visual left in these RTL scripts.
+            percentage = Utils.fixArabicPercentage(percentage);
         }
+
+        return mContext.getString(R.string.storage_toplevel_summary, percentage,
+                Formatter.formatFileSize(mContext, totalBytes - usedBytes));
     }
 }
