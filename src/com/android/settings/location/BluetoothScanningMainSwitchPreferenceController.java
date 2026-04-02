@@ -36,21 +36,40 @@ public class BluetoothScanningMainSwitchPreferenceController extends TogglePrefe
     private static final String KEY_BLUETOOTH_SCANNING_SWITCH = "bluetooth_always_scanning_switch";
     private final UserManager mUserManager;
 
-    public BluetoothScanningMainSwitchPreferenceController(Context context) {
-        super(context, KEY_BLUETOOTH_SCANNING_SWITCH);
+    public BluetoothScanningMainSwitchPreferenceController(Context context, String key) {
+        super(context, key);
         mUserManager = UserManager.get(context);
     }
 
     @Override
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
-        MainSwitchPreference pref = screen.findPreference(getPreferenceKey());
-        pref.addOnSwitchChangeListener(this);
-        pref.setChecked(isChecked());
+
+        androidx.preference.Preference pref = screen.findPreference(getPreferenceKey());
+        if (pref instanceof MainSwitchPreference) {
+            MainSwitchPreference mainPref = (MainSwitchPreference) pref;
+            mainPref.addOnSwitchChangeListener(this);
+            mainPref.setChecked(isChecked());
+        } else if (pref instanceof com.android.settings.widget.SettingsMainSwitchPreference) {
+            com.android.settings.widget.SettingsMainSwitchPreference mainPref =
+                    (com.android.settings.widget.SettingsMainSwitchPreference) pref;
+            mainPref.addOnSwitchChangeListener(this);
+            mainPref.setChecked(isChecked());
+        }
     }
 
     @Override
     public int getAvailabilityStatus() {
+        if (android.text.TextUtils.equals(getPreferenceKey(), KEY_BLUETOOTH_SCANNING_SWITCH)) {
+            if (!android.location.flags.Flags.useSettingsMainSwitchForScanning()) {
+                return CONDITIONALLY_UNAVAILABLE;
+            }
+        } else {
+            if (android.location.flags.Flags.useSettingsMainSwitchForScanning()) {
+                return CONDITIONALLY_UNAVAILABLE;
+            }
+        }
+
         return mContext.getResources().getBoolean(R.bool.config_show_location_scanning)
                 ? (mUserManager.hasUserRestriction(UserManager.DISALLOW_CONFIG_LOCATION)
                         ? DISABLED_DEPENDENT_SETTING
