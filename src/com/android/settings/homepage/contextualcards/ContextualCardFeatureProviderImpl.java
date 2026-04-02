@@ -42,7 +42,6 @@ public class ContextualCardFeatureProviderImpl implements ContextualCardFeatureP
     @Override
     public Cursor getContextualCards() {
         final SQLiteDatabase db = CardDatabaseHelper.getInstance(mContext).getReadableDatabase();
-        //TODO(b/149542061): Make the dismissal duration configurable.
         final long threshold = System.currentTimeMillis() - DateUtils.DAY_IN_MILLIS;
         final String selection = CardDatabaseHelper.CardColumns.DISMISSED_TIMESTAMP + " < ? OR "
                 + CardDatabaseHelper.CardColumns.DISMISSED_TIMESTAMP + " IS NULL";
