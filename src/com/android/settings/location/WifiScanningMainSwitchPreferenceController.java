@@ -25,6 +25,7 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
+import com.android.settings.flags.Flags;
 import com.android.settingslib.widget.MainSwitchPreference;
 
 /**
@@ -38,8 +39,8 @@ public class WifiScanningMainSwitchPreferenceController extends TogglePreference
     private final WifiManager mWifiManager;
     private final UserManager mUserManager;
 
-    public WifiScanningMainSwitchPreferenceController(Context context) {
-        super(context, KEY_WIFI_SCANNING_SWITCH);
+    public WifiScanningMainSwitchPreferenceController(Context context, String key) {
+        super(context, key);
         mWifiManager = context.getSystemService(WifiManager.class);
         mUserManager = UserManager.get(context);
     }
@@ -48,17 +49,35 @@ public class WifiScanningMainSwitchPreferenceController extends TogglePreference
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
 
-        MainSwitchPreference pref = screen.findPreference(getPreferenceKey());
-        pref.addOnSwitchChangeListener(this);
-        pref.setChecked(isChecked());
+        androidx.preference.Preference pref = screen.findPreference(getPreferenceKey());
+        if (pref instanceof MainSwitchPreference) {
+            MainSwitchPreference mainPref = (MainSwitchPreference) pref;
+            mainPref.addOnSwitchChangeListener(this);
+            mainPref.setChecked(isChecked());
+        } else if (pref instanceof com.android.settings.widget.SettingsMainSwitchPreference) {
+            com.android.settings.widget.SettingsMainSwitchPreference mainPref =
+                    (com.android.settings.widget.SettingsMainSwitchPreference) pref;
+            mainPref.addOnSwitchChangeListener(this);
+            mainPref.setChecked(isChecked());
+        }
     }
 
     @Override
     public int getAvailabilityStatus() {
+        if (android.text.TextUtils.equals(getPreferenceKey(), KEY_WIFI_SCANNING_SWITCH)) {
+            if (!android.location.flags.Flags.useSettingsMainSwitchForScanning()) {
+                return CONDITIONALLY_UNAVAILABLE;
+            }
+        } else {
+            if (android.location.flags.Flags.useSettingsMainSwitchForScanning()) {
+                return CONDITIONALLY_UNAVAILABLE;
+            }
+        }
+
         return mContext.getResources().getBoolean(R.bool.config_show_location_scanning)
                 ? (mUserManager.hasUserRestriction(UserManager.DISALLOW_CONFIG_LOCATION)
-                       ? DISABLED_DEPENDENT_SETTING
-                       : AVAILABLE)
+                        ? DISABLED_DEPENDENT_SETTING
+                        : AVAILABLE)
                 : UNSUPPORTED_ON_DEVICE;
     }
 

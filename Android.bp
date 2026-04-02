@@ -159,6 +159,7 @@ android_library {
         "android.app.flags-aconfig",
         "android.app.supervision.flags-aconfig",
         "android.hardware.usb.flags-aconfig",
+        "android.location.flags-aconfig",
         "android.permission.flags-aconfig",
         "android.provider.flags-aconfig",
         "android.security.flags-aconfig",
@@ -216,6 +217,7 @@ android_app {
     resource_dirs: [],
     flags_packages: [
         "android.app.flags-aconfig",
+        "android.location.flags-aconfig",
     ],
 }
 
