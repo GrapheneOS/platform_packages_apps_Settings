@@ -17,6 +17,7 @@
 package com.android.settings.notification.app
 
 import android.Manifest.permission.STATUS_BAR_SERVICE
+import android.content.Context
 import android.content.pm.PackageManager
 import com.android.settings.R
 import com.android.settings.applications.AppInfoBase.ARG_PACKAGE_NAME
@@ -24,6 +25,7 @@ import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
 import com.android.settings.notification.NotificationBackend
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
@@ -65,28 +67,47 @@ class AppNotificationSettingsApiScreen :
 
             get {
                 execute {
-                    val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
-                    val uid =
-                        context.packageManager.getPackageUid(
-                            packageName,
-                            PackageManager.PackageInfoFlags.of(0),
-                        )
-                    !backend.getNotificationsBanned(packageName, uid)
+                    val appData = getAppData(context, parameters)
+                    !backend.getNotificationsBanned(appData.pkg, appData.uid)
                 }
             }
 
             set {
                 execute { value ->
-                    val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
-                    val uid =
-                        context.packageManager.getPackageUid(
-                            packageName,
-                            PackageManager.PackageInfoFlags.of(0),
-                        )
-                    backend.setNotificationsEnabledForPackage(packageName, uid, value)
+                    val appData = getAppData(context, parameters)
+                    backend.setNotificationsEnabledForPackage(appData.pkg, appData.uid, value)
                 }
             }
         }
+
+        preference(
+            key = "notification_dot",
+            purpose = R.string.app_notifications_dot,
+            type = AnyBoolean,
+        ) {
+            get {
+                execute {
+                    val appData = getAppData(context, parameters)
+                    backend.canShowBadge(appData.pkg, appData.uid)
+                }
+            }
+
+            set {
+                execute { value ->
+                    val appData = getAppData(context, parameters)
+                    backend.setShowBadge(appData.pkg, appData.uid, value)
+                }
+            }
+        }
+    }
+
+    data class AppData(val pkg: String, val uid: Int)
+
+    fun getAppData(context: Context, parameters: ValidatedKeyParameters): AppData {
+        val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
+        val uid =
+            context.packageManager.getPackageUid(packageName, PackageManager.PackageInfoFlags.of(0))
+        return AppData(packageName, uid)
     }
 
     companion object {
