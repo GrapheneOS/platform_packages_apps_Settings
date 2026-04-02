@@ -235,7 +235,8 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
                 /* autoSupported= */ true,
                 /* autoEnabled= */ true,
                 /* telephonySupported= */ true,
-                /* locationSupported= */ true);
+                /* locationSupported= */ true,
+                /* manualSupported= */ true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
         mController.setChecked(false);
@@ -340,7 +341,8 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
     private static TimeZoneCapabilitiesAndConfig createTimeZoneCapabilitiesAndConfig(
             boolean autoSupported, boolean autoEnabled, boolean telephonySupported) {
         return createTimeZoneCapabilitiesAndConfig(
-                autoSupported, autoEnabled, telephonySupported, false);
+                autoSupported, autoEnabled, telephonySupported,
+                /*locationSupported*/false, /*manualSupported=*/true);
     }
 
     private static TimeZoneCapabilitiesAndConfig createTimeZoneCapabilitiesAndConfig(

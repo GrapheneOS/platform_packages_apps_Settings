@@ -18,6 +18,7 @@ package com.android.settings.datetime;
 
 import static android.app.time.Capabilities.CAPABILITY_POSSESSED;
 
+import android.app.admin.flags.Flags;
 import android.app.time.TimeManager;
 import android.app.time.TimeZoneCapabilities;
 import android.content.Context;
@@ -53,6 +54,10 @@ public class TimeZonePreferenceController extends BasePreferenceController {
     @Override
     public void updateState(Preference preference) {
         super.updateState(preference);
+        if (Flags.policyStreamliningAutoTimeZone()) {
+            DateTimePolicyHelper.checkAutoTimeZonePolicyAndSetDisabledIfRequired(
+                    mContext, preference);
+        }
 
         if (preference instanceof RestrictedPreference
                 && ((RestrictedPreference) preference).isDisabledByAdmin()) {
