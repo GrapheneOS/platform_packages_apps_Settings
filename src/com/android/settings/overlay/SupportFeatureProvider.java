@@ -37,6 +37,15 @@ public interface SupportFeatureProvider {
     void startSupport(Activity activity);
 
     /**
+     * Returns true if support page is two-pane, false if full screen.
+     *
+     * @param context Context.
+     */
+    default boolean isSupportTwoPane(@NonNull Context context) {
+        return false;
+    }
+
+    /**
      * Applies overrides to the support preference, if needed.
      *
      * @param context Preference controller context.

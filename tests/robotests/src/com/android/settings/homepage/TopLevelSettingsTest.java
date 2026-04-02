@@ -16,17 +16,19 @@
 
 package com.android.settings.homepage;
 
+import static com.android.settings.homepage.TopLevelSettings.PREF_KEY_SUPPORT;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.nullable;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
-import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.WindowInsets;
 
 import androidx.recyclerview.widget.RecyclerView;
@@ -35,7 +37,6 @@ import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
 
 import org.junit.Before;
-import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -43,18 +44,20 @@ import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
 public class TopLevelSettingsTest {
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     private Context mContext;
     private TopLevelSettings mSettings;
+    private TopLevelHighlightMixin mHighlightMixin;
+    private FakeFeatureFactory mFeatureFactory;
 
     @Before
     public void setUp() {
         mContext = RuntimeEnvironment.application;
-        mSettings = spy(new TopLevelSettings());
+        mHighlightMixin = spy(new TopLevelHighlightMixin());
+        mSettings = spy(new TopLevelSettings(mHighlightMixin));
         when(mSettings.getContext()).thenReturn(mContext);
-        final FakeFeatureFactory featureFactory = FakeFeatureFactory.setupForTest();
-        when(featureFactory.dashboardFeatureProvider
+        mFeatureFactory = FakeFeatureFactory.setupForTest();
+        when(mFeatureFactory.dashboardFeatureProvider
                 .getTilesForCategory(nullable(String.class)))
                 .thenReturn(null);
         mSettings.onAttach(mContext);
@@ -104,5 +107,32 @@ public class TopLevelSettingsTest {
         when(insets.isVisible(WindowInsets.Type.captionBar())).thenReturn(false);
 
         assertThat(mSettings.isRunningInFreeformWindow(recyclerView)).isFalse();
+    }
+
+    @Test
+    public void setHighlightPreferenceKey_notSupportPage_setsHighlight() {
+        when(mFeatureFactory.supportFeatureProvider.isSupportTwoPane(mContext)).thenReturn(false);
+
+        mSettings.setHighlightPreferenceKey("not_support_page");
+
+        verify(mHighlightMixin).setHighlightPreferenceKey("not_support_page");
+    }
+
+    @Test
+    public void setHighlightPreferenceKey_supportIsTwoPane_setsHighlight() {
+        when(mFeatureFactory.supportFeatureProvider.isSupportTwoPane(mContext)).thenReturn(true);
+
+        mSettings.setHighlightPreferenceKey(PREF_KEY_SUPPORT);
+
+        verify(mHighlightMixin).setHighlightPreferenceKey(PREF_KEY_SUPPORT);
+    }
+
+    @Test
+    public void setHighlightPreferenceKey_supportIsNotTwoPane_doesNotSetHighlight() {
+        when(mFeatureFactory.supportFeatureProvider.isSupportTwoPane(mContext)).thenReturn(false);
+
+        mSettings.setHighlightPreferenceKey(PREF_KEY_SUPPORT);
+
+        verify(mHighlightMixin, never()).setHighlightPreferenceKey(PREF_KEY_SUPPORT);
     }
 }
