@@ -106,9 +106,18 @@ constructor(
                     )
                     return
                 }
-                // Ignore updating states until confirmation dialog is resolved
-                if (_confirmationDialogEvent.value != null) {
-                    logDebug("Ignoring display update event during confirmation dialog.")
+                // Ignore updating states until confirmation dialog is resolved or if the user
+                // has a pending selection
+                val state = _uiState.value
+                if (
+                    _confirmationDialogEvent.value != null ||
+                        (state != null &&
+                            state.pendingMode.modeId != state.currentActiveMode.modeId)
+                ) {
+                    logDebug(
+                        "Ignoring display update event during pending user selection or " +
+                            "confirmation dialog."
+                    )
                     return
                 }
                 reloadData(display)
