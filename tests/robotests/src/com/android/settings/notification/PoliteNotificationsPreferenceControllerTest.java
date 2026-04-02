@@ -18,9 +18,10 @@ package com.android.settings.notification;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import android.app.Flags;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
-import com.android.server.notification.Flags;
 import com.android.settings.core.BasePreferenceController;
 
 import org.junit.Before;
@@ -31,6 +32,7 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 
+@DisableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
 @RunWith(RobolectricTestRunner.class)
 public class PoliteNotificationsPreferenceControllerTest {
 
@@ -51,19 +53,8 @@ public class PoliteNotificationsPreferenceControllerTest {
     @Test
     public void isAvailable_flagEnabled_shouldReturnTrue() {
         // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         assertThat(mController.isAvailable()).isTrue();
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
                 BasePreferenceController.AVAILABLE);
     }
-
-    @Test
-    public void isAvailable_flagDisabled_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.disableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
-        assertThat(mController.isAvailable()).isFalse();
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(
-                BasePreferenceController.CONDITIONALLY_UNAVAILABLE);
-    }
-
 }

@@ -16,11 +16,11 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.nmContextualDisplayLaunch;
 import static android.service.notification.Adjustment.KEY_TYPE;
 
 import android.app.Activity;
 import android.app.Application;
-import android.app.Flags;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 
@@ -91,7 +91,8 @@ public class BundlePreferenceFragment extends DashboardFragment {
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {
                     NotificationBackend backend = new NotificationBackend();
-                    return backend.isNotificationBundlingSupported();
+                    return backend.isNotificationBundlingSupported()
+                            && !nmContextualDisplayLaunch();
                 }
             };
 }

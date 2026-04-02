@@ -16,6 +16,8 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.nmContextualDisplayLaunch;
+
 import android.app.Flags;
 import android.content.Context;
 
@@ -36,7 +38,8 @@ public class BundlePreferenceController extends BasePreferenceController {
 
     @Override
     public int getAvailabilityStatus() {
-        return mBackend.isNotificationBundlingSupported() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return !nmContextualDisplayLaunch() && mBackend.isNotificationBundlingSupported()
+                ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
     }
 
     @Override

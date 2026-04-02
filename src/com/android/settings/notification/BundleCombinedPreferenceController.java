@@ -16,9 +16,9 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.nmContextualDisplayLaunch;
 import static android.provider.Settings.Secure.NOTIFICATION_BUNDLES_ALWAYS_EXPAND;
 
-import android.app.Flags;
 import android.content.Context;
 import android.os.UserHandle;
 import android.os.UserManager;
@@ -30,8 +30,10 @@ import androidx.annotation.VisibleForTesting;
 import androidx.preference.CheckBoxPreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceScreen;
 import androidx.preference.TwoStatePreference;
 
+import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
@@ -103,12 +105,24 @@ public class BundleCombinedPreferenceController extends BasePreferenceController
     }
 
     @Override
+    public void displayPreference(PreferenceScreen screen) {
+        super.displayPreference(screen);
+
+        if (nmContextualDisplayLaunch()) {
+            screen.setTitle(R.string.notification_bundle_rule_title);
+        }
+    }
+
+    @Override
     public void updateState(Preference preference) {
         PreferenceCategory category = (PreferenceCategory) preference;
 
         // Find and cache relevant preferences for later updates, then set values
         mGlobalPref = category.findPreference(GLOBAL_KEY);
         if (mGlobalPref != null) {
+            if (nmContextualDisplayLaunch()) {
+                mGlobalPref.setTitle(R.string.notification_bundle_rule_title);
+            }
             mGlobalPref.setOnPreferenceChangeListener(mGlobalPrefListener);
         }
 

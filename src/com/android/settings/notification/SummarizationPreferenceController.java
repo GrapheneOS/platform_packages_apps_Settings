@@ -36,7 +36,10 @@ public class SummarizationPreferenceController extends BasePreferenceController 
 
     @Override
     public int getAvailabilityStatus() {
-        return mBackend.showSummarizationSettings() ?  AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return mBackend.showSummarizationSettings()
+                && !android.app.Flags.nmContextualDisplayLaunch()
+                ?  AVAILABLE
+                : CONDITIONALLY_UNAVAILABLE;
     }
 
     @Override

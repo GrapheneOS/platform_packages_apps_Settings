@@ -29,6 +29,7 @@ import android.app.NotificationChannel;
 import android.app.NotificationChannelGroup;
 import android.app.NotificationHistory;
 import android.app.NotificationManager;
+import android.app.NotificationRule;
 import android.app.usage.IUsageStatsManager;
 import android.app.usage.UsageEvents;
 import android.companion.ICompanionDeviceManager;
@@ -764,6 +765,68 @@ public class NotificationBackend {
     public void setBundleTypeState(@Adjustment.Types int type, boolean enabled) {
         try {
             sINM.setAssistantClassificationTypeState(type, enabled);
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+    }
+
+    public boolean isNotificationRulesKeySupported() {
+        try {
+            return !sINM.getUnsupportedAdjustmentTypes().contains(
+                    Adjustment.KEY_NOTIFICATION_RULES);
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public boolean isNotificationRuleEnabled(int userId, int ruleId) {
+        try {
+            return sINM.getNotificationRule(userId, ruleId).isEnabled();
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public boolean setNotificationRuleEnabledStatus(int userId, int ruleId, boolean enabled) {
+        try {
+            NotificationRule rule = sINM.getNotificationRule(userId, ruleId);
+            rule.setEnabled(enabled);
+            sINM.updateNotificationRule(userId, rule);
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public List<Integer> getNotificationRuleExemptPackages(int userId, int ruleId) {
+        try {
+            return sINM.getNotificationRule(userId, ruleId)
+                    .getFilters().getFirst().getExcludedPackageUids();
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return new ArrayList<>();
+    }
+
+    public boolean isNotificationRulesKeyEnabled(@UserIdInt int userId) {
+        try {
+            return sINM.getAllowedAssistantAdjustmentsForUser(userId)
+                    .contains(Adjustment.KEY_NOTIFICATION_RULES);
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public void setNotificationRulesKeyEnabled(@UserIdInt int userId, boolean enabled) {
+        try {
+            if (enabled) {
+                sINM.allowAssistantAdjustment(userId, Adjustment.KEY_NOTIFICATION_RULES);
+            } else {
+                sINM.disallowAssistantAdjustment(userId, Adjustment.KEY_NOTIFICATION_RULES);
+            }
         } catch (Exception e) {
             Log.w(TAG, "Error calling NoMan", e);
         }

@@ -32,16 +32,16 @@ public class NotificationAssistantDialogFragment extends InstrumentedDialogFragm
         implements DialogInterface.OnClickListener {
     static final String KEY_COMPONENT = "c";
 
-    public static NotificationAssistantDialogFragment newInstance(Fragment target,
-            ComponentName cn) {
-        final NotificationAssistantDialogFragment dialogFragment =
-                new NotificationAssistantDialogFragment();
+    private UpdateNotificationAssistant mUpdateNotificationAssistant;
+
+    public NotificationAssistantDialogFragment(Fragment target,
+            ComponentName cn, UpdateNotificationAssistant updateNotificationAssistant) {
         final Bundle args = new Bundle();
         args.putString(KEY_COMPONENT, cn == null ? "" : cn.flattenToString());
-        dialogFragment.setArguments(args);
-        dialogFragment.setTargetFragment(target, 0);
+        setArguments(args);
+        setTargetFragment(target, 0);
 
-        return dialogFragment;
+        mUpdateNotificationAssistant = updateNotificationAssistant;
     }
 
     @Override
@@ -65,7 +65,6 @@ public class NotificationAssistantDialogFragment extends InstrumentedDialogFragm
         final Bundle args = getArguments();
         final ComponentName cn = ComponentName.unflattenFromString(args
                 .getString(KEY_COMPONENT));
-        ConfigureNotificationSettings parent = (ConfigureNotificationSettings) getTargetFragment();
-        parent.enableNAS(cn);
+        mUpdateNotificationAssistant.setNotificationAssistantGranted(cn);
     }
 }

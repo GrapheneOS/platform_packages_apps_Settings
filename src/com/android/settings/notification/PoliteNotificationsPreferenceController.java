@@ -16,6 +16,8 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.nmContextualDisplayLaunch;
+
 import android.content.Context;
 
 import androidx.annotation.NonNull;
@@ -37,7 +39,9 @@ public class PoliteNotificationsPreferenceController extends BasePreferenceContr
 
     @Override
     public int getAvailabilityStatus() {
-        return Flags.politeNotifications() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return !nmContextualDisplayLaunch() && Flags.politeNotifications()
+                ? AVAILABLE
+                : CONDITIONALLY_UNAVAILABLE;
     }
 
 }
