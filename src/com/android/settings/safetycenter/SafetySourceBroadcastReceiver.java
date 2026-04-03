@@ -55,7 +55,10 @@ public class SafetySourceBroadcastReceiver extends BroadcastReceiver {
             return;
         }
 
-        if (Flags.moveSafetySourceRefreshToBackground()) {
+        if (Flags.backgroundRefreshWithoutPendingResult()) {
+            mExecutor.execute(() -> processIntent(context, intent));
+            //TODO: b/498576973 - Consider double scheduling the work using WorkManager.
+        } else if (Flags.moveSafetySourceRefreshToBackground()) {
             PendingResult pendingResult = goAsync();
             mExecutor.execute(() -> processIntent(context, intent, pendingResult));
         } else {

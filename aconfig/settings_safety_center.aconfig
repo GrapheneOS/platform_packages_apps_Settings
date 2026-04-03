@@ -38,3 +38,13 @@ flag {
     purpose: PURPOSE_BUGFIX
   }
 }
+
+flag {
+  name: "background_refresh_without_pending_result"
+  namespace: "safety_center"
+  description: "Schedules background intent processing without awaiting a result"
+  bug: "465324884"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}
