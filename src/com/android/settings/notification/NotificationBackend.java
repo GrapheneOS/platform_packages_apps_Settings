@@ -50,7 +50,6 @@ import android.os.ServiceManager;
 import android.os.UserHandle;
 import android.service.notification.Adjustment;
 import android.service.notification.ConversationChannelWrapper;
-import android.service.notification.DynamicBundle;
 import android.service.notification.NotificationListenerFilter;
 import android.text.format.DateUtils;
 import android.util.IconDrawableFactory;
@@ -889,15 +888,6 @@ public class NotificationBackend {
         return nasSupported || Flags.nmSummarizationAll();
     }
 
-    private @NonNull List<DynamicBundle> getDynamicBundles(@UserIdInt int userId) {
-        try {
-            return sINM.getDynamicBundles(null, UserHandle.of(userId));
-        } catch (Exception e) {
-            Log.w(TAG, "Error calling NoMan", e);
-        }
-        return new ArrayList<>();
-    }
-
     public List<ClassificationType> getClassificationTypes(Context context) {
         Set<Integer> allowedTypes = getAllowedBundleTypes();
         List<ClassificationType> types = new ArrayList<>();
@@ -921,16 +911,6 @@ public class NotificationBackend {
                         com.android.internal.R.string.recs_notification_channel_label),
                 context.getString(R.string.notification_bundle_recs_summary),
                 allowedTypes.contains(Adjustment.TYPE_CONTENT_RECOMMENDATION)));
-
-        if (android.app.Flags.nmContextualDisplay()) {
-            List<DynamicBundle> dynamicBundles = getDynamicBundles(context.getUserId());
-            for (DynamicBundle db : dynamicBundles) {
-                types.add(new ClassificationType(db.getDynamicBundleType(),
-                        db.getBundleName(),
-                        null,
-                        allowedTypes.contains(db.getDynamicBundleType())));
-            }
-        }
 
         return types;
     }
