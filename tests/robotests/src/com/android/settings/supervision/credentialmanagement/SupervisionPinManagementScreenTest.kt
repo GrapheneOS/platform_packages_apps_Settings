@@ -39,6 +39,7 @@ import android.text.Spanned
 import android.text.style.ClickableSpan
 import android.view.View
 import android.widget.TextView
+import androidx.preference.Preference
 import androidx.preference.PreferenceGroupAdapter
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -264,6 +265,22 @@ class SupervisionPinManagementScreenTest {
         assertThat(supervisionPinManagementScreen.getSummary(context)).isNull()
         assertThat(supervisionPinManagementScreen.getIcon(context))
             .isEqualTo(R.drawable.ic_pin_outline)
+    }
+
+    @Test
+    fun preferenceHierarchy_setupRecoveryIsBelowChangePin() {
+        supervisionPinManagementScreen.launchFragmentScenario().onFragment { fragment ->
+            val changePinPreference =
+                fragment.findPreference<Preference>(SupervisionChangePinPreference.KEY)
+            val setupRecoveryPreference =
+                fragment.findPreference<Preference>(SupervisionSetupRecoveryPreference.KEY)
+
+            assertThat(changePinPreference).isNotNull()
+            assertThat(setupRecoveryPreference).isNotNull()
+
+            // Verifies that Setup Recovery preference is ordered after Change PIN preference
+            assertThat(changePinPreference!!.order).isLessThan(setupRecoveryPreference!!.order)
+        }
     }
 
     @Test
