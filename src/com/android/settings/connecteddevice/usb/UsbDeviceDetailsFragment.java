@@ -79,6 +79,9 @@ public class UsbDeviceDetailsFragment extends DashboardFragment {
                             + usbDevice.getDeviceName());
         }
 
+        final UsbBackend usbBackend = new UsbBackend(context);
+        controllers.add(new UsbDeviceDetailsHeaderController(context, this, usbBackend, usbDevice));
+
         return controllers;
     }
 }

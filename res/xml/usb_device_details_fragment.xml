@@ -17,4 +17,9 @@
     android:title="@string/usb_device_details_preference"
     android:key="usb_device_details_fragment">
 
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="usb_device_details_header"
+        android:layout="@layout/usb_device_entity_header"
+        android:selectable="false"/>
+
 </PreferenceScreen>
