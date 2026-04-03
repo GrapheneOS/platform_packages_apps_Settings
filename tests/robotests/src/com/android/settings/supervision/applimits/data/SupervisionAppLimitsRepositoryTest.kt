@@ -25,6 +25,7 @@ import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.runBlocking
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -47,7 +48,7 @@ class SupervisionAppLimitsRepositoryTest {
     }
 
     @Test
-    fun getInstalledApps_returnsDistinctAppsFromLauncherAndHomeIntents() {
+    fun getInstalledApps_returnsDistinctAppsFromLauncherAndHomeIntents() = runBlocking {
         val launcherPackage = "com.example.launcher"
         val homePackage = "com.example.home"
         val bothPackage = "com.example.both"
@@ -90,7 +91,7 @@ class SupervisionAppLimitsRepositoryTest {
     }
 
     @Test
-    fun getInstalledApps_handlesPackageManagerExceptionGracefully() {
+    fun getInstalledApps_handlesPackageManagerExceptionGracefully() = runBlocking {
         val validPackage = "com.example.valid"
         val errorPackage = "com.example.error"
 

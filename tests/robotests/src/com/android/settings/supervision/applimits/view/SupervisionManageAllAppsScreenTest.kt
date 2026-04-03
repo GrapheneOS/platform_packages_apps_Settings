@@ -17,28 +17,29 @@
 package com.android.settings.supervision.applimits.view
 
 import android.content.Context
-import android.content.Intent
-import android.content.pm.ActivityInfo
-import android.content.pm.ApplicationInfo
-import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
-import android.content.pm.ResolveInfo
 import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.ViewModelStore
+import androidx.lifecycle.ViewModelStoreOwner
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
+import com.android.settings.supervision.applimits.data.AppItemData
+import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Answers.CALLS_REAL_METHODS
 import org.mockito.kotlin.UseConstructor.Companion.withArguments
-import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
@@ -47,7 +48,12 @@ import org.robolectric.annotation.LooperMode
 @RunWith(AndroidJUnit4::class)
 @LooperMode(LooperMode.Mode.INSTRUMENTATION_TEST)
 class SupervisionManageAllAppsScreenTest {
-    private val preferenceScreenCreator = SupervisionManageAllAppsScreen()
+    private val mockRepository = mock<SupervisionAppLimitsRepository>()
+    private val preferenceScreenCreator =
+        object : SupervisionManageAllAppsScreen() {
+            override fun createRepository(context: Context): SupervisionAppLimitsRepository =
+                mockRepository
+        }
     private val context: Context = ApplicationProvider.getApplicationContext()
 
     private val mockLifeCycleContext =
@@ -59,8 +65,16 @@ class SupervisionManageAllAppsScreenTest {
 
     @Before
     fun setUp() {
+        val mockLifecycleOwner =
+            mock<LifecycleOwner>(extraInterfaces = arrayOf(ViewModelStoreOwner::class))
+        val mockViewModelStore = ViewModelStore()
+        mockLifecycleOwner.stub {
+            on { (this as ViewModelStoreOwner).viewModelStore } doReturn mockViewModelStore
+        }
         mockLifeCycleContext.stub {
             on { preferenceScreenKey } doReturn preferenceScreenCreator.bindingKey
+            on { lifecycleOwner } doReturn mockLifecycleOwner
+            on { lifecycleScope } doReturn TestScope(UnconfinedTestDispatcher())
         }
     }
 
@@ -99,33 +113,17 @@ class SupervisionManageAllAppsScreenTest {
         val testActivity = "com.android.settings.test.TestActivity"
         val testIcon = ColorDrawable(Color.RED)
 
-        val testActivityInfo =
-            ActivityInfo().apply {
-                packageName = testPackageName
-                name = testActivity
-            }
-        val resolveInfoList = listOf(ResolveInfo().apply { activityInfo = testActivityInfo })
-        val testPackageInfo =
-            PackageInfo().apply {
-                packageName = testPackageName
-                firstInstallTime = 1000L
-                applicationInfo =
-                    mock<ApplicationInfo>() {
-                        on { loadIcon(any()) } doReturn testIcon
-                        on { loadLabel(any()) } doReturn testLabel
-                    }
-            }
-
-        val mockPackageManager =
-            mock<PackageManager> {
-                on {
-                    queryIntentActivities(any<Intent>(), any<PackageManager.ResolveInfoFlags>())
-                } doReturn resolveInfoList
-                on {
-                    getPackageInfo(any<String>(), any<PackageManager.PackageInfoFlags>())
-                } doReturn testPackageInfo
-            }
-        mockLifeCycleContext.stub { on { packageManager } doReturn mockPackageManager }
+        mockRepository.stub {
+            onBlocking { getInstalledApps() } doReturn
+                listOf(
+                    AppItemData(
+                        appName = testLabel,
+                        icon = testIcon,
+                        packageName = testPackageName,
+                        installationTime = java.time.Instant.ofEpochMilli(1000L),
+                    )
+                )
+        }
 
         val preferenceGroup = PreferenceCategory(context, null)
         PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)

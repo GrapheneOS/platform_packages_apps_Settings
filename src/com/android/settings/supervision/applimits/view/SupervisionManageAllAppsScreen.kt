@@ -16,26 +16,31 @@
 
 package com.android.settings.supervision.applimits.view
 
+import android.app.Application
 import android.app.settings.SettingsEnums
 import android.content.Context
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.ViewModelStoreOwner
 import androidx.preference.Preference
 import androidx.preference.PreferenceGroup
 import com.android.settings.R
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepositoryImpl
+import com.android.settings.supervision.applimits.viewmodel.SupervisionAppLimitsViewModel
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.launch
 
 /** Screen for managing all apps on the device. (Settings > Parental controls > App limits). */
 @ProvidePreferenceScreen(SupervisionManageAllAppsScreen.KEY)
 open class SupervisionManageAllAppsScreen : PreferenceScreenMixin, PreferenceLifecycleProvider {
 
-    private lateinit var appLimitsRepository: SupervisionAppLimitsRepository
+    private lateinit var viewModel: SupervisionAppLimitsViewModel
 
     override val key: String = KEY
 
@@ -53,20 +58,33 @@ open class SupervisionManageAllAppsScreen : PreferenceScreenMixin, PreferenceLif
 
     override fun getMetricsCategory() = SettingsEnums.SUPERVISION_MANAGE_ALL_APPS
 
+    open fun createRepository(context: Context): SupervisionAppLimitsRepository =
+        SupervisionAppLimitsRepositoryImpl(context)
+
     override fun onCreate(context: PreferenceLifecycleContext) {
         if (isContainer(context)) {
-            appLimitsRepository = SupervisionAppLimitsRepositoryImpl(context)
+            val appLimitsRepository = createRepository(context)
+            val application = context.applicationContext as Application
+            val factory = SupervisionAppLimitsViewModel.Factory(appLimitsRepository)
+            val viewModelStoreOwner = context.lifecycleOwner as ViewModelStoreOwner
+            viewModel =
+                ViewModelProvider(viewModelStoreOwner, factory)[
+                    SupervisionAppLimitsViewModel::class.java]
+
             val preferenceGroup = context.findPreference<PreferenceGroup>(INSTALLED_APPS_GROUP)
             preferenceGroup?.let { group ->
-                group.removeAll()
-                val apps = appLimitsRepository.getInstalledApps()
-                apps.forEach { app ->
-                    val pref =
-                        Preference(context).apply {
-                            title = app.appName
-                            icon = app.icon
+                context.lifecycleScope.launch {
+                    viewModel.installedApps.collect { apps ->
+                        group.removeAll()
+                        apps.forEach { app ->
+                            val pref =
+                                Preference(context).apply {
+                                    title = app.appName
+                                    icon = app.icon
+                                }
+                            group.addPreference(pref)
                         }
-                    group.addPreference(pref)
+                    }
                 }
             }
         }

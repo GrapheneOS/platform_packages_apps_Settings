@@ -22,53 +22,58 @@ import android.content.pm.PackageManager
 import android.util.Log
 import com.android.settingslib.supervision.SupervisionLog.TAG
 import java.time.Instant
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 /** A repository interface for accessing and formatting app limits information. */
 interface SupervisionAppLimitsRepository {
     /** Returns a list of installed apps on the device. */
-    fun getInstalledApps(): List<AppItemData>
+    suspend fun getInstalledApps(): List<AppItemData>
 }
 
 class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
     SupervisionAppLimitsRepository {
-    override fun getInstalledApps(): List<AppItemData> {
-        val packageManager = context.packageManager
-        val homeIntent =
-            Intent(Intent.ACTION_MAIN, null).apply { addCategory(Intent.CATEGORY_HOME) }
-        val launcherIntent =
-            Intent(Intent.ACTION_MAIN, null).apply { addCategory(Intent.CATEGORY_LAUNCHER) }
-        // Include the parent disabled apps in the list, so they can be re-enabled by the users.
-        val flags = PackageManager.MATCH_UNINSTALLED_PACKAGES.toLong()
-        val resolveInfoFlags = PackageManager.ResolveInfoFlags.of(flags)
-        val packageNames = buildSet {
-            packageManager.queryIntentActivities(homeIntent, resolveInfoFlags).mapNotNullTo(this) {
-                it.activityInfo.packageName
+    override suspend fun getInstalledApps(): List<AppItemData> =
+        withContext(Dispatchers.IO) {
+            val packageManager = context.packageManager
+            val homeIntent =
+                Intent(Intent.ACTION_MAIN, null).apply { addCategory(Intent.CATEGORY_HOME) }
+            val launcherIntent =
+                Intent(Intent.ACTION_MAIN, null).apply { addCategory(Intent.CATEGORY_LAUNCHER) }
+            // Include the parent disabled apps in the list, so they can be re-enabled by the users.
+            val flags = PackageManager.MATCH_UNINSTALLED_PACKAGES.toLong()
+            val resolveInfoFlags = PackageManager.ResolveInfoFlags.of(flags)
+            val packageNames = buildSet {
+                packageManager.queryIntentActivities(homeIntent, resolveInfoFlags).mapNotNullTo(
+                    this
+                ) {
+                    it.activityInfo.packageName
+                }
+                packageManager.queryIntentActivities(launcherIntent, resolveInfoFlags).mapNotNullTo(
+                    this
+                ) {
+                    it.activityInfo.packageName
+                }
             }
-            packageManager.queryIntentActivities(launcherIntent, resolveInfoFlags).mapNotNullTo(
-                this
-            ) {
-                it.activityInfo.packageName
-            }
-        }
 
-        val apps = packageNames.mapNotNull { packageName ->
-            try {
-                val packageInfo =
-                    packageManager.getPackageInfo(
-                        packageName,
-                        PackageManager.PackageInfoFlags.of(flags),
+            val apps = packageNames.mapNotNull { packageName ->
+                try {
+                    val packageInfo =
+                        packageManager.getPackageInfo(
+                            packageName,
+                            PackageManager.PackageInfoFlags.of(flags),
+                        )
+                    AppItemData(
+                        appName = packageInfo.applicationInfo?.loadLabel(packageManager).toString(),
+                        icon = packageInfo.applicationInfo?.loadIcon(packageManager),
+                        packageName = packageName,
+                        installationTime = Instant.ofEpochMilli(packageInfo.firstInstallTime),
                     )
-                AppItemData(
-                    appName = packageInfo.applicationInfo?.loadLabel(packageManager).toString(),
-                    icon = packageInfo.applicationInfo?.loadIcon(packageManager),
-                    packageName = packageName,
-                    installationTime = Instant.ofEpochMilli(packageInfo.firstInstallTime),
-                )
-            } catch (e: Exception) {
-                Log.e(TAG, "Error getting app info for package: $packageName", e)
-                null
+                } catch (e: Exception) {
+                    Log.e(TAG, "Error getting app info for package: $packageName", e)
+                    null
+                }
             }
+            apps
         }
-        return apps
-    }
 }
