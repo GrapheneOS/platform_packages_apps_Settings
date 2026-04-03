@@ -15245,6 +15245,8 @@
     <string name="supervision_app_store_filters_learn_more_link" translatable="false">https://support.google.com/android?p=device_supervision_app_store_filters</string>
     <!--Summary for app store filters [CHAR LIMIT=NONE] -->
     <string name="supervision_app_store_filters_summary">Filter apps by content ratings</string>
+    <!-- Title for app limits entry [CHAR LIMIT=60] -->
+    <string name="supervision_manage_all_apps_title">App limits</string>
     <!-- Title for web content filters entry [CHAR LIMIT=60] [BACKUP_MESSAGE_ID=2412562442507104921] -->
     <string name="supervision_web_content_filters_title">Web content filters</string>
     <!-- Search keywords for web content filters entry [CHAR LIMIT=NONE] -->

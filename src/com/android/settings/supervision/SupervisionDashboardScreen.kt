@@ -33,6 +33,7 @@ import androidx.preference.PreferenceGroup
 import com.android.settings.R
 import com.android.settings.Utils
 import com.android.settings.core.PreferenceScreenMixin
+import com.android.settings.supervision.applimits.view.SupervisionManageAllAppsScreen
 import com.android.settings.supervision.appstorefilters.SupervisionAppStoreFiltersScreen
 import com.android.settings.supervision.credentialmanagement.SupervisionPinManagementScreen
 import com.android.settings.supervision.ipc.SupervisionMessengerClient
@@ -42,16 +43,16 @@ import com.android.settings.supervision.shared.widget.NonIndexablePreferenceCate
 import com.android.settings.supervision.webcontentfilters.SupervisionWebContentFiltersScreen
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NONE
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.supervision.SupervisionLog
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NONE
 
 /**
  * Supervision settings landing page (Settings > Supervision).
@@ -175,7 +176,8 @@ open class SupervisionDashboardScreen :
     override val icon: Int
         get() = R.drawable.ic_account_child_invert
 
-    override val availabilityDescription = "The device must not be in demo mode, or the device must support supervision during demo mode."
+    override val availabilityDescription =
+        "The device must not be in demo mode, or the device must support supervision during demo mode."
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
@@ -216,7 +218,12 @@ open class SupervisionDashboardScreen :
                     SUPERVISION_DYNAMIC_GROUP_1,
                     R.string.supervision_features_group_1_purpose,
                     R.string.device_supervision_features_title,
-                ) order -100
+                ) order -100 +=
+                    {
+                        if (Flags.enableSupervisionPackageUsageApis()) {
+                            +SupervisionManageAllAppsScreen.KEY order 2
+                        }
+                    }
                 +UntitledPreferenceCategoryMetadata(
                     SUPERVISION_DYNAMIC_GROUP_2,
                     R.string.supervision_dynamic_group_2,
