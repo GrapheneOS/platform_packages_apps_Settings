@@ -194,10 +194,25 @@ public class KeyboardVibrationIntensitySliderPreferenceControllerTest {
         mController.setSliderPosition(Vibrator.VIBRATION_INTENSITY_OFF);
         assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_INTENSITY))
                 .isEqualTo(Vibrator.VIBRATION_INTENSITY_OFF);
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+                .isEqualTo(AccessibilityUtil.State.OFF);
 
         mController.setSliderPosition(Vibrator.VIBRATION_INTENSITY_LOW);
         assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_INTENSITY))
                 .isEqualTo(Vibrator.VIBRATION_INTENSITY_LOW);
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+                .isEqualTo(AccessibilityUtil.State.ON);
+        mController.setSliderPosition(Vibrator.VIBRATION_INTENSITY_MEDIUM);
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_INTENSITY))
+                .isEqualTo(Vibrator.VIBRATION_INTENSITY_MEDIUM);
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+                .isEqualTo(AccessibilityUtil.State.ON);
+
+        mController.setSliderPosition(Vibrator.VIBRATION_INTENSITY_HIGH);
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_INTENSITY))
+                .isEqualTo(Vibrator.VIBRATION_INTENSITY_HIGH);
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+                .isEqualTo(AccessibilityUtil.State.ON);
     }
 
     @Test

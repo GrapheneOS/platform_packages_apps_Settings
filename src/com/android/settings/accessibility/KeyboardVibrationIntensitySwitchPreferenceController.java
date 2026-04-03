@@ -16,10 +16,15 @@
 
 package com.android.settings.accessibility;
 
+import static com.android.settings.accessibility.AccessibilityUtil.State.OFF;
+import static com.android.settings.accessibility.AccessibilityUtil.State.ON;
+
 import android.app.settings.SettingsEnums;
+import android.content.ContentResolver;
 import android.content.Context;
 import android.os.Vibrator;
 import android.os.vibrator.Flags;
+import android.provider.Settings;
 
 import com.android.settings.accessibility.KeyboardVibrationIntensitySliderPreferenceController.KeyboardVibrationPreferenceConfig;
 import com.android.settings.overlay.FeatureFactory;
@@ -52,6 +57,13 @@ public class KeyboardVibrationIntensitySwitchPreferenceController
     public boolean setChecked(boolean isChecked) {
         final boolean success = super.setChecked(isChecked);
         if (success) {
+            final int enabled = isChecked ? ON : OFF;
+            Settings.System.putInt(mContext.getContentResolver(),
+                    Settings.System.KEYBOARD_VIBRATION_ENABLED, enabled);
+            mContext.getContentResolver().notifyChange(
+                    Settings.System.getUriFor(Settings.System.KEYBOARD_VIBRATION_ENABLED),
+                    null /* observer */, ContentResolver.NOTIFY_NO_DELAY);
+
             final int intensity = isChecked
                     ? mPreferenceConfig.getDefaultIntensity()
                     : Vibrator.VIBRATION_INTENSITY_OFF;

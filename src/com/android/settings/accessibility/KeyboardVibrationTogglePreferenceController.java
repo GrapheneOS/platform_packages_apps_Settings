@@ -17,6 +17,7 @@
 package com.android.settings.accessibility;
 
 import static android.provider.Settings.System.KEYBOARD_VIBRATION_ENABLED;
+import static android.provider.Settings.System.KEYBOARD_VIBRATION_INTENSITY;
 
 import static com.android.settings.accessibility.AccessibilityUtil.State.OFF;
 import static com.android.settings.accessibility.AccessibilityUtil.State.ON;
@@ -130,6 +131,16 @@ public class KeyboardVibrationTogglePreferenceController extends TogglePreferenc
     @Override
     public boolean setChecked(boolean isChecked) {
         final boolean success = updateKeyboardVibrationSetting(isChecked);
+        if (success) {
+            final int intensity = isChecked
+                    ? Vibrator.VIBRATION_INTENSITY_MEDIUM : Vibrator.VIBRATION_INTENSITY_OFF;
+            Settings.System.putInt(mContext.getContentResolver(),
+                    KEYBOARD_VIBRATION_INTENSITY, intensity);
+            mContext.getContentResolver().notifyChange(
+                    Settings.System.getUriFor(KEYBOARD_VIBRATION_INTENSITY),
+                    null /* observer */, ContentResolver.NOTIFY_NO_DELAY);
+        }
+
         mMetricsFeatureProvider.action(mContext,
                 SettingsEnums.ACTION_KEYBOARD_VIBRATION_CHANGED, isChecked);
         if (success && isChecked) {

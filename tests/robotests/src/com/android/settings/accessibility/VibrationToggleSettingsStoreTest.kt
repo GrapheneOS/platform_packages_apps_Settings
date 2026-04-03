@@ -137,4 +137,24 @@ class VibrationToggleSettingsStoreTest {
         assertThat(settingsStore.getBoolean(SETTINGS_KEY)).isTrue()
         assertThat(store.getBoolean(SETTINGS_KEY)).isTrue()
     }
+
+    @Test
+    fun setValue_keyboardEnabled_syncsToIntensity() {
+        val keyboardStore =
+            VibrationToggleSettingsStore(
+                context = context,
+                preferenceKey = "keyboard_key",
+                settingsProviderKey = Settings.System.KEYBOARD_VIBRATION_ENABLED,
+                keyValueStoreDelegate = settingsStore,
+                defaultValue = true,
+            )
+
+        keyboardStore.setBoolean(Settings.System.KEYBOARD_VIBRATION_ENABLED, true)
+        assertThat(settingsStore.getInt(Settings.System.KEYBOARD_VIBRATION_INTENSITY))
+            .isEqualTo(Vibrator.VIBRATION_INTENSITY_MEDIUM)
+
+        keyboardStore.setBoolean(Settings.System.KEYBOARD_VIBRATION_ENABLED, false)
+        assertThat(settingsStore.getInt(Settings.System.KEYBOARD_VIBRATION_INTENSITY))
+            .isEqualTo(Vibrator.VIBRATION_INTENSITY_OFF)
+    }
 }

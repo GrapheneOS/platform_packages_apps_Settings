@@ -16,9 +16,14 @@
 
 package com.android.settings.accessibility;
 
+import static com.android.settings.accessibility.AccessibilityUtil.State.OFF;
+import static com.android.settings.accessibility.AccessibilityUtil.State.ON;
+
 import android.app.settings.SettingsEnums;
+import android.content.ContentResolver;
 import android.content.Context;
 import android.os.VibrationAttributes;
+import android.os.Vibrator;
 import android.os.vibrator.Flags;
 import android.provider.Settings;
 
@@ -69,6 +74,13 @@ public class KeyboardVibrationIntensitySliderPreferenceController
     public boolean setSliderPosition(int position) {
         final boolean success = super.setSliderPosition(position);
         if (success) {
+            final int enabled = (position != Vibrator.VIBRATION_INTENSITY_OFF) ? ON : OFF;
+            Settings.System.putInt(mContext.getContentResolver(),
+                    Settings.System.KEYBOARD_VIBRATION_ENABLED, enabled);
+            mContext.getContentResolver().notifyChange(
+                    Settings.System.getUriFor(Settings.System.KEYBOARD_VIBRATION_ENABLED),
+                    null /* observer */, ContentResolver.NOTIFY_NO_DELAY);
+
             mMetricsFeatureProvider.action(mContext,
                     SettingsEnums.ACTION_KEYBOARD_VIBRATION_INTENSITY_CHANGED, position);
         }

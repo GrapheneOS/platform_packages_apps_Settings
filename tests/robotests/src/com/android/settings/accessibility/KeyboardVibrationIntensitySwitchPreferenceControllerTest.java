@@ -186,6 +186,7 @@ public class KeyboardVibrationIntensitySwitchPreferenceControllerTest {
     public void setChecked_updatesIntensityAndDependentSettings() throws Exception {
         updateSetting(
                 Settings.System.KEYBOARD_VIBRATION_INTENSITY, Vibrator.VIBRATION_INTENSITY_OFF);
+        updateSetting(Settings.System.KEYBOARD_VIBRATION_ENABLED, AccessibilityUtil.State.OFF);
         mController.updateState(mPreference);
         assertThat(mPreference.isChecked()).isFalse();
 
@@ -197,10 +198,14 @@ public class KeyboardVibrationIntensitySwitchPreferenceControllerTest {
         verify(mFeatureFactory.metricsFeatureProvider).action(any(),
                 eq(SettingsEnums.ACTION_KEYBOARD_VIBRATION_INTENSITY_CHANGED),
                 eq(defaultIntensity));
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+                .isEqualTo(AccessibilityUtil.State.ON);
 
         mController.setChecked(false);
         assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_INTENSITY))
                 .isEqualTo(Vibrator.VIBRATION_INTENSITY_OFF);
+        assertThat(readSetting(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+                .isEqualTo(AccessibilityUtil.State.OFF);
         verify(mFeatureFactory.metricsFeatureProvider).action(any(),
                 eq(SettingsEnums.ACTION_KEYBOARD_VIBRATION_INTENSITY_CHANGED),
                 eq(Vibrator.VIBRATION_INTENSITY_OFF));
