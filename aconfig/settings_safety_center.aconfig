@@ -16,13 +16,6 @@ flag {
 }
 
 flag {
-  name: "move_safety_source_refresh_to_background"
-  namespace: "safety_center"
-  description: "Moves the Safety Center source refresh to the background"
-  bug: "420734103"
-}
-
-flag {
   name: "enable_binary_transparency_in_safety_center"
   namespace: "hardware_backed_security"
   description: "Enables the binary transparency option in Safety Center"
