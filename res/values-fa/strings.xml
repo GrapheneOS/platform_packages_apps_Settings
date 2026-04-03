@@ -4138,8 +4138,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="3985105681812713612">"‏فعال کردن ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"‏هشدار: فعال کردن ANGLE به‌عنوان درایور پیش‌فرض OpenGL ES. این ویژگی در مرحله آزمایش است و ممکن است با برخی‌از برنامه‌های ویدیو و دوربین سازگار نباشد. لطفاً قبل‌از روشن کردن کلید، از داده‌های دستگاهتان پشتیبان‌گیری کنید"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"‏برای تغییر درایور OpenGL ES در سیستم، به بازراه‌اندازی نیاز است. لطفاً قبل‌از بازراه‌اندازی کردن، از داده‌های دستگاهتان پشتیبان‌گیری کنید. اگر بازراه‌اندازی انجام نشد، برای بازگرداندن دستگاه باید آن را بازنشانی کارخانه‌ای کنید"</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"‏هشدار: ANGLE به‌عنوان درایور پیش‌فرض OpenGL ES تنظیم خواهد شد. این ویژگی آزمایشی است و ممکن است با برخی‌از برنامه‌های ویدیو یا دوربین سازگار نباشد. قبل‌از روشن کردن این ویژگی، از همه داده‌های مهم پشتیبان‌گیری کنید."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"‏برای تغییر درایور OpenGL ES در سیستم، دستگاه بازراه‌اندازی خواهد شد. قبل‌از بازراه‌اندازی کردن، از همه داده‌های مهم پشتیبان‌گیری کنید. اگر بازراه‌اندازی انجام نشد، برای استفاده از دستگاه بازنشانی کارخانه‌ای لازم خواهد بود."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"تغییرات در سازگاری برنامه"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"روشن/خاموش کردن تغییرات سازگاری برنامه"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"تغییرات فعال پیش‌فرض"</string>

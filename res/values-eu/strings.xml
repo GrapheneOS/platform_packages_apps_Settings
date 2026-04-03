@@ -4138,8 +4138,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="3985105681812713612">"Gaitu ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Abisua: gaitu ANGLE OpenGL ES-en kontrolatzaile lehenetsi gisa. Eginbidea esperimentu bat da, eta baliteke kamera- eta bideo-aplikazio batzuekin bateragarria ez izatea. Etengailua aktibatu aurretik, egin gailuko datuen babeskopia"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Gailua berrabiarazi egin behar da OpenGL ES-aren kontrolatzailea (sistemarena) aldatzeko. Berrabiarazi aurretik, egin gailuko datuen babeskopiak. Berrabiarazi ezin bada, jatorrizko datuak berrezarri beharko dituzu gailua leheneratzeko."</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Abisua: ANGLE ezarriko da OpenGL ES-en kontrolatzaile lehenetsi gisa. Eginbidea esperimentala da, eta baliteke kamera- edo bideo-aplikazio batzuekin bateragarria ez izatea. Aktibatu aurretik, egin datu garrantzitsuen babeskopiak."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Sistemaren OpenGL ES-en kontrolatzailea aldatzeko, gailua berrabiaraziko da. Berrabiarazi aurretik, egin datu garrantzitsuen babeskopiak. Berrabiarazteak huts egiten badu, jatorrizko datuak berrezarri beharko dituzu gailua erabiltzeko."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Aplikazioaren bateragarritasun-aldaketak"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Aktibatu/Desaktibatu aplikazioaren bateragarritasun-aldaketak"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Gaitutako aldaketa lehenetsiak"</string>
