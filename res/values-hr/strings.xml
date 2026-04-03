@@ -4184,8 +4184,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Eksperimentalno: omogućite ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Upozorenje: omogućite ANGLE kao zadani upravljački program ES OpenGL-a. Značajka je eksperimentalna i možda nije kompatibilna s nekim aplikacijama za kamere i videozapise. Prije uključivanja prekidača sigurnosno kopirajte podatke s uređaja"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Potrebno je ponovno pokretanje za promjenu upravljačkog programa sistemskog ES OpenGL-a. Prije ponovnog pokretanja sigurnosno kopirajte podatke s uređaja. Ako ponovno pokretanje nije uspjelo, trebate vratiti uređaj na tvorničke postavke da biste ga vratili"</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Upozorenje: ANGLE će biti postavljen kao zadani upravljački program za OpenGL ES. Značajka je eksperimentalna i možda nije kompatibilna s nekim aplikacijama za kamere ili videozapise. Prije uključivanja ove značajke sigurnosno kopirajte sve važne podatke."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Da bi se u sustavu promijenio upravljački program za OpenGL ES, uređaj će se ponovno pokrenuti. Prije ponovnog pokretanja sigurnosno kopirajte sve važne podatke. Ako ponovno pokretanje ne uspije, bit će potrebno vratiti uređaj na tvorničke postavke da bi se mogao upotrebljavati."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Promjene kompatibilnosti aplikacije"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Prebacivanje promjena kompatibilnosti aplikacije"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Zadane omogućene promjene"</string>

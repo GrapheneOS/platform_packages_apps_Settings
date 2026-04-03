@@ -4185,8 +4185,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Ukuhlola: Nika amandla I-ENGELI"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Isexwayiso: Gunyaza i-ENGELI njengesishayeli se-OpenGL ES ezenzakalelayo. Lesi sakhi ngesokuhlola futhi kungenzeka singakwazi ukuhambelana namanye ama-app ekhamera nevidiyo. Sicela wenze isipele sedatha yedivayisi yakho ngaphambi kokuvula okokushintsha"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Ukuqalisa kabusha kuyadingeka ukuze kushintshwe isishayeli se-OpenGL ES. Sicela wenze isipele sedatha yedivayisi yakho ngaphambi kokuqalisa kabusha. Uma kwenzeka ukuqalisa kabusha kwehluleka, udinga ukusetha kabusha njengasekuqaleni ukuze ubuyisele idivayisi"</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Isexwayiso: I-ANGLE izosethwa njengesishayeli se-OpenGL ES esizenzakalelayo. Lesi sakhi siyahlolwa futhi singase singahambisani namanye ama-app ekhamera noma evidiyo. Yenza isipele sanoma iyiphi idatha ebalulekile ngaphambi kokuvula lokhu."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Ukuze ushintshe isishayeli sesistimu ye-OpenGL ES, idivayisi izoqala kabusha. Yenza isipele sanoma iyiphi idatha ebalulekile ngaphambi kokuqala kabusha. Uma ukuqala kabusha kwehluleka, kuzodingeka ukusetha kabusha njengasekuqaleni ukuze usebenzise idivayisi."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Ushintsho lokuhambisana kwe-app"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Guqula ushintsho lokuhambisana kohlelo lokusebenza"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Ushintsho olunikwe amandla oluzenzakalelayo"</string>

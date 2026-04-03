@@ -4184,8 +4184,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"பரிசோதனை: ANGLEளை இயக்குதல்"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"எச்சரிக்கை: இயல்புநிலை OpenGL ES இயக்கியாக ANGLEளை இயக்கவும். இந்த அம்சம் பரிசோதனைக் கட்டத்தில் உள்ளது, சில கேமரா மற்றும் வீடியோ ஆப்ஸுடன் இணங்காமல் போகலாம். சுவிட்ச்சை ஆன் செய்வதற்கு முன்பு உங்கள் சாதனத் தரவைக் காப்புப் பிரதியெடுக்கவும்."</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"சிஸ்டத்தின் OpenGL ES இயக்கியை மாற்ற மறுபடி தொடங்க வேண்டும். மறுபடி தொடங்குவதற்கு முன்பு உங்கள் சாதனத் தரவைக் காப்புப் பிரதி எடுக்கவும். மறுபடி தொடங்குதல் தோல்வியடைந்தால், சாதனத்தை மீட்டெடுக்க ஆரம்பநிலைக்கு மீட்டமைக்க வேண்டும்."</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"எச்சரிக்கை: ANGLE இயல்பு OpenGL ES டிரைவராக அமைக்கப்படும். இந்த அம்சம் பரிசோதனையில் உள்ளதால் சில கேமரா/வீடியோ ஆப்ஸுடன் இணக்கமற்றதாக இருக்கக்கூடும். இதை ஆன் செய்வதற்கு முன்பு முக்கியமான தரவு அனைத்தையும் காப்புப் பிரதி எடுங்கள்."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"சிஸ்டத்தின் OpenGL ES டிரைவரை மாற்ற, சாதனம் மீண்டும் தொடங்கும். மீண்டும் தொடங்குவதற்கு முன்பு முக்கியமான தரவு அனைத்தையும் காப்புப் பிரதி எடுங்கள். மீண்டும் தொடங்க முடியாமல் போனால், சாதனத்தைப் பயன்படுத்த ஆரம்பநிலைக்கு மீட்டமைக்க வேண்டும்."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ஆப்ஸ் இணக்கத்தன்மை தொடர்பான மாற்றங்கள்"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"ஆப்ஸ் இணக்கத்தன்மை தொடர்பான மாற்றங்களை நிலைமாற்றும்"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"இயல்புநிலை இயக்கப்பட்டது தொடர்பான மாற்றங்கள்"</string>

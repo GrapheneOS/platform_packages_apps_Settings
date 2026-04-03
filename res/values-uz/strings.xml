@@ -4184,8 +4184,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Tajribaviy: ANGLE tizimini yoqish"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Diqqat: ANGLE tizimini OpenGL ES drayveri sifatida yoqish. Bu tajribaviy funksiya va ayrim kamera va video ilovalar bilan ishlamasligi mumkin. Kalitni yoqishdan oldin qurilmadagi maʼlumotlarni zaxiralashni unutmang"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Tizim OpenGL ES drayveri oʻzgarishi uchun qayta ishga tushirish zarur. Qayta yoqishdan oldin qurilmadagi maʼlumotlarni zaxiralang. Qayta yoqish amalga oshmasa, qurilmani tiklash uchun zavod sozlamalariga qaytarish kerak"</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Diqqat: ANGLE birlamchi OpenGL ES drayveri sifatida sozlanadi. Bu tajribaviy funksiya va ayrim kamera yoki video ilovalar bilan ishlamasligi mumkin. Buni yoqishdan avval muhim maʼlumotlarni zaxiralang."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Tizim OpenGL ES drayverini oʻzgartirish uchun qurilma qayta ishga tushadi. Qayta yoqishdan avval muhim maʼlumotlarni zaxiralang. Qayta yoqilmasa, qurilmadan foydalanish uchun asliga qaytarish kerak."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Ilovalar mosligi sozlamalaridagi oʻzgarishlar"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Ilova mosligiga oʻzgartirishlarni koʻrsatish"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Standart yoniq oʻzgartirishlar"</string>

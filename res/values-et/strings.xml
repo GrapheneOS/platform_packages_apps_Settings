@@ -4184,8 +4184,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Katseline: ANGLE-i lubamine"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Hoiatus: selle seadega lubate ANGLE-i OpenGL ES-i vaikedraiverina. See funktsioon on katseline ning ei pruugi mõne kaamera- ja videorakendusega ühilduda. Enne sisselülitamist varundage oma seadme andmed."</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Süsteemi OpenGL ES-i draiveri muutmiseks on vajalik taaskäivitamine. Enne taaskäivitamist varundage oma seadme andmed. Kui taaskäivitamine ebaõnnestub, peate seadme taastamiseks selle tehaseseadetele lähtestama."</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Hoiatus: ANGLE määratakse OpenGL ES-i vaikedraiveriks. See funktsioon on katsejärgus ega pruugi mõne kaamera- või videorakendusega ühilduda. Enne selle sisselülitamist varundage kõik olulised andmed."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Süsteemi OpenGL ES-i draiveri muutmiseks seade taaskäivitub. Enne taaskäivitamist varundage kõik olulised andmed. Kui taaskäivitamine ebaõnnestub, tuleb seadme kasutamiseks see tehaseseadetele lähtestada."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Rakenduste ühilduvuse muudatused"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Rakenduse ühilduvuse muudatuste lüliti"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Vaikimisi lubatud rakenduste muudatused"</string>

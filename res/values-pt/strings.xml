@@ -4184,8 +4184,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Experimental: ativar ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Atenção: ative o ANGLE como o driver padrão do OpenGL ES. Esse recurso é experimental e pode não ser compatível com alguns apps de câmera e vídeo. Faça backup dos dados do dispositivo antes de ativar a chave."</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"É necessário reiniciar o dispositivo para mudar o driver do OpenGL ES do sistema. Faça backup dos dados do dispositivo antes de reiniciar. Se a reinicialização falhar, será necessário restaurar o dispositivo às configurações de fábrica."</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Aviso: o ANGLE vai ser definido como o driver padrão do OpenGL ES. Esse recurso é experimental e pode ser incompatível com alguns apps de câmera ou vídeo. Faça backup de todos os dados importantes antes de ativar essa opção."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Para mudar o driver do OpenGL ES do sistema, o dispositivo vai reiniciar. Faça backup de todos os dados importantes antes da reinicialização. Em caso de falha ao reiniciar, faça uma redefinição de fábrica para poder usar o dispositivo."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Mudanças na compatibilidade do app"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Alternar mudanças de compatibilidade do app"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Mudanças ativadas padrão"</string>

@@ -4184,8 +4184,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Eksperimentalno: omogućite ANGLE"</string>
-    <string name="enable_angle_as_system_driver_summary" msgid="1552818142467085308">"Upozorenje: omogućite ANGLE kao zadani drajver OpenGL ES-a. Ova funkcija je eksperimentalna i možda neće biti kompatibilna s određenim aplikacijama za kameru i videozapise. Napravite sigurnosnu kopiju podataka uređaja prije nego što uključite prekidač"</string>
-    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="14147627096976157">"Ponovno pokretanje je potrebno za promjenu sistemskog drajvera OpenGL ES-a. Napravite sigurnosnu kopiju podataka uređaja prije ponovnog pokretanja. U slučaju da ponovno pokretanje ne uspije, trebate vratiti uređaj na fabričke postavke"</string>
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Upozorenje: ANGLE će se postaviti kao zadani drajver OpenGL ES-a. Ova funkcija je eksperimentalna i možda neće biti kompatibilna s određenim aplikacijama za kameru ili videozapise. Napravite sigurnosnu kopiju važnih podataka prije nego što ovo uključite."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Da promijenite sistemski drajver OpenGL ES-a, uređaj će se ponovo pokrenuti. Napravite sigurnosnu kopiju važnih podataka prije ponovnog pokretanja. Ako ponovno pokretanje ne uspije, trebat ćete vratiti uređaj na fabričke postavke da ga koristite."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Izmjene kompatibilnosti aplikacije"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Uključivanje/isključivanje izmjena kompatibilnosti aplikacije"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Zadano omogućene izmjene"</string>
