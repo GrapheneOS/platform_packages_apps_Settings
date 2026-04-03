@@ -14671,8 +14671,8 @@
     <string name="ai_assist_category">Screen access</string>
     <!-- [CHAR LIMIT=60] [SCREENSHOT=snipit/6weXHxB24rEtai9] Title for preference controlling app participation in Personal Context. -->
     <string name="personal_context_title">Screen context</string>
-    <!-- [CHAR LIMIT=NONE] Personal Context summary to toggle whether app content contributed. -->
-    <string name="personal_context_switch_summary">Choose whether this app can contribute info to produce suggestions</string>
+    <!-- [CHAR LIMIT=NONE] [SCREENSHOT=snipit/7yPCAShXrm86kew] Personal Context summary to toggle whether app content contributed. -->
+    <string name="personal_context_switch_summary">Allow access to this app\'s screen content to get proactive help</string>
 
     <!-- App Aspect Ratio (User Aspect Ratio Override) -->
     <!-- [CHAR LIMIT=60] Aspect ratio title setting to choose app aspect ratio -->
