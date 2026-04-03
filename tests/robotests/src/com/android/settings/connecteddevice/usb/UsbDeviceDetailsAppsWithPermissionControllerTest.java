@@ -28,6 +28,7 @@ import android.content.pm.ApplicationInfo;
 import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.Drawable;
 import android.hardware.usb.UsbDevice;
+import android.view.View;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
@@ -35,8 +36,10 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
+import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.R;
+import com.android.settings.testutils.PreferenceExtKt;
 import com.android.settingslib.applications.AppUtils;
 import com.android.settingslib.applications.ApplicationsState;
 import com.android.settingslib.widget.LayoutPreference;
@@ -196,11 +199,13 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
 
         final Map<String, ApplicationsState.AppEntry> expectedPreferenceToAppEntry =
                 Map.of(
-                        UsbDeviceDetailsAppsWithPermissionController.createAppPreferenceKey(
-                                firstAppEntry.info.packageName, firstAppEntry.info.uid),
+                        UsbDeviceDetailsAppsWithPermissionController
+                                .createUsbDeviceDetailsAppPreferenceKey(
+                                        firstAppEntry.info.packageName, firstAppEntry.info.uid),
                         firstAppEntry,
-                        UsbDeviceDetailsAppsWithPermissionController.createAppPreferenceKey(
-                                secondAppEntry.info.packageName, secondAppEntry.info.uid),
+                        UsbDeviceDetailsAppsWithPermissionController
+                                .createUsbDeviceDetailsAppPreferenceKey(
+                                        secondAppEntry.info.packageName, secondAppEntry.info.uid),
                         secondAppEntry);
 
         mUsbDeviceDetailsAppsWithPermissionController.displayPreference(mScreen);
@@ -259,7 +264,13 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
         assertThat(preferenceCategory.getPreferenceCount()).isEqualTo(1);
 
         final Preference preference = preferenceCategory.getPreference(0);
-        preference.performClick();
+        final PreferenceViewHolder holder = PreferenceExtKt.inflateViewHolder(preference);
+        preference.onBindViewHolder(holder);
+
+        final View removeButton =
+                holder.findViewById(R.id.usb_device_details_remove_permission_button);
+        assertThat(removeButton).isNotNull();
+        removeButton.performClick();
 
         verify(mUsbBackend).revokeDevicePermission(mUsbDevice, appEntry.info.packageName);
     }

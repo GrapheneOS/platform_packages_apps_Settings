@@ -11303,6 +11303,8 @@
     <string name="usb_device_details_apps_with_permission">Apps that can access this device</string>
     <!-- String that is used on the Device details page when there are no apps with USB access. [CHAR LIMIT=NONE]-->
     <string name="usb_device_details_no_apps_with_permission">No apps that can access this device</string>
+    <!-- Content description for the button to remove permission for a specific app to access a specific USB device [CHAR LIMIT=NONE] -->
+    <string name="usb_device_details_remove_device_access_permission_for_app">Remove permission for <xliff:g id="app_name" example="Chrome">%1$s</xliff:g> to access <xliff:g id="device_name" example="USB device">%2$s</xliff:g></string>
 
     <!-- Settings item title for background check prefs [CHAR LIMIT=35] -->
     <string name="background_check_pref">Background check</string>
