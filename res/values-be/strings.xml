@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Вы падключаны да сеткі WEP. Калі забараніць выкарыстанне такіх сетак, падключэнне будзе страчана."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Дадатковыя параметры"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Выпадны спіс \"Дадатковыя параметры\""</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"разгарнуць"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"згарнуць"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Назва сеткі*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Увядзіце SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Бяспека"</string>
@@ -1518,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-кодам SIM-карты кіруе Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Каб выкарыстоўваць тэлефон, трэба ўвесці PIN-код"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Для аўтаматычнай абароны SIM-карты патрабуецца экран блакіроўкі, таму пакуль што даступны толькі ручны рэжым абароны"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Заблакіруйце SIM-карту, увёўшы PIN-код"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Каб працягнуць, увядзіце PIN-код SIM-карты"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Разблакіруйце SIM-карту, увёўшы PIN-код"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Стандартны PIN аператара"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Выберыце рэжым абароны SIM-карты"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Уручную"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Аўтаматычна (пад кіраваннем Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Задайце новы PIN-код SIM-карты"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-код SIM-карты павінен складацца з 4-8 лічбаў"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Увядзіце PIN-код SIM-карты яшчэ раз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-коды не супадаюць. Пацвердзіце новы PIN-код SIM-карты."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Няправільны PIN-код. Засталося спроб: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>."</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Увядзіце PIN-код для SIM-карты"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Першы слот для SIM-карты"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Другі слот для SIM-карты"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Выкарыстоўваць <xliff:g id="CARRIER">%1$s</xliff:g> для трафіка?"</string>
@@ -1633,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Сістэмныя файлы ўключаюць у сябе файлы, неабходныя для працы Android <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Сюды ўваходзяць кэш і іншыя часовыя файлы, неабходныя для работы аперацыйнай сістэмы. З часам аб’ём сховішча, які выкарыстоўваецца, можа змяняцца."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Сістэма"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"Фармаціраваць могуць толькі адміністратары"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Фарматаванне <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Не вымайце прыладу \"<xliff:g id="NAME">^1</xliff:g>\" падчас фармаціравання."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"Носьбіт \"<xliff:g id="NAME">^1</xliff:g>\" адфармаціраваны"</string>
@@ -2307,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Апавяшчэнні"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Хуткія налады"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Нататка"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Паказаць/схаваць працоўны стол"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Выберыце спалучэнне клавіш для дзеяння \"<xliff:g id="CORNER">%1$s</xliff:g>\""</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ніжні левы вугал"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"ніжні правы вугал"</string>
@@ -3989,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Зводкі апавяшчэнняў"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Кароткія зводкі па доўгіх паведамленнях"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"На гэты момант усе прымянімыя праграмы выкарыстоўваюць падсумоўванне апавяшчэнняў"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"Жывыя апавяшчэнні"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Навіны ў рэальным часе"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Паказваць бягучыя тэрміновыя апавяшчэнні на панэлі стану і экране блакіроўкі"</string>
@@ -4147,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Аўтаматычна"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Заўсёды разгортваць"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Ніколі не разгортваць"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Прымяняць да праграм працоўнага профілю"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Дапаможныя VR-сэрвісы"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Усталяваныя праграмы не запытвалі выканання ў якасці дапаможных VR-сэрвісаў."</string>
@@ -4572,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Вэб-камера і сілкаванне"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Невядомая прылада (вытворца: <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>)"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Невядомая прылада [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Фонавая праверка"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Выкарыстоўваць тэкст з экрана"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Дазволіць праграме-памочніку доступ да змесціва на экране ў выглядзе тэксту"</string>
@@ -4624,16 +4643,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Дазвольце гэтай праграме чытаць, змяняць і выдаляць усе файлы на гэтай прыладзе ці ў падключаных сховішчах. З такім дазволам праграма зможа атрымліваць доступ да файлаў без вашага ведама."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Магчымы доступ да ўсіх файлаў"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Аўтаматызацыя экрана"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Гэта праграма зможа праглядаць змесціва экрана іншых праграм і ўзаемадзейнічаць з ім, каб дапамагаць вам выконваць задачы, нават калі праграмы працуюць у фонавым рэжыме."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"Праграма \"<xliff:g id="ID_1">%1$s</xliff:g>\" можа праглядаць змесціва экрана праграм, якім вы дазволілі дапамагаць вам выконваць задачы, і ўзаемадзейнічаць з ім."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Тут паказваюцца праграмы, для якіх у дазволах вы выбралі &lt;strong&gt;Заўсёды дазваляць&lt;/strong&gt;. Праграмы, якім вы дазволілі доступ &lt;strong&gt;Толькі адзін раз&lt;/strong&gt; або якім не далі дазвол, не паказваюцца."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Калі вы не дазволіце аўтаматызацыю экрана, праграма \"<xliff:g id="ID_1">%1$s</xliff:g>\" зможа іншымі спосабамі ўзаемадзейнічаць з праграмамі, падключанымі да праграмы \"<xliff:g id="ID_2">%1$s</xliff:g>\"."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Калі вы выдаліце праграму на гэтым экране, праграма \"<xliff:g id="ID_1">%1$s</xliff:g>\" зможа іншымі спосабамі ўзаемадзейнічаць з праграмамі, падключанымі да праграмы \"<xliff:g id="ID_2">%1$s</xliff:g>\"."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Дазволіць праграмам дапамагаць вам выконваць задачы, узаемадзейнічаючы са змесцівам экрана іншых праграм"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Дазволіць праграмам праглядаць змесціва экрана і ўзаемадзейнічаць з ім, каб дапамагаць вам выконваць задачы"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Заўсёды пытацца"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Заўсёды дазваляць"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Не дазваляць"</string>
@@ -4651,11 +4667,9 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"Праграма \"<xliff:g id="ID_1">%1$s</xliff:g>\" не можа выкарыстоўваць аўтаматызацыю экрана"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Аўтаматызацыю экрана можа выкарыстоўваць толькі стандартны лічбавы памочнік"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Змяніць памочніка"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Гэтыя праграмы могуць праглядаць змесціва экрана праграм, для якіх вы далі дазвол, і ўзаемадзейнічаць з ім, каб дапамагаць вам выконваць задачы."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"У вас не ўсталяваны праграмы, якія могуць выкарыстоўваць аўтаматызацыю экрана"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Гэтыя праграмы могуць праглядаць змесціва экрана праграмы \"<xliff:g id="ID_1">%1$s</xliff:g>\" і ўзаемадзейнічаць з ім, каб дапамагаць вам выконваць задачы."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Поўнаэкранныя апавяшчэнні"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Дазволіць поўнаэкранныя апавяшчэнні ад гэтай праграмы"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Гэта праграма зможа паказваць поўнаэкранныя апавяшчэнні, калі прылада заблакіравана. Дзякуючы гэтаму дазволу праграмы могуць паказваць сігналы будзільнікаў, уваходныя выклікі і іншыя тэрміновыя апавяшчэнні."</string>
@@ -5212,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Уключыць ANGLE (эксперыментальная функцыя)"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Папярэджанне. ANGLE будзе ўсталяваны як стандартны драйвер OpenGL ES. Функцыя з’яўляецца эксперыментальнай і можа быць несумяшчальнай з некаторымі праграмамі для камер і відэа. Перш чым уключыць гэту функцыю, стварыце рэзервовую копію важных даных."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Каб змяніць сістэмны драйвер OpenGL ES, прылада будзе перазапушчана. Перад перазапускам стварыце рэзервовую копію важных даных. Калі перазапуск не ўдасца, прыладу трэба будзе скінуць да заводскіх налад."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Змяненні ў сумяшчальнасці праграм"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Пераключыць на змяненні ў сумяшчальнасці праграм"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Стандартныя ўключаныя змяненні"</string>
@@ -5596,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Чытаць далей"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Запусціць праграму ў рэжыме сумяшчальнасці з памерам старонкі"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Праграма будзе спынена і затым запушчана ў рэжыме сумяшчальнасці з памерам старонкі на прыладзе з падтрымкай 16 КБ."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Спыніць праграму?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Для прымянення налады працы ў рэжыме сумяшчальнасці з памерам старонкі праграма будзе спынена."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Не ўдалося абнавіць ядро. Праглядзіце і ўсталюйце ўсе абнаўленні, якія знаходзяцца ў чаканні."</string>
@@ -5844,9 +5862,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Выдаліць праграму"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Праграмы, усталяваныя за апошні # месяц}one{Праграмы, усталяваныя за апошні # месяц}few{Праграмы, усталяваныя за апошнія # месяцы}many{Праграмы, усталяваныя за апошнія # месяцаў}other{Праграмы, усталяваныя за апошнія # месяца}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Праграмы, усталяваныя больш як # месяц назад}one{Праграмы, усталяваныя больш як # месяц назад}few{Праграмы, усталяваныя больш як # месяцы назад}many{Праграмы, усталяваныя больш як # месяцаў назад}other{Праграмы, усталяваныя больш як # месяца назад}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"Доступ да экрана"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"Актыўная дапамога"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Выберыце, ці дазваляць гэтай праграме перадаваць інфармацыю для стварэння прапаноў"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Суадносіны бакоў"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Калі гэта праграма не аптымізавана для вашай прылады (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>), выберыце іншыя суадносіны бакоў"</string>
@@ -5866,8 +5884,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"Калі вы зменіце суадносіны бакоў, праграма перазапусціцца. Незахаваныя змяненні могуць быць страчаны. Для некаторых праграм пэўныя суадносіны бакоў могуць не падыходзіць."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Вопыт"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Віртуальны геймпад"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"Перазапусціце гульню, каб пацвердзіць змяненні"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Сканер адбіткаў пальцаў"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Флэш-апавяшчэнні"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Пра флэш-апавяшчэнні"</string>
@@ -6109,6 +6126,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Фільтраванне праграм па ўзроставых абмежаваннях змесціва"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Кожная крама ацэньвае змесціва па-рознаму. Ацэнка праграмы можа адрознівацца ў розных крамах."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Фільтраваць праграмы па абмежаваннях па ўзросце"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фільтры вэб-змесціва"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фільтры вэб-сайтаў, блакіроўка сайтаў, фільтры браўзера, блакіроўка сайтаў з непрыстойным змесцівам, фільтрацыя сайтаў, блакіроўка вынікаў пошуку, фільтрацыя вынікаў пошуку з непрыстойным змесцівам, абмежаванні на змесціва"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Вэб-сайты"</string>
@@ -6116,8 +6135,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Вынікі пошуку"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Адфільтроўваць непрыстойныя вынікі пошуку"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{У # праграме}one{У # праграме}few{У # праграмах}many{У # праграмах}other{У # праграмы}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{З # праграмай}one{З # праграмай}few{З # праграмамі}many{З # праграмамі}other{З # праграмы}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"і яшчэ <xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Даведацца больш"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Калі гэтыя налады выключаны, іншыя налады ўліковага запісу могуць усё яшчэ прымяняцца."</string>

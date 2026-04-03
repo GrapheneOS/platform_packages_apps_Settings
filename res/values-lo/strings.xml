@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"ທ່ານເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍ WEP ຢູ່. ຫາກທ່ານບໍ່ອະນຸຍາດເຄືອຂ່າຍເຫຼົ່ານີ້ອີກຕໍ່ໄປ, ລະບົບຈະຕັດການເຊື່ອມຕໍ່ຂອງທ່ານ."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"ຕົວ​ເລືອກ​ຂັ້ນ​ສູງ"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"ລາຍຊື່ແບບລົງລຸ່ມຕົວເລືອກຂັ້ນສູງ"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"ຂະຫຍາຍ"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"ຫຍໍ້ລົງ"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"ຊື່ເຄືອຂ່າຍ*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"ລະບຸ SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"ຄວາມ​ປອດ​ໄພ"</string>
@@ -1518,30 +1516,21 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN ຂອງຊິມທີ່ຈັດການໂດຍ Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ຕ້ອງມີ PIN ເພື່ອໃຊ້ໂທລະສັບ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ການປົກປ້ອງຊິມອັດຕະໂນມັດຕ້ອງໃຊ້ໜ້າຈໍລັອກ, ຕອນນີ້ໃຊ້ໄດ້ສະເພາະການປົກປ້ອງດ້ວຍຕົນເອງເທົ່ານັ້ນ"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"ລະບຸ PIN ເພື່ອເປີດການລັອກຊິມ"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"ລະບຸ PIN ຊິມຂອງທ່ານເພື່ອດຳເນີນການຕໍ່"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"ລະບຸ PIN ເພື່ອປິດການລັອກຊິມ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ໃຊ້ຄ່າເລີ່ມຕົ້ນຂອງຜູ້ໃຫ້ບໍລິການ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ເລືອກໂໝດການປົກປ້ອງຊິມ"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ດ້ວຍຕົນເອງ"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ອັດຕະໂນມັດ (ຈັດການໂດຍ Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ຕັ້ງຄ່າ PIN ໃໝ່ຂອງຊິມ"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN ຂອງຊິມຕ້ອງເປັນ 4 ຫາ 8 ຕົວເລກ"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ລະບຸ PIN ຂອງຊິມຂອງທ່ານອີກຄັ້ງ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN ບໍ່ກົງກັນ. ຢືນຢັນ PIN ໃໝ່ຂອງຊິມ."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN ບໍ່ຖືກຕ້ອງ. ລອງໄດ້ອີກ: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> ເທື່ອ"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
-    <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"ລະບຸລະຫັດ PIN ສຳລັບຊິມກາດ"</string>
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ຊ່ອງຊິມກາດທຳອິດ"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ຊ່ອງຊິມກາດທີສອງ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ໃຊ້ <xliff:g id="CARRIER">%1$s</xliff:g> ສຳລັບອິນເຕີເນັດມືຖືບໍ?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"ທ່ານກຳລັງໃຊ້ <xliff:g id="CARRIER2_0">%2$s</xliff:g> ສຳລັບອິນເຕີເນັດມືຖື. ຫາກທ່ານສະຫຼັບໄປໃຊ້ <xliff:g id="CARRIER1">%1$s</xliff:g>, <xliff:g id="CARRIER2_1">%2$s</xliff:g> ຈະບໍ່ສາມາດຖືກໃຊ້ເຊື່ອມຕໍ່ອິນເຕີເນັດໄດ້ອີກຕໍ່ໄປ."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"ໃຊ້ <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1635,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"ລະບົບຮວມໄຟລ໌ທີ່ໃຊ້ເພື່ອຣັນ Android ເວີຊັນ <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"ເຊິ່ງຮວມທັງແຄສ ແລະ ໄຟລ໌ຊົ່ວຄາວອື່ນໆທີ່ລະບົບປະຕິບັດການຂອງທ່ານຕ້ອງການ. ທ່ານອາດສັງເກດເຫັນການປ່ຽນແປງຂອງປະລິມານບ່ອນຈັດເກັບຂໍ້ມູນທີ່ຖືກໃຊ້ເມື່ອເວລາຜ່ານໄປ."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"ລະບົບ"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"ມີພຽງຜູ້ເບິ່ງແຍງລະບົບເທົ່ານັ້ນທີ່ສາມາດຟໍແມັດ SD card ໄດ້"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"ກຳ​ລັງ​ຟໍ​ແມັດ <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"ຢ່າຖອດ <xliff:g id="NAME">^1</xliff:g> ອອກໃນຂະນະທີ່ກຳລັງຈັດຮູບແບບ."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"ຟໍແມັດ <xliff:g id="NAME">^1</xliff:g> ແລ້ວ"</string>
@@ -2221,31 +2209,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"ປັບແຕ່ງຄຳສັ່ງທີ່ກະຕຸ້ນໂດຍປຸ່ມຂອງມືເກມຂອງທ່ານ"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"ປຸ່ມ"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"ເສັ້ນທາງ"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"ປຸ່ມ A"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"ປຸ່ມ B"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"ປຸ່ມ X"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"ປຸ່ມ Y"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"ປຸ່ມ L1"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"ປຸ່ມ R1"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"ປຸ່ມ L2"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"ປຸ່ມ R2"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"ຄລິກປຸ່ມແທ່ງຊ້າຍ"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"ຄລິກປຸ່ມແທ່ງຂວາ"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"D-pad"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"ປຸ່ມແທ່ງຊ້າຍ"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"ປຸ່ມແທ່ງຂວາ"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"ຣີເຊັດເປັນຄ່າເລີ່ມຕົ້ນ"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"ຣີເຊັດເປັນຄ່າເລີ່ມຕົ້ນບໍ?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"ການຕັ້ງຄ່າທັງໝົດຂອງມືເກມຂອງທ່ານຈະຣີເຊັດເປັນຄ່າເລີ່ມຕົ້ນ"</string>
@@ -2321,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"ການແຈ້ງເຕືອນ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ການຕັ້ງຄ່າດ່ວນ"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"ບັນທຶກ"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ເບິ່ງ/ເຊື່ອງເດັສທັອບ"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"ເລືອກທາງລັດສຳລັບ <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ມຸມຊ້າຍລຸ່ມ"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"ມຸມຂວາລຸ່ມ"</string>
@@ -3663,12 +3638,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"ອຸປະກອນ"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ແຜ່ນສຳຜັດ, ແປ້ນພິມ, ຈໍສະແດງຜົນ, ສຽງ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ຄວາມສະຫວ່າງ, ສີ, ຮູບແບບສີສັນມືດ, ໜ້າຈໍລັອກ, ຂໍ້ຄວາມ"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ຄວາມສະຫວ່າງ, ສີ, ຮູບແບບສີສັນມືດ, ໜ້າຈໍລັອກ, ຂໍ້ຄວາມ, ສຳຜັດ"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"ຄວາມສະຫວ່າງ, ສີ, ຮູບແບບສີສັນມືດ, ໜ້າຈໍລັອກ, ຂໍ້ຄວາມ, ຈໍສະແດງຜົນທີ່ເຊື່ອມຕໍ່"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"ຄວາມສະຫວ່າງ, ສີ, ຮູບແບບສີສັນມືດ, ໜ້າຈໍລັອກ, ຂໍ້ຄວາມ, ສຳຜັດ, ຈໍສະແດງຜົນທີ່ເຊື່ອມຕໍ່"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"ການເລືອກແປ້ນພິມ, ເຄື່ອງມື"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"ຄວາມໄວຂອງເຄີເຊີ, ການປັບແຕ່ງປຸ່ມ, ການເລື່ອນ"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"ລະດັບສຽງ, ລຳໂພງ, ໄມໂຄຣໂຟນ"</string>
@@ -4006,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"ສະຫຼຸບການແຈ້ງເຕືອນ"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"ຮັບສະຫຼຸບຂໍ້ຄວາມຍາວໆຢ່າງວ່ອງໄວ"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"ແອັບທີ່ກ່ຽວຂ້ອງທັງໝົດກຳລັງໃຊ້ສະຫຼຸບການແຈ້ງເຕືອນ"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"ການແຈ້ງເຕືອນສົດ"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"ອັບເດດສົດ"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"ສະແດງການແຈ້ງເຕືອນຢ່າງຕໍ່ເນື່ອງຕາມເວລາທີ່ກຳນົດຢູ່ແຖບສະຖານະ ແລະ ໜ້າຈໍລັອກ"</string>
@@ -4164,6 +4162,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ອັດຕະໂນມັດ"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"ຂະຫຍາຍຕະຫຼອດ"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"ບໍ່ຂະຫຍາຍເລີຍ"</string>
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"ຈັດການແອັບສຳລັບໄຮໄລ້"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"ໃຊ້ກັບແອັບໃນໂປຣໄຟລ໌ບ່ອນເຮັດວຽກ"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"ບໍລິການຕົວຊ່ວຍ VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"ບໍ່ມີແອັບທີ່ຕິດຕັ້ງແລ້ວທີ່ຮ້ອງຂໍໃຫ້ໃຊ້ເປັນບໍລິການຕົວຊ່ວຍ VR."</string>
@@ -4589,6 +4588,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ເວັບແຄມ ແລະ ການສະໜອງພະລັງງານ"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"ອຸປະກອນທີ່ບໍ່ຮູ້ຈັກຈາກ <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ອຸປະກອນທີ່ບໍ່ຮູ້ຈັກ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"ການກວດໃນພື້ນຫຼັງ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ໃຊ້​ຂໍ້​ຄວາມ​ຈາກ​ໜ້າ​ຈໍ"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ອະ​ນຸ​ຍາດ​ໃຫ້​ແອັບຜູ້​ຊ່ວຍ​ເຂົ້າ​ຫາ​ເນື້ອ​ໃນ​ໜ້າ​ຈໍ​ເປັນ​ຂໍ້​ຄວາມ"</string>
@@ -4641,53 +4642,33 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ອະນຸຍາດໃຫ້ແອັບນີ້ອ່ານ, ແກ້ໄຂ ແລະ ລຶບໄຟລ໌ທັງໝົດຢູ່ອຸປະກອນນີ້ ຫຼື ບ່ອນຈັດເກັບຂໍ້ມູນໃດກໍຕາມທີ່ເຊື່ອມຕໍ່ໄວ້. ຫາກໄດ້ຮັບອະນຸຍາດແລ້ວ, ແອັບຈະສາມາດເຂົ້າເຖິງໄຟລ໌ໂດຍແຈ້ງໃຫ້ທ່ານຮັບຮູ້ຢ່າງຈະແຈ້ງໄດ້."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ສາມາດເຂົ້າເຖິງໄຟລ໌ທັງໝົດ"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ລະບົບອັດຕະໂນມັດຂອງໜ້າຈໍ"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"ແອັບນີ້ຈະສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບອື່ນໆເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້, ເຖິງແມ່ນວ່າແອັບເຫຼົ່ານັ້ນຈະເຮັດວຽກຢູ່ໃນພື້ນຫຼັງກໍຕາມ."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> ສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບທີ່ທ່ານອະນຸຍາດໃຫ້ຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້."</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ແອັບທີ່ທ່ານເລືອກ &lt;strong&gt;ອະນຸຍາດທຸກເທື່ອ&lt;/strong&gt; ໃນການອະນຸຍາດຈະສະແດງຢູ່ບ່ອນນີ້. ແອັບທີ່ທ່ານອະນຸຍາດ &lt;strong&gt;ເທື່ອນີ້ເທົ່ານັ້ນ&lt;/strong&gt; ຫຼື ບໍ່ໄດ້ອະນຸຍາດຈະບໍ່ສະແດງ."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"ຫາກທ່ານບໍ່ອະນຸຍາດລະບົບອັດຕະໂນມັດຂອງໜ້າຈໍ, <xliff:g id="ID_1">%1$s</xliff:g> ອາດຍັງຄົງສາມາດໂຕ້ຕອບກັບແອັບທີ່ເຊື່ອມຕໍ່ກັບ <xliff:g id="ID_2">%1$s</xliff:g> ໃນຮູບແບບອື່ນໆໄດ້."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ເມື່ອທ່ານລຶບແອັບອອກໃນໜ້າຈໍນີ້, <xliff:g id="ID_1">%1$s</xliff:g> ອາດຍັງຄົງສາມາດໂຕ້ຕອບກັບແອັບທີ່ເຊື່ອມຕໍ່ກັບ <xliff:g id="ID_2">%1$s</xliff:g> ໃນຮູບແບບອື່ນໆໄດ້."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ອະນຸຍາດໃຫ້ແອັບຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໂດຍການໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບອື່ນໆ"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ອະນຸຍາດໃຫ້ແອັບເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາໜ້າຈໍເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກໃຫ້ສຳເລັດ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ຖາມທຸກເທື່ອ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ອະນຸຍາດທຸກເທື່ອ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ບໍ່ອະນຸຍາດ"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ແອັບທີ່ທ່ານອະນຸຍາດແລ້ວ"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"ທ່ານຍັງບໍ່ໄດ້ອະນຸຍາດແອັບໃດໆເທື່ອ"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ມີພຽງແອັບທີ່ທ່ານຕັ້ງຄ່າເປັນຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນຂອງທ່ານເທົ່ານັ້ນທີ່ສາມາດໃຊ້ລະບົບອັດຕະໂນມັດຂອງໜ້າຈໍໄດ້."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ລຶບແອັບອອກແລ້ວ"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ລຶບແອັບທັງໝົດອອກແລ້ວ"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ການຕັ້ງຄ່າຜູ້ຊ່ວຍ"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{ອະນຸຍາດ 1 ແອັບ}other{ອະນຸຍາດ # ແອັບ}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{ອະນຸຍາດ 1 ແອັບແລ້ວ}other{ອະນຸຍາດ # ແອັບແລ້ວ}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ບໍ່ມີແອັບໃດໄດ້ຮັບອະນຸຍາດ"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ລຶບແອັບທັງໝົດອອກ"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນ"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ບໍ່ສາມາດໃຊ້ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍໄດ້"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"ມີພຽງຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນຂອງທ່ານເທົ່ານັ້ນທີ່ສາມາດໃຊ້ລະບົບອັດຕະໂນມັດຂອງໜ້າຈໍໄດ້"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ປ່ຽນຜູ້ຊ່ວຍ"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ແອັບເຫຼົ່ານີ້ສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບທີ່ທ່ານອະນຸຍາດໄວ້ເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້."</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"ທ່ານຍັງບໍ່ໄດ້ຕິດຕັ້ງແອັບໃດທີ່ສາມາດໃຊ້ລະບົບອັດຕະໂນມັດຂອງໜ້າຈໍໄດ້"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ແອັບເຫຼົ່ານີ້ສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງ <xliff:g id="ID_1">%1$s</xliff:g> ເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ການແຈ້ງເຕືອນແບບເຕັມຈໍ"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ອະນຸຍາດໃຫ້ແອັບນີ້ສະແດງການແຈ້ງເຕືອນແບບເຕັມຈໍ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ອະນຸຍາດໃຫ້ແອັບນີ້ສະແດງການແຈ້ງເຕືອນແບບເຕັມຈໍເມື່ອອຸປະກອນລັອກຢູ່. ແອັບອາດໃຊ້ການແຈ້ງເຕືອນເຫຼົ່ານີ້ເພື່ອໄຮໄລ້ໂມງປຸກ, ສາຍໂທເຂົ້າ ຫຼື ການແຈ້ງເຕືອນສຸກເສີນອື່ນໆ."</string>
@@ -5244,10 +5225,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"ທົດລອງ: ເປີດການນຳໃຊ້ ANGLE"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"ຄຳເຕືອນ: ລະບົບຈະຕັ້ງ ANGLE ເປັນໄດຣເວີ OpenGL ES ຕາມຄ່າເລີ່ມຕົ້ນ. ຄຸນສົມບັດນີ້ຢູ່ໃນຂັ້ນທົດລອງ ແລະ ອາດໃຊ້ບໍ່ໄດ້ກັບແອັບກ້ອງ ຫຼື ແອັບວິດີໂອບາງແອັບ. ກະລຸນາສຳຮອງຂໍ້ມູນທີ່ສຳຄັນໃດໆກ່ອນເປີດໃຊ້ຄຸນສົມບັດນີ້."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"ເພື່ອປ່ຽນໄດຣເວີ OpenGL ES ຂອງລະບົບ, ອຸປະກອນຈະຣີສະຕາດ. ກະລຸນາສຳຮອງຂໍ້ມູນທີ່ສຳຄັນໃດໆກ່ອນຣີສະຕາດ. ຫາກການຣີສະຕາດບໍ່ສຳເລັດ, ທ່ານຈະຕ້ອງຣີເຊັດອຸປະກອນເປັນຄ່າຈາກໂຮງງານເພື່ອໃຊ້ອຸປະກອນ."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ການປ່ຽນແປງຄວາມເຂົ້າກັນໄດ້ຂອງແອັບ"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"ສະຫຼັບການປ່ຽນແປງຄວາມເຂົ້າກັນໄດ້ຂອງແອັບ"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ການປ່ຽນແປງທີ່ເປີດການນຳໃຊ້ຕາມຄ່າເລີ່ມຕົ້ນ"</string>
@@ -5628,6 +5607,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"ອ່ານເພີ່ມເຕີມ"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ເອີ້ນໃຊ້ແອັບດ້ວຍໂໝດຄວາມເຂົ້າກັນໄດ້ກັບຂະໜາດໜ້າ"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"ແອັບຈະຢຸດ ແລະ ເຮັດວຽກໃນໂໝດຄວາມເຂົ້າກັນໄດ້ກັບຂະໜາດໜ້າຢູ່ອຸປະກອນ 16 KB ເມື່ອມີການເປີດໃຊ້."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"ຢຸດແອັບບໍ?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"ແອັບພລິເຄຊັນຈະຢຸດເຮັດວຽກເພື່ອນຳໃຊ້ການຕັ້ງຄ່າຄວາມເຂົ້າກັນໄດ້ກັບຂະໜາດໜ້າ."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"ການອັບເດດເຄີເນວບໍ່ສຳເລັດ. ກວດສອບ ແລະ ຕິດຕັ້ງການອັບເດດທີ່ລໍຖ້າດຳເນີນການໃດໆ."</string>
@@ -5874,9 +5859,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"ຖອນການຕິດຕັ້ງແອັບ"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ແອັບທີ່ຕິດຕັ້ງໃນ # ເດືອນທີ່ຜ່ານມາ}other{ແອັບທີ່ຕິດຕັ້ງໃນ # ເດືອນທີ່ຜ່ານມາ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ແອັບທີ່ຕິດຕັ້ງຫຼາຍກວ່າ # ເດືອນທີ່ຜ່ານມາ}other{ແອັບທີ່ຕິດຕັ້ງຫຼາຍກວ່າ # ເດືອນທີ່ຜ່ານມາ}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"ສິດເຂົ້າເຖິງໜ້າຈໍ"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"ການຊ່ວຍເຫຼືອແບບບໍ່ຕ້ອງຮ້ອງຂໍ"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"ເລືອກວ່າແອັບນີ້ຈະໃຫ້ຂໍ້ມູນເພື່ອສ້າງຄຳແນະນຳໄດ້ຫຼືບໍ່"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ອັດຕາສ່ວນຮູບ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ລອງໃຊ້ອັດຕາສ່ວນຮູບໃໝ່ເພື່ອເບິ່ງແອັບນີ້ ຫາກມັນບໍ່ໄດ້ຖືກອອກແບບມາໃຫ້ເໝາະສົມກັບ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ຂອງທ່ານ"</string>
@@ -5896,8 +5881,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"ແອັບຈະຣີສະຕາດເມື່ອທ່ານປ່ຽນອັດຕາສ່ວນຮູບ. ທ່ານອາດສູນເສຍການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກໄວ້. ບາງແອັບອາດບໍ່ໄດ້ຮັບການປັບອັດຕາສ່ວນຮູບບາງຢ່າງໃຫ້ເໝາະສົມ."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"ປະສົບການ"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"ມືເກມສະເໝືອນ"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"ຣີສະຕາດເກມຂອງທ່ານເພື່ອຢືນຢັນການປ່ຽນແປງ"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"ເຊັນເຊີລາຍນິ້ວມື"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"ການແຈ້ງເຕືອນດ້ວຍແຟລດ"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ກ່ຽວກັບການແຈ້ງເຕືອນດ້ວຍແຟລດ"</string>
@@ -6139,6 +6123,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ກັ່ນຕອງແອັບຕາມລະດັບຄວາມເໝາະສົມຂອງເນື້ອຫາ"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ຮ້ານຄ້າແຕ່ລະແຫ່ງໃຫ້ຄະແນນເນື້ອຫາແຕກຕ່າງກັນ. ການຈັດປະເພດຂອງແອັບຈຶ່ງອາດແຕກຕ່າງກັນໄປໃນແຕ່ລະຮ້ານຄ້າ."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ກັ່ນຕອງແອັບຕາມການຈັດປະເພດເນື້ອຫາ"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ຕົວກັ່ນຕອງເນື້ອຫາເວັບ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ຕົວກັ່ນຕອງເວັບໄຊ, ບລັອກເວັບໄຊ, ຕົວກັ່ນຕອງໂປຣແກຣມທ່ອງເວັບ, ບລັອກເວັບໄຊທີ່ອາດບໍ່ເໝາະສົມ, ກັ່ນຕອງເວັບໄຊ, ບລັອກຜົນການຊອກຫາ, ກັ່ນຕອງຜົນການຊອກຫາທີ່ອາດບໍ່ເໝາະສົມ, ການຈຳກັດເນື້ອຫາ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ເວັບໄຊ"</string>
@@ -6146,8 +6132,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"ຜົນການຊອກຫາ"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"ກັ່ນຕອງຜົນການຊອກຫາທີ່ຈະແຈ້ງອອກ"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{ມີຢູ່ໃນ # ແອັບ}other{ມີຢູ່ໃນ # ແອັບ}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{ມີ # ແອັບ}other{ມີ # ແອັບ}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"ສຶກສາເພີ່ມເຕີມ"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"ເມື່ອປິດການຕັ້ງຄ່າເຫຼົ່ານີ້, ການຕັ້ງຄ່າບັນຊີອື່ນໆອາດຍັງຄົງມີຜົນນຳໃຊ້."</string>

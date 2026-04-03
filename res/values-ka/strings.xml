@@ -1516,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-ის PIN-კოდს მართავს Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ტელეფონის გამოსაყენებლად საჭიროა PIN-კოდი"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM-ის ავტომატური დაცვისთვის საჭიროა ეკრანის დაბლოკვის ფუნქცია, ახლა ხელმისაწვდომია მხოლოდ მექანიკური ვარიანტი"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"შეიყვანეთ PIN-კოდი SIM-ის ჩაკეტვის ჩასართავად"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"გასაგრძელებლად შეიყვანეთ თქვენი SIM-ის PIN-კოდი"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"შეიყვანეთ PIN-კოდი SIM-ის ჩაკეტვის გამოსართავად"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ოპერატორის ნაგულისხმევი პარამეტრების გამოყენება"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"აირჩიეთ SIM-ის დაცვის რეჟიმი"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"მექანიკური"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ავტომატური (Android-ის მიერ მართული)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"დააყენეთ SIM-ის ახალი PIN-კოდი"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM-ის PIN-კოდი უნდა შედგებოდეს 4-დან 8 ციფრამდე"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ხელახლა შეიყვანეთ SIM-ის PIN-კოდი"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-ები არ ემთხვევა. დაადასტურეთ SIM-ის ახალი PIN-კოდი."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN-კოდი არასწორია. დარჩა <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> ცდა"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"შეიყვანეთ PIN-კოდი SIM ბარათისთვის"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"პირველი SIM ბარათის სათავსო"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"მეორე SIM ბარათის სათავსო"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"გამოიყენებთ <xliff:g id="CARRIER">%1$s</xliff:g>-ს მობ. ინტ.-თვის?"</string>
@@ -1631,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"სისტემა მოიცავს ფაილებს, რომლებიც Android <xliff:g id="VERSION">%s</xliff:g>-ის გასაშვებად გამოიყენება"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"ეს მოიცავს ქეშ და სხვა დროებით ფაილებს, რომლებსაც თქვენი ოპერაციული სისტემა საჭიროებს. დროთა განმავლობაში შეამჩნევთ ცვლილებებს თქვენ მიერ გამოყენებულ მეხსიერებაში."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"სისტემა"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"SD ბარათების დაფორმატება მხოლოდ ადმინისტრატორებს შეუძლიათ"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g>-ის დაფორმატება…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"არ ამოიღოთ <xliff:g id="NAME">^1</xliff:g> დაფორმატებისას."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> დაფორმატდა"</string>
@@ -2564,7 +2556,7 @@
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ხმის ღილაკები"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="2503134386397991634">"ხანგრძლივად დააჭირეთ ხმის ორივე ღილაკს"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"სამმაგი შეხება"</string>
-    <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"სწრაფად შეეხეთ ეკრანს 3-ჯერ. ამან შესაძლოა თქვენი მოწყობილობა შეანელოს."</string>
+    <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"სწრაფად შეეხეთ ეკრანს 3-ჯერ. ამან შესაძლოა შეანელოს თქვენი მოწყობილობა."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"სამმაგი შეხება"</string>
     <string name="accessibility_shortcut_edit_dialog_title_keyboard" msgid="6563958384189884131">"კლავიატურის მალსახმობი"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_keyboard" msgid="8755352177645189254">"დააჭირეთ: <xliff:g id="ID_1">%1$s</xliff:g> + <xliff:g id="ID_2">%2$s</xliff:g> + <xliff:g id="ID_3">%3$s</xliff:g>, რომ გამოიყენოთ <xliff:g id="ID_4">%4$s</xliff:g>"</string>
@@ -3986,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"შეტყობინების შეჯამებები"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"გრძელი შეტყობინებების სწრაფი მიმოხილვების მიღება"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"ამჟამად ყველა შესაბამისი აპი იყენებს შეტყობინების შეჯამებას"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"პირდაპირი შეტყობინებები"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"განახლებები რეალურ დროში"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"მიმდინარე Display, დროზე დამოკიდებული შეტყობინებების ჩვენება სტატუსის ზოლსა და ჩაკეტილ ეკრანზე"</string>
@@ -4144,6 +4162,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ავტომატური"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"ყოველთვის გაფართოება"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"არასდროს გაფართოება"</string>
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"აპების მართვა მნიშვნელოვანისთვის"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"სამსახურის პროფილის აპებზე გავრცელება"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"ვირტ. რეალობის დამხმარე სერვისები"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"ვირტუალური რეალობის დამხმარე სერვისად გაშვება არცერთ დაინსტალირებულ აპს არ მოუთხოვია."</string>
@@ -4569,6 +4588,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ვებკამერა და ელკვება"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"უცნობი მოწყობილობა <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>-ისგან"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"უცნობი მოწყობილობა [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"ფონურ რეჟიმში შემოწმება"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ტექსტის გამოყენება ეკრანიდან"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"დახმარების აპმა შეძლოს წვდომა ეკრანის კონტენტზე ტექსტის სახით"</string>
@@ -4645,8 +4666,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ეკრანის ავტომატიზაციას ვერ გამოიყენებს"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"მხოლოდ ნაგულისხმევ ციფრულ ასისტენტს შეუძლია ეკრანის ავტომატიზაციის გამოყენება"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ასისტენტის შეცვლა"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ეს აპები შეძლებს იმ აპების ეკრანის კონტენტის ნახვასა და ინტერაქციას, რომლებსაც ნება დართეთ, დაგეხმაროთ ამოცანების შესრულებაში."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"თქვენ არ დაგიინსტალირებიათ აპები, რომლებსაც შეუძლია ეკრანის ავტომატიზაციის გამოყენება"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ეს აპები შეძლებს <xliff:g id="ID_1">%1$s</xliff:g>-ის ეკრანის კონტენტის ნახვას და მასთან ინტერაქციას, რათა დაგეხმაროთ ამოცანების შესრულებაში."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"სრული ეკრანის შეტყობინებები"</string>
@@ -5205,10 +5225,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"ექსპერიმენტული: ANGLE-ის ჩართვა"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"გაფრთხილება: ANGLE დაყენდება, როგორც OpenGL ES-ის ნაგულისხმევი დრაივერი. ეს ფუნქცია ექსპერიმენტულია და შეიძლება არ იყოს თავსებადი კამერის ან ვიდეოს ზოგიერთ აპთან. ჩართვამდე შექმენით მნიშვნელოვანი მონაცემების სარეზერვო ასლი."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"სისტემის OpenGL ES დრაივერის შესაცვლელად მოწყობილობა გადაიტვირთება. გადატვირთვამდე შექმენით მნიშვნელოვანი მონაცემების სარეზერვო ასლი. თუ გადატვირთვა ვერ მოხერხდება, მოწყობილობის გამოსაყენებლად დაგჭირდებათ ქარხნულ პარამეტრებზე დაბრუნება."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"აპის თავსებადობის ცვლილებები"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"აპის თავსებადობის ცვლილებების გადართვა"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ნაგულისხმევი ჩართული ცვლილებები"</string>
@@ -5589,6 +5607,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"ვრცლად"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ამუშავეთ აპი გვერდის ზომის თავსებადობის რეჟიმში"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"გადართვისას აპი შეჩერდება და იმუშავებს გვერდის ზომის თავსებადობის რეჟიმში 16 კილობაიტიან მოწყობილობაზე."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"გსურთ აპის შეჩერება?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"აპი შეჩერდება და გავრცელდება გვერდის ზომის თავსებადობის პარამეტრი."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"კერნელის განახლება ვერ მოხერხდა. შეამოწმეთ და დააინსტალირეთ მომლოდინე განახლებები."</string>
@@ -5749,11 +5773,11 @@
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"მხოლოდ დაშიფრული ქსელების დაშვება"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"ეს უფრო უსაფრთხოა, მაგრამ შესაძლოა გარკვეულ მდებარეობებში შეზღუდოს თქვენი მობილურ ქსელთან კავშირი. გადაუდებელი ზარი ყოველთვის დაშვებულია."</string>
     <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"გსურთ 2G ქსელის დაცვის გამორთვა?"</string>
-    <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"2G ქსელი ნაკლებად უსაფრთხოა და ამის გამორთვა თქვენს ზარებს, შეტყობინებებსა და მონაცემებს ჩარევის ან ქურდობის მიმართ მოწყვლადს ხდის"</string>
+    <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"2G ქსელი ნაკლებად უსაფრთხოა და ამ ფუნქციის გამორთვა ქმნის სხვების მიერ თქვენი ზარების, შეტყობინებებისა და მონაცემების ხელში ჩაგდების ან მოპარვის საფრთხეს."</string>
     <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"გამორთვა"</string>
     <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"2G ქსელის დაცვა"</string>
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G ქსელის დაცვა ჩართულია"</string>
-    <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"ამის გამორთვა პარამეტრებიდან შეგიძლიათ, მაგრამ 2G ნაკლებად უსაფრთხოა და შეიძლება თქვენს მონაცემებს საფრთხე შეუქმნას"</string>
+    <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"ამ ფუნქციის გამორთვა პარამეტრებიდან შეგიძლიათ, მაგრამ 2G ნაკლებად უსაფრთხოა და შესაძლოა საფრთხე შეუქმნას თქვენს მონაცემებს"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"პარამეტრები"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"ყველა სერვისი"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"გაცვლის ბუფერზე წვდომის ჩვენება"</string>
@@ -5836,7 +5860,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ბოლო # თვეში დაყენებული აპები}other{ბოლო # თვეში დაყენებული აპები}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{აპის ინსტალაციიდან გასულია # თვეზე მეტი}other{აპის ინსტალაციიდან გასულია # თვეზე მეტი}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"ეკრანზე წვდომა"</string>
-    <string name="personal_context_title" msgid="6639623956831710453">"პროაქტიული დახმარება"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <skip />
     <string name="personal_context_switch_summary" msgid="917644125592480347">"აირჩიეთ, შეძლებს თუ არა ეს აპი ინფორმაციული წვლილის შეტანას შემოთავაზებების გენერირებაში"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"თანაფარდობა"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"სცადეთ ახალი თანაფარდობა ამ აპის სანახავად, თუ ის არ არის შემუშავებული თქვენი <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-ის შესაფერისად"</string>
@@ -6098,6 +6123,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"აპების გაფილტვრა მათი კონტენტის ასაკობრივი რეიტინგის მიხედვით"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"თითოეული მაღაზია კონტენტს განსხვავებულად აფასებს. აპს შეიძლება სხვადასხვა მაღაზიაში განსხვავებული ასაკობრივი შეზღუდვა ჰქონდეს."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"აპების გაფილტვრა ასაკობრივი შეზღუდვის მიხედვით"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ვებკონტენტის ფილტრები"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ვებსაიტის ფილტრები, დაბლოკილი საიტები, ბრაუზერის ფილტრები, დაბლოკილი უხამსი საიტები, გაფილტრული საიტები, დაბლოკილი ძიების შედეგები, ფილტრის უხამსი ძიების შედეგები, კონტენტის შეზღუდვები"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ვებსაიტები"</string>

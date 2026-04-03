@@ -1516,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android മാനേജ് ചെയ്യുന്ന സിം പിൻ"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ഫോൺ ഉപയോഗിക്കുന്നതിന് പിൻ ആവശ്യമാണ്"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"സ്വയമേവയുള്ള സിം പരിരക്ഷയ്ക്ക് ലോക്ക് സ്ക്രീൻ ആവശ്യമാണ്, ഇപ്പോൾ നേരിട്ടുള്ളത് മാത്രമേ ലഭ്യമാകൂ"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"സിം ലോക്ക് ഓണാക്കാൻ പിൻ നൽകുക"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"തുടരാൻ നിങ്ങളുടെ സിം പിൻ നൽകുക"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"സിം ലോക്ക് ഓഫാക്കാൻ പിൻ നൽകുക"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"കാരിയർ ഡിഫോൾട്ട് മതി"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"സിം പരിരക്ഷാ മോഡ് തിരഞ്ഞെടുക്കുക"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"നേരിട്ടുള്ളത്"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"സ്വയമേവ (Android മാനേജ് ചെയ്യുന്നത്)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"പുതിയ സിം പിൻ സജ്ജീകരിക്കുക"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"സിം പിന്നിൽ 4 മുതൽ 8 വരെ അക്കങ്ങൾ ഉണ്ടായിരിക്കണം"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"നിങ്ങളുടെ സിം പിൻ വീണ്ടും നൽകുക"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"പിന്നുകൾ പൊരുത്തപ്പെടുന്നില്ല. പുതിയ സിം പിൻ സ്ഥിരീകരിക്കുക."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"പിൻ തെറ്റാണ്. ശേഷിക്കുന്ന ശ്രമങ്ങൾ: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"സിം കാർഡിനായി ഒരു പിൻ കോഡ് നൽകുക"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ആദ്യത്തെ സിം കാർഡ് സ്ലോട്ട്"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"രണ്ടാമത്തെ സിം കാർഡ് സ്ലോട്ട്"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"മൊബൈൽ ഡാറ്റയ്ക്ക് <xliff:g id="CARRIER">%1$s</xliff:g> വേണോ?"</string>
@@ -1631,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"സിസ്‌റ്റത്തിൽ Android <xliff:g id="VERSION">%s</xliff:g> പതിപ്പ് റൺ ചെയ്യാൻ ഉപയോഗിച്ച ഫയലുകളും ഉൾപ്പെടുന്നു"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"നിങ്ങളുടെ ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തിന് ആവശ്യമായ കാഷെയും മറ്റ് താൽക്കാലിക ഫയലുകളും ഇതിൽ ഉൾപ്പെടുന്നു. കാലക്രമേണ ഉപയോഗിക്കുന്ന സംഭരണത്തിൻ്റെ അളവിൽ മാറ്റങ്ങൾ നിങ്ങൾ ശ്രദ്ധിച്ചേക്കാം."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"സിസ്റ്റം"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"അഡ്‌മിന് മാത്രമേ SD കാർഡുകൾ ഫോർമാറ്റ് ചെയ്യാനാകൂ"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> ഫോർമാറ്റുചെയ്യുന്നു…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"അത് ഫോർമാറ്റ് ചെയ്യുമ്പോൾ <xliff:g id="NAME">^1</xliff:g> നീക്കം ചെയ്യരുത്."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ഫോർമാറ്റ് ചെയ്തു"</string>
@@ -2305,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"അറിയിപ്പുകൾ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ദ്രുത ക്രമീകരണം"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"കുറിപ്പ്"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ഡെസ്ക്ടോപ്പ് പീക്ക് ചെയ്യുക/പീക്ക് ചെയ്തത് മാറ്റുക"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> എന്നതിനുള്ള കുറുക്കുവഴി തിരഞ്ഞെടുക്കുക"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"താഴെ ഇടത് മൂല"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"താഴെ വലത് മൂല"</string>
@@ -3987,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"അറിയിപ്പ് സംഗ്രഹങ്ങൾ"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"ദൈർഘ്യമേറിയ സന്ദേശങ്ങളുടെ അതിവേഗ റീക്യാപ്പുകൾ നേടുക"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"എല്ലാ ആപ്പുകളും നിലവിൽ \'അറിയിപ്പ് സംഗ്രഹങ്ങൾ\' ഉപയോഗിക്കുന്നു"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"തത്സമയ അറിയിപ്പുകൾ"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"തത്സമയ അപ്‌ഡേറ്റുകൾ"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"സ്‌റ്റാറ്റസ് ബാറിലും ലോക്ക് സ്‌ക്രീനിലും നിലവിലെ, സമയ-പരിധിയുള്ള അറിയിപ്പുകൾ പ്രദർശിപ്പിക്കുക"</string>
@@ -4145,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"സ്വയമേവ"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"എപ്പോഴും വികസിപ്പിക്കുക"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"ഒരിക്കലും വികസിപ്പിക്കരുത്"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"ഔദ്യോഗിക പ്രൊഫൈൽ ആപ്പുകൾക്ക് ബാധകമാക്കുക"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR സഹായി സേവനങ്ങൾ"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകളൊന്നും VR സഹായി സേവനങ്ങളായി റൺ ചെയ്യുന്നതിന് അഭ്യർത്ഥിച്ചിട്ടില്ല."</string>
@@ -4570,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"വെബ്ക്യാമും പവർ വിതരണവും"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> എന്നതിൽ നിന്നുള്ള അജ്ഞാത ഉപകരണം"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"അജ്ഞാത ഉപകരണം [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"പശ്ചാത്തല പരിശോധന"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"സ്ക്രീനിലെ ടെക്‌സ്റ്റ് ഉപയോഗിക്കുക"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ടെക്സ്റ്റ് ആയി സ്ക്രീൻ ഉള്ളടക്കങ്ങൾ ആക്സസ് ചെയ്യാൻ സഹായ ആപ്പിനെ അനുവദിക്കുക"</string>
@@ -4646,8 +4667,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> എന്നതിന് സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകില്ല"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റിന് മാത്രമേ സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകൂ"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"അസിസ്‌റ്റന്റിനെ മാറ്റുക"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന്, നിങ്ങൾ അനുവദിച്ചിട്ടുള്ള ആപ്പുകളുടെ സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും ഈ ആപ്പുകൾക്ക് കഴിയും."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാൻ കഴിയുന്ന ആപ്പുകളൊന്നും നിങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് ഈ ആപ്പുകൾക്ക് <xliff:g id="ID_1">%1$s</xliff:g> സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും കഴിയും."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"പൂർണ്ണ സ്ക്രീൻ അറിയിപ്പുകൾ"</string>
@@ -5206,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"പരീക്ഷണാത്മകം: ആംഗിൾ പ്രവർത്തനക്ഷമമാക്കുക"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"മുന്നറിയിപ്പ്: ഡിഫോൾട്ട് OpenGL ES ഡ്രൈവറായി ANGLE സജ്ജീകരിക്കും. ഈ ഫീച്ചർ പരീക്ഷണാത്മകമാണ്, ചില ക്യാമറ അല്ലെങ്കിൽ വീഡിയോ ആപ്പുകളുമായി ഇത് പൊരുത്തപ്പെട്ടേക്കില്ല. ഇത് ഓണാക്കുന്നതിന് മുമ്പ് എല്ലാ പ്രധാനപ്പെട്ട ഡാറ്റയും ബാക്കപ്പ് ചെയ്യുക."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"സിസ്റ്റം OpenGL ES ഡ്രൈവർ മാറ്റാൻ, ഉപകരണം റീസ്റ്റാർട്ട് ചെയ്യും. റീസ്റ്റാർട്ട് ചെയ്യുന്നതിന് മുമ്പ് പ്രധാനപ്പെട്ട ഡാറ്റ ബാക്കപ്പ് ചെയ്യുക. റീസ്റ്റാർട്ട് ചെയ്യാനായില്ലെങ്കിൽ, ഉപകരണം ഉപയോഗിക്കാൻ ഫാക്‌ടറി റീസെറ്റ് ചെയ്യേണ്ടതുണ്ട്."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ആപ്പ് അനുയോജ്യതാ മാറ്റങ്ങൾ"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"ആപ്പ് അനുയോജ്യതാ മാറ്റങ്ങൾ ടോഗിൾ ചെയ്യുക"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ഡിഫോൾട്ട് ആയ, പ്രവർത്തനക്ഷമമാക്കിയ മാറ്റങ്ങൾ"</string>
@@ -5590,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"കൂടുതൽ വായിക്കുക"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"പേജ് വലുപ്പത്തിന് അനുയോജ്യമായ മോഡ് ഉപയോഗിച്ച് ആപ്പ് റൺ ചെയ്യുക"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"ടോഗിൾ ചെയ്യുമ്പോൾ ആപ്പ് നിർത്തി, 16 KB ഉപകരണത്തിൽ പേജ് വലുപ്പത്തിന് അനുയോജ്യമായ മോഡിൽ റൺ ചെയ്യും."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"ആപ്പ് നിർത്തണോ?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"പേജ് വലുപ്പത്തിന് അനുയോജ്യമായ ക്രമീകരണം ബാധകമാക്കാൻ ആപ്പ് നിർത്തും."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"കേർണൽ അപ്‌ഡേറ്റ് ചെയ്യാനായില്ല. തീർപ്പാക്കാത്ത എല്ലാ അപ്‌ഡേറ്റുകളും പരിശോധിച്ച് ഇൻസ്റ്റാൾ ചെയ്യുക."</string>
@@ -5837,7 +5861,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"സ്ക്രീൻ ആക്സസ്"</string>
-    <string name="personal_context_title" msgid="6639623956831710453">"സമയോചിത സഹായം"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <skip />
     <string name="personal_context_switch_summary" msgid="917644125592480347">"നിർദ്ദേശങ്ങൾ സൃഷ്ടിക്കാൻ ഈ ആപ്പിന് വിവരങ്ങൾ സംഭാവന ചെയ്യാനാകുമോ എന്ന് തിരഞ്ഞെടുക്കുക"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"വീക്ഷണ അനുപാതം"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ഈ ആപ്പ് നിങ്ങളുടെ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> എന്നതിന് അനുയോജ്യമായ രീതിയിലല്ല രൂപകൽപ്പന ചെയ്‌തിരിക്കുന്നതെങ്കിൽ, അത് കാണാൻ ഒരു പുതിയ വീക്ഷണ അനുപാതം പരീക്ഷിച്ച് നോക്കൂ"</string>
@@ -6099,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ആപ്പുകളിലെ ഉള്ളടക്കത്തിന്റെ റേറ്റിംഗിന്റെ അടിസ്ഥാനത്തിൽ അവ ഫിൽട്ടർ ചെയ്യുക"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ഓരോ സ്റ്റോറും ഉള്ളടക്കം വ്യത്യസ്തമായി റേറ്റ് ചെയ്യുന്നു. ആപ്പിന്റെ റേറ്റിംഗ്, സ്റ്റോറുകളിൽ ഉടനീളം വ്യത്യാസപ്പെടാം."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ഉള്ളടക്ക റേറ്റിംഗുകൾ അനുസരിച്ച് ആപ്പുകൾ ഫിൽട്ടർ ചെയ്യുക"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"വെബ് ഉള്ളടക്ക ഫിൽട്ടറുകൾ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"വെബ്സൈറ്റ് ഫിൽട്ടറുകൾ, സൈറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, ബ്രൗസർ ഫിൽട്ടറുകൾ, പ്രായപൂർത്തിയായവർക്കുള്ള സെെറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, സൈറ്റുകൾ ഫിൽട്ടർ ചെയ്യൽ, തിരയൽ ഫിൽട്ടറുകൾ ബ്ലോക്ക് ചെയ്യൽ, പ്രായപൂർത്തിയായവർക്കുള്ള തിരയൽ ഫലങ്ങൾ ഫിൽട്ടർ ചെയ്യൽ, ഉള്ളടക്ക നിയന്ത്രണങ്ങൾ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"വെബ്സൈറ്റുകൾ"</string>
@@ -6106,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"തിരയൽ ഫലങ്ങൾ"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"പ്രായപൂർത്തിയായവർക്കുള്ള തിരയൽ ഫലങ്ങൾ ഫിൽട്ടർ ചെയ്യുക"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# ആപ്പിൽ}other{# ആപ്പുകളിൽ}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# ആപ്പ് ഉപയോഗിച്ച്}other{# ആപ്പുകൾ ഉപയോഗിച്ച്}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"കൂടുതലറിയുക"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"ഈ ക്രമീകരണം ഓഫായിരിക്കുമ്പോഴും, മറ്റ് അക്കൗണ്ട് ക്രമീകരണം തുടർന്നും ബാധകമായേക്കാം."</string>

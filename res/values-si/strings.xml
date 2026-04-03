@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"ඔබ WEP ජාලයකට සම්බන්‍ධ වී ඇත. ඔබ මෙම ජාලවලට ඉඩ දීම නවත්වන්න‌ේ නම්, ඔබ විසන්‍ධි කරනු ලැබේ."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"උසස් විකල්ප"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"පතන ලැයිස්තු උසස් විකල්ප"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"දිග හරින්න"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"හකුළන්න"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"ජාල නාමය*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"SSID ඇතුලත් කරන්න"</string>
     <string name="wifi_security" msgid="9095934643631406913">"ආරක්ෂාව"</string>
@@ -1518,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN Android මඟින් කළමනාකරණය කරයි"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"දුරකථනය භාවිතා කිරීමට PIN අවශ්‍යයි"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ස්වයංක්‍රීය SIM ආරක්ෂණය සඳහා අගුළු තිරය අවශ්‍යයි, දැන් ලබා ගත හැක්කේ හස්තීයව පමණි"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM අගුල ක්‍රියාත්මක කිරීමට PIN ඇතුළු කරන්න"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"ඉදිරියට යාමට ඔබේ SIM PIN ඇතුළු කරන්න"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM අගුල ක්‍රියා විරහිත කිරීමට PIN ඇතුළු කරන්න"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"වාහක පෙරනිමිය භාවිත කරන්න"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM ආරක්ෂණ ප්‍රකාරය තෝරා ගන්න"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"හස්තීය"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ස්වයංක්‍රීය (Android-කළමනාකරණය)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"නව SIM PIN එකක් සකසන්න"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN අංකය සංඛ්‍යා 4 සිට 8 දක්වා විය යුතු යි"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ඔබේ SIM PIN නැවත ඇතුළු කරන්න"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN නොගැළපෙයි. නව SIM PIN අංකය තහවුරු කරන්න."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN වැරදියි. ඉතිරිව ඇති ප්‍රයත්න ගණන: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM කාඩ්පත සඳහා PIN කේතයක් ඇතුළු කරන්න"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"පළමු SIM කාඩ්පත් කොටස"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"දෙවන SIM කාඩ්පත් කොටස"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ජංගම දත්ත සඳහා <xliff:g id="CARRIER">%1$s</xliff:g> භාවිත කරන්නේද?"</string>
@@ -1633,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Android <xliff:g id="VERSION">%s</xliff:g> අනුවාදය ධාවනය කිරීමට භාවිතා කරන ගොනු පද්ධතිය තුළ අඩංගුයි"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"මෙයට ඔබේ මෙහෙයුම් පද්ධතියට අවශ්‍ය කෑෂය සහ අනෙකුත් තාවකාලික ගොනු ඇතුළත් වේ. කාලයත් සමග භාවිතා කරන ආචයනය ප්‍රමාණයේ වෙනස්කම් ඔබට දැකිය හැක."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"පද්ධතිය"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"SD කාඩ්පත් හැඩතල ගැන්විය හැක්කේ පරිපාලකයින්ට පමණි"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> ෆෝමැට් කරමින්…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g> හැඩගන්වන අතරතුර ඉවත් නොකරන්න."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ෆෝමැට් කරන ලදි"</string>
@@ -2307,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"දැනුම්දීම්"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ක්ෂණික සැකසීම්"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"සටහන"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ඩෙස්ක්ටොපය එබී බැලීම/එබී නොබැලීම"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> සඳහා කෙටිමඟක් තෝරා ගන්න"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"පහළ-වම් කෙළවර"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"පහළ-දකුණු කෙළවර"</string>
@@ -3989,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"දැනුම්දීම් සාරාංශ"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"දිගු පණිවිඩවල ඉක්මන් සාරාංශ ලබා ගන්න"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"අදාළ සියලුම යෙදුම් දැනට දැනුම්දීම් සාරාංශ භාවිත කරයි"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"සජීවී දැනුම්දීම්"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"සජීවී යාවත්කාලීන"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"තත්ත්ව තීරුවේ සහ අගුළු තිරයේ අඛණ්ඩ, කාල සංවේදී දැනුම්දීම් පෙන්වන්න"</string>
@@ -4147,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ස්වයංක්‍රීය"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"සැමවිටම පුළුල් කරන්න"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"කිසිදා පුළුල් නොකරන්න"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"කාර්යාල පැතිකඩ යෙදුම්වලට යොදන්න"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR උදවුකරු සේවා"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"ස්ථාපිත යෙදුම් කිසිවක් VR උදවුකරු සේවා ලෙස ධාවනය කිරීමට ඉල්ලා නැත."</string>
@@ -4572,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"වෙබ් කැමරාව සහ බල සැපයුම"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> වෙතින් නොදන්නා උපාංගය"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"නොදන්නා උපාංගය [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"පසුබිම් පරීක්ෂාව"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"තිරයේ ඇති පෙළ භාවිතා කරන්න"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"සහාය යෙදුමට තිර අන්තර්ගත පෙළ ලෙස ලබා ගැනීමට ඉඩ දෙන්න"</string>
@@ -4624,16 +4643,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"මෙම යෙදුමට මෙම උපාංගයේ හෝ ඕනෑම සබැඳුණු ගබඩා ධාරිතාවක ඇති සියලු ගොනු කියවීමට, වෙනස් කිරීමට සහ මැකීමට ඉඩ දෙන්න. ප්‍රදානය කළහොත්, ඔබේ ප්‍රකාශිත දැනුම රහිතව යෙදුමට ගොනු වෙත ප්‍රවේශ විය හැකිය."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"සියලු ගොනු වෙත ප්‍රවේශ විය හැකිය"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"තිර ස්වයංකරණය"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"යෙදුම් පසුබිමේ ඇති විට පවා, ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට මෙම යෙදුමට අනෙකුත් යෙදුම්වල තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැකි වනු ඇත."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> හට ඔබ කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට ඉඩ දී ඇති යෙදුම්වල තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැක."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ඔබ අවසර තුළ &lt;strong&gt;සැම විට ඉඩ දෙන්න&lt;/strong&gt; තෝරා ගත් යෙදුම් මෙහි පෙන්වනු ලැබේ. ඔබ &lt;strong&gt;මෙම වතාවේ පමණක්&lt;/strong&gt; ඉඩ දුන් හෝ ඉඩ නොදුන් යෙදුම් පෙන්වනු නොලැබේ."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"ඔබ තිර ස්වයංක්‍රීයකරණයට ඉඩ නොදෙන්නේ නම්, <xliff:g id="ID_1">%1$s</xliff:g> හට තවමත් වෙනත් ආකාරවලින් <xliff:g id="ID_2">%1$s</xliff:g> වෙත සම්බන්ධිත යෙදුම් සමග අන්තර්ක්‍රියා කිරීමට හැකි වනු ඇත."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ඔබ මෙම තිරය මත යෙදුමක් ඉවත් කළ විට, <xliff:g id="ID_1">%1$s</xliff:g> හට තවමත් වෙනත් ආකාරවලින් <xliff:g id="ID_2">%1$s</xliff:g> වෙත සම්බන්ධිත යෙදුම් සමග අන්තර්ක්‍රියා කිරීමට හැකි වනු ඇත."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"වෙනත් යෙදුම්වල තිර අන්තර්ගතය සමඟ අන්තර්ක්‍රියා කිරීමෙන් කාර්යයන් සම්පූර්ණ කිරීමට යෙදුම්වලට ඔබට උදවු කිරීමට ඉඩ දෙන්න"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට යෙදුම්වලට ඉඩ දෙන්න"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"සෑම වේලාවේම අසන්න"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"සැම විට ම ඉඩ දෙන්න"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ඉඩ නොදෙන්න"</string>
@@ -4651,11 +4667,9 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> හට තිර ස්වයංක්‍රීයකරණය භාවිතා කළ නොහැක"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"ඔබේ පෙරනිමි ඩිජිටල් සහායකට පමණක් තිර ස්වයංකරණය භාවිතා කළ හැක"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"සහායක වෙනස් කරන්න"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"මෙම යෙදුම්වලට ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට, ඔබ ඉඩ දී ඇති යෙදුම්වල තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැක."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"ඔබ තිර ස්වයංක්‍රීයකරණය භාවිත කළ හැකි යෙදුම් කිසිවක් ස්ථාපනය කර නැත"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"මෙම යෙදුම්වලට ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට <xliff:g id="ID_1">%1$s</xliff:g> තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැක."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"පූර්ණ තිර දැනුම්දීම්"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"මෙම යෙදුමෙන් පූර්ණ තිර දැනුම්දීම්වලට ඉඩ දෙන්න"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"උපාංගය අගුළු දමා ඇති විට පූර්ණ තිරය ගන්නා දැනුම්දීම් පෙන්වීමට මෙම යෙදුමට ඉඩ දෙන්න. එලාම්, එන ඇමතුම්, හෝ වෙනත් හදිසි දැනුම්දීම් උද්දීපනය කිරීමට යෙදුම් මේවා භාවිතා කිරීමට ඉඩ ඇත."</string>
@@ -5212,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"පර්යේෂණාත්මක: ANGLE සබල කරන්න"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"අවවාදයයි: ANGLE පෙරනිමි OpenGL ES ධාවකය ලෙස සකසනු ඇත. මෙම විශේෂාංගය අත්හදා බැලීමක් වන අතර සමහර කැමරා හෝ වීඩියෝ යෙදුම් සමග නොගැළපෙයි. මෙය ක්‍රියාත්මක කිරීමට පෙර ඕනෑම වැදගත් දත්තයක් උපස්ථ කරන්න."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"පද්ධති OpenGL ES ධාවකය වෙනස් කිරීමට, උපාංගය නැවත ආරම්භ වනු ඇත. යළි ඇරඹීමට පෙර වැදගත් දත්ත උපස්ථ කරන්න. නැවත ආරම්භ කිරීම අසමත් වුවහොත්, උපාංගය භාවිතා කිරීමට කර්මාන්තශාලා යළි සැකසීමක් අවශ්‍ය වනු ඇත."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"යෙදුම් ගැළපෙන බවේ වෙනස් කිරීම්"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"යෙදුම් ගැළපෙන බව පිළිබඳ වෙනස් කිරීම් ටොගල් කරන්න"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"පෙරනිමි සබල කළ වෙනස් කිරීම්"</string>
@@ -5596,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"තව කියවන්න"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"පිටු ප්‍රමාණයේ සංයුක්ත ප්‍රකාරය සමග යෙදුම ධාවනය කරන්න"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"ටොගල් කළ විට යෙදුම නතර වී 16 KB උපාංගයක පිටු ප්‍රමාණයේ අනුකූලතා ආකාරයෙන් ධාවනය වේ."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"යෙදුම නවත්වන්න ද?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"පිටු ප්‍රමාණයේ අනුකූලතා සැකසුම යෙදීම සඳහා යෙදුම නවත්වනු ලැබේ."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"කර්නලය යාවත්කාලීන කිරීම අසමත් විය. ඕනෑම පොරොත්තු යාවත්කාලීන කිරීම් පරීක්ෂා කර ස්ථාපනය කරන්න."</string>
@@ -5842,9 +5860,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"යෙදුම අස්ථාපනය කරන්න"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{පසුගිය මාස # තුළ ස්ථාපනය කරන ලද යෙදුම්}one{පසුගිය මාස # තුළ ස්ථාපනය කරන ලද යෙදුම්}other{පසුගිය මාස # තුළ ස්ථාපනය කරන ලද යෙදුම්}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{මාස #කට පෙර ස්ථාපනය කර ඇති යෙදුම්}one{මාස #කට පෙර ස්ථාපනය කර ඇති යෙදුම්}other{මාස #කට පෙර ස්ථාපනය කර ඇති යෙදුම්}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"තිර ප්‍රවේශය"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"පූර්ව ක්‍රියාකාරී සහාය"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"යෝජනා නිෂ්පාදනය කිරීමට මෙම යෙදුමට තොරතුරු දායක කළ හැකි ද යන්න තෝරා ගන්න"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"දර්ශන අනුපාතය"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"මෙම යෙදුම ඔබේ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> වෙත ගැළපෙන පරිදි නිර්මාණය කර නොමැති නම් එය බැලීමට නව දර්ශන අනුපාතයක් උත්සාහ කරන්න"</string>
@@ -5864,8 +5882,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"ඔබ දර්ශන අනුපාතය වෙනස් කළ විට යෙදුම නැවත ආරම්භ වනු ඇත. ඔබට නොසුරකින ලද වෙනස්කම් අහිමි විය හැක. සමහර යෙදුම් ඇතැම් දර්ශන අනුපාත සඳහා ප්‍රශස්ත නොකළ හැක."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"අත්දැකීම"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Virtual gamepad"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"වෙනස්කම් තහවුරු කිරීමට ඔබේ ක්‍රීඩාව නැවත ආරම්භ කරන්න"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"ඇඟිලි සලකුණු සංවේදකය"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"ෆ්ලෑෂ් දැනුම්දීම්"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"ෆ්ලෑෂ් දැනුම්දීම් පිළිබඳව"</string>
@@ -6107,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"යෙදුම් ඒවායේ අන්තර්ගතයේ පරිණතභාවය මත පදනම්ව පෙරහන් කරන්න"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"එක් එක් වෙළඳසැල අන්තර්ගතය වෙනස් ලෙස ශ්‍රේණිගත කරයි. යෙදුමක ශ්‍රේණිගත කිරීම වෙළඳසැල් හරහා වෙනස් විය හැක."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"අන්තර්ගත ශ්‍රේණිගත කිරීම් අනුව යෙදුම් පෙරහන් කරන්න"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"වෙබ් අන්තර්ගත පෙරහන්"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"වෙබ් අඩවි පෙරහන්, අඩවි අවහිර කරන්න, බ්‍රව්සර් පෙරහන්, අසභ්‍ය අඩවි අවහිර කරන්න, අඩවි පෙරහන් කරන්න, සෙවුම් ප්‍රතිඵල අවහිර කරන්න, අසභ්‍ය සෙවුම් ප්‍රතිඵල පෙරහන් කරන්න, අන්තර්ගත සීමා කිරීම්"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"වෙබ් අඩවි"</string>
@@ -6114,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"සෙවුම් ප්‍රතිඵල"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"අසභ්‍ය සෙවීම් ප්‍රතිඵල පෙරහන් කරන්න"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# යෙදුමක}one{යෙදුම් #ක}other{යෙදුම් #ක}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# යෙදුමක් සමඟ}one{යෙදුම් #ක් සමඟ}other{යෙදුම් #ක් සමඟ}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"තව දැන ගන්න"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"මෙම සැකසීම් ක්‍රියා විරහිත කර ඇති විට, අනෙකුත් ගිණුම් සැකසීම් තවමත් අදාළ විය හැක."</string>

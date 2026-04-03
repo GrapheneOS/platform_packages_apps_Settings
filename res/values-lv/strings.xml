@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Jūs esat izveidojis savienojumu ar WEP tīklu. Ja vairs neatļausiet šo tīklu izmantošanu, savienojums tiks pārtraukts."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Papildu opcijas"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Nolaižamais saraksts “Papildu opcijas”"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"izvērst"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"sakļaut"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Tīkla nosaukums*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Ievadiet SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Drošība"</string>
@@ -1504,7 +1502,7 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"Labi"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Atcelt"</string>
     <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Aizsargāt SIM karti"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM bloķēšanas aizsardzības režīms"</string>
+    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM aizsardzības režīms"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Bloķēt SIM karti"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Pārvalda Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Nepārvalda Android"</string>
@@ -1518,30 +1516,21 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM kartes PIN pārvalda Android."</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Lai izmantotu tālruni, ir nepieciešams PIN"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Lai varētu izmantot automātisko SIM aizsardzību, ir nepieciešama ekrāna bloķēšana. Pašlaik ir pieejama tikai manuālā aizsardzība."</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Lai ieslēgtu SIM bloķēšanu, ievadiet PIN"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Lai turpinātu, ievadiet SIM kartes PIN"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Lai izslēgtu SIM bloķēšanu, ievadiet PIN"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Izmantot operatora noklusējumu"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Izvēlieties SIM aizsardzības režīmu"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manuāls"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automātisks (pārvalda Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Iestatiet jaunu SIM kartes PIN"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM kartes PIN kodam ir jābūt 4–8 ciparus garam"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Atkārtoti ievadiet SIM kartes PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN vērtības neatbilst. Apstipriniet jauno SIM PIN."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Nepareizs PIN. Atlikušo mēģinājumu skaits: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>."</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
-    <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Ievadiet SIM kartes PIN"</string>
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmās SIM kartes slots"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Otrās SIM kartes slots"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Vai lietot <xliff:g id="CARRIER">%1$s</xliff:g> mobilajiem datiem?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Jūs izmantojat mobilajiem datiem <xliff:g id="CARRIER2_0">%2$s</xliff:g>. Pārslēdzoties uz <xliff:g id="CARRIER1">%1$s</xliff:g>, <xliff:g id="CARRIER2_1">%2$s</xliff:g> SIM vairs netiks izmantota mobilajiem datiem."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Izmantot operatoru <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1635,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Sistēmā ir ietverti faili, kas tiek izmantoti Android versijai <xliff:g id="VERSION">%s</xliff:g>."</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Ir ietverta kešatmiņa un citi pagaidu faili, kas nepieciešami operētājsistēmai. Laika gaitā izmantotās krātuves apjoms var mainīties."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Sistēma"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"Tikai administratori var formatēt SD kartes"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Notiek <xliff:g id="NAME">^1</xliff:g> formatēšana…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Formatēšanas laikā neizņemiet: <xliff:g id="NAME">^1</xliff:g>."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g>: formatēts"</string>
@@ -2221,31 +2209,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Pielāgojiet darbības, ko aktivizē jūsu vadāmierīces pogas."</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Pogas"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Virzieni"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"Poga A"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"Poga B"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"Poga X"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Poga Y"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"Poga L1"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"Poga R1"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"Poga L2"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"Poga R2"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Kreisās vadības sviras klikšķis"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Labās vadības sviras klikšķis"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"Virzienu slēdzis"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Kreisā vadības svira"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Labā vadības svira"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Atiestatīt uz noklusējumu"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Vai atiestatīt uz noklusējumu?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Visiem jūsu vadāmierīces iestatījumiem tiks atiestatītas noklusējuma vērtības."</string>
@@ -2321,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Paziņojumi"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Ātrie iestatījumi"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Piezīme"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Apskatīt/neapskatīt darbvirsmu"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Izvēlieties saīsni šim stūrim: <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"apakšējais kreisais stūris"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"apakšējais labais stūris"</string>
@@ -3663,12 +3638,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"Ierīce"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Skārienpaliktnis, tastatūra, displejs, skaņa"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Spilgtums, krāsa, tumšais motīvs, bloķēšanas ekrāns, teksts"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Spilgtums, krāsa, tumšais motīvs, bloķēšanas ekrāns, teksts, skāriens"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Spilgtums, krāsa, tumšais motīvs, bloķēšanas ekrāns, teksts, pievienotais displejs"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Spilgtums, krāsa, tumšais motīvs, bloķēšanas ekrāns, teksts, skāriens, pievienotais displejs"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Tastatūras atlase, rīki"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Kursora ātrums, pogu pielāgošana, ritināšana"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Skaļums, skaļruņi, mikrofoni"</string>
@@ -4006,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Paziņojumu apkopojumi"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Varat saņemt garāku ziņojumu īsus apkopojumus"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Visās atbilstošajās lietotnēs pašlaik tiek izmantoti paziņojumu apkopojumi."</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"Paziņojumi reāllaikā"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Reāllaika atjauninājumi"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Rādīt aktīvus, laika ziņā svarīgus paziņojumus statusa joslā un bloķēšanas ekrānā"</string>
@@ -4164,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automātiski"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Vienmēr izvērst"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nekad neizvērst"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Lietot darba profila lietotnēm"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR palīga pakalpojumi"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Nevienai instalētajai lietotnei nav pieprasīta palaišana kā VR palīga pakalpojumam."</string>
@@ -4589,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Tīmekļa kamera un ierīces uzlāde"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Nezināma ierīce no: <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nezināma ierīce [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Fona pārbaude"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Izmantot ekrānā redzamo tekstu"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Atļaut palīga lietotnei piekļūt ekrānā redzamajam tekstam"</string>
@@ -4641,53 +4643,33 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Atļaujiet šai lietotnei lasīt, pārveidot un dzēst visus failus šajā ierīcē vai pievienotajās atmiņas ierīcēs. Ja piešķirsiet atļauju, lietotne varēs piekļūt failiem, jums par to nezinot."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Var piekļūt visiem failiem"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ekrāna automatizācija"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Šī lietotne varēs skatīt citu lietotņu ekrāna saturu un mijiedarboties ar to, lai palīdzētu jums izpildīt uzdevumus, pat ja lietotnes darbojas fonā."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> var skatīt jūsu atļauto lietotņu ekrāna saturu un mijiedarboties ar to, lai palīdzētu jums izpildīt uzdevumus."</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Šeit ir redzamas lietotnes, kurām atļaujās izvēlējāties opciju &lt;strong&gt;Vienmēr atļaut&lt;/strong&gt;. Nav redzamas lietotnes, kurām tika piešķirta atļauja &lt;strong&gt;Tikai šoreiz&lt;/strong&gt; vai atļauja netika piešķirta."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ja neatļausiet ekrāna automatizāciju, lietotne <xliff:g id="ID_1">%1$s</xliff:g> joprojām varēs citādi mijiedarboties ar lietotnēm, kas ir saistītas ar lietotni <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Ja noņemsiet lietotni šajā ekrānā, lietotne <xliff:g id="ID_1">%1$s</xliff:g> joprojām varēs citādi mijiedarboties ar lietotnēm, kas ir saistītas ar lietotni <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Atļaujiet lietotnēm palīdzēt jums izpildīt uzdevumus, mijiedarbojoties ar citu lietotņu ekrāna saturu."</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Atļaujiet lietotnēm skatīt ekrāna saturu un mijiedarboties ar to, lai palīdzētu jums izpildīt uzdevumus."</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vaicāt katru reizi"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Vienmēr atļaut"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Neatļaut"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Jūsu atļautās lietotnes"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Jūs vēl neesat atļāvis nevienu lietotni"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Ekrāna automatizāciju var izmantot tikai lietotne, ko iestatījāt kā noklusējuma digitālo asistentu."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Noņemta lietotne"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Visas lietotnes ir noņemtas."</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Asistenta iestatījumi"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Atļauta 1 lietotne}zero{Atļautas # lietotnes}one{Atļauta # lietotne}other{Atļautas # lietotnes}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Atļauta 1 lietotne}zero{Atļautas # lietotnes}one{Atļauta # lietotne}other{Atļautas # lietotnes}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nav atļauta neviena lietotne"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Noņemt visas lietotnes"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Noklusējuma digitālais asistents"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nevar izmantot ekrāna automatizāciju"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Ekrāna automatizāciju var izmantot tikai jūsu noklusējuma digitālais asistents."</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Mainīt asistentu"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Šīs lietotnes var skatīt jūsu atļauto lietotņu ekrāna saturu un mijiedarboties ar to, lai palīdzētu jums izpildīt uzdevumus."</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Jūs neesat instalējis nevienu lietotni, kurā var izmantot ekrāna automatizāciju"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Šīs lietotnes var skatīt lietotnes <xliff:g id="ID_1">%1$s</xliff:g> ekrāna saturu un mijiedarboties ar to, lai palīdzētu jums izpildīt uzdevumus."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Pilnekrāna paziņojumi"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Atļaut pilnekrāna paziņojumus no šīs lietotnes"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Atļaujiet šai lietotnei rādīt paziņojumus pilnekrāna režīmā, kad ierīce ir bloķēta. Lietotnes var šādi izcelt signālus, ienākošos zvanus vai citus svarīgus paziņojumus."</string>
@@ -5244,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Eksperimentāla funkcija: iespējojiet ANGLE"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Brīdinājums: ANGLE tiks iestatīts kā noklusējuma OpenGL ES draiveris. Šī funkcija ir eksperimentāla un var nebūt saderīga ar noteiktām kameras vai video lietotnēm. Pirms šīs funkcijas ieslēgšanas dublējiet visus svarīgos datus."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Lai mainītu sistēmas OpenGL ES draiveri, ierīce tiks restartēta. Pirms restartēšanas dublējiet visus svarīgos datus. Ja restartēšana neizdosies, būs jāveic rūpnīcas datu atiestatīšana, lai varētu izmantot ierīci."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Lietotņu saderības iestatījumu izmaiņas"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Pārslēdziet lietotņu saderības iestatījumu izmaiņas"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Pēc noklusējuma iespējotās izmaiņas"</string>
@@ -5628,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Uzzināt vairāk"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Palaist lietotni ar lapas lieluma saderības režīmu"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Pēc pārslēgšanas 16 KB lapas lieluma ierīcē lietotnes darbība tiks apturēta un lietotne darbosies lapas lieluma saderības režīmā."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Vai apturēt lietotnes darbību?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Lietotnes darbība tiks apturēta, lai lietotu lapas lieluma saderības iestatījumu."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Neizdevās atjaunināt kodolu. Pārbaudiet un instalējiet visus neapstprinātos atjauninājumus."</string>
@@ -5875,9 +5861,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Atinstalēt lietotni"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Pēdējā # mēneša laikā instalētās lietotnes}zero{Pēdējo # mēnešu laikā instalētās lietotnes}one{Pēdējā # mēneša laikā instalētās lietotnes}other{Pēdējo # mēnešu laikā instalētās lietotnes}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Pirms vairāk nekā # mēneša instalētās lietotnes}zero{Pirms vairāk nekā # mēnešiem instalētās lietotnes}one{Pirms vairāk nekā # mēneša instalētās lietotnes}other{Pirms vairāk nekā # mēnešiem instalētās lietotnes}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"Piekļuve ekrānam"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"Aktīva palīdzība"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Izvēlieties, vai šī lietotne var sniegt informāciju, lai ģenerētu ieteikumus."</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Malu attiecība"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Ja šīs lietotnes noformējums neatbilst jūsu ierīces (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>) izmēriem, lietotnes skatīšanai izmēģiniet jaunu malu attiecību."</string>
@@ -5897,8 +5883,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"Mainot malu attiecību, lietotne tiks restartēta. Iespējams, zaudēsiet nesaglabātas izmaiņas. Dažas lietotnes var nebūt optimizētas noteiktām malu attiecībām."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Pieredze"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Virtuālā spēļu vadāmierīce"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"Restartējiet spēli, lai apstiprinātu izmaiņas."</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Pirksta nospieduma sensors"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Zibpaziņojumi"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Par zibpaziņojumiem"</string>
@@ -6140,6 +6125,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtrējiet lietotnes atbilstoši to satura piemērotībai"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Katrā veikalā saturs tiek vērtēts atšķirīgi. Lietotnes vērtējums dažādos veikalos var atšķirties."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrēt lietotnes pēc satura vērtējumiem"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Tīmekļa satura filtri"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Vietņu filtri, Bloķēt vietnes, Pārlūka filtri, Bloķēt necenzētas vietnes, Filtrēt vietnes, Bloķēt meklēšanas rezultātus, Filtrēt necenzētus meklēšanas rezultātus, satura ierobežojumi"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Vietnes"</string>
@@ -6147,8 +6134,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Meklēšanas rezultāti"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Filtrēt necenzētus meklēšanas rezultātus"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Ieslēgti, # lietotne}zero{Ieslēgti, # lietotnes}one{Ieslēgti, # lietotni}other{Ieslēgti, # lietotnes}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{Atbalstīta # lietotne}zero{Atbalstītas # lietotnes}one{Atbalstīta # lietotne}other{Atbalstītas # lietotnes}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Uzzināt vairāk"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Ja šie iestatījumi ir izslēgti, joprojām var tikt lietoti citi konta iestatījumi."</string>

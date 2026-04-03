@@ -365,7 +365,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"Заключв. след времето до авт. изкл."</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> след времето за изчакване"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Веднага след времето за изчакване, освен когато екранът се поддържа отключен от <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> след времето за изчакване, освен когато екранът се поддържа отключен от „<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>“"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> след времето до автоматично изключване, освен когато екранът се поддържа отключен от „<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>“"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Добав. на текст на закл. екран"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Няма"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Напр. „Устройството с Android на Иван“."</string>
@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Имате връзка с мрежа, защитена с WEP. Ако блокирате този тип мрежи, връзката ви ще бъде прекратена."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Разширени опции"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Падащ списък за разширени опции"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"разгъване"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"свиване"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Име на мрежата*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Въведете SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Сигурност"</string>
@@ -1518,30 +1516,21 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"ПИН кодът за SIM картата се управлява от Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"За използването на телефона се изисква ПИН код"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"За автоматичната защита на SIM картата се изисква опция за заключване на екрана. В момента е налице само ръчната защита"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Въведете ПИН кода, за да включите заключването на SIM картата"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Въведете ПИН кода за SIM картата си, за да продължите"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Въведете ПИН кода, за да изключите заключването на SIM картата"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Ползване на осн. настройка на оператора"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Изберете режим на защита на SIM картата"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Ръчно"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Автоматично (управлява се от Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Задаване на нов ПИН код за SIM картата"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"ПИН кодът на SIM картата трябва да съдържа от 4 до 8 цифри"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Въведете отново ПИН кода за SIM картата си"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ПИН кодовете не съвпадат. Потвърдете новия ПИН код за SIM картата."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Грешен ПИН код. Оставащи опити: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
-    <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Въведете ПИН код за SIM картата"</string>
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Първи слот за SIM карта"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Втори слот за SIM карта"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Да се използва ли <xliff:g id="CARRIER">%1$s</xliff:g> за моб. данни?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Използвате <xliff:g id="CARRIER2_0">%2$s</xliff:g> за мобилни данни. Ако превключите към <xliff:g id="CARRIER1">%1$s</xliff:g>, <xliff:g id="CARRIER2_1">%2$s</xliff:g> вече няма да се използва за мобилни данни."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Използване на <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1635,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Системата включва файлове, използвани за изпълняването на версия <xliff:g id="VERSION">%s</xliff:g> на Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Това включва кеша и други временни файлове, които са необходими на операционната ви система. С течение на времето може да забележите промени в количеството използвано място в хранилището."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Система"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"Само администраторите могат да форматират SD карти"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g>: Форматира се…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Не премахвайте хранилището (<xliff:g id="NAME">^1</xliff:g>), докато се форматира."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"Хранилището (<xliff:g id="NAME">^1</xliff:g>) бе форматирано"</string>
@@ -2221,31 +2209,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Персонализирайте действията, задействани от бутоните на контролера ви"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Бутони"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Упътвания"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"Бутон A"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"Бутон B"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"Бутон X"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Бутон Y"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"Бутон L1"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"Бутон R1"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"Бутон L2"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"Бутон R2"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Кликване с левия стик"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Кликване с десния стик"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"Контролен пад"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Ляв стик"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Десен стик"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Възстановяване на осн. стойности"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Възстановяване на осн. стойности?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Всички настройки за контролера ще бъдат възстановени до основните стойности"</string>
@@ -2321,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Известия"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Бързи настройки"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Бележка"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Показване/скриване на работния плот"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Изберете пряк път за <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"долния ляв ъгъл"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"долния десен ъгъл"</string>
@@ -3663,12 +3638,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"Устройство"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Сензорен панел, клавиатура, екран, звук"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Яркост, цвят, тъмна тема, заключен екран, текст"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Яркост, цвят, тъмна тема, заключен екран, текст, докосване"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Яркост, цвят, тъмна тема, заключен екран, текст, свързан дисплей"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Яркост, цвят, тъмна тема, заключен екран, текст, докосване, свързан дисплей"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Избор на клавиатура, инструменти"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Скорост на курсора, персонализиране на бутоните, превъртане"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Сила на звука, високоговорители, микрофони"</string>
@@ -4006,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Обобщения на известията"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Получавайте кратка обзорна информация за по-дългите съобщения"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Всички приложими приложения понастоящем използват обобщения на известията"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"Известия в реално време"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Актуализации на живо"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Показване на текущите и ограничени във времето известия в лентата на състоянието и на заключения екран"</string>
@@ -4164,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Автоматично"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Разгъване винаги"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Без разгъване"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Прилагане за приложенията в служебния потребителски профил"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Помощни услуги за VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Никое инсталирано приложение не е заявило да се изпълнява като помощна услуга за VR."</string>
@@ -4589,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Уебкамера и осигуряване на захранване"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Неизвестно устройство от <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Неизвестно устройство [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Проверка на заден план"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Използване на текста от екрана"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Разрешаване на помощното приложение да осъществява достъп до текстовото съдържание на екрана"</string>
@@ -4641,53 +4643,33 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Разрешете на това приложение да чете, променя и изтрива всички файлове на устройството или обемите на свързаните хранилища. Ако то получи разрешението, може да осъществява достъп до файловете без изричното ви знание."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Може да осъществява достъп до всички файлове"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Автоматизиране на екрана"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Това приложение ще може да вижда съдържанието на екрана на други приложения и да взаимодейства с него, за да ви помага да изпълнявате задачи дори когато приложенията са на заден план."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> може да вижда съдържанието на екрана на приложенията, на които сте разрешили да ви помагат да изпълнявате задачи, и да взаимодейства с него."</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Тук се показват приложенията, за които сте избрали &lt;strong&gt;Разрешаване винаги&lt;/strong&gt; в разрешенията. Не се показват приложенията, за които сте избрали &lt;strong&gt;Само този път&lt;/strong&gt; или не сте предоставили разрешение."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ако не разрешите автоматизирането на екрана, <xliff:g id="ID_1">%1$s</xliff:g> пак може да взаимодейства с приложенията, свързани с(ъс) <xliff:g id="ID_2">%1$s</xliff:g>, по други начини."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Когато премахнете приложение от този екран, <xliff:g id="ID_1">%1$s</xliff:g> пак може да взаимодейства с приложенията, свързани с(ъс) <xliff:g id="ID_2">%1$s</xliff:g>, по други начини."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Разрешаване на приложенията да ви помагат да изпълнявате задачи, като взаимодействат със съдържанието на екрана на други приложения"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Разрешаване на приложенията да виждат съдържанието на екрана и да взаимодействат с него, за да ви помагат да изпълнявате задачи"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Извеждане на запитване всеки път"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Разрешаване винаги"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Забраняване"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Приложения, които сте разрешили"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Още не сте разрешили никакви приложения"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Само приложението, което сте задали като основен дигитален асистент, може да използва функцията за автоматизиране на екрана."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Приложението е премахнато"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Всички приложения са премахнати"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Настройки за асистента"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 разрешено приложение}other{# разрешени приложения}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 разрешено приложение}other{# разрешени приложения}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Няма разрешени приложения"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Премахване на всички приложения"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Основен дигитален асистент"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> не може да ползва автоматизиране на екрана"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Само основният асистент може да ползва автоматизиране на екрана"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Промяна на асистента"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Тези приложения могат да виждат съдържанието на екрана на разрешените от вас приложения и да взаимодействат с него, за да ви помагат да изпълнявате задачи."</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Не сте инсталирали приложения, които могат да използват функцията за автоматизиране на екрана"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Тези приложения могат да виждат съдържанието на екрана на <xliff:g id="ID_1">%1$s</xliff:g> и да взаимодействат с него, за да ви помагат да изпълнявате задачи."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Известия на цял екран"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Разрешаване на известията на цял екран от това приложение"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Разрешаване на това приложение да показва известия, които заемат целия екран, когато устройството е заключено. Приложенията могат да ги използват, за да открояват будилници, входящи обаждания или други спешни известия."</string>
@@ -5244,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Експеримент: Активиране на ANGLE"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Предупреждение: ANGLE ще бъде зададен като стандартния OpenGL ES драйвер. Тази функция е експериментална и може да не е съвместима с някои приложения за камера или видео. Създайте резервно копие на важните данни, преди да включите тази настройка."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"За да се промени системният OpenGL ES драйвер, устройството ще се рестартира. Създайте резервно копие на важните данни, преди да рестартирате. Ако рестартирането не е успешно, за да използвате устройството, ще трябва да възстановите фабричните му настройки."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Промени в съвместимостта на приложенията"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Включване/изключване на промените в съвместимостта на приложенията"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Промени, свързани с активирането по подразбиране"</string>
@@ -5628,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Прочетете още"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Изпълняване на приложението в режим на съвместимост с размера на страницата"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Приложението ще бъде спряно и ще се изпълнява в режим на съвместимост с размера на страниците на устройства, когато е активиран превключвател за 16 KB."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Да се спре ли приложението?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Приложението ще бъде спряно, за да се приложи настройката за съвместимост с размера на страницата."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Актуализирането на ядрото не бе успешно. Проверете и инсталирайте всички изчакващи актуализации."</string>
@@ -5874,9 +5860,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Деинсталиране на приложението"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Приложения, инсталирани през последния # месец}other{Приложения, инсталирани през последните # месеца}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Приложения, инсталирани преди повече от # месец}other{Приложения, инсталирани преди повече от # месеца}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"Достъп до екрана"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"Проактивна помощ"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Изберете дали това приложение да може да предоставя информация за генериране на предложения"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Съотношение"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Изпробвайте ново съотношение за показване на това приложение, ако то не е оптимизирано за устройството ви <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -5896,8 +5882,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"Когато промените съотношението, приложението ще се рестартира. Възможно е да изгубите незапазените промени. Някои приложения може да не са оптимизирани за определени съотношения."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Практическа работа"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Виртуален геймпад"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"Рестартирайте играта, за да потвърдите промените"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Сензор за отпечатъци"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Известия с премигване"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Всичко за известията с премигване"</string>
@@ -6139,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Филтриране на приложенията въз основа на нивото на зрелост на съдържанието им"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Всеки магазин класифицира съдържанието по различен начин. Класификацията на дадено приложение може да варира в отделните магазини."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтриране на приложенията по класификация на съдържанието"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтри за уеб съдържанието"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"филтри за уебсайтове, блокиране на сайтове, филтри на браузъра, блокиране на сайтове с нецензурно съдържание, филтриране на сайтове, блокиране на резултатите от търсенето, филтриране на резултатите от търсенето с нецензурно съдържание, ограничения за съдържанието"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Уебсайтове"</string>
@@ -6146,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Резултати от търсенето"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Филтриране на резултатите с нецензурно съдържание"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{За # приложение}other{За # приложения}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{С # приложение}other{С(ъс) # приложения}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+ <xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Научете повече"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Когато тези настройки са изключени, може да продължат да се прилагат други настройки на профила."</string>

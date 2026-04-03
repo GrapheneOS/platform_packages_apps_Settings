@@ -3978,6 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Notification summaries"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Get quick recaps of longer messages"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"All applicable apps are currently using notification summaries"</string>
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Notification intelligence"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Summaries, organizer, and other AI features"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Summaries, organizer, and other AI features"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Use notification intelligence"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Notification organizer"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Bundle and highlight notifications"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Bundle lower priority notifications and highlight urgent notifications"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Use notification organizer"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Bundle lower priority notifications"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Notification rules"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Customize notification behavior"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Highlight time-sensitive notifications"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"No apps are exempt from this rule"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Live notifications"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Live updates"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Display ongoing, time-sensitive notifications on the status bar and lock screen"</string>
@@ -4136,6 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatic"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Always expand"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Never expand"</string>
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Manage apps for highlights"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Apply to work profile apps"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR helper services"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"No installed apps have requested to be run as VR helper services."</string>
@@ -4561,6 +4575,7 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam and supplying power"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Unknown device from <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Unknown device [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Device details"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Background check"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Use text from screen"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Allow the assist app to access the screen contents as text"</string>
@@ -5578,6 +5593,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Read more"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Run app with page size compat mode"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"App will be stopped and run in page size compatibility mode on 16 KB device when toggled."</string>
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Disable Userspace AOA"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Stops the userspace Android Open Accessory daemon from managing connections. Requires a reboot to take effect."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"A reboot is required for changes to the Userspace Android Open Accessory daemon to take effect."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Stop app?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Application will be stopped to apply page size compat setting."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Kernel update failed. Check and install any pending updates."</string>
@@ -5825,7 +5843,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps installed in the last # month}other{Apps installed in the last # months}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps installed more than # month ago}other{Apps installed more than # months ago}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Screen access"</string>
-    <string name="personal_context_title" msgid="6639623956831710453">"Proactive assist"</string>
+    <string name="personal_context_title" msgid="5665514384061696635">"Screen context"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Choose whether this app can contribute info to produce suggestions"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspect ratio"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Try a new aspect ratio to view this app if it hasn\'t been designed to fit your <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6087,6 +6105,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filter apps based on the maturity of their content"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Each store rates content differently. An app’s rating may vary across stores."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filter apps by content ratings"</string>
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App limits"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

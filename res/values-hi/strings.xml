@@ -1514,28 +1514,21 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"पिन नहीं मिल सका"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"फ़ोन का इस्तेमाल करने के लिए पिन ज़रूरी है"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"सिम के पिन को Android से मैनेज किया जा रहा है"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"फ़ोन का इस्तेमाल करने के लिए पिन ज़रूरी है"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"कॉल की सुविधा का इस्तेमाल करने के लिए पिन ज़रूरी है"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"सिम के अपने-आप लॉक होने की सुविधा के लिए, लॉकस्क्रीन सेटअप करना ज़रूरी है. फ़िलहाल, सिर्फ़ मैन्युअल तरीके से सिम लॉक करने की सुविधा उपलब्ध है"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"सिम लॉक चालू करने के लिए पिन डालें"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"जारी रखने के लिए अपने सिम का पिन डालें"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"सिम लॉक बंद करने के लिए पिन डालें"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"डिफ़ॉल्ट कैरियर यूज़ करें"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"सिम को सुरक्षित रखने का मोड चुनें"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"मैन्युअल"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ऑटोमैटिक (Android मैनेज करता है)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"सिम के लिए नया पिन सेट करें"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"सिम के पिन में 4 से 8 अंक होने चाहिए"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"अपने सिम का पिन फिर से डालें"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"पिन मेल नहीं खा रहे हैं. सिम के नए पिन की पुष्टि करें."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"गलत पिन डाला गया. <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> बार और कोशिश की जा सकती है"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"सिम कार्ड के लिए पिन कोड डालें"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"पहला सिम कार्ड स्लॉट"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"दूसरा सिम कार्ड स्लॉट"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"मोबाइल डेटा के लिए <xliff:g id="CARRIER">%1$s</xliff:g> का इस्तेमाल करें?"</string>
@@ -1631,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"सिस्टम में ऐसी फ़ाइलें शामिल हैं जिनका इस्तेमाल Android वर्शन <xliff:g id="VERSION">%s</xliff:g> को चलाने के लिए किया जाता है"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"इसमें कैश मेमोरी और कुछ समय के लिए सेव की गई अन्य फ़ाइलें शामिल हैं. डिवाइस के ऑपरेटिंग सिस्टम को इन फ़ाइलों की ज़रूरत होती है. सेव की गई इन फ़ाइलों ने स्टोरेज में कितनी जगह ली है, इसमें समय के साथ बदलाव होता रहता है."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"सिस्टम"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"सिर्फ़ एडमिन ही एसडी कार्ड फ़ॉर्मैट कर सकते हैं"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> को फ़ॉर्मेट किया जा रहा है…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"फ़ॉर्मैट किए जाने के दौरान <xliff:g id="NAME">^1</xliff:g> न हटाएंं."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> को फ़ॉर्मैट किया गया"</string>
@@ -2305,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"सूचनाएं"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"क्विक सेटिंग"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"नोट"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"डेस्कटॉप की मुख्य स्क्रीन दिखाएं/छिपाएं"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> के लिए कोई शॉर्टकट चुनें"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"सबसे नीचे बाईं ओर"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"सबसे नीचे दाईं ओर"</string>
@@ -3987,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"सूचनाओं की खास जानकारी पाने से जुड़ी सेटिंग"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"लंबे मैसेज के रीकैप तुरंत पाएं"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"फ़िलहाल, सभी ऐप्लिकेशन सूचनाओं की खास जानकारी पाने से जुड़ी सेटिंग इस्तेमाल कर रहे हैं"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"रीयल-टाइम में मिलने वाली सूचनाएं"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"लाइव अपडेट"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"स्टेटस बार और लॉक स्क्रीन पर, जारी गतिविधियों की सूचनाएं और अहम सूचनाएं दिखाएं"</string>
@@ -4145,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ऑटोमैटिक"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"हमेशा बड़ा करके दिखाएं"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"कभी बड़ा न करें"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"वर्क प्रोफ़ाइल वाले ऐप्लिकेशन पर लागू करें"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"वीआर सुविधाओं के साथ काम करने वाली सेवाएं"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"डिवाइस पर मौजूद किसी भी ऐप्लिकेशन ने वीआर के साथ काम करने वाली सेवा के तौर पर चलाए जाने का अनुरोध नहीं किया है."</string>
@@ -4570,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"वेबकैम और पावर सप्लाई"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> का अनजान डिवाइस"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"अनजान डिवाइस [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"बैकग्राउंड चेक"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"स्क्रीन के टेक्स्ट का इस्तेमाल करे"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"डिजिटल असिस्टेंट ऐप्लिकेशन को स्क्रीन पर मौजूद टेक्स्ट को ऐक्सेस करने की अनुमति दें"</string>
@@ -4646,8 +4667,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> स्क्रीन ऑटोमेशन का इस्तेमाल नहीं कर सकता"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"स्क्रीन ऑटोमेशन का इस्तेमाल, सिर्फ़ आपका डिफ़ॉल्ट डिजिटल असिस्टेंट कर सकता है"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"असिस्टेंट बदलें"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ये ऐप्लिकेशन, उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख सकते हैं जिनके लिए आपने अनुमति दी है. साथ ही, ये उस कॉन्टेंट के साथ इंटरैक्ट कर सकते हैं. इससे आपको टास्क पूरे करने में मदद मिलेगी."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"आपने ऐसा कोई ऐप्लिकेशन इंस्टॉल नहीं किया है जो स्क्रीन ऑटोमेशन का इस्तेमाल कर सके"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"टास्क पूरे करने में आपकी मदद करने के लिए ये ऐप्लिकेशन, <xliff:g id="ID_1">%1$s</xliff:g> की स्क्रीन पर मौजूद कॉन्टेंट को देख सकते हैं और उससे इंटरैक्ट कर सकते हैं."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"पूरी स्क्रीन पर सूचनाएं दिखाने की अनुमति"</string>
@@ -5206,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"एक्सपेरिमेंट के तौर पर उपलब्ध: ANGLE चालू करें"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"चेतावनी: ANGLE को OpenGL ES के डिफ़ॉल्ट ड्राइवर के तौर पर सेट किया जाएगा. यह सुविधा, एक्सपेरिमेंट के तौर पर उपलब्ध है. ऐसा हो सकता है कि यह कुछ कैमरा या वीडियो ऐप्लिकेशन के साथ काम न करे. इस सुविधा को चालू करने से पहले, अपने ज़रूरी डेटा का बैक अप ले लें."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"सिस्टम के OpenGL ES ड्राइवर को बदलने के लिए, डिवाइस को रीस्टार्ट किया जाएगा. ऐसा करने से पहले, अपने ज़रूरी डेटा का बैक अप ले लें. अगर आपका डिवाइस रीस्टार्ट नहीं होता है, तो आपको डिवाइस इस्तेमाल करने के लिए उसे फ़ैक्ट्री रीसेट करना होगा."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"साथ काम करने के लिए ऐप्लिकेशन में किए गए बदलाव"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"साथ काम करने के लिए ऐप्लिकेशन में किए गए बदलावों को लागू करने के लिए, टॉगल करें"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"डिफ़ॉल्ट रूप से चालू किए गए बदलाव"</string>
@@ -5590,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"ज़्यादा पढ़ें"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ऐप्लिकेशन को पेज साइज़ कंपैटबिलिटी मोड में चलाएं"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"टॉगल किए जाने पर, ऐप्लिकेशन की गतिविधियां रुक जाएंगी और यह 16 केबी के पेज साइज़ के साथ काम करने वाले मोड में चलेगा."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"क्या ऐप्लिकेशन को बंद करना है?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"पेज साइज़ के साथ काम करने वाली सेटिंग लागू करने के लिए, ऐप्लिकेशन को बंद कर दिया जाएगा."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"कर्नेल अपडेट नहीं किया जा सका. यह देखें कि कोई अपडेट बाकी है या नहीं. अपडेट बाकी होने पर, उसे इंस्टॉल करें."</string>
@@ -5749,7 +5773,7 @@
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> के लिए 2G नेटवर्क होना ज़रूरी है"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"सुरक्षित किए गए नेटवर्क को ही अनुमति दें"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"यह ज़्यादा सुरक्षित है, लेकिन इससे हो सकता है कि कुछ जगहों पर नेटवर्क कनेक्शन में समस्या आए. हालांकि, आपातकालीन कॉल हमेशा किए जा सकते हैं."</string>
-    <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"क्या आपको 2G नेटवर्क से सुरक्षित रखने की सुविधा बंद करनी है?"</string>
+    <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"2G नेटवर्क से सुरक्षित रखने की सुविधा बंद करनी है?"</string>
     <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"2G नेटवर्क कम सुरक्षित होते हैं. इस सुविधा को बंद करने पर आपके कॉल, मैसेज, और डेटा को ऐक्सेस या चोरी किया जा सकता है"</string>
     <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"बंद करें"</string>
     <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"2G नेटवर्क से सुरक्षित रखने की सुविधा"</string>
@@ -5837,7 +5861,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{पिछले # महीने में इंस्टॉल किए गए ऐप्लिकेशन}one{पिछले # महीने में इंस्टॉल किए गए ऐप्लिकेशन}other{पिछले # महीनों में इंस्टॉल किए गए ऐप्लिकेशन}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ऐप्लिकेशन, # महीने से भी पहले इंस्टॉल किए गए}one{ऐप्लिकेशन, # महीने से भी पहले इंस्टॉल किए गए}other{ऐप्लिकेशन, # महीने से भी पहले इंस्टॉल किए गए}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"स्क्रीन का ऐक्सेस"</string>
-    <string name="personal_context_title" msgid="6639623956831710453">"अपने-आप मिलने वाली मदद"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <skip />
     <string name="personal_context_switch_summary" msgid="917644125592480347">"चुनें कि सुझाव देने के लिए, यह ऐप्लिकेशन जानकारी शेयर कर सकता है या नहीं"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"आसपेक्ट रेशियो"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"अगर इस ऐप्लिकेशन को आपके <xliff:g id="DEVICE_NAME">%1$s</xliff:g> की स्क्रीन के हिसाब से डिज़ाइन नहीं किया गया है, तो इसे देखने के लिए कोई नया आसपेक्ट रेशियो (लंबाई-चौड़ाई का अनुपात) चुनें"</string>
@@ -6099,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ऐप्लिकेशन को उनके कॉन्टेंट के मैच्योरिटी लेवल के हिसाब से फ़िल्टर करें"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हर स्टोर, कॉन्टेंट को अलग-अलग तरीके से रेट करता है. किसी ऐप्लिकेशन की रेटिंग, सभी स्टोर पर अलग-अलग हो सकती है."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कॉन्टेंट रेटिंग के हिसाब से ऐप्लिकेशन फ़िल्टर करें"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कॉन्टेंट के लिए फ़िल्टर"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइट फ़िल्टर, साइटें ब्लॉक करना, ब्राउज़र फ़िल्टर, अश्लील साइटें ब्लॉक करना, साइटें फ़िल्टर करना, खोज के नतीजे ब्लॉक करना, अश्लील कॉन्टेंट वाले खोज नतीजे फ़िल्टर करना, कॉन्टेंट से जुड़ी पाबंदियां"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटें"</string>
@@ -6106,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"खोज के नतीजे"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"अश्लील कॉन्टेंट वाले खोज नतीजों को फ़िल्टर करें"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# ऐप्लिकेशन पर काम करता है}one{# ऐप्लिकेशन पर काम करता है}other{# ऐप्लिकेशन पर काम करता है}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# ऐप्लिकेशन के साथ}one{# ऐप्लिकेशन के साथ}other{# ऐप्लिकेशन के साथ}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"ज़्यादा जानें"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"ये सेटिंग बंद होने के बावजूद, खाते की अन्य सेटिंग लागू हो सकती हैं."</string>

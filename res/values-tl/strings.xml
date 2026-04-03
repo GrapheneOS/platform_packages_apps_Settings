@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Nakakonekta ka sa isang WEP network. Kung ihihinto mo ang pagpayag sa mga network na ito, madidiskonekta ka."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Mga advanced na opsyon"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Mga Advanced na Opsyon sa drop down na listahan"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"i-expand"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"i-collapse"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Pangalan ng network*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Ilagay ang SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Seguridad"</string>
@@ -1518,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Pinapamahalaan ng Android ang PIN ng SIM"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Nagre-require ng PIN para magamit ang telepono"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Kinakailangan ang lockscreen para sa awtomatikong proteksyon ng SIM, manual lang ang available ngayon"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Ilagay ang PIN para i-on ang pag-lock ng SIM"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Ilagay ang iyong PIN ng SIM para magpatuloy"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Ilagay ang PIN para i-off ang pag-lock ng SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gamit ang carrier default"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Piliin ang protection mode ng SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manual"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Awtomatiko (Pinapamahalaan ng Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Magtakda ng bagong PIN ng SIM"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"Dapat 4 hanggang 8 digit ang PIN ng SIM"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ilagay ulit ang iyong PIN ng SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Hindi nagtutugma ang mga PIN. Kumpirmahin ang bagong PIN ng SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Maling PIN. Natitirang attempt: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Ilagay ang PIN code para sa SIM card"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Unang SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Pangalawang SIM card slot"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Gamitin ang <xliff:g id="CARRIER">%1$s</xliff:g> sa mobile data?"</string>
@@ -1633,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Kasama sa system ang mga file na ginagamit para patakbuhin ang bersyon <xliff:g id="VERSION">%s</xliff:g> ng Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Kabilang dito ang cache at iba pang pansamantalang file na kailangan ng iyong operating system. Posibleng may mapansin kang mga pagbabago sa dami ng ginagamit na storage sa paglipas ng panahon."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"System"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"Mga admin lang ang puwedeng mag-format ng mga SD card"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Pino-format ang <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Huwag alisin ang <xliff:g id="NAME">^1</xliff:g> habang fino-format ito."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"Na-format ang <xliff:g id="NAME">^1</xliff:g>"</string>
@@ -2307,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Mga Notification"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Mga mabilisang setting"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Tandaan"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"I-peek/i-unpeek ang desktop"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Pumili ng shortcut para sa <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"kaliwang sulok sa ibaba"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"kanang sulok sa ibaba"</string>
@@ -3989,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Mga buod ng notification"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Makakuha ng maiikling recap ng mahahabang mensahe"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Kasalukuyang gumagamit ng mga buod ng notification ang lahat ng naaangkop na app"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"Mga live na notification"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Mga live na update"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Ipakita ang mga nagpapatuloy at time-sensitive na notification sa status bar at lock screen"</string>
@@ -4147,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Awtomatiko"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Palaging palawakin"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Huwag kailanmang palawakin"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Ilapat sa mga app ng profile sa trabaho"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Mga serbisyong pantulong sa VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Walang mga naka-install na app ang humiling na mapagana bilang mga serbisyong pantulong sa VR."</string>
@@ -4572,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam at supply ng power"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Hindi kilalang device mula sa <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Hindi kilalang device [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Pagsusuri sa background"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Gamitin ang text mula sa screen"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Payagan ang assist app na ma-access ang mga content ng screen bilang text"</string>
@@ -4624,16 +4643,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng file sa device na ito o sa anumang nakakonektang storage volume. Kung pagbibigyan ito, puwedeng mag-access ng mga file ang app nang hindi mo nalalaman."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Makaka-access sa lahat ng file"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Pag-automate ng screen"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Magagawa ng app na ito na makita ang at makipag-interact sa content ng screen ng iba pang app para tulungan kang kumumpleto ng mga gawain, kahit na nasa background ang mga app."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"Magagawa ng <xliff:g id="ID_1">%1$s</xliff:g> na makita ang at makipag-interact sa content ng screen ng mga app na pinayagan mong tulungan kang kumumpleto ng mga gawain."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ipinapakita rito ang mga app kung saan pinili mo ang &lt;strong&gt;Palaging Payagan&lt;/strong&gt; sa mga pahintulot. Hindi ipinapakita ang mga app na pinayagan mo &lt;strong&gt;Ngayon lang&lt;/strong&gt; o hindi mo pinayagan."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Kung hindi mo papayagan ang screen automation, posibleng makipag-interact pa rin ang <xliff:g id="ID_1">%1$s</xliff:g> sa mga app na nakakonekta sa <xliff:g id="ID_2">%1$s</xliff:g> sa ibang paraan."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kapag nag-alis ka ng app sa screen na ito, posibleng makipag-interact pa rin ang <xliff:g id="ID_1">%1$s</xliff:g> sa mga app na nakakonekta sa <xliff:g id="ID_2">%1$s</xliff:g> sa ibang paraan."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Payagan ang mga app na tulungan kang kumumpleto ng mga gawain sa pamamagitan ng pakikipag-interact sa content ng screen ng ibang app"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Payagan ang mga app na makita ang at makipag-interact sa content ng screen para tulungan kang kumumpleto ng mga gawain"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Magtanong palagi"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Palaging payagan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Huwag payagan"</string>
@@ -4651,11 +4667,9 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"Hindi magamit ng <xliff:g id="ID_1">%1$s</xliff:g> ang screen automation"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Ang iyong default na digital na assistant lang ang puwedeng gumamit ng screen automation"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Baguhin ang assistant"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Magagawa ng mga app na ito na makita ang at makipag-interact sa content ng screen ng mga app na pinayagan mo para tulungan kang kumumpleto ng mga gawain."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Wala ka pang nai-install na app na puwedeng gumamit ng screen automation"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Magagawa ng mga app na ito na makita ang at makipag-interact sa content ng screen ng <xliff:g id="ID_1">%1$s</xliff:g> para tulungan kang kumumpleto ng mga gawain."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Mga full-screen na notification"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Payagan ang mga full-screen na notification mula sa app na ito"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Payagan ang app na ito na magpakita ng mga notification na sakop ang buong screen kapag naka-lock ang device. Puwedeng gamitin ng mga app ang mga ito para mag-highlight ng mga alarm, papasok na tawag, o iba pang agarang notification."</string>
@@ -5212,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Pang-eksperimento: I-enable ang ANGLE"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Babala: Itatakda ang ANGLE bilang default na OpenGL ES driver. Pang-eksperimento ang feature na ito at posibleng hindi ito compatible sa ilang camera o video app. I-back up ang anumang mahalagang data bago ito i-on."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Para baguhin ang OpenGL ES driver ng system, magre-restart ang device. I-back up ang anumang mahalagang data bago mag-restart. Kung hindi ito gagana sa pag-restart, kakailanganin ang pag-factory reset para magamit ang device."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Mga Pagbabago sa Compatibility ng App"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"I-toggle ang mga pagbabago sa compatibility ng app"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Mga default na naka-enable na pagbabago"</string>
@@ -5596,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Magbasa pa"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Paganahin ang app sa page size compat mode"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Ihihinto ang app at gagana ito sa page size compatibility mode sa 16 KB na device kapag na-toggle."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Ihinto ang app?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Ihihinto ang application para ilapat ang setting ng compatibility sa laki ng page."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Hindi na-update ang kernel. Tingnan at i-install ang anumang nakabinbing update."</string>
@@ -5842,9 +5860,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"I-uninstall ang app"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Mga app na na-install sa nakalipas na # buwan}one{Mga app na na-install sa nakalipas na # buwan}other{Mga app na na-install sa nakalipas na # na buwan}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Mga app na na-install nang higit sa # buwan na ang nakalipas}one{Mga app na na-install nang higit sa # buwan na ang nakalipas}other{Mga app na na-install nang higit sa # na buwan na ang nakalipas}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"Access sa screen"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"Proactive na tulong"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Piliin kung puwedeng mag-ambag ng impormasyon ang app na ito para makabuo ng mga suhestyon"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspect ratio"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Sumubok ng bagong aspect ratio para tingnan ang app na ito kung hindi pa ito idinisenyo para magkasya sa iyong <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -5864,8 +5882,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"Magre-restart ang app kapag binago mo ang aspect ratio. Posibleng mawala ang mga hindi na-save na pagbabago. Posibleng hindi naka-optimize ang ilang app para sa ilang partikular na aspect ratio."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Experience"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Virtual na gamepad"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"I-restart ang iyong laro para kumpirmahin ang mga pagbabago"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Sensor para sa fingerprint"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Mga flash notification"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Tungkol sa mga flash notification"</string>
@@ -6107,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Fini-filter ang mga app batay sa maturity ng kanilang content"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Iba ang rating ng bawat store sa content. Posibleng mag-iba-iba ang rating ng isang app sa iba\'t ibang store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"I-filter ang mga app ayon sa mga rating ng content"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Mga filter ng content sa web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Mga filter ng website, I-block ang mga site, Mga filter ng browser, I-block ang mga explicit na site, I-filter ang mga site, I-block ang mga resulta ng paghahanap, I-filter ang mga explicit na resulta ng paghahanap, mga paghihigpit sa content"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Mga Website"</string>
@@ -6114,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Mga resulta ng paghahanap"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"I-filter ang mga explicit na resulta ng paghahanap"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Naka-on sa # app}one{Naka-on sa # app}other{Naka-on sa # na app}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{Sa # app}one{Sa # app}other{Sa # na app}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Matuto pa"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kapag naka-off ang mga setting na ito, posibleng nalalapat pa rin ang ibang setting ng account."</string>
