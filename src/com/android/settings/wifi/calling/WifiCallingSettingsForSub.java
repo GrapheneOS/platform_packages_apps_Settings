@@ -16,6 +16,8 @@
 
 package com.android.settings.wifi.calling;
 
+import static android.os.Build.VERSION.DEVICE_INITIAL_SDK_INT;
+
 import android.app.Activity;
 import android.app.settings.SettingsEnums;
 import android.content.BroadcastReceiver;
@@ -24,6 +26,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.res.Resources;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.PersistableBundle;
 import android.telephony.CarrierConfigManager;
@@ -142,7 +145,7 @@ public class WifiCallingSettingsForSub extends DashboardFragment
                 if (isWfcEnabled || isCallStateIdle) {
                     isNonTtyOrTtyOnVolteEnabled =
                             queryImsState(WifiCallingSettingsForSub.this.mSubId)
-                            .isAllowUserControl();
+                                    .isAllowUserControl();
                 }
 
                 isWfcEnabled = isWfcEnabled && isNonTtyOrTtyOnVolteEnabled;
@@ -628,12 +631,25 @@ public class WifiCallingSettingsForSub extends DashboardFragment
 
         boolean optionsAvailable = visibleOptions.stream().anyMatch(Preference::isVisible);
         if (!optionsAvailable) {
-            final Resources res = getResourcesForSubId();
-            String titleText = res.getString(R.string.wifi_calling_off_explanation,
-                    res.getString(R.string.wifi_calling_off_explanation_2));
-            pref.setTitle(titleText);
+            pref.setTitle(getDescription(getResourcesForSubId(), DEVICE_INITIAL_SDK_INT));
         }
         pref.setVisible(!optionsAvailable);
+    }
+
+    // TODO(414790758): Remove wifi_calling_off_explanation_2 string.
+    // Since latest Pixel 6 EOL is July 2027, consider removing
+    // wifi_calling_off_explanation_2 entirely after August 2027.
+    @VisibleForTesting
+    String getDescription(Resources res, int deviceInitialSdkInt) {
+        // Pixel 6a (DEVICE_INITIAL_SDK_INT = 32) needs to keep the original design.
+        // Therefore, we only remove the extra explanation starting from API 33 (Tiramisu).
+        if (deviceInitialSdkInt >= Build.VERSION_CODES.TIRAMISU) {
+            return res.getString(R.string.wifi_calling_off_explanation, "");
+        }
+
+        // Original design for Pixel 6a and earlier devices
+        return res.getString(R.string.wifi_calling_off_explanation,
+                res.getString(R.string.wifi_calling_off_explanation_2));
     }
 
     @Override
