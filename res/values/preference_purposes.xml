@@ -491,6 +491,7 @@
     <string name="supervision_app_store_filters_purpose" translatable="false">Allows parents or guardians to manage app content maturity filters for supervised accounts by providing links to relevant app stores.</string>
     <string name="supervision_app_store_filters_group_purpose" translatable="false">supervision_app_store_filters_group</string>
     <string name="supervision_app_store_filters_intro_purpose" translatable="false">supervision_app_store_filters_intro</string>
+    <string name="supervision_manage_all_apps_purpose" translatable="false">Allows parents to view and manage installed apps on a child\'s device.</string>
     <string name="delete_pin_group_purpose" translatable="false">delete_pin_group</string>
     <string name="pin_management_footer_purpose" translatable="false">pin_management_footer</string>
     <string name="pin_management_group_purpose" translatable="false">pin_management_group</string>
