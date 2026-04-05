@@ -237,6 +237,7 @@ private constructor(
                 loadHtmlFooter = false,
             )
             +FeedbackButtonPreference { FeedbackManager(context, metricsCategory) }
+            +A11yServiceSurveyButtonPreference.create(context, serviceInfo)
         }
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?): Intent {
