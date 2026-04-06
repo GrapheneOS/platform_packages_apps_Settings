@@ -37,6 +37,9 @@ import android.widget.TextView;
 import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.AlertDialog;
 import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.core.view.AccessibilityDelegateCompat;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 
 import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
@@ -134,6 +137,10 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
         positiveText.setVisibility(View.GONE);
         TextView positivePairingText = view.findViewById(R.id.positive_button_pairing_text);
         positivePairingText.setVisibility(View.VISIBLE);
+
+        // Update the container's content description to reflect the new state ("Pairing...").
+        ConstraintLayout positiveContainer = view.findViewById(R.id.positive_button_container);
+        positiveContainer.setContentDescription(positivePairingText.getText());
 
         // Tell the controller the dialog has been created.
         mPairingController.notifyDialogDisplayed();
@@ -411,17 +418,11 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
         negativeButton.setVisibility(View.VISIBLE);
         negativeButton.setOnClickListener(v -> onDeclineButtonClicked());
         if (mPairingController.getDialogType() == BluetoothPairingController.CONFIRMATION_DIALOG) {
-            ConstraintLayout positiveContainer = view.findViewById(R.id.positive_button_container);
-            positiveContainer.setVisibility(View.VISIBLE);
-            positiveContainer.setOnClickListener(v -> onAcceptButtonClicked());
+            setupPositiveButton(view, v -> onAcceptButtonClicked());
         } else if (mPairingController.getDialogType()
                 == BluetoothPairingController.DISPLAY_PASSKEY_DIALOG
                 && Flags.addProgressBarToThePositiveButtonInPasskeyOrPingDialog()) {
-            ConstraintLayout positiveContainer = view.findViewById(R.id.positive_button_container);
-            positiveContainer.setVisibility(View.VISIBLE);
-            positiveContainer.setOnClickListener(
-                    v -> onPassKeyOrPinDialogAcceptButtonClicked(view)
-            );
+            setupPositiveButton(view, v -> onPassKeyOrPinDialogAcceptButtonClicked(view));
         }
 
         return view;
@@ -441,5 +442,40 @@ public class BluetoothPairingDialogFragment extends InstrumentedDialogFragment i
             expressiveSwitch.setVisibility(View.GONE);
             return legacySwitch;
         }
+    }
+
+    /**
+     * Configures the positive container to act as a Button and ensures TalkBack announces "Text.
+     * Button" by using a dynamic content description.
+     */
+    private void setupPositiveButton(View rootView, View.OnClickListener listener) {
+        ConstraintLayout positiveContainer = rootView.findViewById(R.id.positive_button_container);
+        positiveContainer.setVisibility(View.VISIBLE);
+        positiveContainer.setOnClickListener(listener);
+
+        TextView positiveText = rootView.findViewById(R.id.positive_button_text);
+        TextView positivePairingText = rootView.findViewById(R.id.positive_button_pairing_text);
+
+        // Hide child TextViews from accessibility so they don't cause double-reading.
+        positiveText.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+        positivePairingText.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+
+        // Set the initial content description based on which text is visible.
+        if (positivePairingText.getVisibility() == View.VISIBLE) {
+            positiveContainer.setContentDescription(positivePairingText.getText());
+        } else {
+            positiveContainer.setContentDescription(positiveText.getText());
+        }
+
+        ViewCompat.setAccessibilityDelegate(
+                positiveContainer,
+                new AccessibilityDelegateCompat() {
+                    @Override
+                    public void onInitializeAccessibilityNodeInfo(
+                            View host, AccessibilityNodeInfoCompat info) {
+                        super.onInitializeAccessibilityNodeInfo(host, info);
+                        info.setClassName(Button.class.getName());
+                    }
+                });
     }
 }
