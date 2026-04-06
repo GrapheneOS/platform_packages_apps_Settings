@@ -841,6 +841,14 @@
     <string name="ethernet_tethering_subtext" product="device">Share device\u2019s internet connection via Ethernet</string>
     <!-- Ethernet Tethering subtext for desktop device [CHAR LIMIT=NONE]-->
     <string name="ethernet_tethering_subtext" product="desktop">Share device\u2019s internet connection via Ethernet</string>
+    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info" product="default">Use hotspot and tethering to provide internet to other devices through your data connection. Apps can also create a hotspot to share content with nearby devices.</string>
+    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info" product="desktop">Use hotspot and tethering to provide internet to other devices through your network connection. Apps can also create a hotspot to share content with nearby devices.</string>
+    <!-- Tethering footer info for the device which supports Wi-Fi and Wi-Fi tethering enabled at the same time [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default">Use hotspot and tethering to provide internet to other devices through your Wi\u2011Fi or mobile data connection. Apps can also create a hotspot to share content with nearby devices.</string>
+    <!-- Tethering footer info for the device which supports Wi-Fi and Wi-Fi tethering enabled at the same time [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop">Use hotspot and tethering to provide internet to other devices through your network connection. Apps can also create a hotspot to share content with nearby devices.</string>
     <!-- Main settings screen, setting title for the user to go into the About tablet screen -->
     <string name="about_settings" product="tablet">About tablet</string>
     <!-- Main settings screen, setting title for the user to go into the About phone screen -->
