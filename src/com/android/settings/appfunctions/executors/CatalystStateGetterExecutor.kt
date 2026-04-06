@@ -46,17 +46,6 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
                 throw IllegalArgumentException("Provided params are null.")
             }
 
-            if (
-                !(AppUtils.isDebuggable() &&
-                    Settings.Global.getInt(
-                        context.contentResolver,
-                        "com.android.settings.APP_FUNCTION_ITEM_GETTER_AVAILABLE",
-                        0,
-                    ) == 1)
-            ) {
-                return@withContext DeviceStateItemProviderExecutorResult(result = null)
-            }
-
             val unparsedParams =
                 requireNotNull(params.getPropertyDocument(GET_DEVICE_STATE_ITEM_PARAMS)) {
                     "Missing getDeviceStateItemParams in the request: $params"
