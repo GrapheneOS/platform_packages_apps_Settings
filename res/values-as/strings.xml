@@ -1516,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Androidএ ছিমৰ পিন পৰিচালনা কৰিছে"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ফ’ন ব্যৱহাৰ কৰিবলৈ পিনৰ আৱশ্যক"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ছিমৰ স্বয়ংক্ৰিয় সুৰক্ষাৰ বাবে লক স্ক্ৰীনৰ প্ৰয়োজন, এতিয়া কেৱল মেনুৱেলী উপলব্ধ"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"ছিম লক অন কৰিবলৈ পিন দিয়ক"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"অব্যাহত ৰাখিবলৈ আপোনাৰ ছিমৰ পিনটো দিয়ক"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"ছিম লক অফ কৰিবলৈ পিন দিয়ক"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"বাহকৰ ডিফ’ল্ট ব্যৱহাৰ কৰক"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ছিমৰ সুৰক্ষা ম’ড বাছনি কৰক"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"মেনুৱেল"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"স্বয়ংক্ৰিয় (Android-পৰিচালিত)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"এটা নতুন ছিমৰ পিন ছেট কৰক"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"ছিমৰ পিন ৪ টাৰ পৰা ৮ টা অংকৰ হ’বই লাগিব"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"আপোনাৰ ছিমৰ পিনটো পুনৰ দিয়ক"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"পিনসমূহ মিলা নাই। নতুন ছিম পিনটো নিশ্চিত কৰক।"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"ভুল পিন। বাকী থকা প্ৰয়াসৰ সংখ্যা: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"ছিম কাৰ্ডখনৰ বাবে এটা পিন ক’ড দিয়ক"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"প্ৰথম ছিম কাৰ্ডৰ শ্ল’ট"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"দ্বিতীয় ছিম কাৰ্ডৰ শ্ল’ট"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ডেটাৰ বাবে <xliff:g id="CARRIER">%1$s</xliff:g> ব্যৱহাৰ কৰিবনে?"</string>
@@ -1631,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"ছিষ্টেমত Android সংস্কৰণ <xliff:g id="VERSION">%s</xliff:g> চলিবলৈ দৰকাৰী ফাইল অন্তৰ্ভুক্ত হৈ আছে"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"এইটোত কেশ্ব আৰু আপোনাৰ অপাৰেটিং ছিষ্টেমৰ বাবে আৱশ্যকীয় অন্য অস্থায়ী ফাইলসমূহ অন্তৰ্ভুক্ত। আপুনি সময়ৰ সমান্তৰালভাৱে ব্যৱহাৰ কৰা ষ্ট’ৰেজৰ পৰিমাণৰ সালসলনি লক্ষ্য কৰিব।"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"ছিষ্টেম"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"কেৱল প্ৰশাসকেহে SD কাৰ্ড ফৰ্মেট কৰিব পাৰে"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g>ক ফৰ্মেট কৰি থকা হৈছে…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"ফৰমেট হৈ থাকোঁতে <xliff:g id="NAME">^1</xliff:g>ক আঁতৰ নকৰিব।"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> ফৰ্মেট কৰা হ’ল"</string>
@@ -2305,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"জাননী"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ক্ষিপ্ৰ ছেটিং"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"টোকা"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ডেস্কটপ ভুমুকি মাৰিবলৈ দিয়ক/ভুমুকি মাৰিবলৈ নিদিব"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>ৰ বাবে এটা শ্বৰ্টকাট বাছনি কৰক"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"একেবাৰে তলৰ বাওঁফালৰ কোণ"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"একেবাৰে তলৰ সোঁফালৰ কোণ"</string>
@@ -3987,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"জাননীৰ সাৰাংশ"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"দীঘলীয়া বাৰ্তাৰ দ্ৰুত ৰীকেপ পাওক"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"বৰ্তমান আটাইবোৰ প্ৰযোজ্য এপে জাননীৰ সাৰাংশ ব্যৱহাৰ কৰি আছে"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"লাইভ জাননী"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"লাইভ আপডে’ট"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"স্থিতি দণ্ড আৰু লক স্ক্ৰীনত চলিত, সময়-সংবেদনশীল জাননী দেখুৱাওক"</string>
@@ -4145,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"স্বয়ংক্ৰিয়"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"সদায় বিস্তাৰ কৰক"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"কেতিয়াও বিস্তাৰ নকৰিব"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"কৰ্মস্থানৰ প্ৰ’ফাইলৰ এপত প্ৰয়োগ কৰক"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"ভিআৰ সহায়ক সেৱা"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"ইনষ্টল কৰি থোৱা কোনো এপে ভিআৰ সহায়ক সেৱা হিচাপে চলাবলৈ অনুৰোধ কৰা নাই।"</string>
@@ -4570,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ৱেবকেম আৰু শক্তি যোগান ধৰা"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>ৰ অজ্ঞাত ডিভাইচ"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"অজ্ঞাত ডিভাইচ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"নেপথ্য পৰীক্ষণ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"স্ক্ৰীনৰ পৰা পাঠ ব্যৱহাৰ কৰক"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"স্ক্ৰীনৰ সমলসমূহক পাঠ ৰূপে চাবলৈ সহায়ক এপক এক্সেছ দিয়ক"</string>
@@ -4646,8 +4667,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g>এ স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিব নোৱাৰে"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"কেৱল আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়কটোৱে স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিব পাৰে"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"সহায়ক সলনি কৰক"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ এই এপ্‌সমূহে আপুনি অনুমতি দিয়া এপ্‌সমূহৰ স্ক্ৰীনত থকা সমল চাব পাৰে আৰু সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰে।"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"আপুনি স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিব পৰা কোনো এপ্‌ ইনষ্টল কৰা নাই"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ এই এপ্‌সমূহে <xliff:g id="ID_1">%1$s</xliff:g>ৰ স্ক্ৰীনত থকা সমল চোৱাৰ লগতে সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰে।"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"পূৰ্ণ স্ক্ৰীনৰ জাননীসমূহ"</string>
@@ -5206,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"পৰীক্ষামূলক: ANGLE সক্ষম কৰক"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"সকীয়নি: ANGLEক ডিফ’ল্ট OpenGL ES ড্ৰাইভাৰ হিচাপে ছেট কৰা হ’ব। এই সুবিধাটো পৰীক্ষামূলক আৰু কিছুমান কেমেৰা বা ভিডিঅ’ এপৰ সৈতে এইটো সমিল নহ’বও পাৰে। এইটো অন কৰাৰ আগতে যিকোনো গুৰুত্বপূৰ্ণ ডেটাৰ বেক আপ লওক।"</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"ছিষ্টেমৰ OpenGL ES ড্ৰাইভাৰ সলনি কৰিলে ডিভাইচটো ৰিষ্টাৰ্ট হ’ব। ৰিষ্টাৰ্ট কৰাৰ আগতে যিকোনো গুৰুত্বপূৰ্ণ ডেটাৰ বেক আপ লওক। যদি ৰিষ্টাৰ্ট কৰিব পৰা নাযায়, ডিভাইচটো ব্যৱহাৰ কৰিবলৈ ফেক্টৰী ৰিছেট কৰাৰ প্ৰয়োজন হ’ব।"</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"এপৰ সুসমতা সম্পৰ্কীয় সালসলনিসমূহ"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"এপৰ সুসংগতাৰ সালসলনিসমূহ ট’গল কৰক"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"সক্ষম কৰা ডিফ’ল্ট সালসলনিসমূহ"</string>
@@ -5590,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"অধিক পঢ়ক"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"এপ্‌টো পৃষ্ঠাৰ আকাৰৰ সুসমতা ম’ডৰ জৰিয়তে চলাওক"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"এপ্‌টো বন্ধ কৰা হ’ব আৰু ট’গল কৰা হ’লে ১৬ কেবি ডিভাইচত পৃষ্ঠাৰ আকাৰৰ সুসমতা ম’ডত চলোৱা হ’ব।"</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"এপ্‌ বন্ধ কৰিবনে?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"পৃষ্ঠাৰ আকাৰৰ কম্পেক্ট ছেটিং প্ৰয়োগ কৰিবলৈ এপ্লিকেশ্বন বন্ধ কৰা হ’ব।"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Kernel আপডে’ট কৰিব পৰা নগ’ল। যিকোনো বিবেচনাধীন আপডে’ট পৰীক্ষা কৰক আৰু ইনষ্টল কৰক।"</string>
@@ -5837,7 +5861,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}one{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}other{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}one{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}other{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"স্ক্ৰীনৰ এক্সেছ"</string>
-    <string name="personal_context_title" msgid="6639623956831710453">"আগতীয়া সহায়"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <skip />
     <string name="personal_context_switch_summary" msgid="917644125592480347">"এই এপ্‌টোৱে পৰামৰ্শ প্ৰস্তুত কৰিবলৈ তথ্যৰ অৱদান আগবঢ়াব পাৰেনে নোৱাৰে সেয়া বাছনি কৰক"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"আকাৰৰ অনুপাত"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"এই এপ্‌টো চাবলৈ এটা আকাৰৰ অনুপাত ব্যৱহাৰ কৰি চাওক যদি এইটো আপোনাৰ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>ৰ সৈতে মিলাকৈ ডিজাইন কৰা হোৱা নাই"</string>
@@ -6099,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"সমলৰ পৰিপক্কতাৰ ওপৰত ভিত্তি কৰি এপ্‌সমূহ ফিল্টাৰ কৰক"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"প্ৰতিটো ষ্ট’ৰে সমলক ভিন্ন ধৰণে মূল্যায়ন কৰে। এটা এপৰ মূল্যাংকন ষ্ট’ৰ অনুসৰি ভিন্ন হ’ব পাৰে।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"সমলৰ মূল্যাংকন অনুসৰি এপ্‌সমূহ ফিল্টাৰ কৰক"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ৱেব সমলৰ ফিল্টাৰ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ৱেবছাইটৰ ফিল্টাৰ, ছাইট অৱৰোধ কৰক, ব্ৰাউজাৰৰ ফিল্টাৰ, অশ্লীল ছাইট অৱৰোধ কৰক, ছাইট ফিল্টাৰ কৰক, সন্ধানৰ ফলাফল অৱৰোধ কৰক, অশ্লীল সন্ধানৰ ফলাফল ফিল্টাৰ কৰক, সমলৰ সীমাবদ্ধতা"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ৱেবছাইট"</string>
@@ -6106,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"সন্ধানৰ ফলাফল"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"সন্ধানৰ অশালীন ফলাফলসমূহ ফিল্টাৰ কৰি উলিয়াওক"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# টা এপত}one{# টা এপত}other{# টা এপত}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# টা এপৰ সৈতে}one{# টা এপৰ সৈতে}other{# টা এপৰ সৈতে}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"অধিক জানক"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"এই ছেটিংসমূহ অফ কৰা থাকিলে একাউণ্টৰ অন্য ছেটিং তথাপি প্ৰযোজ্য হ’ব পাৰে।"</string>

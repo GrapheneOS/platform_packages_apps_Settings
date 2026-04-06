@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"तपाईं WEP नेटवर्कमा कनेक्ट हुनुहुन्छ। तपाईंले यी नेटवर्कहरूलाई अनुमति दिनुभएन भने तपाईं डिस्कनेक्ट हुनु हुने छ।"</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"उन्नत विकल्पहरू"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"ड्रप-डाउन सूचीका उन्नत विकल्पहरू"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"एक्स्पान्ड गर्नुहोस्"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"कोल्याप्स गर्नुहोस्"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"नेटवर्कको नाम*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">" SSID हाल्नुहोस्"</string>
     <string name="wifi_security" msgid="9095934643631406913">"सुरक्षा"</string>
@@ -1518,30 +1516,21 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ले SIM को PIN व्यवस्थापन गर्छ"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"फोन प्रयोग गर्न PIN प्रयोग गर्नु पर्ने हुन्छ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM को सुरक्षा स्वतः अन गर्न लक स्क्रिन सेटअप गर्नु पर्ने हुन्छ। अहिले म्यानुअल तरिकाले मात्र SIM को सुरक्षा अन गर्न मिल्छ"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM लक अन गर्न PIN हाल्नुहोस्"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"जारी राख्न आफ्नो SIM को PIN हाल्नुहोस्"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM लक अफ गर्न PIN हाल्नुहोस्"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"सेवा प्रदायकको डिफल्ट PIN प्रयोग गर्नुहोस्"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM को सुरक्षा मोड छनौट गर्नुहोस्"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"म्यानुअल"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"स्वचालित (Android ले व्यवस्थापन गरेको)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"SIM को नयाँ PIN सेट गर्नुहोस्"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM को PIN ४ देखि ८ अङ्कको हुनु पर्छ"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"आफ्नो SIM को PIN फेरि हाल्नुहोस्"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"पिनहरू मिलेनन्। SIM को नयाँ PIN पुष्टि गर्नुहोस्।"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"गलत PIN। बाँकी प्रयास: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
-    <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM कार्डको PIN कोड हाल्नुहोस्"</string>
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"पहिलो SIM कार्डको स्लट"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"दोस्रो SIM कार्डको स्लट"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"मोबाइल डेटाका लागि <xliff:g id="CARRIER">%1$s</xliff:g> प्रयोग गर्ने हो?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"तपाईं मोबाइल डेटाका लागि <xliff:g id="CARRIER2_0">%2$s</xliff:g> प्रयोग गर्नुहुन्छ। तपाईं <xliff:g id="CARRIER1">%1$s</xliff:g> मा जानुभयो भने मोबाइल डेटाका लागि अब उप्रान्त <xliff:g id="CARRIER2_1">%2$s</xliff:g> को प्रयोग गरिने छैन।"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> प्रयोग गर्नुहोस्"</string>
@@ -1635,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"सिस्टममा Android संस्करण <xliff:g id="VERSION">%s</xliff:g> चलाउनका लागि प्रयोग भएका फाइलहरू समावेश छन्"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"यसमा क्यास र तपाईंको अपरेटिङ सिस्टमलाई चाहिने अन्य अस्थायी फाइलहरू समावेश छन्। तपाईं ती फाइलहरूले प्रयोग गर्ने भण्डारणको मात्रा समयक्रमसँगै परिवर्तन भएको देख्न सक्नुहुन्छ।"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"सिस्टम"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"एड्मिनहरू मात्र SD कार्ड फर्म्याट गर्न सक्छन्"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> ढाँचा मिलाइदै ..."</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g> फर्म्याट भइरहेको बेला यसलाई नहटाउनुहोस्।"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> फर्म्याट गरियो"</string>
@@ -2221,31 +2209,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"कन्ट्रोलरका बटनहरू थिच्दा गरिने कारबाहीहरू कस्टमाइज गर्नुहोस्"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"बटनहरू"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"डिरेक्सनहरू"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"A बटन"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"B बटन"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"X बटन"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Y बटन"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"L1 बटन"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"R1 बटन"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"L2 बटन"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"R2 बटन"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"लेफ्ट स्टिक क्लिक"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"राइट स्टिक क्लिक"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"D-pad"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"लेफ्ट स्टिक"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"राइट स्टिक"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"रिसेट गरी डिफल्ट बनाउनुहोस्"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"रिसेट गरी डिफल्ट बनाउने हो?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"तपाईंका कन्ट्रोलर सेटिङ रिसेट गरी डिफल्ट बनाइने छन्"</string>
@@ -2321,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"नोटिफिकेसनहरू"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"द्रुत सेटिङ"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"नोट"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"डेस्कटप पिक/अनपिक गर्नुहोस्"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>को सर्टकर्ट छनौट गर्नुहोस्"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"पुछारको बायाँ कुना"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"पुछारको दायाँ कुना"</string>
@@ -3663,12 +3638,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"डिभाइस"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"टचप्याड, किबोर्ड, डिस्प्ले, साउन्ड"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ब्राइटनेस, रङ, अँध्यारो थिम, लक स्क्रिन, टेक्स्ट"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ब्राइटनेस, रङ, अँध्यारो थिम, लक स्क्रिन, टेक्स्ट, टच"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"ब्राइटनेस, रङ, अँध्यारो थिम, लक स्क्रिन, टेक्स्ट, कनेक्ट गरिएको डिस्प्ले"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"ब्राइटनेस, रङ, अँध्यारो थिम, लक स्क्रिन, टेक्स्ट, टच, कनेक्ट गरिएको डिस्प्ले"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"किबोर्ड चयन, टुलहरू"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"कर्सरको गति, बटन कस्टमाइजेसन, स्क्रोलिङ"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"भोल्युम, स्पिकर, माइक्रोफोन"</string>
@@ -4006,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"नोटिफिकेसनका सारांश"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"लामा म्यासेजहरूका छोटा रिक्याप प्राप्त गर्नुहोस्"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"प्रयोग गर्न मिल्ने सबै एपहरूले नोटिफिकेसनका सारांश बनाउने सुविधा प्रयोग गरिरहेका छन्"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"लाइभ नोटिफिकेसन"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"लाइभ अपडेट"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"जारी तथा तुरुन्तै सम्पन्न गर्नु पर्ने कार्यसम्बन्धी नोटिफिकेसनहरू स्ट्याटस बार र लक स्क्रिनमा देखाउनुहोस्"</string>
@@ -4164,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"स्वतः"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"सधैँ एक्स्पान्ड गर्नुहोस्"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"कहिल्यै पनि एक्स्पान्ड नगर्नुहोस्"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"वर्क प्रोफाइलका एपहरूमा लागू गर्नुहोस्"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR का सहायक सेवाहरू"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"इन्स्टल गरिएका कुनै पनि एपहरूले VR का सहायक सेवाहरूको रूपमा चल्ने अनुरोध गरेका छैनन्।"</string>
@@ -4589,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"वेबक्याम र विद्युत आपूर्ति"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> को अज्ञात डिभाइस"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"अज्ञात डिभाइस [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"ब्याकग्राउन्डको जाँच"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"स्क्रिनको टेक्स्ट प्रयोग गर्नुहोस्"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"एसिस्ट एपलाई स्क्रिनको सामग्री टेक्स्ट रूपमा प्रयोग गर्ने अनुमति दिनुहोस्"</string>
@@ -4641,53 +4643,33 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"यो एपलाई यो डिभाइस वा जोडिएको कुनै भण्डारणमा रहेका सबै फाइलहरू पढ्ने, परिमार्जन गर्ने तथा मेट्ने अनुमति दिनुहोस्। अनुमति दिइएका खण्डमा यो एपले तपाईंको स्पष्ट अनुमतिविनै फाइलहरू एक्सेस गर्नसक्छ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सबै फाइलहरूमाथि पहुँच राख्न सक्छ।"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रिन अटोमेसन"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"यो एपले तपाईंलाई कार्यहरू पूरा गर्न सघाउन अन्य एपहरू ब्याकग्राउन्डमा चलिरहेका बेला पनि ती एपको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> ले तपाईंलाई कार्यहरू पूरा गर्न सघाउन तपाईंले अनुमति दिनुभएका एपहरूको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छ।"</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"तपाईंले \"अनुमतिहरू\" मा &lt;strong&gt;सधैँ अनुमति दिनुहोस्&lt;/strong&gt; भनी छनौट गरेका एपहरू यहाँ देखाइन्छन्। तपाईंले &lt;strong&gt;यो पटक मात्र&lt;/strong&gt; अनुमति दिएका वा अनुमति नदिएका एपहरू देखाइँदैनन्।"</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"तपाईंले स्क्रिन अटोमेसन प्रयोग गर्ने अनुमति दिनुभएन भने <xliff:g id="ID_1">%1$s</xliff:g> ले अझै पनि <xliff:g id="ID_2">%1$s</xliff:g> सँग अन्य तरिकाले कनेक्ट गरिएका एपहरूसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"तपाईंले यो स्क्रिनमा कुनै एप हटाउनुभयो भने <xliff:g id="ID_1">%1$s</xliff:g> ले अझै पनि <xliff:g id="ID_2">%1$s</xliff:g> सँग अन्य तरिकाले कनेक्ट गरिएका एपहरूसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"एपहरूलाई अन्य एपको स्क्रिनमा भएको सामग्रीसँग अन्तर्क्रिया गरेर तपाईंलाई कार्यहरू पूरा गर्न मद्दत गर्ने अनुमति दिनुहोस्"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"एपहरूलाई तपाईंलाई कार्यहरू पूरा गर्न सघाउन स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्ने अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"प्रत्येक पटक सोध्नुहोस्"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"सधैँ अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमति नदिनुहोस्"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"तपाईंले अनुमति दिनुभएका एपहरू"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"तपाईंले अहिलेसम्म कुनै पनि एपलाई अनुमति दिनुभएको छैन"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"तपाईंले आफ्नो डिफल्ट डिजिटल एसिस्टेन्टका रूपमा सेट गर्नुभएको एपले मात्र स्क्रिन अटोमेसन प्रयोग गर्न सक्छ।"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"एप हटाइएको छ"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"सबै एपहरू हटाइएका छन्"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"एसिस्टेन्टका सेटिङ"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{एउटा एपलाई अनुमति दिइएको छ}other{# वटा एपलाई अनुमति दिइएको छ}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{एउटा एपलाई अनुमति दिइएको छ}other{# वटा एपलाई अनुमति दिइएको छ}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"कुनै पनि एपलाई अनुमति दिइएको छैन"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"सबै एपहरू हटाउनुहोस्"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"डिफल्ट डिजिटल एसिस्टेन्ट"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ले स्क्रिन अटोमेसन प्रयोग गर्न सक्दैन"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"तपाईंको डिफल्ट डिजिटल एसिस्टेन्टले मात्र स्क्रिन अटोमेसन प्रयोग गर्न सक्छ"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"एसिस्टेन्ट बदल्नुहोस्"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"यी एपहरूले तपाईंलाई कार्यहरू पूरा गर्न सघाउन तपाईंले अनुमति दिनुभएका एपहरूको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छन्।"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"तपाईंले स्क्रिन अटोमेसन प्रयोग गर्न मिल्ने कुनै पनि एप इन्स्टल गर्नुभएको छैन"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"यी एपहरूले तपाईंलाई कार्यहरू पूरा गर्न सघाउन <xliff:g id="ID_1">%1$s</xliff:g> को स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छन्।"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"फुल स्क्रिनमा नोटिफिकेसनहरू देखाउने अनुमति"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"यो एपलाई नोटिफिकेसनहरू फुल स्क्रिनमा देखाउने अनुमति दिनुहोस्"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"यो एपलाई डिभाइस लक भएका बेला फुल स्क्रिन ढाक्ने खालका सूचनाहरू देखाउने अनुमति दिनुहोस्। एपहरूले अलार्म, आगमन कल वा अन्य महत्त्वपूर्ण सूचनाहरू हाइलाइट गर्ने प्रयोजनका लागि फुल स्क्रिनमा सूचनाहरू देखाउन सक्छन्।"</string>
@@ -5244,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"परीक्षणका क्रममा रहेको: ANGLE अन गर्नुहोस्"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"चेतावनी: ANGLE लाई डिफल्ट OpenGL ES ड्राइभरका रूपमा सेट गरिने छ। यो सुविधा परीक्षणका क्रममा छ र यसले क्यामेरा वा भिडियोसम्बन्धी केही एपहरूमा काम नगर्न सक्छ। यो सुविधा अन गर्नुअघि सबै महत्त्वपूर्ण डेटा ब्याकअप गर्नुहोस्।"</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"सिस्टम OpenGL ES ड्राइभर परिवर्तन गर्न डिभाइस रिस्टार्ट हुने छ। रिस्टार्ट गर्नुअघि सबै महत्त्वपूर्ण डेटा ब्याकअप गर्नुहोस्। रिस्टार्ट गर्न सकिएन भने यो डिभाइस प्रयोग गर्न फ्याक्ट्री रिसेट गर्नु पर्ने हुन्छ।"</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"एपको कम्प्याटिबिलिटीमा भएका परिवर्तनहरू"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"एपको कम्प्याटिबिलिटीमा गरिएको परिवर्तन टगल गर्नुहोस्"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"डिफल्ट रूपमा सक्षम पारिएका परिवर्तनहरू"</string>
@@ -5628,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"थप पढ्नुहोस्"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"यो एप पेज साइज कम्प्याटिबिलिटी मोडमा चलाउनुहोस्"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"यो सेटिङ टगल गरेका एप रोकिने छ र सो एप १६ के.बि. भएको डिभाइसमा पेज साइज कम्प्याटिबिलिटी मोडमा चल्ने छ।"</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"एप रोक्ने हो?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"पेज साइज कम्प्याटिबिलिटी सेटिङ लागू गर्न एप रोकिने छ।"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"कर्नेल अपडेट गर्न सकिएन। इन्स्टल गर्न बाँकी रहेका अपडेटहरू छन् कि छैनन् हेर्नुहोस् र इन्स्टल गर्न बाँकी रहेका अपडेटहरू इन्स्टल गर्नुहोस्।"</string>
@@ -5874,9 +5860,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"एप अनइन्स्टल गर्नुहोस्"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{विगत # महिनामा इन्स्टल गरिएका एपहरू}other{विगत # महिनामा इन्स्टल गरिएका एपहरू}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# महिनाभन्दा पहिले इन्स्टल गरिएका एपहरू}other{# महिनाभन्दा पहिले इन्स्टल गरिएका एपहरू}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"स्क्रिन एक्सेस"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"सक्रिय सहायता"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"यो एपलाई सुझावहरू दिने प्रयोजनका लागि जानकारी उपलब्ध गराउन दिने कि नदिने भन्ने कुरा छनौट गर्नुहोस्"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"एस्पेक्ट रेसियो"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"यो एप तपाईंको <xliff:g id="DEVICE_NAME">%1$s</xliff:g> मा प्रयोग गर्न मिल्ने गरी डिजाइन गरिएको छैन भने यो एप हेर्न नयाँ एस्पेक्ट रेसियो प्रयोग गरी हेर्नुहोस्"</string>
@@ -5896,8 +5882,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"तपाईंले एस्पेक्ट रेसियो बदल्नुभयो भने एप रिस्टार्ट हुने छ। तपाईंले सेभ नगरेका परिवर्तनहरू गुम्न सक्छन्। केही एपहरू निश्चित एस्पेक्ट रेसियोका लागि अप्टिमाइज नगरिन सक्छन्।"</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"अनुभव"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"भर्चुअल गेमप्याड"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"परिवर्तनहरू पुष्टि गर्न आफ्नो गेम रिस्टार्ट गर्नुहोस्"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"फिंगरप्रिन्ट सेन्सर"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"फ्ल्यास नोटिफिकेसन"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"फ्ल्यास नोटिफिकेसनका बारेमा"</string>
@@ -6139,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"एपको कन्टेन्ट उमेर सुहाउँदो छ कि छैन भन्ने कुराको रेटिङका आधारमा एपहरू फिल्टर गर्नुहोस्"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हरेक स्टोरले कन्टेन्टको रेटिङ फरक तरिकाले गर्छ। विभिन्न स्टोरहरूले कुनै एपको रेटिङ फरक तरिकाले गर्न सक्छन्।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कन्टेन्टका रेटिङअनुसार एपहरू फिल्टर गर्नुहोस्"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कन्टेन्टसम्बन्धी फिल्टरहरू"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइटसम्बन्धी फिल्टरहरू, साइटहरू ब्लक गर्नुहोस्, ब्राउजरसम्बन्धी फिल्टरहरू, अश्लील साइटहरू ब्लक गर्नुहोस्, साइटहरू फिल्टर गर्नुहोस्, खोज परिणामहरू ब्लक गर्नुहोस्, अश्लील खोज परिणामहरू फिल्टर गर्नुहोस्, कन्टेन्टसम्बन्धी प्रतिबन्धहरू"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटहरू"</string>
@@ -6146,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"खोज परिणामहरू"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"अश्लील खोज परिणामहरू फिल्टर गर्नुहोस्"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# एपमा}other{# वटा एपमा}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# वटा एपमा}other{# वटा एपमा}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"थप जान्नुहोस्"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"यी सेटिङ अफ हुँदा पनि खाताका अन्य सेटिङ लागू हुन सक्छन्।"</string>

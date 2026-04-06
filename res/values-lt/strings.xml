@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Esate prisijungę prie WEP tinklo. Jei nebeleisite šių tinklų, būsite atjungti."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Išplėstinės parinktys"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Išskleidžiamojo sąrašo išplėstinės parinktys"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"išskleisti"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"sutraukti"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"Tinklo pavadinimas*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"Įveskite SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"Sauga"</string>
@@ -1518,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"„Android“ tvarko SIM kortelės PIN kodą"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Norint naudoti telefoną, reikia PIN kodo"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Norint naudoti automatinę SIM kortelės apsaugą, reikalingas užrakinimo ekranas; dabar pasiekiama tik neautomatinė apsauga"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Įveskite PIN kodą, kad įjungtumėte SIM kortelės užraktą"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Jei norite tęsti, įveskite SIM kortelės PIN kodą"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Įveskite PIN k., kad išj. SIM kort. užr."</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Naudoti numatytąjį operatoriaus nustatymą"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Pasirinkite SIM kortelės apsaugos režimą"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Neautomatinis"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automatinis („Android“ tvarkomas)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nustatykite naują SIM kortelės PIN kodą"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM kortelės PIN kodą turi sudaryti keturi–aštuoni skaitmenys"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Iš naujo įveskite SIM kortelės PIN kodą"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN kodai nesutampa. Patvirtinkite naują SIM kortelės PIN kodą."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Netinkamas PIN kodas. Liko bandymų: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Įveskite SIM kortelės PIN kodą"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmas SIM kortelės lizdas"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Antras SIM kortelės lizdas"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Naudoti „<xliff:g id="CARRIER">%1$s</xliff:g>“ mob. ryšio duomen.?"</string>
@@ -1633,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Sistema apima failus, naudojamus vykdant <xliff:g id="VERSION">%s</xliff:g> versijos „Android“"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Įtraukiami talpyklos ir kiti laikinieji failai, reikalingi jūsų operacinei sistemai. Galite pastebėti naudojamos saugyklos kiekio pokyčių per laiką."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Sistema"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"Tik administratoriai gali formatuoti SD korteles"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Formatuojama <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Neatjunkite saugyklos (<xliff:g id="NAME">^1</xliff:g>), kol ji formatuojama."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"„<xliff:g id="NAME">^1</xliff:g>“ suformatuota"</string>
@@ -2307,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Pranešimai"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Spartieji nustatymai"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Pastaba"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Žvilgtelėti į staliniams kompiuteriams skirtą versiją ir (arba) atitraukti žvilgsnį"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Pasirinkite „<xliff:g id="CORNER">%1$s</xliff:g>“ šaukinį"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"apatinis kairysis kampas"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"apatinis dešinysis kampas"</string>
@@ -3989,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Pranešimų suvestinės"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Gaukite trumpas ilgesnių pranešimų santraukas"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Visos atitinkamos programos šiuo metu naudoja pranešimų suvestines"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"Tiesioginiai pranešimai"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Tiesioginiai naujiniai"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Rodyti nuolatinius, laiko atžvilgiu svarbius pranešimus būsenos juostoje ir užrakinimo ekrane"</string>
@@ -4147,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatinis"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Visada išskleisti"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Niekada neišskleisti"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Taikyti darbo profilio programoms"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Pagalbinės virtualiosios realybės paslaugos"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Nėra įdiegtų programų, kurios pateikė užklausą būti vykdomos kaip pagalbinės virtualiosios realybės paslaugos."</string>
@@ -4572,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Žiniatinklio kamera ir maitinimo tiekimas"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Nežinomas įrenginys iš „<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>“"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nežinomas įrenginys [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Fono tikrinimas"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Naudoti tekstą iš ekrano"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Leisti pagalbinei programai pasiekti ekrano turinį kaip tekstą"</string>
@@ -4624,16 +4643,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Šiai programai leidžiama nuskaityti, keisti ir ištrinti visus failus, esančius šiame įrenginyje ar bet kurioje prijungtoje saugykloje. Jei suteiksite leidimą, programa gali pasiekti failus jūsų tiksliai neinformavus."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Gali pasiekti visus failus"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ekrano automatizavimas"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Ši programa galės peržiūrėti kitų programų ekrano turinį ir sąveikauti su juo, kad padėtų jums atlikti užduotis, net kai programos veikia fone."</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"„<xliff:g id="ID_1">%1$s</xliff:g>“ gali peržiūrėti programų, kurioms leidote padėti jums atlikti užduotis, ekrano turinį ir sąveikauti su juo."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Čia rodomos programos, kurioms leidimuose pasirinkote &lt;strong&gt;Visada leisti&lt;/strong&gt;. Programos, kurias leidote &lt;strong&gt;Tik šį kartą&lt;/strong&gt; arba kurių neleidote, nerodomos."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Jei neleisite automatizuoti ekrano, „<xliff:g id="ID_1">%1$s</xliff:g>“ vis tiek galės sąveikauti su programomis, kurios yra susietos su „<xliff:g id="ID_2">%1$s</xliff:g>“, kitais būdais."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kai pašalinsite programą šiame ekrane, „<xliff:g id="ID_1">%1$s</xliff:g>“ vis tiek galės sąveikauti su programomis, kurios yra susietos su „<xliff:g id="ID_2">%1$s</xliff:g>“, kitais būdais."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Leiskite programoms padėti atlikti užduotis sąveikaujant su kitų programų ekrano turiniu"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Leiskite programoms peržiūrėti ekrano turinį ir sąveikauti su juo, kad padėtų jums atlikti užduotis"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Klausti kaskart"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Visada leisti"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Neleisti"</string>
@@ -4651,11 +4667,9 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"„<xliff:g id="ID_1">%1$s</xliff:g>“ negali naudoti ekrano automatizavimo"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Tik numatytasis skaitmeninis asistentas gali naudoti ekrano automatizavimą"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Pakeisti padėjėją"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Šios programos gali peržiūrėti programų, kurias leidote, ekrano turinį ir sąveikauti su juo, kad padėtų jums atlikti užduotis."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Neįdiegėte jokių programų, kurios galėtų naudoti ekrano automatizavimą"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Šios programos gali peržiūrėti „<xliff:g id="ID_1">%1$s</xliff:g>“ ekrano turinį ir sąveikauti su juo, kad padėtų jums atlikti užduotis."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Pranešimai viso ekrano režimu"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Leisti pranešimus viso ekrano režimu iš šios programos"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Leiskite šiai programai rodyti pranešimus viso ekrano režimu, kai įrenginys užrakintas. Programos gali juos naudoti, kad paryškintų įspėjimus, gaunamuosius skambučius ar kitus skubius pranešimus."</string>
@@ -5212,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Eksperimentas: ANGLE įgalinimas"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Perspėjimas: ANGLE bus nustatyta kaip numatytoji „OpenGL ES“ tvarkyklė. Ši funkcija yra eksperimentinė ir gali būti nesuderinama su kai kuriomis vaizdo kameros ar vaizdo įrašų programomis. Prieš įjungdami šią funkciją sukurkite atsarginę visų svarbių duomenų kopiją."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Norint pakeisti sistemos „OpenGL ES“ tvarkyklę, įrenginys bus paleistas iš naujo. Prieš paleisdami iš naujo sukurkite atsarginę visų svarbių duomenų kopiją. Jei nepavyks paleisti iš naujo, reikės atkurti gamyklinius nustatymus, kad būtų galima naudoti įrenginį."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Programos suderinamumo pakeitimai"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Perjungti programos suderinamumo pakeitimus"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Numatytieji įgalinti pakeitimai"</string>
@@ -5596,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Skaityti daugiau"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Programos paleidimas naudojant puslapio dydžio suderinamumo režimą"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Įjungus jungiklį, programa bus sustabdyta ir paleista naudojant puslapio dydžio suderinamumo režimą 16 KB įrenginyje."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Sustabdyti programą?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Programa bus sustabdyta, kad būtų pritaikytas puslapio dydžio suderinamumo nustatymas."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Nepavyko atnaujinti branduolio. Patikrinkite ir įdiekite laukiančius naujinius."</string>
@@ -5844,9 +5862,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Pašalinti programą"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Programos įdiegtos per pastarąjį # mėnesį}one{Programos įdiegtos per pastaruosius # mėnesį}few{Programos įdiegtos per pastaruosius # mėnesius}many{Programos įdiegtos per pastaruosius # mėnesio}other{Programos įdiegtos per pastaruosius # mėnesių}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Programos įdiegtos daugiau nei prieš # mėnesį}one{Programos įdiegtos daugiau nei prieš # mėnesį}few{Programos įdiegtos daugiau nei prieš # mėnesius}many{Programos įdiegtos daugiau nei prieš # mėnesio}other{Programos įdiegtos daugiau nei prieš # mėnesių}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"Prieiga prie ekrano"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"Veiksnus padėjėjas"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Pasirinkite, ar ši programa gali pateikti informaciją, kad būtų galima pateikti pasiūlymų"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Kraštinių santykis"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Išbandykite naują kraštinių santykių ir peržiūrėkite, kaip atrodytų ši programa, jei nebūtų sukurta jūsų „<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“"</string>
@@ -5866,8 +5884,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"Programa bus paleista iš naujo, kai pakeisite kraštinių santykį. Neišsaugoti pakeitimai gali būti prarasti. Kai kurios programos gali būti neoptimizuotos pagal tam tikrus kraštinių santykius."</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"Patirtis"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"Virtualusis žaidimų pultas"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"Paleiskite žaidimą iš naujo, kad patvirtintumėte pakeitimus"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Piršto atspaudo jutiklis"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Mirksėjimo pranešimai"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Apie mirksėjimo pranešimus"</string>
@@ -6110,6 +6127,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtruokite programas pagal jų turinio brandą"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Kiekviena parduotuvė skirtingai vertina turinį. Programos įvertinimas gali skirtis skirtingose parduotuvėse."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtruokite programas pagal turinio įvertinimus"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Žiniatinklio turinio filtrai"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Svetainių filtrai, blokuojamos svetainės, naršyklės filtrai, blokuoti nepadoraus turinio svetaines, filtruoti svetaines, blokuoti paieškos rezultatus, filtruoti nepadoraus turinio paieškos rezultatus, turinio apribojimai"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Svetainės"</string>
@@ -6117,8 +6136,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Paieškos rezultatai"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Filtruoti nepadorius paieškos rezultatus"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{Įjungta # programa}one{Įjungta # programa}few{Įjungtos # programos}many{Įjungta # programos}other{Įjungta # programų}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{Naudojant # programą}one{Naudojant # programą}few{Naudojant # programas}many{Naudojant # programos}other{Naudojant # programų}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+ <xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Sužinokite daugiau"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kai šie nustatymai išjungti, gali būti taikomi kiti paskyros nustatymai."</string>

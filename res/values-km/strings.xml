@@ -1516,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"កូដ PIN របស់ស៊ីមដែលគ្រប់គ្រងដោយ Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"តម្រូវឱ្យផ្ដល់កូដ PIN ដើម្បីប្រើទូរសព្ទ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"តម្រូវឱ្យមានអេក្រង់ចាក់សោសម្រាប់ការការពារស៊ីមដោយស្វ័យប្រវត្តិ ឥឡូវនេះមានតែការការពារដោយផ្ទាល់ដៃប៉ុណ្ណោះ"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"បញ្ចូលកូដ PIN ដើម្បីបើកការចាក់សោស៊ីម"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នក ដើម្បីបន្ត"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"បញ្ចូលកូដ PIN ដើម្បីបិទការចាក់សោស៊ីម"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ប្រើលំនាំដើមរបស់ក្រុមហ៊ុន​សេវាទូរសព្ទ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ជ្រើសរើសមុខងារការពារស៊ីម"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ដោយផ្ទាល់ដៃ"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ស្វ័យប្រវត្តិ (គ្រប់គ្រងដោយ Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"កំណត់កូដ PIN របស់ស៊ីមថ្មី"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"កូដ PIN របស់ស៊ីមត្រូវតែមាន 4 ទៅ 8 ខ្ទង់"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នកឡើងវិញ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"កូដ PIN មិន​ត្រូវគ្នាទេ។ សូមបញ្ជាក់កូដ PIN ស៊ីមថ្មី។"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"កូដ PIN ខុស។ នៅសល់​ការព្យាយាម៖ <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> ដង"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"បញ្ចូលកូដ PIN សម្រាប់ស៊ីមកាត"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"រន្ធស៊ីមកាតទីមួយ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"រន្ធស៊ីមកាតទីពីរ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ប្រើ <xliff:g id="CARRIER">%1$s</xliff:g> ទិន្នន័យទូរសព្ទចល័ត?"</string>
@@ -1631,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"ប្រព័ន្ធរាប់បញ្ចូលឯកសារដែលបាន​ប្រើ​ដើម្បី​ដំណើរការ​កំណែ Android <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"ចំណុចនេះរួមមានឃ្លាំងបម្រុង និងឯកសារបណ្ដោះអាសន្នផ្សេងៗទៀតដែលចាំបាច់សម្រាប់ប្រព័ន្ធ​ប្រតិបត្តិការរបស់អ្នក។ អ្នកអាចនឹងសម្គាល់ឃើញមានការផ្លាស់ប្ដូរមកលើទំហំផ្ទុកដែលបានប្រើទៅតាមពេលវេលាកន្លងទៅ។"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"ប្រព័ន្ធ"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"មានតែអ្នកគ្រប់គ្រងប៉ុណ្ណោះទើបអាចកំណត់ទម្រង់កាត SD បាន"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"កំពុងសម្អាត <xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"កុំ​យក <xliff:g id="NAME">^1</xliff:g> ចេញ ខណៈពេល​កំពុង​ធ្វើ​ការ​សម្អាត។"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"បានឈូស​<xliff:g id="NAME">^1</xliff:g>"</string>
@@ -2305,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"ការ​ជូនដំណឹង"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ការកំណត់​រហ័ស"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"កត់ចំណាំ"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"បង្ហាញ/លាក់កុំព្យូទ័រ"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"ជ្រើសរើសផ្លូវកាត់សម្រាប់<xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ជ្រុង​ខាងក្រោម​ផ្នែក​ខាង​ឆ្វេង"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"ជ្រុង​ខាងក្រោម​ផ្នែក​ខាង​ស្ដាំ"</string>
@@ -3987,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"ការសង្ខេបការ​ជូនដំណឹង"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"ទទួលបានការសង្ខេបខ្លីៗអំពីសារវែងៗ"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"បច្ចុប្បន្ន កម្មវិធីដែលពាក់ព័ន្ធទាំងអស់កំពុងប្រើការសង្ខេបការជូនដំណឹង"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"ការជូនដំណឹងបន្តផ្ទាល់"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"ព័ត៌មាន​បន្តផ្ទាល់"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"បង្ហាញការជូនដំណឹងទាន់ពេល និងបន្តបន្ទាប់នៅលើរបារ​ស្ថានភាព និងអេក្រង់ចាក់សោ"</string>
@@ -4145,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ស្វ័យប្រវត្តិ"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"ពង្រីកជានិច្ច"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"កុំពង្រីកឱ្យសោះ"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"ដាក់ប្រើលើកម្មវិធីកម្រងព័ត៌មានការងារ"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"សេវាកម្មជំនួយ VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"មិនមានកម្មវិធីដែលបានដំឡើងត្រូវបានស្នើឲ្យដំណើរការជាសេវាកម្មជំនួយ VR នោះទេ។"</string>
@@ -4570,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"កាមេរ៉ាបណ្ដាញ និងការផ្គត់ផ្គង់ថាមពល"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"ឧបករណ៍ដែលមិនស្គាល់ពី <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ឧបករណ៍​ដែលមិន​ស្គាល់ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"ពិនិត្យផ្ទៃខាងក្រោយ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ប្រើអត្ថបទពីអេក្រង់"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"អនុញ្ញាតឲ្យកម្មវិធីជំនួយនេះចូលប្រើខ្លឹមសារជាអត្ថបទលើអេក្រង់"</string>
@@ -4646,8 +4667,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> មិនអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បានទេ"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"មានតែជំនួយការឌីជីថលលំនាំដើមរបស់អ្នកប៉ុណ្ណោះ ទើបអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បាន"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ប្ដូរជំនួយ​ការ"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"កម្មវិធីទាំងនេះអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីដែលអ្នកបានអនុញ្ញាត ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"អ្នកមិនបានដំឡើងកម្មវិធីដែលអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់ទេ"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"កម្មវិធីទាំងនេះអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់ <xliff:g id="ID_1">%1$s</xliff:g> ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ការជូនដំណឹងពេញអេក្រង់"</string>
@@ -5206,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"ពិសោធន៍៖ បើក ANGLE"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"សូមប្រុងប្រយ័ត្ន៖ ANGLE នឹងត្រូវបានកំណត់ជាដ្រាយវើ OpenGL ES លំនាំដើម។ មុខងារនេះស្ថិតក្នុងការពិសោធ និងប្រហែលមិនត្រូវគ្នាជាមួយកម្មវិធីវីដេអូ ឬកាមេរ៉ាមួយចំនួនទេ។ សូមបម្រុងទុកទិន្នន័យសំខាន់ៗ មុនពេលបើកមុខងារនេះ។"</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"ដើម្បីប្ដូរដ្រាយវើ OpenGL ES របស់ប្រព័ន្ធ ឧបករណ៍នឹងចាប់ផ្ដើមឡើងវិញ។ សូមបម្រុងទុកទិន្នន័យសំខាន់ៗ មុនពេលចាប់ផ្ដើមឡើងវិញ។ ប្រសិនបើការចាប់ផ្ដើមឡើងវិញមិនបានសម្រេចទេ នោះនឹងត្រូវកំណត់​ដូច​ចេញ​ពី​រោងចក្រ ដើម្បីប្រើឧបករណ៍។"</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ការផ្លាស់ប្ដូរ​ចំពោះ​ភាពត្រូវគ្នា​នៃ​កម្មវិធី"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"បិទ/បើក​ការផ្លាស់ប្ដូរ​ភាពត្រូវគ្នា​នៃ​កម្មវិធី"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"ការផ្លាស់ប្ដូរ​ដែលបានបើក​តាម​លំនាំដើម"</string>
@@ -5590,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"អានបន្ថែម"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ដំណើរការកម្មវិធីដោយប្រើមុខងារត្រូវគ្នានឹងទំហំទំព័រ"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"កម្មវិធីនឹងត្រូវបានបញ្ឈប់ ហើយដំណើរការក្នុងមុខងារត្រូវគ្នានឹងទំហំទំព័រនៅលើឧបករណ៍ 16 KB នៅពេលបិទ/បើក។"</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"បញ្ឈប់កម្មវិធីឬ?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"កម្មវិធីនឹងត្រូវបានបញ្ឈប់ ដើម្បីអនុវត្តការកំណត់ត្រូវគ្នានឹងទំហំទំព័រ។"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"ការដំឡើងកំណែខឺណែលមិនបានសម្រេចទេ។ សូមពិនិត្យមើល រួចដំឡើងកំណែថ្មីណាមួយដែលកំពុងរង់ចាំ។"</string>
@@ -5837,7 +5861,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}other{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}other{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"សិទ្ធិចូលប្រើអេក្រង់"</string>
-    <string name="personal_context_title" msgid="6639623956831710453">"ជំនួយសកម្មជាមុន"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <skip />
     <string name="personal_context_switch_summary" msgid="917644125592480347">"ជ្រើសរើសថាតើកម្មវិធីនេះអាចចូលរួមចំណែកផ្ដល់ព័ត៌មាន ដើម្បីបង្កើតការណែនាំឬអត់"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"សមាមាត្រ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"សាកល្បងប្រើ​សមាមាត្រថ្មី ដើម្បីមើលកម្មវិធីនេះ ប្រសិនបើ​វាមិនត្រូវបានរចនាឡើងឱ្យ​ប៉ុនគ្នានឹងទំហំ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> របស់អ្នកទេ"</string>
@@ -6099,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ត្រងកម្មវិធីដោយផ្អែកលើចំណាត់ថ្នាក់ខ្លឹមសាររបស់កម្មវិធី"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ហាងនីមួយៗវាយតម្លៃខ្លឹមសារខុសៗគ្នា។ ការវាយតម្លៃរបស់កម្មវិធីអាចខុសៗគ្នាទៅតាមហាង។"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ត្រងកម្មវិធីតាមការធ្វើចំណាត់ថ្នាក់ខ្លឹមសារ"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"តម្រងខ្លឹមសារលើបណ្ដាញ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"តម្រងគេហទំព័រ, ទប់ស្កាត់គេហទំព័រ, តម្រងកម្មវិធីរុករកតាមអ៊ីនធឺណិត, ទប់ស្កាត់គេហទំព័រស្ដែងជ្រុល, ត្រងគេហទំព័រ, ទប់ស្កាត់លទ្ធផលស្វែងរក, ត្រងលទ្ធផលស្វែងរកស្ដែងជ្រុល, ការរឹតបន្តឹង​ខ្លឹមសារ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"គេហទំព័រ"</string>
@@ -6106,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"លទ្ធផលស្វែងរក"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"ត្រងចេញនូវលទ្ធផល​ស្វែងរកស្ដែងជ្រុល"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{នៅលើកម្មវិធី #}other{នៅលើកម្មវិធី #}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{តាមរយៈ​កម្មវិធី #}other{តាមរយៈកម្មវិធី #}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"ស្វែងយល់បន្ថែម"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"នៅពេលការកំណត់ទាំងនេះត្រូវបានបិទ ការ​កំណត់​គណនីផ្សេងទៀតនៅតែអាចអនុវត្ត។"</string>

@@ -1485,8 +1485,8 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Stiilivalikud"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM-luku seaded"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lukk"</string>
-    <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM-i lukustamine"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Muuda SIM-kaardi PIN-koodi"</string>
+    <string name="sim_pin_toggle" msgid="6814489621760857328">"SIMi lukustamine"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"SIMi PIN-koodi muutmine"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM-kaardi PIN-kood"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Lukustage SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Avage SIM"</string>
@@ -1503,7 +1503,7 @@
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Tühista"</string>
     <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"SIM-kaardi kaitsmine"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM-luku kaitse režiim"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"SIM-i lukustamine"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"SIMi lukustamine"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Haldab Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Seda ei halda Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registreerimine õnnestus"</string>
@@ -1516,30 +1516,21 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-i PIN-koodi haldab Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Telefoni kasutamiseks on vaja PIN-koodi"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automaatse SIM-kaardi kaitse jaoks on vaja lukustuskuva, praegu on saadaval ainult käsitsi määratav kaitse."</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM-luku sisselülitamiseks sisestage PIN-kood"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Jätkamiseks sisestage oma SIM-i PIN-kood."</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM-luku väljalülitamiseks sisestage PIN-kood"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Kasuta operaatori vaikeseadet"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Valige SIM-kaardi kaitse režiim"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Käsitsi"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automaatne (Androidi hallatav)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Määrake SIM-i PIN-kood"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM-i PIN-kood peab olema 4–8-kohaline."</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Sisestage SIM-i PIN-kood uuesti"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-koodid ei ühti. Kinnitage uus SIM-i PIN-kood."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Vale PIN-kood. Jäänud katsete arv: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
-    <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Sisestage SIM-kaardi PIN-kood."</string>
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Esimene SIM-kaardi pesa"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Teine SIM-kaardi pesa"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Kas kasutada <xliff:g id="CARRIER">%1$s</xliff:g> andmesidet?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Kasutate operaatori <xliff:g id="CARRIER2_0">%2$s</xliff:g> mobiilset andmesidet. Kui aktiveerite operaatori <xliff:g id="CARRIER1">%1$s</xliff:g>, ei kasutata enam operaatori <xliff:g id="CARRIER2_1">%2$s</xliff:g> mobiilset andmesidet."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Kasuta operaatorit <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1633,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Jaotis Süsteem hõlmab Androidi versiooni <xliff:g id="VERSION">%s</xliff:g> käitamiseks vajalikke faile"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"See hõlmab vahemälu ja teisi teie operatsioonisüsteemi puhul vajalikke ajutisi faile. Aja jooksul võite märgata kasutatavas salvestusruumi mahus muudatusi."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Süsteem"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"SD-kaarte saavad vormindada ainult administraatorid."</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"Üksuse <xliff:g id="NAME">^1</xliff:g> vormindamine …"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Ärge eemaldage üksust <xliff:g id="NAME">^1</xliff:g> vormindamise ajal."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> on vormindatud"</string>
@@ -2140,7 +2130,7 @@
     <string name="auto_punctuate_summary" msgid="3549190848611386748">"Vajutage kaks korda tühikuklahvi, et sisestada „.”"</string>
     <string name="show_password" msgid="7101900779571040117">"Kuva paroolid"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Sisestamisel kuvatakse hetkeks tähemärgid"</string>
-    <string name="show_secrets_touch_title" msgid="84204071484216549">"Kuva puuteekraani paroolid"</string>
+    <string name="show_secrets_touch_title" msgid="84204071484216549">"Kuva paroolid puuteekraanil"</string>
     <string name="show_secrets_touch_summary" msgid="4533171516921235441">"Puuteekraanile sisestamisel kuvatakse hetkeks tähemärgid."</string>
     <string name="show_secrets_physical_title" msgid="3789582834699960816">"Kuva klaviatuuri paroolid"</string>
     <string name="show_secrets_physical_summary" msgid="8230461852128151893">"Klaviatuuril sisestamisel kuvatakse hetkeks tähemärgid."</string>
@@ -2150,7 +2140,7 @@
     <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Kuva klaviatuuri vahetamise nupp"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Navigeerimisribal kuvatakse klaviatuuri vahetamise nupp, kui sisestusväli on valitud"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Klaviatuurirakendused"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Rakenduse <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> keel ja seaded"</string>
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Rakenduste <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> keel ja seaded"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Saadaval klaviatuurirakendused"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Valikud"</string>
@@ -2219,31 +2209,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Kohandage oma kontrolleri nuppude käivitatavaid toiminguid."</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Nupud"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Juhised"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"Nupp A"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"Nupp B"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"Nupp X"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Nupp Y"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"Nupp L1"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"Nupp R1"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"Nupp L2"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"Nupp R2"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Vasaku juhtkangi klikk"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Parema juhtkangi klikk"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"Juhtimisklahvistik"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Vasak juhtkang"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Parem juhtkang"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Lähtesta vaikeseadetele"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Kas lähtestada vaikeseadetele?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Kõik teie kontrolleri seaded lähtestatakse vaikeväärtustele."</string>
@@ -2319,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Märguanded"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Kiirseaded"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"Märkus"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Töölaua piilumine / piilumise lõpetamine"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Valige otsetee <xliff:g id="CORNER">%1$s</xliff:g> jaoks"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"vasaku alanurga"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"parema alanurga"</string>
@@ -3185,8 +3162,8 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Võrgu märguanded"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Saate märguande, kui seade loob ühenduse krüpteerimata võrguga või kui võrk salvestab teie kordumatu seadme või SIM-i ID"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Võrgu põlvkond"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-võrgukaitse väldib 2G-võrke, mis on ebaturvalisemad. See võib mõnes kohas ühenduvusvõimalusi piirata. 2G on hädaabikõnede puhul alati lubatud, kuid helistamisel ei pruugita ühendust luua, kui kasutate rahvusvahelist rändlust."</string>
-    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-võrgukaitse"</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-võrgu kaitse väldib 2G-võrke, mis on ebaturvalisemad. See võib mõnes kohas ühenduvusvõimalusi piirata. 2G on hädaabikõnede puhul alati lubatud, kuid helistamisel ei pruugita ühendust luua, kui kasutate rahvusvahelist rändlust."</string>
+    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-võrgu kaitse"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Krüpteerimine"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Võrgugeneratsioonid"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Saate konfigureerida iga installitud SIM-kaardi nii, et see loob ühenduse ainult võrkudega, mis toetavad 3G-d, 4G-d ja 5G-d. SIM-kaart ei loo ühendust vanemate, ebaturvaliste 2G-võrkudega. See seade võib teie ühendust piirata juhul, kui ainus saadaolev võrk on 2G. 2G-d võidakse kasutada hädaolukordades."</string>
@@ -3661,12 +3638,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"Seade"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Puuteplaat, klaviatuur, ekraan, heli"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Heledus, värv, tume teema, lukustuskuva, tekst"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Heledus, värv, tume teema, lukustuskuva, tekst, puudutus"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Heledus, värv, tume teema, lukustuskuva, tekst, ühendatud ekraan"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"Heledus, värv, tume teema, lukustuskuva, tekst, puudutus, ühendatud ekraan"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"Klaviatuuri valik, tööriistad"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"Kursori kiirus, nuppude kohandamine, kerimine"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"Helitugevus, kõlarid, mikrofonid"</string>
@@ -4004,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Märguannete kokkuvõtted"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Pikematest sõnumitest kiirete kokkuvõtete saamine"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Kõik kohaldatavad rakendused kasutavad praegu märguannete kokkuvõtteid."</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"Reaalajas märguanded"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Reaalajas teavitused"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Aegkriitiliste taustamärguannete kuvamine olekuribal ja lukustuskuval"</string>
@@ -4162,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automaatne"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Laienda alati"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Ära laienda kunagi"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Rakenda tööprofiili rakendustele"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR-abilise teenused"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Ükski installitud rakendus pole taotlenud VR-abilise teenusena käitamist."</string>
@@ -4587,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Veebikaamera ja toide"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Tundmatu seade tootjalt <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Tundmatu seade [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Taustakontroll"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Ekraanil oleva teksti kasutamine"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Abirakendusele lubatakse juurdepääs ekraanil olevale tekstile"</string>
@@ -4641,46 +4645,30 @@
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ekraani automatiseerimine"</string>
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"See rakendus saab vaadata teiste rakenduste ekraanikuva sisu ja sellega toiminguid teha, et teile abiks olla, isegi kui rakendused töötavad taustal."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> saab vaadata teie lubatud rakenduste ekraanikuva sisu ja sellega toiminguid teha, et teile abiks olla."</string>
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Siin kuvatakse rakendused, mille puhul tegite lubades valiku &lt;strong&gt;Luba alati&lt;/strong&gt;. Rakendusi, mille puhul tegite valiku &lt;strong&gt;Ainult see kord&lt;/strong&gt; või mille puhul te ei andnud luba, ei kuvata."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Kui te ei luba ekraanikuva automatiseerimist, võib <xliff:g id="ID_1">%1$s</xliff:g> siiski saada interakteeruda rakendustega, mis on teenusega <xliff:g id="ID_2">%1$s</xliff:g> ühendatud muudel viisidel."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kui eemaldate rakenduse sellel ekraanikuval, võib <xliff:g id="ID_1">%1$s</xliff:g> siiski saada interakteeruda rakendustega, mis on teenusega <xliff:g id="ID_2">%1$s</xliff:g> ühendatud muudel viisidel."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Lubage rakendustel aidata teil toiminguid teha, interakteerudes teiste rakenduste ekraanisisuga."</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Lubage rakendustel vaadata ekraanikuva sisu ja sellega toiminguid teha, et teile abiks olla."</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Küsi iga kord"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Luba alati"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ära luba"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Teie lubatud rakendused"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Te pole veel ühtegi rakendust lubanud"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Ekraani automatiseerimist saab kasutada ainult rakendus, mille olete määranud oma digitaalse assistendi vaikerakenduseks."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Rakendus eemaldati."</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Kõik rakendused on eemaldatud"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistendi seaded"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Üks rakendus on lubatud}other{# rakendust on lubatud}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Üks rakendus on lubatud}other{# rakendust on lubatud}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Ükski rakendus pole lubatud."</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Eemalda kõik rakendused"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Digitaalse assistendi vaikerakendus"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ei saa ekraani automatiseerimist kasutada."</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Ekraani saab automatiseerida vaid vaikerakendus."</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Assistendi muutmine"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Need rakendused saavad näha teie lubatud rakenduste ekraanikuva sisu ja sellega interakteeruda, et aidata teil toiminguid teha."</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Te pole installinud ühtegi rakendust, mis saaks kasutada ekraani automatiseerimist"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Need rakendused saavad vaadata rakenduse <xliff:g id="ID_1">%1$s</xliff:g> ekraanikuva sisu ja sellega toiminguid teha, et teile abiks olla."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Kogu ekraani katvad märguanded"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Selle rakenduse kogu ekraani katvate märguannete lubamine"</string>
@@ -5238,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"Katseline: luba ANGLE"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"Hoiatus: ANGLE määratakse OpenGL ES-i vaikedraiveriks. See funktsioon on katsejärgus ega pruugi mõne kaamera- või videorakendusega ühilduda. Enne selle sisselülitamist varundage kõik olulised andmed."</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"Süsteemi OpenGL ES-i draiveri muutmiseks seade taaskäivitub. Enne taaskäivitamist varundage kõik olulised andmed. Kui taaskäivitamine ebaõnnestub, tuleb seadme kasutamiseks see tehaseseadetele lähtestada."</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"Rakenduste ühilduvuse muudatused"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"Rakenduse ühilduvuse muudatuste lüliti"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"Vaikimisi lubatud rakenduste muudatused"</string>
@@ -5622,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Lisateave"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Rakenduse käitamine lehe suuruse ühilduvusrežiimis"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Rakendus peatatakse ja käivitatakse 16 kB seadmes lehe suuruse ühilduvusrežiimis, kui see sisse lülitatakse."</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Kas peatada rakendus?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Lehe suuruse võrdlemise sätte rakendamiseks rakendus peatatakse."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Tuuma värskendamine ebaõnnestus. Kontrollige saadaval olevaid värskendusi ja installige need."</string>
@@ -5781,11 +5773,11 @@
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> nõuab 2G-d"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"Luba ainult krüpteeritud võrgud"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"See on turvalisem, kuid võib mõnedes asukohtades teie mobiilsidevõrgu ühendust piirata. Hädaabikõned on alati lubatud."</string>
-    <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"Kas lülitada 2G-võrgukaitse välja?"</string>
+    <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"Kas lülitada 2G-võrgu kaitse välja?"</string>
     <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"2G-võrgud on vähem turvalised ja selle väljalülitamine muudab kõned, sõnumid ja andmed pealtkuulamise või varguse suhtes haavatavaks."</string>
     <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"Lülita välja"</string>
     <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"2G-võrgukaitse"</string>
-    <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G-võrgukaitse on sisse lülitatud"</string>
+    <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G-võrgu kaitse on sisse lülitatud"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Saate selle seadetes välja lülitada, kuid 2G on vähem turvaline ja võib teie andmeid ohustada."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Seaded"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Kõik teenused"</string>
@@ -5869,7 +5861,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Rakendused, mis installiti viimase # kuu jooksul}other{Rakendused, mis installiti viimase # kuu jooksul}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Rakendused, mis installiti rohkem kui # kuu tagasi}other{Rakendused, mis installiti rohkem kui # kuud tagasi}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Juurdepääs ekraanile"</string>
-    <string name="personal_context_title" msgid="6639623956831710453">"Ennetav abi"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <skip />
     <string name="personal_context_switch_summary" msgid="917644125592480347">"Valige, kas see rakendus saab soovituste andmiseks teavet lisada."</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Kuvasuhe"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Kui rakendus ei ole teie seadme <xliff:g id="DEVICE_NAME">%1$s</xliff:g> jaoks optimeeritud, valige rakenduse vaatamiseks uus kuvasuhe"</string>
@@ -6131,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Rakenduste filtreerimine nende sisu vanuse järgi"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Iga pood hindab sisu erinevalt. Rakenduse reiting võib poodides erineda."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Rakenduste filtreerimine sisureitingu järgi"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Veebisisu filtrid"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"veebisaidi filtrid, blokeeri saidid, brauseri filtrid, blokeeri vulgaarsed saidid, saitide filtreerimine, blokeeri otsingutulemused, vulgaarsete otsingutulemuste filtreerimine, sisupiirangud"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Veebisaidid"</string>
@@ -6138,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"Otsingutulemused"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"Vulgaarsete otsingutulemuste filtreerimine"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# rakenduses}other{# rakenduses}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# rakendusega}other{# rakendusega}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"Lisateave"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"Kui need seaded on välja lülitatud, võivad muud konto seaded siiski kehtida."</string>

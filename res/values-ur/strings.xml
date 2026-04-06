@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"‏آپ ایک WEP نیٹ ورک سے منسلک ہیں۔ اگر آپ ان نیٹ ورکس کو اجازت دینا بند کر دیتے ہیں تو آپ غیر منسلک ہو جائیں گے۔"</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"جدید ترین اختیارات"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"ڈراپ ڈاؤن فہرست کے اعلی درجے کے اختیارات"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"پھیلائیں"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"سکیڑیں"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"نیٹ ورک کا نام*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"‏SSID درج کریں"</string>
     <string name="wifi_security" msgid="9095934643631406913">"سیکیورٹی"</string>
@@ -1518,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏‫Android کے زیر انتظام SIM PIN"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"‏فون استعمال کرنے کے لیے PIN درکار ہے"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏خودکار SIM تحفظ کے لیے لاک اسکرین درکار ہے، مینوئل صرف ابھی دستیاب ہے"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"‏‫SIM لاک آن کرنے کے لیے PIN درج کریں"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"‏جاری رکھنے کے لیے اپنے SIM کا PIN درج کریں"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"‏‫SIM لاک کو آف کرنے کے لیے PIN درج کریں"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"کیریئر ڈیفالٹ استعمال کریں"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"‏‫SIM تحفظ موڈ منتخب کریں"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"دستی"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"‏خودکار (Android کے زیر انتظام)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"‏‫SIM کا نیا PIN سیٹ کریں"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"‏‫SIM کا PIN‏ 4 سے 8 ہندسوں کا ہونا چاہیے"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏اپنے SIM کا PIN دوبارہ درج کریں"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏‫PINs مماثل نہیں ہیں۔ نئے SIM PIN کی تصدیق کریں۔"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"‏غلط PIN۔ کوششیں باقی ہیں: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"‏‫SIM کارڈ کے لیے PIN کوڈ درج کریں"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏پہلا SIM کارڈ سلاٹ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏دوسرے SIM کارڈ کا سلاٹ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"موبائل ڈیٹا کیلئے <xliff:g id="CARRIER">%1$s</xliff:g> استعمال کریں؟"</string>
@@ -1633,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"‏سسٹم میں Android ورژن <xliff:g id="VERSION">%s</xliff:g> چلانے کیلئے استعمال کی جانے والی فائلیں شامل ہیں"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"‏اس میں cache اور دیگر عارضی فائلز شامل ہیں جو آپ کے آپریٹنگ سسٹم کو درکار ہیں۔ آپ وقت کے ساتھ استعمال شدہ اسٹوریج کی مقدار میں تبدیلیاں دیکھ سکتے ہیں۔"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"سسٹم"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"‏صرف منتظمین ہی SD کارڈز کو فارمیٹ کر سکتے ہیں"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> کو فارمیٹ کیا جا رہا ہے…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"<xliff:g id="NAME">^1</xliff:g> کو فارمیٹ کیے جانے کے وقت اسے نہ ہٹائیں۔"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> کو فارمیٹ کر دیا گیا"</string>
@@ -2307,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"اطلاعات"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"فوری ترتیبات"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"نوٹ"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ڈیسک ٹاپ کو پیک/ان پیک کریں"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"‫<xliff:g id="CORNER">%1$s</xliff:g> کے لیے ایک شارٹ کٹ منتخب کریں"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"نیچے دایاں کونا"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"نیچے بایاں کونا"</string>
@@ -3989,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"نوٹیفیکیشن کے خلاصے"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"طویل پیغامات کے فوری خلاصے حاصل کریں"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"تمام قابل اطلاق ایپس فی الحال اطلاع کے خلاصے استعمال کر رہی ہیں"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"لائیو اطلاعات"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"لائیو اپ ڈیٹس"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"اسٹیٹس بار اور مقفل اسکرین پر جاری، وقت کے تئیں حساس اطلاعات ڈسپلے کریں"</string>
@@ -4147,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"خودکار"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"ہمیشہ پھیلائیں"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"کبھی توسیع نہ کریں"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"دفتری پروفائل ایپس پر لاگو کریں"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"‏VR مددگار سروسز"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"‏کسی انسٹال کردہ ایپ نے VR مددگار سروسز کے طور پر چلائے جانے کی درخواست نہیں کی ہے۔"</string>
@@ -4572,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ویب کیم اور سپلائی پاور"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"‫<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> کا نامعلوم آلہ"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"نامعلوم آلہ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"پس منظر کی جانچ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"اسکرین سے ٹیکسٹ استعمال کریں"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"معاون ایپ کو سکرین مشمولات تک بطور متن رسائی کرنے کی اجازت دیں"</string>
@@ -4624,16 +4643,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"اس ایپ کو اس آلہ یا کسی منسلک اسٹوریج والیوم کی تمام فائلز کو پڑھنے، اس میں ترمیم کرنے اور حذف کرنے کی اجازت دیں۔ اگر اجازت دی گئی تو ایپ آپ کو بتائے بغیر فائلز تک رسائی حاصل کر سکتی ہے۔"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"سبھی فائلز تک رسائی حاصل کی جا سکتی ہے"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"اسکرین آٹومیشن"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"یہ ایپ آپ کو ٹاسکس مکمل کرنے میں مدد کرنے کے لیے دیگر ایپس کی اسکرین کے مواد کو دیکھ سکے گی اور ان کے ساتھ تعامل کر سکے گی، چاہے ایپس پس منظر میں ہوں۔"</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"‫<xliff:g id="ID_1">%1$s</xliff:g> ان ایپس کی اسکرین کے مواد کو دیکھ سکتی ہے اور ان کے ساتھ تعامل کر سکتی ہے جنہیں آپ نے ٹاسکس مکمل کرنے میں اپنی مدد کرنے کی اجازت دی ہے۔"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏وہ ایپس جن کے لیے آپ نے اجازتوں میں &lt;strong&gt;ہمیشہ اجازت دیں&lt;/strong&gt; کو منتخب کیا ہے وہ یہاں دکھائی گئی ہیں۔ وہ ایپس جنہیں آپ نے &lt;strong&gt;صرف اس بار&lt;/strong&gt; اجازت دی ہے یا اجازت نہیں دی ہے وہ نہیں دکھائی جاتی ہیں۔"</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"اگر آپ اسکرین آٹومیشن کی اجازت نہیں دیتے ہیں تو بھی <xliff:g id="ID_1">%1$s</xliff:g> ان ایپس کے ساتھ تعامل کر سکتی ہے جو <xliff:g id="ID_2">%1$s</xliff:g> سے دوسرے طریقوں سے منسلک ہیں۔"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"جب آپ اس اسکرین پر کسی ایپ کو ہٹاتے ہیں تو بھی <xliff:g id="ID_1">%1$s</xliff:g> ان ایپس کے ساتھ تعامل کر سکتی ہے جو <xliff:g id="ID_2">%1$s</xliff:g> سے دوسرے طریقوں سے منسلک ہیں۔"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ایپس کو دیگر ایپس کی اسکرین کے مواد کے ساتھ تعامل کر کے ٹاسکس مکمل کرنے میں آپ کی مدد کرنے کی اجازت دیں"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ایپس کو ٹاسکس مکمل کرنے میں آپ کی مدد کرنے کے لیے اسکرین کے مواد کو دیکھنے اور اس کے ساتھ تعامل کرنے کی اجازت دیں"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ہر بار پوچھیں"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ہمیشہ اجازت دیں"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"اجازت نہ دیں"</string>
@@ -4651,11 +4667,9 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"‫<xliff:g id="ID_1">%1$s</xliff:g> اسکرین آٹومیشن کا استعمال نہیں کر سکتی"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"صرف آپ کی ڈیفالٹ ڈیجیٹل اسسٹنٹ اسکرین آٹومیشن استعمال کر سکتی ہے"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"اسسٹنٹ تبدیل کریں"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"یہ ایپس ان ایپس کے اسکرین مواد کو دیکھ اور ان کے ساتھ تعامل کر سکتی ہیں جنہیں آپ نے ٹاسکس کو مکمل کرنے میں مدد کرنے کی اجازت دی ہے۔"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"آپ نے ایسی کوئی ایپ انسٹال نہیں کی ہے جو اسکرین آٹومیشن کا استعمال کر سکے"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"یہ ایپس آپ کو ٹاسکس مکمل کرنے میں مدد کرنے کے لیے <xliff:g id="ID_1">%1$s</xliff:g> کی اسکرین کے مواد کو دیکھ سکتی ہیں اور اس کے ساتھ تعامل کر سکتی ہیں۔"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"پوری اسکرین کی اطلاعات"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"اس ایپ سے پوری اسکرین کی اطلاعات کی اجازت دیں"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"اس ایپ کو وہ اطلاعات دکھانے کی اجازت دیں جو آلے کے مقفل ہونے پر پوری اسکرین پر ظاہر ہوتی ہیں۔ ایپس ان کا استعمال الارمز، اِن کمنگ کالز یا دیگر فوری اطلاعات کو نمایاں کرنے کے لیے کر سکتی ہیں۔"</string>
@@ -5212,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"‏تجرباتی: ANGLE کو فعال کریں"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"‏وارننگ: ANGLE کو ڈیفالٹ OpenGL ES ڈرائیور کے طور پر سیٹ کیا جائے گا۔ یہ خصوصیت تجرباتی ہے اور ہو سکتا ہے کہ کیمرا یا ویڈیو کی کچھ ایپس کے ساتھ موافق نہ ہو۔ اسے آن کرنے سے پہلے کسی بھی اہم ڈیٹا کا بیک اپ لیں۔"</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"‏سسٹم OpenGL ES ڈرائیور کو تبدیل کرنے کے لیے، آلہ ری سٹارٹ ہو جائے گا۔ ری اسٹارٹ کرنے سے پہلے کسی بھی اہم ڈیٹا کا بیک اپ لیں۔ اگر ری سٹارٹ کرنا ناکام ہو جاتا ہے تو آلہ استعمال کرنے کے لیے فیکٹری ری سیٹ کی ضرورت ہوگی۔"</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"ایپ کی موافقت میں تبدیلیاں"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"ایپ کی موافقت کی تبدیلیاں ٹوگل کریں"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"فعال کردہ ڈیفالٹ تبدیلیاں"</string>
@@ -5596,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"مزید پڑھیں"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ایپ کو صفحہ کے سائز کے ساتھ موافقت رکھنے والے موڈ میں چلائیں"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"‏ٹوگل کرنے پر ایپ کو روک دیا جائے گا اور اسے ‎16 KB آلے پر صفحے کے سائز والی موافقت وضع میں چلایا جائے گا۔"</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"ایپ بند کریں؟"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"صفحہ کے سائز کے موافق ترتیب کو لاگو کرنے کے لیے ایپلی کیشن کو روک دیا جائے گا۔"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"کرنل اپ ڈیٹ ناکام ہو گیا۔ کسی بھی زیر التواء اپ ڈیٹس کو چیک کریں اور انسٹال کریں۔"</string>
@@ -5842,9 +5860,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"ایپ کو اَن انسٹال کریں"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ایپس گزشتہ # ماہ میں انسٹال کی گئیں}other{ایپس گزشتہ # ماہ میں انسٹال کی گئیں}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ایپس # ماہ سے زیادہ پہلے انسٹال کی گئیں}other{ایپس # ماہ سے زیادہ پہلے انسٹال کی گئیں}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"اسکرین تک رسائی"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"فعال مدد"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"منتخب کریں کہ آیا یہ ایپ تجاویز تیار کرنے کے لیے معلومات میں تعاون کر سکتی ہے"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"تناسبی شرح"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"اگر اسے آپ کے <xliff:g id="DEVICE_NAME">%1$s</xliff:g> کے مطابق ڈیزائن نہیں کیا گیا ہے تو اس ایپ کو دیکھنے کے لیے نئی تناسبی شرح آزمائیں"</string>
@@ -5864,8 +5882,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"جب آپ تناسبی شرح تبدیل کریں گے تو ایپ دوبارہ شروع ہو جائے گی۔ آپ غیر محفوظ شدہ تبدیلیوں سے محروم ہو سکتے ہیں۔ ہو سکتا ہے کہ کچھ ایپس مخصوص تناسبی شرحوں کے لیے آپٹمائز نہ کی گئی ہوں۔"</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"تجربہ"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"ورچوئل گیم پیڈ"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"تبدیلیوں کی تصدیق کے لیے اپنی گیم ری اسٹارٹ کریں"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"فنگر پرنٹ سینسر"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"فلیش کرنے والی اطلاعات"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"فلیش کرنے والی اطلاعات کے بارے میں"</string>
@@ -6107,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ایپس کو ان کے مواد کی پختگی کے لحاظ سے فلٹر کریں"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ہر اسٹور مواد کی درجہ بندی مختلف طریقے سے کرتا ہے۔ ایپ کی درجہ بندی اسٹورز میں مختلف ہو سکتی ہے۔"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"مواد کی درجہ بندیوں کے لحاظ سے ایپس کو فلٹر کریں"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ویب مواد فلٹرز"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ویب سائٹ کے فلٹرز، سائٹس بلاک کریں، براؤزر فلٹرز، فُحش سائٹس بلاک کریں، سائٹس کو فلٹر کریں، تلاش کے نتائج کو بلاک کریں، فُحش تلاش کے نتائج کو فلٹر کریں، مواد کی پابندیاں"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ویب سائٹس"</string>
@@ -6114,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"تلاش کے نتائج"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"فُحش تلاش کے نتائج کو فلٹر کریں"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{‫# ایپ پر}other{‫# ایپس پر}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{‫# ایپ کے ساتھ}other{‫# ایپس کے ساتھ}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"<xliff:g id="COUNT">%d</xliff:g>+"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"مزید جانیں"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"ان ترتیبات کے آف ہونے پر، اکاؤنٹ کی دیگر ترتیبات اب بھی لاگو ہو سکتی ہیں۔"</string>

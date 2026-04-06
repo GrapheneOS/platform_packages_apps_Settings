@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"您已连接到 WEP 网络。如果您不再允许连接这类网络，将会断开连接。"</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"高级选项"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"下拉列表高级选项"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"展开"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"收起"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"网络名称*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"输入 SSID"</string>
     <string name="wifi_security" msgid="9095934643631406913">"安全性"</string>
@@ -1514,34 +1512,25 @@
     <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"Android 管理的 PIN 码"</string>
     <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Android 管理的 PIN 码值："</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"未能获取 PIN 码"</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"需要输入 PIN 码才能使用手机"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"需要输入 PIN 码才能使用电话功能"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"由 Android 管理 SIM 卡 PIN 码"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"需要设置 PIN 码才能使用手机"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"需要设置 PIN 码才能使用电话功能"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"必须设置锁屏才能开启自动 SIM 卡保护，目前只能手动开启"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"输入 PIN 码即可开启 SIM 卡锁定功能"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"输入 SIM 卡的 PIN 码即可继续"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"输入 PIN 码即可关闭 SIM 卡锁定功能"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"使用运营商默认 PIN 码"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"选择 SIM 卡保护模式"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"手动"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"自动（Android 管理）"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"设置新的 SIM 卡 PIN 码"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡的 PIN 码必须为 4 到 8 位数"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新输入 SIM 卡的 PIN 码"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"两次输入的 PIN 码不一致。确认新 SIM 卡的 PIN 码。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN 码错误。还可尝试 <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> 次"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
-    <!-- no translation found for first_sim_card_slot_title (3356479839445380506) -->
-    <skip />
-    <!-- no translation found for second_sim_card_slot_title (3633426789926751040) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"输入 SIM 卡的 PIN 码"</string>
+    <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一个 SIM 卡插槽"</string>
+    <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二个 SIM 卡插槽"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"要使用<xliff:g id="CARRIER">%1$s</xliff:g>的移动数据吗？"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"您目前使用的是<xliff:g id="CARRIER2_0">%2$s</xliff:g>的移动数据。如果切换到<xliff:g id="CARRIER1">%1$s</xliff:g>，系统将不再使用<xliff:g id="CARRIER2_1">%2$s</xliff:g>的移动数据。"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"使用“<xliff:g id="CARRIER">%1$s</xliff:g>”"</string>
@@ -1635,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"“系统”中包含用于运行 Android <xliff:g id="VERSION">%s</xliff:g> 的文件"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"这包括缓存和操作系统所需的其他临时文件。您可能会注意到存储空间用量会随时间推移而发生变化。"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"系统"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"只有管理员可以格式化 SD 卡"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"正在格式化<xliff:g id="NAME">^1</xliff:g>…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"请勿在 <xliff:g id="NAME">^1</xliff:g>进行格式化时将其移除。"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"已将<xliff:g id="NAME">^1</xliff:g>格式化"</string>
@@ -2221,31 +2209,19 @@
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"自定义控制器按钮触发的操作"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"按钮"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"方向"</string>
-    <!-- no translation found for game_controller_button_a (5071545867597871251) -->
-    <skip />
-    <!-- no translation found for game_controller_button_b (1748230935407462227) -->
-    <skip />
-    <!-- no translation found for game_controller_button_x (5150893082866627799) -->
-    <skip />
-    <!-- no translation found for game_controller_button_y (3128289851792045414) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l1 (1559379663052267819) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r1 (1099083705080098292) -->
-    <skip />
-    <!-- no translation found for game_controller_button_l2 (277550270086966314) -->
-    <skip />
-    <!-- no translation found for game_controller_button_r2 (1599573694754627567) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbl (8420064513456676882) -->
-    <skip />
-    <!-- no translation found for game_controller_button_thumbr (4876850584413866928) -->
-    <skip />
+    <string name="game_controller_button_a" msgid="5071545867597871251">"A 按钮"</string>
+    <string name="game_controller_button_b" msgid="1748230935407462227">"B 按钮"</string>
+    <string name="game_controller_button_x" msgid="5150893082866627799">"X 按钮"</string>
+    <string name="game_controller_button_y" msgid="3128289851792045414">"Y 按钮"</string>
+    <string name="game_controller_button_l1" msgid="1559379663052267819">"L1 按钮"</string>
+    <string name="game_controller_button_r1" msgid="1099083705080098292">"R1 按钮"</string>
+    <string name="game_controller_button_l2" msgid="277550270086966314">"L2 按钮"</string>
+    <string name="game_controller_button_r2" msgid="1599573694754627567">"R2 按钮"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"按左侧摇杆"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"按右侧摇杆"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"方向键"</string>
-    <!-- no translation found for game_controller_stick_left (1351741077215302297) -->
-    <skip />
-    <!-- no translation found for game_controller_stick_right (1419620827073193725) -->
-    <skip />
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"左侧摇杆"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"右侧摇杆"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"重置为默认设置"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"重置为默认设置？"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"所有控制器设置都将重置为默认值"</string>
@@ -2321,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"快捷设置"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"笔记"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"显示/隐藏桌面"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"选择<xliff:g id="CORNER">%1$s</xliff:g>的快捷方式"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下角"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"右下角"</string>
@@ -3033,7 +3008,7 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"自上次充满电后的用电明细"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"上次充满电"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"电池充满电后的大致使用时长"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"剩余电量为大致数据，可能会因使用情况而变化"</string>
+    <string name="battery_footer_summary" msgid="6753248007004259000">"剩余电池续航时间为大致数据，可能会因使用情况而变化"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"电池用量"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"自上次充满电后，未曾使用"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"过去 24 小时内未使用过"</string>
@@ -3663,12 +3638,9 @@
     <string name="device_dashboard_title" msgid="1176311605407079643">"设备"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"触控板、键盘、显示、声音"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、颜色、深色主题、锁屏、文本"</string>
-    <!-- no translation found for device_display_dashboard_summary_with_touch (3084505212908473817) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_external (7611181864276530737) -->
-    <skip />
-    <!-- no translation found for device_display_dashboard_summary_with_touch_external (8308333133621298607) -->
-    <skip />
+    <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"亮度、颜色、深色主题、锁屏、文本、触摸"</string>
+    <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"亮度、颜色、深色主题、锁屏、文本、连接的显示屏"</string>
+    <string name="device_display_dashboard_summary_with_touch_external" msgid="8308333133621298607">"亮度、颜色、深色主题、锁屏、文本、触摸、连接的显示屏"</string>
     <string name="device_keyboard_settings_summary" msgid="3836352140707901919">"键盘选择、工具"</string>
     <string name="device_mouse_settings_summary" msgid="3326654487979268054">"光标速度、按钮自定义、滚动"</string>
     <string name="device_sound_dashboard_summary" msgid="5766308562837462216">"音量、扬声器、麦克风"</string>
@@ -4006,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"通知摘要"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"快速掌握长消息的重点"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"所有适用的应用目前都在使用通知摘要"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"实时通知"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"实时动态"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"在状态栏和锁定的屏幕上显示具有时效性的持续性通知"</string>
@@ -4164,6 +4162,8 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"自动"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"始终展开"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"永不展开"</string>
+    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
+    <skip />
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"应用于工作资料应用"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR 助手服务"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"没有任何已安装的应用请求以 VR 助手服务的形式运行。"</string>
@@ -4589,6 +4589,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"摄像头和为其他设备充电"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"由“<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>”提供的未知设备"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"未知设备 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"后台检查"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"使用屏幕文字"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"允许辅助应用获取屏幕上的文字内容"</string>
@@ -4641,53 +4643,33 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"允许此应用读取、修改和删除此设备或任何已连接的存储设备上的所有文件。如果您授予该权限，应用无需明确通知您即可访问文件。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以访问所有文件"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"屏幕自动化"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_info (3763944064782921476) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary (2608444735645972812) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent (3429755303627713396) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary (7372144192754600861) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"此应用将能查看其他应用的屏幕内容并与之互动，以帮助您完成任务，即使应用在后台运行也无妨。"</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"“<xliff:g id="ID_1">%1$s</xliff:g>”可以查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
+    <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"此处会显示您在权限中选择&lt;strong&gt;始终允许&lt;/strong&gt;的应用。您选择&lt;strong&gt;仅限这一次&lt;/strong&gt;或不允许的应用不会显示。"</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"如果您不允许屏幕自动化操作，“<xliff:g id="ID_1">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"即使您在此屏幕中移除某个应用，“<xliff:g id="ID_1">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"允许应用与其他应用的屏幕内容互动，助您完成任务"</string>
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"允许应用查看屏幕内容并与之互动，以帮助您完成任务"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"每次都询问"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"始终允许"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"不允许"</string>
-    <!-- no translation found for computer_control_automation_automatable_app_list_header (1918303040236651331) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title_per_app (6248428992700513039) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_requirement (3058497842878431129) -->
-    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"您允许的应用"</string>
+    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"您尚未允许任何应用"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"只有设为默认数字助理的应用才能使用屏幕自动化操作。"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"应用已移除"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (6183230251089094628) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_default_digital_assistant_settings (5120888826055807112) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"已移除所有应用"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"助理设置"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{已允许 1 个应用}other{已允许 # 个应用}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed (1671205541161504268) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{已允许 1 个应用}other{已允许 # 个应用}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"未允许任何应用"</string>
-    <!-- no translation found for computer_control_automation_clear_all_apps (6219537413574973082) -->
-    <skip />
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"移除所有应用"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"默认数字助理"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8226855831714271287) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (9056618475527094328) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_button_text (2889542689314230862) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (156451952315684097) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"“<xliff:g id="ID_1">%1$s</xliff:g>”无法使用屏幕自动化操作"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"只有默认数字助理可以使用屏幕自动化操作"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"更改助理"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"这些应用可以查看您已允许的应用的界面内容并与之互动，以帮助您完成任务。"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"您尚未安装任何可以使用屏幕自动化操作的应用"</string>
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"这些应用可以查看“<xliff:g id="ID_1">%1$s</xliff:g>”的屏幕内容并与之互动，以帮助您完成任务。"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"全屏通知"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"允许此应用显示全屏通知"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"允许此应用在设备锁定时全屏显示通知。应用可利用全屏通知突出显示闹钟、来电或其他紧急通知。"</string>
@@ -5244,10 +5226,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"实验功能：启用 ANGLE"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"警告：ANGLE 将被设为默认 OpenGL ES 驱动程序。此功能尚处于实验阶段，可能与某些相机或视频应用不兼容。请先备份所有重要数据，然后再开启此功能。"</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"如要更改系统 OpenGL ES 驱动程序，设备将重启。请先备份所有重要数据，然后再重启。如果重启失败，则需要恢复出厂设置才能使用该设备。"</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"应用兼容性变更"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"在不同的应用兼容性设置之间切换"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"默认启用的应用兼容性变更"</string>
@@ -5628,6 +5608,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"了解详情"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"以页面大小兼容模式运行应用"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"启用此设置后，在 16 KB 设备上，应用将停止并以页面大小兼容模式运行。"</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"要停止应用吗？"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"应用将被停止应用页面大小兼容设置。"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"内核更新失败。检查并安装所有待安装的更新。"</string>
@@ -5874,9 +5860,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"卸载应用"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{过去 # 个月内安装的应用}other{过去 # 个月内安装的应用}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# 个多月前安装的应用}other{# 个多月前安装的应用}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"屏幕访问权限"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"主动辅助"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"选择此应用是否可以提供信息来生成建议"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"宽高比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果此应用的设计不适配您的<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，请试试在其他宽高比下查看此应用"</string>
@@ -5896,8 +5882,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"更改宽高比后，应用将重启。未保存的更改可能会丢失。某些应用可能没有针对特定宽高比进行优化。"</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"体验"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"虚拟游戏手柄"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"重启游戏以确认更改"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"指纹传感器"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"闪烁通知"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"闪烁通知简介"</string>
@@ -6139,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"根据应用内容的分级过滤应用"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"不同应用商店对内容的分级标准各不相同。同一应用在不同商店的分级可能存在差异。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"按内容分级过滤应用"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"网络内容过滤器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"网站过滤器, 屏蔽网站, 浏览器过滤器, 屏蔽含露骨内容的网站, 过滤网站, 屏蔽搜索结果, 过滤含露骨内容的搜索结果, 内容限制, Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"网站"</string>
@@ -6146,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"搜索结果"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"滤除含露骨内容的搜索结果"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{针对 # 款应用}other{针对 # 款应用}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{使用 1 个应用}other{使用 # 个应用}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"了解详情"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"关闭这些设置后，其他账号设置可能仍起作用。"</string>

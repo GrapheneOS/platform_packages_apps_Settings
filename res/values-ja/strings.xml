@@ -1056,10 +1056,8 @@
     <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"WEP ネットワークに接続しました。これらのネットワークの許可を停止すると、接続が解除されます。"</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"詳細設定"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"プルダウン リスト、詳細設定"</string>
-    <!-- no translation found for wifi_advanced_toggle_action_expand (8286882218084659009) -->
-    <skip />
-    <!-- no translation found for wifi_advanced_toggle_action_collapse (8864441197817185264) -->
-    <skip />
+    <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"開く"</string>
+    <string name="wifi_advanced_toggle_action_collapse" msgid="8864441197817185264">"閉じる"</string>
     <string name="wifi_ssid" msgid="5139273830867723030">"ネットワーク名*"</string>
     <string name="wifi_ssid_hint" msgid="1940577553241083524">"SSID を入力"</string>
     <string name="wifi_security" msgid="9095934643631406913">"セキュリティ"</string>
@@ -1518,26 +1516,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM の PIN は Android で管理されています"</string>
     <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"スマートフォンを使用するには PIN が必要です"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM を自動で保護するにはロック画面が必要です（現在は手動でのみ利用できます）"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
-    <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM ロックを ON にするには PIN を入力"</string>
+    <string name="provide_current_sim_pin" msgid="8308204665124223888">"続行するには SIM の PIN を入力してください"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM ロックを OFF にするには PIN を入力"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"携帯通信会社のデフォルトを使用"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM 保護モードを選択"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"手動"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"自動（Android による管理）"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"新しい SIM の PIN を設定"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM の PIN は 4～8 桁で入力してください"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM の PIN を再入力してください"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN が一致しません。新しい SIM PIN を確認してください。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN が正しくありません。残りの試行回数: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> 回"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM カードの PIN コードを入力してください"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"1 番目の SIM カードスロット"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"2 番目の SIM カードスロット"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"モバイルデータに <xliff:g id="CARRIER">%1$s</xliff:g> を使用？"</string>
@@ -1633,8 +1624,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"システムには、Android バージョン <xliff:g id="VERSION">%s</xliff:g> の実行に使用されるファイルが含まれています"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"オペレーティング システムに必要なキャッシュやその他の一時ファイルが含まれます。ストレージの使用容量は時間ともに変化する可能性があります。"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"システム"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"SD カードをフォーマットできるのは管理者のみです"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g>をフォーマット中…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"フォーマット中は <xliff:g id="NAME">^1</xliff:g>を取り外さないでください。"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g>のフォーマット完了"</string>
@@ -2307,8 +2297,7 @@
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"クイック設定"</string>
     <string name="action_corner_action_note_title" msgid="676681755341991937">"注"</string>
-    <!-- no translation found for action_corner_action_peek_title (4305093703546498134) -->
-    <skip />
+    <string name="action_corner_action_peek_title" msgid="4305093703546498134">"デスクトップの表示 / 非表示"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>のショートカットを選択してください"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下の角"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"右下の角"</string>
@@ -2945,7 +2934,7 @@
     <string name="history_details_title" msgid="8628584613889559355">"履歴の詳細"</string>
     <string name="advanced_battery_preference_title" msgid="3790901207877260883">"バッテリー使用量"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"過去 24 時間の使用状況を確認できます"</string>
-    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"前回のフル充電以降の使用を表示"</string>
+    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"前回のフル充電以降の使用量を表示します"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
@@ -3173,8 +3162,8 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"ネットワークに関する通知"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"暗号化されていないネットワークに接続された場合や、一意のデバイス ID または SIM ID がネットワークにより記録された場合に通知します"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"ネットワークの世代"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ネットワークからの保護を ON にすると、安全性が低いため 2G ネットワークは使用されません。一部の地域では接続が制限される場合があります。緊急通報では 2G が常に許可されますが、国際ローミング時は通話がつながらないことがあります。"</string>
-    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ネットワークからの保護"</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ネットワークの制限を有効にすると、安全性の低い 2G ネットワークは使用されません。一部の地域では接続が制限される場合があります。緊急通報では 2G が常に許可されますが、国際ローミング時は通話がつながらないことがあります。"</string>
+    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ネットワークの制限"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"暗号化"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"ネットワークの世代"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"挿入した SIM カードごとに、3G、4G、5G 対応のネットワークにのみ接続するように設定できます。旧式の安全でない 2G ネットワークには接続できなくなります。この設定により、2G ネットワークしか利用できない場合に接続が制限されることがあります。緊急の場合は 2G が使用されることがあります。"</string>
@@ -3989,6 +3978,32 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"通知の要約"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"長いメッセージをすばやく要約できます"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"現在、該当するすべてのアプリで通知の要約を使用しています"</string>
+    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
+    <skip />
+    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
+    <skip />
+    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
+    <skip />
+    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
+    <skip />
+    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
+    <skip />
+    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
+    <skip />
+    <!-- no translation found for notification_rules_title (1464420620105337294) -->
+    <skip />
+    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
+    <skip />
+    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
+    <skip />
     <string name="live_notifications" msgid="4650406646292963831">"ライブ通知"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"ライブ情報"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"時間的制約のある進行中の通知をステータスバーとロック画面に表示します"</string>
@@ -4147,6 +4162,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"自動"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"常に開く"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"開かない"</string>
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"ハイライトの対象アプリを管理する"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"仕事用プロファイルのアプリに適用する"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR ヘルパー サービス"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"VR ヘルパー サービスとしての実行権限をリクエストしたインストール済みアプリはありません。"</string>
@@ -4572,6 +4588,8 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ウェブカメラと給電"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> 製の不明なデバイス"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"不明なデバイス [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"バックグラウンド チェック"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"画面のテキストを使用"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"画面コンテンツのテキストにアクセスすることをアシストアプリに許可します"</string>
@@ -4624,16 +4642,13 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"このアプリに対して、デバイス内または接続されているストレージ ボリューム内のファイルすべての参照、変更、削除を許可します。許可されている場合、アプリがユーザーの事前の承認なしにファイルにアクセスすることもあります。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"すべてのファイルにアクセス可能"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"画面の自動操作"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (542883453066952146) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_flag_per_app_consent (2086013777547395674) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"このアプリは、他のアプリの画面上のコンテンツを参照して操作し、タスクを完了できるようになります（アプリがバックグラウンドで動作している場合も同様です）。"</string>
+    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> は、タスクの完了をサポートするために許可されたアプリの画面上のコンテンツを参照して操作できます。"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"権限で [&lt;strong&gt;常に許可&lt;/strong&gt;] を選択したアプリがここに表示されます。[&lt;strong&gt;今回のみ&lt;/strong&gt;] 許可したアプリや許可しなかったアプリは表示されません。"</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"スクリーン オートメーションを許可していない場合でも、<xliff:g id="ID_1">%1$s</xliff:g> は <xliff:g id="ID_2">%1$s</xliff:g> に接続されているアプリを他の方法で操作できる可能性があります。"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"この画面でアプリを削除した場合でも、<xliff:g id="ID_1">%1$s</xliff:g> は <xliff:g id="ID_2">%1$s</xliff:g> に接続されているアプリを他の方法で操作できる可能性があります。"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"他のアプリの画面上のコンテンツを操作してタスクを完了することをアプリに許可します"</string>
-    <!-- no translation found for computer_control_automation_page_summary_flag_per_app_consent (6590135080063496543) -->
-    <skip />
+    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"画面上のコンテンツを参照して操作し、タスクを完了することをアプリに許可します"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"毎回確認"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"常に許可"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"許可しない"</string>
@@ -4651,11 +4666,9 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> はスクリーン オートメーションを使用できません"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"デフォルトのデジタル アシスタントのみスクリーン オートメーションを使用できます"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"アシスタントを変更"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"これらのアプリは、タスクの完了をサポートするために許可されたアプリの画面上のコンテンツを参照して操作できます。"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"スクリーン オートメーションを使用できるアプリがインストールされていません"</string>
-    <!-- no translation found for computer_control_automation_target_list_header (2625151188607263591) -->
-    <skip />
+    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"これらのアプリは、<xliff:g id="ID_1">%1$s</xliff:g> の画面上のコンテンツを参照して操作し、タスクを完了することができます。"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"全画面通知"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"このアプリからの全画面通知を許可する"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"デバイスがロックされているときに通知を全画面に表示することを、このアプリに許可します。アプリは全画面表示を、アラーム、着信、緊急通知などを目立たせるために使用することがあります。"</string>
@@ -5212,10 +5225,8 @@
     <!-- no translation found for graphics_driver_app_preference_values:2 (5391218026495225599) -->
     <!-- no translation found for graphics_driver_app_preference_values:3 (2586045835780389650) -->
     <string name="enable_angle_as_system_driver" msgid="4648827560023949786">"試験運用機能: ANGLE の有効化"</string>
-    <!-- no translation found for enable_angle_as_system_driver_summary (8685061979120814015) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_enable_angle_as_system_driver (886057371953821049) -->
-    <skip />
+    <string name="enable_angle_as_system_driver_summary" msgid="8685061979120814015">"警告: ANGLE がデフォルトの OpenGL ES ドライバとして設定されます。この機能は試験運用版であり、一部のカメラアプリや動画アプリには対応していない可能性があります。この機能を ON にする前に、重要なデータをバックアップしてください。"</string>
+    <string name="reboot_dialog_enable_angle_as_system_driver" msgid="886057371953821049">"システムの OpenGL ES ドライバを変更するために、デバイスが再起動します。再起動の前に、重要なデータをバックアップしてください。再起動に失敗した場合は、デバイスを使用するために出荷時設定へのリセットが必要になります。"</string>
     <string name="platform_compat_dashboard_title" msgid="1323980546791790236">"アプリの互換性の変更"</string>
     <string name="platform_compat_dashboard_summary" msgid="4036546607938791337">"「アプリの互換性の変更」を切り替えます"</string>
     <string name="platform_compat_default_enabled_title" msgid="8973137337738388024">"デフォルトで有効な変更"</string>
@@ -5596,6 +5607,12 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"詳細"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ページサイズ互換モードでアプリを実行する"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"16 KB デバイスに切り替わると、アプリは停止され、ページサイズ互換モードで実行されます。"</string>
+    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
+    <skip />
+    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
+    <skip />
+    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
+    <skip />
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"アプリを停止しますか？"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"ページサイズ互換の設定を適用するために、アプリを停止します。"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"カーネルを更新できませんでした。保留中のアップデートがあれば確認してインストールしてください。"</string>
@@ -5750,17 +5767,17 @@
     <string name="smart_forwarding_input_mdn_dialog_title" msgid="7542216086697868415">"電話番号を入力"</string>
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"電話番号が指定されていません。"</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"OK"</string>
-    <string name="enable_2g_title" msgid="5657132300321750181">"2G ネットワークからの保護"</string>
+    <string name="enable_2g_title" msgid="5657132300321750181">"2G ネットワークの制限"</string>
     <string name="enable_2g_summary" msgid="6194875539424151678">"安全性の低い 2G ネットワークは使用されません。一部の地域では接続が制限される場合があります。緊急通報では 2G が常に許可されますが、国際ローミング時は通話がつながらないことがあります。"</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> を利用するには、2G が必要です"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"暗号化されたネットワークのみを許可する"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"セキュリティは強化されますが、場所によってモバイル ネットワーク接続が制限される可能性があります。緊急通報は常に許可されます。"</string>
-    <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"2G ネットワークからの保護を無効にしますか？"</string>
-    <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"2G は安全性が低いため、オフにすると、通話、メッセージ、データが傍受や盗難に対して脆弱になります"</string>
-    <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"OFF にする"</string>
-    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"2G ネットワークからの保護"</string>
-    <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G ネットワークからの保護が有効です"</string>
-    <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"[設定] でオフにできますが、2G は安全性が低いため、データを危険にさらす可能性があります"</string>
+    <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"2G ネットワークの制限を無効にしますか？"</string>
+    <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"2G は安全性が低いため、無効にすると、通話、メッセージ、データが傍受や盗難に対して脆弱になります"</string>
+    <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"無効にする"</string>
+    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"2G ネットワークの制限"</string>
+    <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G ネットワークの制限が有効です"</string>
+    <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"[設定] で無効にできますが、2G は安全性が低いため、データが危険にさらされる可能性があります"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"設定"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"すべてのサービス"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"クリップボードへのアクセスを表示"</string>
@@ -5842,9 +5859,9 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"アプリをアンインストール"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{過去 # か月間にインストールされたアプリ}other{過去 # か月間にインストールされたアプリ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# か月以上前にインストールされたアプリ}other{# か月以上前にインストールされたアプリ}}"</string>
-    <!-- no translation found for ai_assist_category (6115635022788919643) -->
+    <string name="ai_assist_category" msgid="6115635022788919643">"画面へのアクセス"</string>
+    <!-- no translation found for personal_context_title (5665514384061696635) -->
     <skip />
-    <string name="personal_context_title" msgid="6639623956831710453">"プロアクティブ アシスト"</string>
     <string name="personal_context_switch_summary" msgid="917644125592480347">"このアプリが候補の生成に情報を提供することを許可するかどうかを指定します"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"アスペクト比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"このアプリがお使いの <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 用に設計されていない場合は、新しいアスペクト比で表示してみてください"</string>
@@ -5864,8 +5881,7 @@
     <string name="app_aspect_ratio_footer" msgid="4029509301182067475">"アスペクト比を変更すると、アプリが再起動します。保存されていない変更は失われる可能性があります。アプリによっては特定のアスペクト比で最適化できない場合があります。"</string>
     <string name="app_info_experience_category" msgid="6283332744508784886">"エクスペリエンス"</string>
     <string name="virtual_gamepad_title" msgid="8888343036739485679">"仮想ゲームパッド"</string>
-    <!-- no translation found for virtual_gamepad_restart_game_toast (5281647814007835224) -->
-    <skip />
+    <string name="virtual_gamepad_restart_game_toast" msgid="5281647814007835224">"ゲームを再起動して変更を確定してください"</string>
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"指紋認証センサー"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"点滅による通知"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"点滅による通知について"</string>
@@ -6108,6 +6124,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"コンテンツの対象ユーザー（成熟度）に基づいてアプリをフィルタします"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"コンテンツのレーティングはストアによって異なります。アプリのレーティングもストアによって異なることがあります。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"コンテンツのレーティングでアプリをフィルタします"</string>
+    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ウェブ コンテンツ フィルタ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ウェブサイト フィルタ, サイトのブロック, ブラウザ フィルタ, 露骨な表現を含むサイトのブロック, サイトのフィルタ, 検索結果のブロック, 露骨な表現を含む検索結果のフィルタ, コンテンツの制限"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ウェブサイト"</string>
@@ -6115,8 +6133,7 @@
     <string name="supervision_web_content_filters_search_title" msgid="8608480392956106029">"検索結果"</string>
     <string name="supervision_web_content_filters_search_filter_title" msgid="4212134055017429017">"露骨な表現を含む検索結果を除外する"</string>
     <string name="supervision_web_content_filters_switch_summary" msgid="2095166099345288321">"{count,plural, =1{# 個のアプリで利用可能}other{# 個のアプリで利用可能}}"</string>
-    <!-- no translation found for supervision_web_content_filters_supported_apps_title (8921056413575397081) -->
-    <skip />
+    <string name="supervision_web_content_filters_supported_apps_title" msgid="8921056413575397081">"{count,plural, =1{# 件のアプリ}other{# 件のアプリ}}"</string>
     <string name="supervision_remaining_supported_apps_count" msgid="579669653237937862">"+<xliff:g id="COUNT">%d</xliff:g>"</string>
     <string name="supervision_web_content_filters_learn_more_title" msgid="1221723141263328405">"詳細"</string>
     <string name="supervision_web_content_filters_footer_title" msgid="1741897040916039165">"これらの設定を OFF にしても、他のアカウント設定が適用される場合があります。"</string>
