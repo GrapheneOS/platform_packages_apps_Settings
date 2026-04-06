@@ -24,12 +24,9 @@ import android.content.Intent.CATEGORY_BROWSABLE
 import android.content.Intent.CATEGORY_DEFAULT
 import android.content.IntentFilter
 import android.content.pm.PackageInfo
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.view.View
-import android.view.accessibility.Flags
 import android.widget.TextView
 import androidx.core.net.toUri
 import androidx.fragment.app.FragmentActivity
@@ -72,18 +69,6 @@ class DarkModeExpandedFooterPreferenceTest {
     @Test
     fun isIndexable() {
         assertThat(preference.indexable).isFalse()
-    }
-
-    @EnableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
-    @Test
-    fun isAvailable_isTrue() {
-        assertThat(preference.isAvailable(context)).isTrue()
-    }
-
-    @DisableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
-    @Test
-    fun isAvailable_isFalse() {
-        assertThat(preference.isAvailable(context)).isFalse()
     }
 
     @Test

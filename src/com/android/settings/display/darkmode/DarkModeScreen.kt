@@ -109,18 +109,16 @@ abstract class BaseDarkModeScreen(context: Context, val isUiOnly: Boolean) :
             +DarkModeTopIntroPreference()
             +DarkModeMainSwitchPreference(darkModeStorage, isUiOnly)
             +TwilightLocationPreference()
-            if (android.view.accessibility.Flags.forceInvertColor()) {
-                +PreferenceCategory(
-                    key = "dark_theme_group",
-                    purpose = R.string.dark_theme_group_purpose,
-                    title = R.string.dark_theme_version_category,
-                ) +=
-                    {
-                        val modeStorage = DarkThemeModeStorage(context)
-                        +StandardDarkModeSelectorPreference(modeStorage, isUiOnly)
-                        +ExpandedDarkModeSelectorPreference(modeStorage, isUiOnly)
-                    }
-            }
+            +PreferenceCategory(
+                key = "dark_theme_group",
+                purpose = R.string.dark_theme_group_purpose,
+                title = R.string.dark_theme_version_category,
+            ) +=
+                {
+                    val modeStorage = DarkThemeModeStorage(context)
+                    +StandardDarkModeSelectorPreference(modeStorage, isUiOnly)
+                    +ExpandedDarkModeSelectorPreference(modeStorage, isUiOnly)
+                }
             +PreferenceCategory(
                 key = "display_category",
                 purpose = R.string.display_category_purpose,
@@ -184,7 +182,10 @@ abstract class BaseDarkModeScreen(context: Context, val isUiOnly: Boolean) :
             "Battery saver must be turned off."
         }
 
-    override fun getEnabledStability() = if (Flags.allowToEnterDarkThemeSettingsWhenBatterySaver()) PreconditionStability.STABLE_UNTIL_APK_UPDATE else PreconditionStability.UNSTABLE
+    override fun getEnabledStability() =
+        if (Flags.allowToEnterDarkThemeSettingsWhenBatterySaver())
+            PreconditionStability.STABLE_UNTIL_APK_UPDATE
+        else PreconditionStability.UNSTABLE
 
     override fun isIndexable(context: Context) =
         Flags.allowToEnterDarkThemeSettingsWhenBatterySaver() || !context.isPowerSaveMode()
@@ -203,6 +204,7 @@ abstract class BaseDarkModeScreen(context: Context, val isUiOnly: Boolean) :
             getSystemService(PowerManager::class.java)?.isPowerSaveMode == true
     }
 }
+
 // LINT.ThenChange(DarkModeApiFirstScreen.kt)
 
 @ProvidePreferenceScreen(DarkModeScreen.KEY)

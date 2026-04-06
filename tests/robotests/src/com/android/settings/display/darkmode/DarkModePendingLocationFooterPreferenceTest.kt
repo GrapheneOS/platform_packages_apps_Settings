@@ -20,10 +20,8 @@ import android.app.UiModeManager
 import android.content.Context
 import android.location.Location
 import android.location.LocationManager
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.view.View
-import android.view.accessibility.Flags
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.testutils.SettingsStoreRule
@@ -162,7 +160,6 @@ class DarkModePendingLocationFooterPreferenceTest {
         assertThat(iconView!!.visibility).isEqualTo(View.VISIBLE)
     }
 
-    @EnableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
     @Test
     fun order() {
         val widget = preference.createAndBindWidget<FooterPreference>(context)

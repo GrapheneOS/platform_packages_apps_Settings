@@ -20,7 +20,6 @@ import android.app.UiModeManager
 import android.content.Context
 import android.location.LocationManager
 import android.provider.Settings
-import android.view.accessibility.Flags
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.widget.FooterPreferenceBinding
@@ -74,10 +73,7 @@ class DarkModePendingLocationFooterPreference :
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
         val footerPreference = preference as FooterPreference
-        if (Flags.forceInvertColor()) {
-            footerPreference.order =
-                DarkModePreferenceOrderUtil.Order.LOCATION_CONNECTION_FOOTER.value
-        }
+        footerPreference.order = DarkModePreferenceOrderUtil.Order.LOCATION_CONNECTION_FOOTER.value
     }
 
     override fun onStart(context: PreferenceLifecycleContext) {

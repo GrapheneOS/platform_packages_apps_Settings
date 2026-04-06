@@ -17,12 +17,9 @@
 package com.android.settings.display.darkmode
 
 import android.content.Context
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.service.notification.ZenDeviceEffects
 import android.view.View
-import android.view.accessibility.Flags
 import android.widget.TextView
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
@@ -202,7 +199,6 @@ class DarkModeCustomModesFooterPreferenceTest {
             .isEqualTo(context.getString(R.string.dark_ui_modes_footer_action))
     }
 
-    @EnableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
     @Test
     fun getIconVisibility_flagOn_isGone() {
         val widget = preference.createAndBindWidget<FooterPreference>(context)
@@ -213,18 +209,6 @@ class DarkModeCustomModesFooterPreferenceTest {
         assertThat(iconView!!.visibility).isEqualTo(View.GONE)
     }
 
-    @DisableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
-    @Test
-    fun getIconVisibility_flagOff_isVisible() {
-        val widget = preference.createAndBindWidget<FooterPreference>(context)
-        val prefViewHolder = widget.inflateViewHolder()
-        val iconView = prefViewHolder.itemView.findViewById<View>(SettingsLibR.id.icon_frame)
-
-        assertThat(iconView).isNotNull()
-        assertThat(iconView!!.visibility).isEqualTo(View.VISIBLE)
-    }
-
-    @EnableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
     @Test
     fun testOrder() {
         val widget = preference.createAndBindWidget<FooterPreference>(context)
