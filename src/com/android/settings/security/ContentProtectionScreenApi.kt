@@ -31,6 +31,7 @@ import com.android.settings.security.ContentProtectionPreferenceUtils.getContent
 import com.android.settings.security.ContentProtectionPreferenceUtils.getManagedProfile
 import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.multiusers.PreferenceTarget
@@ -66,6 +67,7 @@ class ContentProtectionScreenApi :
             type = AnyBoolean,
             appliesTo = PreferenceTarget.DEVICE,
         ) {
+            sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             preconditions(R.string.content_protection_switch_preconditions) {
                 if (preferenceAvailableToUser(context, userId)) {
                     Allowed

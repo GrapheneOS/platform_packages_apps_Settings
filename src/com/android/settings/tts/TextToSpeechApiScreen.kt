@@ -21,6 +21,7 @@ import android.speech.tts.TextToSpeech
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.IntInRange
@@ -42,6 +43,7 @@ class TextToSpeechApiScreen :
             purpose = R.string.text_to_speech_rate_purpose,
             type = IntInRange(min = 10, max = 600),
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     Settings.Secure.getInt(
@@ -65,6 +67,7 @@ class TextToSpeechApiScreen :
             purpose = R.string.text_to_speech_pitch_purpose,
             type = IntInRange(min = 25, max = 400),
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     Settings.Secure.getInt(
