@@ -12168,6 +12168,10 @@
 
     <!-- Summary for Bluetooth when connected to one device. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_connected_summary">Connected to <xliff:g name="device">%1$s</xliff:g></string>
+    <!-- Accessibility announcement when a Bluetooth device is connected. [CHAR LIMIT=NONE] -->
+    <string name="bluetooth_device_connected_state_description"><xliff:g id="device_name" example="My Buds">%1$s</xliff:g> is connected</string>
+    <!-- Accessibility announcement when a Bluetooth device is disconnected. [CHAR LIMIT=NONE] -->
+    <string name="bluetooth_device_disconnected_state_description"><xliff:g id="device_name" example="My Buds">%1$s</xliff:g> is disconnected</string>
 
     <!-- Summary for Bluetooth when connected to multiple devices. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_connected_multiple_devices_summary">Connected to multiple devices</string>
