@@ -18,6 +18,8 @@ package com.android.settings.safetycenter;
 
 import static android.safetycenter.SafetyEvent.SAFETY_EVENT_TYPE_SOURCE_STATE_CHANGED;
 
+import static com.android.settings.password.metrics.LockSettingsOnboardingHelper.EXTRA_KEY_FROM_SAFETY_ISSUE;
+
 import android.app.PendingIntent;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
@@ -44,6 +46,7 @@ public final class LockScreenSafetySource {
     public static final String SET_SCREEN_LOCK_ACTION_ID = "SetScreenLockAction";
 
     private static final int REQUEST_CODE_SCREEN_LOCK = 1;
+    private static final int REQUEST_CODE_SCREEN_LOCK_ISSUE = 2;
 
     private LockScreenSafetySource() {}
 
@@ -97,7 +100,15 @@ public final class LockScreenSafetySource {
         final SafetySourceData.Builder safetySourceDataBuilder =
                 new SafetySourceData.Builder().setStatus(status);
         if (lockScreenAllowedByAdmin && !isLockPatternSecure) {
-            safetySourceDataBuilder.addIssue(createNoScreenLockIssue(context, pendingIntent));
+            final PendingIntent issuePendingIntent =
+                    createPendingIntent(
+                            context,
+                            screenLockPreferenceDetailsUtils
+                                    .getLaunchChooseLockGenericFragmentIntent(
+                                            SettingsEnums.SAFETY_CENTER)
+                                    .putExtra(EXTRA_KEY_FROM_SAFETY_ISSUE, true),
+                            REQUEST_CODE_SCREEN_LOCK_ISSUE);
+            safetySourceDataBuilder.addIssue(createNoScreenLockIssue(context, issuePendingIntent));
         }
         final SafetySourceData safetySourceData = safetySourceDataBuilder.build();
 

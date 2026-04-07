@@ -21,12 +21,9 @@ import android.os.Parcelable
 import com.android.settings.biometrics.metrics.OnboardingScreenInfoEvent
 import com.android.settings.password.LockSettingsOnboardingProto
 
-class LockSettingsOnboardingScreenInfoEvent(
-    screen: Int = 0,
-    duration: Long = 0,
-    actions: IntArray? = null,
-    `in`: Parcel? = null,
-) :
+class LockSettingsOnboardingScreenInfoEvent
+@JvmOverloads
+constructor(screen: Int = 0, duration: Long = 0, actions: IntArray? = null, `in`: Parcel? = null) :
     OnboardingScreenInfoEvent(
         `in`?.readInt() ?: screen,
         `in`?.readLong() ?: duration,

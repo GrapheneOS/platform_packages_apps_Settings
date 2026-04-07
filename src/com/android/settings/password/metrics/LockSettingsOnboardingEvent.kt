@@ -47,6 +47,14 @@ class LockSettingsOnboardingEvent(`in`: Parcel? = null) : Parcelable {
         dest.writeTypedList(screenInfos)
     }
 
+    fun toByteArray(): ByteArray {
+        val parcel = Parcel.obtain()
+        writeToParcel(parcel, 0)
+        val bytes = parcel.marshall()
+        parcel.recycle()
+        return bytes
+    }
+
     override fun toString(): String {
         return ("LockSettingsOnboardingEvent{" +
             "mInitialCredentialType=" +
@@ -83,6 +91,16 @@ class LockSettingsOnboardingEvent(`in`: Parcel? = null) : Parcelable {
 
         override fun newArray(size: Int): Array<LockSettingsOnboardingEvent?> {
             return arrayOfNulls(size)
+        }
+
+        @JvmStatic
+        fun fromByteArray(bytes: ByteArray): LockSettingsOnboardingEvent {
+            val parcel = Parcel.obtain()
+            parcel.unmarshall(bytes, 0, bytes.size)
+            parcel.setDataPosition(0)
+            val event = CREATOR.createFromParcel(parcel)
+            parcel.recycle()
+            return event
         }
     }
 }

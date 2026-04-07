@@ -50,6 +50,7 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.flags.Flags;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.security.ScreenLockPreferenceDetailsUtils;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.ResourcesUtils;
@@ -393,6 +394,9 @@ public class LockScreenSafetySourceTest {
                 .isEqualTo(FAKE_ACTION_OPEN_SUB_SETTING);
         assertThat(action.getPendingIntent().getIntent().getStringExtra(EXTRA_DESTINATION))
                 .isEqualTo(FAKE_CHOOSE_LOCK_GENERIC_FRAGMENT);
+        assertThat(action.getPendingIntent().getIntent().getBooleanExtra(
+                LockSettingsOnboardingHelper.EXTRA_KEY_FROM_SAFETY_ISSUE, false))
+                .isTrue();
     }
 
     @Test

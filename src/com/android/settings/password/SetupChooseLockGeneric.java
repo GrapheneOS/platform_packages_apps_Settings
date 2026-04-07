@@ -22,6 +22,7 @@ import static android.app.admin.DevicePolicyManager.EXTRA_PASSWORD_COMPLEXITY;
 import static com.android.internal.widget.LockPatternUtils.CREDENTIAL_TYPE_NONE;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_REQUESTED_MIN_COMPLEXITY;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_USE_EXPRESSIVE_STYLE;
+import static com.android.settings.password.SetupSkipDialog.RESULT_SKIP;
 
 import android.app.RemoteServiceException.MissingRequestPasswordComplexityPermissionException;
 import android.content.Context;
@@ -45,6 +46,7 @@ import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.R;
 import com.android.settings.SetupWizardUtils;
 import com.android.settings.accessibility.PreferenceAdapterInSuw;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
 import com.android.settings.utils.SettingsDividerItemDecoration;
 
 import com.google.android.setupcompat.util.WizardManagerHelper;
@@ -220,6 +222,7 @@ public class SetupChooseLockGeneric extends ChooseLockGeneric {
         public boolean onPreferenceTreeClick(Preference preference) {
             final String key = preference.getKey();
             if (KEY_UNLOCK_SET_DO_LATER.equals(key)) {
+                addOnboardingAction(OnboardingAction.ACTION_SKIP_VALUE);
                 // show warning.
                 final Intent intent = getActivity().getIntent();
                 SetupSkipDialog dialog = SetupSkipDialog.newInstance(
@@ -231,6 +234,19 @@ public class SetupChooseLockGeneric extends ChooseLockGeneric {
                         WizardManagerHelper.isAnySetupWizard(intent),
                         intent.getBooleanExtra(EXTRA_KEY_USE_EXPRESSIVE_STYLE, false)
                 );
+                dialog.setOnButtonClickListener(new SetupSkipDialog.OnButtonClickListener() {
+                    @Override
+                    public void onPositiveButtonClicked() {
+                        addOnboardingAction(OnboardingAction.ACTION_SKIP_DIALOG_SKIP_VALUE);
+                        uploadMetrics(RESULT_SKIP, true /* addScreenInfo */);
+                        requireActivity().finish();
+                    }
+
+                    @Override
+                    public void onNegativeButtonClicked() {
+                        addOnboardingAction(OnboardingAction.ACTION_SKIP_DIALOG_CANCEL_VALUE);
+                    }
+                });
                 dialog.show(getFragmentManager());
                 return true;
             }

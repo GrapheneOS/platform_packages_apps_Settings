@@ -33,6 +33,7 @@ import static org.robolectric.RuntimeEnvironment.application;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -46,6 +47,10 @@ import com.android.settings.R;
 import com.android.settings.flags.Flags;
 import com.android.settings.password.ChooseLockPattern.ChooseLockPatternFragment;
 import com.android.settings.password.ChooseLockPattern.IntentBuilder;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingScreen;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.testutils.shadow.ShadowUtils;
 
 import com.google.android.setupcompat.partnerconfig.PartnerConfigHelper;
@@ -162,6 +167,32 @@ public class ChooseLockPatternTest {
                 ChooseLockPattern.class, new IntentBuilder(application).build()).setup().get();
         final int flags = activity.getWindow().getAttributes().flags;
         assertThat(flags & FLAG_SECURE).isEqualTo(FLAG_SECURE);
+    }
+
+    @Test
+    public void handleOnBackPressed_shouldPopulateOnboardingEvent() {
+        ChooseLockPattern activity = createActivity(false);
+        ChooseLockPatternFragment fragment = (ChooseLockPatternFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        fragment.mOnboardingHelper = new LockSettingsOnboardingHelper(event);
+        fragment.mOnboardingHelper.setScreenId(OnboardingScreen.SCREEN_CHOOSE_LOCK_PATTERN_VALUE);
+        fragment.mOnboardingHelper.setScreenStartTime(SystemClock.elapsedRealtime());
+
+        activity.getOnBackPressedDispatcher().onBackPressed();
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+        assertThat(event.getScreenInfos().get(0).getScreen()).isEqualTo(
+                OnboardingScreen.SCREEN_CHOOSE_LOCK_PATTERN_VALUE);
+        int[] actions = event.getScreenInfos().get(0).getActions();
+        boolean hasCancelAction = false;
+        for (int action : actions) {
+            if (action == OnboardingAction.ACTION_CANCEL_VALUE) {
+                hasCancelAction = true;
+                break;
+            }
+        }
+        assertThat(hasCancelAction).isTrue();
     }
 
     @Test
@@ -330,6 +361,24 @@ public class ChooseLockPatternTest {
                         .setForFingerprint(addFingerprintExtra)
                         .build())
                 .setup().get();
+    }
+
+    @Test
+    public void onChosenLockSaveFinished_shouldPopulateOnboardingEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        Intent intent = new IntentBuilder(application)
+                .setUserId(UserHandle.myUserId())
+                .build();
+        intent.putExtra(LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT, event);
+
+        ChooseLockPattern activity = Robolectric.buildActivity(ChooseLockPattern.class, intent)
+                .setup().get();
+        ChooseLockPatternFragment fragment = (ChooseLockPatternFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+
+        fragment.onChosenLockSaveFinished(false, null);
+
+        assertThat(event.getScreenInfos()).hasSize(1);
     }
 
     private LockscreenCredential createPattern(String patternString) {
