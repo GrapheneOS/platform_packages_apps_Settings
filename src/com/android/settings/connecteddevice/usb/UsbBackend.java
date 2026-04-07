@@ -190,6 +190,26 @@ public class UsbBackend {
     }
 
     /**
+     * Returns the list of packages that have permission to access the given {@link UsbDevice}.
+     *
+     * @param device - {@link UsbDevice} to check for permissions.
+     * @return List of package names.
+     */
+    public List<String> getPackagesWithPermission(@NonNull UsbDevice device) {
+        return mUsbManager.getPackagesWithPermission(device);
+    }
+
+    /**
+     * Revokes access to the {@link UsbDevice} for the given app.
+     *
+     * @param device - {@link UsbDevice} to remove permissions from.
+     * @param packageName - App that should have access revoked.
+     */
+    public void revokeDevicePermission(@NonNull UsbDevice device, @NonNull String packageName) {
+        mUsbManager.revokePermission(device, packageName);
+    }
+
+    /**
      * Returns a user-friendly name for the given {@link UsbDevice}.
      *
      * <p>The name is determined in the following order of preference:

@@ -11295,6 +11295,10 @@
 
     <!-- Settings screen title for USB device details preference [CHAR LIMIT=28]-->
     <string name="usb_device_details_preference">Device details</string>
+    <!-- The section title on the Device details page showing apps with USB access. [CHAR LIMIT=NONE]-->
+    <string name="usb_device_details_apps_with_permission">Apps that can access this device</string>
+    <!-- String that is used on the Device details page when there are no apps with USB access. [CHAR LIMIT=NONE]-->
+    <string name="usb_device_details_no_apps_with_permission">No apps that can access this device</string>
 
     <!-- Settings item title for background check prefs [CHAR LIMIT=35] -->
     <string name="background_check_pref">Background check</string>
