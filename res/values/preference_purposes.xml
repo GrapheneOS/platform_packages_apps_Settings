@@ -428,6 +428,12 @@
     <string name="charging_sounds_enabled_purpose" translatable="false">Whether sounds and vibrations are triggered when the device is connected to a power source</string>
     <string name="dock_sounds_enabled_purpose" translatable="false">Whether sounds and vibrations are triggered when the device is docked</string>
     <string name="dtmf_tone_purpose" translatable="false">Whether tones are played when dialing numbers on the phone dial pad</string>
+    <!-- Sound: Title for the option to enable or disable notification sounds entirely. [CHAR LIMIT=50] -->
+    <string name="notification_sound_enabled_title">Enable notification sounds</string>
+
+    <!-- Sound: Purpose for the option to enable or disable notification sounds entirely. [CHAR LIMIT=50] -->
+    <string name="notification_sound_enabled_purpose">Enable notification sounds</string>
+
     <string name="lockscreen_sounds_enabled_purpose" translatable="false">Whether sounds are played when locking or unlocking the screen</string>
     <string name="media_volume_purpose" translatable="false">The system volume level for media playback. Higher is louder.</string>
     <string name="notification_volume_purpose" translatable="false">The system volume level for notification sounds. Higher is louder.</string>

@@ -193,6 +193,12 @@
         android:key="system_sounds_and_vibrations_category"
         android:order="-111"
         android:title="@string/system_sounds_and_vibrations_category_title">
+        <!-- Notification sounds enabled -->
+        <SwitchPreferenceCompat
+            android:key="notification_sound_enabled"
+            android:title="@string/notification_sound_enabled_title"
+            android:order="-55"/>
+
         <!-- Dial pad tones -->
         <SwitchPreferenceCompat
             android:key="dtmf_tone"
