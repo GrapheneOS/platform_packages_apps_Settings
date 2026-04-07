@@ -484,7 +484,7 @@ public class AccessibilitySettingsTest {
         serviceInfo.packageName = componentName.getPackageName();
         serviceInfo.name = componentName.getClassName();
         serviceInfo.applicationInfo = applicationInfo;
-        when(serviceInfo.loadLabel(any())).thenReturn(DEFAULT_LABEL);
+        doReturn(DEFAULT_LABEL).when(serviceInfo).loadLabel(any());
 
         final ResolveInfo resolveInfo = new ResolveInfo();
         resolveInfo.serviceInfo = serviceInfo;
