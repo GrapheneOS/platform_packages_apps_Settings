@@ -33,10 +33,11 @@ import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.SubscriptionId
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
@@ -46,7 +47,6 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.merge
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 
 @ProvidePreferenceScreen(WifiCallingScreen.KEY, parameterized = true, parameterizedMigration = true)
 open class WifiCallingScreen
@@ -110,12 +110,25 @@ private constructor(
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) { +WifiCallingMainSwitchPreference(subId) }
 
+    override val launchScreenExtra: Bundle?
+        get() {
+            val bundle = super.launchScreenExtra ?: Bundle()
+            // WifiCallingSettingsForSub reads the subId from FRAGMENT_BUNDLE_SUBID as an int
+            bundle.putInt(WifiCallingSettingsForSub.FRAGMENT_BUNDLE_SUBID, subId)
+            return bundle
+        }
+
     companion object : ParameterizedPreferenceScreenArgumentsFactory {
         const val KEY = "wifi_calling"
 
         @JvmStatic
         override val parametersSchema = KeyParametersSchema {
-            parameter(EXTRA_SUB_ID, "The subscription ID. If it's not provided, the default system subscription will be used.", required=false, type=SubscriptionId(includeInactive = false))
+            parameter(
+                EXTRA_SUB_ID,
+                "The subscription ID. If it's not provided, the default system subscription will be used.",
+                required = false,
+                type = SubscriptionId(includeInactive = false)
+            )
         }
 
         @JvmStatic
@@ -147,7 +160,7 @@ private constructor(
                     .filter {
                         val subId = it.subscriptionId
                         subId != defaultSubId &&
-                            WifiCallingRepository(context, subId).wifiCallingReadyFlow().first()
+                                WifiCallingRepository(context, subId).wifiCallingReadyFlow().first()
                     }
                     .map { it.subscriptionId.toArguments() }
             // Bundle.EMPTY is for backward compatibility

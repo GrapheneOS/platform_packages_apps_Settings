@@ -23,8 +23,10 @@ import com.android.settings.flags.Flags
 import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settings.utils.putSubId
 import com.android.settings.wifi.calling.WifiCallingSettingsForSub.EXTRA_SUB_ID
+import com.android.settings.wifi.calling.WifiCallingSettingsForSub.FRAGMENT_BUNDLE_SUBID
 import com.android.settingslib.metadata.CatalystFlagProvider
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
+import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA_LAUNCH_SCREEN
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
@@ -128,6 +130,46 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
         val screen = createScreen(bundle)
 
         assertThat(screen.isAvailable(appContext)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
+    fun launchScreenExtra_whenFlagIsTrue_containsCorrectSubId() {
+        setCatalystUseKeyParameters(true)
+        val bundle = Bundle().apply { putSubId(EXTRA_SUB_ID, testSubId) }
+        val screen = createScreen(bundle)
+
+        val launchScreenExtra = screen.launchScreenExtra
+
+        assertThat(launchScreenExtra?.getInt(FRAGMENT_BUNDLE_SUBID))
+            .isEqualTo(testSubId)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
+    fun launchScreenExtra_whenFlagIsFalse_containsCorrectSubId() {
+        setCatalystUseKeyParameters(false)
+        val bundle = Bundle().apply { putInt(EXTRA_SUB_ID, testSubId) }
+        val screen = createScreen(bundle)
+
+        val launchScreenExtra = screen.launchScreenExtra
+
+        assertThat(launchScreenExtra?.getInt(FRAGMENT_BUNDLE_SUBID))
+            .isEqualTo(testSubId)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
+    fun getLaunchIntent_whenFlagIsTrue_containsCorrectExtra() {
+        setCatalystUseKeyParameters(true)
+        val bundle = Bundle().apply { putSubId(EXTRA_SUB_ID, testSubId) }
+        val screen = createScreen(bundle)
+
+        val intent = screen.getLaunchIntent(appContext, null)
+
+        val extraBundle = intent?.getBundleExtra(EXTRA_LAUNCH_SCREEN)
+        assertThat(extraBundle?.getInt(FRAGMENT_BUNDLE_SUBID))
+            .isEqualTo(testSubId)
     }
 
     private fun createScreen(args: Bundle): WifiCallingScreen {
