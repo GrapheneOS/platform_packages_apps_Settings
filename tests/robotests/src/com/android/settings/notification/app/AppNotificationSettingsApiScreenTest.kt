@@ -166,6 +166,27 @@ class AppNotificationSettingsApiScreenTest {
         assertFailsWith<MissingPermissionException> { tester.set("permission_toggle", false) }
     }
 
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    fun getNotificationDot_returnsCorrectValue() {
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
+        backend.stub { on { canShowBadge(eq(INSTALLED_PACKAGE), any()) } doReturn true }
+
+        val value: Boolean = tester.get("notification_dot")
+
+        assertThat(value).isTrue()
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    fun setNotificationDot_updatesBackend() {
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
+
+        tester.set("notification_dot", false)
+
+        verify(backend).setShowBadge(eq(INSTALLED_PACKAGE), eq(INSTALLED_UID), eq(false))
+    }
+
     companion object {
         private const val INSTALLED_PACKAGE = "com.example.app"
         private const val INSTALLED_UID = 12345

@@ -775,6 +775,7 @@
     <!-- Notifications > App notifications > [App] -->
     <string name="app_notifications_screen_purpose" translatable="false">Allows the user to manage permissions and other settings related to a specific app\'s usage of notifications.</string>
     <string name="app_notifications_allow" translatable="false">Controls whether the app is allowed to post notifications.</string>
+    <string name="app_notifications_dot" translatable="false">Controls whether a dot will be shown over the app icon in the home screen if the app has posted notifications.</string>
 
     <!-- Notifications > Notifications in Lock Screen -->
     <string name="lock_screen_notifications_purpose" translatable="false">Allows users to configure lock screen notification settings, including what content to show and display style.</string>
