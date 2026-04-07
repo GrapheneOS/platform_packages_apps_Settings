@@ -15,6 +15,9 @@
  */
 package com.android.settings.network.telephony;
 
+import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.BUTTON_ACTION_KEY;
+import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.REQUEST_KEY;
+
 import android.app.NotificationManager;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
@@ -68,7 +71,8 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
         implements DefaultLifecycleObserver {
 
     private static final String LOG_TAG = "Enable2gPreferenceController";
-    public static final String REQUEST_KEY = "request_key";
+    public static final String REQUEST_CARRIER_DISABLE_2G_KEY = "request_carrier_disable_2g_key";
+    public static final String REQUEST_CARRIER_ENABLE_2G_KEY = "request_carrier_enable_2g_key";
     private static final long BITMASK_2G = TelephonyManager.NETWORK_TYPE_BITMASK_GSM
             | TelephonyManager.NETWORK_TYPE_BITMASK_GPRS
             | TelephonyManager.NETWORK_TYPE_BITMASK_EDGE
@@ -156,17 +160,12 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
         mRestrictedPreference.useAdminDisabledSummary(true);
         mRestrictedPreference.getRestrictedPreferenceHelper()
                 .setUserRestriction(UserManager.DISALLOW_CELLULAR_2G);
-        if (isCarrierDisabled2gNetwork()) {
+        if (isCarrierDisabled2gNetwork() || isCarrierEnabled2gNetwork()) {
             mRestrictedPreference.setOnPreferenceClickListener(
                     new Preference.OnPreferenceClickListener() {
                         @Override
                         public boolean onPreferenceClick(Preference preference) {
-                            if (!mRestrictedPreference.isChecked()) {
-                                showNetworkProtectionDialog(
-                                        R.string.network_protection_2g_off_alert_dialog_title,
-                                        R.string.network_protection_2g_off_alert_dialog_desc,
-                                        R.string.network_protection_2g_alert_dialog_turn_off_btn);
-                            }
+                            showNetworkProtectionDialog();
                             return false;
                         }
                     });
@@ -197,7 +196,7 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
             preference.setSummary(mContext.getString(R.string.enable_2g_summary));
         }
 
-        if (isCarrierDisabled2gNetwork()) {
+        if (isCarrierDisabled2gNetwork() || isCarrierEnabled2gNetwork()) {
             mFragment.getParentFragmentManager().setFragmentResultListener(REQUEST_KEY, mFragment,
                     (requestKey, result) -> onDialogResult(result));
         }
@@ -306,6 +305,9 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
         if (!isChecked && isCarrierDisabled2gNetwork()) {
             return true;
         }
+        if (isChecked && isCarrierEnabled2gNetwork()) {
+            return true;
+        }
         return setAllowedNetworkTypes(isChecked);
     }
 
@@ -360,39 +362,63 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
         if (!Flags.keyCarrier2gToggle()) {
             return false;
         }
-        final CarrierConfigManager carrierConfigManager =
-                mContext.getSystemService(CarrierConfigManager.class);
+        return getCarrierConfig2gToggle(
+                CarrierConfigManager.KEY_CARRIER_DEFAULT_2G_PROTECTION_ENABLED_BOOL);
+    }
 
+    private boolean isCarrierEnabled2gNetwork() {
+        if (!Flags.key2gToggleEmergency()) {
+            return false;
+        }
+        return getCarrierConfig2gToggle(CarrierConfigManager.KEY_ENABLE_2G_FOR_EMERGENCY_CALL);
+    }
+
+    private boolean getCarrierConfig2gToggle(String key) {
+        final CarrierConfigManager carrierConfigManager = mContext.getSystemService(
+                CarrierConfigManager.class);
         final PersistableBundle bundle = carrierConfigManager.getConfigForSubId(mSubId);
         if (bundle == null) {
             return false;
         }
-        return bundle.getBoolean(
-                CarrierConfigManager.KEY_CARRIER_DEFAULT_2G_PROTECTION_ENABLED_BOOL);
+        return bundle.getBoolean(key);
     }
 
-
-    private void showNetworkProtectionDialog(int titleResId, int descResId,
-                                             int positiveBtntxtResId) {
-        NetworkProtectionDialogFragment.show(mFragment, mContext.getString(titleResId),
-                mContext.getString(descResId), mContext.getString(positiveBtntxtResId));
+    private void showNetworkProtectionDialog() {
+        if (!mRestrictedPreference.isChecked() && isCarrierDisabled2gNetwork()) {
+            NetworkProtectionDialogFragment.show(mFragment, REQUEST_CARRIER_DISABLE_2G_KEY,
+                    mContext.getString(R.string.network_protection_2g_off_alert_dialog_title),
+                    mContext.getString(R.string.network_protection_2g_off_alert_dialog_desc),
+                    mContext.getString(R.string.network_protection_2g_alert_dialog_turn_off_btn));
+        } else if (mRestrictedPreference.isChecked() && isCarrierEnabled2gNetwork()) {
+            NetworkProtectionDialogFragment.show(mFragment, REQUEST_CARRIER_ENABLE_2G_KEY,
+                    mContext.getString(R.string.network_protection_2g_on_alert_dialog_title),
+                    mContext.getString(R.string.network_protection_2g_on_alert_dialog_desc),
+                    mContext.getString(R.string.network_protection_2g_alert_dialog_turn_on_btn));
+        }
     }
 
     @VisibleForTesting
     protected void onDialogResult(@NonNull Bundle result) {
-        if (result.getInt(REQUEST_KEY) == DialogInterface.BUTTON_POSITIVE) {
-            if (mRestrictedPreference.isChecked()) {
+        if (result.getString(REQUEST_KEY).equals(REQUEST_CARRIER_DISABLE_2G_KEY)) {
+            if (result.getInt(BUTTON_ACTION_KEY) == DialogInterface.BUTTON_POSITIVE) {
+                mRestrictedPreference.setChecked(false);
+                setAllowedNetworkTypes(false);
+            } else {
+                mRestrictedPreference.setChecked(true);
+            }
+        } else {
+            if (result.getInt(BUTTON_ACTION_KEY) == DialogInterface.BUTTON_POSITIVE) {
+                mRestrictedPreference.setChecked(true);
+                setAllowedNetworkTypes(true);
+            } else {
                 mRestrictedPreference.setChecked(false);
             }
-            setAllowedNetworkTypes(false);
+        }
+        if (result.getInt(BUTTON_ACTION_KEY) == DialogInterface.BUTTON_POSITIVE) {
             NotificationManager notificationManager = mContext.getSystemService(
                     NotificationManager.class);
             notificationManager.cancel(
                     NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + mSubId);
-        } else {
-            if (!mRestrictedPreference.isChecked()) {
-                mRestrictedPreference.setChecked(true);
-            }
         }
     }
 }

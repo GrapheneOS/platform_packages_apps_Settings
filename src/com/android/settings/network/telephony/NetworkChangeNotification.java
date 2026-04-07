@@ -16,8 +16,6 @@
 
 package com.android.settings.network.telephony;
 
-import static android.telephony.TelephonyManager.EXTRA_SUBSCRIPTION_ID;
-
 import static com.android.settings.Utils.SETTINGS_PACKAGE_NAME;
 
 import android.app.Notification;
@@ -62,50 +60,76 @@ public class NetworkChangeNotification extends BroadcastReceiver {
             Log.w(TAG, "Received unexpected intent with null action.");
             return;
         }
-
+        // Getting subId from extra.
+        int subId = intent.getIntExtra(SubscriptionManager.EXTRA_SUBSCRIPTION_INDEX,
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        if (!check2gCompatibility(context, subId)) {
+            return;
+        }
         switch (action) {
             case TelephonyManager.ACTION_2G_DISABLED_BY_CARRIER -> on2gDisabledByCarrierRequest(
-                    context, intent);
+                    context, subId);
+            case TelephonyManager.ACTION_2G_ENABLED_FOR_EMERGENCY_CALLING ->
+                    onEmergencyCalling2gEnabledRequest(context, subId);
             default -> Log.w(TAG, "Received unexpected intent " + intent.getAction());
         }
     }
 
-    private void on2gDisabledByCarrierRequest(Context context, Intent intent) {
-        // Getting subId from extra.
-        int subId = intent.getIntExtra(EXTRA_SUBSCRIPTION_ID,
-                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
-        if (subId == SubscriptionManager.DEFAULT_SUBSCRIPTION_ID) {
+    /**
+     * Checks for 2G compatibility for a given subscription ID.
+     * This method centralizes critical checks for subscription ID validity,
+     * device capabilities, and 2G support.
+     *
+     * @param context The application context.
+     * @param subId The subscription ID.
+     * @return {@code true} if the device and subscription are compatible with 2G,
+     * {@code false} otherwise.
+     */
+    private boolean check2gCompatibility(Context context, int subId) {
+        if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
             Log.w(TAG, "Did not received or received invalid subscritption id.");
-            return;
+            return false;
         }
         SubscriptionManager subscriptionManager =
                 context.getSystemService(SubscriptionManager.class);
         if (!subscriptionManager.isActiveSubscriptionId(subId)) {
             Log.w(TAG, "on2gDisabledByCarrierRequest invalid sub ID " + subId);
-            return;
+            return false;
         }
 
         TelephonyManager telephonyManager = context.getSystemService(TelephonyManager.class)
                 .createForSubscriptionId(subId);
         if ((telephonyManager.getSupportedRadioAccessFamily() & BITMASK_2G) == 0) {
             Log.w(TAG, "2G unsupported");
-            return;
+            return false;
         }
         if (!telephonyManager.isRadioInterfaceCapabilitySupported(
                 telephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK)) {
             Log.w(TAG, "Allowed network types bitmask unsupported");
-            return;
+            return false;
         }
+        return true;
+    }
 
+    private void onEmergencyCalling2gEnabledRequest(Context context, int subId) {
+        CharSequence notificationTitle = context.getResources().getText(
+                R.string.network_protection_2g_off_notification_title);
+        CharSequence notificationSummary = context.getResources().getString(
+                R.string.network_protection_2g_off_notification_summary);
+        createNetworkProtection2gNotification(context, notificationTitle, notificationSummary,
+                subId);
+    }
+
+    private void on2gDisabledByCarrierRequest(Context context, int subId) {
         CharSequence notificationTitle = context.getResources()
                 .getText(R.string.network_protection_2g_on_notification_title);
         CharSequence notificationSummary = context.getResources()
                 .getString(R.string.network_protection_2g_on_notification_summary);
-        create2gDisabledByCarrierNotification(context, notificationTitle, notificationSummary,
+        createNetworkProtection2gNotification(context, notificationTitle, notificationSummary,
                 subId);
     }
 
-    private void create2gDisabledByCarrierNotification(Context context,
+    private void createNetworkProtection2gNotification(Context context,
                                                        CharSequence notificationTitle,
                                                        CharSequence notificationSummary,
                                                        int subId) {

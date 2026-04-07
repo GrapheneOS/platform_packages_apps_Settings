@@ -14455,18 +14455,31 @@
 
     <!-- Alert Dialog title text for 2g network protection [CHAR LIMIT=50]-->
     <string name="network_protection_2g_off_alert_dialog_title">Turn off 2G network protection?</string>
-    <!-- Alert Dialog description text for 2g network protection [CHAR LIMIT=50]-->
+    <!-- Alert Dialog description text for 2g network protection [CHAR LIMIT=NONE]-->
     <string name="network_protection_2g_off_alert_dialog_desc">2G networks are less secure, and turning this off makes your calls, messages, and data vulnerable to interception or theft</string>
-    <!-- Alert Dialog button text when enable 2g network [CHAR LIMIT=50]-->
+    <!-- Alert Dialog button text when enable 2g network [CHAR LIMIT=40]-->
     <string name="network_protection_2g_alert_dialog_turn_off_btn">Turn off</string>
     <!-- Notification channel text for 2g network protection [CHAR LIMIT=50]-->
     <string name="network_protection_2g_notification_channel_title">2G network protection</string>
     <!-- Notification title text for 2g network protection [CHAR LIMIT=50]-->
     <string name="network_protection_2g_on_notification_title">2G network protection is on</string>
-    <!-- Notification summary text for 2g network protection [CHAR LIMIT=50]-->
+    <!-- Notification summary text for 2g network protection [CHAR LIMIT=NONE]-->
     <string name="network_protection_2g_on_notification_summary">You can turn this off in Settings, but 2G is less secure and may put your data at risk</string>
-    <!-- Notification button text when enable 2g network [CHAR LIMIT=50]-->
+    <!-- Notification button text when enable 2g network [CHAR LIMIT=40]-->
     <string name="network_protection_2g_notification_settings_btn">Settings</string>
+    <!-- Notification title text for 2g off network protection [CHAR LIMIT=50]-->
+    <string name="network_protection_2g_off_notification_title">2G network protection off</string>
+    <!-- Notification summary text for 2g off network protection [CHAR LIMIT=NONE]-->
+    <string name="network_protection_2g_off_notification_summary">You can turn this back on, but emergency calls may not connect. Your carrier may not support emergency calling without 2G.</string>
+    <!-- Alert Dialog title text for 2g network protection [CHAR LIMIT=50]-->
+    <string name="network_protection_2g_on_alert_dialog_title">Turn on 2G network protection?</string>
+    <!-- Alert Dialog description text for 2g network protection [CHAR LIMIT=NONE]-->
+    <string name="network_protection_2g_on_alert_dialog_desc">You can turn this back on, but emergency calls may not connect. Your carrier may not support emergency calling without 2G.</string>
+    <!-- Alert Dialog warning text for 2g network protection [CHAR LIMIT=50]-->
+    <string name="network_protection_2g_on_alert_dialog_warning_msg">You might not be able to make emergency calls</string>
+    <!-- Alert Dialog button text when enable 2g network [CHAR LIMIT=40]-->
+    <string name="network_protection_2g_alert_dialog_turn_on_btn">Turn on</string>
+
 
     <!-- Label for All services preference in App info settings [CHAR LIMIT=40] -->
     <string name="app_info_all_services_label">All services</string>
