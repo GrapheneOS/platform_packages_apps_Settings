@@ -16,6 +16,8 @@
 
 package com.android.settings.datetime;
 
+import static android.app.time.Capabilities.CAPABILITY_NOT_SUPPORTED;
+import static android.app.time.Capabilities.CAPABILITY_POSSESSED;
 import static android.app.time.DetectorStatusTypes.DETECTION_ALGORITHM_STATUS_NOT_SUPPORTED;
 import static android.app.time.DetectorStatusTypes.DETECTION_ALGORITHM_STATUS_RUNNING;
 import static android.app.time.DetectorStatusTypes.DETECTOR_STATUS_RUNNING;
@@ -30,7 +32,6 @@ import android.app.admin.DevicePolicyManager;
 import android.app.admin.DevicePolicyResourcesManager;
 import android.app.admin.EnforcingAdmin;
 import android.app.admin.PolicyEnforcementInfo;
-import android.app.time.Capabilities;
 import android.app.time.LocationTimeZoneAlgorithmStatus;
 import android.app.time.TelephonyTimeZoneAlgorithmStatus;
 import android.app.time.TimeCapabilities;
@@ -75,12 +76,10 @@ abstract class PreferenceControllerTest {
 
     public static TimeCapabilitiesAndConfig createTimeCapabilitiesAndConfig(boolean autoSupported,
             boolean autoEnabled) {
-        int configureAutoDetectionEnabledCapability =
-                autoSupported ? Capabilities.CAPABILITY_POSSESSED
-                        : Capabilities.CAPABILITY_NOT_SUPPORTED;
         TimeCapabilities capabilities = new TimeCapabilities.Builder(UserHandle.SYSTEM)
-                .setConfigureAutoDetectionEnabledCapability(configureAutoDetectionEnabledCapability)
-                .setSetManualTimeCapability(Capabilities.CAPABILITY_POSSESSED)
+                .setConfigureAutoDetectionEnabledCapability(
+                    autoSupported ? CAPABILITY_POSSESSED : CAPABILITY_NOT_SUPPORTED)
+                .setSetManualTimeCapability(CAPABILITY_POSSESSED)
                 .build();
         TimeConfiguration config = new TimeConfiguration.Builder()
                 .setAutoDetectionEnabled(autoEnabled)
@@ -90,11 +89,10 @@ abstract class PreferenceControllerTest {
 
     static TimeCapabilitiesAndConfig createTimeCapabilitiesAndConfig(
             boolean suggestManualAllowed) {
-        int suggestManualCapability = suggestManualAllowed ? Capabilities.CAPABILITY_POSSESSED
-                : Capabilities.CAPABILITY_NOT_SUPPORTED;
         TimeCapabilities capabilities = new TimeCapabilities.Builder(UserHandle.SYSTEM)
-                .setConfigureAutoDetectionEnabledCapability(Capabilities.CAPABILITY_POSSESSED)
-                .setSetManualTimeCapability(suggestManualCapability)
+                .setConfigureAutoDetectionEnabledCapability(CAPABILITY_POSSESSED)
+                .setSetManualTimeCapability(
+                    suggestManualAllowed ? CAPABILITY_POSSESSED : CAPABILITY_NOT_SUPPORTED)
                 .build();
         TimeConfiguration config = new TimeConfiguration.Builder()
                 .setAutoDetectionEnabled(!suggestManualAllowed)
@@ -104,7 +102,7 @@ abstract class PreferenceControllerTest {
 
     static TimeZoneCapabilitiesAndConfig createTimeZoneCapabilitiesAndConfig(
             boolean autoSupported, boolean autoEnabled, boolean telephonySupported,
-            boolean locationSupported) {
+            boolean locationSupported, boolean manualSupported) {
         TimeZoneDetectorStatus status = new TimeZoneDetectorStatus(DETECTOR_STATUS_RUNNING,
                 new TelephonyTimeZoneAlgorithmStatus(
                         telephonySupported ? DETECTION_ALGORITHM_STATUS_RUNNING
@@ -112,19 +110,17 @@ abstract class PreferenceControllerTest {
                 new LocationTimeZoneAlgorithmStatus(DETECTION_ALGORITHM_STATUS_RUNNING,
                         PROVIDER_STATUS_NOT_READY, null,
                         PROVIDER_STATUS_NOT_PRESENT, null));
-        int configureAutoDetectionEnabledCapability =
-                autoSupported ? Capabilities.CAPABILITY_POSSESSED
-                        : Capabilities.CAPABILITY_NOT_SUPPORTED;
         TimeZoneCapabilities capabilities = new TimeZoneCapabilities.Builder(UserHandle.SYSTEM)
-                .setConfigureAutoDetectionEnabledCapability(configureAutoDetectionEnabledCapability)
-                .setUseLocationEnabled(true)
+                .setConfigureAutoDetectionEnabledCapability(
+                    autoSupported ? CAPABILITY_POSSESSED : CAPABILITY_NOT_SUPPORTED)
                 .setConfigureGeoDetectionEnabledCapability(
-                        locationSupported ? Capabilities.CAPABILITY_POSSESSED
-                                : Capabilities.CAPABILITY_NOT_SUPPORTED)
-                .setSetManualTimeZoneCapability(Capabilities.CAPABILITY_POSSESSED)
-                .setConfigureNotificationsEnabledCapability(Capabilities.CAPABILITY_POSSESSED)
+                        locationSupported ? CAPABILITY_POSSESSED : CAPABILITY_NOT_SUPPORTED)
+                .setSetManualTimeZoneCapability(
+                    manualSupported ? CAPABILITY_POSSESSED : CAPABILITY_NOT_SUPPORTED)
+                .setUseLocationEnabled(true)
+                .setConfigureNotificationsEnabledCapability(CAPABILITY_POSSESSED)
                 .setConfigureTimeZoneOffsetChangeNotificationsEnabledCapability(
-                        Capabilities.CAPABILITY_POSSESSED)
+                        CAPABILITY_POSSESSED)
                 .build();
         TimeZoneConfiguration config = new TimeZoneConfiguration.Builder()
                 .setAutoDetectionEnabled(autoEnabled)
