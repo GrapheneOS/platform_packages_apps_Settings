@@ -86,7 +86,25 @@ class ContextExtTest {
     }
 
     @Test
-    fun isInSetupWizard_contextIsNotActivity_returnFalse() {
+    fun isInSetupWizard_contextIsApplicationContext_returnFalse() {
         assertThat(appContext.isInSetupWizard()).isFalse()
+    }
+
+    @Test
+    fun isInSetupWizard_contextIsContextWrapper_returnTrue() {
+        var activityController: ActivityController<ComponentActivity>? = null
+        try {
+            activityController =
+                ActivityController.of(
+                        ComponentActivity(),
+                        Intent().apply { putExtra(EXTRA_IS_SETUP_FLOW, true) },
+                    )
+                    .create()
+            val contextWrapper = android.content.ContextWrapper(activityController.get())
+
+            assertThat(contextWrapper.isInSetupWizard()).isTrue()
+        } finally {
+            activityController?.destroy()
+        }
     }
 }

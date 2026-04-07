@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2025 The Android Open Source Project
+ * Copyright (C) 2026 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -16,13 +16,12 @@
 
 package com.android.settings.accessibility.shared.ui
 
-import android.app.Application
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import androidx.activity.ComponentActivity
 import androidx.fragment.app.Fragment
-import androidx.fragment.app.testing.EmptyFragmentActivity
+import androidx.fragment.app.FragmentActivity
 import androidx.fragment.app.testing.launchFragment
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ActivityScenario
@@ -38,9 +37,13 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.any
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.verify
+import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
-import org.robolectric.Shadows
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.android.controller.ActivityController
 
@@ -48,12 +51,11 @@ import org.robolectric.android.controller.ActivityController
 class FeedbackButtonPreferenceTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
     private val shadowPackageManager = shadowOf(context.packageManager)
-    private var activityScenario: ActivityScenario<EmptyFragmentActivity>? = null
+    private var activityScenario: ActivityScenario<FragmentActivity>? = null
     private val preferenceManager = PreferenceManager(context)
     private val preferenceScreen = preferenceManager.createPreferenceScreen(context)
-    private val preference = FeedbackButtonPreference {
-        FeedbackManager(PACKAGE_NAME, CATEGORY_TAG, TRIGGER_ID)
-    }
+    private val feedbackManager: FeedbackManager = mock()
+    private val preference = FeedbackButtonPreference { feedbackManager }
 
     @After
     fun tearDown() {
@@ -91,6 +93,7 @@ class FeedbackButtonPreferenceTest {
                         Intent().apply { putExtra(WizardManagerHelper.EXTRA_IS_SETUP_FLOW, true) },
                     )
                     .create()
+            whenever(feedbackManager.isAvailable()).thenReturn(true)
             assertThat(preference.isAvailable(activityController.get())).isFalse()
         } finally {
             activityController?.destroy()
@@ -99,33 +102,34 @@ class FeedbackButtonPreferenceTest {
 
     @Test
     fun isAvailable_whenNotInSetupWizard_returnTrue() {
+        whenever(feedbackManager.isAvailable()).thenReturn(true)
         assertThat(preference.isAvailable(context)).isTrue()
     }
 
     @Test
-    fun performClick_shouldStartBugReportIntent() {
+    fun performClick_shouldCallLaunchFeedbackIntent() {
         val fragmentScenario =
             launchFragment<Fragment>(themeResId = androidx.appcompat.R.style.Theme_AppCompat)
         var fragment: Fragment? = null
         fragmentScenario.onFragment { fragment = it }
         assertThat(fragment).isNotNull()
         try {
+            val activityContext = createContext()
+
             val buttonPreference =
-                preference.createAndBindWidget<ButtonPreference>(createContext(), preferenceScreen)
+                preference.createAndBindWidget<ButtonPreference>(activityContext, preferenceScreen)
             preferenceScreen.addPreference(buttonPreference)
 
             val preferenceLifecycleContext: PreferenceLifecycleContext = mock {
-                on { findPreference<ButtonPreference>(FeedbackButtonPreference.Companion.KEY) }
-                    .thenReturn(buttonPreference)
-                on { childFragmentManager }.thenReturn(fragment!!.childFragmentManager)
+                on { findPreference<ButtonPreference>(FeedbackButtonPreference.Companion.KEY) } doReturn buttonPreference
+                on { childFragmentManager } doReturn fragment!!.childFragmentManager
             }
 
             preference.onCreate(preferenceLifecycleContext)
             buttonPreference.inflateViewHolder()
             buttonPreference.button.performClick()
 
-            val intent: Intent = Shadows.shadowOf(context as Application?).nextStartedActivity
-            assertThat(intent.action).isEqualTo(Intent.ACTION_BUG_REPORT)
+            verify(feedbackManager).launchFeedbackIntent(any(), eq(FeedbackButtonPreference.Companion.KEY))
         } finally {
             fragmentScenario.close()
         }
@@ -133,18 +137,12 @@ class FeedbackButtonPreferenceTest {
 
     private fun createContext(): Context {
         shadowPackageManager.addActivityIfNotPresent(
-            ComponentName(context, EmptyFragmentActivity::class.java)
+            ComponentName(context, FragmentActivity::class.java)
         )
         var startedActivity: Context? = null
-        val intent = Intent(context, EmptyFragmentActivity::class.java)
+        val intent = Intent(context, FragmentActivity::class.java)
         activityScenario = ActivityScenario.launch(intent)
         activityScenario!!.onActivity { activity -> startedActivity = activity }
         return startedActivity!!
-    }
-
-    companion object {
-        private const val PACKAGE_NAME = "android"
-        private const val CATEGORY_TAG = "category tag"
-        private const val TRIGGER_ID = "trigger id"
     }
 }
