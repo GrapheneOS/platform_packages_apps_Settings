@@ -772,6 +772,9 @@
 
     <string name="cellular_security_purpose" translatable="false">Allows users to manage advanced mobile security for each SIM card, specifically providing the ability to enable or disable 2G connectivity to protect calls, messages, and data from interception or surveillance on unencrypted networks.</string>
 
+    <!-- Notifications > App notifications screen -->
+    <string name="notification_all_apps_screen_purpose" translatable="false">Displays the list of apps for which notification permissions and channels can be managed.</string>
+
     <!-- Notifications > App notifications > [App] -->
     <string name="app_notifications_screen_purpose" translatable="false">Allows the user to manage permissions and other settings related to a specific app\'s usage of notifications.</string>
     <string name="app_notifications_allow" translatable="false">Controls whether the app is allowed to post notifications.</string>
