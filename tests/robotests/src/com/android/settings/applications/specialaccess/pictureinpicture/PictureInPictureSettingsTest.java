@@ -136,7 +136,7 @@ public class PictureInPictureSettingsTest {
         mProfileUserPackages.add(profileP3);
 
         List<Pair<ApplicationInfo, Integer>> apps = mFragment.collectPipApps(PRIMARY_USER_ID);
-        apps.sort(new PictureInPictureSettings.AppComparator(null));
+        apps.sort(new PictureInPictureSettings.AppComparator(mPackageManager));
         assertThat(isOrdered(apps, primaryP1, profileP1, primaryP2, profileP2, primaryP3)).isTrue();
     }
 
