@@ -263,6 +263,52 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
                 mContext.getResources().getString(R.string.provide_current_sim_pin_title));
     }
 
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void setChecked_enableOnInsecureDevice_nullSubscriptionInfo() {
+        configureControllerForUiTest();
+
+        when(mSubscriptionManager.getActiveSubscriptionInfo(eq(SUBSCRIPTION_ID))).thenReturn(null);
+        when(mKeyguardManager.isDeviceSecure()).thenReturn(false);
+
+        mController.setChecked(true);
+        shadowOf(Looper.getMainLooper()).idle();
+
+
+        AlertDialog alertDialog = getLatestAlertDialog();
+        assertThat(alertDialog.isShowing()).isTrue();
+        ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
+        assertThat(shadowDialog.getMessage()).isEqualTo(
+                mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getTitle()).isEqualTo(
+                mContext.getResources().getString(R.string.provide_current_sim_pin_title));
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void setChecked_enableOnInsecureDevice_eSIM() {
+        configureControllerForUiTest();
+
+        SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder(mSubscriptionInfo);
+        builder.setEmbedded(true);
+        when(mSubscriptionManager.getActiveSubscriptionInfo(eq(SUBSCRIPTION_ID))).thenReturn(
+                builder.build());
+        when(mKeyguardManager.isDeviceSecure()).thenReturn(false);
+
+        mController.setChecked(true);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        AlertDialog alertDialog = getLatestAlertDialog();
+        assertThat(alertDialog.isShowing()).isTrue();
+        ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
+        assertThat(shadowDialog.getMessage()).isEqualTo(
+                mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getTitle()).isEqualTo(
+                mContext.getResources().getString(R.string.provide_current_sim_pin_title));
+    }
+
     private void configureControllerForUiTest() {
         Bundle stateBundle = getBundleForState(
                 SimPinProtectionToggleController.EnrollmentState.ENROLL_TO_MANUAL_PIN_MANAGEMENT);
