@@ -202,13 +202,9 @@ open class SupervisionWebContentFiltersScreen : PreferenceScreenMixin, Preferenc
                 val packageName = supportedApp.packageName
                 if (packageName != null) {
                     try {
-                        SupervisionSupportedAppPreference(
-                                supportedApp.title,
-                                supportedApp.summary,
-                                packageName,
-                            )
-                            .createWidget(context)
-                            .let { addPreference(it) }
+                        SupervisionSupportedAppPreference(supportedApp).createWidget(context).let {
+                            addPreference(it)
+                        }
                     } catch (e: NameNotFoundException) {
                         Log.d(TAG, "Package not found for supported app, skipping: $packageName", e)
                     }
