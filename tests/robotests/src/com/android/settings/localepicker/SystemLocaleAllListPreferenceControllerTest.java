@@ -87,7 +87,7 @@ public class SystemLocaleAllListPreferenceControllerTest {
     private PreferenceScreen mPreferenceScreen;
     private SystemLocaleAllListPreferenceController mController;
     private List<LocaleStore.LocaleInfo> mLocaleList;
-    private Map<String, Preference> mPreferences = new ArrayMap<>();
+    private Map<String, LocalePreference> mPreferences = new ArrayMap<>();
     @Mock
     private IActivityManager mActivityService;
     @Mock

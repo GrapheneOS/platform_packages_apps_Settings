@@ -145,9 +145,10 @@ public class AppLocaleSuggestedListPreferenceController extends
         }
         for (LocaleStore.LocaleInfo locale : localeInfoList) {
             if (mIsNumberingSystemMode || mIsCountryMode) {
-                Preference pref = existingSuggestedPreferences.remove(locale.getId());
+                LocalePreference pref = (LocalePreference) existingSuggestedPreferences.remove(
+                        locale.getId());
                 if (pref == null) {
-                    pref = new Preference(mContext);
+                    pref = new LocalePreference(mContext);
                     setupPreference(pref, locale);
                     mPreferenceCategory.addPreference(pref);
                 }
@@ -172,7 +173,13 @@ public class AppLocaleSuggestedListPreferenceController extends
                 : locale.getFullNameNative();
         if (pref instanceof SelectorWithWidgetPreference) {
             ((SelectorWithWidgetPreference) pref).setChecked(locale.isAppCurrentLocale());
+            ((SelectorWithWidgetPreference) pref).setTextLocale(locale.getLocale());
         }
+
+        if (pref instanceof LocalePreference) {
+            ((LocalePreference) pref).setTextLocale(locale.getLocale());
+        }
+
         pref.setTitle(locale.isSystemLocale()
                 ? mContext.getString(R.string.preference_of_system_locale_summary)
                 : localeName);
