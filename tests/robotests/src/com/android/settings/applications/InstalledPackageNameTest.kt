@@ -29,8 +29,10 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.types.clearCache
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.preference.PreferenceFragment
+import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.runBlocking
@@ -65,11 +67,15 @@ class InstalledPackageNameTest {
         }
         val userManager = context.getSystemService(UserManager::class.java)!!
         shadowUserManager = Shadow.extract(userManager)
+        clearCache()
+        AppListRepositoryImpl.useCaching = false
     }
 
     @After
     fun cleanUp() {
         ShadowUserManager.reset()
+        clearCache()
+        AppListRepositoryImpl.useCaching = false
     }
 
     @Test
@@ -78,12 +84,12 @@ class InstalledPackageNameTest {
     }
 
     @Test
-    fun whenExcluseSystemIsFalse_returnsKeyWithNoPermissionsAndAllApps() {
+    fun whenExcludeSystemIsFalse_returnsKeyWithNoPermissionsAndAllApps() {
         assertThat(InstalledPackageName(excludeSystemApps = false).getKey()).isEqualTo("InstalledPackageName:no-permissions:all")
     }
 
     @Test
-    fun whenExcluseSystemIsTrueAndPermissionsAreGiven_returnsKeyWithCorrectPermissionsAndAllApps() {
+    fun whenExcludeSystemIsTrueAndPermissionsAreGiven_returnsKeyWithCorrectPermissionsAndAllApps() {
         assertThat(
             InstalledPackageName(
                 heldPermissions = arrayOf(
