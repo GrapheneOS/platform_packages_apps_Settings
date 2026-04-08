@@ -34,7 +34,6 @@ import androidx.preference.Preference;
 
 import com.android.server.notification.Flags;
 import com.android.settings.core.BasePreferenceController;
-import com.android.settings.testutils.shadow.ShadowSystemSettings;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -44,7 +43,6 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
-import org.robolectric.annotation.Config;
 
 @RunWith(RobolectricTestRunner.class)
 public class PoliteNotifWorkProfileToggleControllerTest {
@@ -114,7 +112,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownEnabled_enabledForWorkProfile_shouldReturnTrue() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, ON,
@@ -123,7 +120,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownDisabled_enabledForWorkProfile_shouldReturnFalse() {
         setCoolDownEnabled(false);
         assertThat(isCoolDownEnabled()).isFalse();
@@ -134,7 +130,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownEnabled_disabledForWorkProfile_shouldReturnFalse() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, OFF,
@@ -143,7 +138,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     @EnableFlags(Flags.FLAG_POLITE_NOTIFICATIONS)
     public void isChecked_coolDownEnabled_noWorkProfile_shouldReturnFalse() {
         when(mAudioHelper.getManagedProfileId(any())).thenReturn(UserHandle.USER_NULL);
@@ -154,7 +148,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void setChecked_coolDownEnabled_setTrue_shouldEnablePoliteNotifForWorkProfile() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, OFF,
@@ -166,7 +159,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void setChecked_coolDownEnabled_setFalse_shouldDisablePoliteNotifForWorkProfile() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, ON,
