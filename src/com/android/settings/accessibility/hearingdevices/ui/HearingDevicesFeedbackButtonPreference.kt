@@ -59,12 +59,7 @@ class HearingDevicesFeedbackButtonPreference(feedbackManagerProvider: () -> Feed
                     FeedbackManager(context, getPageIdForLatestUserType(context)).takeIf {
                         it.isAvailable
                     } ?: feedbackManager
-                view.context.startActivityForResult(
-                    key,
-                    manager.getFeedbackIntent(),
-                    /* requestCode= */ 0,
-                    /* options= */ null,
-                )
+                manager.launchFeedbackIntent(view.context, key)
             }
         }
     }

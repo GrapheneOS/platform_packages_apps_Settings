@@ -16,11 +16,10 @@
 
 package com.android.settings.accessibility
 
-import android.app.Application
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
-import androidx.fragment.app.testing.EmptyFragmentActivity
+import androidx.fragment.app.FragmentActivity
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
@@ -33,17 +32,23 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.kotlin.any
+import org.mockito.kotlin.eq
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.verify
+import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
-import org.robolectric.Shadows
 import org.robolectric.Shadows.shadowOf
 
 @RunWith(RobolectricTestRunner::class)
 class FeedbackButtonPreferenceControllerTest {
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val shadowPackageManager = shadowOf(context.packageManager)
-    private var activityScenario: ActivityScenario<EmptyFragmentActivity>? = null
+    private var activityScenario: ActivityScenario<FragmentActivity>? = null
     private val preferenceManager = PreferenceManager(context)
     private val preferenceScreen = preferenceManager.createPreferenceScreen(context)
+    private val feedbackManager: FeedbackManager = mock()
     private lateinit var preference: ButtonPreference
     private lateinit var controller: FeedbackButtonPreferenceController
 
@@ -54,7 +59,8 @@ class FeedbackButtonPreferenceControllerTest {
 
     @Test
     fun getAvailabilityStatus_whenInSetupWizard_returnUnavailable() {
-        setUp(/* inSetupWizard= */ true, PACKAGE_NAME)
+        setUp(/* inSetupWizard= */ true)
+        whenever(feedbackManager.isAvailable).thenReturn(true)
 
         assertThat(controller.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
     }
@@ -62,36 +68,35 @@ class FeedbackButtonPreferenceControllerTest {
     @Test
     fun getAvailabilityStatus_whenNotInSetupWizardAndNoValidProvider_returnUnavailable() {
         setUp(/* inSetupWizard= */ false)
+        whenever(feedbackManager.isAvailable).thenReturn(false)
 
         assertThat(controller.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
     }
 
     @Test
     fun getAvailabilityStatus_whenNotInSetupWizardAndHasValidProvider_returnAvailable() {
-        setUp(/* inSetupWizard= */ false, PACKAGE_NAME)
+        setUp(/* inSetupWizard= */ false)
+        whenever(feedbackManager.isAvailable).thenReturn(true)
 
         assertThat(controller.availabilityStatus).isEqualTo(AVAILABLE)
     }
 
     @Test
-    fun performClick_shouldStartBugReportIntent() {
-        setUp(/* inSetupWizard= */ false, PACKAGE_NAME)
+    fun performClick_shouldCallLaunchFeedbackIntent() {
+        setUp(/* inSetupWizard= */ false)
+        whenever(feedbackManager.isAvailable).thenReturn(true)
 
         preference.button.performClick()
 
-        val startedIntent = Shadows.shadowOf(context as Application?).nextStartedActivity
-        assertThat(startedIntent.getAction()).isEqualTo(Intent.ACTION_BUG_REPORT)
-        assertThat(startedIntent.getPackage()).isEqualTo(PACKAGE_NAME)
-        val extras = startedIntent.getExtras()!!
-        assertThat(extras.getString(FeedbackManager.CATEGORY_TAG_EXTRA)).isEqualTo(CATEGORY_TAG)
-        assertThat(extras.getString(FeedbackManager.TRIGGER_ID_EXTRA)).isEqualTo(TRIGGER_ID)
+        verify(feedbackManager).launchFeedbackIntent(any(), eq(KEY))
     }
 
-    private fun setUp(inSetupWizard: Boolean = false, reporterPackage: String = "") {
-        var newContext: Context = createContext(inSetupWizard)
-        controller = FeedbackButtonPreferenceController(newContext, KEY)
-        controller.initialize(FeedbackManager(reporterPackage, CATEGORY_TAG, TRIGGER_ID))
-        preference = ButtonPreference(newContext)
+    private fun setUp(inSetupWizard: Boolean = false) {
+        val activityContext: Context = createContext(inSetupWizard)
+
+        controller = FeedbackButtonPreferenceController(activityContext, KEY)
+        controller.initialize(feedbackManager)
+        preference = ButtonPreference(activityContext)
         preference.setKey(KEY)
         preferenceScreen.addPreference(preference)
         controller.displayPreference(preferenceScreen)
@@ -100,10 +105,10 @@ class FeedbackButtonPreferenceControllerTest {
 
     private fun createContext(inSetupWizard: Boolean = false): Context {
         shadowPackageManager.addActivityIfNotPresent(
-            ComponentName(context, EmptyFragmentActivity::class.java)
+            ComponentName(context, FragmentActivity::class.java)
         )
         var startedActivity: Context? = null
-        val intent = Intent(context, EmptyFragmentActivity::class.java)
+        val intent = Intent(context, FragmentActivity::class.java)
         if (inSetupWizard) {
             intent.putExtra(EXTRA_IS_SETUP_FLOW, inSetupWizard)
         }
@@ -114,8 +119,5 @@ class FeedbackButtonPreferenceControllerTest {
 
     companion object {
         private const val KEY = "test_key"
-        private const val PACKAGE_NAME = "android"
-        private const val CATEGORY_TAG = "category tag"
-        private const val TRIGGER_ID = "trigger id"
     }
 }

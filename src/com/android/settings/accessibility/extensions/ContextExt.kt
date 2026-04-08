@@ -18,6 +18,7 @@ package com.android.settings.accessibility.extensions
 
 import android.app.Activity
 import android.content.Context
+import android.content.ContextWrapper
 import android.content.pm.PackageManager
 import android.os.PowerManager
 import com.android.internal.R
@@ -29,8 +30,12 @@ fun Context.isWindowMagnificationSupported(): Boolean {
 }
 
 fun Context.isInSetupWizard(): Boolean {
-    if (this is Activity) {
-        return SetupWizardHelper.isAnySetupWizard(intent)
+    var context = this
+    while (context is ContextWrapper) {
+        if (context is Activity) {
+            return SetupWizardHelper.isAnySetupWizard(context.intent)
+        }
+        context = context.baseContext
     }
     return false
 }

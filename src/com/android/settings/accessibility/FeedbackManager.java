@@ -76,6 +76,33 @@ public class FeedbackManager {
     }
 
     /**
+     * Launches the feedback reporter intent.
+     *
+     * Checks {@code R.bool.config_launch_feedback_reporter_in_new_task} to determine whether
+     * to launch the intent in a new task or fall back to the default
+     * {@code startActivityForResult}.
+     *
+     * @param context The context.
+     * @param preferenceKey The unique preference key.
+     */
+    public void launchFeedbackIntent(@NonNull Context context, @NonNull String preferenceKey) {
+        if (!isAvailable()) {
+            return;
+        }
+
+        final Intent intent = getFeedbackIntent();
+        boolean launchInNewTask = context.getResources().getBoolean(
+                com.android.settings.R.bool.config_launch_feedback_reporter_in_new_task);
+
+        if (launchInNewTask) {
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            context.startActivity(intent);
+        } else {
+            context.startActivityForResult(preferenceKey, intent, 0, null);
+        }
+    }
+
+    /**
      * Returns an {@link Intent} designed to launch the configured feedback activity and initiate
      * the feedback process.
      *

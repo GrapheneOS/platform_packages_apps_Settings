@@ -18,6 +18,7 @@ package com.android.settings.accessibility
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import androidx.annotation.VisibleForTesting
 import androidx.preference.PreferenceScreen
 import com.android.settingslib.bluetooth.hearingdevices.metrics.HearingDeviceStatsLogUtils
 import com.android.settingslib.bluetooth.hearingdevices.metrics.HearingDeviceStatsLogUtils.HistoryType
@@ -28,7 +29,7 @@ import com.android.settingslib.widget.ButtonPreference
  * hearing devices. This class extends [FeedbackButtonPreferenceController] then sets the feedback
  * page ID based on the type of hearing aid that was most recently used (ASHA or LE Audio).
  */
-class HearingDevicesFeedbackButtonPreferenceController(context: Context, prefKey: String) :
+open class HearingDevicesFeedbackButtonPreferenceController(context: Context, prefKey: String) :
     FeedbackButtonPreferenceController(context, prefKey) {
 
     /**
@@ -45,17 +46,17 @@ class HearingDevicesFeedbackButtonPreferenceController(context: Context, prefKey
                 // wait until the user clicks feedback button to have a new FeedbackManager.
                 // Fallback to the parent's manager if the one with custom pageId is not available.
                 val manager =
-                    FeedbackManager(context, getPageIdForLatestUserType(context)).takeIf {
+                    createFeedbackManager(getPageIdForLatestUserType(context)).takeIf {
                         it.isAvailable
                     } ?: getFeedbackManager()
-                view.context.startActivityForResult(
-                    mPreferenceKey,
-                    manager?.getFeedbackIntent(),
-                    /* requestCode= */ 0,
-                    /* options= */ null,
-                )
+                manager?.launchFeedbackIntent(view.context, mPreferenceKey)
             }
         }
+    }
+
+    @VisibleForTesting
+    open fun createFeedbackManager(pageId: Int): FeedbackManager {
+        return FeedbackManager(mContext, pageId)
     }
 
     /**

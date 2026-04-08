@@ -65,12 +65,7 @@ open class FeedbackButtonPreferenceController(context: Context, prefKey: String)
         buttonPreference?.apply {
             order = Integer.MAX_VALUE
             setOnClickListener { view ->
-                view.context.startActivityForResult(
-                    mPreferenceKey,
-                    feedbackManager?.getFeedbackIntent(),
-                    /* requestCode= */ 0,
-                    /* options= */ null,
-                )
+                feedbackManager?.launchFeedbackIntent(view.context, mPreferenceKey)
             }
         }
     }

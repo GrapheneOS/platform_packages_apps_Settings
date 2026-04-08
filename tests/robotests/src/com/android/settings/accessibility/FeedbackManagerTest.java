@@ -20,12 +20,20 @@ import static com.android.settings.accessibility.FeedbackManager.TRIGGER_ID_EXTR
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.robolectric.Shadows.shadowOf;
+
+import android.app.Activity;
+import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 
+import androidx.fragment.app.FragmentActivity;
+
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.android.controller.ActivityController;
 
 /** Tests for {@link FeedbackManager}. */
 @RunWith(RobolectricTestRunner.class)
@@ -34,6 +42,7 @@ public class FeedbackManagerTest {
     private static final String PACKAGE_NAME = "test.feedback.package";
     private static final String DEFAULT_CATEGORY = "default category";
     private static final String DEFAULT_TRIGGER_ID = "default triggerId";
+    private static final String KEY = "test_key";
 
     @Test
     public void isAvailable_withValidParams_returnsTrue() {
@@ -73,5 +82,60 @@ public class FeedbackManagerTest {
         assertThat(extras).isNotNull();
         assertThat(extras.getString(CATEGORY_TAG_EXTRA)).isEqualTo(DEFAULT_CATEGORY);
         assertThat(extras.getString(TRIGGER_ID_EXTRA)).isEqualTo(DEFAULT_TRIGGER_ID);
+    }
+
+    @Test
+    public void launchFeedbackIntent_whenNotAvailable_doesNothing() {
+        FeedbackManager feedbackManager = new FeedbackManager(null, null, null);
+        try (ActivityController<FragmentActivity> controller =
+                     Robolectric.buildActivity(FragmentActivity.class)) {
+            Activity activity = controller.setup().get();
+
+            feedbackManager.launchFeedbackIntent(activity, KEY);
+
+            assertThat(shadowOf(activity).getNextStartedActivity()).isNull();
+            assertThat(shadowOf(activity).getNextStartedActivityForResult()).isNull();
+        }
+    }
+
+    @Test
+    public void launchFeedbackIntent_whenAvailableAndLaunchInNewTaskFalse_callsStartActivityForResult() {
+        FeedbackManager feedbackManager =
+                new FeedbackManager(PACKAGE_NAME, DEFAULT_CATEGORY, DEFAULT_TRIGGER_ID);
+        try (ActivityController<FragmentActivity> controller =
+                     Robolectric.buildActivity(FragmentActivity.class)) {
+            Activity activity = controller.setup().get();
+            Context spiedContext =
+                    FeedbackTestUtils.INSTANCE.createSpiedContextWithFeedbackFlag(
+                            activity, /* launchInNewTask= */ false);
+
+            feedbackManager.launchFeedbackIntent(spiedContext, KEY);
+
+            Intent startedIntent = shadowOf(activity).getNextStartedActivityForResult().intent;
+            assertThat(startedIntent.getAction()).isEqualTo(Intent.ACTION_BUG_REPORT);
+            assertThat(startedIntent.getPackage()).isEqualTo(PACKAGE_NAME);
+            assertThat(startedIntent.getFlags() & Intent.FLAG_ACTIVITY_NEW_TASK).isEqualTo(0);
+        }
+    }
+
+    @Test
+    public void launchFeedbackIntent_whenAvailableAndLaunchInNewTaskTrue_callsStartActivity() {
+        FeedbackManager feedbackManager =
+                new FeedbackManager(PACKAGE_NAME, DEFAULT_CATEGORY, DEFAULT_TRIGGER_ID);
+        try (ActivityController<FragmentActivity> controller =
+                     Robolectric.buildActivity(FragmentActivity.class)) {
+            Activity activity = controller.setup().get();
+            Context spiedContext =
+                    FeedbackTestUtils.INSTANCE.createSpiedContextWithFeedbackFlag(
+                            activity, /* launchInNewTask= */ true);
+
+            feedbackManager.launchFeedbackIntent(spiedContext, KEY);
+
+            Intent startedIntent = shadowOf(activity).getNextStartedActivity();
+            assertThat(startedIntent.getAction()).isEqualTo(Intent.ACTION_BUG_REPORT);
+            assertThat(startedIntent.getPackage()).isEqualTo(PACKAGE_NAME);
+            assertThat(startedIntent.getFlags() & Intent.FLAG_ACTIVITY_NEW_TASK)
+                    .isEqualTo(Intent.FLAG_ACTIVITY_NEW_TASK);
+        }
     }
 }
