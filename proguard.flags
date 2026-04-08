@@ -79,7 +79,11 @@
 -keep class com.android.settings.media_drm.FakeFeatureFlagsImpl { *; }
 
 # Keep the device state AppFunction schema
+# Note that there may be class resolution discrepancies between the prebuilt
+# schema and platform appfunction libs. For now we suppress warnings to avoid
+# build breakage.
 -keep class com.google.android.appfunctions.schema.common.v1.devicestate.** { *; }
+-dontwarn com.google.android.appfunctions.**
 
 # Keep LockSettingsFeatureProvider used by reflection or test factories.
 -keep class com.android.settings.password.LockSettingsFeatureProvider { *; }
