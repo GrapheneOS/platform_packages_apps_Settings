@@ -94,7 +94,6 @@ android_library {
         "com.android.webapp.flags-aconfig-exported-java",
         "com_android_server_accessibility_flags_lib",
         "connectivity_flags_lib",
-        "net-utils-framework-common",
         "notification_flags_lib",
         "securebox",
         "//frameworks/libs/systemui:com_android_systemui_shared_flags_lib",
