@@ -26,7 +26,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.os.Bundle
-import android.os.PowerManager
 import android.os.UserManager
 import android.util.Log
 import com.android.settings.R
@@ -112,7 +111,9 @@ class BluetoothDevelopmentSettingsFragment :
     }
 
     override fun onRebootDialogConfirmed() {
-        context?.getSystemService(PowerManager::class.java)?.reboot(null)
+        use(A2dpHwOffloadPreferenceController::class.java)?.onRebootDialogConfirmed()
+        use(LeAudioHwOffloadPreferenceController::class.java)?.onRebootDialogConfirmed()
+        use(LeAudioModePreferenceController::class.java)?.onRebootDialogConfirmed()
     }
 
     override fun onRebootDialogCanceled() {

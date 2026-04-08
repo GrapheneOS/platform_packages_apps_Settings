@@ -17,18 +17,12 @@
 package com.android.settings.development.bluetooth
 
 import android.app.Application
-import android.content.Context
-import android.os.PowerManager
-import androidx.fragment.app.testing.FragmentScenario
 import androidx.test.core.app.ApplicationProvider
 import com.android.settingslib.development.DevelopmentSettingsEnabler
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.Mockito.mock
-import org.mockito.Mockito.verify
 import org.robolectric.RobolectricTestRunner
-import org.robolectric.Shadows
 
 @RunWith(RobolectricTestRunner::class)
 class BluetoothDevelopmentSettingsFragmentTest {
@@ -66,19 +60,5 @@ class BluetoothDevelopmentSettingsFragmentTest {
             BluetoothDevelopmentSettingsFragment.SEARCH_INDEX_DATA_PROVIDER
                 .createPreferenceControllers(context)
         assertThat(controllers).isNotEmpty()
-    }
-
-    @Test
-    fun onRebootDialogConfirmed_callsPowerManagerReboot() {
-        val powerManager = mock(PowerManager::class.java)
-        val shadowApplication = Shadows.shadowOf(context)
-        shadowApplication.setSystemService(Context.POWER_SERVICE, powerManager)
-
-        FragmentScenario.launch(BluetoothDevelopmentSettingsFragment::class.java).onFragment {
-            attachedFragment ->
-            attachedFragment.onRebootDialogConfirmed()
-
-            verify(powerManager).reboot(null)
-        }
     }
 }
