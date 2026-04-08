@@ -17,10 +17,7 @@
 package com.android.settings.display.darkmode
 
 import android.content.Context
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
-import android.view.accessibility.Flags
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.google.common.truth.Truth.assertThat
@@ -41,13 +38,6 @@ class DarkModeTopIntroPreferenceTest {
         assertThat(preference.key).isEqualTo("dark_ui_top_intro")
     }
 
-    @DisableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
-    @Test
-    fun getTitle_withoutForceInvert() {
-        assertThat(preference.getTitle(context)).isEqualTo(context.getString(R.string.dark_ui_text))
-    }
-
-    @EnableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
     @Test
     fun getTitle_withForceInvert() {
         assertThat(preference.getTitle(context))

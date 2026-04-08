@@ -20,7 +20,6 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.icu.text.MessageFormat
 import android.view.View
-import android.view.accessibility.Flags
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.core.SubSettingLauncher
@@ -70,10 +69,8 @@ class DarkModeCustomModesFooterPreference :
                 .launch()
         }
         footerPreference.setLearnMoreText(context.getString(R.string.dark_ui_modes_footer_action))
-        if (Flags.forceInvertColor()) {
-            footerPreference.setIconVisibility(View.GONE)
-            footerPreference.order = DarkModePreferenceOrderUtil.Order.MODES_FOOTER.value
-        }
+        footerPreference.setIconVisibility(View.GONE)
+        footerPreference.order = DarkModePreferenceOrderUtil.Order.MODES_FOOTER.value
     }
 
     companion object {
