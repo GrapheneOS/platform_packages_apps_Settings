@@ -155,15 +155,20 @@
         <attr name="textOff" format="reference" />
     </declare-styleable>
 
+    <attr name="iconStart" format="reference" />
+    <attr name="iconStartContentDescription" format="reference" />
+    <attr name="iconEnd" format="reference" />
+    <attr name="iconEndContentDescription" format="reference" />
+
     <!-- For LabeledSeekBarPreference -->
     <declare-styleable name="LabeledSeekBarPreference">
         <attr name="textStart" format="reference" />
         <attr name="textEnd" format="reference" />
         <attr name="tickMark" format="reference" />
-        <attr name="iconStart" format="reference" />
-        <attr name="iconEnd" format="reference" />
-        <attr name="iconStartContentDescription" format="reference" />
-        <attr name="iconEndContentDescription" format="reference" />
+        <attr name="iconStart" />
+        <attr name="iconEnd" />
+        <attr name="iconStartContentDescription"/>
+        <attr name="iconEndContentDescription" />
     </declare-styleable>
 
     <declare-styleable name="TintDrawable">
@@ -219,9 +224,9 @@
         <attr name="updatesContinuously" format="boolean" />
         <attr name="seekBarIncrement" format="integer" />
         <attr name="showSliderValue" format="boolean" />
-        <attr name="iconStart" format="reference" />
-        <attr name="iconStartContentDescription" format="reference" />
-        <attr name="iconEnd" format="reference" />
-        <attr name="iconEndContentDescription" format="reference" />
+        <attr name="iconStart" />
+        <attr name="iconStartContentDescription" />
+        <attr name="iconEnd" />
+        <attr name="iconEndContentDescription" />
     </declare-styleable>
 </resources>
