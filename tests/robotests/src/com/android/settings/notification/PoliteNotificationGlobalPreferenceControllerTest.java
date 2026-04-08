@@ -27,7 +27,6 @@ import android.provider.Settings;
 
 import com.android.server.notification.Flags;
 import com.android.settings.core.BasePreferenceController;
-import com.android.settings.testutils.shadow.ShadowSystemSettings;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -36,7 +35,6 @@ import org.junit.runner.RunWith;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
-import org.robolectric.annotation.Config;
 
 @RunWith(RobolectricTestRunner.class)
 public class PoliteNotificationGlobalPreferenceControllerTest {
@@ -76,13 +74,11 @@ public class PoliteNotificationGlobalPreferenceControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownEnabled_shouldReturnTrue() {
         assertThat(mController.isChecked()).isTrue();
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownDisabled_shouldReturnFalse() {
         setCoolDownEnabled(false);
         assertThat(isCoolDownEnabled()).isFalse();
@@ -90,7 +86,6 @@ public class PoliteNotificationGlobalPreferenceControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void setChecked_setTrue_shouldEnableCoolDown() {
         setCoolDownEnabled(false);
         assertThat(isCoolDownEnabled()).isFalse();
@@ -100,7 +95,6 @@ public class PoliteNotificationGlobalPreferenceControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void setChecked_setFalse_shouldDisableCoolDown() {
         assertThat(isCoolDownEnabled()).isTrue();
 
