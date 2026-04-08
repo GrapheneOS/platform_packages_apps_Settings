@@ -97,3 +97,10 @@ flag {
     description: "Controls whether to allow renaming via the PublicVolumeSettings fragment"
     bug: "350615090"
 }
+
+flag {
+    name: "enable_search_in_primary_pane"
+    namespace: "android_settings"
+    description: "Controls whether to enable launching search activity in the primary pane on larger screens."
+    bug: "493634729"
+}
