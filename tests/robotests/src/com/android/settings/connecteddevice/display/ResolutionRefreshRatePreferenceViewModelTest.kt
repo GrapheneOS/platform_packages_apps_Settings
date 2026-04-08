@@ -331,6 +331,24 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
+    fun displayUpdate_whileResolutionSelected_doesNotResetPendingMode() {
+        setupViewModel()
+        val initialMode = externalDisplay.mode!!
+        val newResolutionItem = ResolutionItem(physicalWidth = 640, physicalHeight = 480)
+
+        // 1. User selects a different resolution
+        viewModel.onResolutionSelected(newResolutionItem)
+        assertThat(viewModel.uiState.value!!.pendingMode.modeId).isNotEqualTo(initialMode.modeId)
+        assertThat(viewModel.uiState.value!!.pendingMode.physicalWidth).isEqualTo(640)
+
+        // 2. A background display update occurs (e.g. minor refresh rate flip)
+        mListener.update(EXTERNAL_DISPLAY_ID)
+
+        // 3. Verify that the pending selection STAYS as what the user selected
+        assertThat(viewModel.uiState.value!!.pendingMode.physicalWidth).isEqualTo(640)
+    }
+
+    @Test
     fun onResolutionSelected_withDuplicateRefreshRates_deduplicatesRefreshRateItems() {
         // Setup modes with duplicate refresh rates for the same resolution.
         // This simulates a scenario where a display might report multiple modes (e.g., HDR and
