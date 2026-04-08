@@ -259,7 +259,9 @@ open class SupervisionDashboardScreen :
                     {
                         +SupervisionPromoFooterPreference(supervisionClient) order 30
                     }
-                +SupervisionAocFooterPreference(supervisionClient) order 400
+                +SupervisionAocFooterPreference(
+                    preferenceDataProvider = supervisionClient,
+                    isSupervisorAccountProvider = supervisionClient) order 400
             } else {
                 +UntitledPreferenceCategoryMetadata(
                     key = "footer_group",
@@ -267,7 +269,9 @@ open class SupervisionDashboardScreen :
                 ) order 300 +=
                     {
                         +SupervisionPromoFooterPreference(supervisionClient) order 30
-                        +SupervisionAocFooterPreference(supervisionClient) order 40
+                        +SupervisionAocFooterPreference(
+                            preferenceDataProvider = supervisionClient,
+                            isSupervisorAccountProvider = supervisionClient) order 40
                     }
             }
         }
