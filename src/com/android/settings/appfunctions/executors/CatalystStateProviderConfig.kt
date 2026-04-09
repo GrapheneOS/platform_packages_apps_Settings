@@ -96,6 +96,7 @@ import com.android.settings.connecteddevice.stylus.StylusUsiDetailsApiScreen
 import com.android.settings.connecteddevice.usb.UsbDetailsApiScreen
 import com.android.settings.datausage.AppDataUsageScreenApi
 import com.android.settings.datausage.BillingCycleScreen
+import com.android.settings.datausage.BillingCycleScreenApi
 import com.android.settings.datausage.DataSaverScreen
 import com.android.settings.datausage.DataUsageAppDetailScreen
 import com.android.settings.datausage.DataUsageListScreen
@@ -213,7 +214,6 @@ import com.android.settings.spa.app.appcompat.UserAspectRatioAppsApiScreen
 import com.android.settings.spa.app.battery.AppBatteryUsageListApiScreen
 import com.android.settings.spa.app.catalyst.AllAppsScreen
 import com.android.settings.spa.app.catalyst.AppInfoScreen
-import com.android.settings.spa.app.catalyst.AppInfoScreenApiFirst
 import com.android.settings.spa.app.catalyst.AppInfoStorageScreen
 import com.android.settings.spa.app.catalyst.AppStorageAppListScreen
 import com.android.settings.spa.app.specialaccess.LongBackgroundTasksAppsApiScreen
@@ -276,7 +276,10 @@ fun getSettingsCatalystConfig() = CatalystConfig(screenConfigs = getCatalystScre
 
 private fun getCatalystScreenConfigs() =
     listOf(
-        PerScreenCatalystConfig(enabled = true, screenKey = NumberingSystemLocaleListApiFirstScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = NumberingSystemLocaleListApiFirstScreen.KEY,
+        ),
         PerScreenCatalystConfig(enabled = true, screenKey = WifiNetworkDetailsScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DarkModeScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DarkModeApiFirstScreen.KEY),
@@ -699,6 +702,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = BillingCycleScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = BillingCycleScreenApi.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = GestureSettingsApiScreen.KEY),
