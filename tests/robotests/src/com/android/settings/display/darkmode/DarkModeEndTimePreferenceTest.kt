@@ -20,8 +20,6 @@ import android.app.TimePickerDialog
 import android.app.UiModeManager
 import android.content.Context
 import android.os.PowerManager
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.testing.launchFragment
@@ -29,7 +27,6 @@ import androidx.lifecycle.Lifecycle
 import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.AccessibilityTestUtils.assertDialogShown
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.datastore.SettingsSecureStore
@@ -176,24 +173,14 @@ class DarkModeEndTimePreferenceTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOff_PowerSaveTrue_isTrue() {
-        shadowPowerManager.setIsPowerSaveMode(true)
-
-        assertThat(preference.isEnabled(context)).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOn_PowerSaveFalse_isTrue() {
+    fun isEnabled_PowerSaveFalse_isTrue() {
         shadowPowerManager.setIsPowerSaveMode(false)
 
         assertThat(preference.isEnabled(context)).isTrue()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOn_PowerSaveTrue_isFalse() {
+    fun isEnabled_PowerSaveTrue_isFalse() {
         shadowPowerManager.setIsPowerSaveMode(true)
 
         assertThat(preference.isEnabled(context)).isFalse()

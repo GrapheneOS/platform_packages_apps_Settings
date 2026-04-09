@@ -23,7 +23,6 @@ import android.content.Context
 import android.os.PowerManager
 import android.provider.Settings
 import com.android.settings.R
-import com.android.settings.accessibility.Flags as AccFlags
 import com.android.settings.flags.Flags
 import com.android.settings.fuelgauge.batterysaver.BatterySaverPreference
 import com.android.settings.fuelgauge.batterysaver.BatterySaverScreen
@@ -51,20 +50,6 @@ class DarkModeApiFirstScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.api_dark_theme_screen_preconditions) {
-            val isScreenPrecondition =
-                if (AccFlags.allowToEnterDarkThemeSettingsWhenBatterySaver()) true
-                else !context.isPowerSaveMode()
-            if (isScreenPrecondition) {
-                Allowed
-            } else {
-                InvalidPreference(
-                    otherPreferenceScreenKey = BatterySaverScreen.KEY,
-                    otherPreferenceKey = "battery_saver",
-                    reason = R.string.api_dark_theme_screen_invalid_preference,
-                )
-            }
-        }
         preference(
             key = RADIO_PREFERENCE_KEY,
             purpose = R.string.dark_theme_mode_selector_purpose,
@@ -226,6 +211,7 @@ class DarkModeApiFirstScreen :
             getSystemService(PowerManager::class.java)?.isPowerSaveMode == true
     }
 }
+
 // LINT.ThenChange(DarkModeScreen.kt,
 //                 StandardDarkModeSelectorPreference.kt,
 //                 ExpandedDarkModeSelectorPreference.kt,

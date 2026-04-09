@@ -18,12 +18,9 @@ package com.android.settings.display.darkmode
 
 import android.content.Context
 import android.os.PowerManager
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
@@ -54,26 +51,9 @@ class DarkModeMainSwitchPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOn_isTrue() {
+    fun isEnabled_powerSaveModeOn_isTrue() {
         shadowPowerManager.setIsPowerSaveMode(true)
 
         assertThat(mainSwitchPreference.isEnabled(context)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOff_PowerSaveFalse_isTrue() {
-        shadowPowerManager.setIsPowerSaveMode(false)
-
-        assertThat(mainSwitchPreference.isEnabled(context)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOff_PowerSaveTrue_isFalse() {
-        shadowPowerManager.setIsPowerSaveMode(true)
-
-        assertThat(mainSwitchPreference.isEnabled(context)).isFalse()
     }
 }

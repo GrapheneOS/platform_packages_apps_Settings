@@ -27,7 +27,6 @@ import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.Settings.DarkThemeSettingsActivity
 import com.android.settings.accessibility.FeedbackManager
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.ForceInvertSurveyButtonPreference
 import com.android.settings.accessibility.shared.ui.FeedbackButtonPreference
 import com.android.settings.contract.KEY_DARK_THEME
@@ -53,7 +52,6 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
@@ -142,12 +140,10 @@ abstract class BaseDarkModeScreen(context: Context, val isUiOnly: Boolean) :
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
         if (preference is DarkModePreference) preference.setCatalystEnabled(true)
-        if (Flags.allowToEnterDarkThemeSettingsWhenBatterySaver()) {
-            (preference as? PrimarySwitchPreference)?.apply {
-                // Disable the switch during power save mode, but allow users to enter the Settings
-                // page for the Dark theme option selection.
-                isSwitchEnabled = !context.isPowerSaveMode()
-            }
+        (preference as? PrimarySwitchPreference)?.apply {
+            // Disable the switch during power save mode, but allow users to enter the Settings
+            // page for the Dark theme option selection.
+            isSwitchEnabled = !context.isPowerSaveMode()
         }
     }
 
@@ -168,27 +164,7 @@ abstract class BaseDarkModeScreen(context: Context, val isUiOnly: Boolean) :
         }
     }
 
-    override fun isEnabled(context: Context) =
-        if (Flags.allowToEnterDarkThemeSettingsWhenBatterySaver()) {
-            true
-        } else {
-            !context.isPowerSaveMode()
-        }
-
-    override fun getEnabledDescription() =
-        if (Flags.allowToEnterDarkThemeSettingsWhenBatterySaver()) {
-            "Always enabled."
-        } else {
-            "Battery saver must be turned off."
-        }
-
-    override fun getEnabledStability() =
-        if (Flags.allowToEnterDarkThemeSettingsWhenBatterySaver())
-            PreconditionStability.STABLE_UNTIL_APK_UPDATE
-        else PreconditionStability.UNSTABLE
-
-    override fun isIndexable(context: Context) =
-        Flags.allowToEnterDarkThemeSettingsWhenBatterySaver() || !context.isPowerSaveMode()
+    override fun isIndexable(context: Context) = true
 
     override fun getSummary(context: Context): CharSequence? {
         val active = darkModeStorage.getBoolean(key) == true
