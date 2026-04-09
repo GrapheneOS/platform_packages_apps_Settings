@@ -50,7 +50,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
 import com.android.settingslib.flags.Flags as SettingsLibFlags
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
@@ -61,6 +60,7 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(HearingDevicesScreen.KEY)
@@ -197,6 +197,18 @@ open class HearingDevicesScreen(context: Context) :
                         R.string.hearing_device_ringtone_alarm_routing_purpose,
                         HearingAidAudioRoutingConstants.RINGTONE_ROUTING_ATTRIBUTES,
                     )
+                    if (Flags.hearingDevicesGranularOutputRoutingMedia()) {
+                        +HearingDeviceAudioRoutingSwitchPreference(
+                            context,
+                            "hearing_device_media_routing",
+                            Settings.Secure.HEARING_AID_MEDIA_ROUTING,
+                            R.string.accessibility_hearing_device_media_routing_title,
+                            R.string.accessibility_hearing_device_routing_hearing_device_summary,
+                            R.string.accessibility_hearing_device_routing_device_speaker_summary,
+                            R.string.hearing_device_media_routing_purpose,
+                            HearingAidAudioRoutingConstants.MEDIA_ROUTING_ATTRIBUTES,
+                        )
+                    }
                 }
             }
             +HearingDeviceOptionsPreferenceCategory() += {
@@ -282,7 +294,7 @@ open class HearingDevicesScreen(context: Context) :
 
         override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+        override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
         override fun isAvailable(context: Context): Boolean =
             SettingsLibFlags.hearingDevicesGranularOutputRouting()

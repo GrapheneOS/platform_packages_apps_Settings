@@ -274,6 +274,7 @@
     <string name="hearing_device_audio_routing_purpose" translatable="false">Configures which audio types are routed to the hearing device.</string>
     <string name="hearing_device_notification_routing_purpose" translatable="false">Whether notification sounds should be played through connected hearing devices.</string>
     <string name="hearing_device_ringtone_alarm_routing_purpose" translatable="false">Whether ringtones and alarm sounds should be played through both the hearing devices and the phone speaker.</string>
+    <string name="hearing_device_media_routing_purpose" translatable="false">Whether media sounds should be played through connected hearing devices.</string>
     <string name="available_hearing_devices_purpose" translatable="false">Displays a list of hearing devices that are currently connected.</string>
     <string name="hearing_devices_feedback_purpose" translatable="false">Allows the user to send feedback about their experience with hearing devices.</string>
     <string name="hearing_aid_purpose" translatable="false">Whether to enable hearing aid compatibility to improve audio quality for telecoils and reduce interference.</string>
