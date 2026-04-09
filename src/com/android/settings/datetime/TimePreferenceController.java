@@ -69,7 +69,7 @@ public class TimePreferenceController extends BasePreferenceController
     public void updateState(Preference preference) {
         super.updateState(preference);
         if (Flags.policyStreamliningAutoTime()) {
-            DateTimePolicyHelper.checkAutoTimePolicyAndSetDisabled(mContext, preference);
+            DateTimePolicyHelper.checkAutoTimePolicyAndSetDisabledIfRequired(mContext, preference);
         }
 
         if (preference instanceof RestrictedPreference

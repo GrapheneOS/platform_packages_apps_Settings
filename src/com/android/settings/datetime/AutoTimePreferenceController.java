@@ -89,7 +89,7 @@ public class AutoTimePreferenceController extends TogglePreferenceController {
         super.updateState(preference);
         refreshSummary(preference);
         if (Flags.policyStreamliningAutoTime()) {
-            DateTimePolicyHelper.checkAutoTimePolicyAndSetDisabled(mContext, preference);
+            DateTimePolicyHelper.checkAutoTimePolicyAndSetDisabledIfRequired(mContext, preference);
         }
     }
 
