@@ -18,15 +18,18 @@ package com.android.settings.supervision
 import android.content.Context
 import android.text.Html
 import android.view.View
+import android.app.supervision.flags.Flags
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.supervision.ipc.PreferenceData
+import com.android.settings.supervision.ipc.SupervisionMessengerClient
 import com.android.settings.widget.FooterPreferenceBinding
 import com.android.settings.widget.FooterPreferenceMetadata
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.supervision.SupervisionLog
 import com.android.settingslib.widget.FooterPreference
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
@@ -36,6 +39,7 @@ import kotlinx.coroutines.withContext
 /** Displays a footnote for Age of Consent (AoC) information. */
 class SupervisionAocFooterPreference(
     private val preferenceDataProvider: PreferenceDataProvider,
+    private val isSupervisorAccountProvider: IsSupervisorAccountProvider,
     private val coroutineDispatcher: CoroutineDispatcher = Dispatchers.IO,
 ) : FooterPreferenceMetadata, FooterPreferenceBinding, PreferenceLifecycleProvider {
     override val key: String
@@ -61,6 +65,11 @@ class SupervisionAocFooterPreference(
 
     override fun onResume(context: PreferenceLifecycleContext) {
         context.lifecycleScope.launch {
+            if (Flags.enableSupervisionPackageUsageApis() &&
+                isSupervisorAccountProvider.getIsSupervisorAccount()) {
+                return@launch
+            }
+
             val cachedData = preferenceDataProvider.getCachedPreferenceData(listOf(KEY))[KEY]
 
             if (cachedData != null) {
