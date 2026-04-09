@@ -45,7 +45,8 @@ class DateTimePolicyHelper {
      *
      * @param preference The preference to set the disabled by admin state on.
      */
-    static void checkAutoTimePolicyAndSetDisabled(Context context, Preference preference) {
+    static void checkAutoTimePolicyAndSetDisabledIfRequired(Context context,
+            Preference preference) {
         final @Nullable DevicePolicyManager dpm =
                 context.getSystemService(DevicePolicyManager.class);
         final int userId = UserHandle.myUserId();

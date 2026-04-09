@@ -20,8 +20,6 @@ import static com.android.settings.core.BasePreferenceController.DISABLED_DEPEND
 
 import static android.os.UserManager.DISALLOW_CONFIG_DATE_TIME;
 import static com.google.common.truth.Truth.assertThat;
-import static org.junit.Assert.assertTrue;
-import static org.junit.Assert.assertFalse;
 
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
@@ -266,7 +264,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
         mController.updateState(mPreference);
 
-        assertTrue(mPreference.isDisabledByAdmin());
+        assertThat(mPreference.isDisabledByAdmin()).isTrue();
     }
 
     @Test
@@ -286,7 +284,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
         mController.updateState(mPreference);
 
-        assertFalse(mPreference.isDisabledByAdmin());
+        assertThat(mPreference.isDisabledByAdmin()).isFalse();
     }
 
     @Test

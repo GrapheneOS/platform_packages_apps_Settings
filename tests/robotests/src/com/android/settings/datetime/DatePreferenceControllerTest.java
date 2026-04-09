@@ -18,8 +18,6 @@ package com.android.settings.datetime;
 
 import static android.os.UserManager.DISALLOW_CONFIG_DATE_TIME;
 import static com.google.common.truth.Truth.assertThat;
-import static org.junit.Assert.assertTrue;
-import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertEquals;
 
 import static org.mockito.Mockito.mock;
@@ -164,7 +162,7 @@ public class DatePreferenceControllerTest extends PreferenceControllerTest {
 
         mController.updateState(mPreference);
 
-        assertTrue(mPreference.isDisabledByAdmin());
+        assertThat(mPreference.isDisabledByAdmin()).isTrue();
     }
 
     @Test
@@ -184,7 +182,7 @@ public class DatePreferenceControllerTest extends PreferenceControllerTest {
 
         mController.updateState(mPreference);
 
-        assertFalse(mPreference.isDisabledByAdmin());
+        assertThat(mPreference.isDisabledByAdmin()).isFalse();
     }
 
     @Test
