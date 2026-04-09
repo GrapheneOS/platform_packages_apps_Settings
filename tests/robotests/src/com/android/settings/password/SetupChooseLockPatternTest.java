@@ -17,6 +17,7 @@
 package com.android.settings.password;
 
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_USE_EXPRESSIVE_STYLE;
+import static com.android.settings.password.TestUtils.mouseClick;
 
 import static com.google.common.truth.Truth.assertThat;
 import static com.google.common.truth.Truth.assertWithMessage;
@@ -28,6 +29,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.res.Resources;
+import android.os.Looper;
 import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -104,6 +106,7 @@ public class SetupChooseLockPatternTest {
     @After
     public void tearDown() {
         SettingsShadowResources.reset();
+        ChooseLockPatternFragment.setPatternInputClickSupportedForTesting(false);
     }
 
     @Test
@@ -408,6 +411,28 @@ public class SetupChooseLockPatternTest {
         assertThat(nextButton.getText().toString()).isEqualTo(
                 mContext.getString(R.string.lockpattern_confirm_button_text));
         assertThat(nextButton.isEnabled()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_PATTERN_INPUT_CLICK_SUPPORT)
+    public void clickMode_suwFlowTest() {
+        ChooseLockPatternFragment.setPatternInputClickSupportedForTesting(true);
+        SetupChooseLockPattern activity = createSetupChooseLockPattern();
+        final PartnerCustomizationLayout layout = activity.findViewById(R.id.setup_wizard_layout);
+        final FooterBarMixin footerBarMixin = layout.getMixin(FooterBarMixin.class);
+        final Button skipOrClearButton = footerBarMixin.getSecondaryButtonView();
+
+        // Introduction Stage - Verify "Skip" is shown in SUW
+        assertThat(skipOrClearButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.skip_label));
+
+        // Click a cell to start input
+        mouseClick(activity.findViewById(R.id.lockPattern), 0, 0);
+        Shadows.shadowOf(Looper.getMainLooper()).idle();
+
+        // Stage should change to FirstInputInProgress - Verify "Skip" changes to "Retry" in SUW
+        assertThat(skipOrClearButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.lockpattern_retry_button_text));
     }
 
     private SetupChooseLockPattern createSetupChooseLockPattern() {
