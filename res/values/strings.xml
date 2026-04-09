@@ -3439,9 +3439,9 @@
     <string name="blur_switch_disabled_summary">Temporarily disabled due to Battery Saver</string>
 
     <!-- Title for the main switch to enable or disable the low light display behavior. [CHAR LIMIT=NONE] -->
-    <string name="low_light_display_behavior_main_switch_title">Use Low Light mode</string>
+    <string name="low_light_display_behavior_main_switch_title">Use low light mode</string>
     <!-- Category title for the settings to control what to show when in low light. [CHAR LIMIT=NONE] -->
-    <string name="low_light_display_behavior_subtitle">Choose what to show in Low Light mode</string>
+    <string name="low_light_display_behavior_subtitle">Choose what to show in low light mode</string>
 
     <!-- Low light display behavior: show the low light clock [CHAR LIMIT=50] -->
     <string name="low_light_display_behavior_low_light_clock_dream">Low light clock</string>
