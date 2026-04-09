@@ -211,6 +211,7 @@ public class AppInfoWithHeaderTest {
             mScreen = mock(PreferenceScreen.class);
             mPackageInfo = new PackageInfo();
             mPackageInfo.applicationInfo = new ApplicationInfo();
+            mPackageInfo.applicationInfo.nonLocalizedLabel = "Test App";
             mState = mock(ApplicationsState.class);
             mIntent = new Intent();
             mShadowContext = RuntimeEnvironment.application;
