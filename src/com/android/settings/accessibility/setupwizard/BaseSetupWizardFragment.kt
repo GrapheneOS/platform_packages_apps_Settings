@@ -38,6 +38,8 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
 
     private var controllers: Map<Int, BaseItemController> = emptyMap()
 
+    private var focusDelegate: SudRecyclerViewFocusDelegate? = null
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -53,6 +55,15 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
 
         controllers = createControllers(adapter)
         controllers.values.forEach { it.initialize() }
+
+        val recyclerView = layout.recyclerView
+        focusDelegate = SudRecyclerViewFocusDelegate(recyclerView)
+        focusDelegate?.onRestoreInstanceState(savedInstanceState)
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        focusDelegate?.onSaveInstanceState(outState)
     }
 
     override fun onItemSelected(item: IItem) {
