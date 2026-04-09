@@ -32,7 +32,9 @@ import android.os.ServiceManager
 import android.os.UserHandle
 import android.os.UserManager
 import android.text.Html
+import android.text.SpannableString
 import android.text.Spanned
+import android.text.style.ForegroundColorSpan
 import android.util.Log
 import android.widget.Toast
 import androidx.activity.ComponentActivity
@@ -52,6 +54,7 @@ import com.android.settings.supervision.shared.areAnyUsersExceptCurrentSupervise
 import com.android.settings.supervision.shared.deleteSupervisionData
 import com.android.settings.supervision.shared.supervisionRoleHolders
 import com.android.settingslib.HelpUtils
+import com.android.settingslib.Utils
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -88,7 +91,22 @@ class SupervisionDeletePinPreference() :
         }
 
         if (context.supervisionRoleHolders.isEmpty()) {
-            return context.getString(R.string.supervision_delete_pin_turn_off_controls_button_label)
+            val turnOffControlsLabel =
+                context.getString(R.string.supervision_delete_pin_turn_off_controls_button_label)
+
+            if (Flags.updateSupervisionDeletePinColor()) {
+                val spannableString = SpannableString(turnOffControlsLabel)
+                val errorColor = Utils.getColorErrorDefaultColor(context)
+
+                spannableString.setSpan(
+                    ForegroundColorSpan(errorColor),
+                    /* start= */ 0,
+                    turnOffControlsLabel.length,
+                    /* flags= */ Spanned.SPAN_INCLUSIVE_INCLUSIVE,
+                )
+                return spannableString
+            }
+            return turnOffControlsLabel
         }
 
         return context.getString(R.string.supervision_delete_pin_preference_title)

@@ -41,6 +41,8 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings.Global
+import android.text.SpannableString
+import android.text.style.ForegroundColorSpan
 import androidx.activity.ComponentActivity
 import androidx.activity.addCallback
 import androidx.activity.result.ActivityResult
@@ -54,6 +56,7 @@ import com.android.settings.supervision.shared.SupervisionHelper.KEY_RECOVERY_BA
 import com.android.settings.supervision.shared.SupervisionHelper.SHARED_PREFS_NAME
 import com.android.settings.testutils.MetricsRule
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat
+import com.android.settingslib.Utils
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -150,7 +153,10 @@ class SupervisionDeletePinPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_UPDATE_SUPERVISION_DELETE_PIN_COLOR,
+    )
     fun getTitle_platformSupervision() {
         mockUserManager.stub {
             on { users } doReturn listOf(MAIN_USER, SECONDARY_USER, SUPERVISING_PROFILE)
@@ -159,10 +165,21 @@ class SupervisionDeletePinPreferenceTest {
             on { getRoleHolders(RoleManager.ROLE_SUPERVISION) } doReturn emptyList<String>()
         }
 
-        assertThat(preference.getTitle(context))
-            .isEqualTo(
-                context.getString(R.string.supervision_delete_pin_turn_off_controls_button_label)
-            )
+        val title = preference.getTitle(context)
+        val expectedText =
+            context.getString(R.string.supervision_delete_pin_turn_off_controls_button_label)
+
+        assertThat(title.toString()).isEqualTo(expectedText)
+        assertThat(title).isInstanceOf(SpannableString::class.java)
+
+        val spannableTitle = title as SpannableString
+        val colorSpans =
+            spannableTitle.getSpans(0, spannableTitle.length, ForegroundColorSpan::class.java)
+
+        assertThat(colorSpans).isNotEmpty()
+
+        val expectedColor = Utils.getColorErrorDefaultColor(context)
+        assertThat(colorSpans[0].foregroundColor).isEqualTo(expectedColor)
     }
 
     @Test
