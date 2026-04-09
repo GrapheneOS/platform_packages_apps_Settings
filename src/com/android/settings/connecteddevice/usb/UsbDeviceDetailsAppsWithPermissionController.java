@@ -21,12 +21,14 @@ import android.app.Application;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
 import android.hardware.usb.UsbDevice;
+import android.view.View;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
+import androidx.preference.PreferenceViewHolder;
 
 import com.android.internal.annotations.Initializer;
 import com.android.internal.annotations.VisibleForTesting;
@@ -74,9 +76,50 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
         }
     }
 
-    @VisibleForTesting
-    static String createAppPreferenceKey(@NonNull String packageName, int uid) {
+    @VisibleForTesting(visibility = VisibleForTesting.Visibility.PRIVATE)
+    static String createUsbDeviceDetailsAppPreferenceKey(@NonNull String packageName, int uid) {
         return KEY_USB_DEVICE_DETAILS_APP_PREFIX + packageName + '_' + uid;
+    }
+
+    private class UsbDeviceDetailsAppPreference extends AppPreference {
+        private final String mRemovePermissionButtonContentDescription;
+        private final View.OnClickListener mRemovePermissionButtonOnClickListener;
+
+        UsbDeviceDetailsAppPreference(
+                @NonNull Context context, @NonNull ApplicationsState.AppEntry appEntry) {
+            super(context);
+
+            mRemovePermissionButtonContentDescription =
+                    context.getString(
+                            R.string.usb_device_details_remove_device_access_permission_for_app,
+                            appEntry.label,
+                            mUsbBackend.getDeviceName(mUsbDevice));
+            mRemovePermissionButtonOnClickListener =
+                    (View v) -> {
+                        mUsbBackend.revokeDevicePermission(mUsbDevice, appEntry.info.packageName);
+
+                        // TODO(b/494209201): Temporary workaround: Remove this once listener
+                        // for {@code UsbManager.ACTION_USB_PERMISSION_CHANGED} will be added.
+                        refreshAppList();
+                    };
+
+            setTitle(appEntry.label);
+            setWidgetLayoutResource(R.layout.usb_device_details_remove_permission_button);
+            setSelectable(false);
+        }
+
+        @Override
+        public void onBindViewHolder(@NonNull PreferenceViewHolder holder) {
+            super.onBindViewHolder(holder);
+
+            final View removePermissionButton =
+                    holder.findViewById(R.id.usb_device_details_remove_permission_button);
+            if (removePermissionButton != null) {
+                removePermissionButton.setContentDescription(
+                        mRemovePermissionButtonContentDescription);
+                removePermissionButton.setOnClickListener(mRemovePermissionButtonOnClickListener);
+            }
+        }
     }
 
     private final UsbPermissionAppFilter mPermissionFilter = new UsbPermissionAppFilter();
@@ -84,7 +127,8 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
     private final ApplicationsState.Session mApplicationsStateSession;
 
     @Nullable private LayoutPreference mEmptyListPreference = null;
-    private Map<String, AppPreference> mKeyToAppPreference = new HashMap<>();
+    private Map<String, UsbDeviceDetailsAppPreference> mKeyToUsbDeviceDetailsAppPreference =
+            new HashMap<>();
     private boolean mIsLastStateEmptyList = false;
 
     private PreferenceCategory mPreferenceCategory;
@@ -156,7 +200,7 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
         mPreferenceCategory.setTitle(null);
         mPreferenceCategory.addPreference(mEmptyListPreference);
 
-        mKeyToAppPreference.clear();
+        mKeyToUsbDeviceDetailsAppPreference.clear();
         mIsLastStateEmptyList = true;
     }
 
@@ -179,31 +223,23 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
         }
     }
 
-    private AppPreference createAppPreference(@NonNull ApplicationsState.AppEntry appEntry) {
-        final AppPreference preference = new AppPreference(mContext);
-        preference.setTitle(appEntry.label);
+    private UsbDeviceDetailsAppPreference createUsbDeviceDetailsAppPreference(
+            @NonNull ApplicationsState.AppEntry appEntry) {
+        final UsbDeviceDetailsAppPreference preference =
+                new UsbDeviceDetailsAppPreference(mContext, appEntry);
         updateIcon(preference, appEntry);
         // TODO(b/494201974): Add a summary if this app opens automatically when this device
         // is connected.
-        preference.setKey(createAppPreferenceKey(appEntry.info.packageName, appEntry.info.uid));
-
-        // TODO(b/494208612): Add a button to revoke permission.
-        preference.setOnPreferenceClickListener(
-                (Preference p) -> {
-                    mUsbBackend.revokeDevicePermission(mUsbDevice, appEntry.info.packageName);
-
-                    // TODO(b/494209201): Temporary workaround: Remove this once listener
-                    // for {@code UsbManager.ACTION_USB_PERMISSION_CHANGED} will be added.
-                    refreshAppList();
-
-                    return true;
-                });
+        preference.setKey(
+                createUsbDeviceDetailsAppPreferenceKey(
+                        appEntry.info.packageName, appEntry.info.uid));
 
         return preference;
     }
 
     private void showAppPreferences(@NonNull List<ApplicationsState.AppEntry> apps) {
-        final HashMap<String, AppPreference> newKeyToAppPreference = new HashMap<>();
+        final HashMap<String, UsbDeviceDetailsAppPreference> newKeyToUsbDeviceDetailsAppPreference =
+                new HashMap<>();
 
         for (final ApplicationsState.AppEntry appEntry : apps) {
             if (appEntry == null || appEntry.info == null || appEntry.info.packageName == null) {
@@ -211,11 +247,13 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
             }
 
             final String preferenceKey =
-                    createAppPreferenceKey(appEntry.info.packageName, appEntry.info.uid);
+                    createUsbDeviceDetailsAppPreferenceKey(
+                            appEntry.info.packageName, appEntry.info.uid);
 
-            AppPreference preference = mKeyToAppPreference.get(preferenceKey);
+            UsbDeviceDetailsAppPreference preference =
+                    mKeyToUsbDeviceDetailsAppPreference.get(preferenceKey);
             if (preference == null) {
-                preference = createAppPreference(appEntry);
+                preference = createUsbDeviceDetailsAppPreference(appEntry);
 
                 // Set title and remove EmptyListPreference. Kept inside the loop to avoid UI
                 // flickering.
@@ -230,19 +268,20 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
                 mIsLastStateEmptyList = false;
             }
 
-            newKeyToAppPreference.put(preferenceKey, preference);
+            newKeyToUsbDeviceDetailsAppPreference.put(preferenceKey, preference);
         }
 
-        for (final Map.Entry<String, AppPreference> entry : mKeyToAppPreference.entrySet()) {
-            if (!newKeyToAppPreference.containsKey(entry.getKey())) {
+        for (final Map.Entry<String, UsbDeviceDetailsAppPreference> entry :
+                mKeyToUsbDeviceDetailsAppPreference.entrySet()) {
+            if (!newKeyToUsbDeviceDetailsAppPreference.containsKey(entry.getKey())) {
                 mPreferenceCategory.removePreference(entry.getValue());
             }
         }
 
-        mKeyToAppPreference = newKeyToAppPreference;
+        mKeyToUsbDeviceDetailsAppPreference = newKeyToUsbDeviceDetailsAppPreference;
 
         // Fallback in case all app entries are null or lack information.
-        if (mKeyToAppPreference.isEmpty()) {
+        if (mKeyToUsbDeviceDetailsAppPreference.isEmpty()) {
             showEmptyListPreference();
         }
     }
