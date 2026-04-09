@@ -22,6 +22,7 @@ import static com.android.settings.fuelgauge.batteryusage.BatteryAdvanceInfoDial
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.CLICK_DAILY_CHART;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.CLICK_HOURLY_CHART;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.HIGHLIGHT_SLOT;
+import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.INITIAL_REFRESH;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartViewModel.SELECTED_INDEX_ALL;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartViewModel.SELECTED_INDEX_INVALID;
 
@@ -639,7 +640,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                     mDailyChartIndex = mDailyViewModel.getLastSlotIndex();
                 }
                 if (mOnSelectedIndexUpdatedListener != null) {
-                    mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated(CLICK_DAILY_CHART);
+                    mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated(INITIAL_REFRESH);
                 }
             }
         };
