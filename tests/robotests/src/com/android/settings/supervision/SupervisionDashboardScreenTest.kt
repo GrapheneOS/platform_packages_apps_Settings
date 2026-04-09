@@ -62,6 +62,7 @@ import com.google.common.truth.Truth.assertThat
 import java.util.concurrent.Executor
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.runTest
@@ -140,6 +141,22 @@ class SupervisionDashboardScreenTest {
         SupervisionDashboardFragment.ioDispatcher = Dispatchers.IO
     }
 
+    /**
+     * Advances coroutines and the main looper to ensure all tasks in onResume or messenger service
+     * are completed and the preference summary is updated.
+     */
+    private fun TestScope.advanceUntilSummaryUpdates(
+        preference: Preference,
+        oldSummary: String? = null,
+    ) {
+        var iterations = 0
+        while (preference.summary == oldSummary && iterations < 5) {
+            advanceUntilIdle()
+            shadowOf(Looper.getMainLooper()).idle()
+            iterations++
+        }
+    }
+
     @Test
     fun key() = runTest {
         assertThat(preferenceScreenCreator.key).isEqualTo(SupervisionDashboardScreen.KEY)
@@ -216,12 +233,7 @@ class SupervisionDashboardScreenTest {
             val webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
 
-            // Idle to ensure all tasks in onResume are completed.
-            advanceUntilIdle()
-            shadowOf(Looper.getMainLooper()).idle()
-            // Add another idle() to ensure all asynchronous tasks triggered by onResume
-            // and the first idle() are completed.
-            shadowOf(Looper.getMainLooper()).idle()
+            advanceUntilSummaryUpdates(webContentFilterPreference)
 
             assertThat(webContentFilterPreference.summary).isEqualTo(initialSummary)
         }
@@ -245,12 +257,7 @@ class SupervisionDashboardScreenTest {
             val webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
 
-            // Idle to ensure all tasks in onResume are completed.
-            advanceUntilIdle()
-            shadowOf(Looper.getMainLooper()).idle()
-            // Add another idle() to ensure all asynchronous tasks triggered by onResume
-            // and the first idle() are completed.
-            shadowOf(Looper.getMainLooper()).idle()
+            advanceUntilSummaryUpdates(webContentFilterPreference)
 
             val summary = webContentFilterPreference.summary as SpannableString
             assertThat(summary.toString()).isEqualTo(initialSummary)
@@ -275,12 +282,7 @@ class SupervisionDashboardScreenTest {
             val webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
 
-            // Idle to ensure all tasks in onResume are completed.
-            advanceUntilIdle()
-            shadowOf(Looper.getMainLooper()).idle()
-            // Add another idle() to ensure all asynchronous tasks triggered by onResume
-            // and the first idle() are completed.
-            shadowOf(Looper.getMainLooper()).idle()
+            advanceUntilSummaryUpdates(webContentFilterPreference)
 
             assertThat(webContentFilterPreference.summary).isEqualTo(initialSummary)
 
@@ -292,7 +294,7 @@ class SupervisionDashboardScreenTest {
             // refreshDashboardTiles should restore the value from the data map.
             dashboardFragment.refreshDashboardTiles("test")
 
-            shadowOf(Looper.getMainLooper()).idle()
+            advanceUntilSummaryUpdates(webContentFilterPreference, oldSummary = initialSummary)
 
             assertThat(webContentFilterPreference.summary).isEqualTo(initialSummary)
         }
@@ -317,12 +319,7 @@ class SupervisionDashboardScreenTest {
             val webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
 
-            // Idle to ensure all tasks in onResume are completed.
-            advanceUntilIdle()
-            shadowOf(Looper.getMainLooper()).idle()
-            // Add another idle() to ensure all asynchronous tasks triggered by onResume
-            // and the first idle() are completed.
-            shadowOf(Looper.getMainLooper()).idle()
+            advanceUntilSummaryUpdates(webContentFilterPreference)
 
             var summary = webContentFilterPreference.summary as SpannableString
             assertThat(summary.toString()).isEqualTo(initialSummary)
@@ -339,7 +336,7 @@ class SupervisionDashboardScreenTest {
             // refreshDashboardTiles should restore the value from the data map.
             dashboardFragment.refreshDashboardTiles("test")
 
-            shadowOf(Looper.getMainLooper()).idle()
+            advanceUntilSummaryUpdates(webContentFilterPreference, oldSummary = initialSummary)
 
             summary = webContentFilterPreference.summary as SpannableString
             assertThat(summary.toString()).isEqualTo(initialSummary)
