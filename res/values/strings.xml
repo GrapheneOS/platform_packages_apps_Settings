@@ -14697,7 +14697,7 @@
 
     <!-- [CHAR LIMIT=40] Label for category for AI Assistance settings for an app. -->
     <string name="ai_assist_category">Screen access</string>
-    <!-- [CHAR LIMIT=60] translatable=false [SCREENSHOT=snipit/6vuENK4ewHAWrK9] Placeholder title for preference controlling app participation in Personal Context. -->
+    <!-- [CHAR LIMIT=60] translatable="false" [SCREENSHOT=snipit/6vuENK4ewHAWrK9] Placeholder title for preference controlling app participation in Personal Context. -->
     <string name="personal_context_title">Personal Context Manager</string>
     <!-- [CHAR LIMIT=NONE] [SCREENSHOT=snipit/7yPCAShXrm86kew] Personal Context summary to toggle whether app content contributed. -->
     <string name="personal_context_switch_summary">Allow access to this app\'s screen content to get proactive help</string>
