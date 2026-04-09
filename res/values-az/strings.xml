@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Bu vaxt avtomatik deaktiv olacaq: <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Yuxu vaxtı bitdikdə avtomatik deaktiv olacaq"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"<xliff:g id="ID_1">%1$s</xliff:g> sonlandıqda deaktiv olacaq"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Qara fonlu tünd tema enerjiyə qənaət məqsədilə istifadə edilir. Tünd temanın aktiv olma vaxtı gələndə ekran sönməyibsə, yalnız ekran sönəndən sonra aktiv olacaq."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Ekranı daha rahat görmək və bəzi ekranlarda batareya istifadəsini azaltmaq üçün tünd arxa fondan istifadə edin. Cədvəl varsa, ekran sönülü olduqda tema dəyişəcək."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Tünd tema hazırda Yuxu vaxtı rejimi cədvəlinizi izləyir"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Yuxu vaxtı rejimi ayarları"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN əldə edilmədi"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Telefondan istifadə etmək üçün PIN tələb olunsun"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN-i Android tərəfindən idarə olunur"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Telefondan istifadə etmək üçün PIN tələb olunur"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Avtomatik SIM qoruması üçün kilid ekranı tələb olunur, hazırda yalnız manual forması əlçatandır"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM-in kilidini aktiv etmək üçün PIN daxil edin"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Davam etmək üçün SIM PIN-ini daxil edin"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM-in kilidini deaktiv etmək üçün PIN daxil edin"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operator defoltundan istifadə edin"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM qoruma rejimini seçin"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN-i 4-8 rəqəmdən ibarət olmalıdır"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN-ini yenidən daxil edin"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-lər eyni deyil. Yeni SIM PIN-ni təsdiq edin."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN səhvdir. Qalan cəhd sayı: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM kart üçün PIN kod daxil edin"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Birinci SIM kart yuvası"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"İkinci SIM kart yuvası"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Şəbəkə istifadəsi"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Ethernet-modem"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Dəyişdirin"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Digər cihazları mobil internetlə təmin etmək üçün hotspot və modem rejimindən istifadə edin. Tətbiqlər kontent paylaşmaq üçün hotspot da yarada bilər."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Digər cihazları mobil internetlə təmin etmək üçün hotspot və modem rejimini istifadə edin. Tətbiqlər kontent paylaşmaq üçün hotspot da yarada bilər."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Yardım"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobil şəbəkə"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS tətbiqi"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Bildiriş xülasələri"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Daha uzun mesajların qısa icmalını əldə edin"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Bütün müvafiq tətbiqlər hazırda bildiriş xülasələrindən istifadə edir"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Bildiriş təhlili"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Xülasələr, düzənləyici və digər Sİ funksiyaları"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Xülasələr, düzənləyici və digər Sİ funksiyaları"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Bildiriş təhlilindən istifadə edin"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Bildiriş düzənləyicisi"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Bildirişləri qruplaşdırın və vurğulayın"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Daha aşağı prioritetli bildirişləri qruplaşdırın və təcili bildirişləri vurğulayın"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Bildiriş düzənləyicisindən istifadə edin"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Daha aşağı prioritetli bildirişləri qruplaşdırın"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Bildiriş qaydaları"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Bildiriş ayarlarını fərdiləşdirin"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Zamana həssas bildirişləri vurğulayın"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Heç bir tətbiq bu qaydadan istisna edilmir"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Canlı bildirişlər"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Canlı güncəlləmələr"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Status panelində və kilid ekranında davam edən, zamana həssas bildirişlərin göstərilməsi"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Avtomatik"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Həmişə genişləndirin"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Heç vaxt genişləndirməyin"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Əsas anlar üçün tətbiqləri idarə edin"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"İş profili tətbiqlərinə tətbiq edin"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR köməkçi xidmətləri"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Heç bir tətbiq VR köməkçi xidmətləri kimi çalışma sorğusu göndərməyib."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Veb-kamera və təchiz edilən enerji"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> adlı istehsalçıdan naməlum cihaz"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Naməlum cihaz [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Cihazın təfərrüatları"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Fon yoxlaması"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Ekrandakı mətni istifadə edin"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Deaktiv"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> cihazına qoşuldu"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Bir çox cihaza qoşuldu"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Sistem interfeysi: demorejim"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tünd tema"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Ətraflı məlumat"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Tətbiqi səhifə ölçüsü uyğunluq rejimi ilə işə salın"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Aktiv/deaktiv edildikdə tətbiq dayandırılacaq və 16 KB cihazda səhifə ölçüsü uyğunluğu rejimində işləyəcək."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"İstifadəçi sahəsi üzrə AOA protokolunu deaktiv edin"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"İstifadəçi sahəsi üzrə Android Open Accessory arxa fon xidmətinin bağlantıları idarə etməsini dayandırır. Qüvvəyə minməsi üçün yenidən başlatma tələb olunur."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"İstifadəçi sahəsi üzrə Android Open Accessory arxa fon xidmətində dəyişikliklərin qüvvəyə minməsi üçün yenidən başlatma tələb olunur."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Tətbiq dayandırılsın?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Səhifə ölçüsünə uyğun ayar təyin etmək üçün tətbiq dayandırılacaq."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Özək güncəllənmədi. Gözləyən güncəllənmələri yoxlayın və quraşdırın."</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G şəbəkə qoruması aktivdir"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Bunu Ayarlarda deaktiv edə bilərsiniz, lakin 2G daha az təhlükəsizdir və datanızı riskə ata bilər"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Ayarlar"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Bütün xidmətlər"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Panoya giriş göstərilsin"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Tətbiq kopyalanmış mətn, şəkil və ya digər kontent işlədəndə bildiriş göstərilsin"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Son # ay ərzində quraşdırılmış tətbiqlər}other{Son # ay ərzində quraşdırılmış tətbiqlər}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Minimum # ay əvvəl quraşdırılmış tətbiqlər}other{Minimum # ay əvvəl quraşdırılmış tətbiqlər}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Ekrana giriş"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Təkliflər yaratmaq üçün bu tətbiqin məlumat təqdim edib-etməyəcəyini seçin"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Tərəflər nisbəti"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazına uyğun deyilsə, bu tətbiqə baxmaq üçün yeni tərəflər nisbəti seçin"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazına uyğun deyilsə, bu tətbiqə baxmaq üçün yeni tərəflər nisbəti seçin. Bəzi tətbiqlər müəyyən tərəflər nisbəti üçün optimallaşdırılmaya bilər."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Tətbiqləri kontentin yetkinlik səviyyəsinə görə filtrləyin"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Hər mağaza kontenti fərqli qiymətləndirir. Tətbiqin reytinqi hər mağazada fərqli ola bilər."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Tətbiqləri kontent reytinqlərinə əsasən filtrləyin"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Tətbiq limitləri"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Veb kontenti filtrləri"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Veb-sayt filtrləri, Saytları bloklayın, Brauzer filtrləri, Açıq-saçıq saytları bloklayın, Saytları filtrləyin, Axtarış nəticələrini bloklayın, Açıq-saçıq axtarış nəticələrini filtrləyin, kontent məhdudiyyətləri"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Veb-saytlar"</string>

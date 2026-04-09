@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Vypne se automaticky v <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Po skončení režimu nočního klidu se automaticky vypne"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Vypne se při ukončení režimu <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Tmavý motiv u některých obrazovek používá černé pozadí a prodlužuje tak výdrž baterie. Plány tmavého motivu čekají na zapnutí, dokud se obrazovka nevypne."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Používejte tmavé pozadí, aby se na obrazovku dívalo příjemněji a na některých obrazovkách se snížilo využití baterie. Pokud máte zapnutý plán, motiv se změní, když je obrazovka vypnutá."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Tmavý motiv se aktuálně řídí plánem režimu nočního klidu"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Nastavení režimu nočního klidu"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN se nepodařilo získat"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"K použití telefonu vyžadovat PIN"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN SIM karty spravovaný systémem Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"K použití telefonu je vyžadován PIN"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automatická ochrana SIM karty vyžaduje zámek obrazovky, teď je k dispozici pouze manuální"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Pokud chcete zapnout zámek SIM karty, zadejte PIN"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Pokud chcete pokračovat, zadejte PIN SIM karty"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Pokud chcete vypnout zámek SIM karty, zadejte PIN"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Použít výchozí nastavení operátora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Vyberte režim ochrany SIM karty"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN SIM karty musí mít 4–8 číslic"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Znovu zadejte PIN SIM karty"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Kódy PIN se neshodují. Potvrďte nový PIN SIM karty."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Chybný PIN. Zbývající počet pokusů: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Zadejte PIN kód SIM karty"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Slot pro první SIM kartu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Slot pro druhou SIM kartu"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Využití sítě"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Tethering přes ethernet"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Změnit"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Hotspot a tethering umožňují poskytovat připojení k internetu přes datové připojení dalším zařízením. Aplikace také mohou vytvořit hotspot ke sdílení obsahu s okolními zařízeními."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Hotspot a tethering umožňují poskytovat internet jiným zařízením prostřednictvím vašeho připojení Wi-Fi nebo vašeho mobilního datového připojení. Hotspot ke sdílení obsahu s okolními zařízeními mohou vytvářet i aplikace."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Nápověda"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobilní síť"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Aplikace pro SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Souhrny oznámení"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Rychlé rekapitulace dlouhých zpráv"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Souhrny oznámení používají aktuálně všechny příslušné aplikace"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Notification Intelligence"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Souhrny, organizátor a další AI funkce"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Souhrny, organizátor a další AI funkce"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Používat funkci Notification Intelligence"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Organizátor oznámení"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Seskupovat a zvýrazňovat oznámení"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Seskupovat oznámení s nižší prioritou a zvýrazňovat urgentní oznámení"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Používat organizátor oznámení"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Seskupovat oznámení s nižší prioritou"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Pravidla oznámení"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Přizpůsobit chování oznámení"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Zvýraznit naléhavá oznámení"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Z tohoto pravidla nejsou vyňaty žádné aplikace"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Živá oznámení"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Aktuality živě"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Zobrazovat průběžná, časově omezená oznámení na stavovém řádku a na obrazovce uzamčení"</string>
@@ -4106,7 +4093,7 @@
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Žádný zvuk ani vibrace a zobrazuje se níže v sekci konverzací"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Vyzvání nebo vibruje podle nastavení zařízení"</string>
     <string name="notification_channel_summary_high" msgid="3411637309360617621">"Když je zařízení odemčené, zobrazovat oznámení jako banner v horní části obrazovky"</string>
-    <string name="notification_switch_label" msgid="8029371325967501557">"<xliff:g id="APP_NAME">%1$s</xliff:g>: všechna oznámení"</string>
+    <string name="notification_switch_label" msgid="8029371325967501557">"Všechna oznámení aplikace <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Všechna oznámení aplikace <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Přibližně # oznámení za den}few{Přibližně # oznámení za den}many{Přibližně # oznámení za den}other{Přibližně # oznámení za den}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Přibližně # oznámení za týden}few{Přibližně # oznámení za týden}many{Přibližně # oznámení za týden}other{Přibližně # oznámení za týden}}"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automaticky"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Vždy rozbalit"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nikdy nerozbalovat"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Spravovat aplikace pro zvýraznění"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Používat u aplikací v pracovním profilu"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Pomocné služby VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Žádné nainstalované aplikace nepožádaly o spuštění jako pomocná služba VR."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webkamera a napájení"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Neznámé zařízení od dodavatele <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Neznámé zařízení [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Podrobnosti o zařízení"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Kontrola pozadí"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Použití textu z obrazovky"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Prémiové SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Vypnuto"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Připojeno k zařízení <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Připojeno k několika zařízením"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Ukázkový režim uživatelského rozhraní systému"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tmavý motiv"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Další informace"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Spouštět aplikaci v režimu kompatibility s velikostí stránky"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Po přepnutí bude aplikace na zařízení se 16kB stránkováním ukončena a spuštěna v režimu kompatibility s velikostí stránky."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Zakázat AOA v uživatelském prostoru"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Zabrání démonovi Android Open Accessory v uživatelském prostoru ve správě připojení. Změny se projeví po restartu."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Aby se změny projevily, je nutné restartovat démona Android Open Accessory v uživatelském prostoru."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Ukončit aplikaci?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Aplikace bude ukončena, aby bylo uplatněno nastavení kompatibility velikosti."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Aktualizace jádra operačního systému se nezdařila. Zkontrolujte a nainstalujte všechny nevyřízené aktualizace."</string>
@@ -5782,6 +5774,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Ochrana před riziky sítí 2G je zapnutá"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Tuto funkci můžete v Nastavení vypnout, ale sítě 2G jsou méně bezpečné a mohou ohrozit vaše data"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Nastavení"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Všechny služby"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Zobrazovat použití schránky"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Když aplikace použijí text, obrázky nebo jiný obsah, který jste zkopírovali, zobrazí se zpráva"</string>
@@ -5863,9 +5867,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplikace nainstalované během posledního # měsíce}few{Aplikace nainstalované během posledních # měsíců}many{Aplikace nainstalované během posledního # měsíce}other{Aplikace nainstalované během posledních # měsíců}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplikace nainstalované před více než # měsícem}few{Aplikace nainstalované před více než # měsíci}many{Aplikace nainstalované před více než # měsíce}other{Aplikace nainstalované před více než # měsíci}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Přístup k obrazovce"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Vyberte, zda tato aplikace může přispívat informacemi k vytváření návrhů"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Poměr stran"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Vyzkoušejte nový poměr stran, ve kterém se bude aplikace zobrazovat, pokud není určena pro rozměr obrazovky vašeho zařízení <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Vyzkoušejte nový poměr stran, ve kterém se bude aplikace zobrazovat, pokud nebyla navržena pro rozměr obrazovky vašeho zařízení <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Některé aplikace nejsou optimalizované pro určité poměry stran."</string>
@@ -6126,8 +6131,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtrujte aplikace podle věkového hodnocení obsahu"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Každý obchod hodnotí obsah jinak. Hodnocení aplikace se může v různých obchodech lišit."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrování aplikací podle hodnocení obsahu"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limity aplikací"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtry webového obsahu"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtry webu, blokování webů, filtry prohlížeče, blokování explicitních webů, filtrování webů, blokování výsledků vyhledávání, filtrování explicitních výsledků vyhledávání, omezení obsahu"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Weby"</string>
@@ -6219,7 +6223,7 @@
     <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"Sbalit zavřená upozornění"</string>
     <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"Zobrazit zavřená upozornění"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"Zavřít upozornění?"</string>
-    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"Pokud ochranu budete chtít zvýšit, kdykoli můžete zkontrolovat nastavení zabezpečení a soukromí"</string>
+    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"Nastavení zabezpečení a soukromí můžete kdykoli zkontrolovat a ochranu zvýšit"</string>
     <string name="safety_center_resolved_issue_fallback" msgid="223765674640909183">"Akce dokončena"</string>
     <string name="safety_center_qs_page_landing" msgid="1024103851758565938">"Rychlé nastavení ochrany soukromí a zabezpečení"</string>
     <string name="privacy_controls_qs" msgid="1774718598801606190">"Nastavení ochrany soukromí"</string>

@@ -328,7 +328,7 @@
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"Користи локален стандард"</string>
     <string name="date_time_24hour" msgid="286679379105653406">"Користи 24-часовен формат"</string>
     <string name="date_time_set_time_title" msgid="2870083415922991906">"Време"</string>
-    <string name="time_format_category_title" msgid="3122743852067365261">"Формат од 12 часа / 24 часа"</string>
+    <string name="time_format_category_title" msgid="3122743852067365261">"12-часовен / 24-часовен формат"</string>
     <string name="time_format_page_title" msgid="2599662358219245734">"Формат за време"</string>
     <string name="time_more_settings_category_title" msgid="8304427350974443921">"Повеќе поставки"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"Апликациите ќе го користат вашиот формат за време според поставкава"</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Ќе се исклучи автоматски во <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Ќе се исклучи автоматски по времето за спиење"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Ќе се исклучи кога ќе заврши <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Темната тема користи црна заднина за подолго траење на батеријата на некои екрани. Распоредите за темната тема не се вклучуваат додека не се исклучи екранот."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Користете темна заднина за да го направите екранот попријатен за гледање и да го намалите користењето на батеријата на некои екрани. Вашата тема ќе се промени ако имате распоред, кога екранот е исклучен."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"„Темната тема“ во моментов го следи вашиот распоред за режимот „Време за спиење“"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Поставки за режимот „Време за спиење“"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Не можеше да се добие PIN-кодот"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Барај PIN за користење на телефонот"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android управува со PIN-кодот за SIM-картичката"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Потребен е PIN за користење на телефонот"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Автоматската заштита на SIM-картичката бара заклучување на екранот, па во моментов е достапна само рачна заштита"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Внесете PIN-код за да вклучите заклучување SIM-картичка"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Внесете го PIN-кодот на SIM-картичката за да продолжите"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Внесете PIN-код за да го исклучите заклучувањето на SIM-картичката"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Стандардно од операторот"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Изберете режим на заштита на SIM-картичката"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-кодот за SIM-картичката мора да содржи 4 до 8 цифри"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Повторно внесете го PIN-кодот за SIM-картичката"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-кодовите не се совпаѓаат. Потврдете го новиот PIN за SIM-картичката."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Погрешен PIN. Преостанати обиди: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Внесете PIN-код за SIM-картичката"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Прв отвор за SIM-картичка"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Втор отвор за SIM-картичка"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Користење на мрежата"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Интернет преку етернет"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Сменете"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Користете точка на пристап и интернет преку мобилен за да овозможите интернет за другите уреди преку вашата мобилна интернет-врска. И апликациите може да создаваат точка на пристап за споделување содржини со уредите во близина."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Користете точка на пристап и врзување за да им обезбедите пристап до интернет на други уреди преку Wi‑Fi врската или врската за мобилен интернет. Апликациите исто така може да создаваат точки на пристап за да споделуваат содржини со уредите во близина."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Помош"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Мобилна мрежа"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Апликација за SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Резимеа на известувањата"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Добивајте кратки резимеа на подолги пораки"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Сите засегнати апликации во моментов користат организатор за известувања"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"„Notification Intelligence“"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Резимеа, организатор и други AI-функции"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Резимеа, организатор и други AI-функции"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Користете „Notification Intelligence“"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Организатор за известувања"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Групирајте и нагласете ги известувањата"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Групирајте ги известувањата со понизок приоритет и нагласете ги итните известувања"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Користете „Организатор за известувања“"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Групирајте ги известувањата со понизок приоритет"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Правила за известувањата"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Приспособете го однесувањето на известувањата"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Нагласете ги известувањата со временско ограничување"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Нема апликации што се изземени од правилово"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Известувања во живо"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Новости во живо"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Прикажувај тековни, временски ограничени известувања на статусната лента и заклучениот екран"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Автоматски"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Секогаш проширувај"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Никогаш не проширувај"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Управувајте со апликациите за „Најдобри моменти“"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Примени на апликациите во работниот профил"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Помошни услуги за VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Ниедна инсталирана апликација не побара извршување како помошна услуга за VR."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Веб-камера и напојување со електрична енергија"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Непознат уред од <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Непознат уред [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Детали за уредот"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Проверка во заднина"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Користи го текстот од екранот"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Премиум SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Исклучено"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Поврзан со <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Поврзан со повеќе уреди"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Демо-режим на кориснички интерфејс на систем"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Темна тема"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Прочитајте повеќе"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Извршувај ја апликацијата во режим за компатибилност со големината на страницата"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Апликацијата ќе се исклучи, а кога ќе се вклучи, ќе работи во режим за компатибилност со големината на страницата на уред од 16 KB."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Оневозможи AOA на корисничкиот простор"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Го сопира даемонот за Android Open Accessory во корисничкиот простор да управува со врските. Потребно е рестартирање за да се примени."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Потребно е рестартирање за да се применат промените на даемонот за Android Open Accessory во корисничкиот простор."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Да се сопре апликацијата?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Апликацијата ќе се исклучи за да се примени поставката за компатибилност за големината на страницата."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Кернелот не можеше да се ажурира. Проверете и инсталирајте ги сите ажурирања на чекање."</string>
@@ -5671,9 +5663,9 @@
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"Исклучете ги заштитите на системот за чувствителни содржини во апликациите за претстојните сесии за споделување екран"</string>
     <string name="media_controls_title" msgid="403271085636252597">"Аудиовизуелни содржини"</string>
     <string name="media_controls_resume_title" msgid="855076860336652370">"Закачи го плеерот"</string>
-    <string name="media_controls_resume_description" msgid="3163482266454802097">"За брзо продолжување на содржините, плеерот останува отворен во „Брзи поставки“"</string>
+    <string name="media_controls_resume_description" msgid="3163482266454802097">"За брзо отпаузирање на содржините, плеерот останува отворен во „Брзи поставки“"</string>
     <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"Прикажувај аудиовизуелни содржини на заклучен екран"</string>
-    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"За брзо продолжување на содржините, плеерот останува отворен на заклучен екран"</string>
+    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"За брзо отпаузирање на содржините, плеерот останува отворен на заклучен екран"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"Криј го плеерот"</string>
     <string name="media_controls_show_player" msgid="8504571042365814021">"Прикажувај го плеерот"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"аудиовизуелни содржини"</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Заштитата од 2G-мрежи е вклучена"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Може да го исклучите ова во „Поставки“, но 2G е помалку безбедна и ги изложува вашите податоци на ризик"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Поставки"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Сите услуги"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Известувај за пристап до привремената меморија"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Прикажува известување кога апликациите пристапуваат до текст, слики или други содржини што сте ги копирале"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Апликации инсталирани во минатиот # месец}one{Апликации инсталирани во минатите # месец}other{Апликации инсталирани во минатите # месеци}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Апликации инсталирани пред повеќе од # месец}one{Апликации инсталирани пред повеќе од # месец}other{Апликации инсталирани пред повеќе од # месеци}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Пристап до екранот"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Изберете дали апликацијава може да донира податоци за да се генерираат предлози"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Сооднос"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Пробајте нов сооднос за да ја прегледате апликацијава ако не е дизајнирана да одговара на вашиот уред <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Пробајте нов сооднос за да ја прегледате апликацијава ако не е дизајнирана да одговара на вашиот уред <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Некои апликации можеби не се оптимизирани за одредени соодноси."</string>
@@ -5935,7 +5940,7 @@
     <string name="grammatical_gender_title" msgid="8584242850477270828">"Граматички род"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"Изберете граматички род"</string>
     <string name="content_protection_preference_title" msgid="5069260032659193074">"Скенирање за измамнички апликации"</string>
-    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Проверка на активноста во апликацијата за фишинг"</string>
+    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Проверка за фишинг во активноста на апликациите"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"Користи скенирање за измамнички апликации"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"Користи скенирање за измамнички апликации за работа"</string>
     <string name="content_protection_preference_subpage_summary" msgid="3595621220981703364"></string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Филтрирајте ги апликациите според категоризацијата на содржините"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Секоја продавница ги категоризира содржините различно. Категоријата на апликацијата може да се разликува во зависност од продавницата."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтрирајте ги апликациите според категоризацијата"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничувања за апликациите"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтри за веб-содржини"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Филтри на веб-сајтови, блокирање сајтови, филтри на прелистувачи, блокирање експлицитни сајтови, филтрирање сајтови, блокирање резултати од пребарување, филтрирање експлицитни резултати од пребарување, ограничувања за содржини"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сајтови"</string>

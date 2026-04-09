@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Automatikusan kikapcsol a következő időpontban: <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Automatikusan kikapcsol az alvásidő végén"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Kikapcsol, amikor a(z) <xliff:g id="ID_1">%1$s</xliff:g> befejeződik"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"A Sötét téma fekete hátteret használ, ezáltal kíméli az akkumulátort bizonyos képernyőkön. A Sötét téma csak a képernyő kikapcsolása után kapcsol be."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"A sötét háttér használatával kényelmesebbé teheti a képernyő nézését, és egyes képernyőkön csökkentheti az akkumulátorhasználatot. Ha van ütemezése, a téma akkor módosul, amikor a képernyő ki van kapcsolva."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"A Sötét téma jelenleg az Alvásidő mód ütemezését követi"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Az Alvásidő mód beállításai"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Nem sikerült lekérni a PIN-kódot"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"PIN-kód kérése a telefon használatához"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"A SIM PIN-kódja az Android által kezelt"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"A telefon használatához PIN-kód szükséges"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Az automatikus SIM-védelemhez lezárási képernyő szükséges. Jelenleg csak a manuális védelem áll rendelkezésre."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Az eszköz szolgáltatásfüggésének aktiválásához adjon meg PIN-kódot"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"A folytatáshoz adja meg a SIM PIN-kódját"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Az eszköz szolgáltatásfüggésének kikapcsolásához adjon meg PIN-kódot"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Szolgáltatói alapértelmezett érték használata"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM-védelem módjának kiválasztása"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"A SIM PIN-kódjának 4–8 számjegyből kell állnia"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Adja meg újra a SIM PIN-kódját"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"A megadott PIN-kódok nem egyeznek. Erősítse meg a SIM új PIN-kódját."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Helytelen PIN-kód. <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> próbálkozás maradt."</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Adja meg a SIM-kártya PIN-kódját"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Első SIM-kártya-nyílás"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Második SIM-kártya-nyílás"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Hálózathasználat"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Ethernet megosztása"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Módosítás"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Hotspotot és internetmegosztást használhat annak érdekében, hogy internetet biztosítson más eszközöknek adatkapcsolat segítségével. Az alkalmazások is létrehozhatnak hotspotokat, hogy tartalmakat osszanak meg a közeli eszközökkel."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"A hotspot és az internetmegosztás funkcióval más eszközöknek biztosíthat internet-hozzáférést saját Wi‑Fi- vagy mobiladat-kapcsolatán keresztül. Az alkalmazások szintén létrehozhatnak hotspotot, hogy tartalmat osszanak meg a közeli eszközökkel."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Súgó"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobilhálózat"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS-küldő"</string>
@@ -2131,7 +2131,7 @@
     <string name="show_password" msgid="7101900779571040117">"Jelszavak mutatása"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Gépelés közben rövid ideig megjeleníti a karaktereket"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Jelszavak megjelenítése érintőképernyő esetén"</string>
-    <string name="show_secrets_touch_summary" msgid="4533171516921235441">"Érintőképernyőn való gépelés közben rövid ideig megjeleníti a karaktereket"</string>
+    <string name="show_secrets_touch_summary" msgid="4533171516921235441">"Érintőképernyőn való gépelés közben rövid ideig megjeleníti a karaktereket."</string>
     <string name="show_secrets_physical_title" msgid="3789582834699960816">"Jelszavak megjelenítése a billentyűzet esetén"</string>
     <string name="show_secrets_physical_summary" msgid="8230461852128151893">"A billentyűzeten való gépelés közben rövid ideig megjeleníti a karaktereket"</string>
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Lehetséges, hogy ez a helyesírás-ellenőrző összegyűjti a beírt szövegeket, beleértve a személyes adatokat, mint amilyenek a jelszavak és bankkártyaszámok. A(z) <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> alkalmazástól származik. Használja ezt a helyesírás-ellenőrzőt?"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Értesítésösszegzések"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Gyors összefoglalókat kaphat a hosszabb üzenetekről"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Jelenleg az összes érintett alkalmazás értesítésösszegzéseket használ"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Értesítési intelligencia"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Összefoglalók, rendszerező és egyéb AI-funkciók"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Összefoglalók, rendszerező és egyéb AI-funkciók"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Értesítési intelligencia használata"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Értesítésszervező"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Értesítések összevonása és kiemelése"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Az alacsonyabb prioritású értesítések összevonása és a sürgős értesítések kiemelése"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Az értesítésszervező használata"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Alacsonyabb prioritású értesítések összevonása"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Értesítési szabályok"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Az értesítések viselkedésének személyre szabása"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Időérzékeny értesítések kiemelése"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Egyetlen alkalmazás sem mentesül a szabály alól"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Élő értesítések"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Friss hírek"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Folyamatban lévő eseményekre vonatkozó, időérzékeny értesítések megjelenítése az állapotsoron és a lezárási képernyőn"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatikus"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Mindig kibontva"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Soha ne legyen kibontva"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Alkalmazások kezelése a kiemelésekhez"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Alkalmazás a munkaprofil alkalmazásaira"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Virtuálisvalóság-segédszolgáltatás"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Egy telepített alkalmazás sem kérte, hogy virtuálisvalóság-segédszolgáltatásként legyen futtatva."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webkamera és másik eszköz ellátása energiával"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Ismeretlen eszköz a következőtől: <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Ismeretlen eszköz [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Eszközadatok"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Háttérellenőrzés"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Képernyő szövegének használata"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Emelt díjas SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Kikapcsolva"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> – csatlakoztatva"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Több eszközhöz csatlakozik"</string>
     <string name="demo_mode" msgid="6566167465451386728">"A rendszer kezelőfelületének demó módja"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Sötét téma"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Továbbiak"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Alkalmazás futtatása oldalméret-kompatibilitási módban"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Az alkalmazás leáll, és oldalméret-kompatibilitási módban fog futni 16 kB-os eszközökön, ha be van kapcsolva."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"A felhasználói terület AOA-jának letiltása"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Megakadályozza, hogy a felhasználói terület Android Open Accessory démonja kezelje a kapcsolatokat. Az érvénybe léptetéséhez újraindítás szükséges."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"A felhasználói terület Android Open Accessory démonja módosításainak életbe léptetéséhez újraindítás szükséges."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Leállítja az alkalmazást?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"A rendszer leállítja az alkalmazást az oldalméret-kompatibilitási beállítás alkalmazásához."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"A kernel frissítése sikertelen volt. Ellenőrizze és telepítse a függőben lévő frissítéseket."</string>
@@ -5780,9 +5772,21 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"A 2G-hálózati védelem be van kapcsolva"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Ezt kikapcsolhatja a Beállításokban, de a 2G kevésbé biztonságos, és veszélyeztetheti az Ön adatait."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Beállítások"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Minden szolgáltatás"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Vágólap-hozzáférés megjelenítése"</string>
-    <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Üzenet megjelenítése, amikor alkalmazások férnek hozzá a vágólapra másolt szövegekhez, képekhez vagy más tartalmakhoz"</string>
+    <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Üzenet megjelenítése, amikor alkalmazások férnek hozzá a vágólapra másolt szövegekhez, képekhez vagy más tartalmakhoz."</string>
     <string name="all_apps" msgid="3054120149509114789">"Összes alkalmazás"</string>
     <string name="request_manage_bluetooth_permission_dont_allow" msgid="8798061333407581300">"Tiltás"</string>
     <string name="virtual_device_connected" msgid="6082030549955977794">"Csatlakozva"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Az elmúlt # hónapban telepített alkalmazások}other{Az elmúlt # hónapban telepített alkalmazások}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Az alkalmazások # hónapnál régebben lettek telepítve}other{Az alkalmazások # hónapnál régebben lettek telepítve}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Képernyő-hozzáférés"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Válassza ki, hogy ez az alkalmazás hozzájárulhat-e információkkal a javaslatok létrehozásához."</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Méretarány"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Próbáljon ki egy új méretarányt az alkalmazás megtekintéséhez, amennyiben nem megfelelő a méretaránya az Ön <xliff:g id="DEVICE_NAME">%1$s</xliff:g> eszközén."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Próbáljon ki egy új méretarányt az alkalmazás megtekintéséhez, amennyiben nem megfelelő a méretaránya az Ön <xliff:g id="DEVICE_NAME">%1$s</xliff:g> eszközén. Előfordulhat, hogy egyes alkalmazások nem optimalizálhatók bizonyos méretarányokra."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Alkalmazások szűrése a tartalmuk életkor-besorolási szintje alapján"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Minden áruház másképp értékeli a tartalmakat. Egy adott alkalmazás értékelése eltérő lehet a különböző áruházakban."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Alkalmazások szűrése tartalombesorolás szerint"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Alkalmazáskorlátozások"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webes tartalomszűrők"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Webhelyszűrők, Webhelyek letiltása, Böngészőszűrők, Szókimondó webhelyek letiltása, Webhelyek szűrése, Keresési találatok letiltása, Szókimondó keresési találatok szűrése, tartalmi korlátozások"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Webhelyek"</string>
@@ -6217,7 +6221,7 @@
     <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"Elvetett értesítések összecsukása"</string>
     <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"Elvetett értesítések megtekintése"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"Elveti ezt az értesítést?"</string>
-    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"Bármikor áttekintheti biztonsági és adatvédelmi beállításait, és fokozhatja a védelmet"</string>
+    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"Bármikor áttekintheti biztonsági és adatvédelmi beállításait, és fokozhatja a védelmet."</string>
     <string name="safety_center_resolved_issue_fallback" msgid="223765674640909183">"Művelet befejezve"</string>
     <string name="safety_center_qs_page_landing" msgid="1024103851758565938">"Biztonsági és adatvédelmi gyorsbeállítások"</string>
     <string name="privacy_controls_qs" msgid="1774718598801606190">"Adatvédelmi beállítások"</string>

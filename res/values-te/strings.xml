@@ -1021,12 +1021,12 @@
     <string name="wifi_sap_no_channel_error" msgid="2126487622024749402">"ఈ దేశంలో 5 GHz బ్యాండ్ అందుబాటులో లేదు"</string>
     <string name="wifi_in_airplane_mode" msgid="1235412508135267981">"ఎయిర్‌ప్లేన్ మోడ్‌లో"</string>
     <string name="wifi_notify_open_networks" msgid="2610323626246818961">"పబ్లిక్ నెట్‌వర్క్‌లకు నోటిఫికేషన్ పొందండి"</string>
-    <string name="wifi_notify_open_networks_summary" msgid="191058832201741013">"అధిక క్వాలిటీ ఉన్న పబ్లిక్ నెట్‌వర్క్ అందుబాటులో ఉన్నప్పుడు తెలియజేస్తుంది"</string>
+    <string name="wifi_notify_open_networks_summary" msgid="191058832201741013">"హై-క్వాలిటీ పబ్లిక్ నెట్‌వర్క్ అందుబాటులో ఉన్నప్పుడు తెలియజేస్తుంది"</string>
     <string name="wifi_allow_wep_networks" msgid="8772342993235292010">"WEP నెట్‌వర్క్‌లను అనుమతించండి"</string>
     <string name="wifi_allow_wep_networks_summary" msgid="3033397893296724615">"WEP అనేది తక్కువ సురక్షితమైన పాత సెక్యూరిటీ ప్రోటోకాల్"</string>
     <string name="wifi_allow_wep_networks_summary_carrier_not_allow" msgid="6298103289728210026">"WEP నెట్‌వర్క్‌లు తక్కువ సురక్షితమైనవి కాబట్టి మీ క్యారియర్ వాటిని అనుమతించదు"</string>
     <string name="wifi_wakeup" msgid="3834327315861781611">"Wi‑Fiని ఆటోమేటిక్‌గా ఆన్ చేయండి"</string>
-    <string name="wifi_wakeup_summary" msgid="5778059083790221465">"మీ ఇంటి నెట్‌వర్క్‌ల వంటి సేవ్ చేసిన అధిక క్వాలిటీ గల నెట్‌వర్క్‌లు అందుబాటులో ఉన్నప్పుడు Wi‑Fi తిరిగి ఆన్ చేయబడుతుంది"</string>
+    <string name="wifi_wakeup_summary" msgid="5778059083790221465">"మీ ఇంటి నెట్‌వర్క్‌ వంటి సేవ్ చేసిన హై-క్వాలిటీ నెట్‌వర్క్‌లు అందుబాటులో ఉన్నప్పుడు Wi-Fi ఆటోమేటిక్‌గా తిరిగి ఆన్ అవుతుంది"</string>
     <string name="wifi_wakeup_summary_no_location" msgid="681323616606485096">"లొకేషన్ ఆఫ్ చేయబడింది కనుక అందుబాటులో లేదు. "<annotation id="link">"లొకేషన్‌ను"</annotation>" ఆన్ చేయండి."</string>
     <string name="wifi_install_credentials" msgid="5192903644606839972">"సర్టిఫికెట్‌లను ఇన్‌స్టాల్ చేయండి"</string>
     <string name="wifi_scan_notify_text" msgid="7163137260385995873">"లొకేషన్ ఖచ్చితత్వాన్ని మెరుగుపరచడానికి యాప్‌లు, సర్వీస్‌లు ఏ సమయంలో అయినా Wi‑Fi నెట్‌వర్క్‌ల కోసం స్కాన్ చేయగలవు. ఉదాహరణకు, దీనిని ఉపయోగించి లొకేషన్ ఆధారిత ఫీచర్‌లు, సర్వీస్‌లను మెరుగుపరచవచ్చు. మీరు దీనిని <xliff:g id="LINK_BEGIN_0">LINK_BEGIN</xliff:g>Wi‑Fi స్కానింగ్ సెట్టింగ్‌ల<xliff:g id="LINK_END_1">LINK_END</xliff:g>లో మార్చవచ్చు."</string>
@@ -1035,7 +1035,7 @@
     <string name="wifi_cellular_data_fallback_summary" msgid="7039944853033554386">"Wi‑Fiకి ఇంటర్నెట్ యాక్సెస్ లేనప్పుడు మొబైల్ డేటాను ఉపయోగిస్తుంది. డేటా వినియోగ ఛార్జీలు వర్తించవచ్చు."</string>
     <string name="wifi_add_network" msgid="4178564862173751181">"నెట్‌వర్క్‌ను జోడించండి"</string>
     <string name="wifi_configure_settings_preference_title" msgid="2536725796700696566">"Wi‑Fi ప్రాధాన్యతలు"</string>
-    <string name="wifi_configure_settings_preference_summary_wakeup_on" msgid="7822368955551467382">"Wi‑Fi ఆటోమేటిక్‌గా తిరిగి ఆన్ చేయబడుతుంది"</string>
+    <string name="wifi_configure_settings_preference_summary_wakeup_on" msgid="7822368955551467382">"Wi‑Fi ఆటోమేటిక్‌గా తిరిగి ఆన్ అవుతుంది"</string>
     <string name="wifi_configure_settings_preference_summary_wakeup_off" msgid="5710203586018223864">"Wi‑Fi ఆటోమేటిక్‌గా తిరిగి ఆన్ చేయబడదు"</string>
     <string name="wifi_menu_p2p" msgid="5234165837732940385">"Wi‑Fi Direct"</string>
     <string name="wifi_empty_list_wifi_off" msgid="7697422506708419298">"అందుబాటులో ఉన్న నెట్‌వర్క్‌లను చూడటానికి, Wi‑Fi ప్రారంభించండి."</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"<xliff:g id="ID_1">%1$s</xliff:g>కు ఆటోమేటిక్‌గా ఆఫ్ అవుతుంది"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"నిద్రించే సమయం తర్వాత ఆటోమేటిక్‌గా ఆఫ్ అవుతుంది"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"<xliff:g id="ID_1">%1$s</xliff:g> ముగిసినప్పుడు ఆఫ్ అవుతాయి"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"మీ బ్యాటరీ ఎక్కువ సేపు పని చేయడానికి సహాయపడేలా ముదురు రంగు థీమ్ అనేది కొన్ని స్క్రీన్‌ల మీద నలుపు బ్యాక్‌గ్రౌండ్‌ను ఉపయోగిస్తుంది. ఆన్ చేయాల్సిన నిరీక్షణ సమయాన్ని ముదురు రంగు థీమ్ అనేది మీ స్క్రీన్ ఆఫ్ అయ్యే వరకు షెడ్యూల్ చేస్తుంది."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"డార్క్ బ్యాక్‌గ్రౌండ్‌ను ఉపయోగించి మీ స్క్రీన్‌ను చూసేందుకు మరింత సౌకర్యవంతంగా చేయండి, కొన్ని స్క్రీన్‌లలో బ్యాటరీ వినియోగాన్ని తగ్గించండి. స్క్రీన్ ఆఫ్‌లో ఉన్నప్పుడు, మీకు షెడ్యూల్ ఉంటే, మీ థీమ్ మారుతుంది."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"డార్క్ థీమ్‌ ప్రస్తుతం మీ నిద్రించే సమయ మోడ్ షెడ్యూల్‌ను ఫాలో అవుతోంది"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"నిద్రించే సమయ మోడ్ సెట్టింగ్‌లు"</string>
@@ -1514,10 +1513,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PINను పొందడంలో విఫలమైంది"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ఫోన్‌ను ఉపయోగించడానికి PIN అవసరం"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ద్వారా మేనేజ్ అయ్యే SIM PIN"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ఫోన్‌ను ఉపయోగించడానికి PIN అవసరం"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ఫోన్‌ను ఉపయోగించడానికి PIN అవసరం"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ఆటోమేటిక్ SIM రక్షణ కోసం లాక్‌స్క్రీన్ అవసరం, మాన్యువల్ మాత్రమే ఇప్పుడు అందుబాటులో ఉంది"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM లాక్ ఆన్ చేయడానికి PIN ఎంటర్ చేయండి"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"కొనసాగించడానికి మీ SIM PINను ఎంటర్ చేయండి"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"కొనసాగించడానికి మీ SIM PINను ఎంటర్ చేయండి"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM లాక్ ఆఫ్ చేయడానికి PIN ఎంటర్ చేయండి"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"క్యారియర్ డిఫాల్ట్ వాడండి"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM రక్షణ మోడ్‌ను ఎంచుకోండి"</string>
@@ -1527,7 +1526,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN తప్పనిసరిగా 4 నుండి 8 అంకెలను కలిగి ఉండాలి"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"మీ SIM PINను మళ్లీ ఎంటర్ చేయండి"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINలు మ్యాచ్ కాలేదు. కొత్త SIM PINను నిర్ధారించండి."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"పిన్ తప్పు. మిగిలిన ప్రయత్నాలు: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{పిన్ తప్పుగా ఉంది. # ప్రయత్నం మిగిలి ఉంది.}other{PIN తప్పుగా ఉంది. # ప్రయత్నాలు మిగిలి ఉన్నాయి.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM కార్డ్ కోసం PIN కోడ్‌ను ఎంటర్ చేయండి"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"మొదటి SIM కార్డ్ స్లాట్"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"రెండవ SIM కార్డ్ స్లాట్"</string>
@@ -1786,8 +1785,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"నెట్‌వర్క్ వినియోగం"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"ఈథర్‌నెట్ టెథరింగ్"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"మార్పులు చేయండి"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"మీ డేటా కనెక్షన్ ద్వారా ఇతర పరికరాలకు ఇంటర్నెట్‌ను అందించడం కోసం హాట్‌స్పాట్ మరియు టెథెరింగ్‌ను ఉపయోగించండి. ఇంకా, యాప్‌లు సమీపంలోని పరికరాలతో కంటెంట్‌ను షేర్ చేయడం కోసం హాట్‌స్పాట్‌ను క్రియేట్ చేయవచ్చు."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"మీ Wi‑Fi లేదా మొబైల్ డేటా కనెక్షన్ ద్వారా ఇతర డివైజ్‌లకు ఇంటర్నెట్‌ను అందించడం కోసం హాట్‌స్పాట్‌ను, టెథరింగ్‌ను ఉపయోగించండి. సమీపంలోని డివైజ్‌లకు కంటెంట్‌ను షేర్ చేయ‌డానికి యాప్‌లు కూడా హాట్‌స్పాట్‌ను క్రియేట్ చేయగలవు."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"సహాయం"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"మొబైల్ నెట్‌వర్క్"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS యాప్"</string>
@@ -3978,32 +3975,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"నోటిఫికేషన్ సారాంశాలు"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"పొడవైన మెసేజ్‌లకు క్విక్ రీక్యాప్‌లను పొందండి"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"వర్తించే యాప్స్ అన్ని, ప్రస్తుతం నోటిఫికేషన్ సారాంశాలను ఉపయోగిస్తున్నాయి"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"నోటిఫికేషన్ ఇంటెలిజెన్స్"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"సారాంశాలు, ఆర్గనైజర్, ఇతర AI ఫీచర్‌లు"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"సారాంశాలు, ఆర్గనైజర్, ఇతర AI ఫీచర్‌లు"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"నోటిఫికేషన్ ఇంటెలిజెన్స్‌ను ఉపయోగించండి"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"నోటిఫికేషన్ ఆర్గనైజర్"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"నోటిఫికేషన్‌లను బండిల్ చేసి, హైలైట్ చేయండి"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"తక్కువ ప్రాధాన్యత గల నోటిఫికేషన్‌లను బండిల్ చేసి, అత్యవసర నోటిఫికేషన్‌లను హైలైట్ చేయండి"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"నోటిఫికేషన్ ఆర్గనైజర్‌ను ఉపయోగించండి"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"తక్కువ ప్రాధాన్యత గల నోటిఫికేషన్‌లను బండిల్ చేయండి"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"నోటిఫికేషన్ నియమాలు"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"నోటిఫికేషన్ ప్రవర్తనను అనుకూలంగా మార్చండి"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"టైమ్ సెన్సిటివ్ నోటిఫికేషన్‌లను హైలైట్ చేయండి"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"ఈ నియమం నుండి యాప్‌లు ఏవీ మినహాయించబడలేదు"</string>
     <string name="live_notifications" msgid="4650406646292963831">"లైవ్ నోటిఫికేషన్‌లు"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"లైవ్ అప్‌డేట్‌లు"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"స్టేట‌స్ బార్, లాక్ స్క్రీన్‌లపై రియల్ టైమ్, టైమ్ సెన్సిటివ్ నోటిఫికేషన్‌లను చూపుతుంది"</string>
@@ -4588,7 +4572,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"వెబ్‌క్యామ్, విద్యుత్తు సరఫరా"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> నుండి తెలియని డివైజ్"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"తెలియని డివైజ్ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"డివైజ్ వివరాలు"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"బ్యాక్‌గ్రౌండ్ చెక్"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"స్క్రీన్‌పై ఉన్న టెక్స్ట్‌ను ఉపయోగించడం"</string>
@@ -4906,6 +4895,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"ప్రీమియం SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ఆఫ్"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g>కి కనెక్ట్ చేయబడింది"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"బహుళ పరికరాలకు కనెక్ట్ చేయబడింది"</string>
     <string name="demo_mode" msgid="6566167465451386728">"సిస్టమ్ UI డెమో మోడ్"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"డార్క్ థీమ్‌"</string>
@@ -5607,12 +5600,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"మరింత చదవండి"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"పేజీ సైజ్ కంపాట్ మోడ్‌తో యాప్‌ను రన్ చేయండి"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"టోగుల్ చేసినప్పుడు, యాప్‌ను స్టాప్ చేయడం జరుగుతుంది, ఆపై డివైజ్‌లో 16 KB పేజీ సైజుతో పనిచేసే అనుకూలత మోడ్ రన్ అవుతుంది."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"యూజర్‌స్పేస్ AOAను డిజేబుల్ చేయండి"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"కనెక్షన్‌లను మేనేజ్ చేయకుండా యూజర్‌స్పేస్ Android ఓపెన్ యాక్సెసరీ డెమోన్‌ను ఆపివేస్తుంది. అమలులోకి రావడానికి రీబూట్ చేయడం అవసరం."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"యూజర్‌స్పేస్ Android ఓపెన్ యాక్సెసరీ డెమోన్‌కు చేసిన మార్పులు అమలులోకి రావడానికి రీబూట్ చేయడం అవసరం."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"యాప్‌ను ఆపివేయాలా?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"పేజీ సైజు అనుకూలత సెట్టింగ్‌ను వర్తింపజేయడానికి యాప్‌ను నిలిపివేయడం జరుగుతుంది."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"కెర్నెల్ అప్‌డేట్ విఫలమైంది. ఏవైనా అప్‌డేట్‌లు పెండింగ్‌లో ఉన్నాయేమో చెక్ చేసి, పెండింగ్‌లో ఉంటే కనుక వాటిని ఇన్‌స్టాల్ చేయండి."</string>
@@ -5768,7 +5758,7 @@
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"ఫోన్ నంబర్ లేదు."</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"సరే"</string>
     <string name="enable_2g_title" msgid="5657132300321750181">"2G నెట్‌వర్క్ ప్రొటెక్షన్"</string>
-    <string name="enable_2g_summary" msgid="6194875539424151678">"తక్కువ సురక్షితమైన 2G నెట్‌వర్క్‌లను నివారిస్తుంది. ఇది కొన్ని చోట్ల కనెక్టివిటీని పరిమితం చేయవచ్చు. అత్యవసర కాల్స్‌కు 2G ఎల్లప్పుడూ అనుమతించబడుతుంది, కానీ మీరు అంతర్జాతీయంగా రోమింగ్‌లో ఉంటే కాల్స్ కనెక్ట్ కాకపోవచ్చు."</string>
+    <string name="enable_2g_summary" msgid="6194875539424151678">"తక్కువ సెక్యూరిటీ ఉండే 2G నెట్‌వర్క్‌లను ఇది అవాయిడ్ చేస్తుంది. దీనివల్ల కొన్ని ప్రాంతాల్లో కనెక్టివిటీ పరిమితం కావచ్చు. ఎమర్జెన్సీ కాల్స్ చేయడానికి 2G ఎల్లప్పుడూ అందుబాటులో ఉంటుంది. అయితే ఇంటర్నేషనల్ రోమింగ్‌లో ఉన్నప్పుడు కాల్స్ కనెక్ట్ కాకపోవచ్చు."</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g>కి 2G అందుబాటులో ఉండాలి"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"ఎన్‌క్రిప్ట్ చేసిన నెట్‌వర్క్‌లు మాత్రమే"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"ఇది మరింత సురక్షితంగా ఉంటుంది, కానీ కొన్ని లొకేషన్‌లలో మీ మొబైల్ నెట్‌వర్క్ కనెక్షన్ పరిమితం చేయబడవచ్చు. ఎమర్జెన్సీ కాలింగ్ ఎల్లవేళలా అనుమతించబడుతుంది."</string>
@@ -5779,6 +5769,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G నెట్‌వర్క్ ప్రొటెక్షన్ ఆన్‌లో ఉంది"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"మీరు దీన్ని సెట్టింగ్‌లలో ఆఫ్ చేయవచ్చు, కానీ 2G తక్కువ సురక్షితమైనది, మీ డేటాను ప్రమాదంలో పడేస్తుంది"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"సెట్టింగ్‌లు"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"అన్ని సర్వీస్‌లు"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"క్లిప్‌బోర్డ్ యాక్సెస్‌ను చూపించు"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"మీరు కాపీ చేసిన టెక్స్ట్‌ను, ఇమేజ్‌లను లేదా ఇతర కంటెంట్‌ను యాప్‌లు యాక్సెస్ చేసినప్పుడు ఒక మెసేజ్‌ను చూపుతుంది"</string>
@@ -5860,9 +5862,9 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{గత # నెలలో ఇన్‌స్టాల్ చేసిన యాప్‌లు}other{గత # నెలలలో ఇన్‌స్టాల్ చేసిన యాప్‌లు}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ఇన్‌స్టాల్ చేసి # నెలకు పైగా అయిన యాప్‌లు}other{ఇన్‌స్టాల్ చేసి # నెలలకు పైగా అయిన యాప్‌లు}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"స్క్రీన్ యాక్సెస్"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"సూచనలను రూపొందించడానికి ఈ యాప్ సమాచారాన్ని అందించవచ్చో లేదో ఎంచుకోండి"</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"ముందస్తు సహాయం పొందడానికి ఈ యాప్ స్క్రీన్ కంటెంట్‌కు యాక్సెస్‌ను అనుమతించండి"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ఆకార నిష్పత్తి"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ఈ యాప్ మీ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌కు సరిపోయేలా డిజైన్ చేయకుంటే, దాన్ని చూడటానికి కొత్త ఆకార నిష్పత్తిని ట్రై చేయండి"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"ఈ యాప్ మీ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌కు సరిపోయేలా డిజైన్ చేయకుంటే, దాన్ని చూడటానికి కొత్త ఆకార నిష్పత్తిని ట్రై చేయండి. కొన్ని యాప్‌లు నిర్దిష్ట ఆకార నిష్పత్తులకు ఆప్టిమైజ్ చేయబడకపోవచ్చు."</string>
@@ -6124,8 +6126,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"యాప్‌లను వాటి కంటెంట్‌కు సంబంధించి మెచ్యూరిటీ ఆధారంగా ఫిల్టర్ చేయండి"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ప్రతి స్టోర్ కంటెంట్‌ను వేర్వేరుగా రేట్ చేస్తుంది. స్టోర్‌లను బట్టి యాప్ రేటింగ్ మారవచ్చు."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"కంటెంట్ రేటింగ్‌ల ఆధారంగా యాప్‌లను ఫిల్టర్ చేయండి"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"యాప్‌లపై పరిమితులు"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"వెబ్ కంటెంట్ ఫిల్టర్‌లు"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"వెబ్‌సైట్ ఫిల్టర్‌లు, సైట్‌లను బ్లాక్ చేయండి, బ్రౌజర్ ఫిల్టర్‌లు, అందరికీ తగని సైట్‌లను బ్లాక్ చేయండి, సైట్‌లను ఫిల్టర్ చేయండి, సెర్చ్ ఫలితాలను బ్లాక్ చేయండి, అందరికీ తగని సెర్చ్ ఫలితాలను ఫిల్టర్ చేయండి, కంటెంట్ పరిమితులు"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"వెబ్‌సైట్‌లు"</string>

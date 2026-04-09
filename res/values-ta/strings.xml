@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"<xliff:g id="ID_1">%1$s</xliff:g>க்குத் தானாக முடக்கப்படும்"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"உறக்கநேரம் முடிந்தவுடன் தானாக முடக்கப்படும்"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"<xliff:g id="ID_1">%1$s</xliff:g> முடியும்போது முடக்கப்படும்"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"உங்கள் பேட்டரி நீண்ட காலம் நீடித்திருக்கும் பொருட்டு சில திரைகளில் கருப்பு நிறப் பின்னணியை டார்க் தீம் பயன்படுத்துகிறது. உங்கள் திரை ஆஃப் ஆகும் வரை டார்க் தீம் ஆனில் இருக்குமாறு அமைக்கப்பட்டிருக்கும்."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"உங்கள் திரையை மேலும் சௌகரியமாகப் பார்க்கவும் சில திரைகளில் பேட்டரி உபயோகத்தைக் குறைக்கவும் டார்க் பின்புலத்தைப் பயன்படுத்துங்கள். நீங்கள் திட்ட அட்டவணையை அமைத்திருந்தால், திரை ஆஃப் ஆகியிருக்கும்போது உங்கள் தீம் மாறும்."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"தற்போது உங்கள் உறக்கநேரப் பயன்முறையின் அட்டவணையை டார்க் தீம் பின்பற்றுகிறது"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"உறக்கநேரப் பயன்முறை அமைப்புகள்"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"பின்னைப் பெற முடியவில்லை"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android மூலம் சிம் பின் நிர்வகிக்கப்படுகிறது"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"தானியங்கு சிம் பாதுகாப்புக்கு பூட்டுத் திரை தேவை. இப்போது நேரடியாக மட்டுமே பூட்ட முடியும்."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"சிம் பூட்டை ஆன் செய்ய பின்னை டைப் செய்க"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"தொடர, உங்கள் சிம் பின்னை டைப் செய்யுங்கள்"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"சிம் பூட்டை ஆஃப் செய்ய பின்னை டைப் செய்க"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"கேரியர் பின்னை உபயோகி"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"சிம் பாதுகாப்பு மோடைத் தேர்வுசெய்யுங்கள்"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"சிம் பின் 4 முதல் 8 இலக்கங்கள் வரை இருக்க வேண்டும்"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"உங்கள் சிம் பின்னை மீண்டும் டைப் செய்யுங்கள்"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"பின்கள் பொருந்தவில்லை. புதிய சிம் பின்னை உறுதிசெய்யுங்கள்."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"தவறான பின். மீதமுள்ள வாய்ப்புகள்: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"சிம் கார்டுக்கான பின் குறியீட்டை டைப் செய்ய வேண்டும்"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"முதல் சிம் கார்டு ஸ்லாட்"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"இரண்டாவது சிம் கார்டு ஸ்லாட்"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"நெட்வொர்க் பயன்பாடு"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"ஈத்தர்நெட் டெதெரிங்"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"மாற்று"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"டேட்டா இணைப்பு மூலம், மற்ற சாதனங்களுக்கு இணைய இணைப்பை வழங்க, ஹாட்ஸ்பாட்டையும் இணைப்பு முறையையும் பயன்படுத்துங்கள். அருகிலுள்ள சாதனங்களுடன் உள்ளடக்கத்தைப் பகிர, ஆப்ஸும் ஹாட்ஸ்பாட்டை உருவாக்கலாம்."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"உங்கள் வைஃபை அல்லது மொபைல் டேட்டா மூலம் வேறு சாதனங்களுக்கு இணைய இணைப்பை வழங்க ஹாட்ஸ்பாட்டையும் டெதரிங் இணைப்பு முறையையும் பயன்படுத்தும். மேலும், அருகிலுள்ள சாதனங்களுடன் உள்ளடக்கத்தைப் பகிர, தனியாக ஒரு ஹாட்ஸ்பாட்டையும் ஆப்ஸ் உருவாக்கலாம்."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"உதவி"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"நெட்வொர்க்"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"அறிவுப்புச் சுருக்கம்"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"பெரிய மெசேஜ்களின் விரைவான சுருக்க விவரங்களைப் பெறலாம்"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"பொருந்தக்கூடிய அனைத்து ஆப்ஸும் இப்போது அறிவிப்புச் சுருக்கத்தைப் பயன்படுத்துகின்றன"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"அறிவிப்பு நுண்ணறிவு"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"சுருக்க விவரங்கள், வகைப்பாடு மற்றும் பிற AI அம்சங்கள்"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"சுருக்க விவரங்கள், வகைப்பாடு மற்றும் பிற AI அம்சங்கள்"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"அறிவிப்பு நுண்ணறிவைப் பயன்படுத்துதல்"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"அறிவிப்பு வகைப்பாடு"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"அறிவிப்புகளைத் தொகுக்கும், ஹைலைட் செய்யும்"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"குறைந்த முன்னுரிமை கொண்ட அறிவிப்புகளைத் தொகுக்கும், அவசர அறிவிப்புகளை ஹைலைட் செய்யும்"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"அறிவிப்பு வகைப்பாட்டைப் பயன்படுத்துதல்"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"குறைந்த முன்னுரிமை கொண்ட அறிவிப்புகளைத் தொகுத்தல்"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"அறிவிப்பு விதிகள்"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"அறிவிப்புச் செயல்பாட்டைப் பிரத்தியேகமாக்கலாம்"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"அதிமுக்கிய அறிவிப்புகளை ஹைலைட் செய்தல்"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"இந்த விதியில் இருந்து எந்த ஆப்ஸுக்கும் விலக்களிக்கப்படாது"</string>
     <string name="live_notifications" msgid="4650406646292963831">"நேரலை அறிவிப்புகள்"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"நேரலை அறிவிப்புகள்"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"நிலைப் பட்டியிலும் பூட்டுத் திரையிலும் தற்போதைய, அதிமுக்கிய அறிவிப்புகளைக் காட்டும்"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"தானியங்கு"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"எப்போதும் விரி"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"ஒருபோதும் விரிக்காதே"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"ஹைலைட்டுகளுக்கான ஆப்ஸை நிர்வகியுங்கள்"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"பணிக் கணக்கு ஆப்ஸுக்குப் பயன்படுத்துதல்"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR உதவிச் சேவைகள்"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"நிறுவப்பட்ட ஆப்ஸ்களில் எதுவும் VR உதவிச் சேவைகளாக இயங்குவதற்காகக் கோரவில்லை"</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"வெப்கேம் மற்றும் சார்ஜ் செய்தல்"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> இடமிருந்து ஏதோ ஒரு சாதனம்"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ஏதோ ஒரு சாதனம் [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"சாதன விவரங்கள்"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"பின்புலச் சோதனை"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"திரையிலுள்ள வார்த்தைகளைப் பயன்படுத்து"</string>
@@ -4646,9 +4637,9 @@
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, இந்த ஆப்ஸால் பிற ஆப்ஸின் திரையில் உள்ளவற்றைப் பார்க்கவும் அவற்றை அணுகவும் முடியும் (ஆப்ஸ் பின்னணியில் இயங்கினாலும்கூட)."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ நீங்கள் அனுமதித்திருக்கும் ஆப்ஸின் திரையில் உள்ளவற்றைப் பார்க்கவும் அவற்றை அணுகவும் <xliff:g id="ID_1">%1$s</xliff:g> ஆப்ஸால் முடியும்."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"அனுமதிகளில் &lt;strong&gt;எப்போதும் அனுமதி&lt;/strong&gt; என்பதை நீங்கள் தேர்வுசெய்த ஆப்ஸ் இங்கே காட்டப்படுகின்றன. &lt;strong&gt;இந்த முறை மட்டும்&lt;/strong&gt; என்று நீங்கள் அனுமதித்த ஆப்ஸோ அனுமதிக்காத ஆப்ஸோ காட்டப்படவில்லை."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"நீங்கள் திரை ஆட்டோமேஷனை அனுமதிக்கவில்லை என்றாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸுடன் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து செயல்பட முடியும்."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"இந்தத் திரையில் ஓர் ஆப்ஸை நீங்கள் அகற்றினாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸுடன் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து செயல்பட முடியும்."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"பிற ஆப்ஸின் திரை உள்ளடக்கத்துடன் செயல்படுவதன் மூலம் பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ ஆப்ஸை அனுமதிக்கலாம்"</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"நீங்கள் திரை ஆட்டோமேஷனை அனுமதிக்கவில்லை என்றாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸைப் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து அணுக முடியும்."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"இந்தத் திரையில் ஓர் ஆப்ஸை நீங்கள் அகற்றினாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸைப் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து அணுக முடியும்."</string>
+    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"பிற ஆப்ஸின் திரை உள்ளடக்கத்தை அணுகுவதன் மூலம் பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ ஆப்ஸை அனுமதிக்கலாம்"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, திரையில் உள்ளவற்றைப் பார்க்கவும் அவற்றை அணுகவும் ஆப்ஸை அனுமதிக்கும்"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ஒவ்வொரு முறையும் கேள்"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"எப்போதும் அனுமதி"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"பிரீமியம் SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ஆஃப்"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ளது"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"பல சாதனங்களுடன் இணைக்கப்பட்டுள்ளது"</string>
     <string name="demo_mode" msgid="6566167465451386728">"சிஸ்டம் பயனர் இடைமுக டெமோ பயன்முறை"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"டார்க் தீம்"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"மேலும் காட்டு"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"பக்க அளவு இணக்கப் பயன்முறையில் ஆப்ஸை இயக்குதல்"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"நிலைமாற்றப்படும்போது 16 KB சாதனத்தில் ஆப்ஸ் நிறுத்தப்பட்டு, பக்க அளவு இணக்கத்தன்மைப் பயன்முறையில் இயங்கும்."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Userspace AOA டீமனை ஆஃப் செய்தல்"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"இணைப்புகளை நிர்வகிப்பதில் இருந்து Userspace Android Open Accessory டீமனைத் தடுக்கும். செயல்படுத்த மறுபடி தொடங்க வேண்டும்."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Userspace Android Open Accessory டீமனில் செய்யப்பட்ட மாற்றங்களைச் செயல்படுத்த மறுபடி தொடங்க வேண்டும்."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"ஆப்ஸை நிறுத்தவா?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"பக்க அளவு இணக்கத்தன்மை அமைப்பைப் பயன்படுத்த ஆப்ஸ் நிறுத்தப்படும்."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"கெர்னலைப் புதுப்பிக்க முடியவில்லை. ஏதேனும் புதுப்பிப்புகள் நிலுவையில் உள்ளனவா எனப் பார்த்துவிட்டு நிறுவவும்."</string>
@@ -5672,8 +5664,8 @@
     <string name="media_controls_title" msgid="403271085636252597">"மீடியா"</string>
     <string name="media_controls_resume_title" msgid="855076860336652370">"மீடியா பிளேயரைப் பின் செய்தல்"</string>
     <string name="media_controls_resume_description" msgid="3163482266454802097">"வீடியோவின் இயக்கத்தை விரைவாகத் தொடங்க, விரைவு அமைப்புகளில் மீடியா பிளேயரைத் திறந்து வைத்திருக்கும்"</string>
-    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"பூட்டுத் திரையில் மீடியாவைக் காட்டுதல்"</string>
-    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"பிளேபேக்கை விரைவாகத் தொடங்க, பூட்டுத் திரையில் மீடியா பிளேயரைத் திறந்து வைத்திருக்கும்"</string>
+    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"லாக் ஸ்கிரீனில் மீடியாவைக் காட்டுதல்"</string>
+    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"பிளேபேக்கை விரைவாகத் தொடங்க, லாக் ஸ்கிரீனில் மீடியா பிளேயரைத் திறந்து வைத்திருக்கும்"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"பிளேயர் மறை"</string>
     <string name="media_controls_show_player" msgid="8504571042365814021">"பிளேயரைக் காட்டும்"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"மீடியா"</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G நெட்வொர்க் பாதுகாப்பு ஆன் செய்யப்பட்டுள்ளது"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"அமைப்புகளில் இதை ஆஃப் செய்யலாம். ஆனால் 2G நெட்வொர்க்குகள் குறைவான பாதுகாப்பைக் கொண்டவை, உங்கள் தரவிற்கு ஆபத்தை ஏற்படுத்தலாம்."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"அமைப்புகள்"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"அனைத்துச் சேவைகளும்"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"கிளிப்போர்டுக்கான அணுகலைக் காட்டுதல்"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"நீங்கள் நகலெடுத்த வார்த்தைகளையோ படங்களையோ பிறவற்றையோ ஆப்ஸ் அணுகும்போது ஓர் அறிவிப்பைக் காட்டும்"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{கடந்த # மாதத்தில் நிறுவப்பட்ட ஆப்ஸ்}other{கடந்த # மாதங்களில் நிறுவப்பட்ட ஆப்ஸ்}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# மாதத்திற்கு முன்பு நிறுவப்பட்ட ஆப்ஸ்}other{# மாதங்களுக்கு முன்பு நிறுவப்பட்ட ஆப்ஸ்}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"திரை அணுகல்"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"பரிந்துரைகளை உருவாக்க, இந்த ஆப்ஸ் தகவல்களை வழங்கலாமா என்பதைத் தேர்வுசெய்யவும்"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"தோற்ற விகிதம்"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> சாதனத்திற்கு ஏற்றவாறு இந்த ஆப்ஸ் வடிவமைக்கப்படவில்லை எனில் அதைப் பார்ப்பதற்குப் புதிய தோற்ற விகிதத்தைப் பயன்படுத்திப் பாருங்கள்"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> சாதனத்திற்கு ஏற்றவாறு இந்த ஆப்ஸ் வடிவமைக்கப்படவில்லை எனில் அதைப் பார்ப்பதற்குப் புதிய தோற்ற விகிதத்தைப் பயன்படுத்திப் பாருங்கள். குறிப்பிட்ட தோற்ற விகிதங்களில் சில ஆப்ஸைப் பயன்படுத்த முடியாமல் போகலாம்."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ஆப்ஸின் உள்ளடக்க முதிர்ச்சியின் அடிப்படையில் அவற்றை ஃபில்டர் செய்யுங்கள்"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ஒவ்வொரு ஸ்டோரும் உள்ளடக்கத்திற்கு வெவ்வேறு விதமாக மதிப்பீடு வழங்கும். ஆப்ஸின் மதிப்பீடு ஸ்டோர்களுக்கு ஏற்ப மாறுபடலாம்."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"உள்ளடக்கத்திற்கான தகுந்த வயதின்படி ஆப்ஸை ஃபில்டர் செய்யலாம்"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ஆப்ஸ் வரம்புகள்"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"இணைய உள்ளடக்க ஃபில்டர்கள்"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"இணையதள ஃபில்டர்கள், தளங்களைத் தடுத்தல், பிரவுசர் ஃபில்டர்கள், வெளிப்படையான தளங்களைத் தடுத்தல், தளங்களை ஃபில்டர் செய்தல், தேடல் முடிவுகளைத் தடுத்தல், வெளிப்படையான தேடல் முடிவுகளை ஃபில்டர் செய்தல், உள்ளடக்கக் கட்டுப்பாடுகள்"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"இணையதளங்கள்"</string>

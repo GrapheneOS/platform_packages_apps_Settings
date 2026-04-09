@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Искључује се аутоматски у <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Искључује се аутоматски после времена за спавање"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Искључиће се када се заврши <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Тамна тема користи црну позадину да би батерија трајала дуже на неким екранима. Распореди тамне теме се укључују тек када се екран искључи."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Користите тамну позадину да би гледање екрана било пријатније и да бисте смањили потрошњу батерије на неким екранима. Ако имате распоред, тема ће се променити када екран буде искључен."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Тамна тема тренутно прати распоред режима за спавање"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Подешавања режима за спавање"</string>
@@ -1514,10 +1513,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Преузимање PIN-а није успело"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Захтевај PIN ради коришћења телефона"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-ом за SIM управља Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"PIN је потребан за коришћење телефона"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Захтевај PIN за коришћење телефона"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Закључани екран је неопходан за аутоматску заштиту SIM-а, тренутно је доступна само ручна заштита"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Унесите PIN да бисте укључили закључавање SIM-а"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Унесите PIN за SIM да бисте наставили"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Унесите PIN за SIM да бисте наставили"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Унесите PIN да бисте искључили закључавање SIM-а"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Користи подразумев."</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Одаберите режим заштите SIM-а"</string>
@@ -1527,7 +1526,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN за SIM мора да има 4–8 цифара"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Поново унесите PIN за SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-ови се не подударају. Потврдите нови PIN за SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Погрешан PIN. Преосталих покушаја: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Погрешан PIN. Преостао је # покушај.}one{Погрешан PIN. Преостао је # покушај.}few{Погрешан PIN. Преостала су # покушаја.}other{Погрешан PIN. Преостало је # покушаја.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Унесите PIN кôд за SIM картицу"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Први отвор за SIM картицу"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Други отвор за SIM картицу"</string>
@@ -1786,8 +1785,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Коришћење мреже"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Привезивање етернета"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Измени"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Користите хотспот и привезивање да бисте обезбедили интернет другим уређајима помоћу везе за пренос података. Апликације могу да праве хотспотове и за дељење садржаја са уређајима у близини."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Користите хотспот и привезивање да бисте омогућили интернет на другим уређајима помоћу WiFi везе или везе за пренос података преко мобилног оператера. Апликације могу и да праве хотспотове за дељење садржаја са уређајима у близини."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Помоћ"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Мобилна мрежа"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Апликација за SMS"</string>
@@ -2217,11 +2214,11 @@
     <string name="game_controller_button_r1" msgid="1099083705080098292">"Дугме R1"</string>
     <string name="game_controller_button_l2" msgid="277550270086966314">"Дугме L2"</string>
     <string name="game_controller_button_r2" msgid="1599573694754627567">"Дугме R2"</string>
-    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Клик на леву палицу"</string>
-    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Клик на десну палицу"</string>
+    <string name="game_controller_button_thumbl" msgid="8420064513456676882">"Клик на лево дугме за палац"</string>
+    <string name="game_controller_button_thumbr" msgid="4876850584413866928">"Клик на десно дугме за палац"</string>
     <string name="game_controller_dpad" msgid="5352745621298140827">"Навигационо дугме"</string>
-    <string name="game_controller_stick_left" msgid="1351741077215302297">"Лева палица"</string>
-    <string name="game_controller_stick_right" msgid="1419620827073193725">"Десна палица"</string>
+    <string name="game_controller_stick_left" msgid="1351741077215302297">"Лево дугме за палац"</string>
+    <string name="game_controller_stick_right" msgid="1419620827073193725">"Десно дугме за палац"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Ресетуј на подразумевано"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Ресетоваћете на подразумевано?"</string>
     <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Сва подешавања контролера ће бити ресетована на подразумевана"</string>
@@ -2751,7 +2748,7 @@
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Контроле слушног апарата"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Звуци"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Обавештења"</string>
-    <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Звуци ће се пуштати преко слушних апарата"</string>
+    <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Звукови ће се пуштати преко слушних апарата"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Звукови ће се пуштати преко звучника уређаја"</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"Звукови ће се пуштати преко слушних апарата и звучника уређаја"</string>
     <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Пречица за слушни апарат"</string>
@@ -3978,32 +3975,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Резимеи обавештења"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Добијајте брзе прегледе дужих порука"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Све апликације које испуњавају услове тренутно користе резимее обавештења"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Интелигенција за обавештења"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Резимеи, организатор и друге функције вештачке интелигенције"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Резимеи, организатор и друге функције вештачке интелигенције"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Користи интелигенцију за обавештења"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Организатор обавештења"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Групишите и истакните обавештења"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Групишите обавештења нижег приоритета и истакните хитна обавештења"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Користи организатор обавештења"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Групиши обавештења нижег приоритета"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Правила обавештења"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Прилагодите понашање обавештења"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Истакните временски ограничена обавештења"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Ниједна апликација није изузета од овог правила"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Обавештења уживо"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Новости уживо"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Приказује актуелна и временски осетљива обавештења на статусној траци и закључаном екрану"</string>
@@ -4588,7 +4572,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Веб-камера и напајање"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Непознат уређај произвођача <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Непознат уређај [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Детаљи о уређају"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Провера у позадини"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Користи текст са екрана"</string>
@@ -4646,7 +4635,7 @@
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> може да види садржај екрана апликација којима сте дозволили да вам помажу у обављању задатака и да остварује интеракцију са њим."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Овде се приказују апликације за које сте одабрали &lt;strong&gt;Увек дозволи&lt;/strong&gt; у дозволама. Апликације које сте дозволили &lt;strong&gt;Само овај пут&lt;/strong&gt; или нисте дозволили се не приказују."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ако не дозволите аутоматизацију екрана, <xliff:g id="ID_1">%1$s</xliff:g> ће можда и даље моћи да остварује интеракцију са апликацијама које су повезане са апликацијом <xliff:g id="ID_2">%1$s</xliff:g> на друге начине."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Када уклоните апликацију на овом екрану, <xliff:g id="ID_1">%1$s</xliff:g> ће можда и даље моћи да остварује интеракцију са апликацијама које су повезане са <xliff:g id="ID_2">%1$s</xliff:g>-ом на друге начине."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Када уклоните апликацију на овом екрану, <xliff:g id="ID_1">%1$s</xliff:g> ће можда и даље моћи да остварује интеракцију са апликацијама које су повезане са апликацијом <xliff:g id="ID_2">%1$s</xliff:g> на друге начине."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Дозволите апликацијама да вам помажу у обављању задатака помоћу интеракције са садржајем екрана других апликација"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Дозволите апликацијама да виде садржај екрана и остварују интеракцију са њим како би вам помогле да обављате задатке"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Увек питај"</string>
@@ -4665,7 +4654,7 @@
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Подразумевани дигитални помоћник"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> не може да користи аутоматизацију екрана"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Само подразумевани дигитални помоћник може да користи аутоматизацију екрана"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Промените помоћника"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Промени помоћника"</string>
     <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Ове апликације могу да виде садржај екрана апликација које сте дозволили и да остварују интеракцију са њим како би вам помогле да обављате задатке."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Нисте инсталирали ниједну апликацију која може да користи аутоматизацију екрана"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Ове апликације могу да виде садржај екрана апликације <xliff:g id="ID_1">%1$s</xliff:g> и остварују интеракцију са њим како би вам помогле да обављате задатке."</string>
@@ -4906,6 +4895,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Премијум SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Искључено"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Повезан је са уређајем <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Повезан је са више уређаја"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Режим демонстрације за кориснички интерфејс система"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Тамна тема"</string>
@@ -5190,7 +5183,7 @@
     <string name="autofill_reset_developer_options_complete" msgid="1276741935956594965">"Опције за програмера за аутоматско попуњавање су ресетоване"</string>
     <string name="location_category" msgid="3496759112306219062">"Локација"</string>
     <string name="enable_gnss_raw_meas_full_tracking" msgid="1206679951510243341">"Принудно покрени пуна GNSS мерења"</string>
-    <string name="enable_gnss_raw_meas_full_tracking_summary" msgid="3841463141138247167">"Прати све GNSS консталације и фреквенције без циклуса рада"</string>
+    <string name="enable_gnss_raw_meas_full_tracking_summary" msgid="3841463141138247167">"Пратите све GNSS консталације и фреквенције без циклуса рада"</string>
     <string name="input_method_category" msgid="2252659253631639005">"Метод уноса"</string>
     <string name="stylus_handwriting" msgid="2154591374132794563">"Писање руком помоћу писаљке"</string>
     <string name="stylus_handwriting_summary" msgid="6333425895172696950">"Када је омогућен, актуелни метод уноса прима писаљку MotionEvent ако је уређивач фокусиран."</string>
@@ -5607,12 +5600,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Прочитајте више"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Покрени апликацију у режиму компатибилности са величином странице"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Апликација ће бити заустављена и покретаће се у режиму компатибилности величине странице на уређају на ком је укључена величина странице од 16 kB."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Онемогући AOA у простору корисника"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Спречава системску услугу Android Open Accessory у простору корисника да управља везама. Захтева рестартовање да би се применило."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Морате да рестартујете да би промене системске услуге Android Open Accessory у простору корисника ступиле на снагу."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Желите да зауставите апликацију?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Апликација ће бити заустављена да би се применило подешавање компатибилности величине странице."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Ажурирање језгра није успело. Проверите и инсталирајте сва ажурирања на чекању."</string>
@@ -5780,6 +5770,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Заштита од 2G мреже је укључена"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"То може да се искључи у Подешавањима, али 2G је мање безбедан и може да угрози податке"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Подешавања"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Све услуге"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Приказуј приступ привременој меморији"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Приказује поруку када апликације приступају тексту, сликама или другом садржају који сте копирали"</string>
@@ -5861,9 +5863,9 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Апликације инсталиране у последњих месец дана}one{Апликације инсталиране у последњих # месеци}few{Апликације инсталиране у последња # месеца}other{Апликације инсталиране у последњих # месеци}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Апликације које су инсталиране пре више од # месеца}one{Апликације које су инсталиране пре више од # месеца}few{Апликације које су инсталиране пре више од # месеца}other{Апликације које су инсталиране пре више од # месеци}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Приступ екрану"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Одаберите да ли ова апликација може да шаље информације за генерисање предлога"</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Дозволите приступ садржају екрана ове апликације да бисте добијали проактивну помоћ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Размера"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Испробајте нову размеру да бисте прегледали садржај ове апликације ако није дизајнирана да стаје на: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Испробајте нову размеру да бисте прегледали садржај ове апликације ако није дизајнирана да стаје на: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Неке апликације можда неће бити оптимизоване за одређене размере."</string>
@@ -6124,8 +6126,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Филтрирајте апликације на основу оцене зрелости њиховог садржаја"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Свака продавница оцењује садржај на различит начин. Оцена апликације може да се разликује у различитим продавницама."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтрирајте апликације према оценама садржаја"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничења апликација"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтери веб-садржаја"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"филтери веб-сајтова, блокирање сајтова, филтери прегледача, блокирање експлицитних сајтова, филтрирање сајтова, блокирање резултата претраге, филтрирање експлицитних резултата претраге, ограничења садржаја"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сајтови"</string>
@@ -6211,12 +6212,12 @@
     <string name="safety_center_app_data_sharing_updates_search_terms" msgid="2041373488015575634">"подаци, дељење података, ажурирања дељења података, ажурирања дељења података за локацију, дељење"</string>
     <string name="safety_center_permission_usage_search_terms" msgid="3015527940068111714">"приватност, контролна табла за приватност"</string>
     <string name="safety_center_private_space_search_terms" msgid="6748750858253093118">"Приватан простор"</string>
-    <string name="safety_center_issues_banner_group_expandable_title" msgid="3710448986851994773">"Више упозорења"</string>
+    <string name="safety_center_issues_banner_group_expandable_title" msgid="3710448986851994773">"Још упозорења"</string>
     <string name="safety_center_issues_banner_group_collapsible_title" msgid="7634388110493742279">"Мање упозорења"</string>
     <string name="safety_center_dismissed_issues_subsection_title" msgid="3097430988082288937">"Одбачена упозорења"</string>
     <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"Скупи одбачена упозорења"</string>
     <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"Прикажи одбачена упозорења"</string>
-    <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"Желите да одбаците ово обавештење?"</string>
+    <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"Желите да одбаците ово упозорење?"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"У било ком тренутку можете да прегледате подешавања безбедности и приватности да бисте појачали заштиту"</string>
     <string name="safety_center_resolved_issue_fallback" msgid="223765674640909183">"Радња је завршена"</string>
     <string name="safety_center_qs_page_landing" msgid="1024103851758565938">"Брза подешавања безбедности и приватности"</string>

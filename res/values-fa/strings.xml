@@ -1022,7 +1022,7 @@
     <string name="wifi_in_airplane_mode" msgid="1235412508135267981">"در حالت هواپیما"</string>
     <string name="wifi_notify_open_networks" msgid="2610323626246818961">"دریافت اعلان برای شبکه‌های عمومی"</string>
     <string name="wifi_notify_open_networks_summary" msgid="191058832201741013">"وقتی شبکه عمومی‌ای با کیفیت خوب در دسترس است، اطلاع داده شود"</string>
-    <string name="wifi_allow_wep_networks" msgid="8772342993235292010">"‏مجاز کردن شبکه‌های WEP"</string>
+    <string name="wifi_allow_wep_networks" msgid="8772342993235292010">"‏اجازه دادن به شبکه‌های WEP"</string>
     <string name="wifi_allow_wep_networks_summary" msgid="3033397893296724615">"‏WEP یک پروتکل امنیتی قدیمی است که امنیت کمتری دارد"</string>
     <string name="wifi_allow_wep_networks_summary_carrier_not_allow" msgid="6298103289728210026">"‏شرکت مخابراتی شما اجازه استفاده از شبکه‌های WEP را نمی‌دهد زیرا امنیت کمتری دارند"</string>
     <string name="wifi_wakeup" msgid="3834327315861781611">"‏روشن شدن خودکار Wi-Fi"</string>
@@ -1129,7 +1129,7 @@
     <string name="wifi_dpp_wifi_password" msgid="4992986319806934381">"‏گذرواژه Wi-Fi: ‏<xliff:g id="PASSWORD">%1$s</xliff:g>"</string>
     <string name="wifi_dpp_hotspot_password" msgid="688464342650820420">"گذرواژه نقطه اتصال: <xliff:g id="PASSWORD">%1$s</xliff:g>"</string>
     <string name="wifi_auto_connect_title" msgid="1890342051674657892">"اتصال خودکار"</string>
-    <string name="wifi_auto_connect_summary" msgid="1707702705345670370">"مجاز کردن اتصال به این شبکه (وقتی در محدوده باشد)"</string>
+    <string name="wifi_auto_connect_summary" msgid="1707702705345670370">"اجازه اتصال دادن به این شبکه (وقتی در محدوده باشد)"</string>
     <string name="wifi_dpp_add_device" msgid="8695656122114721335">"افزودن دستگاه"</string>
     <string name="wifi_dpp_connect_network_using_qr_code" msgid="6975258007798254937">"برای افزودن دستگاه به این شبکه، از رمزینه پاسخ‌سریع استفاده کنید"</string>
     <string name="wifi_dpp_qr_code_is_not_valid_format" msgid="5190689503019328279">"رمزینه پاسخ‌سریع، قالب معتبری نیست"</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"در ساعت <xliff:g id="ID_1">%1$s</xliff:g> به‌طور خودکار خاموش می‌شود"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"به‌طور خودکار بعداز وقت خواب خاموش می‌شود"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"با پایان یافتن <xliff:g id="ID_1">%1$s</xliff:g>، خاموش خواهد شد"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"«زمینه تاریک» در برخی صفحه‌ها از پس‌زمینه سیاه استفاده می‌کند تا شارژ باتری برای مدتی طولانی‌تر حفظ شود. «زمینه تاریک» تا زمانی که صفحه خاموش باشد، زمان انتظاری برای روشن شدن تنظیم می‌کند."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"برای مشاهده راحت‌تر صفحه‌نمایش و کاهش مصرف باتری در برخی‌از صفحه‌ها، از پس‌زمینه تیره استفاده کنید. اگر برنامه زمانی داشته باشید، وقتی صفحه‌نمایش خاموش باشد زمینه شما تغییر خواهد کرد."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"درحال‌حاضر، «زمینه تاریک» از زمان‌بندی «حالت وقت خواب» پیروی می‌کند"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"تنظیمات «حالت وقت خواب»"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"پین دریافت نشد"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"درخواست کردن پین برای استفاده از تلفن"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏پین سیم‌کارت مدیریت‌شده توسط Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"برای استفاده از تلفن، پین لازم است"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"برای محافظت خودکار از سیم‌کارت، صفحه قفل لازم است، اکنون فقط محافظت دستی دردسترس است"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"برای روشن کردن قفل سیم‌کارت، پین را وارد کنید"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"برای ادامه دادن، پین سیم‌کارت را وارد کنید"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"برای خاموش کردن قفل سیم‌کارت، پین را وارد کنید"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استفاده از پیش‌فرض شرکت مخابراتی"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"انتخاب حالت محافظت از سیم‌کارت"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"پین سیم‌کارت باید ۴ تا ۸ رقم باشد"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"پین سیم‌کارت را دوباره وارد کنید"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"کدهای پین با هم مطابقت ندارند. پین سیم‌کارت جدید را تأیید کنید."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"پین اشتباه است. <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> تلاش باقی مانده است"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"کد پین سیم‌کارت را وارد کنید"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"جای سیم‌کارت اول"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"جای سیم‌کارت دوم"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"مصرف شبکه"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"اشتراک‌گذاری اینترنت با اترنت"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"اصلاح کردن"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"برای ارائه اینترنت به سایر دستگاه‌ها ازطریق اتصال داده، از نقطه اتصال و اشتراک‌گذاری اینترنت استفاده کنید. همچنین برنامه‌ها می‌توانند نقطه اتصالی ایجاد کنند تا محتوا را با دستگاه‌های اطراف هم‌رسانی کند."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"‏برای ارائه اینترنت به سایر دستگاه‌ها ازطریق اتصال داده تلفن همراه یا Wi-Fi، از نقطه اتصال و اشتراک‌گذاری اینترنت استفاده کنید. برنامه‌ها نیز می‌توانند نقطه اتصالی ایجاد کنند تا محتوا را با دستگاه‌های اطراف هم‌رسانی کنند."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"راهنمایی"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"شبکه تلفن همراه"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"برنامه پیامک"</string>
@@ -2753,7 +2753,7 @@
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"کنترل‌های دستگاه کمک‌شنوایی"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"صداها"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"اعلان‌ها"</string>
-    <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"صداها ازطریق دستگاه‌های کمک‌شنوایی پخش خواهد شد"</string>
+    <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"صداها ازطریق سمعک‌ها پخش خواهد شد"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"صداها ازطریق بلندگوی دستگاه پخش خواهد شد"</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"صداها ازطریق سمعک‌ها و بلندگوی دستگاه پخش خواهد شد"</string>
     <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"میان‌بر سمعک"</string>
@@ -3980,32 +3980,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"خلاصه اعلان‌ها"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"دریافت خلاصه اجمالی از پیام‌های طولانی‌تر"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"همه برنامه‌های ذی‌ربط درحال‌حاضر از خلاصه اعلان‌ها استفاده می‌کنند"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"هوش اعلان"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"خلاصه‌ها، سازمان‌دهنده، و ویژگی‌های هوشواره‌ای دیگر"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"خلاصه‌ها، سازمان‌دهنده، و ویژگی‌های هوشواره‌ای دیگر"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"استفاده کردن از هوش اعلان"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"سازمان‌دهنده اعلان‌ها"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"دسته‌بندی و برجسته کردن اعلان‌ها"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"اعلان‌های با اولویت پایین را دسته‌بندی کنید و اعلان‌های فوری را برجسته کنید"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"استفاده کردن از سازمان‌دهنده اعلان‌ها"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"دسته‌بندی اعلان‌های با اولویت پایین"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"قوانین اعلان"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"سفارشی‌سازی رفتار اعلان"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"برجسته کردن اعلان‌های حساس به زمان"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"هیچ برنامه‌ای از این قانون مستثنا نیست"</string>
     <string name="live_notifications" msgid="4650406646292963831">"اعلان‌های زنده"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"به‌روزرسانی‌های زنده"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"نمایش اعلان‌های جاری و حساس به زمان در نوار وضعیت و صفحه قفل"</string>
@@ -4164,8 +4151,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"خودکار"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"همیشه ازهم باز شود"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"هرگز ازهم باز نشود"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"مدیریت برنامه‌ها برای مطالب جالب"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"اعمال کردن برای برنامه‌های نمایه کاری"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"‏خدمات یاور VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"‏هیچ برنامه نصب‌شده‌ای درخواست نکرده به‌عنوان خدمات یاور VR اجرا شود."</string>
@@ -4481,7 +4467,7 @@
     <string name="runtime_permissions_summary_no_permissions_requested" msgid="7174876170116073356">"اجازه‌ای درخواست نشده"</string>
     <string name="runtime_permissions_summary_control_app_access" msgid="3744591396348990500">"کنترل دسترسی برنامه به داده‌های شما"</string>
     <string name="permissions_usage_title" msgid="2942741460679049132">"داشبورد حریم خصوصی"</string>
-    <string name="permissions_usage_summary" msgid="6784310472062516454">"نمایش برنامه‌هایی که اخیراً از اجازه‌ها استفاده کرده‌اند"</string>
+    <string name="permissions_usage_summary" msgid="6784310472062516454">"نشان دادن برنامه‌هایی که اخیراً از اجازه‌ها استفاده کرده‌اند"</string>
     <string name="unused_apps" msgid="4566272194756830656">"برنامه‌های استفاده‌نشده"</string>
     <string name="unused_apps_summary" msgid="4236371818881973021">"{count,plural, =1{‏‎# برنامه استفاده‌نشده}one{‏‎# برنامه استفاده‌نشده}other{‏‎# برنامه استفاده‌نشده}}"</string>
     <string name="unused_apps_category" msgid="8954930958175500851">"تنظیمات برنامه‌های استفاده‌نشده"</string>
@@ -4591,7 +4577,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"وب‌کم و تأمین برق"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"دستگاه نامشخص از <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"دستگاه نامشخص ‪[<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"جزئیات دستگاه"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"بررسی پس‌زمینه"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"استفاده از نوشتار صفحه"</string>
@@ -4909,6 +4900,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"پیامک ویژه"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"خاموش"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"به <xliff:g id="ID_1">%1$s</xliff:g> متصل شد"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"به چند دستگاه متصل شد"</string>
     <string name="demo_mode" msgid="6566167465451386728">"حالت نمایشی واسط کاربر سیستم"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"زمینه تاریک"</string>
@@ -5180,7 +5175,7 @@
     <string name="credman_confirmation_change_provider_positive_button" msgid="7732302992885116967">"تغییر دادن"</string>
     <string name="credman_limit_error_msg_title" msgid="1525814645803612135">"فقط می‌توانید ۵ سرویس روشن داشته باشید"</string>
     <string name="credman_limit_error_msg" msgid="2521803280130310063">"حداقل ۱ سرویس را خاموش کنید تا بتوانید سرویس دیگری اضافه کنید"</string>
-    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"سرویس موردنظر را برای ذخیره‌سازی داده انتخاب کنید تا از آن برای پیشنهادهای تکمیل خودکار و ورود به سیستم استفاده شود. اگر می‌خواهید سرویس‌های اضافی هم پیشنهاد ارائه دهند، آن‌ها را نیز روشن کنید."</string>
+    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"سرویس ترجیحی‌تان را برای ذخیره‌سازی داده انتخاب کنید تا از آن برای پیشنهادهای تکمیل خودکار و ورود به سیستم استفاده شود. اگر می‌خواهید سرویس‌های اضافی هم پیشنهاد ارائه دهند، آن‌ها را نیز روشن کنید."</string>
     <string name="credman_enable_confirmation_message" msgid="8407841892310870169">"‏%1$s از محتوای روی صفحه شما استفاده می‌کند تا تشخیص دهد چه چیزهایی را می‌توان به‌طور خودکار تکمیل کرد."</string>
     <string name="credman_error_message_title" msgid="4099557206946333568">"محدودیت گذرواژه‌ها، گذرکلیدها، و سرویس‌های داده"</string>
     <string name="credman_error_message" msgid="8334797097200415449">"می‌توانید حداکثر تا ۵ گذرواژه، گذرکلید، و سرویس داده را به‌صورت هم‌زمان فعال داشته باشید. برای افزودن مورد جدید، یکی از سرویس‌ها را خاموش کنید."</string>
@@ -5610,12 +5605,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"خواندن شرح بلندتر"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"اجرای برنامه در حالت سازگاری با اندازه صفحه"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"وقتی روشن باشد، برنامه متوقف خواهد شد و در حالت سازگاری با اندازه صفحه در دستگاه ۱۶ کیلوبایتی اجرا خواهد شد."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"‏غیرفعال کردن AOA فضای کاربر"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"‏مدیریت اتصال توسط شبح Android Open Accessory فضای کاربر را متوقف می‌کند. برای اعمال شدن، به بازراه‌اندازی نیاز دارد."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"‏برای اعمال تغییرات در شبح «Android Open Accessory فضای کاربر»، بازراه‌اندازی لازم است."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"برنامه متوقف شود؟"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"برنامه برای اعمال کردن تنظیم سازگاری با اندازه صفحه متوقف خواهد شد."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"به‌روزرسانی هسته انجام نشد. به‌روزرسانی‌های معلق را بررسی و نصب کنید."</string>
@@ -5782,9 +5774,21 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"«حفاظ شبکه نسل دوم» روشن است"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"می‌توانید آن را در «تنظیمات» خاموش کنید، اما امنیت نسل دو کمتر است و ممکن است داده‌هایتان را درمعرض خطر قرار دهد."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"تنظیمات"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"همه سرویس‌ها"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"نشان دادن دسترسی به بریده‌دان"</string>
-    <string name="show_clip_access_notification_summary" msgid="474090757777203207">"وقتی برنامه‌ها به نوشتار، تصویر، یا محتوای دیگری که کپی کرده‌اید دسترسی پیدا می‌کنند، پیامی نشان داده می‌شود"</string>
+    <string name="show_clip_access_notification_summary" msgid="474090757777203207">"وقتی که برنامه‌ها به نوشتار، تصویر، یا محتوای دیگری که کپی کرده‌اید دسترسی پیدا می‌کنند، پیامی نشان داده می‌شود"</string>
     <string name="all_apps" msgid="3054120149509114789">"همه برنامه‌ها"</string>
     <string name="request_manage_bluetooth_permission_dont_allow" msgid="8798061333407581300">"اجازه ندادن"</string>
     <string name="virtual_device_connected" msgid="6082030549955977794">"متصل‌شده"</string>
@@ -5863,9 +5867,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{برنامه‌هایی که طی # ماه گذشته نصب شده است}one{برنامه‌هایی که طی # ماه گذشته نصب شده است}other{برنامه‌هایی که طی # ماه گذشته نصب شده است}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{برنامه‌هایی که بیش‌از # ماه از نصب آن‌ها می‌گذرد}one{برنامه‌هایی که بیش‌از # ماه از نصب آن‌ها می‌گذرد}other{برنامه‌هایی که بیش‌از # ماه از نصب آن‌ها می‌گذرد}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"دست یافتن به صفحه‌نمایش"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"انتخاب کنید این برنامه بتواند برای تولید پیشنهادها اطلاعات ارائه دهد یا نه"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"نسبت ابعادی"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"اگر این برنامه متناسب با <xliff:g id="DEVICE_NAME">%1$s</xliff:g> شما طراحی نشده است، نسبت ابعادی جدیدی را برای مشاهده برنامه امتحان کنید"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"اگر این برنامه متناسب با <xliff:g id="DEVICE_NAME">%1$s</xliff:g> شما طراحی نشده است، نسبت ابعادی جدیدی را برای مشاهده برنامه امتحان کنید. ممکن است برخی‌از برنامه‌ها برای نسبت‌های ابعادی مشخصی بهینه‌سازی نشده باشند."</string>
@@ -6126,8 +6131,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"برنامه‌ها را براساس رده سنی محتوایشان فیلتر می‌کند"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"هر فروشگاه محتوا را به‌صورت متفاوتی رده‌بندی می‌کند. رده‌بندی یک برنامه ممکن است در فروشگاه‌های مختلف متفاوت باشد."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"فیلتر کردن برنامه‌ها براساس رده‌بندی محتوا"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"حدود برنامه"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"فیلترهای محتوای وب"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"فیلترهای وب‌سایت، مسدود کردن سایت‌ها، فیلترهای مرورگر، مسدود کردن سایت‌های صریح، فیلتر کردن سایت‌ها، مسدود کردن نتایج جستجو، فیلتر کردن نتایج جستجوی صریح، محدودیت‌های محتوا"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"وب‌سایت‌ها"</string>
