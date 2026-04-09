@@ -23,7 +23,6 @@ import android.annotation.UserIdInt;
 import android.app.Activity;
 import android.app.admin.DevicePolicyManager;
 import android.app.admin.EnforcingAdmin;
-import android.content.ComponentName;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.os.Process;
@@ -171,7 +170,7 @@ public final class ActionDisabledByAdminDialogHelper {
 
     /** Updates the dialog view to show information about a restriction set by the given admin. */
     public void updateDialog(@Nullable String restriction, @Nullable EnforcingAdmin admin) {
-        if (mEnforcingAdmin.equals(admin) && Objects.equals(mRestriction, restriction)) {
+        if (Objects.equals(mEnforcingAdmin, admin) && Objects.equals(mRestriction, restriction)) {
             return;
         }
         mEnforcingAdmin = admin;
