@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Гэта дзеянне дазволіць сцерці ўсе даныя з "<b>"унутранага сховішча"</b>" вашага тэлефона, у тым ліку:\n\n"<li>"ваш Уліковы запіс Google;"</li>\n<li>"сістэмныя даныя і налады, а таксама даныя і налады праграм;"</li>\n<li>"спампаваныя праграмы"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Гэта дзеянне сатрэ ўсе даныя з "<b>"унутранага сховішча"</b>" вашай прылады, у тым ліку:\n\n"<li>"даныя вашага Уліковага запісу Google;"</li>\n<li>"даныя і налады сістэмы і праграм;"</li>\n<li>"спампаваныя праграмы."</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"У дадзены момант вы зайшлі ў наступныя ўліковыя запісы:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nУ дадзены момант вы ўвайшлі ў наступны ўліковы запіс:\n}one{\n\nУ дадзены момант вы ўвайшлі ў наступныя ўліковыя запісы:\n}few{\n\nУ дадзены момант вы ўвайшлі ў наступныя ўліковыя запісы:\n}many{\n\nУ дадзены момант вы ўвайшлі ў наступныя ўліковыя запісы:\n}other{\n\nУ дадзены момант вы ўвайшлі ў наступныя ўліковыя запісы:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"На гэтай прыладзе ёсць іншыя карыстальнікі.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Каб выдаліць музыку, фатаграфіі і іншую інфармацыю карыстальніка, трэба сцерці даныя з "<b>"USB-сховішча"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Каб выдаліць музыку, фатаграфіі і іншую інфармацыю карыстальніка, трэба сцерці даныя з "<b>"SD-карты"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Абагульваць падключэнне да інтэрнэту планшэта праз Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Абагуліць падключэнне прылады да інтэрнэту праз Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Абагуліць падключэнне прылады да інтэрнэту праз Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Выкарыстоўвайце хот-спот і рэжым мадэма для падключэння да інтэрнэту іншых прылад праз перадачу даных. Праграмы таксама могуць ствараць хот-спот для абагульвання змесціва з прыладамі паблізу."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Для падключэння да інтэрнэту іншых прылад праз Wi-Fi ці мабільную перадачу даных выкарыстоўвайце хот-спот і рэжым мадэма. Для абагульвання змесціва з прыладамі паблізу праграмы таксама могуць ствараць хот-спот."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Аб планшэце"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Звесткі пра тэлефон"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Звесткі пра прыладу"</string>

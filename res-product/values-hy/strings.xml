@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Ձեր հեռախոսի "<b>"ներքին հիշողությունից"</b>" կջնջվեն բոլոր տվյալները, այդ թվում՝\n\n"<li>"Ձեր Google հաշիվը"</li>\n<li>"Համակարգի և հավելվածների տվյալներն ու կարգավորումները"</li>\n<li>"Ներբեռնված հավելվածները"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Ձեր սարքի "<b>"ներքին հիշողությունից"</b>" կջնջվեն բոլոր տվյալները, այդ թվում՝\n\n"<li>"Ձեր Google հաշիվը"</li>\n<li>"Համակարգի և հավելվածների տվյալներն ու կարգավորումները"</li>\n<li>"Ներբեռնված հավելվածները"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Հաշիվներն այս սարքում՝\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nԴուք ներկայումս մտած եք հետևյալ հաշիվ՝\n}one{\n\nԴուք ներկայումս մտած եք հետևյալ հաշիվ՝\n}other{\n\nԴուք ներկայումս մտած եք հետևյալ հաշիվներ՝\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Այս սարքում այլ օգտատերերի հաշիվներ կան։\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Երաժշտությունը, նկարները և մյուս տվյալները հեռացնելու համար անհրաժեշտ է մաքրել "<b>"USB կրիչը "</b>"։"</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Երաժշտությունը, նկարները և մյուս տվյալները հեռացնելու համար անհրաժեշտ է մաքրել "<b>"SD քարտը"</b>"։"</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Տարածել պլանշետի ինտերնետ կապը Ethernet-ով"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Տարածել սարքի ինտերնետ կապը Ethernet-ով"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Տարածել սարքի ինտերնետ կապը Ethernet-ով"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Օգտագործեք թեժ կետն ու մոդեմի ռեժիմը՝ բջջային կապի միջոցով մյուս սարքերին համացանցին կապ տրամադրելու համար։ Հավելվածները նաև կարող են ստեղծել թեժ կետ՝ մոտակա սարքերին բովանդակություն փոխանցելու համար։"</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Օգտագործեք թեժ կետն ու մոդեմի ռեժիմը՝ ձեր Wi-Fi-ի կամ բջջային ցանցի միջոցով մյուս սարքերին ինտերնետ կապ տրամադրելու համար։ Հավելվածները նույնպես կարող են թեժ կետ ստեղծել՝ մոտակա սարքերի հետ բովանդակությամբ կիսվելու համար։"</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Պլանշետի մասին"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Հեռախոսի մասին"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Սարքի մասին"</string>

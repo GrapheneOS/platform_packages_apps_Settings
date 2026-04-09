@@ -51,8 +51,8 @@
     <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="desktop" msgid="1296067140931944135">"某个应用想要开启蓝牙，并让其他设备可检测到此设备。您之后可以在“蓝牙”设置中更改此设置。"</string>
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="default" msgid="604940407490893699">"此手机的麦克风"</string>
     <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"此设备的麦克风"</string>
-    <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"将声音发送到助听装置或手机扬声器"</string>
-    <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"将声音发送到助听装置或设备扬声器"</string>
+    <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"将声音发送到助听设备或手机扬声器"</string>
+    <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"将声音发送到助听设备或设备扬声器"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"手机已加密"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"设备已加密"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"设备已加密"</string>
@@ -429,10 +429,10 @@
     <string name="auto_rotate_screen_summary" product="tablet" msgid="3163709742477804994">"变换平板电脑持握方向时，自动调整为相应的竖屏或横屏模式"</string>
     <string name="auto_rotate_screen_summary" product="desktop" msgid="3805199344834364732">"变换设备持握方向时，自动调整为相应的竖屏或横屏模式"</string>
     <string name="sim_lock_on" product="tablet" msgid="227481196121403470">"需要输入PIN码才能使用平板电脑"</string>
-    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"需要输入 PIN 码才能使用手机"</string>
+    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"需要输入 PIN 码才能使用电话功能"</string>
     <string name="sim_lock_on" product="desktop" msgid="5734697047766184447">"需要输入 PIN 码才能使用设备"</string>
     <string name="sim_lock_off" product="tablet" msgid="4619320846576958981">"需要输入PIN码才能使用平板电脑"</string>
-    <string name="sim_lock_off" product="default" msgid="2064502270875375541">"需要输入 PIN 码才能使用手机"</string>
+    <string name="sim_lock_off" product="default" msgid="2064502270875375541">"需要输入 PIN 码才能使用电话功能"</string>
     <string name="sim_lock_off" product="desktop" msgid="903164661366964150">"需要输入 PIN 码才能使用设备"</string>
     <string name="status_number" product="default" msgid="2333455505912871374">"电话号码"</string>
     <string name="status_number" product="tablet" msgid="2610169120378692971">"MSISDN"</string>
@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"此操作将清除手机"<b>"内部存储空间"</b>"中的所有数据，包括：\n\n"<li>"Google 账号"</li>\n<li>"系统和应用的数据和设置"</li>\n<li>"已下载的应用"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"此操作会清除设备"<b>"内部存储空间"</b>"中的所有数据，包括：\n\n"<li>"您的 Google 账号"</li>\n<li>"系统和应用数据与设置"</li>\n<li>"下载的应用"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"您目前已登录以下账号：\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\n您目前已登录以下账号：\n}other{\n\n您目前已登录以下账号：\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"此设备上目前还有其他用户。\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"如需清除音乐、照片和其他用户数据，您需要清空该 "<b>"USB 存储设备"</b>"。"</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"如需清除音乐、图片和其他用户数据，您需要清空该 "<b>"SD 卡"</b>"。"</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"通过以太网共享平板电脑的互联网连接"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"通过以太网共享设备的网络连接"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"通过以太网共享设备的网络连接"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"使用热点和网络共享功能，让其他设备能通过您的数据连接上网。应用还可以通过创建热点，与附近的设备分享内容。"</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"使用热点和网络共享功能，让其他设备能通过您的 WLAN 或移动数据网络连接到互联网。应用还可以通过创建热点，与附近的设备共享内容。"</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"关于本机"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"关于本机"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"关于设备"</string>

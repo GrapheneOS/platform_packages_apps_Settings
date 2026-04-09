@@ -484,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Delite internet vezu tableta preko eterneta"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Delite internet vezu uređaja preko eterneta"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Delite internet vezu uređaja preko eterneta"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Koristite hotspot i privezivanje da biste obezbedili internet drugim uređajima pomoću veze za prenos podataka. Aplikacije mogu da prave hotspotove i za deljenje sadržaja sa uređajima u blizini."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Koristite hotspot i privezivanje da biste obezbedili internet drugim uređajima pomoću mrežne veze. Aplikacije mogu da prave hotspotove i za deljenje sadržaja sa uređajima u blizini."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Koristite hotspot i privezivanje da biste omogućili internet na drugim uređajima pomoću WiFi veze ili veze za prenos podataka preko mobilnog operatera. Aplikacije mogu i da prave hotspotove za deljenje sadržaja sa uređajima u blizini."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Koristite hotspot i privezivanje da biste obezbedili internet drugim uređajima pomoću mrežne veze. Aplikacije mogu da prave hotspotove i za deljenje sadržaja sa uređajima u blizini."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"O tabletu"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"O telefonu"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"O uređaju"</string>

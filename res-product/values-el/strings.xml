@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Με αυτόν τον τρόπο, θα διαγραφούν όλα τα δεδομένα από τον εσωτερικό αποθηκευτικό χώρο "<b>"του τηλεφώνου σας"</b>", συμπεριλαμβανομένων:\n\n"<li>"Του Λογαριασμού σας Google"</li>\n<li>"Των δεδομένων και των ρυθμίσεων συστήματος και εφαρμογών"</li>\n<li>"Των εφαρμογών που ελήφθησαν"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Με αυτόν τον τρόπο, θα διαγραφούν όλα τα δεδομένα από τον "<b>"εσωτερικό αποθηκευτικό χώρο"</b>" της συσκευής σας tablet, συμπεριλαμβανομένων:\n\n"<li>"Του Λογαριασμού σας Google"</li>\n<li>"Των δεδομένων και των ρυθμίσεων συστήματος και εφαρμογών"</li>\n<li>"Των εφαρμογών που κατεβάσατε"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Αυτή τη στιγμή είστε συνδεδεμένοι στους παρακάτω λογαριασμούς:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nΑυτή τη στιγμή είστε συνδεδεμένοι στον παρακάτω λογαριασμό:\n}other{\n\nΑυτή τη στιγμή είστε συνδεδεμένοι στους παρακάτω λογαριασμούς:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Υπάρχουν άλλοι χρήστες σε αυτήν τη συσκευή.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Πρέπει να γίνει διαγραφή του "<b>"αποθηκευτικού χώρου USB"</b>" για να γίνει, επίσης, διαγραφή της μουσικής, των φωτογραφιών και άλλων δεδομένων χρήστη."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Πρέπει να γίνει διαγραφή της "<b>"κάρτας SD"</b>" για να γίνει, επίσης, διαγραφή της μουσικής, των φωτογραφιών και άλλων δεδομένων χρήστη."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Κοινή χρήση της σύνδεσης του tablet στο διαδίκτυο μέσω Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Κοινή χρήση της σύνδεσης της συσκευής στο διαδίκτυο μέσω Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Κοινή χρήση της σύνδεσης της συσκευής στο διαδίκτυο μέσω Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Χρησιμοποιήστε το σημείο πρόσβασης Wi-Fi και τον διαμοιρασμό, για να παρέχετε σύνδεση στο διαδίκτυο σε άλλες συσκευές, μέσω της σύνδεσης δεδομένων που χρησιμοποιείτε. Οι εφαρμογές μπορούν επίσης να δημιουργούν ένα σημείο πρόσβασης Wi-Fi, για να μοιράζονται περιεχόμενο με συσκευές σε κοντινή απόσταση."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Χρησιμοποιήστε το σημείο πρόσβασης Wi-Fi και τον διαμοιρασμό, για να παρέχετε σύνδεση στο διαδίκτυο σε άλλες συσκευές, μέσω του δικτύου Wi-Fi ή της σύνδεσης δεδομένων κινητής τηλεφωνίας που χρησιμοποιείτε. Οι εφαρμογές μπορούν επίσης να δημιουργούν ένα σημείο πρόσβασης Wi-Fi, για να μοιράζονται περιεχόμενο με κοντινές συσκευές."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Σχετικά με το tablet"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Σχετικά με το τηλέφωνο"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Σχετικά με τη συσκευή"</string>

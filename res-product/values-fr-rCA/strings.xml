@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Cette action effacera toutes les données de la "<b>"mémoire interne"</b>" de votre téléphone, y compris ce qui suit :\n\n"<li>"Votre compte Google"</li>\n<li>"Les données et paramètres du système et des applis"</li>\n<li>"Les applis téléchargées"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Cette action effacera toutes les données de "<b>"l\'espace de stockage interne"</b>" de votre appareil, y compris les éléments suivants :\n\n"<li>"Votre compte Google"</li>\n<li>"Les données et paramètres du système et de l\'appli"</li>\n<li>"Les applis téléchargées"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Vous êtes actuellement connecté aux comptes suivants :\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nVous êtes actuellement connecté au compte suivant :\n}one{\n\nVous êtes actuellement connecté au compte suivant :\n}other{\n\nVous êtes actuellement connecté aux comptes suivants :\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"D\'autres personnes utilisent cet appareil.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Pour supprimer la musique, les photos et les autres données de l\'utilisateur, vous devez effacer la "<b>"mémoire de stockage USB"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Pour supprimer la musique, les photos et les autres données de l\'utilisateur, vous devez effacer la "<b>"carte SD"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Partager la connexion Internet de la tablette par connexion Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Partager la connexion Internet de l\'appareil par connexion Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Partager la connexion Internet de l\'appareil par connexion Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Utilisez un point d\'accès sans fil et le partage de connexion pour fournir un accès Internet à d\'autres appareils par le biais de votre connexion de données. Des applis peuvent aussi créer un point d\'accès sans fil pour partager du contenu avec d\'autres appareils à proximité."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Utilisez un point d\'accès sans fil et le partage de connexion pour fournir un accès Internet à d\'autres appareils par l\'intermédiaire de votre connexion Wi-Fi ou de données cellulaires. Des applis peuvent aussi créer un point d\'accès sans fil pour partager du contenu avec d\'autres appareils à proximité."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"À propos de la tablette"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"À propos du téléphone"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"À propos de l\'appareil"</string>

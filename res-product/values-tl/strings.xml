@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Buburahin nito ang lahat ng data sa "<b>"internal storage"</b>" ng iyong telepono, kasama ang:\n\n"<li>"Google Account mo"</li>\n<li>"Data at mga setting ng system at app"</li>\n<li>"Mga na-download na app"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Buburahin nito ang lahat ng data sa "<b>"internal storage"</b>" ng iyong device, kabilang ang:\n\n"<li>"Iyong Google Account"</li>\n<li>"Data at mga setting ng system at app"</li>\n<li>"Mga na-download na app"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Kasalukuyan kang naka-sign in sa mga sumusunod na account:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nKasalukuyan kang naka-sign in sa sumusunod na account:\n}one{\n\nKasalukuyan kang naka-sign in sa mga sumusunod na account:\n}other{\n\nKasalukuyan kang naka-sign in sa mga sumusunod na account:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"May iba pang user sa device na ito.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Para i-clear ang musika, mga larawan at iba pang data ng user, kailangang mabura ang "<b>"USB storage"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Para i-clear ang musika, mga larawan at ibang data ng user, kailangang mabura ang "<b>"SD card"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Ibahagi ang koneksyon sa internet ng tablet sa pamamagitan ng Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Ibahagi ang koneksyon sa internet ng device sa pamamagitan ng Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Ibahagi ang koneksyon sa internet ng device sa pamamagitan ng Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Gamitin ang hotspot at pag-tether para magbigay ng internet sa iba pang device sa pamamagitan ng iyong koneksyon sa data. Puwede ring gumawa ang mga app ng hotspot para magbahagi ng content sa mga kalapit na device."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Gamitin ang hotspot at pag-tether para magbigay ng internet sa iba pang device sa pamamagitan ng iyong koneksyon sa Wi‑Fi o mobile data. Puwede ring gumawa ng hotspot ang mga app para magbahagi ng content sa mga kalapit na device."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Tungkol sa tablet"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Tungkol sa telepono"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Tungkol sa device"</string>

@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"‏اس سے آپ کے فون کے "<b>"داخلی اسٹوریج"</b>" سے سبھی ڈیٹا صاف ہو جائے گا، بشمول:\n\n"<li>"آپ کا Google اکاؤنٹ"</li>\n<li>"سسٹم اور ایپ ڈیٹا اور ترتیبات"</li>\n<li>"ڈاؤن لوڈ کردہ ایپس"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"‏اس سے آپ کے آلہ کی "<b>"داخلی اسٹوریج"</b>" سے سبھی ڈیٹا صاف ہو جائے گا، بشمول:\n\n"<li>"آپ کا Google اکاؤنٹ"</li>\n<li>"سسٹم اور ایپ ڈیٹا اور ترتیبات"</li>\n<li>"ڈاؤن لوڈ کردہ ایپس"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"آپ فی الحال مندرجہ ذیل اکاؤنٹس میں سائن ان ہیں:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nآپ فی الحال درج ذیل اکاؤنٹ میں سائن ان ہیں:\n}other{\n\nآپ فی الحال درج ذیل اکاؤنٹس میں سائن ان ہیں:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"اس آلہ پر دوسرے صارفین موجود ہیں۔\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">"‏\n\nموسیقی، تصاویر اور صارف کا دیگر ڈیٹا، "<b>"USB اسٹوریج"</b>" کو حذف کیے جانے کی ضرورت ہے۔"</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">"‏\n\nموسیقی، تصاویر اور صارف کا دیگر ڈیٹا صاف کرنے کیلئے، "<b>"SD کارڈ"</b>" کو حذف کیے جانے کی ضرورت ہے۔"</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"ایتھرنیٹ کے ذریعے ٹیبلیٹ کے انٹرنیٹ کنکشن کا اشتراک کریں"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"ایتھرنیٹ کے ذریعے آلے کے انٹرنیٹ کنکشن کا اشتراک کریں"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"ایتھرنیٹ کے ذریعے آلے کے انٹرنیٹ کنکشن کا اشتراک کریں"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"اپنے ڈیٹا کنکشن کے ذریعے دیگر آلات کو انٹرنیٹ فراہم کرنے کیلئے ہاٹ اسپاٹ اور ٹیدرنگ کا استعمال کریں۔ ایپس بھی قریبی آلات کے ساتھ مواد کا اشتراک کرنے کیلئے ایک ہاٹ اسپاٹ تخلیق کر سکتی ہیں۔"</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"‏اپنے Wi‑Fi یا موبائل ڈیٹا کنکشن کے ذریعے دیگر آلات کو انٹرنیٹ فراہم کرنے کے لیے ہاٹ اسپاٹ اور ٹیدرنگ کا استعمال کریں۔ ایپس بھی قریبی آلات کے ساتھ مواد کا اشتراک کرنے کے لیے ایک ہاٹ اسپاٹ تخلیق کر سکتی ہیں۔"</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"ٹیبلٹ کے بارے میں"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"فون کے بارے میں"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"آلے کے بارے میں"</string>

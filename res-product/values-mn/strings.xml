@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Энэ нь таны утасны "<b>"дотоод сангийн"</b>" бүх өгөгдлийг устгах бөгөөд үүнд:\n\n"<li>"Таны Google Бүртгэл"</li>\n<li>"Систем, аппын өгөгдөл болон тохиргоо"</li>\n<li>"Татсан аппууд"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Энэ таны утасны "<b>"дотоод хадгалах сангаас"</b>\n\n<li>"Таны Google бүртгэл"</li>\n<li>"Системийн болон аппын өгөгдөл болон тохиргоо"</li>\n<li>"Татаж авсан аппуудыг"</li>" оруулан бүх мэдээллийг устгах болно"</string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Та одоогоор дараах бүртгэлд нэвтэрсэн байна:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nТа одоогоор дараах бүртгэлд нэвтэрсэн байна:\n}other{\n\nТа одоогоор дараах бүртгэлүүдэд нэвтэрсэн байна:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Энэ төхөөрөмж дээр өөр хэрэглэгч байна.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Хөгжим, зураг болон бусад хэрэглэгчийн өгөгдлийг цэвэрлэхийн тулд "<b>"USB санг"</b>" устгах хэрэгтэй."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Хөгжим, зураг болон бусад хэрэглэгчийн өгөгдлийг цэвэрлэхийн тулд "<b>"SD картыг"</b>" устгах хэрэгтэй."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Таблетын интернэт холболтыг Этернэтээр хуваалцах"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Төхөөрөмжийн интернэт холболтыг Этернэтээр хуваалцана"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Төхөөрөмжийн интернэт холболтыг Этернэтээр хуваалцана"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Дата холболтоороо дамжуулан бусад төхөөрөмжөө интернэтээр хангахад сүлжээний цэг, модем болгохыг ашиглана уу. Апп мөн ойролцоох төхөөрөмжтэй контент хуваалцахын тулд сүлжээний цэг үүсгэх боломжтой."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Wi-Fi эсвэл хөдөлгөөнт төхөөрөмжийн дата холболтоороо бусад төхөөрөмжид интернэт цацахын тулд сүлжээний цэг болон модем болгохыг ашиглана уу. Түүнчлэн, аппууд ойролцоох төхөөрөмжүүдтэй контент хуваалцахын тулд сүлжээний цэг үүсгэх боломжтой."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Таблетын тухай"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Утасны тухай"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Төхөөрөмжийн тухай"</string>

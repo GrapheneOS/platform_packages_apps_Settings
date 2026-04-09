@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Буде видалено всі дані з "<b>"внутрішньої пам’яті"</b>" вашого телефона, зокрема:\n\n"<li>"обліковий запис Google"</li>\n<li>"дані й налаштування системи та додатків"</li>\n<li>"завантажені додатки"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Буде видалено всі дані з "<b>"внутрішньої пам’яті"</b>" пристрою, зокрема: \n\n"<li>"ваш обліковий запис Google;"</li>\n<li>"дані й налаштування системи та додатків;"</li>\n<li>"завантажені додатки."</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Наразі ви ввійшли в такі облікові записи:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nВи ввійшли в такий обліковий запис:\n}one{\n\nВи ввійшли в такі облікові записи:\n}few{\n\nВи ввійшли в такі облікові записи:\n}many{\n\nВи ввійшли в такі облікові записи:\n}other{\n\nВи ввійшли в такі облікові записи:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"На цьому пристрої є інші користувачі.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Щоб видалити музику, зображення й інші дані користувача, треба стерти "<b>"носій USB"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Щоб видалити музику, зображення й інші дані користувача, треба стерти "<b>"карту SD"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Надавати доступ до Інтернету через планшет за допомогою Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Надавати доступ до інтернет-з’єднання на пристрої через Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Надавати доступ до інтернет-з’єднання на пристрої через Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Надавайте іншим пристроям доступ до Інтернету через з’єднання для передавання даних за допомогою точки доступу й телефона як модема. Додатки також можуть створювати точку доступу, щоб ділитися контентом із пристроями поруч."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Надавайте іншим пристроям доступ до Інтернету через Wi-Fi або мобільне передавання даних за допомогою точки доступу й режиму модема. Додатки також можуть створювати точку доступу, щоб ділитися контентом із пристроями поруч."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Про пристрій"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Про телефон"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Про пристрій"</string>

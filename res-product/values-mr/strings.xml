@@ -484,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"टॅबलेटचे इंटरनेट कनेक्शन इथरनेटने शेअर करा"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"इथरनेट द्वारे डिव्हाइसचे इंटरनेट कनेक्शन शेअर करा"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"इथरनेट द्वारे डिव्हाइसचे इंटरनेट कनेक्शन शेअर करा"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"तुमच्या डेटा कनेक्शनने इतर डिव्हाइसना इंटरनेट देण्यासाठी हॉटस्पॉट आणि टेदरिंगचा वापर करा. जवळपासच्या डिव्हाइससोबत आशय शेअर करण्यासाठी अ‍ॅप्स हॉटस्‍पॉट देखील तयार करू शकतात."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"तुमच्या नेटवर्क कनेक्शनने इतर डिव्हाइसना इंटरनेट देण्यासाठी हॉटस्पॉट आणि टेदरिंगचा वापर करा. जवळपासच्या डिव्हाइससोबत आशय शेअर करण्यासाठी अ‍ॅप्स हॉटस्‍पॉट देखील तयार करू शकतात."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"तुमच्या मोबाइल डेटा कनेक्शन किंवा वाय-फाय द्वारे इतर डिव्हाइसना इंटरनेट पुरवण्यासाठी हॉटस्पॉट आणि टेदरिंगचा वापर करा. जवळपासच्या डिव्हाइससह आशय शेअर करण्यासाठी अ‍ॅप्स हॉटस्पॉटदेखील तयार करू शकतात."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"तुमच्या नेटवर्क कनेक्शनने इतर डिव्हाइसना इंटरनेट देण्यासाठी हॉटस्पॉट आणि टेदरिंगचा वापर करा. जवळपासच्या डिव्हाइससोबत आशय शेअर करण्यासाठी अ‍ॅप्स हॉटस्‍पॉट देखील तयार करू शकतात."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"टॅबलेट विषयी"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"फोन विषयी"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"डिव्हाइसविषयी"</string>

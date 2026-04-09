@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Lokhu kuzosusa yonke idatha "<b>"ekusitoreji sangaphakathi"</b>" sefoni yakho, kuhlanganise:\n\n"<li>"I-Akhawunti yakho ye-Google"</li>\n<li>"Idatha yesistimu neye-app namasethingi"</li>\n<li>"Ama-app adawunilodiwe"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Lokhu kuzosula yonke idatha "<b>"kusitoreji sangaphakathi"</b>" sedivayisi yakho, okuhlanganisa:\n\n"<li>"I-akhawunti yakho yeGoogle"</li>\n<li>"Isistimu nedatha ye-app namasethingi"</li>\n<li>"Ama-app adawunilodiwe"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n"Okwamanje ungene ngemvume kuma-akhawunti alandelayo:\n\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nOkwamanje ungene ngemvume ku-akhawunti elandelayo:\n}one{\n\nOkwamanje ungene ngemvume kuma-akhawunti alandelayo:\n}other{\n\nOkwamanje ungene ngemvume kuma-akhawunti alandelayo:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Kukhona abanye abasebenzisi abakhona kule divayisi.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Ukuze usule umculo, izithombe, nedatha yomunye umsebenzisi, "<b>"isitoreji se-USB"</b>"kudingeka sisulwe."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Ukuze usule umculo, izithombe, nedatha yomunye umsebenzisi, "<b>"ikhadi le-SD"</b>"kudingeka isuswe."</string>
@@ -485,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Yabelana ngoxhumo lwe-inthanethi lwethebhulethi nge-Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Yabelana ngendlela idivayisi exhuma ngayo ku-inthanethi nge-Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Yabelana ngendlela idivayisi exhuma ngayo ku-inthanethi nge-Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Sebenzisa ihotspot futhi usebenzise ifoni njengemodemu ukuze unikeze i-inthanethi kwamanye amadivayisi ngoxhumo lwedatha yakho. Ama-app nawo angayenza ihotspot ukuze wabelane ngekhontenti namadivayisi aseduze."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Sebenzisa i-hotspot nefoni njengemodemu ukuze uhlinzeke nge-inthanethi kwamanye amadivayisi ngokuxhumeka kwakho kwenethiwekhi yeselula. Ama-app nawo agasungula i-hotspot ukuze abelane ngekhontenti namadivayisi aseduze."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Sebenzisa i-hotspot nokusebenzisa ifoni njengemodemu ukuze unikeze i-inthanethi kumanye amadivayisi nge-Wi-Fi yakho noma ukuxhumeka kwedatha kweselula. Izinhlelo zokusebenza zingaphinda zidale i-hotspot ukuze zabelane ngokuqukethwe namadivayisi aseduze."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Sebenzisa i-hotspot nefoni njengemodemu ukuze uhlinzeke nge-inthanethi kwamanye amadivayisi ngokuxhumeka kwakho kwenethiwekhi yeselula. Ama-app nawo agasungula i-hotspot ukuze abelane ngekhontenti namadivayisi aseduze."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Mayelana nethebhulethi"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Mayelana nefoni"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Mayelana nedivayisi"</string>

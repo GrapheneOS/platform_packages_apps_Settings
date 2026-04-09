@@ -484,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"ఈథర్‌నెట్ ద్వారా టాబ్లెట్ ఇంటర్నెట్ కనెక్షన్‌ను షేర్ చేయండి"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"ఈథర్‌నెట్ ద్వారా డివైజ్‌ ఇంటర్నెట్ కనెక్షన్‌ను షేర్ చేయండి"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"ఈథర్‌నెట్ ద్వారా డివైజ్‌ ఇంటర్నెట్ కనెక్షన్‌ను షేర్ చేయండి"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"మీ డేటా కనెక్షన్ ద్వారా ఇతర పరికరాలకు ఇంటర్నెట్‌ను అందించడం కోసం హాట్‌స్పాట్ మరియు టెథెరింగ్‌ను ఉపయోగించండి. ఇంకా, యాప్‌లు సమీపంలోని పరికరాలతో కంటెంట్‌ను షేర్ చేయడం కోసం హాట్‌స్పాట్‌ను క్రియేట్ చేయవచ్చు."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"మీ నెట్‌వర్క్ కనెక్షన్ ద్వారా ఇతర డివైజ్‌లకు ఇంటర్నెట్‌ను అందించడానికి హాట్‌స్పాట్, టెథరింగ్‌లను ఉపయోగించండి. యాప్‌లు కూడా సమీపంలోని డివైజ్‌లతో కంటెంట్‌ను షేర్ చేయడానికి హాట్‌స్పాట్‌ను క్రియేట్ చేయగలవు."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"మీ Wi‑Fi లేదా మొబైల్ డేటా కనెక్షన్ ద్వారా ఇతర డివైజ్‌లకు ఇంటర్నెట్‌ను అందించడం కోసం హాట్‌స్పాట్‌ను, టెథరింగ్‌ను ఉపయోగించండి. సమీపంలోని డివైజ్‌లకు కంటెంట్‌ను షేర్ చేయ‌డానికి యాప్‌లు కూడా హాట్‌స్పాట్‌ను క్రియేట్ చేయగలవు."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"మీ నెట్‌వర్క్ కనెక్షన్ ద్వారా ఇతర డివైజ్‌లకు ఇంటర్నెట్‌ను అందించడానికి హాట్‌స్పాట్, టెథరింగ్‌లను ఉపయోగించండి. యాప్‌లు కూడా సమీపంలోని డివైజ్‌లతో కంటెంట్‌ను షేర్ చేయడానికి హాట్‌స్పాట్‌ను క్రియేట్ చేయగలవు."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"టాబ్లెట్ పరిచయం"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"ఫోన్ వివరాలు"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"పరికరం గురించి"</string>

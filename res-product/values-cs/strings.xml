@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Tato akce smaže veškerá data z "<b>"interního úložiště"</b>" telefonu, např.:\n\n"<li>"váš účet Google"</li>\n<li>"nastavení a data systému a aplikací"</li>\n<li>"stažené aplikace"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Tahle akce vymaže veškerá data z "<b>"interního úložiště"</b>" zařízení, mimo jiné i:\n\n"<li>"váš účet Google,"</li>\n<li>"nastavení a data systému a aplikací,"</li>\n<li>"stažené aplikace."</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Aktuálně jste přihlášeni k těmto účtům:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nAktuálně jste přihlášení k tomuto účtu:\n}few{\n\nAktuálně jste přihlášení k těmto účtům:\n}many{\n\nAktuálně jste přihlášení k těmto účtům:\n}other{\n\nAktuálně jste přihlášení k těmto účtům:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"V tomto zařízení jsou přítomni další uživatelé.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Chcete-li smazat také hudbu, obrázky a další uživatelská data, je potřeba vymazat "<b>"úložiště USB"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Chcete-li smazat také hudbu, obrázky a další uživatelská data, je potřeba vymazat "<b>"kartu SD"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Sdílet připojení tabletu k internetu přes ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Sdílet připojení zařízení k internetu přes ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Sdílet připojení zařízení k internetu přes ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Hotspot a tethering umožňují poskytovat připojení k internetu přes datové připojení dalším zařízením. Aplikace také mohou vytvořit hotspot ke sdílení obsahu s okolními zařízeními."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Hotspot a tethering umožňují poskytovat internet jiným zařízením prostřednictvím vašeho připojení Wi-Fi nebo vašeho mobilního datového připojení. Hotspot ke sdílení obsahu s okolními zařízeními mohou vytvářet i aplikace."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Informace o tabletu"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Informace o telefonu"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Informace o zařízení"</string>

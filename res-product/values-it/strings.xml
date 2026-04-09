@@ -429,10 +429,10 @@
     <string name="auto_rotate_screen_summary" product="tablet" msgid="3163709742477804994">"Regola l\'orientamento dello schermo in maniera automatica quando passi dalla posizione verticale a quella orizzontale del tablet e viceversa"</string>
     <string name="auto_rotate_screen_summary" product="desktop" msgid="3805199344834364732">"Regola l\'orientamento dello schermo in maniera automatica quando passi dalla posizione verticale a quella orizzontale del dispositivo e viceversa"</string>
     <string name="sim_lock_on" product="tablet" msgid="227481196121403470">"Richiedi il PIN per l\'uso del tablet"</string>
-    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"Richiedi il PIN per usare il telefono"</string>
+    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"Richiedi il PIN per usare lo smartphone"</string>
     <string name="sim_lock_on" product="desktop" msgid="5734697047766184447">"Richiedi il PIN per usare il dispositivo"</string>
     <string name="sim_lock_off" product="tablet" msgid="4619320846576958981">"Richiedi il PIN per l\'uso del tablet"</string>
-    <string name="sim_lock_off" product="default" msgid="2064502270875375541">"Richiedi il PIN per usare il telefono"</string>
+    <string name="sim_lock_off" product="default" msgid="2064502270875375541">"Richiedi il PIN per usare lo smartphone"</string>
     <string name="sim_lock_off" product="desktop" msgid="903164661366964150">"Richiedi il PIN per usare il dispositivo"</string>
     <string name="status_number" product="default" msgid="2333455505912871374">"Numero di telefono"</string>
     <string name="status_number" product="tablet" msgid="2610169120378692971">"MSISDN"</string>
@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Verranno cancellati tutti i dati dalla "<b>"memoria interna"</b>" dello smartphone, inclusi:\n\n"<li>"Il tuo Account Google"</li>\n<li>"Le impostazioni e i dati di sistema e delle app"</li>\n<li>"Le app scaricate"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Questa operazione cancellerà tutti i dati archiviati nella "<b>"memoria interna"</b>" del dispositivo, tra cui:\n\n"<li>"Il tuo Account Google"</li>\n<li>"Le impostazioni e i dati di sistema e delle app"</li>\n<li>"Le app scaricate"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Hai eseguito l\'accesso ai seguenti account:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nAl momento hai eseguito l\'accesso al seguente account:\n}other{\n\nAl momento hai eseguito l\'accesso ai seguenti account:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Sono presenti altri utenti su questo dispositivo.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Per cancellare musica, foto e altri dati utente, è necessario cancellare i dati dell\'"<b>"archivio USB"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Per cancellare musica, foto e altri dati utente, è necessario cancellare i dati della "<b>"scheda SD"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Condividi la connessione a Internet del tablet tramite Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Condividi la connessione a internet del dispositivo tramite Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Condividi la connessione a internet del dispositivo tramite Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Utilizza hotspot e tethering per consentire ad altri dispositivi di accedere a internet tramite la tua connessione dati. Le app possono, inoltre, creare un hotspot per condividere contenuti con i dispositivi vicini."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Utilizza hotspot e tethering per consentire ad altri dispositivi di accedere a internet usando la tua connessione Wi-Fi o dati mobili. Le app possono inoltre creare un hotspot per condividere contenuti con i dispositivi nelle vicinanze."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Informazioni sul tablet"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Informazioni sullo smartphone"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Informazioni sul dispositivo"</string>
