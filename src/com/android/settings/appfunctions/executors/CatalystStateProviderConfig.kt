@@ -178,6 +178,7 @@ import com.android.settings.network.tether.TetherApiScreen
 import com.android.settings.network.tether.TetherScreen
 import com.android.settings.nfc.NfcAndPaymentApiScreen
 import com.android.settings.notification.BubbleNotificationScreen
+import com.android.settings.notification.ConfigureNotificationSettingsApiScreen
 import com.android.settings.notification.LockScreenNotificationsApiScreen
 import com.android.settings.notification.PoliteNotificationsApiScreen
 import com.android.settings.notification.SoundApiScreen
@@ -213,7 +214,6 @@ import com.android.settings.spa.app.appcompat.UserAspectRatioAppsApiScreen
 import com.android.settings.spa.app.battery.AppBatteryUsageListApiScreen
 import com.android.settings.spa.app.catalyst.AllAppsScreen
 import com.android.settings.spa.app.catalyst.AppInfoScreen
-import com.android.settings.spa.app.catalyst.AppInfoScreenApiFirst
 import com.android.settings.spa.app.catalyst.AppInfoStorageScreen
 import com.android.settings.spa.app.catalyst.AppStorageAppListScreen
 import com.android.settings.spa.app.specialaccess.LongBackgroundTasksAppsApiScreen
@@ -277,7 +277,10 @@ fun getSettingsCatalystConfig() = CatalystConfig(screenConfigs = getCatalystScre
 
 private fun getCatalystScreenConfigs() =
     listOf(
-        PerScreenCatalystConfig(enabled = true, screenKey = NumberingSystemLocaleListApiFirstScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = NumberingSystemLocaleListApiFirstScreen.KEY,
+        ),
         PerScreenCatalystConfig(enabled = true, screenKey = WifiNetworkDetailsScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DarkModeScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DarkModeApiFirstScreen.KEY),
@@ -635,6 +638,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = AppDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ConnectedDeviceDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = EmergencyDashboardScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = ConfigureNotificationSettingsApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = AppListNotificationsApiScreen.KEY,

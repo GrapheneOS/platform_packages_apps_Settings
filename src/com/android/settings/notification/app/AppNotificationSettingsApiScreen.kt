@@ -28,6 +28,8 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 @ProvidePreferenceScreen(AppNotificationSettingsApiScreen.KEY, parameterized = true)
@@ -85,6 +87,15 @@ class AppNotificationSettingsApiScreen :
             purpose = R.string.app_notifications_dot,
             type = AnyBoolean,
         ) {
+            preconditions(R.string.notification_badging_precondition) {
+                val supported =
+                    context.resources.getBoolean(
+                        com.android.internal.R.bool.config_notificationBadging
+                    )
+                if (supported) Allowed
+                else DisabledByDeviceConfiguration(R.string.notification_badging_unsupported)
+            }
+
             get {
                 execute {
                     val appData = getAppData(context, parameters)

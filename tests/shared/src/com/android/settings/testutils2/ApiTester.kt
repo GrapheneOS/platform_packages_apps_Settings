@@ -26,6 +26,8 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.extractSafety
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.ApiPreconditions
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledForUser
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.preconditions.InvalidPreference
@@ -73,6 +75,18 @@ class InvalidPreferenceException(val reason: String) : FailedPreconditionExcepti
 class RegionalRestrictionException(val reason: String) : FailedPreconditionException()
 
 /**
+ * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
+ * failed due to being disabled by device configuration.
+ */
+class DisabledByDeviceConfigurationException(val reason: String) : FailedPreconditionException()
+
+/**
+ * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
+ * failed due to being disabled for the user.
+ */
+class DisabledForUserException(val reason: String) : FailedPreconditionException()
+
+/**
  * This exception is thrown if there is a set operation about to be performed on a preference with
  * no setter.
  */
@@ -83,6 +97,12 @@ class CannotSetException : Exception()
  * type of the associated preference.
  */
 class InvalidValueException(val reason: String) : Exception()
+
+/**
+ * Exception thrown when a get/set operation is called on a preference that is not available due to
+ * screen or preference flag checks.
+ */
+class FailedFlagCheckException(reason: String) : Exception(reason)
 
 /**
  * This class contains information regarding a screen, retrieved from the underlying infrastructure.
@@ -110,6 +130,17 @@ class ApiTester(
 
     private fun <V> getPreference(key: String) =
         instance.preferences.first { it.key == key } as ApiPreference<*, V>
+
+    private fun checkFlags(preference: ApiPreference<*, *>) {
+        // TODO: b/502580946 - Fix existing tests and enable this check.
+        // if (!instance.isFlagEnabled(context)) {
+        //     throw FailedFlagCheckException("Screen ${instance.key} flag condition not met")
+        // }
+
+        if (!preference.isFlagEnabled(context)) {
+            throw FailedFlagCheckException("Preference ${preference.key} flag condition not met")
+        }
+    }
 
     private fun checkGetPermissions(preference: ApiPreference<*, *>) {
         val pid = android.os.Process.myPid()
@@ -195,6 +226,10 @@ class ApiTester(
     private fun dealWithPreconditionResult(result: ApiPreconditions) {
         if (result is Allowed) {
             return
+        } else if (result is DisabledByDeviceConfiguration) {
+            throw DisabledByDeviceConfigurationException(result.getReason(context))
+        } else if (result is DisabledForUser) {
+            throw DisabledForUserException(result.getReason(context))
         } else if (result is EnterpriseRestriction) {
             throw EnterpriseRestrictionException(result.getReason(context))
         } else if (result is HardwareUnsupported) {
@@ -261,6 +296,7 @@ class ApiTester(
         val keyParameters = preference.getScreenParameters.invoke() ?: ValidatedKeyParameters.EMPTY
         val operationContext = ApiOperationContext(context = context, parameters = keyParameters)
 
+        checkFlags(preference)
         checkGetPermissions(preference)
         checkGetPreconditions(preference, operationContext)
 

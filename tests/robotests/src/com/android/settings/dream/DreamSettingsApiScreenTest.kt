@@ -26,6 +26,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.R
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settingslib.dream.DreamBackend
 import com.android.settingslib.metadata.preferencesapi.types.FiniteOptionsType
@@ -399,9 +400,9 @@ class DreamSettingsApiScreenTest {
 
     @Test
     @DisableFlags(android.os.Flags.FLAG_LOW_LIGHT_DREAM_BEHAVIOR)
-    fun getLowLightMode_flagDisabled_throwsFailedPreconditionException() {
+    fun getLowLightMode_flagDisabled_throwsFailedFlagCheckException() {
         setupLowLightResources()
-        assertFailsWith<FailedPreconditionException> {
+        assertFailsWith<FailedFlagCheckException> {
             tester.get<Boolean>(DreamSettingsApiScreen.PREF_KEY_LOW_LIGHT_MODE)
         }
     }

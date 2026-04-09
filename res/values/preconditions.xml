@@ -92,6 +92,12 @@
     <string name="discharging_related_value_unsupported" translatable="false">The device is not discharging.</string>
     <string name="sound_vibration_precondition" translatable="false">This device must have a vibration motor.</string>
     <string name="sound_vibration_hardware_unsupported" translatable="false">This device does not have a vibration motor.</string>
+    <string name="notification_badging_precondition" translatable="false">This device must support notification badging.</string>
+    <string name="notification_badging_unsupported" translatable="false">Notification badging is not supported on this device.</string>
+    <string name="notification_assistant_precondition" translatable="false">A default notification assistant must be configured.</string>
+    <string name="notification_assistant_unsupported" translatable="false">Notification assistant is not supported on this device.</string>
+    <string name="silent_icons_toggle_precondition" translatable="false">The user must support toggling the hiding of silent notifications in the status bar.</string>
+    <string name="silent_icons_toggle_unsupported_guest_user" translatable="false">Toggling the hiding of silent notifications in the status bar is not supported for guest users.</string>
     <string name="contacts_storage_screen_preconditions" translatable="false">The device must have a valid default account.</string>
     <string name="account_detail_screen_preconditions" translatable="false">The specific account name must exist for the user.</string>
     <string name="account_security_subpage_screen_preconditions" translatable="false">Account security data must be available in Safety Center.</string>

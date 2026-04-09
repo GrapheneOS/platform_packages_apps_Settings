@@ -32,6 +32,7 @@ import com.android.settings.applications.AppInfoBase.ARG_PACKAGE_NAME
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
 import com.android.settings.notification.NotificationBackend
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.DisabledByDeviceConfigurationException
 import com.android.settings.testutils2.MissingPermissionException
 import com.android.settings.testutils2.Parameters
 import com.google.common.truth.Truth.assertThat
@@ -185,6 +186,23 @@ class AppNotificationSettingsApiScreenTest {
         tester.set("notification_dot", false)
 
         verify(backend).setShowBadge(eq(INSTALLED_PACKAGE), eq(INSTALLED_UID), eq(false))
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    fun getSetNotificationDot_whenDisabledByConfig_throwsException() {
+        val mockResources = spy(context.resources)
+        mockResources.stub {
+            on { getBoolean(com.android.internal.R.bool.config_notificationBadging) } doReturn false
+        }
+        context.stub { on { resources } doReturn mockResources }
+
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
+
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get("notification_dot") }
+        assertFailsWith<DisabledByDeviceConfigurationException> {
+            tester.set("notification_dot", true)
+        }
     }
 
     companion object {
