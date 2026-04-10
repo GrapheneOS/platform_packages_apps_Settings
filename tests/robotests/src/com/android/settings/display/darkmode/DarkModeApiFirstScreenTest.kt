@@ -29,7 +29,6 @@ import android.provider.Settings
 import android.provider.Settings.Secure.ACCESSIBILITY_FORCE_INVERT_COLOR_ENABLED
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.accessibility.Flags as AccFlags
 import com.android.settings.display.darkmode.DarkModeApiFirstScreen.Companion.DARK_THEME_END_TIME
 import com.android.settings.display.darkmode.DarkModeApiFirstScreen.Companion.DARK_THEME_START_TIME
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
@@ -101,14 +100,6 @@ class DarkModeApiFirstScreenTest {
     @Test
     fun getLaunchIntent_hasIntent() {
         assertThat(tester.getLaunchIntent()).isNotNull()
-    }
-
-    @Test
-    @DisableFlags(AccFlags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun getLaunchIntent_disabledFlag_enabledPowerSaverMode_throwsInvalidPreferenceException() {
-        shadowPowerManager.setIsPowerSaveMode(true)
-
-        assertFailsWith<InvalidPreferenceException> { tester.getLaunchIntent() }
     }
 
     @Test

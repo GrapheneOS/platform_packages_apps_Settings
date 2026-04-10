@@ -20,7 +20,6 @@
     <string name="spatial_audio_wired_headphones_preconditions" translatable="false">The device must support wired headphones.</string>
     <string name="spatial_audio_screen_hardware_unsupported" translatable="false">Spatialization is not enabled.</string>
     <string name="spatial_audio_phone_speaker_hardware_unsupported" translatable="false">Spatialization is not available for the device speaker.</string>
-    <string name="api_dark_theme_screen_preconditions" translatable="false">Battery Saver must be off or the device must allow Dark theme settings during Battery Saver</string>
     <string name="api_dark_theme_screen_invalid_preference" translatable="false">Battery Saver is turned on.</string>
     <string name="dark_theme_custom_time_precondition" translatable="false">The device must be configured to use a custom dark theme schedule.</string>
     <string name="dark_theme_custom_time_invalid_preference" translatable="false">Dark theme schedule is not set to custom time.</string>

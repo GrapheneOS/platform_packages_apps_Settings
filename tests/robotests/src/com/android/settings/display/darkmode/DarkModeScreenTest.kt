@@ -20,15 +20,12 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
 import android.os.PowerManager
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.Settings
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
-import com.android.settings.accessibility.Flags
 import com.android.settingslib.PrimarySwitchPreference
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -91,24 +88,14 @@ class DarkModeScreenTest() {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOff_PowerSaveTrue_isFalse() {
-        shadowPowerManager.setIsPowerSaveMode(true)
-
-        assertThat(preferenceScreenCreator.isEnabled(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isEnabled_flagOn_PowerSaveTrue_isTrue() {
+    fun isEnabled_PowerSaveTrue_isTrue() {
         shadowPowerManager.setIsPowerSaveMode(true)
 
         assertThat(preferenceScreenCreator.isEnabled(context)).isTrue()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun setSwitchEnabled_flagOn_PowerSaveTrue_isFalse() {
+    fun setSwitchEnabled_PowerSaveTrue_isFalse() {
         shadowPowerManager.setIsPowerSaveMode(true)
 
         val widget = preferenceScreenCreator.createAndBindWidget<PrimarySwitchPreference>(context)
@@ -126,26 +113,17 @@ class DarkModeScreenTest() {
     }
 
     @Test
-    fun isIndexable_isTrue() {
+    fun isIndexable_powerSaveModeOff_isTrue() {
         shadowPowerManager.setIsPowerSaveMode(false)
 
         assertThat(preferenceScreenCreator.isIndexable(context)).isTrue()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isIndexable_allowEnteringDarkThemeSettingsFlagOn_isTrue() {
+    fun isIndexable_powerSaveModeOn_isTrue() {
         shadowPowerManager.setIsPowerSaveMode(true)
 
         assertThat(preferenceScreenCreator.isIndexable(context)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ALLOW_TO_ENTER_DARK_THEME_SETTINGS_WHEN_BATTERY_SAVER)
-    fun isIndexable_allowEnteringDarkThemeSettingsFlagOff_isFalse() {
-        shadowPowerManager.setIsPowerSaveMode(true)
-
-        assertThat(preferenceScreenCreator.isIndexable(context)).isFalse()
     }
 
     @Test
