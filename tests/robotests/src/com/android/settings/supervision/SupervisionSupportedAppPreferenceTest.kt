@@ -28,6 +28,7 @@ import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.CatalystFragment
+import com.android.settings.supervision.ipc.SupportedApp
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
@@ -112,14 +113,15 @@ class SupervisionSupportedAppPreferenceTest {
         whenever(mockLifecycleContext.getString(any())).thenReturn(learnMoreLink)
         whenever(mockLifecycleContext.lifecycleOwner).thenReturn(spyFragment)
 
-        val metadata =
-            SupervisionSupportedAppPreference(
-                title,
-                summary,
-                appPackageName,
-                preferenceKey,
-                learnMoreLink,
+        val supportedApp =
+            SupportedApp(
+                title = title,
+                summary = summary,
+                packageName = appPackageName,
+                learnMoreLink = learnMoreLink,
             )
+
+        val metadata = SupervisionSupportedAppPreference(supportedApp, preferenceKey)
 
         metadata.onCreate(mockLifecycleContext)
         assertThat(spyFragment.footerDataMap.containsKey(preferenceKey)).isTrue()
@@ -135,7 +137,10 @@ class SupervisionSupportedAppPreferenceTest {
 
     private fun getPreference(key: String? = null): Preference {
         val spyContext = spy(context) { on { packageManager } doReturn mockPackageManager }
-        return SupervisionSupportedAppPreference(title, summary, appPackageName, key)
-            .createAndBindWidget(spyContext)
+
+        val supportedApp =
+            SupportedApp(title = title, summary = summary, packageName = appPackageName)
+
+        return SupervisionSupportedAppPreference(supportedApp, key).createAndBindWidget(spyContext)
     }
 }

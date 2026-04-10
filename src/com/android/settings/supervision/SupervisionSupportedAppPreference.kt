@@ -21,6 +21,7 @@ import android.content.pm.PackageManager.MATCH_UNINSTALLED_PACKAGES
 import android.util.Log
 import com.android.settings.CatalystFragment
 import com.android.settings.R
+import com.android.settings.supervision.ipc.SupportedApp
 import com.android.settings.widget.NonClickablePreference
 import com.android.settingslib.HelpUtils
 import com.android.settingslib.metadata.PreferenceLifecycleContext
@@ -31,11 +32,8 @@ import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.supervision.SupervisionLog.TAG
 
 class SupervisionSupportedAppPreference(
-    private val titleString: CharSequence?,
-    private val summaryString: CharSequence?,
-    private val packageName: String,
+    private val supportedApp: SupportedApp,
     private val preferenceKey: String? = null,
-    private val learnMoreLink: String? = null,
 ) : PreferenceMetadata, PreferenceBinding, PreferenceLifecycleProvider {
     private var lifecycleContext: PreferenceLifecycleContext? = null
 
@@ -51,9 +49,12 @@ class SupervisionSupportedAppPreference(
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun onCreate(context: PreferenceLifecycleContext) {
-        if (Flags.enableSupportedAppsRetrievalUpdates()) {
+        if (
+            Flags.enableSupportedAppsRetrievalUpdates() &&
+                Flags.enableSupervisionSettingsUiUpdates()
+        ) {
             this.lifecycleContext = context
-            attachFooter(learnMoreLink)
+            attachFooter(supportedApp.learnMoreLink)
         }
     }
 
@@ -63,11 +64,14 @@ class SupervisionSupportedAppPreference(
                 val packageManager = context.packageManager
 
                 val applicationInfo =
-                    packageManager.getApplicationInfo(packageName, MATCH_UNINSTALLED_PACKAGES)
+                    packageManager.getApplicationInfo(
+                        supportedApp.packageName!!,
+                        MATCH_UNINSTALLED_PACKAGES,
+                    )
                 val icon = packageManager.getApplicationIcon(applicationInfo)
 
-                title = titleString
-                summary = summaryString
+                title = supportedApp.title
+                summary = supportedApp.summary
                 if (Flags.enableSupervisionSettingsUiUpdates()) {
                     key = preferenceKey ?: KEY
                 }
@@ -81,11 +85,14 @@ class SupervisionSupportedAppPreference(
             val packageManager = preference.context.packageManager
 
             val applicationInfo =
-                packageManager.getApplicationInfo(packageName, MATCH_UNINSTALLED_PACKAGES)
+                packageManager.getApplicationInfo(
+                    supportedApp.packageName!!,
+                    MATCH_UNINSTALLED_PACKAGES,
+                )
             val icon = packageManager.getApplicationIcon(applicationInfo)
 
-            preference.title = titleString
-            preference.summary = summaryString
+            preference.title = supportedApp.title
+            preference.summary = supportedApp.summary
             preference.key = preferenceKey ?: KEY
             preference.icon = icon
         }
