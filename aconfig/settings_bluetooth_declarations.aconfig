@@ -99,6 +99,13 @@ flag {
 }
 
 flag {
+  name: "top_level_bluetooth"
+  namespace: "bluetooth"
+  description: "Add a top level Bluetooth tab"
+  bug: "481874429"
+}
+
+flag {
   name: "leaudio_auracast_eap_qstile"
   namespace: "cross_device_experiences"
   description: "Show LE Audio Audio Streams in the quick settings tile."
