@@ -31,9 +31,15 @@ class TroubleshootingUtils {
     companion object {
         private const val TAG = "TroubleshootingUtils"
         private const val EXTRA_WIFI_SSID = "ssid"
+        private const val EXTRA_NETWORK_ID = "network_id"
 
         @JvmStatic
-        fun startWifiTroubleShootingActivity(activity: Activity, bundle: Bundle, ssid: String) {
+        fun startWifiTroubleShootingActivity(
+            activity: Activity,
+            bundle: Bundle,
+            ssid: String,
+            networkId: Int,
+        ) {
             val action = bundle.getString(KEY_ACTION_OF_BTN_POSITIVE, "")
             val packageName = bundle.getString(KEY_PACKAGE_NAME, "")
             val className = bundle.getString(KEY_CLASS_NAME, "")
@@ -42,9 +48,18 @@ class TroubleshootingUtils {
                 "startWifiTroubleShootingActivity - " +
                     "package name: $packageName, " +
                     "class name: $className, " +
-                    "action: $action",
+                    "action: $action, " +
+                    "ssid: $ssid, " +
+                    "networkId = $networkId",
             )
-            startWifiTroubleShootingActivity(activity, packageName, className, action, ssid)
+            startWifiTroubleShootingActivity(
+                activity,
+                packageName,
+                className,
+                action,
+                ssid,
+                networkId,
+            )
         }
 
         @JvmStatic
@@ -54,6 +69,7 @@ class TroubleshootingUtils {
             className: String,
             action: String,
             ssid: String,
+            networkId: Int,
         ) {
             if (packageName.isEmpty()) {
                 Log.d(TAG, "No necessary package name for Wi-Fi.")
@@ -67,7 +83,10 @@ class TroubleshootingUtils {
             }
 
             intent.action = action
-            intent.putExtra(EXTRA_WIFI_SSID, ssid)
+            intent.apply {
+                putExtra(EXTRA_WIFI_SSID, ssid)
+                putExtra(EXTRA_NETWORK_ID, networkId)
+            }
             try {
                 activity.startActivityForResult(intent, 0)
             } catch (e: ActivityNotFoundException) {
