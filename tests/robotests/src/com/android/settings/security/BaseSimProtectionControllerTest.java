@@ -47,6 +47,13 @@ public abstract class BaseSimProtectionControllerTest {
     protected final int mSubscriptionId = 1234;
     protected List<SubscriptionInfo> mSubscriptionInfoList;
 
+    public static class SimPinTestFragment extends BaseSimPinFragment {
+        @Override
+        protected int getPreferenceScreenResId() {
+            return 0;
+        }
+    }
+
     /**
      * Must be called by the subclass's {@code @Before} method.
      */

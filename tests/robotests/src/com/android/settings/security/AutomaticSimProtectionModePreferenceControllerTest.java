@@ -24,45 +24,90 @@ import static com.android.settings.core.BasePreferenceController.DISABLED_DEPEND
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.hardware.biometrics.BiometricPrompt;
 import android.platform.test.annotations.EnableFlags;
 import android.telephony.SubscriptionInfo;
-import android.telephony.TelephonyManager;
+
+import androidx.appcompat.app.AlertDialog;
+import androidx.fragment.app.FragmentActivity;
+import androidx.preference.PreferenceScreen;
+
+import com.android.settings.R;
+import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
+import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
+import org.mockito.Mock;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.annotation.Config;
+import org.robolectric.shadows.ShadowLooper;
+import org.robolectric.shadows.androidx.fragment.FragmentController;
 
 @RunWith(RobolectricTestRunner.class)
+@Config(shadows = {ShadowAlertDialogCompat.class})
 public class AutomaticSimProtectionModePreferenceControllerTest extends
         BaseSimProtectionControllerTest {
+    private static final int SUBSCRIPTION_ID = 3;
+    public static final String PREFERENCE_KEY = "sim_protection_mode_automatic_key";
+
+    @Mock
+    private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
+
     private AutomaticSimProtectionModePreferenceController mController;
+
+    @Mock
+    private PreferenceScreen mScreen;
+
+    private BaseSimPinFragment mParent;
+
+    private SelectorWithWidgetPreference mPreference;
+
 
     @Before
     public void setUp() {
         super.setUp();
+        ShadowAlertDialogCompat.reset();
+
+        mParent = new SimPinTestFragment();
+        mPreference = new SelectorWithWidgetPreference(mContext);
+        when(mScreen.findPreference(PREFERENCE_KEY)).thenReturn(mPreference);
+        FragmentController.setupFragment(
+                mParent, FragmentActivity.class, /* containerViewId= */ 0, /* bundle= */ null);
+
+        when(mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot()).thenReturn(
+                SUBSCRIPTION_ID);
+
         mController = new AutomaticSimProtectionModePreferenceController(mContext,
-                "sim_protection_mode_automatic_key");
+                PREFERENCE_KEY, mAutoManagedSimPinHelper);
+        mController.setFragment(mParent);
+        mController.displayPreference(mScreen);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_deviceIsSecure() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_deviceIsNotSecure() {
         when(mKeyguardManager.isDeviceSecure()).thenReturn(false);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_DEPENDENT_SETTING);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_eSim() {
         SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder(mSubscriptionInfo);
         builder.setEmbedded(true);
@@ -71,23 +116,90 @@ public class AutomaticSimProtectionModePreferenceControllerTest extends
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isModeCurrentlyActive_platformManaged() {
-        when(mTelephonyManager.isIccLockEnabled()).thenReturn(true);
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(true);
 
         assertThat(mController.isModeCurrentlyActive()).isTrue();
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isModeCurrentlyActive_manuallyManaged() {
-        when(mTelephonyManager.isIccLockEnabled()).thenReturn(true);
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(false);
 
         assertThat(mController.isModeCurrentlyActive()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void onRadioButtonClicked_modeAlreadyActive_doesNothing() {
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(true);
+
+        mController.onRadioButtonClicked(null);
+        verify(mAutoManagedSimPinHelper, never()).showAuthenticationPromptForCallback(any());
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void onRadioButtonClicked_modeIsNotYetActive_showsBiometricPrompt() {
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(false);
+
+        mController.onRadioButtonClicked(null);
+        verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(any());
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void onRadioButtonClicked_modeIsNotYetActive_authSucceds_showsPinEntry() {
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(false);
+
+        mController.onRadioButtonClicked(null);
+        ArgumentCaptor<BiometricPrompt.AuthenticationCallback> captor = ArgumentCaptor.forClass(
+                BiometricPrompt.AuthenticationCallback.class);
+        verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(captor.capture());
+
+        BiometricPrompt.AuthenticationCallback cb = captor.getValue();
+        cb.onAuthenticationSucceeded(new BiometricPrompt.AuthenticationResult(null, 0));
+
+        AlertDialog alertDialog = getLatestAlertDialog();
+        assertThat(alertDialog.isShowing()).isTrue();
+        ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
+        assertThat(shadowDialog.getMessage()).isEqualTo(
+                mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getTitle()).isEqualTo(
+                mContext.getResources().getString(R.string.provide_current_sim_pin_title));
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void onRadioButtonClicked_modeIsNotYetActive_authFails_doesNotShowPinEntry() {
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(false);
+
+        mController.onRadioButtonClicked(null);
+        ArgumentCaptor<BiometricPrompt.AuthenticationCallback> captor = ArgumentCaptor.forClass(
+                BiometricPrompt.AuthenticationCallback.class);
+        verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(captor.capture());
+
+        BiometricPrompt.AuthenticationCallback cb = captor.getValue();
+        cb.onAuthenticationFailed();
+
+        ShadowLooper.idleMainLooper();
+        assertThat(ShadowAlertDialogCompat.getLatestAlertDialog()).isNull();
+        assertThat(mPreference.isCheckBox()).isFalse();
+    }
+
+    private AlertDialog getLatestAlertDialog() {
+        ShadowLooper.idleMainLooper();
+        AlertDialog shadowAlertDialog = ShadowAlertDialogCompat.getLatestAlertDialog();
+        assertThat(shadowAlertDialog).isNotNull();
+        return shadowAlertDialog;
     }
 }
