@@ -22,7 +22,7 @@ import com.android.settings.core.instrumentation.InstrumentedDialogFragment
 /** Dialog for battery advance info. */
 open class BatteryAdvanceInfoDialog : InstrumentedDialogFragment() {
 
-    override fun getMetricsCategory() = SettingsEnums.OPEN_BATTERY_USAGE
+    override fun getMetricsCategory() = SettingsEnums.BATTERY_ADVANCED_INFO_SETTINGS
 
     companion object {
         @JvmField
