@@ -842,4 +842,8 @@
     <string name="auto_select_network_purpose" translatable="false">Whether the device automatically selects the best available mobile network or requires the user to manually choose one.</string>
     <string name="billing_cycle_pref_screen_api_purpose" translatable="false">Allows users to configure mobile data usage cycles, set data usage warnings, and establish hard data limits to manage cellular data consumption.</string>
     <string name="data_warning_switch_purpose" translatable="false">Whether to enable mobile data usage warnings when approaching the set limit.</string>
+    <!-- Hearing device control screen start -->
+    <string name="hearing_device_control_purpose" translatable="false">Control hearing device settings like ambient volume and presets.</string>
+    <string name="hearing_device_bluetooth_address_purpose" translatable="false">The MAC address of the connected Bluetooth hearing device.</string>
+    <!-- Hearing device control screen end -->
 </resources>
