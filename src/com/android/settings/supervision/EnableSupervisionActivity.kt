@@ -109,8 +109,11 @@ class EnableSupervisionActivity : FragmentActivity() {
     @VisibleForTesting
     fun canSkipUserConfirmation(packageName: String): Boolean {
         val isCallerSystemSupervision = packageName == systemSupervisionPackageName
-        val hasUserSetupCompleted = hasUserSetupCompleted()
         val isCallerProfileOwner = isProfileOwner(packageName)
+        if (Flags.enableSupervisionRoleConsentInUserSetup()) {
+            return isCallerSystemSupervision && isCallerProfileOwner
+        }
+        val hasUserSetupCompleted = hasUserSetupCompleted()
         return !hasUserSetupCompleted ||
             (isCallerSystemSupervision && isCallerProfileOwner) ||
             canBypassConfirmationDialog(packageName)
