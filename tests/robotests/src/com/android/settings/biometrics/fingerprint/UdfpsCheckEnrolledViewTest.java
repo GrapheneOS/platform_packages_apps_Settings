@@ -37,6 +37,7 @@ import android.view.Surface;
 import android.view.View;
 import android.view.accessibility.AccessibilityManager;
 import android.widget.ImageView;
+import android.widget.TextView;
 
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
@@ -66,6 +67,8 @@ public class UdfpsCheckEnrolledViewTest {
     @Mock
     private ImageView mFingerprintView;
     @Mock
+    private TextView mAccessibilityAnnouncer;
+    @Mock
     private UdfpsFingerprintDrawable mFingerprintDrawable;
 
     private UdfpsOverlayParams mOverlayParams;
@@ -86,10 +89,14 @@ public class UdfpsCheckEnrolledViewTest {
         mUdfpsCheckEnrolledView = spy(new UdfpsCheckEnrolledView(mContext, null));
         doReturn(mFingerprintView).when(mUdfpsCheckEnrolledView)
                 .findViewById(R.id.udfps_fingerprint_sensor_view);
+        doReturn(mAccessibilityAnnouncer).when(mUdfpsCheckEnrolledView)
+                .findViewById(R.id.udfps_check_enrolled_accessibility_announcer);
 
         ReflectionHelpers.setField(mUdfpsCheckEnrolledView, "mUdfpsUtils", mUdfpsUtils);
         ReflectionHelpers.setField(mUdfpsCheckEnrolledView, "mOverlayParams", mOverlayParams);
         ReflectionHelpers.setField(mUdfpsCheckEnrolledView, "mFingerprintView", mFingerprintView);
+        ReflectionHelpers.setField(mUdfpsCheckEnrolledView, "mAccessibilityAnnouncer",
+                mAccessibilityAnnouncer);
         ReflectionHelpers.setField(mUdfpsCheckEnrolledView, "mFingerprintDrawable",
                 mFingerprintDrawable);
     }
@@ -127,7 +134,7 @@ public class UdfpsCheckEnrolledViewTest {
 
         hoverListener.onHover(mUdfpsCheckEnrolledView, event);
 
-        verify(mUdfpsCheckEnrolledView).announceForAccessibility(announcement);
+        verify(mAccessibilityAnnouncer).setText(announcement);
     }
 
     @Test
@@ -149,7 +156,7 @@ public class UdfpsCheckEnrolledViewTest {
 
         hoverListener.onHover(mUdfpsCheckEnrolledView, event);
 
-        verify(mUdfpsCheckEnrolledView, never()).announceForAccessibility(any());
+        verify(mAccessibilityAnnouncer, never()).setText(any());
     }
 
     @Test

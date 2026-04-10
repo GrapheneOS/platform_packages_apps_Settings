@@ -30,6 +30,7 @@ import android.view.Surface;
 import android.view.accessibility.AccessibilityManager;
 import android.widget.ImageView;
 import android.widget.RelativeLayout;
+import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -48,6 +49,7 @@ public class UdfpsCheckEnrolledView extends RelativeLayout {
     @NonNull
     private final UdfpsFingerprintDrawable mFingerprintDrawable;
     private ImageView mFingerprintView;
+    private TextView mAccessibilityAnnouncer;
     private UdfpsUtils mUdfpsUtils;
 
     private @Nullable Rect mSensorRect;
@@ -73,6 +75,7 @@ public class UdfpsCheckEnrolledView extends RelativeLayout {
             }
             return false;
         });
+        mAccessibilityAnnouncer = findViewById(R.id.udfps_check_enrolled_accessibility_announcer);
         mAccessibilityManager.addAccessibilityStateChangeListener(
                 new AccessibilityManager.AccessibilityStateChangeListener() {
                     @Override
@@ -114,8 +117,8 @@ public class UdfpsCheckEnrolledView extends RelativeLayout {
                     mAccessibilityManager.isTouchExplorationEnabled(),
                     getContext(),
                     scaledTouch.x, scaledTouch.y, mOverlayParams);
-            if (theStr != null) {
-                v.announceForAccessibility(theStr);
+            if (theStr != null && mAccessibilityAnnouncer != null) {
+                mAccessibilityAnnouncer.setText(theStr);
             }
             return false;
         });
