@@ -824,4 +824,5 @@
     <string name="nfc_enabled_purpose" translatable="false">Whether NFC is enabled</string>
     <string name="mobile_network_data_roaming_enabled_purpose" translatable="false">Whether data roaming is enabled for the mobile network.</string>
     <string name="auto_select_network_purpose" translatable="false">Whether the device automatically selects the best available mobile network or requires the user to manually choose one.</string>
+    <string name="billing_cycle_pref_screen_api_purpose" translatable="false">Allows users to configure mobile data usage cycles, set data usage warnings, and establish hard data limits to manage cellular data consumption.</string>
 </resources>
