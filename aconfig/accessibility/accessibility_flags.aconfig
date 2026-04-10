@@ -166,6 +166,13 @@ flag {
 }
 
 flag {
+    name: "hearing_device_control_api_screen"
+    namespace: "accessibility"
+    description: "Expose get/set apis to control remote hearing device"
+    bug: "493467446"
+}
+
+flag {
     name: "hearing_devices_granular_output_routing_media"
     namespace: "accessibility"
     description: "Enables separate routing controls for Media"
