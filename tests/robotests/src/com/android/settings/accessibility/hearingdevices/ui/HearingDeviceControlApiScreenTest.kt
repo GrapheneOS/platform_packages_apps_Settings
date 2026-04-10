@@ -16,7 +16,11 @@
 
 package com.android.settings.accessibility.hearingdevices.ui
 
+import android.Manifest.permission.BLUETOOTH_CONNECT
+import android.Manifest.permission.BLUETOOTH_PRIVILEGED
+import android.app.Application
 import android.bluetooth.BluetoothDevice
+import android.bluetooth.BluetoothHapPresetInfo
 import android.bluetooth.BluetoothProfile
 import android.content.Context
 import android.platform.test.annotations.DisableFlags
@@ -24,10 +28,15 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.R
 import com.android.settings.accessibility.Flags as A11yFlag
+import com.android.settings.accessibility.hearingdevices.ui.HearingDeviceControlApiScreen.Companion.KEY_PRESET
 import com.android.settings.flags.Flags as SettingsFlag
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.FailedPreconditionException
+import com.android.settings.testutils2.MissingPermissionException
+import com.android.settings.testutils2.Parameters
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager
 import com.android.settingslib.bluetooth.HapClientProfile
@@ -36,6 +45,7 @@ import com.android.settingslib.bluetooth.LocalBluetoothAdapter
 import com.android.settingslib.bluetooth.LocalBluetoothManager
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
@@ -45,6 +55,9 @@ import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
@@ -52,6 +65,7 @@ import org.robolectric.annotation.Config
 class HearingDeviceControlApiScreenTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val shadowApplication = shadowOf(context as Application)
 
     @get:Rule val setFlagsRule = SetFlagsRule()
 
@@ -93,9 +107,20 @@ class HearingDeviceControlApiScreenTest {
     private lateinit var screen: HearingDeviceControlApiScreen
     private lateinit var tester: ApiTester
 
+    private val parameters =
+        Parameters(HearingDeviceControlApiScreen.PARAM_BT_ADDRESS to TEST_ADDRESS)
+
     @Before
     fun setUp() = runTest {
+        shadowApplication.grantPermissions(BLUETOOTH_CONNECT, BLUETOOTH_PRIVILEGED)
         ShadowBluetoothUtils.sLocalBluetoothManager = localBluetoothManager
+
+        val preset1 = createMockPresetInfo(1, "Restaurant")
+        val preset2 = createMockPresetInfo(2, "Outdoors")
+        val preset3 = createMockPresetInfo(3, "Home")
+        hapClientProfile.stub {
+            on { getAllPresetInfo(bluetoothDevice) } doReturn listOf(preset1, preset2, preset3)
+        }
 
         screen = HearingDeviceControlApiScreen()
 
@@ -123,6 +148,94 @@ class HearingDeviceControlApiScreenTest {
     )
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_CATALYST_MIGRATION_26Q3,
+        A11yFlag.FLAG_HEARING_DEVICE_CONTROL_API_SCREEN,
+    )
+    fun preset_noPermission_throwsException() = runTest {
+        shadowApplication.denyPermissions(BLUETOOTH_CONNECT)
+
+        assertFailsWith<MissingPermissionException> { tester.get<Int>(KEY_PRESET, parameters) }
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_CATALYST_MIGRATION_26Q3,
+        A11yFlag.FLAG_HEARING_DEVICE_CONTROL_API_SCREEN,
+    )
+    fun preset_preconditions_notAvailable_throwsException() = runTest {
+        hapClientProfile.stub {
+            on { getConnectionStatus(bluetoothDevice) } doReturn BluetoothProfile.STATE_DISCONNECTED
+        }
+
+        assertFailsWith<FailedPreconditionException> { tester.get<Int>(KEY_PRESET, parameters) }
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_CATALYST_MIGRATION_26Q3,
+        A11yFlag.FLAG_HEARING_DEVICE_CONTROL_API_SCREEN,
+    )
+    fun preset_get_returnsActiveName() = runTest {
+        hapClientProfile.stub { on { getActivePresetIndex(bluetoothDevice) } doReturn 2 }
+
+        val result = tester.get<String>(KEY_PRESET, parameters)
+
+        assertThat(result).isEqualTo("outdoors")
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_CATALYST_MIGRATION_26Q3,
+        A11yFlag.FLAG_HEARING_DEVICE_CONTROL_API_SCREEN,
+    )
+    fun preset_get_activeIndexNotFound_throwsException() = runTest {
+        hapClientProfile.stub { on { getActivePresetIndex(bluetoothDevice) } doReturn 99 }
+
+        val exception =
+            assertFailsWith<IllegalStateException> { tester.get<String>(KEY_PRESET, parameters) }
+        assertThat(exception.message)
+            .isEqualTo(context.getString(R.string.hearing_device_control_preset_not_found))
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_CATALYST_MIGRATION_26Q3,
+        A11yFlag.FLAG_HEARING_DEVICE_CONTROL_API_SCREEN,
+    )
+    fun preset_set_callsSelectPreset() = runTest {
+        bluetoothDevice.stub { on { isConnected } doReturn true }
+
+        tester.set(KEY_PRESET, "home", parameters)
+
+        verify(hapClientProfile).selectPreset(bluetoothDevice, 3)
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_CATALYST_MIGRATION_26Q3,
+        A11yFlag.FLAG_HEARING_DEVICE_CONTROL_API_SCREEN,
+    )
+    fun preset_set_invalidName_throwsException() = runTest {
+        bluetoothDevice.stub { on { isConnected } doReturn true }
+
+        val exception =
+            assertFailsWith<FailedPreconditionException> {
+                tester.set(KEY_PRESET, "invalid", parameters)
+            }
+        assertThat(exception.message)
+            .isEqualTo(context.getString(R.string.hearing_device_control_preset_not_found))
+    }
+
+    private fun createMockPresetInfo(presetIndex: Int, presetName: String): BluetoothHapPresetInfo {
+        return mock<BluetoothHapPresetInfo> {
+            on { index } doReturn presetIndex
+            on { name } doReturn presetName
+            on { isAvailable } doReturn true
+        }
     }
 
     private companion object {

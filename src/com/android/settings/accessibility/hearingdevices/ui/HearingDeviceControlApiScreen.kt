@@ -16,14 +16,27 @@
 
 package com.android.settings.accessibility.hearingdevices.ui
 
+import android.Manifest.permission.BLUETOOTH_CONNECT
+import android.Manifest.permission.BLUETOOTH_PRIVILEGED
+import android.content.Context
 import com.android.settings.R
 import com.android.settings.accessibility.Flags as A11yFlag
 import com.android.settings.accessibility.hearingdevices.data.ConnectedHearingDeviceAddress
+import com.android.settings.accessibility.hearingdevices.data.HearingDevicePreset
+import com.android.settings.accessibility.hearingdevices.getCachedDevice
 import com.android.settings.bluetooth.BluetoothDeviceDetailsFragment
+import com.android.settings.bluetooth.Utils
 import com.android.settings.flags.Flags as SettingsFlag
+import com.android.settingslib.bluetooth.LocalBluetoothManager
+import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
+import com.android.settingslib.bluetooth.hearingdevices.PresetController
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel.Companion.NO_SENSITIVITY
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 /**
  * The [PreferencesApiScreen] for hearing device control.
@@ -39,6 +52,22 @@ class HearingDeviceControlApiScreen :
         purpose = R.string.hearing_device_control_purpose,
     ) {
 
+    private var bluetoothManager: LocalBluetoothManager? = null
+    private var profileManager: LocalBluetoothProfileManager? = null
+    private var presetController: PresetController? = null
+
+    private fun getBluetoothManager(context: Context): LocalBluetoothManager? =
+        bluetoothManager ?: Utils.getLocalBtManager(context).also { bluetoothManager = it }
+
+    private fun getProfileManager(context: Context): LocalBluetoothProfileManager? =
+        profileManager ?: getBluetoothManager(context)?.profileManager.also { profileManager = it }
+
+    private fun getPresetController(context: Context): PresetController? =
+        presetController
+            ?: getProfileManager(context)?.let { pm ->
+                PresetController(pm, null).also { presetController = it }
+            }
+
     init {
         flag { SettingsFlag.catalystMigration26q3() && A11yFlag.hearingDeviceControlApiScreen() }
         parameters {
@@ -51,10 +80,133 @@ class HearingDeviceControlApiScreen :
                 extras.putString(PARAM_BT_ADDRESS, parameters[PARAM_BT_ADDRESS])
             }
         }
+
+        preference(
+            key = KEY_PRESET,
+            purpose = R.string.hearing_device_preset_purpose,
+            type = HearingDevicePreset,
+        ) {
+            sensitivityLevel(NO_SENSITIVITY)
+            permissions(BLUETOOTH_CONNECT and BLUETOOTH_PRIVILEGED)
+            preconditions(R.string.hearing_device_preset_control_preconditions) {
+                val address =
+                    parameters[PARAM_BT_ADDRESS] ?: return@preconditions BT_ADDRESS_MISSING
+                val device =
+                    getBluetoothManager(context)?.getCachedDevice(address)
+                        ?: return@preconditions DEVICE_NOT_FOUND
+                val presetController =
+                    getPresetController(context) ?: return@preconditions CONTROL_NOT_SUPPORTED
+
+                if (presetController.isConnectedToHap(device.device)) {
+                    Allowed
+                } else {
+                    CONTROL_NOT_SUPPORTED
+                }
+            }
+            get {
+                execute {
+                    val address =
+                        parameters[PARAM_BT_ADDRESS]
+                            ?: error(
+                                context.getString(
+                                    R.string.hearing_device_control_bt_address_missing
+                                )
+                            )
+                    val device =
+                        getBluetoothManager(context)?.getCachedDevice(address)
+                            ?: error(
+                                context.getString(R.string.hearing_device_control_device_not_found)
+                            )
+                    val controller =
+                        getPresetController(context)
+                            ?: error(context.getString(R.string.hearing_device_control_unsupported))
+
+                    val activeIndex = controller.getActivePreset(device.device)
+                    val activePresetInfo =
+                        controller.getPresetInfos(device.device).firstOrNull {
+                            it.index == activeIndex
+                        }
+                            ?: error(
+                                context.getString(R.string.hearing_device_control_preset_not_found)
+                            )
+
+                    activePresetInfo.name.lowercase()
+                }
+            }
+            set {
+                valuePreconditions(R.string.hearing_device_preset_control_value_preconditions) {
+                    requestedPresetName ->
+                    val address =
+                        parameters[PARAM_BT_ADDRESS] ?: return@valuePreconditions BT_ADDRESS_MISSING
+                    val device =
+                        getBluetoothManager(context)?.getCachedDevice(address)
+                            ?: return@valuePreconditions DEVICE_NOT_FOUND
+                    val controller =
+                        getPresetController(context)
+                            ?: return@valuePreconditions CONTROL_NOT_SUPPORTED
+
+                    val hasName =
+                        controller.getPresetInfos(device.device).any {
+                            it.name.lowercase() == requestedPresetName
+                        }
+                    if (hasName) Allowed else PRESET_NOT_FOUND
+                }
+                execute { targetName ->
+                    val address =
+                        parameters[PARAM_BT_ADDRESS]
+                            ?: error(
+                                context.getString(
+                                    R.string.hearing_device_control_bt_address_missing
+                                )
+                            )
+                    val device =
+                        getBluetoothManager(context)?.getCachedDevice(address)
+                            ?: error(
+                                context.getString(R.string.hearing_device_control_device_not_found)
+                            )
+                    val controller =
+                        getPresetController(context)
+                            ?: error(context.getString(R.string.hearing_device_control_unsupported))
+
+                    val index =
+                        controller
+                            .getPresetInfos(device.device)
+                            .firstOrNull { it.name.lowercase() == targetName }
+                            ?.index
+                            ?: error(
+                                context.getString(R.string.hearing_device_control_preset_not_found)
+                            )
+
+                    controller.selectPreset(device.device, index)
+                }
+            }
+        }
     }
 
     companion object {
         const val KEY = "hearing_device_control"
         const val PARAM_BT_ADDRESS = "device_address"
+        const val KEY_PRESET = "preset"
+
+        private val BT_ADDRESS_MISSING =
+            Custom(
+                reason = R.string.hearing_device_control_bt_address_missing,
+                stability = PreconditionStability.UNSTABLE,
+            )
+        private val DEVICE_NOT_FOUND =
+            Custom(
+                reason = R.string.hearing_device_control_device_not_found,
+                stability = PreconditionStability.UNSTABLE,
+            )
+        private val CONTROL_NOT_SUPPORTED =
+            Custom(
+                reason = R.string.hearing_device_control_unsupported,
+                stability = PreconditionStability.UNSTABLE,
+            )
+        private val PRESET_NOT_FOUND =
+            Custom(
+                reason = R.string.hearing_device_control_preset_not_found,
+                stability = PreconditionStability.UNSTABLE,
+            )
     }
 }

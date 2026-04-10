@@ -87,7 +87,10 @@ class ConnectedHearingDeviceAddressTest {
     fun setUp() = runTest { ShadowBluetoothUtils.sLocalBluetoothManager = localBluetoothManager }
 
     @Test
-    fun getOptions_returnsCorrectList() = runTest {
+    fun getOptions_hapDeviceConnected_returnsCorrectList() = runTest {
+        hapClientProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
+        hearingAidProfile.stub { on { connectedDevices } doReturn emptyList() }
+
         val options = ConnectedHearingDeviceAddress.getOptions(context)
 
         assertThat(options).hasSize(1)
@@ -97,6 +100,46 @@ class ConnectedHearingDeviceAddressTest {
 
         assertThat(mappedAddress).isEqualTo(TEST_ADDRESS.safe())
         assertThat(mappedName).isEqualTo(TEST_NAME.unsafe())
+    }
+
+    @Test
+    fun getOptions_ashaDeviceConnected_returnsCorrectList() = runTest {
+        hapClientProfile.stub { on { connectedDevices } doReturn emptyList() }
+        hearingAidProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
+
+        val options = ConnectedHearingDeviceAddress.getOptions(context)
+
+        assertThat(options).hasSize(1)
+
+        val mappedAddress = options[0].first
+        val mappedName = options[0].second
+
+        assertThat(mappedAddress).isEqualTo(TEST_ADDRESS.safe())
+        assertThat(mappedName).isEqualTo(TEST_NAME.unsafe())
+    }
+
+    @Test
+    fun getOptions_noDevicesConnected_returnsEmptyList() = runTest {
+        hapClientProfile.stub { on { connectedDevices } doReturn emptyList() }
+        hearingAidProfile.stub { on { connectedDevices } doReturn emptyList() }
+
+        val options = ConnectedHearingDeviceAddress.getOptions(context)
+
+        assertThat(options).isEmpty()
+    }
+
+    @Test
+    fun getOptions_deviceConnectedInBothProfiles_returnsUniqueDevice() = runTest {
+        hapClientProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
+        hearingAidProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
+
+        val options = ConnectedHearingDeviceAddress.getOptions(context)
+
+        // Options should be deduplicated (hasSize 1 instead of 2)
+        assertThat(options).hasSize(1)
+
+        val mappedAddress = options[0].first
+        assertThat(mappedAddress).isEqualTo(TEST_ADDRESS.safe())
     }
 
     @Test

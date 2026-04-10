@@ -17,6 +17,7 @@
 package com.android.settings.accessibility.hearingdevices.data
 
 import android.content.Context
+import com.android.settings.R
 import com.android.settings.bluetooth.Utils
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
@@ -25,7 +26,9 @@ import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptions
 import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.unsafe
 
-/** A list of MAC address of connected Blue hearing devices. */
+/**
+ * A parameter provider that returns the Bluetooth MAC addresses of all connected hearing devices.
+ */
 // This is only open to allow the companion object to be created. Do not subclass.
 open class ConnectedHearingDeviceAddress : DirectFiniteOptionsType<String> {
     override val externalType: EType<String> = EType.String
@@ -33,7 +36,7 @@ open class ConnectedHearingDeviceAddress : DirectFiniteOptionsType<String> {
     override fun getKey() = "ConnectedHearingDeviceAddress"
 
     override fun getDescription(context: Context): String =
-        "A MAC address of a connected Bluetooth hearing device"
+        context.getString(R.string.hearing_device_bluetooth_address_description)
 
     override suspend fun getOptions(
         context: Context

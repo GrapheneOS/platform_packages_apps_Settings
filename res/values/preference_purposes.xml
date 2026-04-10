@@ -283,7 +283,7 @@
     <string name="hearing_device_add_bt_devices_purpose" translatable="false">Allows users to pair AHSA and LE audio hearing devices.</string>
     <string name="hearing_device_footer_purpose" translatable="false">Provides additional help and support resources for hearing devices.</string>
     <string name="hearing_device_intro_purpose" translatable="false">Displays introductory information and illustrations for the hearing devices screen.</string>
-    <string name="hearing_devices_purpose" translatable="false">Allows users to set up and manage hearing aids, cochlear implants, and other amplification devices, including pairing new devices and configuring audio routing for notifications and ringtones.</string>
+    <string name="hearing_devices_purpose" translatable="false">Allows users to pair new hearing devices, view a list of connected hearing devices, and manage system-level preferences like Hearing Aid Compatibility (HAC) or audio routing of hearing devices.</string>
     <string name="hearing_options_category_purpose" translatable="false">A section containing general options for hearing devices.</string>
     <string name="previously_connected_hearing_devices_purpose" translatable="false">Displays a list of hearing devices that were previously paired with the device.</string>
     <string name="advanced_app_info_purpose" translatable="false">Provides access to advanced application settings and information, such as battery usage and storage details.</string>
@@ -916,8 +916,11 @@
     <string name="data_limit_switch_purpose" translatable="false">Whether to enable mobile data usage limits.</string>
     <string name="data_limit_summary_purpose" translatable="false">Summary of the current data limit.</string>
     <!-- Hearing device control screen start -->
-    <string name="hearing_device_control_purpose" translatable="false">Control hearing device settings like ambient volume and presets.</string>
+    <string name="hearing_device_control_purpose" translatable="false">Allows users to directly adjust and control current active settings, such as switching preset programs, changing ambient volume or configuring the input microphone routing, for a specific connected hearing device.</string>
     <string name="hearing_device_bluetooth_address_purpose" translatable="false">The MAC address of the connected Bluetooth hearing device.</string>
+    <string name="hearing_device_bluetooth_address_description" translatable="false">A MAC address of a connected Bluetooth hearing device.</string>
+    <string name="hearing_device_preset_purpose" translatable="false">Allows the user to view or change the active preset program (e.g. Restaurant, Outdoors) currently running on the hearing device.</string>
+    <string name="hearing_device_preset_description" translatable="false">A preset program (e.g. Restaurant, Outdoors) of a hearing device.</string>
     <!-- Hearing device control screen end -->
     <string name="ethernet_screen_purpose" translatable="false">Allows the user to view the connectivity status, network configuration details (such as IP address and DNS), and data usage for a wired Ethernet connection.</string>
     <string name="manage_storage_screen_purpose" translatable="false">Allows the user to enable and configure the Storage manager to automatically free up device space by removing photos and videos that have already been backed up to the cloud.</string>

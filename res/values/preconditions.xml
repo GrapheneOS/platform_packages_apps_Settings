@@ -169,4 +169,10 @@
     <string name="power_background_usage_detail_screen_preconditions" translatable="false">The device must be configured to allow the specific app to change background power consumption mode.</string>
     <string name="mouse_keys_precondition" translatable="false">Physical keyboard must be attached.</string>
     <string name="mouse_keys_unsupported" translatable="false">Mouse keys are not supported without a physical keyboard.</string>
+    <string name="hearing_device_preset_control_preconditions" translatable="false">The hearing device must be connected and support preset control.</string>
+    <string name="hearing_device_preset_control_value_preconditions" translatable="false">The selected preset must be one of the available programs supported by the hearing device.</string>
+    <string name="hearing_device_control_unsupported" translatable="false">The requested control is not supported for this hearing device.</string>
+    <string name="hearing_device_control_bt_address_missing" translatable="false">Bluetooth address parameter is missing.</string>
+    <string name="hearing_device_control_device_not_found" translatable="false">The hearing device with the specified address was not found.</string>
+    <string name="hearing_device_control_preset_not_found" translatable="false">The preset is not found on the hearing device.</string>
 </resources>
