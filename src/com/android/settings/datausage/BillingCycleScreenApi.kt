@@ -23,10 +23,7 @@ import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
-import com.android.settingslib.metadata.preferencesapi.safe
-import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
-import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
-import com.android.settingslib.metadata.preferencesapi.unsafe
+import com.android.settingslib.metadata.preferencesapi.types.SubscriptionId
 
 @ProvidePreferenceScreen(BillingCycleScreenApi.KEY, parameterized = true)
 class BillingCycleScreenApi :
@@ -48,18 +45,7 @@ class BillingCycleScreenApi :
                 name = PARAM_KEY,
                 purpose = R.string.mobile_network_pref_screen_parameter_sub_id_purpose,
                 required = true,
-                type =
-                    GeneratedParameterType(
-                        R.string.mobile_network_pref_screen_parameter_sub_id_description,
-                        key = "MobileNetworkSubscriptionId",
-                    ) {
-                        subscriptionRepository.visibleActiveSubscriptionInfoList.map { info ->
-                            GeneratedValue(
-                                info.subscriptionId.toString().safe(),
-                                info.displayName.toString().unsafe(),
-                            )
-                        }
-                    },
+                type = SubscriptionId,
             )
 
             // Maps the API parameter to the Intent Extra for the Fragment
