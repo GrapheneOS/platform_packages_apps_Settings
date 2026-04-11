@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"S\'esborraran totes les dades de l\'"<b>"emmagatzematge intern"</b>" del telèfon, com ara:\n\n"<li>"El teu Compte de Google"</li>\n<li>"Les dades i la configuració del sistema i de les aplicacions"</li>\n<li>"Les aplicacions baixades"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Aquesta acció esborrarà totes les dades de l\'"<b>"emmagatzematge intern"</b>" del dispositiu, com ara:\n\n"<li>"El teu Compte de Google"</li>\n<li>"Les dades i la configuració del sistema i de les aplicacions"</li>\n<li>"Les aplicacions baixades"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Tens la sessió iniciada als comptes següents:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nTens la sessió iniciada al compte següent:\n}other{\n\nTens la sessió iniciada als comptes següents:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"En aquest dispositiu hi ha altres usuaris.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Si vols suprimir música, imatges i altres dades de l\'usuari, cal que esborris l\'"<b>"emmagatzematge USB"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Si vols suprimir música, imatges i altres dades de l\'usuari, cal que esborris la "<b>"targeta SD"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Comparteix la connexió a Internet de la tauleta per Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Comparteix la connexió a Internet del dispositiu per Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Comparteix la connexió a Internet del dispositiu per Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Utilitza el punt d\'accés Wi‑Fi i la compartició de xarxa per proporcionar Internet a altres dispositius mitjançant la teva connexió de dades. Les aplicacions també poden crear un punt d\'accés Wi‑Fi per compartir contingut amb els dispositius que es trobin a prop."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Utilitza el punt d\'accés Wi‑Fi i la compartició de xarxa per proporcionar Internet a altres dispositius amb la teva connexió Wi‑Fi o de dades mòbils. Les aplicacions també poden crear un punt d\'accés Wi‑Fi per compartir contingut amb els dispositius propers."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Sobre la tauleta"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Sobre el telèfon"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Sobre el dispositiu"</string>

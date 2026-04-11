@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Dette rydder alle data fra den "<b>"interne lagerplads"</b>" på din telefon, inklusive: \n\n"<li>"Din Google-konto"</li>\n<li>"Data og indstillinger for system og apps"</li>\n<li>"Downloadede apps"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Dette rydder alle data fra den "<b>"interne lagerplads"</b>" på din enhed, herunder: \n\n"<li>"Din Google-konto"</li>\n<li>"Data og indstillinger for system og apps"</li>\n<li>"Downloadede apps"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Du er i øjeblikket logget ind på følgende konti:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nDu er i øjeblikket logget ind på følgende konto:\n}one{\n\nDu er i øjeblikket logget ind på følgende konto:\n}other{\n\nDu er i øjeblikket logget ind på følgende konti:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Der er andre brugere til stede på denne enhed.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Ryd musik, billeder og andre brugerdata ved at rydde "<b>"USB-lageret"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Hvis du vil rydde musik, billeder og andre brugerdata, skal du rydde "<b>"SD-kortet"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Del din tablets internetforbindelse via Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Del enhedens internetforbindelse via Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Del enhedens internetforbindelse via Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Brug hotspot og netdeling til at give andre enheder adgang til internettet via din dataforbindelse. Apps kan også oprette et hotspot for at dele indhold med enheder i nærheden."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Brug hotspot og netdeling til at give andre enheder adgang til internettet via din Wi-Fi- eller mobildataforbindelse. Apps kan også oprette et hotspot til at dele indhold med enheder i nærheden."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Om din tablet"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Om telefonen"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Om enheden"</string>

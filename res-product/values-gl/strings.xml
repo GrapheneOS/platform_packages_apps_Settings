@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Con esta acción borraranse todos os datos do "<b>"almacenamento interno"</b>" do teléfono, entre os que se inclúen:\n\n"<li>"A túa Conta de Google"</li>\n<li>"Os datos e a configuración do sistema e das aplicacións"</li>\n<li>"As aplicacións descargadas"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Esta acción borrará todos os datos do "<b>"almacenamento interno"</b>" do teu dispositivo, como:\n\n"<li>"A túa Conta de Google"</li>\n<li>"Os datos e a configuración do sistema e das aplicacións"</li>\n<li>"As aplicacións descargadas"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Actualmente tes a sesión iniciada nas seguintes contas:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nActualmente tes a sesión iniciada na seguinte conta:\n}other{\n\nActualmente tes a sesión iniciada nas seguintes contas:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Hai outros usuarios presentes neste dispositivo.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Para borrar música, imaxes e outros datos do usuario, é necesario borrar o "<b>"almacenamento USB"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Para borrar música, imaxes e outros datos do usuario, é necesario borrar a "<b>"tarxeta SD"</b>"."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Comparte por Ethernet a conexión a Internet da tableta"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Comparte por Ethernet a conexión a Internet do dispositivo"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Comparte por Ethernet a conexión a Internet do dispositivo"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Utiliza a zona wifi e a conexión compartida para ofrecer acceso a Internet a outros dispositivos mediante a túa conexión de datos. As aplicacións tamén poden crear unha zona wifi para compartir contido cos aparellos próximos."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Utiliza a zona wifi e a conexión compartida para ofrecer acceso a Internet a outros dispositivos mediante a túa wifi ou a túa conexión de datos móbiles. As aplicacións tamén poden crear unha zona wifi para compartir contido cos dispositivos que están cerca."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Acerca da tableta"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Acerca do teléfono"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Acerca do dispositivo"</string>

@@ -484,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Открыть доступ к интернет-подключению планшета через Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Делиться интернетом с устройства через Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Делиться интернетом с устройства через Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Точка доступа и режим модема позволяют подключать другие устройства к интернету через вашу сеть. Приложения также могут создавать точки доступа, чтобы передавать контент устройствам поблизости."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Точка доступа и режим модема позволяют подключать другие устройства к интернету через вашу сеть. Приложения также могут создавать точки доступа, чтобы вы могли делиться контентом с устройствами поблизости."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Точка доступа и режим модема позволяют подключать другие устройства к интернету через Wi-Fi или мобильную сеть. Приложения также могут создавать точки доступа, чтобы вы могли делиться контентом с устройствами поблизости."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Точка доступа и режим модема позволяют подключать другие устройства к интернету через вашу сеть. Приложения также могут создавать точки доступа, чтобы вы могли делиться контентом с устройствами поблизости."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"О планшете"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"О телефоне"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Об устройстве"</string>

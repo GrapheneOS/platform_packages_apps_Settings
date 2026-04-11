@@ -484,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Share tablet’s Internet connection via Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Share device\'s Internet connection via Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Share device\'s Internet connection via Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Use hotspot and tethering to provide Internet to other devices through your data connection. Apps can also create a hotspot to share content with nearby devices."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Use hotspot and tethering to provide Internet to other devices through your Wi‑Fi or mobile data connection. Apps can also create a hotspot to share content with nearby devices."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"About tablet"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"About phone"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"About device"</string>

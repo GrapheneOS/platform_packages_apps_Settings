@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"यसो गर्नुभयो भने तपाईंको फोनको "<b>"आन्तरिक भण्डारण"</b>"मा भएका निम्नलगायतका सबै डेटा मेटाइने छ:\n\n"<li>"तपाईंको Google खाता"</li>\n<li>"सिस्टम र एपका डेटा तथा सेटिङ"</li>\n<li>"डाउनलोड गरिएका एपहरू"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"तपाईंले यसो गर्नुभयो भने तपाईंको डिभाइसको "<b>"इन्टर्नल मेमोरी"</b>"मा भएका सबै डेटा मेटिने छन्, जसमा निम्न कुराहरू पर्छन्:\n\n"<li>"तपाईंको Google खाता"</li>\n<li>"सिस्टम तथा एपसम्बन्धी डेटा र सेटिङ"</li>\n<li>"डाउनलोड गरिएका एपहरू"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n" \nतपाईं हाल निम्न खाताहरूमा साइन इन हुनुहुन्छ:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nतपाईं हाल निम्न खातामा साइन इन अवस्थामा हुनुहुन्छ:\n}other{\n\nतपाईं हाल निम्न खाताहरूमा साइन इन अवस्थामा हुनुहुन्छ:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"यो डिभाइसमा अन्य प्रयोगकर्ताहरू छन्।\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n" \n सङ्गीत, फोटो तथा प्रयोगकर्ताको अन्य डेटा मेटाउनका लागि "<b>"USB भण्डारण"</b>" मेटाउनु पर्ने हुन्छ।"</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n" \n सङ्गीत, फोटो र प्रयोगकर्ताको अन्य डेटा मेटाउनका लागि "<b>" SD कार्ड "</b>" मेटाउनु पर्ने हुन्छ।"</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"इथरनेटमार्फत ट्याब्लेटको इन्टरनेट कनेक्सन अरूलाई प्रयोग गर्न दिनुहोस्"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"इथरनेटमार्फत डिभाइसको इन्टरनेट कनेक्सन सेयर गर्नुहोस्"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"इथरनेटमार्फत डिभाइसको इन्टरनेट कनेक्सन सेयर गर्नुहोस्"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"आफ्नो डेटा कनेक्सन प्रयोग गरी अन्य डिभाइसमा इन्टरनेट उपलब्ध गराउन हटस्पट र टेदरिङ प्रयोग गर्नुहोस्। नजिकैका डिभाइससँग सामग्री आदान प्रदान गर्न एपहरूले हटस्पट बनाउन पनि सक्छन्।"</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"आफ्नो Wi‑Fi वा मोबाइल डेटा इन्टरनेटमार्फत अन्य डिभाइसमा इन्टरनेट उपलब्ध गराउन हटस्पट र टेदरिङ प्रयोग गर्नुहोस्। एपहरूले पनि वरपरका डिभाइसहरूसँग सामग्री सेयर गर्न हटस्पट बनाउन सक्छन्।"</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"ट्याब्लेटका बारेमा"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"फोनका बारेमा"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"डिभाइसको बारेमा"</string>

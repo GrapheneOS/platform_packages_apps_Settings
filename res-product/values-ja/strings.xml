@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"この操作を行うと、以下のデータを含め、スマートフォンの"<b>"内部ストレージ"</b>"の全データが消去されます。\n\n"<li>"Google アカウント"</li>\n<li>"システムやアプリのデータと設定"</li>\n<li>"ダウンロードしたアプリ"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"この操作を行うと、以下のデータを含め、デバイスの"<b>"内部ストレージ"</b>"の全データが消去されます。\n\n"<li>"Google アカウント"</li>\n<li>"システムやアプリのデータと設定"</li>\n<li>"ダウンロードしたアプリ"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"以下のアカウントにログインしています:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\n以下のアカウントにログインしています。\n}other{\n\n以下のアカウントにログインしています。\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"このデバイスには他にもユーザーがいます。\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"音楽、画像、その他のユーザーデータを消去する場合は "<b>"USB ストレージ データ"</b>"を消去する必要があります。"</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"音楽、画像、その他のユーザーデータを消去するには、"<b>"SD カード"</b>"を消去する必要があります。"</string>
@@ -485,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"タブレットのインターネット接続をイーサネット経由で共有"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"デバイスのインターネット接続をイーサネット経由で共有"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"デバイスのインターネット接続をイーサネット経由で共有"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"テザリングによりこのデバイスをアクセス ポイントとして使い、データ通信のインターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"テザリングによりこのデバイスをアクセス ポイントとして使い、インターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"テザリングによりこのデバイスをアクセス ポイントとして使い、Wi-Fi またはモバイルデータ通信のインターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"テザリングによりこのデバイスをアクセス ポイントとして使い、インターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"タブレット情報"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"デバイス情報"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"デバイス情報"</string>

@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"ይሄ የሚከተሉትንም ጨምሮ ሁሉንም ውሂብ ከስልክዎ "<b>"ውስጣዊ ማከማቻ"</b>" ይደመስሰዋል፦\n\n"<li>"የእርስዎ Google መለያ"</li>\n<li>"የሥርዓት እና መተግበሪያ ውሂብና ቅንብሮች"</li>\n<li>"የወረዱ መተግበሪያዎች"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"ይህ የሚከተሉትን ጨምሮ ሁሉንም ውሂብ ከመሣሪያዎ "<b>"ውስጣዊ ማህደረ ትውስታ"</b>" ይደመስሳል፦\n\n"<li>"የእርስዎ Google መለያ"</li>\n<li>"የሥርዓት እና መተግበሪያ ውሂብ እና ቅንብሮች"</li>\n<li>"የወረዱ መተግበሪያዎች"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"እርስዎ በአሁኑ ጊዜ ወደሚከተሉት መለያዎች ገብተዋል፦\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nእርስዎ በአሁኑ ጊዜ የሚከተለው መለያ ውስጥ ገብተዋል፦\n}one{\n\nእርስዎ በአሁኑ ጊዜ የሚከተለው መለያ ውስጥ ገብተዋል፦\n}other{\n\nእርስዎ በአሁኑ ጊዜ የሚከተሉት መለያዎች ውስጥ ገብተዋል፦\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"በዚህ መሣሪያ ላይ ያሉ ሌሎች ተጠቃሚዎች አሉ።\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">"ሙዚቃ፣ ምስሎች እና ሌላ ተጠቃሚ ውሂብን \n\nለማጥራት "<b>"የዩኤስቢ ማከማቻ"</b>" መደምሰስ አለበት።"</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n" ሙዚቃ፣ ምስሎች እና ሌላ የተጠቃሚ ውሂብን ለማጥፋት"<b>" የኤስዲ ካርድ "</b>" መደምሰስ አለበት።"</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"የጡባዊ በይነመረብ ግንኙነትን በኢተርኔት በኩል አጋራ"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"የመሣሪያን የበይነመረብ ግንኙነት በኢተርኔት በኩል ያጋሩ"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"የመሣሪያን የበይነመረብ ግንኙነት በኢተርኔት በኩል ያጋሩ"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"በእርስዎ ውሂብ ግንኙነት በኩል በይነመረቡ ለሌሎች መሣሪያዎች ለማቅረብ የመገናኛ ነጥብን እና እንደ ሞደም መሰካትን ይጠቀሙ። እንዲሁም መተግበሪያዎች በአቅራቢያ ላሉ መሣሪያዎች ይዘትን ለማጋራት መገናኛ ነጥብን ሊፈጥሩ ይችላሉ።"</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"በእርስዎ Wi-Fi ወይም የተንቀሳቃሽ ስልክ ውሂብ ግንኙነት በኩል በይነመረቡ ለሌሎች መሣሪያዎች ለማቅረብ የመገናኛ ነጥብን እና እንደ ሞደም መሰካትን ይጠቀሙ። መተግበሪያዎች እንዲሁም ይዘቶችን በአቅራቢያ ላሉ መሣሪያዎች ለማጋራት መገናኛ ነጥብን መፍጠር ይችላሉ።"</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"ስለጡባዊ"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"ስለስልክ"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"ስለመሣሪያ"</string>

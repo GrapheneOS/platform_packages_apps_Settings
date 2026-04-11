@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"초기화하면 다음을 포함한 휴대전화 "<b>"내부 저장소"</b>"의 모든 데이터가 삭제됩니다.\n\n"<li>"Google 계정"</li>\n<li>"시스템과 앱의 데이터 및 설정"</li>\n<li>"다운로드한 앱"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"초기화하면 기기의 "<b>"내부 저장소"</b>"(\n\n"<li>"Google 계정"</li>\n<li>"시스템과 앱 데이터 및 설정"</li>\n<li>"다운로드된 앱"</li>" 포함)에서 모든 데이터가 삭제됩니다."</string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"현재 로그인한 계정:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\n현재 로그인한 계정:\n}other{\n\n현재 로그인한 계정:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"이 기기에 다른 사용자가 있습니다.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"음악이나 사진, 기타 사용자 데이터를 지우려면 "<b>"USB 저장소"</b>"를 삭제해야 합니다."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"음악이나 사진, 기타 사용자 데이터를 지우려면 "<b>"SD 카드"</b>"를 삭제해야 합니다."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"이더넷을 통해 태블릿의 인터넷 연결 공유"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"이더넷을 통해 기기의 인터넷 연결 공유"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"이더넷을 통해 기기의 인터넷 연결 공유"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"핫스팟 및 테더링을 사용하면 다른 기기에서 내 데이터와 연결하여 인터넷을 사용할 수 있습니다. 또한 앱을 통해 핫스팟으로 주변 기기와 콘텐츠를 공유할 수 있습니다."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"핫스팟 및 테더링으로 다른 기기에서 내 Wi-Fi 또는 모바일 데이터 연결을 통해 인터넷을 사용할 수 있도록 합니다. 앱에서도 핫스팟을 만들어 주변 기기와 콘텐츠를 공유할 수 있습니다."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"태블릿 정보"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"휴대전화 정보"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"기기 정보"</string>

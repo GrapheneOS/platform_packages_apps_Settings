@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706"><b>"Daxili yaddaşdan"</b>" silinəcək məlumatlara bunlar daxildir:\n\n"<li>"Google Hesabı"</li>\n<li>"Sistem və tətbiq datası və ayarları"</li>\n<li>"Endirilmiş tətbiqlər"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Bununla cihazın "<b>"daxili yaddaşından"</b>" aşağıdakılar da daxil olmaqla bütün data silinəcək:\n\n"<li>"Google Hesabınız"</li>\n<li>"Sistem və tətbiq datası və ayarları"</li>\n<li>"Endirilmiş tətbiqlər"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Hazırda bu hesablara daxil olmusunuz:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nHazırda bu hesablara daxil olmusunuz:\n}other{\n\nHazırda bu hesablara daxil olmusunuz:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"Bu cihazda başqa istifadəçilər mövcuddur.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"Həmçinin musiqi, şəkil və digər istifadəçi datası təmizləmək üçün "<b>"USB yaddaşı"</b>" silinməlidir."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"Musiqi, şəkil, və digər istifadəçi datasını silmək üçün "<b>"SD kartı"</b>" təmizləmək lazımdır."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Planşetin internet bağlantısını Ethernet vasitəsilə paylaşın"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Ethernet vasitəsilə cihazın internet bağlantısını paylaşın"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Ethernet vasitəsilə cihazın internet bağlantısını paylaşın"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Digər cihazları mobil internetlə təmin etmək üçün hotspot və modem rejimindən istifadə edin. Tətbiqlər kontent paylaşmaq üçün hotspot da yarada bilər."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Digər cihazları mobil internetlə təmin etmək üçün hotspot və modem rejimini istifadə edin. Tətbiqlər kontent paylaşmaq üçün hotspot da yarada bilər."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Planşet haqqında"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Telefon haqqında"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Cihaz haqqında"</string>

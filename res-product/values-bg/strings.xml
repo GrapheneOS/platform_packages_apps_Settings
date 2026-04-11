@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"Това ще изтрие всички данни от "<b>"вътрешното хранилище"</b>" на телефона ви, включително:\n\n"<li>"профила ви в Google"</li>\n<li>"данните и настройките от системата и приложенията"</li>\n<li>"изтеглените приложения"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"Това ще изтрие всички данни от "<b>"вътрешното хранилище"</b>" на устройството ви, включително:\n\n"<li>"профила ви в Google;"</li>\n<li>"данните и настройките от системата и приложенията;"</li>\n<li>"изтеглените приложения."</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"Понастоящем сте влезли в следните профили:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nПонастоящем сте влезли в следния профил:\n}other{\n\nПонастоящем сте влезли в следните профили:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"На това устройство има други потребители.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"За да изчистите музиката, снимките и другите потребителски данни, трябва да се изтрие "<b>"USB хранилището"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"За да изчистите музиката, снимките и другите потребителски данни, трябва да се изтрие "<b>"SD картата"</b>"."</string>
@@ -485,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Споделете връзката с интернет на таблета през Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Споделете връзката с интернет на устройството през Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Споделете връзката с интернет на устройството през Ethernet"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Използвайте точка за достъп и тетъринг, за да предоставите достъп до интернет на други устройства чрез връзката си за пренос на данни. Приложенията могат също да създават точки за достъп, за да споделят съдържание с устройства в близост."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Използвайте точка за достъп и тетъринг, за да предоставите достъп до интернет на други устройства чрез връзката си с мрежата. Приложенията могат също да създават точки за достъп, за да споделят съдържание с устройства в близост."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Използвайте точка за достъп и тетъринг, за да предоставите достъп до интернет на други устройства чрез Wi-Fi или мобилната си връзка за данни. Приложенията могат също да създават точки за достъп, за да споделят съдържание с устройства в близост."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Използвайте точка за достъп и тетъринг, за да предоставите достъп до интернет на други устройства чрез връзката си с мрежата. Приложенията могат също да създават точки за достъп, за да споделят съдържание с устройства в близост."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Всичко за таблета"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Всичко за телефона"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Всичко за устройството"</string>

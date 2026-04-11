@@ -440,7 +440,7 @@
     <string name="status_number_sim_slot" product="default" msgid="8033783200178721660">"Namba ya simu %1$d"</string>
     <string name="status_number_sim_slot" product="tablet" msgid="105938472243665656">"MSISDN %1$d"</string>
     <string name="status_number_sim_slot" product="desktop" msgid="105938472243665656">"MSISDN %1$d"</string>
-    <string name="status_number_sim_status" product="default" msgid="7536755538266735352">"Nambari ya simu kwenye SIM"</string>
+    <string name="status_number_sim_status" product="default" msgid="7536755538266735352">"Namba ya simu kwenye SIM"</string>
     <string name="status_number_sim_status" product="tablet" msgid="3380909445549639752">"MSISDN kwenye SIM"</string>
     <string name="status_number_sim_status" product="desktop" msgid="3380909445549639752">"MSISDN kwenye SIM"</string>
     <string name="storage_wizard_init_v2_internal_title" product="tablet" msgid="2049551739429034707">"Andaa kadi ya SD kwa ajili ya hifadhi ya mfumo"</string>
@@ -484,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Tumia pamoja muunganisho wa intaneti ya kishikwambi kupitia Ethaneti"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Tumia kwa pamoja muunganisho wa intaneti kupitia Ethaneti"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Tumia kwa pamoja muunganisho wa intaneti kupitia Ethaneti"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Tumia mtandao pepe na huduma ya kusambaza mtandao ili uruhusu vifaa vingine vifikie intaneti kupitia muunganisho wako wa data. Programu zinaweza pia kubuni mtandao pepe ili kutuma maudhui kwenye vifaa vilivyo karibu."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Tumia mtandaopepe na huduma ya kusambaza mtandao ili uvisambazie vifaa vingine intaneti kupitia muunganisho wa data wa simu au Wi-Fi. Programu pia zinaweza kuunda mtandaopepe ili kutuma na kupokea maudhui kutoka kwenye vifaa vilivyo karibu."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Kuhusu kishikwambi"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Kuhusu simu"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Kuhusu kifaa"</string>

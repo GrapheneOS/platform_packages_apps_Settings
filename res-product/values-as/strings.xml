@@ -484,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"ব্লুটুথৰ যোগেৰে টে’বলেটৰ ইণ্টাৰনেট সংযোগ শ্বেয়াৰ কৰক"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"ইথাৰনেটৰ জৰিয়তে ডিভাইচৰ ইণ্টাৰনেট সংযোগ শ্বেয়াৰ কৰক"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"ইথাৰনেটৰ জৰিয়তে ডিভাইচৰ ইণ্টাৰনেট সংযোগ শ্বেয়াৰ কৰক"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"আপোনাৰ ডেটা সংযোগৰ যোগেৰে আন ডিভাইচলৈ ইণ্টাৰনেট যোগান ধৰিবলৈ হটস্পট আৰু টেডাৰিং সুবিধা ব্যৱহাৰ কৰক। নিকটৱৰ্তী ডিভাইচৰ সৈতে সমল শ্বেয়াৰ কৰিবলৈ এপেও হটস্পট সৃষ্টি কৰিব পাৰে।"</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"আপোনাৰ ডেটা সংযোগৰ জৰিয়তে আন ডিভাইচলৈ ইণ্টাৰনেট যোগান ধৰিবলৈ হটস্পট আৰু টেডাৰিং সুবিধা ব্যৱহাৰ কৰক। নিকটৱৰ্তী ডিভাইচৰ সৈতে সমল শ্বেয়াৰ কৰিবলৈ এপ্‌সমূহেও হটস্পট সৃষ্টি কৰিব পাৰে।"</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"আপোনাৰ ৱাই-ফাই অথবা ম’বাইল ডেটাৰ জৰিয়তে অন্য ডিভাইচসমূহক ইণ্টাৰনেট প্ৰদান কৰিবলৈ হটস্পট আৰু টেডাৰিং ব্যৱহাৰ কৰক। নিকটৱৰ্তী ডিভাইচসমূহৰ সৈতে সমল শ্বেয়াৰ কৰিবলৈ এপ্‌সমূহেও এটা হটস্পট সৃষ্টি কৰিব পাৰে।"</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"আপোনাৰ ডেটা সংযোগৰ জৰিয়তে আন ডিভাইচলৈ ইণ্টাৰনেট যোগান ধৰিবলৈ হটস্পট আৰু টেডাৰিং সুবিধা ব্যৱহাৰ কৰক। নিকটৱৰ্তী ডিভাইচৰ সৈতে সমল শ্বেয়াৰ কৰিবলৈ এপ্‌সমূহেও হটস্পট সৃষ্টি কৰিব পাৰে।"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"টেবলেটটোৰ বিষয়ে"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"ফ\'নৰ বিষয়ে"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"ডিভাইচৰ বিষয়ে"</string>

@@ -484,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"ტაბლეტის ინტერნეტ-კავშირის Ethernet-ის მეშვეობით გაზიარება"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"მოწყობილობის ინტერნეტ-კავშირის Ethernet-ის მეშვეობით გაზიარება"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"მოწყობილობის ინტერნეტ-კავშირის Ethernet-ის მეშვეობით გაზიარება"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"უსადენო ქსელი და ტეტერინგი მონაცემთა კავშირით ინტერნეტის სხვა მოწყობილობებთან გაზიარების საშუალებას მოგცემთ. აპებს ასევე შეუძლიათ უსადენო ქსელის შექმნა, რათა გაუზიარონ კონტენტი ახლომახლო მოწყობილობებს."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"უსადენო ქსელი და ტეტერინგი საშუალებას მოგცემთ, გაუზიაროთ მობილური ინტერნეტი ან Wi‑Fi კავშირი სხვა მოწყობილობებს. უსადენო ქსელის შექმნა შეუძლია აპებსაც, კონტენტის გასაზიარებლად ახლომახლო მოწყობილობებთან."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"ტაბლეტის შესახებ"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"ტელეფონის შესახებ"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"მოწყობილობის შესახებ"</string>

@@ -484,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"ईथरनेट का इस्तेमाल करके टैबलेट का इंटरनेट कनेक्शन शेयर करें"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"ईथरनेट का इस्तेमाल करके डिवाइस का इंटरनेट कनेक्शन शेयर करें"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"ईथरनेट का इस्तेमाल करके डिवाइस का इंटरनेट कनेक्शन शेयर करें"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"अपने डेटा कनेक्शन से, दूसरे डिवाइसों पर इंटरनेट उपलब्ध कराने के लिए हॉटस्पॉट और टेदरिंग का इस्तेमाल करें. आस-पास मौजूद डिवाइसों के साथ कॉन्टेंट शेयर करने के लिए, ऐप्लिकेशन हॉटस्पॉट भी बना सकते हैं."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"अपने इंटरनेट कनेक्शन से दूसरे डिवाइसों पर इंटरनेट उपलब्ध कराने के लिए, हॉटस्पॉट और टेदरिंग का इस्तेमाल करें. आस-पास मौजूद डिवाइसों के साथ कॉन्टेंट शेयर करने के लिए, ऐप्लिकेशन भी हॉटस्पॉट बना सकते हैं."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"दूसरे डिवाइसों के साथ अपना वाई-फ़ाई या मोबाइल डेटा कनेक्शन शेयर करने के लिए, हॉटस्पॉट और टेदरिंग का इस्तेमाल करें. आस-पास के डिवाइसों के साथ कॉन्टेंट शेयर करने के लिए, ऐप्लिकेशन भी हॉटस्पॉट बना सकते हैं."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"अपने इंटरनेट कनेक्शन से दूसरे डिवाइसों पर इंटरनेट उपलब्ध कराने के लिए, हॉटस्पॉट और टेदरिंग का इस्तेमाल करें. आस-पास मौजूद डिवाइसों के साथ कॉन्टेंट शेयर करने के लिए, ऐप्लिकेशन भी हॉटस्पॉट बना सकते हैं."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"टैबलेट के बारे में जानकारी"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"फ़ोन के बारे में जानकारी"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"डिवाइस के बारे में जानकारी"</string>

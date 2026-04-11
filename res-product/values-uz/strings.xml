@@ -484,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"Planshetdagi internetni Ethernet orqali tarqatish"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Qurilmadagi internetni Ethernet orqali tarqatish"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Qurilmadagi internetni Ethernet orqali tarqatish"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Boshqa qurilmalarga mobil internetni tarqatish uchun hotspot va modem rejimidan foydalaning. Ilovalar ham yaqin-atrofdagi qurilmalarga kontent ulashish uchun hotspot yarata oladi."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Boshqa qurilmalarga tarmoq aloqangizni tarqatish uchun hotspot va modem rejimidan foydalaning. Ilovalar ham yaqin-atrofdagi qurilmalarga kontent ulashish uchun hotspot yarata oladi."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Boshqa qurilmalarga Wi-Fi yoki mobil internet orqali internetni tarqatish uchun hotspot va modem rejimlaridan foydalaning. Ilovalar ham yaqin-atrofdagi qurilmalarga kontent ulashish uchun hotspot yarata oladi."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Boshqa qurilmalarga tarmoq aloqangizni tarqatish uchun hotspot va modem rejimidan foydalaning. Ilovalar ham yaqin-atrofdagi qurilmalarga kontent ulashish uchun hotspot yarata oladi."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Planshet haqida"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Telefon haqida"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Qurilma haqida"</string>

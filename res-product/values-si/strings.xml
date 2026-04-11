@@ -462,8 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"මෙය ඔබගේ දුරකථනයේ "<b>"අභ්‍යන්තර ගබඩාව"</b>" වෙතින්, පහත දේවල් ඇතුළුව සියලු දත්ත මකනු ඇත:\n\n"<li>"ඔබගේ Google ගිණුම"</li>\n<li>"පද්ධති සහ යෙදුම් දත්ත සහ සැකසීම්"</li>\n<li>"බාගත් යෙදුම්"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"මෙය පහත ඒවා ඇතුළුව ඔබේ උපාංගයේ "<b>"අභ්‍යන්තර ආචයනය"</b>"වෙතින් සියලු දත්ත මකයි:\n\n"<li>"ඔබේ Google ගිණුම"</li>\n<li>"පද්ධති සහ යෙදුම් දත්ත සහ සැකසීම්"</li>\n<li>"බාගත් යෙදුම්"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"ඔබ දැනට පහත ගිණුම් වෙත පුරා සිටියි:\n"</string>
-    <!-- no translation found for main_clear_accounts_count (8431492930725475832) -->
-    <skip />
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nඔබ දැනට පහත ගිණුම වෙත පුරා සිටියි:\n}one{\n\nඔබ දැනට පහත ගිණුම් වෙත පුරා සිටියි:\n}other{\n\nඔබ දැනට පහත ගිණුම් වෙත පුරා සිටියි:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"මෙම උපාංගයේ වෙනත් පරිශීලකයින් සිටි.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"සංගීතය, පින්තූර, සහ වෙනත් පරිශීලක දත්ත මැකීමට, "<b>"USB ගබඩාව"</b>" මැකීමට අවශ්‍යය."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"සංගීතය, පින්තූර, සහ වෙනත් පරිශීලක දත්ත ඉවත් කිරීමට, "<b>"SD කාඩ් පත"</b>" මැකීමට අවශ්‍යය."</string>
@@ -485,6 +484,12 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"ඊතර්නෙට් හරහා ටැබ්ලට් පරිගණකයේ අන්තර්ජාල සබැඳුම බෙදා ගන්න"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"ඊතර්නෙට් හරහා උපාංගයේ අන්තර්ජාල සබැඳුම බෙදා ගන්න"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"ඊතර්නෙට් හරහා උපාංගයේ අන්තර්ජාල සබැඳුම බෙදා ගන්න"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"ඔබේ දත්ත සම්බන්ධතාව හරහා වෙනත් උපාංග සඳහා අන්තර්ජාලය සැපයීමට හොට්ස්පොට් සහ ටෙදරින් භාවිත කරන්න. යෙදුම් අවට උපාංග සමග අන්තර්ගතය බෙදා ගැනීමට හොට්ස්පොට් එකක් ද තැනීමට හැක."</string>
+    <!-- no translation found for tethering_footer_info (659811790993138866) -->
+    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"ඔබේ Wi-Fi හෝ ජංගම දත්ත සම්බන්ධතාව හරහා අනෙක් උපාංගවලට අන්තර්ජාලය ලබා දීමට හොට්ස්පොට් සහ ටෙදරින් භාවිත කරන්න. අවට උපාංග සමඟ අන්තර්ගත බෙදා ගැනීමට හොට්ස්පොට් එකක් තැනීමට ද යෙදුම්වලට හැකිය."</string>
+    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
+    <skip />
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"ටැබ්ලටය පිලිබඳ"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"දුරකථනය පිළිබඳ"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"උපාංගය ගැන"</string>
