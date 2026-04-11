@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Deaktiveres automatisk kl. <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Deaktiveres automatisk efter sengetid"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Deaktiveres, når <xliff:g id="ID_1">%1$s</xliff:g> slutter"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Mørkt tema bruger en sort baggrund på nogle skærme for at spare på batteriet. Tidsplaner for Mørkt tema aktiveres først, når din skærm er slukket."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Brug en mørk baggrund for at gøre det mere behageligt at se på skærmen og reducere batteriforbruget på nogle skærme. Hvis du har en tidsplan, ændres dit tema, når skærmen er slukket."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Mørkt tema følger i øjeblikket din tidsplan for sengetid"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Indstillinger for sengetid"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Pinkoden kunne ikke hentes"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Kræv pinkode for at bruge telefonen"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Pinkoden til SIM-kortet administreres af Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Der kræves en pinkode for at bruge telefonen"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Låseskærm er påkrævet for automatisk SIM-beskyttelse. Manuel beskyttelse er den eneste tilgængelige mulighed lige nu"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Angiv pinkoden for at aktivere SIM-låsen"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Angiv din pinkode til SIM-kortet for at fortsætte"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Angiv pinkoden for at deaktivere SIM-lås"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Brug mobilselskabets standardpinkode"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Vælg tilstanden for beskyttelse med SIM-kort"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Pinkoden til SIM-kortet skal være på 4 til 8 cifre"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Angiv pinkoden til dit SIM-kort igen"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Pinkoderne stemmer ikke overens. Bekræft den nye pinkode til SIM-kortet."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Forkert pinkode. Forsøg tilbage: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Angiv en pinkode til SIM-kortet"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Første SIM-kortbakke"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Anden SIM-kortbakke"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Netværksbrug"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Netdeling via Ethernet"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Rediger"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Brug hotspot og netdeling til at give andre enheder adgang til internettet via din dataforbindelse. Apps kan også oprette et hotspot for at dele indhold med enheder i nærheden."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Brug hotspot og netdeling til at give andre enheder adgang til internettet via din Wi-Fi- eller mobildataforbindelse. Apps kan også oprette et hotspot til at dele indhold med enheder i nærheden."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Hjælp"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobilnetværk"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Sms-app"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Notifikationsoversigter"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Få hurtige opsummeringer af længere beskeder"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Alle relevante apps bruger i øjeblikket notifikationsoversigter"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Notifikationsintelligens"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Oversigter, organisering og andre AI-funktioner"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Oversigter, organisering og andre AI-funktioner"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Brug notifikationsintelligens"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Notifikations­organisering"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Gruppér og fremhæv notifikationer"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Gruppér notifikationer med lavere prioritet, og fremhæv notifikationer, der haster"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Brug notifikationsorganisering"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Gruppér notifikationer med lavere prioritet"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Regler for notifikationer"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Tilpas notifikationsadfærd"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Fremhæv tidsfølsomme notifikationer"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Ingen apps er undtaget fra denne regel"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Livenotifikationer"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Liveopdateringer"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Vis igangværende, tidsfølsomme notifikationer på statusbjælken og låseskærmen"</string>
@@ -4588,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam og strømforsyning"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Ukendt enhed fra <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Ukendt enhed [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Enhedsoplysninger"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Baggrundstjek"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Brug tekst fra skærmen"</string>
@@ -4906,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Overtakseret sms"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Deaktiveret"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Forbundet med <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Forbundet med flere enheder"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Demotilstand for systemets brugerflade"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Mørkt tema"</string>
@@ -5607,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Læs mere"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Kør appen i kompatibilitetstilstand for sidestørrelse"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Appen stoppes og kører i kompatibilitetstilstand for sidestørrelse på enheder, der understøtter sidestørrelser på 16 kB, når indstillingen slås til/fra."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Deaktiver AOA i userspace"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Forhindrer Android Open Accessory-daemonen i userspace i at administrere forbindelser. Kræver genstart for at træde i kraft."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Du skal genstarte, før ændringerne af Android Open Accessory-daemonen i userspace træder i kraft."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Vil du standse appen?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Appen standses for at anvende indstillingen for kompatibilitet med sidestørrelse."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Kerneopdateringen mislykkedes. Tjek, og installer eventuelle afventende opdateringer."</string>
@@ -5779,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G-netværksbeskyttelse er aktiveret"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Du kan deaktivere dette i Indstillinger, men 2G er mindre sikkert og kan udgøre en risiko for dine data"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Indstillinger"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Alle tjenester"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Vis adgang til udklipsholder"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Vis en meddelelse, når apps får adgang til tekst, billeder eller andet indhold, du har kopieret"</string>
@@ -5860,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps installeret i den seneste måned}one{Apps installeret i de seneste}other{Apps installeret i de seneste # måneder}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps, som er installeret for mere end # måned siden}one{Apps, som er installeret for mere end # måned siden}other{Apps, som er installeret for mere end # måneder siden}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Skærmadgang"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Vælg, om denne app kan bidrage med oplysninger til at generere forslag"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Billedformat"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Prøv et nyt billedformat for at se denne app, hvis den ikke er designet til at vises korrekt på din <xliff:g id="DEVICE_NAME">%1$s</xliff:g>."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Prøv et nyt billedformat for at se denne app, hvis den ikke er designet til at vises korrekt på din <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Visse apps er muligvis ikke optimeret til bestemte billedformater."</string>
@@ -6123,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtrér apps baseret på indholdets aldersgrænse"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Hver butik klassificerer indhold forskelligt. En apps klassificering kan variere fra butik til butik."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrér apps efter indholdsklassificeringer"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Appgrænser"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Indholdsfiltre til webindhold"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefiltre, blokere websites, browserfiltre, blokere eksplicitte websites, filtrere websites, blokere søgeresultater, filtrere eksplicitte søgeresultater, indholdsbegrænsninger"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

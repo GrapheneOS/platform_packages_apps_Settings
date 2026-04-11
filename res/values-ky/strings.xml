@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"<xliff:g id="ID_1">%1$s</xliff:g> болгондо автоматтык түрдө өчөт"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Уйку режиминен кийин автоматтык түрдө өчөт"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"<xliff:g id="ID_1">%1$s</xliff:g> аяктаганда өчөт"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Караңгы тема айрым түзмөктөрдө батареянын кубатын көпкө жеткирүү үчүн кара түстү колдонот. Караңгы тема экран өчкөндө күйөт."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Экранды ыңгайлуу колдонуу жана айрым экрандарда батареянын колдонулушун азайтуу үчүн караңгы фонду колдонуңуз. Экран өчүрүлгөндө тема график боюнча өзгөрөт."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Караңгы тема учурда Уйку режиминин графиги боюнча иштеп жатат"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Уйку режиминин параметрлери"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN код алынган жок"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Телефонду иштеткенде PIN код керектелет"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM картанын PIN коду Android тарабынан тескелет"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Телефонду колдонуу үчүн PIN код талап кылынат"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"SIM картаны автоматтык түрдө коргоо үчүн экранды кулпулоо керек. Азырынча кол менен коргоо варианты гана жеткиликтүү"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM картаны кулпулоо үчүн PIN кодду киргизиңиз"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Улантуу үчүн SIM картанын PIN кодун киргизиңиз"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM картанын кулпусун өчүрүү үчүн PIN кодду киргизиңиз"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Демейки байланыш операторун колдонуу"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM картаны коргоо режимин тандоо"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM картанын PIN коду 4–8 сандан турушу керек"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM картанын PIN кодун кайра киргизиңиз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN коддор дал келген жок. Жаңы SIM картанын PIN кодун ырастаңыз."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN код туура эмес. <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> аракет калды"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM картанын PIN кодун киргизиңиз"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Биринчи SIM карта уячасы"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Экинчи SIM карта уячасы"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Тармактын колдонулушу"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Ethernet модем режими"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Өзгөртүү"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Башка түзмөктөрдү Интернетке тармагыңыз аркылуу туташтыруу үчүн байланыш түйүнүн же модем режимин колдонуңуз. Ошондой эле, колдонмолор жакын жердеги түзмөктөр менен кандайдыр бир нерселерди бөлүшүү үчүн байланыш түйүнүн түзө алышат."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Башка түзмөктөрдү Wi‑Fi же мобилдик Интернетке туташтыруу үчүн байланыш түйүнүн же модем режимин колдонуңуз. Ошондой эле, колдонмолор жакын жердеги түзмөктөр менен кандайдыр бир нерселерди бөлүшүү үчүн байланыш түйүндөрүн түзө алышат."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Жардам"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Мобилдик тармак"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS колдонмосу"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Билдирмелердин корутундулары"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Узун жазышуулардын ыкчам корутундуларын алыңыз"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Бардык тиешелүү колдонмолор учурда билдирмелердин кыскача маалыматын колдонуп жатат"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Акылдуу билдирмелер"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Корутундулар, уюштуруучу жана башка ЖИ функциялары"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Корутундулар, уюштуруучу жана башка ЖИ функциялары"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Акылдуу билдирмелерди колдонуу"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Билдирмелерди иреттегич"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Билдирмелерди топтоштуруп, бөлүп көрсөтүү"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Маанилүү эмес билдирмелерди топтоштуруп, шашылыш билдирмелерди бөлүп көрсөтүү"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Билдирмелерди иреттегичти колдонуу"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Маанилүү эмес билдирмелерди топтоштуруу"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Билдирменин эрежелери"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Билдирмелердин иштөөсүн ыңгайлаштыруу"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Мөөнөтү чектелген билдирмелерди бөлүп көрсөтүү"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Бул эрежеден бошотулган колдонмолор жок"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Анык убакыттагы билдирмелер"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Учурдагы жаңылыктар"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Абал тилкесинде жана кулпу экранында учурдагы, мөөнөтү чектелген билдирмелерди көрсөтүү мүмкүнчүлүгүн берүү"</string>
@@ -4588,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Веб-камера жана кубаттоо режими"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Белгисиз түзмөк (<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>)"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Белгисиз түзмөк [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Түзмөктүн чоо-жайы"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Фондо текшерүү"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Экрандагы текстти колдонуу"</string>
@@ -4906,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Акы алынуучу SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Өчүк"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> менен туташты"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Бир нече түзмөккө туташты"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Системанын интерфейсинин демо режими"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Караңгы тема"</string>
@@ -5607,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Дагы окуу"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Колдонмону барактын өлчөмүнө шайкештирүү режиминде иштетүү"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"16 Кб түзмөккө которулганда колдонмо токтотулуп, барактын өлчөмүнө шайкештирүү режиминде иштейт."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Колдонуучунун мейкиндигиндеги AOA\'ди өчүрүү"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Android Open Accessory демонуна колдонуучунун мейкиндигиндеги туташууларды башкаруусуна жол бербейт. Өзгөртүү күчүнө кириши үчүн өчүрүп-күйгүзүү керек."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Колдонуучунун мейкиндигиндеги Android Open Accessory демонуна киргизилген өзгөртүүлөр күчүнө кириши үчүн өчүрүп-күйгүзүү талап кылынат."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Колдонмону токтотосузбу?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Колдонмо беттин өлчөмүнө шайкештик параметрлерин колдонуу үчүн токтотулат."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Ядро жаңыртылган жок. Кезектеги жаңыртууларды текшерип, орнотуңуз."</string>
@@ -5779,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G тармагын коргоо күйүк"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Бул параметрди өчүрүп койсоңуз болот, бирок 2G тармагында маалыматыңызга коркунуч келтирилиши мүмкүн."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Параметрлер"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Бардык кызматтар"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Алмашуу буферин пайдалануу мүмкүнчүлүгүн көрсөтүү"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Колдонмолор көчүрүлгөн текстти, сүрөттөрдү же башка нерселерди пайдаланганда билдирмелер көрүнөт"</string>
@@ -5860,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Акыркы # айдын ичинде орнотулган колдонмолор}other{Акыркы # айдын ичинде орнотулган колдонмолор}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# айдан ашуун убакыт мурун орнотулган колдонмолор}other{# айдан ашуун убакыт мурун орнотулган колдонмолор}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Экранды колдонуу"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Бул колдонмо сунуш түзүүдө маалымат бере алар-албасын тандаңыз."</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Тараптардын катнашы"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Эгер колдонмо <xliff:g id="DEVICE_NAME">%1$s</xliff:g> үчүн түзүлбөсө, аны көрүү үчүн жаңы тараптардын катнашын колдонуп көрүңүз"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Эгер колдонмо <xliff:g id="DEVICE_NAME">%1$s</xliff:g> түзмөгүнө туура келбей калса, тараптардын башка катнашын колдонуп көрүңүз. Белгилүү бир тараптардын катнаштары айрым колдонмолорго чак келбей калышы мүмкүн."</string>
@@ -6123,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Колдонмолорду контентке коюлган курактык чектөө боюнча иргеңиз."</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Колдонмонун рейтинги ар бир дүкөндө ар кандай болушу мүмкүн."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Колдонмолор курактык чектөөлөр боюнча иргелет"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Колдонмолорду чектөө"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Интернетте жарыяланган нерселердин чыпкасы"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Вебсайттын чыпкалары, Сайттарды бөгөттөө, Серепчинин чыпкалары, Ачык-айкын сексуалдык мүнөздөгү сайттарды бөгөттөө, Сайттарды чыпкалоо, Табылган нерселерди бөгөттөө, Ачык-айкын сексуалдык мүнөздөгү табылган нерселерди чыпкалоо, орунсуз нерселерди жашыруу"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Вебсайттар"</string>

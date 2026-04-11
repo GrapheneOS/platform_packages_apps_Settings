@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Se desactivará automáticamente a la(s) <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Se desactivará automáticamente después de la hora de dormir"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Se desactivará cuando finalice <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"El Tema oscuro usa un fondo negro para conservar la batería durante más tiempo en algunas pantallas y se programa a fin de esperar a que se apague la pantalla para activarse."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Usa un fondo oscuro para que la pantalla sea más fácil de ver y reducir el uso de batería en algunas pantallas. El tema cambiará si tienes un programa, cuando la pantalla está apagada."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"El tema oscuro se activa o desactiva a partir del horario para dormir"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Configuración del Modo hora de dormir"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"No se pudo obtener el PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Se requiere el PIN para usar el teléfono"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"El PIN de la SIM es administrado por Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Se requiere el PIN para usar el teléfono"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Se requiere la pantalla de bloqueo para la protección automática de la SIM; ahora solo está disponible la manual"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Ingresa PIN para activar bloqueo de SIM"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Ingresa el PIN de la SIM para continuar"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Ingresa el PIN para desbloquear la SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar conf. pred. de oper."</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Elige el modo de protección de la SIM"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"El PIN de la SIM debe tener entre 4 y 8 dígitos"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Vuelve a ingresar el PIN de la SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Los PIN no coinciden. Confirma el nuevo PIN de la SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN incorrecto. Intentos restantes: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Ingresa un código PIN de la tarjeta SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primera ranura para tarjeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segunda ranura para tarjeta SIM"</string>
@@ -1562,7 +1564,7 @@
     <string name="status_eid" msgid="3588471107671992684">"E​ID"</string>
     <string name="eid_multi_sim" msgid="3054468215477777096">"E​ID <xliff:g id="EID_SLOT_ID">%1$d</xliff:g>"</string>
     <string name="imei_multi_sim" msgid="6990044568468728075">"IMEI <xliff:g id="IMEI_ID">%1$d</xliff:g>"</string>
-    <string name="view_saved_network" msgid="1232387673095080910">"Elige una red guardada para verla"</string>
+    <string name="view_saved_network" msgid="1232387673095080910">"Para verla, elige una red guardada"</string>
     <string name="status_imei" msgid="5719752369250485007">"IMEI"</string>
     <string name="status_imei_sv" msgid="6908985558726440951">"IMEI SV"</string>
     <string name="status_min_number" msgid="4492899165438225714">"MIN"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Uso de red"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Conexión Ethernet"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Modificar"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Usa la función de hotspot y conexión mediante dispositivo móvil para brindar acceso a Internet a otros dispositivos a través de tu conexión de datos móviles. Las apps también pueden crear un hotspot para compartir contenido con dispositivos cercanos."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Usa hotspot y conexión mediante dispositivo móvil para brindar acceso a Internet a otros dispositivos a través de una conexión Wi-Fi o de datos móviles. Las apps también pueden crear un hotspot para compartir contenido con dispositivos cercanos."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Ayuda"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Red móvil"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Resúmenes de notificaciones"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Obtener resúmenes rápidos de mensajes más largos"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Todas las apps aplicables usan resúmenes de notificaciones"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Inteligencia de notificaciones"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Resúmenes, organizador y otras funciones potenciadas por IA"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Resúmenes, organizador y otras funciones potenciadas por IA"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Usar la inteligencia de notificaciones"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Organizador de notificaciones"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Agrupar y destacar notificaciones"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Agrupar las notificaciones de menor prioridad y destacar las urgentes"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Usar el organizador de notificaciones"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Agrupar notificaciones de menor prioridad"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Reglas de notificación"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Personalizar el comportamiento de las notificaciones"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Destacar notificaciones sujetas a horarios específicos"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"No hay apps exentas de esta regla"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Notificaciones en vivo"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Novedades en tiempo real"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Muestra notificaciones en curso y urgentes en la barra de estado y la pantalla de bloqueo"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automática"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Expandir siempre"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"No expandir nunca"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Administra apps para momentos destacados"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Aplicar a apps del perfil de trabajo"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Servicio de ayuda de RV"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Ninguna app instalada solicitó que se la ejecutara como servicio de ayuda de RV."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Cámara web y su fuente de alimentación"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Dispositivo desconocido de <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositivo desconocido [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Detalles del dispositivo"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Verificación en segundo plano"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Utilizar texto de la pantalla"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Desactivado"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Conectado a <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Conectado a varios dispositivos"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Modo demostración de la IU del sistema"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tema oscuro"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Leer más"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Ejecutar app en modo de compatibilidad de tamaño de página"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Cuando se active esta opción, la app se detendrá y ejecutará en el modo de compatibilidad de tamaño de página de 16 KB en el dispositivo."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Inhabilitar AOA del espacio de usuario"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Impide que el daemon de Android Open Accessory del espacio de usuario administre las conexiones. Debes reiniciar el dispositivo para que se apliquen los cambios."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Se debe reiniciar el dispositivo para que se apliquen los cambios en el daemon de Android Open Accessory del espacio de usuario."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"¿Quieres detener la app?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Se detendrá la aplicación para aplicar el parámetro de configuración de compatibilidad de tamaño de página."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"No se pudo actualizar el kernel. Busca e instala actualizaciones pendientes."</string>
@@ -5678,7 +5670,7 @@
     <string name="media_controls_show_player" msgid="8504571042365814021">"Mostrar reproductor"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"contenido multimedia"</string>
     <string name="camera_extensions_fallback_title" msgid="3604579046777004989">"Permitir extensiones de software de la cámara"</string>
-    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Habilita la implementación predeterminada de software de funciones avanzadas de la cámara, como HDR, Visión nocturna y otras extensiones de la cámara"</string>
+    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Habilita la implementación predeterminada de software de funciones avanzadas de la cámara, como HDR, Visión nocturna u otras extensiones de la cámara"</string>
     <string name="connected_device_see_all_summary" msgid="2056010318537268108">"Se activará el Bluetooth"</string>
     <string name="provider_internet_settings" msgid="3831259474776313323">"Internet"</string>
     <string name="provider_network_settings_title" msgid="2624756136016346774">"SIMs"</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"La protección contra redes 2G está activada"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Puedes desactivar esta opción en Configuración, pero las redes 2G son menos seguras y pueden poner en riesgo tus datos"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Configuración"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Todos los servicios"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Mostrar acceso al portapapeles"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Muestra un mensaje cuando las apps accedan a texto, imágenes u otro contenido que hayas copiado"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instaladas en el último # mes}other{Apps instaladas en los últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instaladas hace más de # mes}other{Apps instaladas hace más de # meses}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Acceso a la pantalla"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Elige si esta app puede contribuir con información para producir sugerencias"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Relación de aspecto"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Prueba una relación de aspecto nueva para ver esta app si no se diseñó para adaptarse a tu <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Prueba una relación de aspecto nueva para ver esta app si no se diseñó para adaptarse a tu <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Algunas apps podrían no estar optimizadas para ciertas relaciones de aspecto."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtra las apps según la clasificación por grado de madurez de su contenido"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada tienda clasifica el contenido de forma distinta, por lo que una misma app puede tener diferentes clasificaciones."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtra apps por clasificación de contenido"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límites para apps"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de contenido web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de sitios web, Bloquear sitios, Filtros del navegador, Bloquear sitios explícitos, Filtrar sitios, Bloquear resultados de la búsqueda, Filtrar resultados de la búsqueda explícitos, restricciones de contenido"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Sitios web"</string>
@@ -6231,7 +6235,7 @@
     <string name="location_toggle_label_qs" msgid="1593489235177619829">"Acceso a la ubicación"</string>
     <string name="bluetooth_pairing_passkey_dialog_pairing_positive_button_text" msgid="5422642444726463520">"Vinculando"</string>
     <string name="bluetooth_pairing_pin_success_message" msgid="5476171772317649183">"Se conectó <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
-    <string name="safety_center_rescan_button" msgid="1290673104206018701">"Escanear dispositivo"</string>
+    <string name="safety_center_rescan_button" msgid="1290673104206018701">"Analizar dispositivo"</string>
     <string name="satellite_tile_label" msgid="1098132989724404617">"Satélite"</string>
     <string name="satellite_tile_subtitle_on" msgid="5612034043378102400">"Activado"</string>
     <string name="satellite_tile_subtitle_available" msgid="3218752171363246978">"Disponible"</string>

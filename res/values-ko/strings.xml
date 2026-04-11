@@ -635,7 +635,7 @@
     <string name="security_advanced_settings_no_work_profile_settings_summary" msgid="345336447137417638">"암호화, 사용자 인증 정보 등"</string>
     <string name="security_advanced_settings_keywords" msgid="5294945170370974974">"보안, 추가 보안 설정, 추가 설정, 고급 보안 설정"</string>
     <string name="privacy_advanced_settings" msgid="8828215456566937719">"기타 개인 정보 보호 설정"</string>
-    <string name="more_security_privacy_settings" msgid="123465614090328851">"보안 및 개인 정보 보호 더보기"</string>
+    <string name="more_security_privacy_settings" msgid="123465614090328851">"기타 보안 및 개인 정보 보호"</string>
     <string name="security_header" msgid="961514795852103424">"보안"</string>
     <string name="privacy_header" msgid="5526002421324257007">"개인 정보 보호"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"직장 프로필"</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"<xliff:g id="ID_1">%1$s</xliff:g>에 자동으로 꺼짐"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"취침 시간에 자동으로 꺼짐"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"<xliff:g id="ID_1">%1$s</xliff:g> 종료 시 사용 중지됩니다."</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"어두운 테마는 배터리 사용 시간을 늘리기 위해 일부 화면에서 검은색 배경을 사용합니다. 어두운 테마 일정은 화면이 꺼질 때까지 기다린 후 켜집니다."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"어두운 배경을 사용하면 화면을 더 편하게 볼 수 있으며 일부 화면에서 배터리 사용량을 줄일 수 있습니다. 일정을 설정해 둔 경우 화면이 꺼져 있을 때 테마가 변경됩니다."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"어두운 테마는 현재 취침 모드 일정을 따릅니다."</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"취침 모드 설정"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN을 가져올 수 없음"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"휴대전화를 사용하려면 PIN 필요"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN을 Android에서 관리함"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"휴대전화를 사용하려면 PIN이 필요합니다."</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"자동 SIM 보호를 사용하려면 잠금 화면을 설정해야 하며, 현재는 수동으로만 설정할 수 있습니다."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM 잠금을 사용 설정하려면 PIN을 입력하세요"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"계속하려면 SIM PIN을 입력하세요"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM 잠금을 사용 중지하려면 PIN 입력"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"이동통신사 기본값 사용"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM 보호 모드 선택"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN은 4~8자리 숫자여야 합니다"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN을 다시 입력하세요"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN이 일치하지 않습니다. 새 SIM PIN을 확인하세요."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"잘못된 PIN입니다. 남은 시도 횟수: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>회"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM 카드의 PIN 코드를 입력하세요"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"첫 번째 SIM 카드 슬롯"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"두 번째 SIM 카드 슬롯"</string>
@@ -1562,7 +1564,7 @@
     <string name="status_eid" msgid="3588471107671992684">"E​ID"</string>
     <string name="eid_multi_sim" msgid="3054468215477777096">"E​ID <xliff:g id="EID_SLOT_ID">%1$d</xliff:g>"</string>
     <string name="imei_multi_sim" msgid="6990044568468728075">"IMEI <xliff:g id="IMEI_ID">%1$d</xliff:g>"</string>
-    <string name="view_saved_network" msgid="1232387673095080910">"확인하려면 저장된 네트워크를 선택하세요."</string>
+    <string name="view_saved_network" msgid="1232387673095080910">"확인하려면 저장된 네트워크를 선택하세요"</string>
     <string name="status_imei" msgid="5719752369250485007">"IMEI"</string>
     <string name="status_imei_sv" msgid="6908985558726440951">"IMEI SV"</string>
     <string name="status_min_number" msgid="4492899165438225714">"MIN"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"네트워크 사용량"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"이더넷 테더링"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"수정"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"핫스팟 및 테더링을 사용하면 다른 기기에서 내 데이터와 연결하여 인터넷을 사용할 수 있습니다. 또한 앱을 통해 핫스팟으로 주변 기기와 콘텐츠를 공유할 수 있습니다."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"핫스팟 및 테더링으로 다른 기기에서 내 Wi-Fi 또는 모바일 데이터 연결을 통해 인터넷을 사용할 수 있도록 합니다. 앱에서도 핫스팟을 만들어 주변 기기와 콘텐츠를 공유할 수 있습니다."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"고객센터"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"모바일 네트워크"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS 앱"</string>
@@ -2751,9 +2751,9 @@
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"보청기 제어"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"소리"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"알림"</string>
-    <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"청각 보조 기기를 통해 소리가 재생됩니다"</string>
+    <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"청각 보조 기기를 통해 소리 재생"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"기기 스피커를 통해 소리가 재생됩니다."</string>
-    <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"청각 보조 기기 및 기기 스피커를 통해 소리가 재생됩니다."</string>
+    <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"청각 보조 기기 및 기기 스피커를 통해 소리 재생"</string>
     <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"청각 보조 기기 바로가기"</string>
     <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"보청기 호환성"</string>
     <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"텔레코일과의 호환성을 개선하고 원치 않는 소음 줄이기"</string>
@@ -3156,7 +3156,7 @@
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"배터리 수명을 연장하기 위해 최적의 네트워크 연결을 자동으로 선택합니다."</string>
     <string name="cellular_security_title" msgid="5562899485544677941">"모바일 네트워크 보안"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"네트워크 유형, 암호화, 알림 설정"</string>
-    <string name="cellular_security_top_intro" msgid="4190908521080878539">"이러한 설정은 데이터 도용이나 감시에 노출될 수 있는 오래되었거나 암호화되지 않은 네트워크로부터 통화, 메시지, 데이터를 보호하는 데 도움이 됩니다."</string>
+    <string name="cellular_security_top_intro" msgid="4190908521080878539">"다음 설정은 오래되었거나 암호화되지 않아 데이터 도용 또는 감시에 노출될 위험이 있는 네트워크로부터 통화, 메시지, 데이터를 보호하는 데 도움이 됩니다."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"모바일 네트워크 보안"</string>
     <string name="cellular_security_notifications" msgid="4619728340612184944">"알림"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"네트워크 알림"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"알림 요약"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"긴 메시지의 요약을 빠르게 확인할 수 있습니다."</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"현재 모든 관련 앱에서 알림 요약을 사용 중입니다."</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"알림 인텔리전스"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"요약, 정리 도구, 기타 AI 기능"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"요약, 정리 도구, 기타 AI 기능"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"알림 인텔리전스 사용"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"알림 정리 도구"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"알림 묶어서 보기 및 강조 표시"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"우선순위가 낮은 알림은 묶어서 보고 긴급 알림은 강조 표시"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"알림 정리 도구 사용"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"우선순위가 낮은 알림 묶어서 보기"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"알림 규칙"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"알림 동작 맞춤설정"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"시간이 중요한 알림 강조 표시"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"이 규칙에서 제외되는 앱이 없습니다"</string>
     <string name="live_notifications" msgid="4650406646292963831">"실시간 알림"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"실시간 업데이트"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"상태 표시줄 및 잠금 화면에 시간에 민감한 진행 중 알림 표시"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"자동"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"항상 펼치기"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"펼치기 안 함"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"하이라이트용 앱 관리"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"직장 프로필 앱에 적용"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR 도우미 서비스"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"설치된 앱 중에서 VR 도우미 서비스로 실행되도록 요청한 앱이 없습니다."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"웹캠 및 전원 공급"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>의 알 수 없는 기기"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"알 수 없는 기기 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"기기 세부정보"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"백그라운드 확인"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"화면의 텍스트 사용"</string>
@@ -4667,7 +4658,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g>에서 스마트 화면 비서를 사용할 수 없음"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"기본 디지털 어시스턴트만 스마트 화면 비서를 사용할 수 있습니다"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"어시스턴트 변경"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"아래의 앱은 사용자가 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"다음 앱은 작업을 완료하도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"스마트 화면 비서를 사용할 수 있는 앱을 설치하지 않았습니다"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"아래의 앱은 사용자가 작업을 완료할 수 있도록 돕기 위해 <xliff:g id="ID_1">%1$s</xliff:g>의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"전체 화면 알림"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"프리미엄 SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"사용 안함"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g>에 연결됨"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"여러 기기에 연결됨"</string>
     <string name="demo_mode" msgid="6566167465451386728">"시스템 UI 데모 모드"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"어두운 테마"</string>
@@ -5472,7 +5467,7 @@
     <string name="sim_onboarding_setup" msgid="8678504891830386486">"시작하기"</string>
     <string name="sim_onboarding_close" msgid="8656305651358745422">"닫기"</string>
     <string name="sim_onboarding_next" msgid="6415025179929475355">"다음"</string>
-    <string name="sim_onboarding_progressbar_turning_sim_on" msgid="1163318788393361574">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> 켜는 중…"</string>
+    <string name="sim_onboarding_progressbar_turning_sim_on" msgid="1163318788393361574">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> 사용 설정 중…"</string>
     <string name="mobile_network_spn_title" msgid="3053793174495329077">"모바일 네트워크"</string>
     <string name="mobile_network_phone_number_title" msgid="2090794402855021784">"전화번호"</string>
     <string name="mobile_network_sim_label_color_title" msgid="2401352348041132876">"SIM 라벨 및 색상"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"자세히 알아보기"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"페이지 크기 호환 모드로 앱 실행"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"사용 설정되면 16KB 기기에서 앱이 중지되고 페이지 크기 호환성 모드로 실행됩니다."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"사용자 공간 AOA 사용 중지"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"사용자 공간 Android Open Accessory 데몬이 연결을 관리하지 않도록 중지합니다. 적용하려면 재부팅해야 합니다."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"사용자 공간 Android Open Accessory 데몬의 변경사항을 적용하려면 재부팅해야 합니다."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"앱을 종료하시겠습니까?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"페이지 크기 호환성 설정을 적용하기 위해 애플리케이션이 종료됩니다."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"커널을 업데이트할 수 없습니다. 대기 중인 업데이트를 확인하고 설치하세요."</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G 네트워크 보호 사용 중"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"설정에서 기능을 사용 중지할 수 있지만 2G는 보안 수준이 낮으며 데이터가 위험에 노출될 수 있습니다."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"설정"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"모든 서비스"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"클립보드 액세스 표시"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"앱이 복사된 텍스트, 이미지 또는 기타 콘텐츠에 액세스할 때 메시지 표시"</string>
@@ -5802,7 +5806,7 @@
     <string name="camera_toggle_title" msgid="8952668677727244992">"카메라 액세스"</string>
     <string name="mic_toggle_title" msgid="265145278323852547">"마이크 액세스"</string>
     <string name="perm_toggle_description" msgid="5754629581767319022">"앱 및 서비스에 적용"</string>
-    <string name="mic_toggle_description" msgid="484139688645092237">"앱 및 서비스에 적용. 설정이 꺼져 있어도 긴급 전화번호로 전화를 걸 때 마이크 데이터가 공유될 수 있습니다."</string>
+    <string name="mic_toggle_description" msgid="484139688645092237">"앱 및 서비스에 적용(설정이 꺼져 있어도 긴급 전화번호로 전화를 걸 때는 마이크 데이터가 공유될 수 있음)"</string>
     <string name="previous_page_content_description" msgid="6438292457923282991">"이전"</string>
     <string name="next_page_content_description" msgid="1641835099813416294">"다음"</string>
     <string name="colors_viewpager_content_description" msgid="2591751086138259565">"색상 미리보기"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{지난 #개월 내에 설치된 앱}other{지난 #개월 내에 설치된 앱}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{앱이 설치된 지 #개월 이상 지남}other{앱이 설치된 지 #개월 이상 지남}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"화면 액세스"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"이 앱이 추천을 생성하기 위해 정보를 제공할 수 있는지 선택합니다"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"가로세로 비율"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>에 맞지 않게 만들어졌다면 새로운 가로세로 비율로 이 앱을 표시해 보세요."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>에 맞지 않게 만들어졌다면 새로운 가로세로 비율로 이 앱을 표시해 보세요. 일부 앱은 특정 가로세로 비율에 최적화되어 있지 않을 수 있습니다."</string>
@@ -6086,7 +6091,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"계정을 추가하여 시작"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"연락처 저장 위치"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"서클 투 서치"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"화면의 콘텐츠를 사용해 검색하려면 홈 버튼 또는 탐색 핸들을 길게 터치합니다."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"화면의 콘텐츠를 사용해 검색하려면 홈 버튼 또는 탐색 핸들을 길게 터치"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. 기기 세부정보를 구성합니다."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"자녀 보호 기능"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"디지털 기기 사용 규칙 및 기기 사용 시간 한도"</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"콘텐츠 수위를 기준으로 앱 필터링"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"스토어마다 콘텐츠를 다르게 평가합니다. 앱의 등급은 스토어마다 다를 수 있습니다"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"콘텐츠 등급별로 앱 필터링"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"앱 제한"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"웹 콘텐츠 필터"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"웹사이트 필터, 사이트 차단, 브라우저 필터, 선정적인 사이트 차단, 사이트 필터링, 검색 결과 차단, 선정적인 검색 결과 필터링, 콘텐츠 제한"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"웹사이트"</string>
@@ -6217,7 +6221,7 @@
     <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"무시한 알림 접기"</string>
     <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"무시한 알림 보기"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"이 알림을 닫으시겠습니까?"</string>
-    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"언제든지 보안 및 개인 정보 보호 설정을 검토하고 보안을 추가하세요."</string>
+    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"언제든지 보안 및 개인 정보 보호 설정을 검토하고 보안 기능을 추가하세요."</string>
     <string name="safety_center_resolved_issue_fallback" msgid="223765674640909183">"작업 완료"</string>
     <string name="safety_center_qs_page_landing" msgid="1024103851758565938">"보안 및 개인 정보 보호 빠른 설정"</string>
     <string name="privacy_controls_qs" msgid="1774718598801606190">"개인 정보 보호 설정"</string>

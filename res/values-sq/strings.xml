@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Do të çaktivizohet automatikisht në <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Do të çaktivizohet automatikisht pas orarit të gjumit"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Do të aktivizohet kur të përfundojë \"<xliff:g id="ID_1">%1$s</xliff:g>\""</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"\"Tema e errët\" përdor një sfond të zi për të ndihmuar në mbajtjen e baterisë të karikuar për një kohë më të gjatë në disa ekrane. Oraret e \"Temës së errët\" nuk aktivizohen përpara se ekrani të jetë fikur."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Përdor një sfond të errët për ta bërë ekranin më të lehtë për t\'u parë dhe për të reduktuar përdorimin e baterisë në disa ekrane. Nëse ke një orar, tema jote do të ndryshojë kur ekrani të jetë i fikur."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Aktualisht, tema e errët po ndjek orarin e modalitetit të \"Orarit të gjumit\""</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Cilësimet e modalitetit të \"Orarit të gjumit\""</string>
@@ -1514,28 +1513,24 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Marrja e kodit PIN dështoi"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Kërko kod PIN për të përdorur telefonin"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-i i kartës SIM menaxhohet nga Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Kërkohet kodi PIN për të përdorur telefonin"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Ekrani i kyçjes kërkohet për mbrojtjen automatike të kartës SIM. Mbrojtja manuale ofrohet vetëm tani"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Fut kodin PIN dhe aktivizo kyçjen e SIM"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
     <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Fut kodin PIN dhe çaktivizo kyçjen e SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Përdor parazgjedhjen e operatorit celular"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Zgjidh modalitetin e mbrojtjes së kartës SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manuale"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automatike (menaxhohet nga Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Cakto një kod të ri PIN të kartës SIM"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"Kodi PIN i kartës SIM duhet të ketë 4 deri në 8 shifra"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Fut përsëri kodin PIN të kartës SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Kodet PIN nuk përputhen. Konfirmo kodin e ri PIN të kartës SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Kod PIN i gabuar. Përpjekje të mbetura: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
     <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Fut një kod PIN për kartën SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Foleja e parë e kartës SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Foleja e dytë e kartës SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Do të përdorësh <xliff:g id="CARRIER">%1$s</xliff:g> për të dhënat celulare?"</string>
@@ -1631,8 +1626,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"Sistemi përfshin skedarët që përdoren për ekzekutimin e versionit <xliff:g id="VERSION">%s</xliff:g> të Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"Kjo përfshin memorien specifike dhe skedarët e tjera të përkohshëm që nevojiten nga sistemi yt operativ. Mund të vësh re ndryshime në sasinë e hapësirës ruajtëse të përdorur me kalimin e kohës."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"Sistemi"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"Vetëm administratorët mund të formatojnë kartat SD"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"<xliff:g id="NAME">^1</xliff:g> po formatohet..."</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"Mos e hiq <xliff:g id="NAME">^1</xliff:g> gjatë formatimit."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g> u formatua"</string>
@@ -1794,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Përdorimi i rrjetit"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Ndarja e Ethernet-it"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Modifiko"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Përdor zonën e qasjes për internet dhe ndarjen e internetit për t\'u ofruar internet pajisjeve të tjera nëpërmjet lidhjes sate të të dhënave. Aplikacionet mund të krijojnë po ashtu një zonë qasjeje për internet për të ndarë përmbajtje me pajisjet në afërsi."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Përdor zonën e qasjes dhe ndarjen e internetit për t\'u ofruar internet pajisjeve të tjera nëpërmjet lidhjes sate Wi-Fi ose të të dhënave celulare. Aplikacionet mund të krijojnë po ashtu një zonë qasjeje të internetit për të ndarë përmbajtje me pajisjet në afërsi."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Ndihma"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Rrjeti celular"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Aplikacioni për SMS"</string>
@@ -3986,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Përmbledhjet e njoftimeve"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Merr përmbledhje të shpejta të mesazheve të gjata"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Të gjitha aplikacionet e zbatueshme aktualisht po përdorin përmbledhjet e njoftimeve"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Inteligjenca për njoftimet"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Përmbledhjet, organizuesi dhe veçori të tjera nga IA-ja"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Përmbledhjet, organizuesi dhe veçori të tjera nga IA-ja"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Përdor inteligjencën për njoftimet"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Organizuesi i njoftimeve"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Grupo dhe thekso njoftimet"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Grupo njoftimet me përparësi më të ulët dhe thekso njoftimet urgjente"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Përdor organizuesin e njoftimeve"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Grupo njoftimet me përparësi më të ulët"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Rregullat e njoftimeve"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Personalizo sjelljen e njoftimeve"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Thekso njoftimet me kohë të kufizuar"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Asnjë aplikacion nuk është i përjashtuar nga ky rregull"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Njoftimet e drejtpërdrejta"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Përditësime drejtpërdrejt"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Shfaq njoftimet në vazhdim me kohë të kufizuar në shiritin e statusit dhe ekranin e kyçjes"</string>
@@ -4170,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatike"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Gjithmonë të zgjeruara"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Mos i zgjero asnjëherë"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Menaxho aplikacionet për të theksuarat"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Zbato për aplikacionet e profilit të punës"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Shërbimet e ndihmësit VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Asnjë aplikacion i instaluar nuk ka kërkuar të ekzekutohet si shërbim ndihmësi VR."</string>
@@ -4597,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Uebkamera dhe furnizimi me energji"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Pajisje e panjohur nga <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Pajisje e panjohur [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Detajet e pajisjes"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Kontrolli i sfondit"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Përdor tekstin nga ekrani"</string>
@@ -4675,8 +4658,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nuk mund të përdorë automatizimin e ekranit"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Vetëm asist. dixhital i parazgjedh. përdor automat. e ekranit"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Ndrysho asistentin"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Këto aplikacione mund të shikojnë dhe të ndërveprojnë me përmbajtjet e ekranit të aplikacioneve që ke lejuar për të të ndihmuar të përfundosh detyrat."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Nuk ke instaluar asnjë aplikacion që mund të përdorë automatizimin e ekranit"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Këto aplikacione mund të shikojnë dhe të ndërveprojnë me përmbajtjet e ekranit të <xliff:g id="ID_1">%1$s</xliff:g> për të të ndihmuar të përfundosh detyrat."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Njoftimet në ekran të plotë"</string>
@@ -4916,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Joaktiv"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Lidhur me <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Lidhur me shumë pajisje"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Modaliteti i demonstrimit i ndërfaqes së përdoruesit të sistemit"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tema e errët"</string>
@@ -5617,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Lexo më shumë"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Ekzekuto aplikacionin me modalitetin e përputhshmërisë me madhësinë e faqes"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Aplikacioni do të ndalohet dhe do të ekzekutohet në modalitetin e përputhshëm me madhësinë e faqes në pajisjen me 16 KB kur aktivizohet."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Çaktivizo AOA të hapësirës së përdoruesit"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Ndalon menaxhimin e lidhjeve nga procesi në sfond i hapësirës së përdoruesit të Android Open Accessory. Kërkon një rinisje për t\'u zbatuar."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Kërkohet një rinisje që të zbatohen ndryshimet në procesin në sfond të hapësirës së përdoruesit të Android Open Accessory."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Të ndalohet aplikacioni?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Aplikacioni do të ndalohet për të zbatuar cilësimin e përputhshmërisë me madhësinë e faqes."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Përditësimi i bërthamës dështoi. Kontrollo dhe instalo çdo përditësim në pritje."</string>
@@ -5789,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Mbrojtja ndaj rrjetit 2G është aktive"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Mund ta çaktivizosh këtë te \"Cilësimet\", por 2G është më pak i sigurt dhe mund t\'i vendosë të dhënat e tua në rrezik"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Cilësimet"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Të gjitha shërbimet"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Shfaq qasjen te kujtesa e fragmenteve"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Shfaq një mesazh kur aplikacionet qasen te tekstet, imazhet ose përmbajtje të tjera që ke kopjuar"</string>
@@ -5870,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplikacionet e instaluara në # muajin e fundit}other{Aplikacionet e instaluara në # muajt e fundit}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplikacionet e instaluara më shumë se # muaj më parë}other{Aplikacionet e instaluara më shumë se # muaj më parë}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Qasja tek ekrani"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Zgjidh nëse ky aplikacion mund të kontribuojë me informacione për të prodhuar sugjerime"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Raporti i pamjes"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Provo një raport të ri pamjeje për ta parë këtë aplikacion nëse nuk është projektuar për t\'u përshtatur me pajisjen tënde <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Provo një raport të ri pamjeje për ta parë këtë aplikacion nëse nuk është projektuar për t\'u përshtatur me pajisjen tënde <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Disa aplikacione mund të mos jenë të optimizuara për raporte të caktuara të pamjes."</string>
@@ -6133,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtro aplikacionet në bazë të nivelit të moshës së lejuar të përmbajtjeve të tyre"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Çdo dyqan i vlerëson ndryshe përmbajtjet. Vlerësimi i një aplikacioni mund të ndryshojë në dyqane të ndryshme."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtro aplikacionet sipas vlerësimeve të përmbajtjeve"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Kufijtë e aplikacioneve"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtrat e përmbajtjeve të uebit"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtrat e uebsajteve, blloko sajtet, filtrat e shfletuesit, blloko sajtet e papërshtatshme, filtro sajtet, blloko rezultatet e kërkimit, filtro rezultatet e papërshtatshme të kërkimit, kufizimet e përmbajtjes"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Uebsajtet"</string>

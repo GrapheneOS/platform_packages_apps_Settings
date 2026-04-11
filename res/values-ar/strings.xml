@@ -328,7 +328,7 @@
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"استخدام التنسيق التلقائي المحلي"</string>
     <string name="date_time_24hour" msgid="286679379105653406">"استخدام تنسيق ٢٤ ساعة"</string>
     <string name="date_time_set_time_title" msgid="2870083415922991906">"الوقت"</string>
-    <string name="time_format_category_title" msgid="3122743852067365261">"تنسيق 12 ساعة / 24 ساعة"</string>
+    <string name="time_format_category_title" msgid="3122743852067365261">"تنسيق ١٢ ساعة / ٢٤ ساعة"</string>
     <string name="time_format_page_title" msgid="2599662358219245734">"تنسيق الوقت"</string>
     <string name="time_more_settings_category_title" msgid="8304427350974443921">"إعدادات إضافية"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"ستستخدم التطبيقات تنسيق الوقت بناءً على هذا الإعداد"</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"سيتم إيقاف الإعداد تلقائيًا في <xliff:g id="ID_1">%1$s</xliff:g>."</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"سيتم إيقافه تلقائيًا بعد انتهاء وقت النوم."</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"سيتم إيقاف هذا الوضع عندما تكون ميزة \"<xliff:g id="ID_1">%1$s</xliff:g>\" غير مفعَّلة"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"يستخدم \"المظهر الداكن\" خلفية سوداء لتوفير طاقة البطارية والحفاظ عليها لفترة أطول في بعض الشاشات. لا يتم تفعيل الجداول الزمنية لعمل \"المظهر الداكن\" إلا بعد قفل الشاشة."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"يمكنك استخدام خلفية داكنة لجعل الشاشة أكثر راحةً للعين وتقليل استهلاك البطارية في بعض الشاشات. سيتغيّر المظهر إذا ضبطت جدولاً زمنيًا، وذلك عندما تكون الشاشة مغلقة."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"يتبع وضع \"المظهر الداكن\" حاليًا الجدول الزمني لوضع \"وقت النوم\"."</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"إعدادات وضع \"وقت النوم\""</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"تعذّر الوصول إلى رقم التعريف الشخصي"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"يجب إدخال رقم التعريف الشخصي لاستخدام الهاتف"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏رقم التعريف الشخصي لشريحة SIM مُدار بواسطة Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"يجب إدخال رقم التعريف الشخصي لاستخدام الهاتف"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏يجب إعداد قفل الشاشة لتفعيل ميزة \"حماية شريحة SIM\" تلقائيًا، ولا يمكن حاليًا إلا إدارتها يدويًا"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"‏يُرجى إدخال رقم التعريف الشخصي لتفعيل قفل شريحة SIM"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM للمتابعة"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"‏يُرجى إدخال رقم التعريف الشخصي لإيقاف قفل شريحة SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استخدام رقم التعريف الشخصي التلقائي لمشغّل شبكة الجوّال"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"‏اختيار وضع حماية شريحة SIM"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"‏يجب أن يتكوّن رقم التعريف الشخصي لشريحة SIM من 4 إلى 8 أرقام"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏يُرجى إعادة إدخال رقم التعريف الشخصي لشريحة SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏رقمَا التعريف الشخصي غير متطابقَين. يُرجى تأكيد رقم التعريف الشخصي الجديد لشريحة SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"رقم التعريف الشخصي غير صحيح. عدد المحاولات المتبقّية: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"‏يُرجى إدخال رقم تعريف شخصي لشريحة SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏فتحة شريحة SIM الأولى"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏فتحة شريحة SIM الثانية"</string>
@@ -1561,7 +1563,7 @@
     <string name="storage_settings_title" msgid="486118156723194815">"إعدادات وحدة التخزين"</string>
     <string name="status_eid" msgid="3588471107671992684">"E​ID"</string>
     <string name="eid_multi_sim" msgid="3054468215477777096">"‏\"معرّف شريحة SIM المضمّنة\" (E​ID) <xliff:g id="EID_SLOT_ID">%1$d</xliff:g>"</string>
-    <string name="imei_multi_sim" msgid="6990044568468728075">"‏رقم IMEI: <xliff:g id="IMEI_ID">%1$d</xliff:g>"</string>
+    <string name="imei_multi_sim" msgid="6990044568468728075">"‏رقم IMEI‏ <xliff:g id="IMEI_ID">%1$d</xliff:g>"</string>
     <string name="view_saved_network" msgid="1232387673095080910">"‏لعرض عنوان MAC، اختَر شبكة محفوظة"</string>
     <string name="status_imei" msgid="5719752369250485007">"‏معرّف IMEI"</string>
     <string name="status_imei_sv" msgid="6908985558726440951">"‏معرّف IMEI SV"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"استخدام الشبكة"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"التوصيل عبر إيثرنت"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"تعديل"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"يمكنك استخدام نقطة الاتصال وميزة التوصيل لتوفير اتصال إنترنت للأجهزة الأخرى من خلال اتصال البيانات، كما يمكن للتطبيقات إنشاء نقطة اتصال لمشاركة المحتوى مع الأجهزة المجاورة."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"‏يمكنك استخدام نقطة الاتصال والتوصيل لتزويد الأجهزة الأخرى باتصال الإنترنت إمّا من خلال شبكة Wi‑Fi أو بيانات الجوّال. ويمكن للتطبيقات أيضًا إنشاء نقطة اتصال لمشاركة المحتوى مع الأجهزة المجاورة."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"مساعدة"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"شبكة الجوّال"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"‏تطبيق SMS"</string>
@@ -2980,7 +2980,7 @@
     <string name="battery_tip_incompatible_charging_content_description" msgid="355668467640367701">"مزيد من المعلومات عن الشحن بمحوِّل طاقة غير متوافق"</string>
     <string name="smart_battery_manager_title" msgid="3677620516657920364">"مدير البطارية"</string>
     <string name="smart_battery_title" msgid="9095903608520254254">"إدارة التطبيقات تلقائيًا"</string>
-    <string name="smart_battery_footer" msgid="8407121907452993645">"عندما يرصد \"مدير البطارية\" تطبيقات تستنزف شحن البطارية، سيتوفر لديك خيار بتقييد هذه التطبيقات، علمًا بأن التطبيقات المقيدة قد لا تعمل على نحو صحيح وقد تتأخر الإشعارات."</string>
+    <string name="smart_battery_footer" msgid="8407121907452993645">"عندما ترصد \"إدارة البطارية\" تطبيقات تستنزف شحن البطارية، سيتوفر لديك خيار بتقييد هذه التطبيقات، علمًا بأن التطبيقات المقيدة قد لا تعمل على نحو صحيح وقد تتأخر الإشعارات."</string>
     <string name="restricted_app_title" msgid="6585080822121007436">"التطبيقات المقيّدة"</string>
     <string name="restricted_app_summary" msgid="1022307922754893997">"{count,plural, =1{فرض قيود على استخدام تطبيق واحد للبطارية}zero{فرض قيود على استخدام # تطبيق للبطارية}two{فرض قيود على استخدام تطبيقََين للبطارية}few{فرض قيود على استخدام # تطبيقات للبطارية}many{فرض قيود على استخدام # تطبيقًا للبطارية}other{فرض قيود على استخدام # تطبيق للبطارية}}"</string>
     <string name="restricted_app_time_summary" msgid="3097721884155913252">"مُقيَّد <xliff:g id="TIME">%1$s</xliff:g>."</string>
@@ -3162,7 +3162,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"إشعارات الشبكة"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"‏تلقّي إشعارات عندما يتصل جهازك بشبكة غير مشفَّرة أو عندما ترصد شبكة أرقام التعريف الفريدة للجهاز أو شريحة SIM"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"جيل الشبكة"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"تعمل ميزة \"الحماية من شبكات الجيل الثاني\" على تجنُّب شبكات الجيل الثاني كونها أقل أمانًا، ما قد يحدّ من إمكانية الاتصال في بعض الأماكن. ويُسمح باستخدام شبكات الجيل الثاني دائمًا لمكالمات الطوارئ، ولكن قد لا يتم إجراء المكالمات في حال التجوال بالهاتف دوليًا."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"تعمل ميزة \"الحماية من شبكات الجيل الثاني\" على تجنُّب شبكات الجيل الثاني كونها أقل أمانًا، ما قد يحدّ من إمكانية الاتصال في بعض الأماكن. ويُسمح باستخدام شبكات الجيل الثاني دائمًا لإجراء مكالمات الطوارئ، ولكن قد لا تنجح في حال التجوال بالهاتف دوليًا."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"الحماية من شبكات الجيل الثاني"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"التشفير"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"أجيال الشبكات"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"ملخّصات الإشعارات"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"الحصول على ملخّص سريع للرسائل الطويلة"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"تستخدم جميع التطبيقات المتوافقة حاليًا ميزة \"ملخّصات الإشعارات\""</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"الإشعارات الذكية"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"الملخّصات والمنظِّم والميزات الأخرى التي تستخدم الذكاء الاصطناعي"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"الملخّصات والمنظِّم والميزات الأخرى التي تستخدم الذكاء الاصطناعي"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"استخدام ميزة \"الإشعارات الذكية\""</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"منظِّم الإشعارات"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"تجميع الإشعارات وتمييزها"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"تجميع الإشعارات غير المُهمّة وتمييز الإشعارات العاجلة"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"استخدام ميزة \"منظِّم الإشعارات\""</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"تجميع الإشعارات الأقل أهمية"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"قواعد الإشعارات"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"تخصيص سلوك الإشعارات"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"تمييز الإشعارات العاجلة"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"لا يتم استثناء أي تطبيقات من هذه القاعدة"</string>
     <string name="live_notifications" msgid="4650406646292963831">"الإشعارات المباشرة"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"تغطية مباشرة للأخبار"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"عرض الإشعارات بنشاط مستمر في الخلفية والحساسة للوقت على شريط الحالة وشاشة القفل"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"تلقائي"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"التوسيع دائمًا"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"عدم التوسيع مطلقًا"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"إدارة التطبيقات للمحتوى المميز"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"يسري على تطبيقات ملف العمل"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"خدمات تحسّن تجربة الواقع الافتراضي"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"لم تطلب أي تطبيقات مثبَّتة أن يتم تشغيلها كخدمات تحسّن تجربة الواقع الافتراضي."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"كاميرا الويب والإمداد بالطاقة"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"جهاز غير معروف من <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"جهاز غير معروف [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"تفاصيل الجهاز"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"فحص الخلفية"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"استخدام النص من الشاشة"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"الرسائل القصيرة برسوم إضافية"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"غير مفعّل"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"متصل بـ <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"متصل بأجهزة متعددة"</string>
     <string name="demo_mode" msgid="6566167465451386728">"وضع تجريبي لواجهة مستخدم النظام"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"المظهر الداكن"</string>
@@ -5144,7 +5139,7 @@
     <string name="game_storage_settings" msgid="2521393115726178837">"الألعاب"</string>
     <string name="app_info_storage_title" msgid="4076977173803093808">"المساحة المستخدمة"</string>
     <string name="webview_uninstalled_for_user" msgid="627352948986275488">"(تم إلغاء التثبيت للمستخدم <xliff:g id="USER">%s</xliff:g>)"</string>
-    <string name="webview_disabled_for_user" msgid="5809886172032644498">"(غير مغعّلة للمستخدم <xliff:g id="USER">%s</xliff:g>)"</string>
+    <string name="webview_disabled_for_user" msgid="5809886172032644498">"(غير مفعّلة للمستخدم <xliff:g id="USER">%s</xliff:g>)"</string>
     <string name="autofill_app" msgid="7595308061826307921">"خدمة الملء التلقائي"</string>
     <string name="default_autofill_app" msgid="372234803718251606">"الخدمة التلقائية للملء التلقائي"</string>
     <string name="autofill_passwords" msgid="6708057251459761083">"كلمات المرور"</string>
@@ -5495,7 +5490,7 @@
     <string name="switch_sim_dialog_no_switch_text" msgid="7053939850026876088">"لاستخدام بيانات الجوّال وميزات المكالمات والرسائل القصيرة في وقتٍ لاحق، انتقِل إلى إعدادات الشبكة."</string>
     <string name="sim_card_label" msgid="6263064316075963775">"‏شريحة SIM"</string>
     <string name="erase_sim_dialog_title" msgid="4742077437653028326">"‏هل تريد محو بيانات شريحة eSIM؟"</string>
-    <string name="erase_sim_dialog_text" msgid="3982216582200709197">"‏سيؤدي محو بيانات بطاقة eSIM هذه إلى إزالة خدمة \"<xliff:g id="CARRIER_NAME_A">%1$s</xliff:g>\" من هذا الجهاز، ولن يتم إلغاء خدمة \"<xliff:g id="CARRIER_NAME_B">%1$s</xliff:g>\". لطلب شريحة eSIM جديدة، عليك التواصل مع مشغّل شبكة الجوّال."</string>
+    <string name="erase_sim_dialog_text" msgid="3982216582200709197">"‏سيؤدي محو بيانات شريحة eSIM هذه إلى إزالة خدمة \"<xliff:g id="CARRIER_NAME_A">%1$s</xliff:g>\" من هذا الجهاز، ولن يتم إلغاء خدمة \"<xliff:g id="CARRIER_NAME_B">%1$s</xliff:g>\". لطلب شريحة eSIM جديدة، عليك التواصل مع مشغّل شبكة الجوّال."</string>
     <string name="erase_sim_confirm_button" msgid="8309115684335320541">"محو البيانات"</string>
     <string name="erasing_sim" msgid="4237180547590463930">"‏جارٍ محو بيانات شريحة eSIM…"</string>
     <string name="erase_sim_fail_title" msgid="1445700500168357303">"‏يتعذّر محو بيانات شريحة eSIM"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"قراءة المزيد"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"تشغيل التطبيق في وضع التوافق مع حجم الصفحة"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"عند التفعيل، سيتم إيقاف التطبيق وتشغيله في وضع التوافق مع حجم الصفحة على جهاز يعرض الصفحة بحجم 16 كيلوبايت."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"‏إيقاف برنامج Android Open Accessory الخفي في مساحة المستخدم"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"‏يؤدي هذا الإجراء إلى إيقاف عملية إدارة الاتصالات من خلال برنامج Android Open Accessory الخفي في مساحة المستخدم. يجب إعادة تشغيل الجهاز لتطبيق هذه الإعدادات."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"‏يجب إعادة التشغيل لتطبيق التغييرات على برنامج Android Open Accessory الخفي في مساحة المستخدم."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"هل المطلوب إيقاف التطبيق؟"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"سيتم إيقاف التطبيق لتنفيذ إعداد التوافق مع حجم الصفحة."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"تعذَّر تحديث النواة. يُرجى التحقَّق من وجود أي تحديثات معلّقة وتثبيتها."</string>
@@ -5784,9 +5776,21 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"ميزة \"الحماية من شبكات الجيل الثاني\" مفعَّلة"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"يمكنك إيقاف هذا الخيار في \"الإعدادات\"، ولكن شبكة الجيل الثاني أقل أمانًا وقد تعرّض بياناتك للخطر"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"الإعدادات"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"جميع الخدمات"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"إظهار الوصول إلى الحافظة"</string>
-    <string name="show_clip_access_notification_summary" msgid="474090757777203207">"إظهار رسالة عندما يصل التطبيق إلى نص أو صور أو محتوى آخر تم نسخه"</string>
+    <string name="show_clip_access_notification_summary" msgid="474090757777203207">"عرض رسالة عندما يصل التطبيق إلى نص أو صور أو محتوى آخر نسخته"</string>
     <string name="all_apps" msgid="3054120149509114789">"جميع التطبيقات"</string>
     <string name="request_manage_bluetooth_permission_dont_allow" msgid="8798061333407581300">"عدم السماح"</string>
     <string name="virtual_device_connected" msgid="6082030549955977794">"متّصل"</string>
@@ -5865,9 +5869,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{التطبيقات التي تم تثبيتها خلال آخر شهر}zero{التطبيقات التي تم تثبيتها خلال آخر # شهر}two{التطبيقات التي تم تثبيتها خلال آخر شهرَين}few{التطبيقات التي تم تثبيتها خلال آخر # شهور}many{التطبيقات التي تم تثبيتها خلال آخر # شهرًا}other{التطبيقات التي تم تثبيتها خلال آخر # شهر}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{التطبيقات التي تم تثبيتها قبل أكثر من شهر واحد}zero{التطبيقات التي تم تثبيتها قبل أكثر من # شهر}two{التطبيقات التي تم تثبيتها قبل أكثر من شهرَين}few{التطبيقات التي تم تثبيتها قبل أكثر من # شهور}many{التطبيقات التي تم تثبيتها قبل أكثر من # شهرًا}other{التطبيقات التي تم تثبيتها قبل أكثر من # شهر}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"الاطّلاع على محتوى الشاشة"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"يمكنك اختيار ما إذا كان بإمكان هذا التطبيق المساهمة بمعلومات لإنشاء اقتراحات"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"نسبة العرض إلى الارتفاع"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"جرِّب نسبة عرض إلى ارتفاع جديدة لعرض هذا التطبيق في حال لم يكن مصمّمًا ليلائم \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"جرِّب نسبة عرض إلى ارتفاع جديدة لعرض هذا التطبيق في حال لم يكن مصمّمًا ليلائم \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\". قد لا تتوافق بعض التطبيقات مع نِسب عرض إلى ارتفاع محدَّدة."</string>
@@ -6128,8 +6133,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"فلترة التطبيقات استنادًا إلى مدى ملاءمة محتواها"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"قد يختلف تقييم التطبيق من متجر إلى آخر، حسب النهج الذي يتبعه كل متجر."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"فلترة التطبيقات حسب تقييمات المحتوى"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"المدة القصوى لاستخدام التطبيقات"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"فلاتر محتوى الويب"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"فلاتر المواقع الإلكترونية، حظر المواقع الإلكترونية، فلاتر المتصفّح، حظر المواقع الإلكترونية التي تتضمّن محتوى فاضحًا، فلترة المواقع الإلكترونية، حظر نتائج البحث، فلترة نتائج البحث الفاضحة، قيود المحتوى"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"المواقع الإلكترونية"</string>

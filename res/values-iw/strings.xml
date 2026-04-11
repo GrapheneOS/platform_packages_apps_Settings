@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"כיבוי אוטומטי בשעה <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"יושבת אוטומטית לאחר שעת השינה"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"התכונה תכבה כשהמצב <xliff:g id="ID_1">%1$s</xliff:g> יסתיים"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"העיצוב הכהה משתמש ברקע שחור כדי להאריך את חיי הסוללה. הפעלת העיצוב הכהה תתחיל לאחר כיבוי המסך והפעלתו מחדש."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"אפשר להשתמש ברקע כהה כדי שיהיה נוח יותר לצפות במסך וכדי לצמצם את השימוש בסוללה במסכים מסוימים. אם הגדרת לוח זמנים, העיצוב ישתנה אחרי שהמסך יכבה."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"העיצוב הכהה פועל כרגע בהתאם ללוח הזמנים של מצב שעת השינה"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"הגדרות של מצב שעת השינה"</string>
@@ -1514,28 +1513,24 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"הקוד הסודי לא התקבל"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"דרישה להקליד קוד סודי כדי להשתמש בטלפון"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏הקוד הסודי של כרטיס ה-SIM מנוהל על ידי Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"נדרש קוד סודי כדי להשתמש בטלפון"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏כדי להשתמש בהגנה אוטומטית על כרטיס ה-SIM, צריך להגדיר נעילת מסך. כרגע אפשר להשתמש רק בהגנה ידנית"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"‏כדי לנעול את כרטיס ה-SIM צריך קוד אימות"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
     <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"‏כדי לבטל את נעילת כרטיס ה-SIM צריך קוד אימות"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"שימוש בברירת מחדל של הספק"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"‏בחירת מצב ההגנה של כרטיס ה-SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ידני"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"‏אוטומטי (מנוהל על ידי Android)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"‏הגדרת קוד אימות חדש לכרטיס SIM"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"‏קוד האימות של כרטיס ה-SIM צריך להיות בין 4 ל-8 ספרות"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏צריך להקליד שוב את קוד האימות של כרטיס ה-SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏הקודים הסודיים לא תואמים. צריך לאשר את הקוד הסודי החדש של כרטיס ה-SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"הקוד הסודי שגוי. מספר הניסיונות שנשארו: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
     <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"‏צריך להקליד קוד אימות לכרטיס ה-SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏החריץ של כרטיס ה-SIM הראשון"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏החריץ של כרטיס ה-SIM השני"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"להשתמש ב-<xliff:g id="CARRIER">%1$s</xliff:g> בשביל חבילת גלישה?"</string>
@@ -1631,8 +1626,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"‏המערכת כוללת קבצים שמשמשים להפעלת גרסה <xliff:g id="VERSION">%s</xliff:g> של Android"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"האחסון כולל את המטמון וקבצים זמניים אחרים שדרושים למערכת ההפעלה שלך. נפח האחסון המנוצל משתנה עם הזמן."</string>
     <string name="storage_system_label" msgid="8320948583086758295">"מערכת"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"‏רק אדמינים יכולים לפרמט כרטיסי SD"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"פרמוט <xliff:g id="NAME">^1</xliff:g> מתבצע…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"אין להסיר את <xliff:g id="NAME">^1</xliff:g> במהלך הפרמוט."</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"הפירמוט של <xliff:g id="NAME">^1</xliff:g> הושלם"</string>
@@ -1794,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"השימוש ברשת"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"שיתוף אינטרנט דרך אתרנט"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"עריכה"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"‏בעזרת נקודה לשיתוף אינטרנט (Hotspot) ושיתוף אינטרנט בין מכשירים (tethering), אפשר לתת למכשירים אחרים להתחבר לאינטרנט דרך חבילת הגלישה. יש גם אפליקציות ליצירת נקודת אינטרנט ולשיתוף תוכן בין מכשירים שנמצאים בקרבת מקום."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"‏נקודה לשיתוף אינטרנט (Hotspot) ושיתוף אינטרנט בין מכשירים (tethering) מאפשרים למכשירים אחרים להתחבר לאינטרנט דרך חיבור ה-Wi-Fi או חבילת הגלישה שלך. יש גם אפליקציות שמאפשרות ליצור נקודה לשיתוף אינטרנט ולשתף תכנים עם מכשירים קרובים."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"עזרה"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"רשתות סלולריות"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"‏אפליקציית SMS"</string>
@@ -3624,7 +3616,7 @@
     <string name="color_purple" msgid="6603701972079904843">"סגול"</string>
     <string name="sim_status_title" msgid="6188770698037109774">"‏סטטוס SIM"</string>
     <string name="sim_status_title_sim_slot" msgid="8727408941064901486">"‏סטטוס כרטיס SIM מספר %1$d"</string>
-    <string name="sim_signal_strength" msgid="6351052821700294501">"‏<xliff:g id="DBM">%1$d</xliff:g> ‎dBm ‏<xliff:g id="ASU">%2$d</xliff:g> ‎asu"</string>
+    <string name="sim_signal_strength" msgid="6351052821700294501">"‏‪<xliff:g id="DBM">%1$d</xliff:g> ‎dBm ‏<xliff:g id="ASU">%2$d</xliff:g> ‎asu"</string>
     <string name="sim_notification_title" msgid="6839556577405929262">"‏כרטיסי ה-SIM שונו"</string>
     <string name="sim_notification_summary" msgid="5593339846307029991">"יש ללחוץ כדי להגדיר"</string>
     <string name="sim_calls_ask_first_prefs_title" msgid="3077694594349657933">"אני רוצה לבחור בכל פעם"</string>
@@ -3841,7 +3833,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{אין}=1{הוגדר לוח זמנים אחד}one{הוגדרו # לוחות זמנים}two{הוגדרו # לוחות זמנים}other{הוגדרו # לוחות זמנים}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"נא לא להפריע"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"מצבים"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"התכונה הזו מאפשרת להגדיר מצבים לשינה, עבודה, נהיגה ופעולות נוספות, וכך להפחית את הסחות הדעת"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"התכונה הזו עוזרת לך לצמצם הסחות דעת בעזרת מצבים לשינה, עבודה, נהיגה ועוד"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"יצירת מצב"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"קבלת התראות רק מאפליקציות ומאנשים חשובים"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"הגדרת לוח זמנים"</string>
@@ -3986,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"סיכומי התראות"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"קבלת תקצירים מהירים של הודעות ארוכות"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"כל האפליקציות הרלוונטיות משתמשות כרגע בסיכומי התראות"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"התראות חכמות"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"‏סיכומים, כלי ארגון ותכונות אחרות מבוססות-AI"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"‏סיכומים, כלי ארגון ותכונות אחרות מבוססות-AI"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"שימוש בהתראות חכמות"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"הכלי לארגון ההתראות"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"קיבוץ והדגשה של התראות"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"קיבוץ התראות בעדיפות נמוכה והדגשת התראות דחופות"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"שימוש בכלי לארגון ההתראות"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"קיבוץ התראות בעדיפות נמוכה"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"כללי התראות"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"התאמה אישית של התנהגות ההתראות"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"הדגשת התראות תלויות-זמן"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"אין אפליקציות שפטורות מהכלל הזה"</string>
     <string name="live_notifications" msgid="4650406646292963831">"התראות בזמן אמת"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"עדכונים בזמן אמת"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"הצגת התראות פעילות ותלויות-זמן בשורת הסטטוס ובמסך הנעילה"</string>
@@ -4170,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"אוטומטי"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"תמיד להרחיב"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"אף פעם לא להרחיב"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"ניהול אפליקציות של תוכן חשוב"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"הפעלה באפליקציות של פרופיל העבודה"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"‏תשתיות ל-VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"‏לא התקבלו בקשות מאפליקציות מותקנות לפעול כשירותי סיוע של VR."</string>
@@ -4597,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"מצלמת אינטרנט ואספקת חשמל"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"מכשיר לא ידוע של <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"מכשיר לא ידוע [<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>:‫<xliff:g id="VENDOR_ID">%1$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"פרטי המכשיר"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"בדיקה ברקע"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"שימוש בטקסט המופיע במסך"</string>
@@ -4675,8 +4658,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"אי אפשר להשתמש באינטראקציה אוטומטית עם התוכן במסך באפליקציה <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"רק העוזר האישי שמוגדר כברירת מחדל יכול להשתמש באינטראקציה אוטומטית עם התוכן במסך"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"שינוי העוזר הדיגיטלי"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"האפליקציות האלה יכולות לראות את תוכן המסך של אפליקציות שנתת להן הרשאה לעזור לך במשימות, וגם לקיים איתו אינטראקציה."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"לא התקנת אף אפליקציה שיכולה להשתמש באינטראקציה אוטומטית עם התוכן במסך"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"האפליקציות האלה יכולות לראות את תוכן המסך של <xliff:g id="ID_1">%1$s</xliff:g> ולקיים איתו אינטראקציה כדי לעזור לך במשימות."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"התראות במסך מלא"</string>
@@ -4916,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"‏‫SMS פרימיום"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"כבוי"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"מחובר אל <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"מחובר לכמה התקנים"</string>
     <string name="demo_mode" msgid="6566167465451386728">"מצב הדגמה בממשק המשתמש של המערכת"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"עיצוב כהה"</string>
@@ -5546,7 +5532,7 @@
     <string name="hwui_force_dark_summary" msgid="6515748781487952769">"כל האפליקציות יפעלו במצב כהה כברירת מחדל"</string>
     <string name="privacy_dashboard_title" msgid="6845403825611829558">"פרטיות"</string>
     <string name="privacy_dashboard_summary" msgid="5775090172422786808">"הרשאות, פעילות בחשבון, מידע אישי"</string>
-    <string name="privacy_controls_title" msgid="1383047169455206604">"פקדים"</string>
+    <string name="privacy_controls_title" msgid="1383047169455206604">"אמצעי בקרה"</string>
     <string name="contextual_card_dismiss_remove" msgid="8636557343011606722">"הסרה"</string>
     <string name="contextual_card_dismiss_keep" msgid="440516181066490747">"שמירה"</string>
     <string name="contextual_card_dismiss_confirm_message" msgid="6434344989238055188">"להסיר את ההצעה הזו?"</string>
@@ -5617,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"עוד פרטים"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"הפעלת האפליקציה במצב של תאימות לגודל הדף"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"‏במכשיר עם גודל דף של 16KB, פעילות האפליקציה תיעצר והיא תפעל שוב במצב תאימות."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"‏השבתת Userspace AOA"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"‏האפשרות הזו מונעת מהדימון (daemon) של Android Open Accessory במרחב המשתמשים לנהל חיבורים. כדי שהשינוי ייכנס לתוקף, נדרשת הפעלה מחדש."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"‏כדי שהשינויים ב-daemon של Userspace Android Open Accessory ייכנסו לתוקף, נדרשת הפעלה מחדש של המכשיר."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"לעצור את האפליקציה?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"פעילות האפליקציה תופסק כדי להחיל את הגדרת התאימות לגודל הדף."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"עדכון הליבה נכשל. צריך לבדוק אם יש עדכונים שעדיין לא הותקנו ולהתקין אותם."</string>
@@ -5790,6 +5773,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"‏ההגנה ברשתות 2G מופעלת"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"‏אפשר להשבית את האפשרות הזו בהגדרות, אבל רשת 2G היא פחות מאובטחת ועלולה לסכן את הנתונים שלך"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"להגדרות"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"כל השירותים"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"הצגת גישה ללוח העריכה"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"הצגת הודעה כשאפליקציות ניגשות לטקסט, לתמונות או לתכנים אחרים שהעתקת"</string>
@@ -5871,9 +5866,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{אפליקציות שהותקנו במהלך החודש האחרון}one{אפליקציות שהותקנו במהלך # החודשים האחרונים}two{האפליקציות הותקנו במהלך החודשיים האחרונים}other{אפליקציות שהותקנו במהלך # החודשים האחרונים}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{האפליקציות הותקנו לפני יותר מחודש אחד (#)}one{האפליקציות הותקנו לפני יותר מ-# חודשים}two{האפליקציות הותקנו לפני יותר מחודשיים (#)}other{האפליקציות הותקנו לפני יותר מ-# חודשים}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"גישה למסך"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"אפשר לבחור אם האפליקציה הזו יכולה לתרום מידע שישמש ליצירת הצעות"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"יחס גובה-רוחב"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש. יש אפליקציות שלא עובדות טוב ביחסי גובה-רוחב מסוימים."</string>
@@ -6134,8 +6130,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"סינון אפליקציות לפי סיווג התוכן"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"כל חנות מסווגת את התוכן בצורה שונה. סיווג האפליקציה עשוי להיות שונה בין החנויות."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"סינון אפליקציות לפי סיווגי תוכן"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"הגבלת זמן השימוש באפליקציות"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"מסנני תוכן מהאינטרנט"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"מסנני אתרים, חסימת אתרים, מסנני דפדפן, חסימת אתרים בוטים, סינון אתרים, חסימת תוצאות חיפוש, סינון תוצאות חיפוש בוטות, הגבלות תוכן"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"אתרים"</string>

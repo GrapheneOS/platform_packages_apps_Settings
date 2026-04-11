@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"將於<xliff:g id="ID_1">%1$s</xliff:g> 自動關閉"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"將於就寢時間結束後自動關閉"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"<xliff:g id="ID_1">%1$s</xliff:g>結束時關閉"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"深色主題可針對某些畫面套用黑色背景，藉此延長電池續航力。這項功能會保持開啟狀態，直到螢幕關閉為止。"</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"使用深色背景可讓你更舒適地觀看螢幕，顯示某些畫面時還可減少電池用量。如果已設定時間表，主題會在螢幕關閉時變更。"</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"目前依照就寢模式時間表開啟或關閉深色主題"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"就寢模式設定"</string>
@@ -1514,28 +1513,24 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"無法取得 PIN 碼"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"必須輸入 PIN 碼才能使用手機"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"由 Android 管理 SIM 卡 PIN 碼"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"必須輸入 PIN 碼才能使用手機"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"必須設定螢幕鎖定才能啟用自動 SIM 卡防護功能，目前只能使用手動防護"</string>
-    <!-- no translation found for provide_current_sim_pin_title (6702084860551544121) -->
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"輸入 PIN 碼即可啟用 SIM 卡鎖定功能"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
     <skip />
-    <!-- no translation found for provide_current_sim_pin (8308204665124223888) -->
-    <skip />
-    <!-- no translation found for turn_off_manual_sim_pin_title (6463278440302842162) -->
-    <skip />
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"輸入 PIN 碼即可關閉 SIM 卡鎖定功能"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"使用電信業者預設值"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"選擇 SIM 卡防護模式"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"手動"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"自動 (Android 管理)"</string>
-    <!-- no translation found for provide_new_sim_pin_title (5888512981057253500) -->
-    <skip />
-    <!-- no translation found for provide_new_sim_pin (6135811999970321977) -->
-    <skip />
-    <!-- no translation found for confirm_new_sim_pin_title (5725484600354572377) -->
-    <skip />
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"設定新的 SIM 卡 PIN 碼"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡 PIN 碼須為 4 至 8 位數"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新輸入 SIM 卡 PIN 碼"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN 碼不相符。確認新的 SIM 卡 PIN 碼。"</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN 碼錯誤，可再試 <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> 次"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (7302389904411211171) -->
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
     <skip />
+    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"請輸入 SIM 卡的 PIN 碼"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一個 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二個 SIM 卡插槽"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"要使用「<xliff:g id="CARRIER">%1$s</xliff:g>」的行動數據網路嗎？"</string>
@@ -1631,8 +1626,7 @@
     <string name="storage_detail_dialog_system" msgid="7461009051858709479">"「系統」中包含用來執行 Android <xliff:g id="VERSION">%s</xliff:g> 版的檔案"</string>
     <string name="storage_other_files_detail_dialog_system" msgid="8241153880150866635">"這包括快取檔案，以及作業系統所需的其他暫存檔案。儲存空間的實際用量可能會隨時間變化。"</string>
     <string name="storage_system_label" msgid="8320948583086758295">"系統"</string>
-    <!-- no translation found for storage_wizard_guest (2037852883760323395) -->
-    <skip />
+    <string name="storage_wizard_guest" msgid="2037852883760323395">"只有管理員可以格式化 SD 卡"</string>
     <string name="storage_wizard_format_progress_title" msgid="9170393018855949774">"正在格式化「<xliff:g id="NAME">^1</xliff:g>」…"</string>
     <string name="storage_wizard_format_progress_body" msgid="1044024044955390417">"請勿在 <xliff:g id="NAME">^1</xliff:g>格式化時將其移除。"</string>
     <string name="storage_wizard_ready_title" msgid="3631022511474086605">"<xliff:g id="NAME">^1</xliff:g>格式化完成"</string>
@@ -1794,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"網路用量"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"乙太網路共用"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"修改"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"使用無線基地台和網路共用功能分享行動數據連線，讓其他裝置連上網際網路。應用程式也能建立無線基地台，與鄰近裝置分享內容。"</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"使用熱點和網路共用功能，讓其他裝置能夠透過你的 Wi-Fi 或行動數據連線連上網際網路。應用程式也可以建立熱點，與鄰近的裝置分享內容。"</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"說明"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"行動網路"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"訊息應用程式"</string>
@@ -2199,7 +2191,7 @@
     <string name="mouse_swap_primary_button" msgid="4798006242525441304">"調換滑鼠主按鈕"</string>
     <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"將滑鼠左鍵做為右鍵使用"</string>
     <string name="mouse_pointer_acceleration" msgid="388336576055293329">"游標加速"</string>
-    <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"滑鼠移動得越快，游標就移動得越遠"</string>
+    <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"滑鼠動得越快，游標就移得越遠"</string>
     <string name="mouse_key_main_page_title" msgid="8051692181770475257">"「<xliff:g id="KEYBOARD_NAME">%s</xliff:g>」的滑鼠按鍵"</string>
     <string name="mouse_keys_directional_summary" msgid="4579525566659216785">"使用「<xliff:g id="DIRECTIONAL_LABEL">%s</xliff:g>」鍵移動滑鼠游標"</string>
     <string name="mouse_keys_click_summary" msgid="8271700153598258484">"按下「<xliff:g id="CLICK_LABEL">%s</xliff:g>」鍵代表點選滑鼠主要按鍵"</string>
@@ -3986,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"通知摘要"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"快速掌握長訊息的重點"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"所有適用的應用程式目前都使用通知摘要"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"通知智慧服務"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"摘要、整理工具和其他 AI 功能"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"摘要、整理工具和其他 AI 功能"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"使用通知智慧服務"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"通知整理工具"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"將通知歸類並醒目顯示"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"將優先順序較低的通知歸類，並醒目顯示緊急通知"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"使用通知整理工具"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"將優先順序較低的通知歸類"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"通知規則"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"自訂通知行為"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"醒目顯示具時效性的通知"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"所有應用程式都必須遵守這項規則"</string>
     <string name="live_notifications" msgid="4650406646292963831">"即時通知"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"即時更新"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"在狀態列和螢幕鎖定畫面上顯示持續且具時效性的通知"</string>
@@ -4092,7 +4071,7 @@
     <string name="important_conversations_summary" msgid="3184022761562676418">"顯示在對話部分的頂端"</string>
     <string name="other_conversations" msgid="551178916855139870">"非重要對話"</string>
     <string name="other_conversations_summary" msgid="3487426787901236273">"你已變更的對話"</string>
-    <string name="recent_conversations" msgid="471678228756995274">"最近的對話"</string>
+    <string name="recent_conversations" msgid="471678228756995274">"近期對話"</string>
     <string name="conversation_settings_clear_recents" msgid="8940398397663307054">"清除近期對話"</string>
     <string name="recent_convos_removed" msgid="2122932798895714203">"已移除近期對話"</string>
     <string name="recent_convo_removed" msgid="8686414146325958281">"對話已移除"</string>
@@ -4170,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"自動"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"一律展開"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"一律不展開"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"管理適用醒目顯示功能的應用程式"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"套用到工作資料夾應用程式"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR 小幫手服務"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"沒有任何已安裝的應用程式要求以 VR 小幫手服務的形式執行。"</string>
@@ -4597,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"網路攝影機和供電"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"來自「<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>」的不明裝置"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"不明裝置 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"裝置詳細資料"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"背景檢查"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"使用畫面中的文字"</string>
@@ -4675,8 +4658,7 @@
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"「<xliff:g id="ID_1">%1$s</xliff:g>」無法使用螢幕自動化功能"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"只有預設數位助理可以使用螢幕自動化功能"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"變更數位助理"</string>
-    <!-- no translation found for computer_control_automation_agent_list_header (473887676771937870) -->
-    <skip />
+    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"這些應用程式可查看你允許的應用程式畫面，並與其內容互動，協助你完成工作。"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"你尚未安裝任何可使用螢幕自動化的應用程式"</string>
     <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"這些應用程式可以查看「<xliff:g id="ID_1">%1$s</xliff:g>」的畫面，並與當中的內容互動，協助你完成工作。"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"全螢幕通知"</string>
@@ -4916,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"付費簡訊"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"關閉"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"已連線到「<xliff:g id="ID_1">%1$s</xliff:g>」"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"已連線到多個裝置"</string>
     <string name="demo_mode" msgid="6566167465451386728">"系統 UI 展示模式"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"深色主題"</string>
@@ -5187,7 +5173,7 @@
     <string name="credman_confirmation_change_provider_positive_button" msgid="7732302992885116967">"變更"</string>
     <string name="credman_limit_error_msg_title" msgid="1525814645803612135">"最多只能開啟 5 項服務"</string>
     <string name="credman_limit_error_msg" msgid="2521803280130310063">"如要新增其他服務，請先關閉至少 1 項服務"</string>
-    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"選擇你想使用的服務，以便儲存登入及自動填入建議的資料。如果也想收到其他服務提供的建議，請開啟相關服務。"</string>
+    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"選擇偏好服務，用來儲存登入及自動填入建議的資料。如果也想收到其他服務提供的建議，請在下方開啟。"</string>
     <string name="credman_enable_confirmation_message" msgid="8407841892310870169">"「%1$s」會根據畫面內容判斷要自動填入的資訊。"</string>
     <string name="credman_error_message_title" msgid="4099557206946333568">"密碼、密碼金鑰和資料服務限制"</string>
     <string name="credman_error_message" msgid="8334797097200415449">"一次最多可選取 5 個密碼、密碼金鑰和資料服務。如要新增其他服務，請先停用其中一項服務。"</string>
@@ -5617,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"閱讀完整內容"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"以頁面大小相容模式執行應用程式"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"切換之後，系統將停止應用程式，並以 16 KB 裝置上的頁面大小相容模式執行。"</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"停用 Userspace AOA"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"停止讓 Userspace Android Open Accessory Daemon 管理連線。必須重新啟動裝置，設定才會生效。"</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"必須重新啟動，Userspace Android Open Accessory Daemon 的變更才會生效。"</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"要停止應用程式嗎？"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"系統將停止應用程式，以套用頁面大小相容設定。"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"無法更新核心，請查看並安裝所有待處理的更新。"</string>
@@ -5789,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G 網路安全防護功能已開啟"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"你可以前往「設定」關閉這項功能，但 2G 網路安全性較低，資料恐有風險"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"設定"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"所有服務"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"顯示剪貼簿存取通知"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"系統會在應用程式存取你複製的文字、圖片或其他內容時顯示通知訊息"</string>
@@ -5870,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{過去 # 個月內安裝的應用程式}other{過去 # 個月內安裝的應用程式}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{超過 # 個月前安裝的應用程式}other{超過 # 個月前安裝的應用程式}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"螢幕存取權"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"選擇這個應用程式能否提供資訊，用於生成建議"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"顯示比例"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試新比例"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試其他比例。部分應用程式可能未針對某些顯示比例完成最佳化調整。"</string>
@@ -6133,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"根據內容級別篩選應用程式"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"各商店的內容分級標準不同，因此應用程式在不同商店的內容分級可能有差異。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"依內容分級篩選應用程式"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"應用程式使用限制"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"網路內容篩選器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"網站篩選器, 封鎖網站, 瀏覽器篩選器, 封鎖露骨內容網站, 篩選網站, 封鎖搜尋結果, 篩選露骨搜尋結果, 內容限制"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"網站"</string>
@@ -6189,7 +6184,7 @@
     <string name="app_security_subpage_title" msgid="397183486243670441">"應用程式安全性"</string>
     <string name="device_unlock_subpage_title" msgid="8619367783572270468">"裝置解鎖"</string>
     <string name="account_security_subpage_title" msgid="3676085534746127966">"帳戶安全性"</string>
-    <string name="device_finders_subpage_title" msgid="2635718540485825070">"遺失裝置額外保固方案"</string>
+    <string name="device_finders_subpage_title" msgid="2635718540485825070">"裝置遺失防護"</string>
     <string name="system_and_updates_subpage_title" msgid="5274185686741552322">"系統與更新"</string>
     <string name="location_settings" msgid="6833222354060094170">"位置資訊存取權"</string>
     <string name="location_settings_subtitle" msgid="8471780117911010030">"查看可存取位置資訊的應用程式與服務"</string>
@@ -6226,7 +6221,7 @@
     <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"收合已關閉的警告"</string>
     <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"查看已關閉的警告"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"要關閉這個警示嗎？"</string>
-    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"請隨時查看安全性與隱私權設定，上網更安全"</string>
+    <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"請隨時查看安全性與隱私權設定，上網更安⁠全"</string>
     <string name="safety_center_resolved_issue_fallback" msgid="223765674640909183">"動作已完成"</string>
     <string name="safety_center_qs_page_landing" msgid="1024103851758565938">"安全性與隱私快速設定"</string>
     <string name="privacy_controls_qs" msgid="1774718598801606190">"你的隱私權控制項"</string>

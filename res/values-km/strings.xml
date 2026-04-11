@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"នឹងបិទដោយស្វ័យប្រវត្តិនៅម៉ោង <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"នឹងបិទដោយស្វ័យប្រវត្តិ បន្ទាប់ពីម៉ោងគេង"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"នឹងបិទ នៅពេល<xliff:g id="ID_1">%1$s</xliff:g>បញ្ចប់"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"រចនាប័ទ្មងងឹត​ប្រើផ្ទៃខាងក្រោយ​ពណ៌ខ្មៅ ដើម្បីជួយ​រក្សាថាមពលថ្ម​ឱ្យនៅបានយូរ​ជាងមុន​នៅលើអេក្រង់​មួយចំនួន។ កាលវិភាគ​រចនាប័ទ្មងងឹត​រង់ចាំបើក រហូតទាល់តែ​អេក្រង់​របស់អ្នក​ត្រូវបានបិទ។"</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"ប្រើផ្ទៃខាងក្រោយងងឹត ដើម្បីធ្វើឱ្យអេក្រង់របស់អ្នកកាន់តែស្រួលក្នុងការមើល និងកាត់បន្ថយការប្រើប្រាស់ថ្មនៅលើអេក្រង់មួយចំនួន។ ទម្រង់រចនារបស់អ្នកនឹងផ្លាស់ប្ដូរ នៅពេលអេក្រង់បិទ ប្រសិនបើអ្នកមានកាលវិភាគ។"</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"បច្ចុប្បន្ន រចនាប័ទ្ម​ងងឹត​កំពុងអនុវត្តតាម​កាលវិភាគមុខងារ​ម៉ោងគេងរបស់អ្នក"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"ការកំណត់​មុខងារ​ម៉ោង​គេង"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"មិនអាចយកកូដ PIN បានទេ"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"តម្រូវឱ្យផ្ដល់​កូដ PIN ដើម្បី​ប្រើ​ទូរសព្ទ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"កូដ PIN របស់ស៊ីមដែលគ្រប់គ្រងដោយ Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"តម្រូវឱ្យផ្ដល់កូដ PIN ដើម្បីប្រើទូរសព្ទ"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"តម្រូវឱ្យមានអេក្រង់ចាក់សោសម្រាប់ការការពារស៊ីមដោយស្វ័យប្រវត្តិ ឥឡូវនេះមានតែការការពារដោយផ្ទាល់ដៃប៉ុណ្ណោះ"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"បញ្ចូលកូដ PIN ដើម្បីបើកការចាក់សោស៊ីម"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នក ដើម្បីបន្ត"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"បញ្ចូលកូដ PIN ដើម្បីបិទការចាក់សោស៊ីម"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ប្រើលំនាំដើមរបស់ក្រុមហ៊ុន​សេវាទូរសព្ទ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ជ្រើសរើសមុខងារការពារស៊ីម"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"កូដ PIN របស់ស៊ីមត្រូវតែមាន 4 ទៅ 8 ខ្ទង់"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នកឡើងវិញ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"កូដ PIN មិន​ត្រូវគ្នាទេ។ សូមបញ្ជាក់កូដ PIN ស៊ីមថ្មី។"</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"កូដ PIN ខុស។ នៅសល់​ការព្យាយាម៖ <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g> ដង"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"បញ្ចូលកូដ PIN សម្រាប់ស៊ីមកាត"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"រន្ធស៊ីមកាតទីមួយ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"រន្ធស៊ីមកាតទីពីរ"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"ការប្រើប្រាស់​បណ្ដាញ"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"ការ​ភ្ជាប់អ៊ីសឺរណិត"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"កែប្រែ"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"ប្រើហតស្ប៉ត និងការ​ភ្ជាប់ ដើម្បីផ្តល់អ៊ីនធឺណិតដល់ឧបករណ៍ផ្សេងទៀតតាមរយៈការតភ្ជាប់ទិន្នន័យរបស់អ្នក។ កម្មវិធីក៏អាចបង្កើតហតស្ប៉ត ដើម្បីចែករំលែកខ្លឹមសារជាមួយឧបករណ៍ដែលនៅជិតផងដែរ។"</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"ប្រើ​ហតស្ប៉ត និង​ការភ្ជាប់ ដើម្បី​ផ្តល់​អ៊ីនធឺណិត​ដល់​ឧបករណ៍​ផ្សេងទៀត​តាមរយៈ​ការតភ្ជាប់ Wi-Fi ឬ​ទិន្នន័យ​ទូរសព្ទ​ចល័ត​របស់​អ្នក។ កម្មវិធី​ក៏​អាច​បង្កើត​ហតស្ប៉ត ដើម្បី​ចែករំលែក​ខ្លឹមសារ​ជាមួយ​ឧបករណ៍​ដែល​នៅជិត​បាន​ផងដែរ។"</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"ជំនួយ"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"បណ្ដាញទូរសព្ទចល័ត"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"កម្មវិធីផ្ញើសារ SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"ការសង្ខេបការ​ជូនដំណឹង"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"ទទួលបានការសង្ខេបខ្លីៗអំពីសារវែងៗ"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"បច្ចុប្បន្ន កម្មវិធីដែលពាក់ព័ន្ធទាំងអស់កំពុងប្រើការសង្ខេបការជូនដំណឹង"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"ភាពឆ្លាតវៃក្នុងការជូនដំណឹង"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"ការសង្ខេប ឧបករណ៍រៀបចំ និងមុខងារ AI ផ្សេងទៀត"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"ការសង្ខេប ឧបករណ៍រៀបចំ និងមុខងារ AI ផ្សេងទៀត"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"ប្រើភាពឆ្លាតវៃក្នុងការជូនដំណឹង"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"មុខងាររៀបចំការ​ជូនដំណឹង"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"ដាក់ជាក្រុម និងរំលេចការជូនដំណឹង"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"ដាក់ការជូនដំណឹងដែលមានអាទិភាពទាបជាងជាក្រុម និងរំលេចការជូនដំណឹងបន្ទាន់"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"ប្រើមុខងាររៀបចំការ​ជូនដំណឹង"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"ដាក់ការជូនដំណឹងដែលមានអាទិភាពទាបជាងជាក្រុម"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"វិធាន​ក្នុង​ការជូនដំណឹង"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"ប្ដូរ​សកម្មភាព​ជូនដំណឹង​តាមបំណង"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"រំលេចការជូនដំណឹងឱ្យ​យកចិត្តទុកដាក់ជាបន្ទាន់"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"មិនមានកម្មវិធីដែលត្រូវបានលើកលែងពីវិធាននេះទេ"</string>
     <string name="live_notifications" msgid="4650406646292963831">"ការជូនដំណឹងបន្តផ្ទាល់"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"ព័ត៌មាន​បន្តផ្ទាល់"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"បង្ហាញការជូនដំណឹងទាន់ពេល និងបន្តបន្ទាប់នៅលើរបារ​ស្ថានភាព និងអេក្រង់ចាក់សោ"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ស្វ័យប្រវត្តិ"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"ពង្រីកជានិច្ច"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"កុំពង្រីកឱ្យសោះ"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"គ្រប់គ្រងកម្មវិធីសម្រាប់ការរំលេច"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"ដាក់ប្រើលើកម្មវិធីកម្រងព័ត៌មានការងារ"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"សេវាកម្មជំនួយ VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"មិនមានកម្មវិធីដែលបានដំឡើងត្រូវបានស្នើឲ្យដំណើរការជាសេវាកម្មជំនួយ VR នោះទេ។"</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"កាមេរ៉ាបណ្ដាញ និងការផ្គត់ផ្គង់ថាមពល"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"ឧបករណ៍ដែលមិនស្គាល់ពី <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ឧបករណ៍​ដែលមិន​ស្គាល់ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"ព័ត៌មានលម្អិត​អំពី​ឧបករណ៍"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"ពិនិត្យផ្ទៃខាងក្រោយ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ប្រើអត្ថបទពីអេក្រង់"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS លំដាប់ខ្ពស់"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"បិទ"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"បាន​ភ្ជាប់ទៅ <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"បានភ្ជាប់​ទៅ​ឧបករណ៍​ច្រើន"</string>
     <string name="demo_mode" msgid="6566167465451386728">"មុខងារ​សាកល្បង​ UI ​ប្រព័ន្ធ"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"ទម្រង់រចនាងងឹត"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"អានបន្ថែម"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ដំណើរការកម្មវិធីដោយប្រើមុខងារត្រូវគ្នានឹងទំហំទំព័រ"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"កម្មវិធីនឹងត្រូវបានបញ្ឈប់ ហើយដំណើរការក្នុងមុខងារត្រូវគ្នានឹងទំហំទំព័រនៅលើឧបករណ៍ 16 KB នៅពេលបិទ/បើក។"</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"បិទ Userspace AOA"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"បញ្ឈប់ដាអេម៉ុន userspace Android Open Accessory ពីការគ្រប់គ្រងការតភ្ជាប់។ តម្រូវឱ្យចាប់ផ្ដើមឡើងវិញ ដើម្បីឱ្យមានប្រសិទ្ធភាព។"</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"តម្រូវឱ្យចាប់ផ្ដើមឡើងវិញ ដើម្បីឱ្យការផ្លាស់ប្ដូរចំពោះដេម៉ុន Userspace Android Open Accessory មានប្រសិទ្ធភាព។"</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"បញ្ឈប់កម្មវិធីឬ?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"កម្មវិធីនឹងត្រូវបានបញ្ឈប់ ដើម្បីអនុវត្តការកំណត់ត្រូវគ្នានឹងទំហំទំព័រ។"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"ការដំឡើងកំណែខឺណែលមិនបានសម្រេចទេ។ សូមពិនិត្យមើល រួចដំឡើងកំណែថ្មីណាមួយដែលកំពុងរង់ចាំ។"</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"ការការពារបណ្ដាញ 2G ត្រូវបានបើក"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"អ្នកអាចបិទមុខងារនេះនៅក្នុងការកំណត់ ប៉ុន្តែ 2G មិនសូវមានសុវត្ថិភាព និងអាចបង្កហានិភ័យដល់ទិន្នន័យរបស់អ្នក"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ការកំណត់"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"សេវាកម្មទាំងអស់"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"បង្ហាញការចូលប្រើឃ្លីបបត"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"បង្ហាញសារ នៅពេលកម្មវិធីចូលប្រើអត្ថបទ រូបភាព ឬខ្លឹមសារផ្សេងទៀតដែលអ្នកបានចម្លង"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}other{កម្មវិធីដែលបានដំឡើង # ខែចុងក្រោយ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}other{កម្មវិធីដែលបានដំឡើង​លើសពី # ខែមុន}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"សិទ្ធិចូលប្រើអេក្រង់"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"ជ្រើសរើសថាតើកម្មវិធីនេះអាចចូលរួមចំណែកផ្ដល់ព័ត៌មាន ដើម្បីបង្កើតការណែនាំឬអត់"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"សមាមាត្រ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"សាកល្បងប្រើ​សមាមាត្រថ្មី ដើម្បីមើលកម្មវិធីនេះ ប្រសិនបើ​វាមិនត្រូវបានរចនាឡើងឱ្យ​ប៉ុនគ្នានឹងទំហំ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> របស់អ្នកទេ"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"សាកល្បងប្រើ​សមាមាត្រថ្មី ដើម្បីមើលកម្មវិធីនេះ ប្រសិនបើ​វាមិនត្រូវបានរចនាឡើងឱ្យ​ប៉ុនគ្នានឹងទំហំ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> របស់អ្នកទេ។ កម្មវិធីមួយចំនួនប្រហែលជាមិនស័ក្ដិសមសម្រាប់សមាមាត្រជាក់លាក់ទេ។"</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ត្រងកម្មវិធីដោយផ្អែកលើចំណាត់ថ្នាក់ខ្លឹមសាររបស់កម្មវិធី"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ហាងនីមួយៗវាយតម្លៃខ្លឹមសារខុសៗគ្នា។ ការវាយតម្លៃរបស់កម្មវិធីអាចខុសៗគ្នាទៅតាមហាង។"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ត្រងកម្មវិធីតាមការធ្វើចំណាត់ថ្នាក់ខ្លឹមសារ"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"រយៈពេលកំណត់ក្នុងការប្រើប្រាស់កម្មវិធី"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"តម្រងខ្លឹមសារលើបណ្ដាញ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"តម្រងគេហទំព័រ, ទប់ស្កាត់គេហទំព័រ, តម្រងកម្មវិធីរុករកតាមអ៊ីនធឺណិត, ទប់ស្កាត់គេហទំព័រស្ដែងជ្រុល, ត្រងគេហទំព័រ, ទប់ស្កាត់លទ្ធផលស្វែងរក, ត្រងលទ្ធផលស្វែងរកស្ដែងជ្រុល, ការរឹតបន្តឹង​ខ្លឹមសារ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"គេហទំព័រ"</string>

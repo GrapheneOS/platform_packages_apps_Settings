@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Θα απενεργοποιείται αυτόματα στις <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Θα απενεργοποιηθεί αυτόματα μετά την ώρα ύπνου"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Θα απενεργοποιηθεί, όταν λήξει η λειτουργία <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Το Σκούρο θέμα χρησιμοποιεί μαύρο φόντο, για να συμβάλλει στην αύξηση της διάρκειας της μπαταρίας σε ορισμένες οθόνες. Τα χρονοδιαγράμματα για το Σκούρο θέμα περιμένουν να σβήσει η οθόνη, για να ενεργοποιηθούν."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Χρησιμοποιήστε σκούρο φόντο για να κάνετε την οθόνη σας πιο άνετη στην όραση και να μειώσετε τη χρήση μπαταρίας σε ορισμένες οθόνες. Εάν έχετε κάποιο πρόγραμμα, το θέμα σας θα αλλάξει όταν απενεργοποιηθεί η οθόνη."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Αυτήν τη στιγμή, το Σκούρο θέμα ακολουθεί το πρόγραμμα της λειτουργίας Ώρα για ύπνο"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Ρυθμίσεις λειτουργίας Ώρα για ύπνο"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Η λήψη του PIN απέτυχε"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Απαιτείται PIN για τη χρήση του τηλεφώνου"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN κάρτας SIM που διαχειρίζεται από το Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Απαιτείται PIN για τη χρήση του τηλεφώνου"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Απαιτείται οθόνη κλειδώματος για την αυτόματη προστασία SIM, προς το παρόν διατίθεται μόνο η μη αυτόματη επιλογή"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Εισαγάγετε PIN για ενερ. κλειδώματος SIM"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Εισαγάγετε το PIN της SIM για να συνεχίσετε"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Εισαγάγετε PIN για απεν. κλειδώματος SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Χρήση προεπιλογής εταιρείας κινητής τηλεφωνίας"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Επιλογή λειτουργίας προστασίας SIM"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Το PIN της SIM πρέπει να αποτελείται από 4 έως 8 ψηφία"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Εισαγάγετε ξανά το PIN της SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Τα PIN δεν ταιριάζουν. Επιβεβαιώστε το νέο PIN της κάρτας SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Λάθος PIN. Προσπάθειες που απομένουν: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Εισαγάγετε έναν κωδικό PIN για την κάρτα SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Υποδοχή πρώτης κάρτας SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Υποδοχή δεύτερης κάρτας SIM"</string>
@@ -1578,7 +1580,7 @@
     <string name="status_data_network_type" msgid="3689772955330665876">"Τύπος δικτύου δεδομένων κινητής τηλεφωνίας"</string>
     <string name="status_voice_network_type" msgid="8700356693062562884">"Τύπος φωνητικού δικτύου κινητής τηλεφωνίας"</string>
     <string name="status_latest_area_info" msgid="8288488664620741734">"Πληροφορίες λειτουργού"</string>
-    <string name="status_data_state" msgid="525196229491743487">"Κατάστ.δικτ.κιν.τηλ."</string>
+    <string name="status_data_state" msgid="525196229491743487">"Κατάστ. δικτ. κιν. τηλ."</string>
     <string name="status_esim_id" msgid="5158916796362809133">"EID"</string>
     <string name="status_service_state" msgid="1693424422121058791">"Κατάσταση υπηρεσίας"</string>
     <string name="status_signal_strength" msgid="7644525712554444359">"Ισχύς σήματος"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Χρήση δικτύου"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Διαμοιρασμός Ethernet"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Τροποποίηση"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Χρησιμοποιήστε το σημείο πρόσβασης Wi-Fi και τον διαμοιρασμό, για να παρέχετε σύνδεση στο διαδίκτυο σε άλλες συσκευές, μέσω της σύνδεσης δεδομένων που χρησιμοποιείτε. Οι εφαρμογές μπορούν επίσης να δημιουργούν ένα σημείο πρόσβασης Wi-Fi, για να μοιράζονται περιεχόμενο με συσκευές σε κοντινή απόσταση."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Χρησιμοποιήστε το σημείο πρόσβασης Wi-Fi και τον διαμοιρασμό, για να παρέχετε σύνδεση στο διαδίκτυο σε άλλες συσκευές, μέσω του δικτύου Wi-Fi ή της σύνδεσης δεδομένων κινητής τηλεφωνίας που χρησιμοποιείτε. Οι εφαρμογές μπορούν επίσης να δημιουργούν ένα σημείο πρόσβασης Wi-Fi, για να μοιράζονται περιεχόμενο με κοντινές συσκευές."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Βοήθεια"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Δίκτυο κινητής τηλεφωνίας"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Εφαρμογή SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Συνόψεις ειδοποιήσεων"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Λήψη σύντομων ανασκοπήσεων για μεγαλύτερα μηνύματα"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Όλες οι σχετικές εφαρμογές χρησιμοποιούν επί του παρόντος συνόψεις ειδοποιήσεων"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Έξυπνες ειδοποιήσεις"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Συνόψεις, διοργανωτής και άλλες λειτουργίες AI"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Συνόψεις, διοργανωτής και άλλες λειτουργίες AI"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Χρήση έξυπνων ειδοποιήσεων"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Διοργανωτής ειδοποιήσεων"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Ομαδοποίηση και επισήμανση ειδοποιήσεων"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Ομαδοποίηση ειδοποιήσεων χαμηλότερης προτεραιότητας και επισήμανση επειγουσών ειδοποιήσεων"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Χρήση του Διοργανωτή ειδοποιήσεων"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Ομαδοποίηση ειδοποιήσεων χαμηλότερης προτεραιότητας"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Κανόνες ειδοποιήσεων"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Προσαρμογή συμπεριφοράς ειδοποιήσεων"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Επισήμανση χρονοευαίσθητων ειδοποιήσεων"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Δεν υπάρχουν εφαρμογές που να εξαιρούνται από αυτόν τον κανόνα"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Ζωντανές ειδοποιήσεις"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Ενημερώσεις σε πραγματικό χρόνο"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Εμφάνιση συνεχών ειδοποιήσεων που εξαρτώνται από την ώρα στη γραμμή κατάστασης και στην οθόνη κλειδώματος"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Αυτόματα"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Να αναπτύσσονται πάντα"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Να μην αναπτύσσονται ποτέ"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Διαχείριση εφαρμογών για επισημάνσεις"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Εφαρμογή σε εφαρμογές του προφίλ εργασίας"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Βοηθητικές υπηρεσίες VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Δεν έχει ζητηθεί η εκτέλεση εγκατεστημένων εφαρμογών ως βοηθητικών υπηρεσιών Εικονικής Πραγματικότητας."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam και παροχή ρεύματος"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Άγνωστη συσκευή από <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Άγνωστη συσκευή [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Λεπτομέρειες συσκευής"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Έλεγχος παρασκηνίου"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Χρήση κειμένου από την οθόνη"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS με επιπλέον χρέωση"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Ανενεργό"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Συνδεδεμένο με <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Σε σύνδεση σε πολλές συσκευές"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Λειτουργία επίδειξης διεπαφής χρήστη συστήματος"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Σκούρο θέμα"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Διαβάστε περισσότερα"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Εκτέλεση εφαρμογής σε λειτουργία συμβατότητας με μέγεθος σελίδας"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Η εφαρμογή θα διακοπεί και θα εκτελείται σε λειτουργία συμβατότητας με μέγεθος σελίδας σε συσκευή 16 KB, όταν γίνεται εναλλαγή."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Απενεργοποίηση AOA χώρου χρήστη"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Αποτρέπει τη διαχείριση των συνδέσεων από το daemon Android Open Accessory του χώρου χρήστη. Απαιτείται επανεκκίνηση για να τεθεί σε ισχύ."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Απαιτείται επανεκκίνηση για να τεθούν σε ισχύ οι αλλαγές στο daemon Android Open Accessory του χώρου χρήστη."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Διακοπή εφαρμογής;"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Η εφαρμογή θα διακοπεί για να εφαρμοστεί η ρύθμιση συμβατότητας με μέγεθος σελίδας."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Η ενημέρωση του πυρήνα απέτυχε. Ελέγξτε και εγκαταστήστε τυχόν ενημερώσεις σε εκκρεμότητα."</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Η προστασία από δίκτυα 2G είναι ενεργή"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Μπορείτε να απενεργοποιήσετε αυτή την επιλογή στις Ρυθμίσεις, αλλά το 2G είναι λιγότερο ασφαλές και μπορεί να θέσει σε κίνδυνο τα δεδομένα σας"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Ρυθμίσεις"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Όλες οι υπηρεσίες"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Εμφάνιση πρόσβασης στο πρόχειρο"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Να εμφανίζεται ένα μήνυμα όταν οι εφαρμογές αποκτούν πρόσβαση σε κείμενο, εικόνες ή άλλο περιεχόμενο που έχετε αντιγράψει"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Εφαρμογές που εγκαταστάθηκαν τον τελευταίο # μήνα}other{Εφαρμογές που εγκαταστάθηκαν τους τελευταίους # μήνες}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Εφαρμογές που εγκαταστάθηκαν περισσότερο από # μήνα πριν}other{Εφαρμογές που εγκαταστάθηκαν περισσότερο από # μήνες πριν}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Πρόσβαση στην οθόνη"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Επιλέξτε αν αυτή η εφαρμογή μπορεί να συνεισφέρει πληροφορίες για την παραγωγή προτάσεων"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Λόγος διαστάσεων"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Εάν αυτή η εφαρμογή δεν έχει σχεδιαστεί για να ταιριάζει με τη συσκευή <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, δοκιμάστε έναν νέο λόγο διαστάσεων για την προβολή της."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Εάν αυτή η εφαρμογή δεν έχει σχεδιαστεί για να ταιριάζει με τη συσκευή <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, δοκιμάστε έναν νέο λόγο διαστάσεων για την προβολή της. Ορισμένες εφαρμογές μπορεί να μην έχουν βελτιστοποιηθεί για συγκεκριμένους λόγους διαστάσεων."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Φιλτράρισμα εφαρμογών με βάση το επίπεδο καταλληλότητας του περιεχομένου τους"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Κάθε κατάστημα αξιολογεί το περιεχόμενο διαφορετικά. Η αξιολόγηση μιας εφαρμογής μπορεί να διαφέρει μεταξύ των καταστημάτων."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Φιλτράρισμα εφαρμογών με βάση τις κατατάξεις περιεχομένου"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Όρια χρήσης εφαρμογών"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Φίλτρα περιεχομένου ιστού"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Φίλτρα ιστοτόπου, Αποκλεισμός ιστοτόπων, Φίλτρα προγράμματος περιήγησης, Αποκλεισμός ιστοτόπων με άσεμνο περιεχόμενο, Φιλτράρισμα ιστοτόπων, Αποκλεισμός αποτελεσμάτων αναζήτησης, Φιλτράρισμα αποτελεσμάτων αναζήτησης με άσεμνο περιεχόμενο, περιορισμοί περιεχομένου"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Ιστότοποι"</string>

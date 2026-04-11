@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Sal outomaties afskakel om <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Sal outomaties afskakel ná slaaptyd"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Sal afskakel wanneer <xliff:g id="ID_1">%1$s</xliff:g> eindig"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Donkertema gebruik op sommige skerms \'n swart agtergrond om te help om die battery langer te laat hou. Donkertemaskedules wag totdat jou skerm af is voordat hulle aanskakel."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Gebruik ’n donker agtergrond om dit gemakliker te maak om na jou skerm te kyk en batterygebruik op sommige skerms te verminder. As jy ’n skedule het, sal jou tema verander wanneer die skerm af is."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Donkertema volgs tans jou Slaaptydmodus-skedule"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Slaaptydmodus-instellings"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Kon nie PIN kry nie"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Vereis PIN om foon te gebruik"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-PIN word deur Android bestuur"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"PIN word vereis om foon te gebruik"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Sluitskerm word vir outomatiese SIM-beskerming vereis; slegs handmatig is nou beskikbaar"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Voer PIN in om SIM-slot aan te skakel"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Voer jou SIM-PIN in om voort te gaan"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Voer PIN in om SIM-slot af te skakel"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gebruik diensverskaffer se verstek"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Kies SIM-beskermingmodus"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM-PIN moet 4 tot 8 syfers wees"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Voer jou SIM-PIN weer in"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN\'s stem nie ooreen nie. Bevestig die nuwe SIM-PIN."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Verkeerde PIN. Pogings wat oorbly: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Voer ’n PIN-kode vir die SIM-kaart in"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Eerste SIM-kaartgleuf"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Tweede SIM-kaartgleuf"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Netwerkgebruik"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Ethernet-verbinding"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Wysig"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Gebruik warmkol en verbinding om deur jou mobiele dataverbinding internet aan ander toestelle te verskaf. Apps kan ook ’n warmkol skep om inhoud met toestelle in die omtrek te deel."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Gebruik warmkol en verbinding om deur jou wi-fi- of mobieledataverbinding internet aan ander toestelle te verskaf. Apps kan ook ’n warmkol skep om inhoud met toestelle in die omtrek te deel."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Hulp"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobiele netwerk"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS-app"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Kennisgewingopsommings"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Kry kitsopsommings van langer boodskappe"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Alle toepaslike apps gebruik tans kennisgewingopsommings"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Kennisgewingintelligensie"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Opsommings, organiseerder en ander KI-kenmerke"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Opsommings, organiseerder en ander KI-kenmerke"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Gebruik kennisgewingintelligensie"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Kennisgewingorganiseerder"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Bondel en merk kennisgewings"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Bondel kennisgewings met laer prioriteit en merk dringende kennisgewings"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Gebruik kennisgewingorganiseerder"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Bondel kennisgewings met laer prioriteit"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Kennisgewingreëls"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Pasmaak kennisgewinggedrag"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Merk tydsensitiewe kennisgewings"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Geen apps is van hierdie reël vrygestel nie"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Regstreekse kennisgewings"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Regstreekse opdaterings"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Wys voortdurende, tydsensitiewe kennisgewings op die statusbalk en sluitskerm"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Outomaties"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Vou altyd uit"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Moet nooit uitvou nie"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Bestuur apps vir hoogtepunte"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Pas toe op werkprofielapps"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR-helperdienste"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Geen geïnstalleerde apps het versoek om as VR-helperdienste te werk nie."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webkamera en voorsien krag"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Onbekende toestel vanaf <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Onbekende toestel [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Toestelbesonderhede"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Agtergrondkontrolering"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Gebruik teks van die skerm af"</string>
@@ -4655,7 +4646,7 @@
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Moenie toelaat nie"</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps wat jy toegelaat het"</string>
     <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Jy het nog geen apps toegelaat nie"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Net die app wat jy as jou verstekdigitaleassistent gestel het, kan skermoutomering gebruik."</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Net die app wat jy as jou verstek- digitale assistent gestel het, kan skermoutomering gebruik."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App is verwyder"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps is verwyder"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellings"</string>
@@ -4665,7 +4656,7 @@
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Verwyder alle apps"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Verstekdigitaleassistent"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> kan nie skermoutomering gebruik nie"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Net jou verstekdigitaleassistent kan skermoutomering gebruik"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Net jou verstek- digitale assistent kan skermoutomering gebruik"</string>
     <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Verander assistent"</string>
     <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Hierdie apps kan die skerminhoud van apps wat jy toegelaat het sien en daarmee interaksie hê om jou te help om take te voltooi."</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Jy het nie enige apps geïnstalleer wat skermoutomering kan gebruik nie"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium-SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Af"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Gekoppel aan <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Gekoppel aan veelvuldige toestelle"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Stelsel-UI-demonstrasiemodus"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Donkertema"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Lees meer"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Laat loop app met bladsygrootte-versoenbaarheidmodus"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"App sal gestop word en in bladsygrootte-versoenbaarheidmodus op 16 KB-toestel loop wanneer dit gewissel word."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Deaktiveer Userspace AOA"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Keer dat die gebruikerruimte-Android Open Accessory-daemon verbindings bestuur. Vereis ’n herselflaai om in werking te tree."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"’n Herselflaai word vereis vir veranderinge aan die Userspace Android Open Accessory-daemon om in werking te tree."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Stop app?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"App sal gestop word om bladsygrootte-versoenbaarheidinstelling toe te pas"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Kernel-opdatering het misluk. Kontroleer en installeer enige hangende opdaterings."</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G-netwerkbeskerming is aan"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Jy kan dit in Instellings afskakel, maar 2G is minder veilig en kan jou data in gevaar stel"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Instellings"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Alle dienste"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Wys knipbordtoegang"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Wys \'n boodskap wanneer apps toegang het tot teks, prente of ander inhoud wat jy gekopieer het"</string>
@@ -5802,7 +5806,7 @@
     <string name="camera_toggle_title" msgid="8952668677727244992">"Kameratoegang"</string>
     <string name="mic_toggle_title" msgid="265145278323852547">"Mikrofoontoegang"</string>
     <string name="perm_toggle_description" msgid="5754629581767319022">"Vir apps en dienste"</string>
-    <string name="mic_toggle_description" msgid="484139688645092237">"Vir programme en dienste. As hierdie instelling af is, kan mikrofoondata steeds gedeel word wanneer jy \'n noodnommer bel."</string>
+    <string name="mic_toggle_description" msgid="484139688645092237">"Vir apps en dienste. As hierdie instelling af is, kan mikrofoondata steeds gedeel word wanneer jy ’n noodnommer bel."</string>
     <string name="previous_page_content_description" msgid="6438292457923282991">"Vorige"</string>
     <string name="next_page_content_description" msgid="1641835099813416294">"Volgende"</string>
     <string name="colors_viewpager_content_description" msgid="2591751086138259565">"Kleurvoorskou"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps wat in die afgelope # maand geïnstalleer is}other{Apps wat in die afgelope # maande geïnstalleer is}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps wat meer as # maand gelede geïnstalleer is}other{Apps wat meer as # maande gelede geïnstalleer is}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Skermtoegang"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Kies of hierdie app inligting kan bydra om voorstelle te lewer"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspekverhouding"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Probeer ’n nuwe aspekverhouding om hierdie app in te bekyk as dit nie ontwerp is om op jou <xliff:g id="DEVICE_NAME">%1$s</xliff:g> te pas nie"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Probeer ’n nuwe aspekverhouding om hierdie app in te bekyk as dit nie ontwerp is om op jou <xliff:g id="DEVICE_NAME">%1$s</xliff:g> te pas nie. Sommige apps sal dalk nie vir sekere aspekverhoudings geoptimeer wees nie."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtreer apps op grond van die volwassenheid van hul inhoud"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Elke winkel gradeer inhoud anders. ’n App se gradering kan tussen winkels verskil."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtreer apps volgens inhoudgraderings"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Applimiete"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webinhoudfilters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Webwerffilters, Blokkeer webwerwe, Blaaierfilters, Blokkeer eksplisiete webwerwe, Filter webwerwe, Blokkeer soekresultate, Filter eksplisiete soekresultate, inhoudbeperkings"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Webwerwe"</string>

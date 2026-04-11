@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Akan nonaktif otomatis pukul <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Akan otomatis dinonaktifkan setelah waktu tidur"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Akan dinonaktifkan saat <xliff:g id="ID_1">%1$s</xliff:g> berakhir"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Tema gelap menggunakan latar belakang hitam agar daya baterai bertahan lebih lama di layar tertentu. Jika dijadwalkan, setelan tema gelap akan menunggu layar Anda nonaktif terlebih dahulu sebelum diterapkan."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Gunakan latar belakang gelap untuk membuat layar Anda lebih nyaman dilihat dan mengurangi penggunaan baterai di beberapa layar. Jika Anda menjadwalkannya, pergantian tema akan dilakukan saat layar nonaktif."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Tema gelap saat ini mengikuti jadwal Mode Waktu Tidur Anda"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Setelan Mode Waktu Tidur"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Gagal mendapatkan PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Perlu PIN untuk menggunakan ponsel"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN SIM dikelola oleh Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Perlu PIN untuk menggunakan ponsel"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Kunci layar diperlukan untuk perlindungan SIM otomatis, saat ini hanya tersedia perlindungan manual"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Masukkan PIN untuk mengaktifkan kunci SIM"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Masukkan PIN SIM untuk melanjutkan"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Masukkan PIN untuk menonaktifkan kunci SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gunakan default operator"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Pilih mode perlindungan SIM"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN SIM harus terdiri dari 4 hingga 8 digit"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Masukkan kembali PIN SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN tidak cocok. Konfirmasi PIN SIM baru."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"PIN salah. Percobaan tersisa: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Masukkan kode PIN untuk kartu SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Slot kartu SIM pertama"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Slot kartu SIM kedua"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Penggunaan jaringan"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Tethering Ethernet"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Ubah"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Gunakan hotspot dan tethering untuk menyediakan koneksi internet bagi perangkat lain melalui koneksi data Anda. Aplikasi juga dapat membuat hotspot untuk berbagi konten dengan perangkat sekitar."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Gunakan hotspot dan tethering untuk menyediakan koneksi internet bagi perangkat lain melalui koneksi Wi‑Fi atau data seluler Anda. Aplikasi juga dapat membuat hotspot untuk berbagi konten dengan perangkat sekitar."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Bantuan"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Jaringan seluler"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Aplikasi SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Ringkasan notifikasi"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Dapatkan ringkasan cepat dari pesan yang panjang"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Semua aplikasi yang berlaku saat ini menggunakan ringkasan notifikasi"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Kecerdasan notifikasi"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Ringkasan, pengatur, dan fitur AI lainnya"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Ringkasan, pengatur, dan fitur AI lainnya"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Gunakan kecerdasan notifikasi"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Pengatur notifikasi"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Gabungkan dan tandai notifikasi"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Gabungkan notifikasi dengan prioritas yang lebih rendah dan tandai notifikasi mendesak"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Gunakan pengatur notifikasi"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Gabungkan notifikasi dengan prioritas yang lebih rendah"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Aturan notifikasi"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Sesuaikan perilaku notifikasi"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Tandai notifikasi mendesak"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Tidak ada aplikasi yang dikecualikan dari aturan ini"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Notifikasi terbaru"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Info terbaru langsung"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Menampilkan notifikasi yang sesuai waktu dan berkelanjutan di status bar dan layar kunci"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Otomatis"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Selalu luaskan"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Jangan pernah luaskan"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Kelola aplikasi untuk sorotan"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Terapkan ke aplikasi profil kerja"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Layanan bantuan VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Tidak ada aplikasi terinstal yang meminta dijalankan sebagai layanan bantuan VR"</string>
@@ -4496,7 +4482,7 @@
     <string name="filter_notif_blocked_apps" msgid="1065653868850012325">"Dinonaktifkan"</string>
     <string name="advanced_apps" msgid="7643010673326578815">"Lanjutan"</string>
     <string name="app_permissions" msgid="8666537659217653626">"Pengelola izin"</string>
-    <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Pembaruan berbagi data lokasi"</string>
+    <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Perubahan cara berbagi data lokasi"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Tinjau aplikasi yang mengubah caranya berbagi data lokasi Anda"</string>
     <string name="app_function_access_settings_title" msgid="1837117989202166166">"Agen"</string>
     <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Agen yang dapat mengakses info atau mengambil tindakan di aplikasi"</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam dan menyuplai daya"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Perangkat tidak diketahui dari <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Perangkat tidak diketahui [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Detail perangkat"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Pemeriksaan latar belakang"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Gunakan teks dari layar"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS Premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Nonaktif"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Terhubung ke <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Terhubung ke beberapa perangkat"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Mode demo UI sistem"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tema gelap"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Baca selengkapnya"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Jalankan aplikasi dengan mode kompatibilitas ukuran halaman"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Aplikasi akan dihentikan dan dijalankan dalam mode kompatibilitas ukuran halaman di perangkat yang mengaktifkan mode 16 KB."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Nonaktifkan AOA Userspace"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Menghentikan daemon Android Open Accessory userspace agar tidak mengelola koneksi. Reboot diperlukan agar perubahan diterapkan."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Reboot diperlukan agar perubahan pada daemon Android Open Accessory Userspace dapat diterapkan."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Hentikan aplikasi?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Aplikasi akan dihentikan untuk menerapkan setelan kompatibilitas ukuran halaman."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Update kernel gagal. Periksa dan instal update tertunda."</string>
@@ -5678,7 +5670,7 @@
     <string name="media_controls_show_player" msgid="8504571042365814021">"Tampilkan pemutar"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"media"</string>
     <string name="camera_extensions_fallback_title" msgid="3604579046777004989">"Izinkan ekstensi software kamera"</string>
-    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Memungkinkan penerapan software default untuk fitur kamera lanjutan, seperti HDR, Mode Foto Malam, dan ekstensi kamera lain."</string>
+    <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"Memungkinkan penerapan software default untuk fitur kamera lanjutan, seperti HDR, Mode Foto Malam, dan ekstensi kamera lain"</string>
     <string name="connected_device_see_all_summary" msgid="2056010318537268108">"Bluetooth akan diaktifkan"</string>
     <string name="provider_internet_settings" msgid="3831259474776313323">"Internet"</string>
     <string name="provider_network_settings_title" msgid="2624756136016346774">"SIM"</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Perlindungan jaringan 2G aktif"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Anda dapat menonaktifkannya di Setelan, tetapi 2G kurang aman dan dapat membahayakan data Anda"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Setelan"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Semua layanan"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Tampilkan akses papan klip"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Tampilkan pesan saat aplikasi mengakses teks, gambar, atau konten lain yang telah Anda salin"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplikasi yang diinstal dalam # bulan terakhir}other{Aplikasi yang diinstal dalam # bulan terakhir}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplikasi diinstal lebih dari # bulan lalu}other{Aplikasi diinstal lebih dari # bulan lalu}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Akses layar"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Pilih apakah aplikasi ini dapat memberikan info untuk menghasilkan saran"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Rasio aspek"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Coba rasio aspek baru untuk melihat aplikasi ini jika aplikasi belum didesain agar sesuai dengan <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Coba rasio aspek baru untuk melihat aplikasi ini jika aplikasi belum didesain agar sesuai dengan <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Beberapa aplikasi mungkin tidak dioptimalkan untuk rasio aspek tertentu."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Memfilter aplikasi berdasarkan tingkat kedewasaan kontennya"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Setiap app store memberi rating konten secara berbeda. Rating aplikasi dapat bervariasi di berbagai app store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filter aplikasi menurut rating konten"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Batas waktu aplikasi"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filter konten web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filter situs, Blokir situs, Filter browser, Blokir situs vulgar, Filter situs, Blokir hasil penelusuran, Filter hasil penelusuran vulgar, pembatasan konten"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Situs"</string>

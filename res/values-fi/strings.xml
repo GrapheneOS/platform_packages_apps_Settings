@@ -326,7 +326,7 @@
     <string name="zone_auto_title_summary" msgid="6540356783943375071">"Määritä automaattisesti lähellä olevien mobiiliverkkojen perusteella"</string>
     <string name="auto_zone_requires_location_summary" msgid="2366567167956530124">"Määritä automaattisesti sijainnin perusteella, jos saatavilla"</string>
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"Käytä paikallista oletusasetusta"</string>
-    <string name="date_time_24hour" msgid="286679379105653406">"Käytä 24-tuntista kelloa"</string>
+    <string name="date_time_24hour" msgid="286679379105653406">"Käytä 24 tunnin kelloa"</string>
     <string name="date_time_set_time_title" msgid="2870083415922991906">"Aika"</string>
     <string name="time_format_category_title" msgid="3122743852067365261">"12 tunnin / 24 tunnin kello"</string>
     <string name="time_format_page_title" msgid="2599662358219245734">"Ajan esitystapa"</string>
@@ -1035,7 +1035,7 @@
     <string name="wifi_cellular_data_fallback_summary" msgid="7039944853033554386">"Vaihda mobiilidataan, jos Wi-Fi-yhteyttä ei voi muodostaa. Datan käytöstä voi aiheutua maksuja."</string>
     <string name="wifi_add_network" msgid="4178564862173751181">"Lisää verkko"</string>
     <string name="wifi_configure_settings_preference_title" msgid="2536725796700696566">"Wi-Fi-asetukset"</string>
-    <string name="wifi_configure_settings_preference_summary_wakeup_on" msgid="7822368955551467382">"Wi-Fi otetaan uudelleen käyttöön automaattisesti"</string>
+    <string name="wifi_configure_settings_preference_summary_wakeup_on" msgid="7822368955551467382">"Wi-Fi laitetaan uudelleen päälle automaattisesti"</string>
     <string name="wifi_configure_settings_preference_summary_wakeup_off" msgid="5710203586018223864">"Wi-Fi ei mene uudelleen päälle automaattisesti"</string>
     <string name="wifi_menu_p2p" msgid="5234165837732940385">"Wi-Fi Direct"</string>
     <string name="wifi_empty_list_wifi_off" msgid="7697422506708419298">"Näet käytössä olevat verkot ottamalla Wi-Fin käyttöön."</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Menee automaattisesti pois päältä kello <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Menee automaattisesti pois päältä nukkuma-ajan päätyttyä"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Laitetaan pois päältä, kun <xliff:g id="ID_1">%1$s</xliff:g> päättyy"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Tumman teeman musta tausta auttaa pidentämään akunkestoa joillain näytöillä. Tumman teeman aikataulut otetaan käyttöön vasta, kun näyttö on sammutettu."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Tumman taustan käyttö tekee näytön katselusta miellyttävämpää ja vähentää akun käyttöä joillain näytöillä. Jos sinulla on aikataulu, teema vaihtuu, kun näyttö on sammutettu."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Tumma teema toimii nyt nukkuma-aikatilasi aikataulun mukaan"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Nukkuma-aikatilan asetukset"</string>
@@ -1461,7 +1460,7 @@
     <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Valitse, mitä vähäisen valon tilassa näytetään"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Vähäisen valon kello"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Päällä / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
-    <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Pois päältä"</string>
+    <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Poissa päältä"</string>
     <string name="low_light_display_behavior_low_light_clock_dream_full_summary" msgid="1145914465090731721">"Vähäisen valon kello näkyy, kun ympäristö on pimeä"</string>
     <string name="ambient_display_screen_title" msgid="8615947016991429325">"Himmennetty näyttö"</string>
     <string name="ambient_display_category_triggers" msgid="1216640141609270011">"Näyttämisaika"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN-koodin hakeminen ei onnistunut"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Puhelin avautuu PIN-koodilla"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-kortin PIN-koodia hallinnoi Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Puhelin avautuu PIN-koodilla"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automaattinen SIM-suojaus edellyttää lukitusnäyttöä, nyt saatavilla vain manuaalinen suojaus"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Lukitse SIM-kortti lisäämällä PIN-koodi"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Jatka lisäämällä SIM-kortin PIN-koodi"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Poista SIM-lukitus PIN-koodilla"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operaattorin oletus"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Valitse SIM-kortin suojaustila"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM-kortin PIN-koodissa on oltava 4–8 numeroa"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Lisää SIM-kortin PIN-koodi uudelleen"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-koodit eivät täsmää. Vahvista uusi SIM-kortin PIN-koodi."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Virheellinen PIN-koodi. Jäljellä olevat yritykset: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Lisää SIM-kortin PIN-koodi"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Ensimmäinen SIM-korttipaikka"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Toinen SIM-korttipaikka"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Verkon käyttö"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Jakaminen Ethernetillä"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Muokkaa"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Hotspot- ja puhelimen käyttäminen modeemina ‑ominaisuuksien avulla voit jakaa internetyhteyden muille laitteille datayhteydellä. Sovellukset voivat myös luoda hotspotin ja jakaa sisältöä lähellä oleville laitteille."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Jaa internetyhteys muille laitteille Wi-Fin tai mobiilidatan avulla hotspotilla tai käyttämällä puhelinta modeemina. Sovellukset voivat myös luoda hotspotin ja jakaa sisältöä lähellä oleville laitteille."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Ohjeet"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobiiliverkko"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Tekstiviestisovellus"</string>
@@ -3162,7 +3162,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Verkon ilmoitukset"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Voit saada ilmoituksen, kun laite muodostaa yhteyden salaamattomaan verkkoon tai kun verkko tallentaa yksilöllisen laite- tai SIM-tunnuksen"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Verkkosukupolvi"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Suojaus 2G-verkoilta välttää vähemmän turvallisia 2G-verkkoja. Tämä voi rajoittaa yhteyksiä joissakin paikoissa. 2G sallitaan aina hätäpuheluita varten, mutta puhelut eivät välttämättä yhdisty, jos käytät verkkovierailua ulkomailla."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Suojaus 2G-verkoilta välttää vähemmän turvallisia 2G-verkkoja, mikä voi rajoittaa yhteyksiä joissakin paikoissa. 2G sallitaan aina hätäpuheluita varten, mutta puhelut eivät välttämättä yhdisty, jos käytät verkkovierailua ulkomailla."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Suojaus 2G-verkoilta"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Salaus"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Verkkosukupolvet"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Ilmoitusyhteenvedot"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Näe nopeat yhteenvedot pidemmistä viesteistä"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Kaikissa soveltuvissa sovelluksissa käytetään tällä hetkellä ilmoitusyhteenvetoja"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Ilmoitusten älykkyys"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Yhteenvedot, järjestäjä ja muut tekoälyominaisuudet"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Yhteenvedot, järjestäjä ja muut tekoälyominaisuudet"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Käytä ilmoitusten älykkyyttä"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Ilmoitusten järjestäjä"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Niputa ilmoitukset ja korosta niitä"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Niputa vähemmän tärkeät ilmoitukset ja korosta tärkeitä ilmoituksia"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Käytä ilmoitusten järjestäjää"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Niputa vähemmän tärkeät ilmoitukset"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Ilmoitussäännöt"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Muokkaa ilmoitusten toimintaa"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Korosta aikaherkkiä ilmoituksia"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Tälle säännölle ei ole poikkeuksia"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Live-ilmoitukset"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Live-päivitykset"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Näytä jatkuvat, ajankohtaiset ilmoitukset tilapalkissa ja lukitusnäytöllä"</string>
@@ -4162,7 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automaattinen"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Laajenna aina"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Älä koskaan laajenna"</string>
-    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Hallinnoi kohokohtien sovelluksia"</string>
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Ylläpidä sovelluksia korostuksille"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Käytä työprofiilin sovelluksissa"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR-avustinpalvelut"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Asennettuja sovelluksia ei ole pyydetty toimimaan VR-avustinpalveluina."</string>
@@ -4588,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webkamera ja yhdistetyn laitteen lataaminen"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Tuntematon laite (<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>)"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Tuntematon laite [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Laitteen tiedot"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Taustatarkistus"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Käytä näytön tekstiä"</string>
@@ -4906,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Maksullinen tekstiviesti"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Pois päältä"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Yhdistetty laitteeseen <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Yhdistetty useisiin laitteisiin"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Käyttöliittymän esittelytila"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tumma teema"</string>
@@ -5607,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Lue lisää"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Käynnistä sovellus sivukoon yhteensopivuustilassa"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Kun asetus on päällä, sovellus suljetaan ja se käynnistetään 16 kt: laitteen sivukoon yhteensopivuustilassa."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Userspace AOA:n poistaminen käytöstä"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Estää Userspace Android Open Accessory ‑daemonia hallitsemasta yhteyksiä. Edellyttää uudelleenkäynnistystä."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Muutosten tuleminen voimaan Userspace Android Open Accessory ‑daemonissa edellyttää uudelleenkäynnistystä."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Suljetaanko sovellus?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Sovellus suljetaan, jotta sivukoon yhteensopivuusasetusta voidaan käyttää."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Ytimen päivitys epäonnistui. Tarkista ja asenna odottavat päivitykset."</string>
@@ -5768,7 +5761,7 @@
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"Puhelinnumero puuttuu."</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"OK"</string>
     <string name="enable_2g_title" msgid="5657132300321750181">"Suojaus 2G-verkoilta"</string>
-    <string name="enable_2g_summary" msgid="6194875539424151678">"Välttää vähemmän turvallisia 2G-verkkoja. Tämä voi rajoittaa yhteyksiä joissakin paikoissa. 2G sallitaan aina hätäpuheluita varten, mutta puhelut eivät välttämättä yhdisty, jos käytät verkkovierailua ulkomailla."</string>
+    <string name="enable_2g_summary" msgid="6194875539424151678">"Välttää vähemmän turvallisia 2G-verkkoja, mikä voi rajoittaa yhteyksiä joissakin paikoissa. 2G sallitaan aina hätäpuheluita varten, mutta puhelut eivät välttämättä yhdisty, jos käytät verkkovierailua ulkomailla."</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> edellyttää 2G:tä"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"Salli vain salatut verkot"</string>
     <string name="require_cellular_encryption_summary" msgid="6090569065420631457">"Tämä on turvallisempaa, mutta voi rajoittaa mobiiliverkkoyhteyttä joissakin paikoissa. Hätäpuhelut sallitaan."</string>
@@ -5779,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Suojaus 2G-verkoilta on päällä"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Laita pois päältä asetuksista, mutta 2G on vähemmän turvallinen ja data voi vaarantua"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Asetukset"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Kaikki palvelut"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Näytä ilmoituksia leikepöydän käytöstä"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Näytä viesti, kun sovellukset käyttävät kopioimaasi tekstiä, kuvia tai muuta sisältöä"</string>
@@ -5860,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Viimeisen # kuukauden aikana asennetut sovellukset}other{Viimeisten # kuukauden aikana asennetut sovellukset}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Yli # kuukausi sitten asennetut sovellukset}other{Yli # kuukautta sitten asennetut sovellukset}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Pääsy näyttöön"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Valitse, voiko tämä sovellus lisätä tietoja ehdotusten luomista varten"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Kuvasuhde"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Kokeile sovellukselle uutta kuvasuhdetta, jos sitä ei ole suunniteltu sopimaan laitteellesi (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>)"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Kokeile sovellukselle uutta kuvasuhdetta, jos sitä ei ole suunniteltu sopimaan laitteellesi (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>). Kaikkia sovelluksia ei ehkä optimoida tietyille kuvasuhteille."</string>
@@ -6123,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Suodata sovelluksia niiden sisällön kohderyhmän mukaan"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Jokainen kauppa käyttää omanlaisiaan sisällön ikärajoituksia. Sovelluksen ikärajoitus voi vaihdella eri kaupoissa."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Suodata sovelluksia sisällön ikärajoitusten mukaan"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Sovellusrajoitukset"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Verkkosisällön suodattimet"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Verkkosivustojen suodattimet, Sivustojen estäminen, Selaimen suodattimet, Vain aikuisille tarkoitettujen sivustojen estäminen, Sivustojen suodattaminen, Hakutulosten estäminen, Vain aikuisille tarkoitettujen tulosten suodattaminen, Sisältörajoitukset"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Verkkosivustot"</string>

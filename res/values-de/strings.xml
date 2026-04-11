@@ -640,7 +640,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Datenschutz"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Arbeitsprofil"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Vertrauliches Profil"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"Hier kannst du Apps vor anderen verbergen und sie für andere sperren"</string>
+    <string name="private_space_summary" msgid="2274405892301976238">"Apps vor anderen verbergen und für andere sperren"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Du kannst Apps in einem vertraulichen Profil installieren, sodass sie nur für dich sichtbar sind und nur von dir geöffnet werden können"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"Sperrmethode für vertrauliches Profil"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Du kannst zum Entsperren des vertraulichen Profils dieselbe Methode wie für das Entsperren deines Geräts verwenden oder aber eine andere Sperrmethode einrichten"</string>
@@ -1114,7 +1114,7 @@
     <string name="wifi_dpp_check_connection_try_again" msgid="6118892932595974823">"Prüfe die Verbindung und versuche es noch einmal"</string>
     <string name="wifi_dpp_check_connection_no_matched_ssid" msgid="3608318690698685427">"Dieses WLAN ist momentan nicht verfügbar"</string>
     <string name="wifi_dpp_check_connection_no_matched_security" msgid="1462706753123341376">"Es gibt ein Problem mit diesem QR‑Code. Versuche es mit einer anderen Methode."</string>
-    <string name="wifi_dpp_choose_network" msgid="3987007684129341427">"Netzwerk auswählen"</string>
+    <string name="wifi_dpp_choose_network" msgid="3987007684129341427">"Netz auswählen"</string>
     <string name="wifi_dpp_choose_network_to_connect_device" msgid="4321618376432197593">"Wenn du dein Gerät verbinden möchtest, wähle ein Netzwerk"</string>
     <string name="wifi_dpp_add_device_to_wifi" msgid="5170095438763569255">"Dieses Gerät zu \"<xliff:g id="SSID">%1$s</xliff:g>\" hinzufügen?"</string>
     <string name="wifi_dpp_wifi_shared_with_device" msgid="4484366631307204949">"WLAN mit Gerät geteilt"</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Wird automatisch um <xliff:g id="ID_1">%1$s</xliff:g> deaktiviert"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Wird automatisch nach der Schlafenszeit deaktiviert"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Wird deaktiviert, wenn der Modus „<xliff:g id="ID_1">%1$s</xliff:g>“ endet"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Beim dunklen Design ist der Hintergrund einiger Bildschirme schwarz, damit dein Akku länger hält. Das dunkle Design wird erst automatisch aktiviert, wenn das Display aus ist."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Mit einem dunklen Hintergrund werden die Augen weniger beansprucht und der Akkuverbrauch auf einigen Displays reduziert. Wenn du einen Zeitplan festgelegt hast, wird dein Design geändert, wenn das Display aus ist."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"„Dunkles Design“ wird aktuell gemäß deinem Zeitplan für den Schlafenszeitmodus aktiviert"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Schlafenszeitmodus – Einstellungen"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN konnte nicht abgerufen werden"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Smartphone kann nur mit PIN genutzt werden"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-PIN von Android verwaltet"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"PIN zur Nutzung des Smartphones erforderlich"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Für den automatischen SIM-Schutz ist ein Sperrbildschirm erforderlich; nur manueller SIM-Schutz verfügbar"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"PIN eingeben, um SIM-Lock zu aktivieren"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"SIM-PIN eingeben, um fortzufahren"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"PIN eingeben, um SIM-Lock zu deaktivieren"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Mobilfunkanbieter-Standardeinst. nutzen"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM-Sicherheitsmodus auswählen"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Die SIM-PIN muss 4 bis 8 Ziffern lang sein"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM-PIN noch einmal eingeben"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Die PINs stimmen nicht überein. Bestätige die neue PIN für die SIM-Karte."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Falsche PIN. Verbleibende Versuche: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"PIN-Code für die SIM-Karte eingeben"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Erster SIM-Kartensteckplatz"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Zweiter SIM-Kartensteckplatz"</string>
@@ -1554,7 +1556,7 @@
     <string name="kernel_version" msgid="3513538109381366881">"Kernel-Version"</string>
     <string name="build_number" msgid="9009733242117579826">"Build-Nummer"</string>
     <string name="module_version" msgid="1787518340082046658">"Google Play-Systemupdate"</string>
-    <string name="battery_info" msgid="7873528123969546728">"Akkuinformationen"</string>
+    <string name="battery_info" msgid="7873528123969546728">"Informationen zum Akku"</string>
     <string name="device_info_not_available" msgid="4804474466616712326">"Nicht verfügbar"</string>
     <string name="storage_settings" msgid="7472188817781592677">"Speicher"</string>
     <string name="storage_settings_for_app" msgid="229425418984637483">"Speicher und Cache"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Netzwerknutzung"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Ethernet-Tethering"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Ändern"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Mithilfe der Hotspot- und Tethering-Funktion kannst du deine Datenverbindung für andere Geräte freigeben, damit diese eine Internetverbindung erhalten. Apps können ebenfalls einen Hotspot erstellen und so das Teilen von Inhalten mit Geräten in der Nähe ermöglichen."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Mithilfe der Hotspot- und Tethering-Funktion kannst du anderen Geräten erlauben, deine Internetverbindung (WLAN oder mobile Daten) mitzunutzen. Es gibt auch Apps für das Erstellen eines Hotspots, damit Inhalte mit Geräten in der Nähe geteilt werden können."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Hilfe"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobilfunknetz"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS-App"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Zusammenfassungen von Benachrichtigungen"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Kurze Zusammenfassungen längerer Nachrichten erhalten"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Alle infrage kommenden Apps verwenden derzeit die Zusammenfassungen von Benachrichtigungen"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Intelligente Benachrichtigungen"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Zusammenfassungen, Benachrichtigungs­-Manager und andere KI-Funktionen"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Zusammenfassungen, Benachrichtigungs­-Manager und andere KI-Funktionen"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Intelligente Benachrichtigungen verwenden"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Benachrichtigungs­-Manager"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Benachrichtigungen bündeln und hervorheben"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Benachrichtigungen mit niedriger Priorität bündeln und dringende Benachrichtigungen hervorheben"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Benachrichtigungs­-Manager verwenden"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Benachrichtigungen mit niedriger Priorität bündeln"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Benachrichtigungsregeln"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Benachrichtigungsverhalten anpassen"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Zeitkritische Benachrichtigungen hervorheben"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Keine Apps sind von dieser Regel ausgenommen"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Live-Benachrichtigungen"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Livemeldungen"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Du kannst zeitkritische Benachrichtigungen über laufende Aktivitäten in der Statusleiste und auf dem Sperrbildschirm anzeigen lassen"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatisch"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Immer maximieren"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nie maximieren"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Apps für Highlights verwalten"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Auf Apps im Arbeitsprofil anwenden"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR-Hilfsdienste"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Keine installierte App hat die Ausführung als VR-Hilfsdienst angefordert."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam und Stromversorgung"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Unbekanntes Gerät von <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Unbekanntes Gerät [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Gerätedetails"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Hintergrundprüfung"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Auf Bildschirmtext zugreifen"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium-SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Aus"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Mit <xliff:g id="ID_1">%1$s</xliff:g> verbunden"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Mit mehreren Geräten verbunden"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Demomodus der System-UI"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Dunkles Design"</string>
@@ -5265,7 +5260,7 @@
     <string name="prevent_ringing_option_unavailable_lpp_summary" msgid="8070356204398144241">"Ändere zum Aktivieren erst „Ein/Aus-Taste gedrückt halten“ zu „Ein/Aus-Menü“."</string>
     <string name="pref_title_network_details" msgid="7329759534269363308">"Netzwerkdetails"</string>
     <string name="devices_title" msgid="649715719278562515">"Geräte"</string>
-    <string name="choose_network_title" msgid="5355609223363859430">"Netzwerk auswählen"</string>
+    <string name="choose_network_title" msgid="5355609223363859430">"Netz auswählen"</string>
     <string name="network_disconnected" msgid="8281188173486212661">"Nicht verbunden"</string>
     <string name="network_connected" msgid="7637745547242487795">"Verbunden"</string>
     <string name="network_connecting" msgid="6856124847029124041">"Verbindung wird hergestellt…"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Weitere Informationen"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"App im Kompatibilitätsmodus für die Seitengröße ausführen"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Wenn die Funktion aktiviert ist, wird die App auf 16‑KB-Geräten beendet und im Kompatibilitätsmodus für die Seitengröße ausgeführt."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"AOA im Userspace deaktivieren"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Verhindert, dass der Android Open Accessory-Daemon im Userspace Verbindungen verwaltet. Damit die Änderungen wirksam werden, ist ein Neustart erforderlich."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Ein Neustart ist erforderlich, damit die Änderungen am Android Open Accessory-Daemon im Userspace wirksam werden."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"App beenden?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Die Anwendung wird beendet, um die Einstellung für die Kompatibilität mit der Seitengröße anzuwenden."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Kernel-Update fehlgeschlagen. Prüfe, ob ausstehende Updates verfügbar sind, und installiere sie."</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Schutz vor 2G-Netzen ist aktiviert"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Du kannst dies in den Einstellungen deaktivieren, aber 2G ist weniger sicher und kann deine Daten gefährden"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Einstellungen"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Alle Dienste"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Zugriff auf Zwischenablage anzeigen"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Eine Meldung wird angezeigt, wenn Apps auf Text, Bilder oder andere Inhalte zugreifen, die du kopiert hast"</string>
@@ -5802,7 +5806,7 @@
     <string name="camera_toggle_title" msgid="8952668677727244992">"Kamerazugriff"</string>
     <string name="mic_toggle_title" msgid="265145278323852547">"Mikrofonzugriff"</string>
     <string name="perm_toggle_description" msgid="5754629581767319022">"Für Apps und Dienste"</string>
-    <string name="mic_toggle_description" msgid="484139688645092237">"Für Apps und Dienste. Wenn du eine Notrufnummer wählst, können Mikrofondaten weitergegeben werden, auch wenn diese Berechtigung deaktiviert ist."</string>
+    <string name="mic_toggle_description" msgid="484139688645092237">"Für Apps und Dienste; wenn du eine Notrufnummer wählst, können Mikrofondaten weitergegeben werden, auch wenn diese Berechtigung deaktiviert ist"</string>
     <string name="previous_page_content_description" msgid="6438292457923282991">"Zurück"</string>
     <string name="next_page_content_description" msgid="1641835099813416294">"Weiter"</string>
     <string name="colors_viewpager_content_description" msgid="2591751086138259565">"Farbvorschau"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps, die innerhalb des letzten Monats installiert wurden}other{Apps, die innerhalb der letzten # Monate installiert wurden}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps, die vor mehr als # Monat installiert wurden}other{Apps, die vor mehr als # Monaten installiert wurden}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Bildschirmzugriff"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Auswählen, ob diese App Informationen zur Erstellung von Vorschlägen beitragen kann"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Seitenverhältnis"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Probiere ein neues Seitenverhältnis für diese App aus, wenn sie nicht für dein Gerät (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>) konzipiert wurde"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Probiere ein neues Seitenverhältnis für diese App aus, wenn sie nicht für dein Gerät (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>) konzipiert wurde. Einige Apps sind möglicherweise nicht für bestimmte Seitenverhältnisse optimiert."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Apps nach der Altersfreigabe ihrer Inhalte filtern"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Jeder App-Shop stuft Inhalte anders ein. Die Einstufung einer App kann daher je nach App-Shop unterschiedlich sein."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Apps nach Altersfreigabe filtern"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-Limits"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filter für Webinhalte"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefilter, Websites blockieren, Browserfilter, Anstößige Websites blockieren, Websites filtern, Suchergebnisse blockieren, Anstößige Suchergebnisse filtern, Inhaltsbeschränkungen"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

@@ -31,7 +31,7 @@
     <string name="dev_settings_disabled_warning" msgid="6971867026249671244">"ଦୟାକରି ପ୍ରଥମେ ଡେଭଲପର୍‌ ବିକଳ୍ପଗୁଡିକ ସକ୍ଷମ କରନ୍ତୁ।"</string>
     <string name="dev_settings_available_to_admin_only_warning" msgid="3408243404879083111">"ଡେଭେଲପର ସେଟିଂସକୁ କେବଳ ଆଡମିନ ୟୁଜରମାନେ ଆକ୍ସେସ କରିପାରିବେ।"</string>
     <string name="header_category_system" msgid="1665516346845259058">"ସିଷ୍ଟମ"</string>
-    <string name="radioInfo_service_in" msgid="9088637745836646271">"ସେବାରେ ଅଛି"</string>
+    <string name="radioInfo_service_in" msgid="9088637745836646271">"ସର୍ଭିସରେ ଅଛି"</string>
     <string name="radioInfo_service_out" msgid="1868347333892403287">"ଏବେ କାମ କରୁନାହିଁ"</string>
     <string name="radioInfo_service_off" msgid="6184928420860868571">"ରେଡିଓ ବନ୍ଦ କରନ୍ତୁ"</string>
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"ରୋମିଙ୍ଗ"</string>
@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"<xliff:g id="ID_1">%1$s</xliff:g>ରେ ସ୍ୱଚାଳିତ ଭାବେ ବନ୍ଦ ହେବ"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"ଶୋଇବା ସମୟ ପରେ ସ୍ୱଚାଳିତ ଭାବେ ବନ୍ଦ ହେବ"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"<xliff:g id="ID_1">%1$s</xliff:g> ଶେଷ ହେଲେ ବନ୍ଦ ହେବ"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"ଆପଣଙ୍କ ଫୋନର ବେଟେରୀକୁ ଅଧିକ ସମୟ ଚାର୍ଜ ରଖିବାରେ ସାହାଯ୍ୟ କରିବା ପାଇଁ ଡାର୍କ ଥିମ ଏକ କଳା ପୃଷ୍ଠପଟ ବ୍ୟବହାର କରିଥାଏ। ଆପଣଙ୍କ ସ୍କ୍ରିନ ବନ୍ଦ ହେବା ପରେ ଡାର୍କ ଥିମ ଚାଲୁ ହେବା ପାଇଁ ସିଡୁଲ ହୋଇଥାଏ।"</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"ଆପଣଙ୍କ ସ୍କ୍ରିନକୁ ଭ୍ୟୁ କରିବା ଅଧିକ ଆରାମଦାୟକ କରିବା ଏବଂ କିଛି ସ୍କ୍ରିନରେ ବେଟେରୀ ବ୍ୟବହାର ହ୍ରାସ କରିବାକୁ ଏକ ଡାର୍କ ବେକଗ୍ରାଉଣ୍ଡକୁ ବ୍ୟବହାର କରନ୍ତୁ। ଯଦି ଆପଣଙ୍କର ଏକ ସିଡୁଲ ଅଛି, ତେବେ ସ୍କ୍ରିନ ବନ୍ଦ ଥିବା ସମୟରେ ଆପଣଙ୍କର ଥିମ ପରିବର୍ତ୍ତନ ହେବ।"</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"ବର୍ତ୍ତମାନ ଗାଢ଼ା ଥିମ ଆପଣଙ୍କ ଶୋଇବା ସମୟ ମୋଡ ସିଡୁଲକୁ ଅନୁସରଣ କରୁଛି"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"ଶୋଇବା ସମୟ ମୋଡ ସେଟିଂସ"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN ପାଇବାରେ ବିଫଳ ହୋଇଛି"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ଫୋନ ବ୍ୟବହାର କରିବାକୁ PIN ଆବଶ୍ୟକ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ଦ୍ୱାରା ପରିଚାଳନା କରାଯାଇଥିବା SIMର PIN"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"ଫୋନ ବ୍ୟବହାର କରିବାକୁ PIN ଆବଶ୍ୟକ"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ସ୍ୱତଃ SIM ସୁରକ୍ଷା ପାଇଁ ଲକସ୍କ୍ରିନ ଆବଶ୍ୟକ, ବର୍ତ୍ତମାନ କେବଳ ମାନୁଆଲ ଉପଲବ୍ଧ"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM ଲକ ଚାଲୁ କରିବାକୁ PIN ଲେଖନ୍ତୁ"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"ଜାରି ରଖିବାକୁ ଆପଣଙ୍କ SIM PIN ଲେଖନ୍ତୁ"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM ଲକ ବନ୍ଦ କରିବାକୁ PIN ଲେଖନ୍ତୁ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"କେରିଅର ଡିଫଲ୍ଟ ବ୍ୟବହାର କର"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM ସୁରକ୍ଷା ମୋଡ ବାଛନ୍ତୁ"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN 4ରୁ 8 ଅଙ୍କ ବିଶିଷ୍ଟ ହେବା ଆବଶ୍ୟକ"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ଆପଣଙ୍କ SIM PIN ପୁଣି-ଲେଖନ୍ତୁ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINଗୁଡ଼ିକ ମେଳ ହେଉନାହିଁ। ନୂଆ SIM PINକୁ ସୁନିଶ୍ଚିତ କରନ୍ତୁ।"</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"ଭୁଲ PIN। ଏତିକି ପ୍ରଚେଷ୍ଟା ବାକି ଅଛି: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM କାର୍ଡ ପାଇଁ ଏକ PIN କୋଡ ଲେଖନ୍ତୁ"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ପ୍ରଥମ SIM କାର୍ଡ ସ୍ଲଟ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ଦ୍ୱିତୀୟ SIM କାର୍ଡ ସ୍ଲଟ"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"ନେଟୱାର୍କର ବ୍ୟବହାର"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"ଇଥରନେଟ ଟିଥରିଂ"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"ପରିବର୍ତ୍ତନ କରନ୍ତୁ"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"ଆପଣଙ୍କ ଡାଟା କନେକ୍ସନ ମାଧ୍ୟମରେ ଅନ୍ୟ ଡିଭାଇସଗୁଡିକୁ ଇଣ୍ଟର୍ନେଟ ପ୍ରଦାନ କରିବାକୁ ହଟସ୍ପଟ ଏବଂ ଟିଥରିଂ ବ୍ୟବହାର କରନ୍ତୁ। ଆଖପାଖର ଡିଭାଇସଗୁଡ଼ିକ ସହ ବିଷୟବସ୍ତୁ ସେୟାର କରିବାକୁ ଆପ୍ସ ମଧ୍ୟ ଏକ ହଟସ୍ପଟ ତିଆରି କରିପାରିବ।"</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"ଆପଣଙ୍କ ୱାଇ-ଫାଇ ବା ମୋବାଇଲ ଡାଟା କନେକ୍ସନ ମାଧ୍ୟମରେ ଅନ୍ୟ ଡିଭାଇସଗୁଡ଼ିକୁ ଇଣ୍ଟର୍ନେଟ ପ୍ରଦାନ କରିବାକୁ ହଟସ୍ପଟ ଏବଂ ଟିଥରିଂ ବ୍ୟବହାର କରନ୍ତୁ। ଆଖପାଖର ଡିଭାଇସଗୁଡ଼ିକ ସହ ବିଷୟବସ୍ତୁ ସେୟାର କରିବାକୁ ଆପ୍ସ ଏକ ହଟସ୍ପଟ ମଧ୍ୟ ତିଆରି କରିପାରିବ।"</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"ସାହାଯ୍ୟ"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"ମୋବାଇଲ୍‌ ନେଟ୍‌ୱାର୍କ"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS ଆପ"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"ବିଜ୍ଞପ୍ତି ସାରାଂଶ"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"ଲମ୍ବା ମେସେଜଗୁଡ଼ିକର କ୍ୱିକ ରିକେପ ପାଆନ୍ତୁ"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"ସମସ୍ତ ପ୍ରଯୁଜ୍ୟ ଆପ୍ସ ବର୍ତ୍ତମାନ ବିଜ୍ଞପ୍ତି ସାରାଂଶ ବ୍ୟବହାର କରୁଛି"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"ବିଜ୍ଞପ୍ତି ଇଣ୍ଟେଲିଜେନ୍ସ"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"ସାରାଂଶ, ଆୟୋଜକ ଏବଂ ଅନ୍ୟ AI ଫିଚର"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"ସାରାଂଶ, ଆୟୋଜକ ଏବଂ ଅନ୍ୟ AI ଫିଚର"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"ବିଜ୍ଞପ୍ତି ଇଣ୍ଟେଲିଜେନ୍ସ ବ୍ୟବହାର କରନ୍ତୁ"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"ବିଜ୍ଞପ୍ତି ଅର୍ଗାନାଇଜର"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ବଣ୍ଡଲ କରି ହାଇଲାଇଟ କରନ୍ତୁ"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"କମ ପ୍ରାଥମିକତା ଥିବା ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ବଣ୍ଡଲ କରି ଜରୁରୀ ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ହାଇଲାଇଟ କରନ୍ତୁ"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"ବିଜ୍ଞପ୍ତି ଅର୍ଗାନାଇଜରକୁ ବ୍ୟବହାର କରନ୍ତୁ"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"କମ ପ୍ରାଥମିକତା ଥିବା ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ବଣ୍ଡଲ କରନ୍ତୁ"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"ବିଜ୍ଞପ୍ତିର ନିୟମ"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"ବିଜ୍ଞପ୍ତିର ବ୍ୟବହାରକୁ କଷ୍ଟମାଇଜ କରନ୍ତୁ"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"ସମୟ ପ୍ରତି ସମ୍ବେଦନଶୀଳ ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ହାଇଲାଇଟ କରନ୍ତୁ"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"କୌଣସି ଆପକୁ ଏହି ନିୟମରୁ ଛାଡ଼ ଦିଆଯାଇନାହିଁ"</string>
     <string name="live_notifications" msgid="4650406646292963831">"ଲାଇଭ ବିଜ୍ଞପ୍ତି"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"ଲାଇଭ ଅପଡେଟ"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"ଷ୍ଟାଟସ ବାର ଏବଂ ଲକ ସ୍କ୍ରିନରେ ଚାଲିଥିବା, ସମୟ-ସମ୍ବେଦନଶୀଳ ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକ ଡିସପ୍ଲେ କରନ୍ତୁ"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ସ୍ୱତଃ"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"ସର୍ବଦା ବିସ୍ତାର କରନ୍ତୁ"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"କେବେ ବି ବିସ୍ତାର କରନ୍ତୁ ନାହିଁ"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"ହାଇଲାଇଟ ପାଇଁ ଆପ୍ସକୁ ପରିଚାଳନା କରନ୍ତୁ"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"ୱାର୍କ ପ୍ରୋଫାଇଲ ଆପ୍ସରେ ଲାଗୁ କରନ୍ତୁ"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"VR ସାହାଯ୍ୟକାରୀ ସେବାଗୁଡ଼ିକ"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"VR ସାହାଯ୍ୟକାରୀ ସେବାଗୁଡ଼ିକ ଭାବରେ ଚଲାଯିବା ପାଇଁ, ଇନଷ୍ଟଲ ହୋଇଥିବା କୌଣସି ଆପ୍ସ ଅନୁରୋଧ କରିନାହିଁ।"</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ୱେବକେମ ଏବଂ ସପ୍ଲାଇଂ ପାୱାର"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>ଠାରୁ ଅଜଣା ଡିଭାଇସ"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ଅଜଣା ଡିଭାଇସ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"ଡିଭାଇସର ବିବରଣୀ"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"ବ୍ୟାକ୍‌ଗ୍ରାଉଣ୍ଡ ଯାଞ୍ଚ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ସ୍କ୍ରିନ୍‌ରୁ ଟେକ୍ସଟ୍‌ ବ୍ୟବହାର କରନ୍ତୁ"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"ପ୍ରିମିୟମ SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ବନ୍ଦ କରନ୍ତୁ"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g>କୁ ସଂଯୁକ୍ତ ହେଲା"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"ଏକାଧିକ ଡିଭାଇସ୍‌ରେ ସଂଯୁକ୍ତ"</string>
     <string name="demo_mode" msgid="6566167465451386728">"ସିଷ୍ଟମ୍‌ UI ଡେମୋ ମୋଡ୍‌"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"ଡାର୍କ ଥିମ"</string>
@@ -5148,7 +5143,7 @@
     <string name="autofill_app" msgid="7595308061826307921">"ଅଟୋଫିଲ ସେବା"</string>
     <string name="default_autofill_app" msgid="372234803718251606">"ଡିଫଲ୍ଟ ଅଟୋଫିଲ ସେବା"</string>
     <string name="autofill_passwords" msgid="6708057251459761083">"ପାସୱାର୍ଡଗୁଡ଼ିକ"</string>
-    <string name="credman_chosen_app_title" msgid="7735183808067729319">"ପସନ୍ଦର ସେବା"</string>
+    <string name="credman_chosen_app_title" msgid="7735183808067729319">"ପସନ୍ଦର ସର୍ଭିସ"</string>
     <string name="credman_credentials" msgid="2620352336624160642">"ଅତିରିକ୍ତ ସେବା"</string>
     <string name="autofill_passwords_count" msgid="6359289285822955973">"{count,plural, =1{#ଟି ପାସୱାର୍ଡ}other{#ଟି ପାସୱାର୍ଡ}}"</string>
     <string name="autofill_keywords" msgid="8598763328489346438">"ସ୍ୱତଃ, ପୂରଣ, ସ୍ୱତଃପୂରଣ, ପାସୱାର୍ଡ"</string>
@@ -5160,7 +5155,7 @@
     <string name="autofill_confirmation_message" msgid="4888767934273494272">"&lt;b&gt;ଆପଣ ଏହି ଆପ୍‌କୁ ବିଶ୍ୱାସ କରୁଥିବା ନିଶ୍ଚିତ କରନ୍ତୁ&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; &lt;xliff:g id=app_name example=Google Autofill&gt;%1$s&lt;/xliff:g&gt; କ\'ଣ ଅଟୋଫିଲ୍‌ କରାଯାଇପାରିବ ନିର୍ଦ୍ଧାରଣ କରିବା ପାଇଁ, Google Autofill ଆପଣଙ୍କ ସ୍କ୍ରୀନ୍‌ରେ ଯାହା ଥାଏ, ତାହା ବ୍ୟବହାର କରେ।"</string>
     <string name="credman_autofill_confirmation_message" msgid="843829628024668466">"&lt;b&gt;Use &lt;xliff:g id=app_name example=Provider&gt;%1$s&lt;/xliff:g&gt;?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; ବର୍ତ୍ତମାନଠାରୁ ନୂଆ ପାସୱାର୍ଡ, ପାସକୀ ଏବଂ ଅନ୍ୟ ସୂଚନା ଏଠାରେ ସେଭ ହେବ। କଣ ଅଟୋଫିଲ କରାଯାଇପାରିବ ତାହା ସ୍ଥିର କରିବାକୁ &lt;xliff:g id=app_name example=Provider&gt;%1$s&lt;/xliff:g&gt; ଆପଣଙ୍କ ସ୍କ୍ରିନରେ ଯାହା ଥାଏ ତାକୁ ବ୍ୟବହାର କରିପାରେ।"</string>
     <string name="credman_picker_title" msgid="8442086614222006564">"ପାସୱାର୍ଡ, ପାସକୀ ଏବଂ ଅଟୋଫିଲ ପାଇଁ ପସନ୍ଦର ସେବା"</string>
-    <string name="credman_picker_title_new" msgid="4292105803864397398">"ପସନ୍ଦର ସେବା"</string>
+    <string name="credman_picker_title_new" msgid="4292105803864397398">"ପସନ୍ଦର ସର୍ଭିସ"</string>
     <string name="credman_picker_page_summary" msgid="4633938046738617332">"ସାଇନ-ଇନ ଏବଂ ଅଟୋଫିଲ ପରାମର୍ଶଗୁଡ଼ିକ ପାଇଁ ଡାଟା ସେଭ କରିବାକୁ ଆପଣଙ୍କ ପସନ୍ଦର ସେବା ବାଛନ୍ତୁ"</string>
     <string name="credman_confirmation_message_title" msgid="8847900085593880729">"%1$s ବନ୍ଦ କରିବେ?"</string>
     <string name="credman_confirmation_message" msgid="2357324543658635239">"&lt;b&gt;ଏହି ସେବାକୁ ବନ୍ଦ କରିବେ?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; ଆପଣ ସାଇନ ଇନ କରିବା ସମୟରେ ପାସୱାର୍ଡ, ପାସକୀ, ପେମେଣ୍ଟ ପଦ୍ଧତି ପରି ସେଭ କରାଯାଇଥିବା ସୂଚନା ଏବଂ ଅନ୍ୟ ସୂଚନା ପୂରଣ ହେବ ନାହିଁ। ଆପଣଙ୍କ ସେଭ କରାଯାଇଥିବା ସୂଚନା ବ୍ୟବହାର କରିବାକୁ ଏକ ପାସୱାର୍ଡ, ପାସକୀ କିମ୍ବା ଡାଟା ସେବା ବାଛନ୍ତୁ।"</string>
@@ -5178,7 +5173,7 @@
     <string name="credman_confirmation_change_provider_positive_button" msgid="7732302992885116967">"ପରିବର୍ତ୍ତନ କରନ୍ତୁ"</string>
     <string name="credman_limit_error_msg_title" msgid="1525814645803612135">"ଏଥିରେ ଆପଣ କେବଳ 5 ସେବା ରଖିପାରିବେ"</string>
     <string name="credman_limit_error_msg" msgid="2521803280130310063">"ଅନ୍ୟ ଏକ ସେବା ଯୋଗ କରିବାକୁ ଅତି କମରେ 1 ସେବାକୁ ବନ୍ଦ କରନ୍ତୁ"</string>
-    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"ସାଇନ-ଇନ ଏବଂ ଅଟୋଫିଲ ପରାମର୍ଶଗୁଡ଼ିକ ପାଇଁ ଡାଟା ସେଭ କରିବାକୁ ଆପଣଙ୍କ ପସନ୍ଦର ସର୍ଭିସ ବାଛନ୍ତୁ। ସେମାନେ ମଧ୍ୟ ପରାମର୍ଶ ପ୍ରଦାନ କରନ୍ତୁ ବୋଲି ଯଦି ଆପଣ ଚାହାଁନ୍ତି ତେବେ ଅତିରିକ୍ତ ସେବାଗୁଡ଼ିକୁ ଚାଲୁ କରନ୍ତୁ।"</string>
+    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"ସାଇନ-ଇନ ଏବଂ ଅଟୋଫିଲ ପରାମର୍ଶଗୁଡ଼ିକ ପାଇଁ ଡାଟା ସେଭ କରିବାକୁ ଆପଣଙ୍କ ପସନ୍ଦର ସର୍ଭିସ ବାଛନ୍ତୁ। ସେମାନେ ମଧ୍ୟ ପରାମର୍ଶ ପ୍ରଦାନ କରନ୍ତୁ ବୋଲି ଯଦି ଆପଣ ଚାହାଁନ୍ତି ତେବେ ଅତିରିକ୍ତ ସର୍ଭିସଗୁଡ଼ିକୁ ଚାଲୁ କରନ୍ତୁ।"</string>
     <string name="credman_enable_confirmation_message" msgid="8407841892310870169">"କଣ ଅଟୋଫିଲ କରାଯାଇପାରିବ ତାହା ସ୍ଥିର କରିବାକୁ %1$s ଆପଣଙ୍କ ସ୍କ୍ରିନରେ ଯାହା ଥାଏ ତାକୁ ବ୍ୟବହାର କରେ।"</string>
     <string name="credman_error_message_title" msgid="4099557206946333568">"ପାସୱାର୍ଡ, ପାସକୀ ଏବଂ ଡାଟା ସେବାଗୁଡ଼ିକର ସୀମା"</string>
     <string name="credman_error_message" msgid="8334797097200415449">"ସମାନ ସମୟରେ ଆପଣ 5 ପର୍ଯ୍ୟନ୍ତ ପାସୱାର୍ଡ, ପାସକୀ ଏବଂ ଡାଟା ସେବାକୁ ସକ୍ରିୟ ରଖିପାରିବେ। ଅଧିକ ଯୋଗ କରିବା ପାଇଁ ଏକ ସେବାକୁ ବନ୍ଦ କରନ୍ତୁ।"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"ଅଧିକ ପଢ଼ନ୍ତୁ"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"ପୃଷ୍ଠା ସାଇଜ କମ୍ପାଟିବଲିଟୀ ମୋଡ ସହ ଆପକୁ ଚଲାନ୍ତୁ"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"ଟୋଗଲ କଲେ ଆପ ଷ୍ଟପ ହୋଇଯିବ ଏବଂ 16 KB ଡିଭାଇସରେ ପୃଷ୍ଠା ସାଇଜ କମ୍ପାଟିବିଲିଟୀ ମୋଡରେ ଚାଲିବ।"</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"ୟୁଜରସ୍ପେସ AOAକୁ ଅକ୍ଷମ କରନ୍ତୁ"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"ୟୁଜରସ୍ପେସରେ Android Open Accessory ଡିମନକୁ କନେକ୍ସନଗୁଡ଼ିକୁ ପରିଚାଳନା କରିବାରୁ ପ୍ରତିରୋଧ କରେ। କାର୍ଯ୍ୟକାରୀ ହେବା ପାଇଁ ରିବୁଟ କରିବା ଆବଶ୍ୟକ।"</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"ୟୁଜରସ୍ପେସରେ Android Open Accessory ଡିମନରେ ପରିବର୍ତ୍ତନଗୁଡ଼ିକ କାର୍ଯ୍ୟକାରୀ ହେବା ପାଇଁ ଏକ ରିବୁଟ ଆବଶ୍ୟକ।"</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"ଆପକୁ ବନ୍ଦ କରିବେ?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"ପୃଷ୍ଠା ସାଇଜ କମ୍ପାଟିବିଲିଟୀ ସେଟିଂ ଲାଗୁ କରିବା ପାଇଁ ଆପ୍ଲିକେସନକୁ ବନ୍ଦ କରାଯିବ।"</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"କର୍ନେଲ ଅପଡେଟ ବିଫଳ ହୋଇଛି। ଯେ କୌଣସି ବାକି ଥିବା ଅପଡେଟ ଯାଞ୍ଚ କରି ଇନଷ୍ଟଲ କରନ୍ତୁ।"</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G ନେଟୱାର୍କ ସୁରକ୍ଷା ଚାଲୁ ଅଛି"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"ଆପଣ ଏହାକୁ ସେଟିଂସରେ ବନ୍ଦ କରିପାରିବେ, କିନ୍ତୁ 2G କମ ସୁରକ୍ଷିତ ଅଟେ ଓ ଏହା ଆପଣଙ୍କ ଡାଟାକୁ ବିପଦରେ ପକାଇପାରେ"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ସେଟିଂସ"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"ସମସ୍ତ ସେବା"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"କ୍ଲିପବୋର୍ଡ ଆକ୍ସେସ୍ ଦେଖାନ୍ତୁ"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"ଯେତେବେଳେ ଆପଣ କପି କରିଥିବା ଟେକ୍ସଟ୍, ଛବି କିମ୍ବା ଅନ୍ୟ ବିଷୟବସ୍ତୁକୁ ଆପଗୁଡ଼ିକ ଆକ୍ସେସ୍ କରେ, ସେତେବେଳେ ଏକ ମେସେଜ୍ ଦେଖାନ୍ତୁ"</string>
@@ -5802,7 +5806,7 @@
     <string name="camera_toggle_title" msgid="8952668677727244992">"କେମେରା ଆକ୍ସେସ"</string>
     <string name="mic_toggle_title" msgid="265145278323852547">"ମାଇକ୍ରୋଫୋନ୍ ଆକ୍ସେସ୍"</string>
     <string name="perm_toggle_description" msgid="5754629581767319022">"ଆପ୍ସ ଓ ସର୍ଭିସେସ ପାଇଁ"</string>
-    <string name="mic_toggle_description" msgid="484139688645092237">"ଆପ ଓ ସେବାଗୁଡ଼ିକ ପାଇଁ। ଯଦି ଏହି ସେଟିଂ ବନ୍ଦ ଥାଏ, ତେବେ ଆପଣ ଏକ ଜରୁରୀକାଳୀନ ନମ୍ବରକୁ କଲ କରିବା ସମୟରେ ମାଇକ୍ରୋଫୋନ ଡାଟା ଏବେ ବି ସେୟାର କରାଯାଇପାରେ।"</string>
+    <string name="mic_toggle_description" msgid="484139688645092237">"ଆପ ଓ ସର୍ଭିସଗୁଡ଼ିକ ପାଇଁ। ଯଦି ଏହି ସେଟିଂ ବନ୍ଦ ଥାଏ, ତେବେ ଆପଣ ଏକ ଜରୁରୀକାଳୀନ ନମ୍ବରକୁ କଲ କରିବା ସମୟରେ ମାଇକ୍ରୋଫୋନ ଡାଟା ଏବେ ବି ସେୟାର କରାଯାଇପାରେ।"</string>
     <string name="previous_page_content_description" msgid="6438292457923282991">"ପୂର୍ବବର୍ତ୍ତୀ"</string>
     <string name="next_page_content_description" msgid="1641835099813416294">"ପରବର୍ତ୍ତୀ"</string>
     <string name="colors_viewpager_content_description" msgid="2591751086138259565">"ରଙ୍ଗ ପ୍ରିଭ୍ୟୁ"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ଗତ # ମାସରେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}other{ଗତ # ମାସରେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# ମାସରୁ ଅଧିକ ସମୟ ପୂର୍ବେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}other{# ମାସରୁ ଅଧିକ ସମୟ ପୂର୍ବେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"ସ୍କ୍ରିନ ଆକ୍ସେସ"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"ପରାମର୍ଶଗୁଡ଼ିକ ତିଆରି କରିବାକୁ ଏହି ଆପ ସୂଚନା କଣ୍ଟ୍ରିବ୍ୟୁଟ କରିପାରିବ ନା ନାହିଁ ତାହା ବାଛନ୍ତୁ"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ଚଉଡ଼ା ଓ ଉଚ୍ଚତାର ଅନୁପାତ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ଆପଣଙ୍କ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ସହ ଫିଟ ହେବା ପାଇଁ ଯଦି ଏହି ଆପକୁ ଡିଜାଇନ କରାଯାଇନାହିଁ ତେବେ ଏହାକୁ ଭ୍ୟୁ କରିବା ପାଇଁ ଏକ ନୂଆ ଚଉଡ଼ା ଓ ଉଚ୍ଚତାର ଅନୁପାତ ବ୍ୟବହାର କରି ଦେଖନ୍ତୁ"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"ଆପଣଙ୍କ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ସହ ଫିଟ ହେବା ପାଇଁ ଯଦି ଏହି ଆପକୁ ଡିଜାଇନ କରାଯାଇନାହିଁ ତେବେ ଏହାକୁ ଭ୍ୟୁ କରିବା ପାଇଁ ଏକ ନୂଆ ଚଉଡ଼ା ଓ ଉଚ୍ଚତାର ଅନୁପାତ ବ୍ୟବହାର କରି ଦେଖନ୍ତୁ। ନିର୍ଦ୍ଦିଷ୍ଟ ଚଉଡ଼ା ଓ ଉଚ୍ଚତାର ଅନୁପାତ ପାଇଁ କିଛି ଆପ୍ସ ଅପ୍ଟିମାଇଜ ହୋଇନପାରେ।"</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ଆପ୍ସକୁ ସେଗୁଡ଼ିକର ବିଷୟବସ୍ତୁର ପରିପକ୍ୱତା ଆଧାରରେ ଫିଲ୍ଟର କରନ୍ତୁ"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ପ୍ରତ୍ୟେକ ଷ୍ଟୋର ବିଷୟବସ୍ତୁକୁ ଭିନ୍ନ ଭାବରେ ରେଟିଂ ଦିଏ। ଗୋଟିଏ ଆପର ରେଟିଂ ସମଗ୍ର ଷ୍ଟୋରରେ ଭିନ୍ନ ହୋଇପାରେ।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ବିଷୟବସ୍ତୁ ରେଟିଂ ଅନୁସାରେ ଆପ୍ସକୁ ଫିଲ୍ଟର କରନ୍ତୁ"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ଆପର ସୀମା"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ୱେବ ବିଷୟବସ୍ତୁ ଫିଲ୍ଟର"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ୱେବସାଇଟ ଫିଲ୍ଟର, ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ବ୍ରାଉଜର ଫିଲ୍ଟର, ଏକ୍ସପ୍ଲିସିଟ ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ସାଇଟଗୁଡ଼ିକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ବ୍ଲକ କରନ୍ତୁ, ଏକ୍ସପ୍ଲିସିଟ ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ବିଷୟବସ୍ତୁ ପ୍ରତିବନ୍ଧକ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ୱେବସାଇଟ"</string>
@@ -6183,7 +6187,7 @@
     <string name="device_finders_subpage_title" msgid="2635718540485825070">"ହଜିଯାଇଥିବା ଡିଭାଇସର ସୁରକ୍ଷା"</string>
     <string name="system_and_updates_subpage_title" msgid="5274185686741552322">"ସିଷ୍ଟମ ଏବଂ ଅପଡେଟ"</string>
     <string name="location_settings" msgid="6833222354060094170">"ଲୋକେସନ ଆକ୍ସେସ"</string>
-    <string name="location_settings_subtitle" msgid="8471780117911010030">"ଲୋକେସନକୁ ଆକ୍ସେସ ଥିବା ଆପ୍ସ ଏବଂ ସେବାଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ"</string>
+    <string name="location_settings_subtitle" msgid="8471780117911010030">"ଲୋକେସନକୁ ଆକ୍ସେସ ଥିବା ଆପ୍ସ ଏବଂ ସର୍ଭିସଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ"</string>
     <string name="identity_check_notification_title" msgid="8004343932775654492">"ପରିଚୟ ଯାଞ୍ଚ ଅଧିକ ଆପ୍ସ ସହ କାମ କରେ"</string>
     <string name="identity_check_watch_notification_title" msgid="5559702400315647907">"ପରିଚୟ ଯାଞ୍ଚ ଏବଂ ଆପଣଙ୍କ ୱାଚ"</string>
     <string name="identity_check_watch_notification_summary" msgid="3200144847521451493">"ଏକ କନେକ୍ଟ ହୋଇଥିବା ୱାଚ ସହିତ, ପରିଚୟ ଯାଞ୍ଚ ଆପ୍ସକୁ ଅନାବଶ୍ୟକ ଆକ୍ସେସ ପ୍ରତିରୋଧ କରିବା ପାଇଁ ଏହା ଆପଣ ବୋଲି ଯାଞ୍ଚ କରିବାର ଅଧିକ ଉପାୟ ଯୋଗ କରେ"</string>

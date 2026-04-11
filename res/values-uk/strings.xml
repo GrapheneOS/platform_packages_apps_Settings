@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Вимикатиметься автоматично о <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Вимкнеться автоматично після часу сну"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Вимкнеться, коли завершиться режим \"<xliff:g id="ID_1">%1$s</xliff:g>\""</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Щоб економити заряд акумулятора, у темній темі використовується чорний фон. Її розклад буде активовано після вимкнення екрана."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Використовуйте темний фон, щоб зручніше переглядати екран і заощаджувати заряд акумулятора на деяких пристроях. Якщо ви налаштували розклад, тема зміниться, коли екран буде вимкнено."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Темна тема наразі вмикається згідно з розкладом нічного режиму"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Налаштування нічного режиму"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Не вдалось отримати PIN-код"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Налаштуйте PIN-код для захисту телефона"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-кодом SIM-карти керує Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Щоб користуватися телефоном, вимагається PIN-код"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Для автоматичного захисту SIM-карти потрібно налаштувати блокування екрана. Зараз доступний лише захист вручну."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Введіть PIN-код, щоб увімкнути прив’язку до оператора"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Щоб продовжити, введіть PIN-код SIM-карти"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Введіть PIN-код, щоб вимкнути прив’язку до оператора"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Використовувати PIN-код оператора"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Виберіть режим захисту SIM-карти"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-код SIM-карти має містити від 4 до 8 цифр"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Введіть PIN-код SIM-карти ще раз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-коди не збігаються. Підтвердьте новий PIN-код SIM-карти."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Неправильний PIN-код. Залишилося спроб: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>."</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Введіть PIN-код SIM-карти"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Перший слот для SIM-карти"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Другий слот для SIM-карти"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Використання мережі"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Ethernet-модем"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Змінити"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Надавайте іншим пристроям доступ до Інтернету через з’єднання для передавання даних за допомогою точки доступу й телефона як модема. Додатки також можуть створювати точку доступу, щоб ділитися контентом із пристроями поруч."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Надавайте іншим пристроям доступ до Інтернету через Wi-Fi або мобільне передавання даних за допомогою точки доступу й режиму модема. Додатки також можуть створювати точку доступу, щоб ділитися контентом із пристроями поруч."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Довідка"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Мобільна мережа"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Додаток для SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Короткі перекази сповіщень"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Отримуйте короткі перекази довгих повідомлень"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Усі відповідні додатки зараз використовують короткі перекази сповіщень"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Розумні сповіщення"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Підсумки, органайзер і інші функції на основі ШІ"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Підсумки, органайзер і інші функції на основі ШІ"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Використовувати розумні сповіщення"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Органайзер сповіщень"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Групувати й виділяти сповіщення"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Групувати сповіщення з низьким пріоритетом і виділяти термінові"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Використовувати органайзер сповіщень"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Групувати сповіщення з низьким пріоритетом"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Правила сповіщень"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Налаштуйте параметри сповіщень"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Виділяти термінові сповіщення"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Це правило застосовується до всіх додатків"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Сповіщення в реальному часі"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Новини в реальному часі"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Показувати поточні термінові сповіщення в рядку стану й на заблокованому екрані"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Автоматично"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Завжди розгортати"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Ніколи не розгортати"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Керувати додатками для вибраного контенту"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Застосувати до додатків робочого профілю"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Допоміжні VR-сервіси"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Установлені додатки не запитували доступу для роботи в режимі допоміжних VR-сервісів."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Веб-камера й живлення пристрою"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Невідомий пристрій від виробника <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Невідомий пристрій [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Відомості про пристрій"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Перевірка у фоновому режимі"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Використовувати текст з екрана"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Платні SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Вимкнено"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Під’єднано до пристрою <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Під’єднано до кількох пристроїв"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Демо-режим інтерфейсу системи"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Темна тема"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Докладніше"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Запускати додаток у режимі сумісності з розміром сторінки"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Коли цю опцію ввімкнено, додаток припинятиме роботу й запускатиметься в режимі сумісності з розміром сторінки на пристрої з ядром 16 КБ."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Вимкнути AOA у просторі користувача"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Забороняє програмі daemon Android Open Accessory в просторі користувача керувати з’єднаннями. Зміна почне діяти після перезапуску."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Зміни в програмі daemon Android Open Accessory в просторі користувача почнуть діяти після перезапуску."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Припинити роботу додатка?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Роботу додатка буде припинено, щоб застосувати налаштування сумісності з розміром сторінки."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Не вдалось оновити ядро. Перевірте наявність доступних оновлень і встановіть їх."</string>
@@ -5782,6 +5774,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Захист від мереж 2G увімкнено"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Цю функцію можна вимкнути в налаштуваннях, але оскільки мережі 2G менш надійні, ваші дані можуть опинитися під загрозою"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Налаштування"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Усі сервіси"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Показувати сповіщення про доступ до буфера обміну"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"З\'являтиметься сповіщення, коли будь-який додаток отримуватиме доступ до скопійованого вами тексту, зображень чи іншого контенту"</string>
@@ -5863,9 +5867,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Додатки, установлені протягом останнього # місяця}one{Додатки, установлені протягом останнього # місяця}few{Додатки, установлені протягом останніх # місяців}many{Додатки, установлені протягом останніх # місяців}other{Додатки, установлені протягом останнього # місяця}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Додатки, установлені понад # місяць тому}one{Додатки, установлені понад # місяць тому}few{Додатки, установлені понад # місяці тому}many{Додатки, установлені понад # місяців тому}other{Додатки, установлені понад # місяця тому}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Доступ до екрана"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Виберіть, чи може цей додаток надавати інформацію для створення пропозицій"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Формат"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Спробуйте вибрати новий формат для перегляду цього додатка, якщо він не відповідає параметрам вашого пристрою (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>)"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Спробуйте вибрати новий формат для перегляду цього додатка, якщо він не відповідає параметрам вашого пристрою (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>). Деякі додатки неможливо оптимізувати під певні формати."</string>
@@ -6126,8 +6131,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Фільтруйте додатки за віковими обмеженнями контенту"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Кожен магазин класифікує контент по-своєму. Категорія додатка може відрізнятися залежно від магазину."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Фільтрувати додатки за віковими обмеженнями"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Обмеження для додатків"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фільтри вебконтенту"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фільтри вебсайтів, блокувати сайти, фільтри вебпереглядача, блокувати сайти з відвертим контентом, фільтрувати сайти, блокувати результати пошуку, блокувати результати пошуку з відвертим контентом, обмеження контенту"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Вебсайти"</string>

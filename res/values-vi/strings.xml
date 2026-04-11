@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Sẽ tự động tắt lúc <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Sẽ tự động tắt sau giờ đi ngủ"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Sẽ tắt khi <xliff:g id="ID_1">%1$s</xliff:g> kết thúc"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Giao diện tối dùng nền màu đen để giúp tăng thời lượng pin trên một số màn hình. Các lịch biểu của giao diện tối sẽ chỉ bật sau khi màn hình của bạn tắt."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Dùng một nền tối để màn hình dễ nhìn hơn và giảm mức sử dụng pin trên một số màn hình. Khi màn hình đang tắt, giao diện sẽ thay đổi nếu bạn có lịch biểu."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Giao diện tối đang tuân thủ lịch biểu của Chế độ giờ đi ngủ"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Cài đặt Chế độ giờ đi ngủ"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Không lấy được mã PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Cần có mã PIN để dùng điện thoại"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Mã PIN của SIM do Android quản lý"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Cần có mã PIN để dùng điện thoại"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Cần có màn hình khoá để tự động bảo vệ SIM, hiện chỉ có tính năng bảo vệ thủ công"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Nhập mã PIN để bật tính năng khoá SIM"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Nhập mã PIN của SIM để tiếp tục"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Nhập mã PIN để tắt tính năng khoá SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Dùng PIN mặc định của nhà mạng"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Chọn chế độ bảo vệ SIM"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Mã PIN của SIM phải có từ 4 đến 8 chữ số"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Nhập lại mã PIN của SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Mã PIN không khớp. Xác nhận mã PIN mới của SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Mã PIN không đúng. Số lần thử còn lại: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Nhập mã PIN của thẻ SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Khe cắm thẻ SIM thứ nhất"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Khe cắm thẻ SIM thứ hai"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Mức sử dụng mạng"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Chia sẻ Internet qua Ethernet"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Sửa đổi"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Sử dụng tính năng điểm phát sóng và chia sẻ Internet để cho phép các thiết bị khác kết nối Internet thông qua kết nối dữ liệu của bạn. Các ứng dụng cũng có thể tạo điểm phát sóng để chia sẻ nội dung với thiết bị ở gần."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Dùng tính năng điểm phát sóng và chia sẻ Internet để cho phép các thiết bị khác kết nối với Internet thông qua dữ liệu di động hoặc Wi-Fi của bạn. Các ứng dụng cũng có thể tạo điểm phát sóng để chia sẻ nội dung với thiết bị ở gần."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Trợ giúp"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mạng di động"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"Ứng dụng SMS"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Tóm tắt thông báo"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Nhận bản tóm tắt nhanh của các tin nhắn dài"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Tất cả ứng dụng phù hợp đều đang dùng tính năng tóm tắt thông báo"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Notification Intelligence"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Bản tóm tắt, trình sắp xếp và các tính năng AI khác"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Bản tóm tắt, trình sắp xếp và các tính năng AI khác"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Sử dụng Notification Intelligence"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Trình sắp xếp thông báo"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Nhóm và làm nổi bật thông báo"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Nhóm các thông báo có mức độ ưu tiên thấp và làm nổi bật các thông báo khẩn cấp"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Sử dụng trình sắp xếp thông báo"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Nhóm các thông báo có mức độ ưu tiên thấp"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Quy tắc thông báo"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Tuỳ chỉnh hành vi thông báo"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Làm nổi bật thông báo có giới hạn thời gian"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Không có ứng dụng nào được miễn tuân theo quy tắc này"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Thông báo trực tiếp"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Thông tin cập nhật trực tiếp"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Hiện thông báo hiển thị liên tục, có giới hạn thời gian trên thanh trạng thái và màn hình khoá"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Tự động"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Luôn mở rộng"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Không bao giờ mở rộng"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Quản lý các ứng dụng để xem nội dung nổi bật"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Áp dụng cho các ứng dụng trong hồ sơ công việc"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Dịch vụ trình trợ giúp thực tế ảo"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Không có ứng dụng đã cài đặt nào yêu cầu được chạy dưới dạng dịch vụ trình trợ giúp thực tế ảo."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam và nguồn cấp điện"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Thiết bị không xác định của <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Thiết bị không xác định [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Chi tiết về thiết bị"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Kiểm tra nền"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Sử dụng văn bản trên màn hình"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Tin nhắn dịch vụ"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Tắt"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Đã kết nối với <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Đã kết nối với nhiều thiết bị"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Chế độ thử nghiệm giao diện người dùng hệ thống"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Giao diện tối"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Đọc thêm"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Chạy ứng dụng ở chế độ tương thích với kích thước trang"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Khi bạn bật tuỳ chọn này, ứng dụng sẽ dừng và chạy ở chế độ tương thích với kích thước trang trên thiết bị 16 KB."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Tắt AOA trong không gian người dùng"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Ngăn chặn trình nền Android Open Accessory trong không gian người dùng quản lý các kết nối. Cần khởi động lại để chế độ cài đặt có hiệu lực."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Bạn cần khởi động lại để các thay đổi đối với trình nền Android Open Accessory trong không gian người dùng có hiệu lực."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Dừng ứng dụng?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Ứng dụng sẽ bị dừng để áp dụng chế độ tương thích với kích thước trang."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Không cập nhật được nhân hệ điều hành. Hãy kiểm tra và cài đặt mọi bản cập nhật đang chờ xử lý."</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Tính năng bảo vệ tránh rủi ro của mạng 2G đang bật"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Bạn có thể tắt tính năng này trong phần Cài đặt, nhưng 2G kém an toàn hơn và có thể gây rủi ro cho dữ liệu của bạn"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Cài đặt"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Tất cả dịch vụ"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Hiện quyền truy cập vào bảng nhớ tạm"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Hiện một thông báo khi có ứng dụng truy cập vào văn bản, hình ảnh hoặc nội dung khác mà bạn đã sao chép"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Ứng dụng được cài đặt trong vòng # tháng gần đây}other{Ứng dụng được cài đặt trong vòng # tháng gần đây}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Ứng dụng được cài đặt từ hơn # tháng trước}other{Ứng dụng được cài đặt từ hơn # tháng trước}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Quyền truy cập vào màn hình"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Chọn xem ứng dụng này có thể đóng góp thông tin để đưa ra đề xuất hay không"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Tỷ lệ khung hình"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Hãy thử một tỷ lệ khung hình mới để xem ứng dụng, nếu ứng dụng này chưa được thiết kế cho vừa với <xliff:g id="DEVICE_NAME">%1$s</xliff:g> của bạn"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Hãy thử một tỷ lệ khung hình mới để xem ứng dụng, nếu ứng dụng này chưa được thiết kế cho vừa với <xliff:g id="DEVICE_NAME">%1$s</xliff:g> của bạn. Có thể một số ứng dụng chưa được tối ưu hoá cho một số tỷ lệ khung hình nhất định."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Lọc ứng dụng dựa trên nội dung theo độ tuổi"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Mỗi cửa hàng sẽ đánh giá nội dung theo cách khác nhau. Điểm xếp hạng của một ứng dụng có thể khác nhau giữa các cửa hàng."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Lọc ứng dụng theo mức phân loại nội dung"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Giới hạn sử dụng ứng dụng"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Bộ lọc nội dung trên web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Bộ lọc trang web, Chặn trang web, Bộ lọc trình duyệt, Chặn trang web có nội dung phản cảm, Lọc trang web, Chặn kết quả tìm kiếm, Lọc kết quả tìm kiếm có nội dung phản cảm, giới hạn nội dung"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Trang web"</string>

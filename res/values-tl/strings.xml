@@ -1419,7 +1419,6 @@
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"Awtomatikong mag-o-off nang <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"Awtomatikong mag-o-off pagkatapos ng oras ng pagtulog"</string>
     <string name="dark_ui_summary_on_auto_mode_modes" msgid="7769594183411785087">"Mag-o-off kapag natapos ang <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <string name="dark_ui_text" msgid="4392646155331126666">"Gumagamit ng itim na background sa madilim na tema para makatulong na mas tumagal ang baterya sa ilang screen. Naghihintay ang mga iskedyul ng madilim na tema na ma-off ang iyong screen bago ma-on ang mga ito."</string>
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"Gumamit ng madilim na background para gawing mas kumportableng tingnan ang iyong screen at mabawasan ang paggamit ng baterya sa ilang screen. Magbabago ang iyong tema kung mayroon kang iskedyul, kapag naka-off ang screen."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"Kasalukuyang sumusunod ang Madilim na tema sa iskedyul ng iyong Bedtime mode"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"Mga setting ng Bedtime mode"</string>
@@ -1514,10 +1513,12 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Hindi nakuha ang PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Mag-require ng PIN para magamit ang telepono"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Pinapamahalaan ng Android ang PIN ng SIM"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="4900165823596420059">"Nagre-require ng PIN para magamit ang telepono"</string>
+    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
+    <skip />
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Kinakailangan ang lockscreen para sa awtomatikong proteksyon ng SIM, manual lang ang available ngayon"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Ilagay ang PIN para i-on ang pag-lock ng SIM"</string>
-    <string name="provide_current_sim_pin" msgid="8308204665124223888">"Ilagay ang iyong PIN ng SIM para magpatuloy"</string>
+    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
+    <skip />
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Ilagay ang PIN para i-off ang pag-lock ng SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gamit ang carrier default"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Piliin ang protection mode ng SIM"</string>
@@ -1527,7 +1528,8 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Dapat 4 hanggang 8 digit ang PIN ng SIM"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ilagay ulit ang iyong PIN ng SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Hindi nagtutugma ang mga PIN. Kumpirmahin ang bagong PIN ng SIM."</string>
-    <string name="enter_current_sim_pin_after_mismatch" msgid="6910905505364979098">"Maling PIN. Natitirang attempt: <xliff:g id="NUM_ATTEMPTS">%1$d</xliff:g>"</string>
+    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
+    <skip />
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Ilagay ang PIN code para sa SIM card"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Unang SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Pangalawang SIM card slot"</string>
@@ -1786,8 +1788,6 @@
     <string name="ethernet_network_usage" msgid="3795965384177426780">"Paggamit ng network"</string>
     <string name="ethernet_tether_checkbox_text" msgid="959743110824197356">"Pag-tether ng Ethernet"</string>
     <string name="ethernet_modify" msgid="1326316717004440503">"Baguhin"</string>
-    <string name="tethering_footer_info" msgid="6824352505979800594">"Gamitin ang hotspot at pag-tether para magbigay ng internet sa iba pang device sa pamamagitan ng iyong koneksyon sa data. Puwede ring gumawa ang mga app ng hotspot para magbahagi ng content sa mga kalapit na device."</string>
-    <string name="tethering_footer_info_sta_ap_concurrency" msgid="2079039077487477676">"Gamitin ang hotspot at pag-tether para magbigay ng internet sa iba pang device sa pamamagitan ng iyong koneksyon sa Wi‑Fi o mobile data. Puwede ring gumawa ng hotspot ang mga app para magbahagi ng content sa mga kalapit na device."</string>
     <string name="tethering_help_button_text" msgid="2823655011510912001">"Tulong"</string>
     <string name="network_settings_title" msgid="4663717899931613176">"Mobile network"</string>
     <string name="sms_application_title" msgid="4791107002724108809">"SMS app"</string>
@@ -3978,32 +3978,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Mga buod ng notification"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Makakuha ng maiikling recap ng mahahabang mensahe"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Kasalukuyang gumagamit ng mga buod ng notification ang lahat ng naaangkop na app"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Intellignence ng notification"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Mga buod, organizer, at iba pang feature ng AI"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Mga buod, organizer, at iba pang feature ng AI"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Gumamit ng intelligence ng notification"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Organizer ng notification"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"I-bundle at i-highlight ang mga notification"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"I-bundle ang mga notification na may mas mababang priyoridad at i-highlight ang mga notification na may mataas na priyoridad"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Gamitin ang organizer ng notification"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"I-bundle ang mga notification na may mas mababang priyoridad"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Mga panuntunan sa notification"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"I-customize ang gawi ng notification"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"I-highlight ang mga notification na sensitibo sa oras"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Walang app na hindi saklaw ng panuntunang ito"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Mga live na notification"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Mga live na update"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Ipakita ang mga nagpapatuloy at time-sensitive na notification sa status bar at lock screen"</string>
@@ -4162,8 +4149,7 @@
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Awtomatiko"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Palaging palawakin"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Huwag kailanmang palawakin"</string>
-    <!-- no translation found for notification_system_highlight_manage_excluded_apps_title (2889360209302213377) -->
-    <skip />
+    <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Pamahalaan ang mga app para sa mga highlight"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Ilapat sa mga app ng profile sa trabaho"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Mga serbisyong pantulong sa VR"</string>
     <string name="no_vr_listeners" msgid="8442646085375949755">"Walang mga naka-install na app ang humiling na mapagana bilang mga serbisyong pantulong sa VR."</string>
@@ -4589,7 +4575,12 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam at supply ng power"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Hindi kilalang device mula sa <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Hindi kilalang device [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
+    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
+    <skip />
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Mga detalye ng device"</string>
+    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
+    <skip />
+    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Pagsusuri sa background"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Gamitin ang text mula sa screen"</string>
@@ -4907,6 +4898,10 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium na SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Naka-off"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Nakakonekta sa <xliff:g id="ID_1">%1$s</xliff:g>"</string>
+    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
+    <skip />
+    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
+    <skip />
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Nakakonekta sa maraming device"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Demo mode ng System UI"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Madilim na tema"</string>
@@ -5608,12 +5603,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Magbasa pa"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Paganahin ang app sa page size compat mode"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Ihihinto ang app at gagana ito sa page size compatibility mode sa 16 KB na device kapag na-toggle."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"I-disable ang Userspace AOA"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Pinipigilan ang userspace Android Open Accessory daemon na pamahalaan ang mga koneksyon. Nire-require ang pag-reboot para magkabisa."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Kailangang mag-reboot para magkabisa ang mga pagbabago sa Userspace Android Open Accessory daemon."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Ihinto ang app?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Ihihinto ang application para ilapat ang setting ng compatibility sa laki ng page."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Hindi na-update ang kernel. Tingnan at i-install ang anumang nakabinbing update."</string>
@@ -5780,6 +5772,18 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Naka-on ang proteksyon sa 2G network"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Puwede mo itong i-off sa Mga Setting, pero hindi gaanong secure ang 2G at posibleng maisapanganib nito ang iyong data"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Mga Setting"</string>
+    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
+    <skip />
+    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
+    <skip />
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Lahat ng serbisyo"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Ipakita ang access sa clipboard"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Magpakita ng mensahe kapag ina-access ng mga app ang text, mga larawan, o iba pang content na nakopya mo"</string>
@@ -5861,9 +5865,10 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Mga app na na-install sa nakalipas na # buwan}one{Mga app na na-install sa nakalipas na # buwan}other{Mga app na na-install sa nakalipas na # na buwan}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Mga app na na-install nang higit sa # buwan na ang nakalipas}one{Mga app na na-install nang higit sa # buwan na ang nakalipas}other{Mga app na na-install nang higit sa # na buwan na ang nakalipas}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Access sa screen"</string>
-    <!-- no translation found for personal_context_title (5665514384061696635) -->
+    <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <string name="personal_context_switch_summary" msgid="917644125592480347">"Piliin kung puwedeng mag-ambag ng impormasyon ang app na ito para makabuo ng mga suhestyon"</string>
+    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
+    <skip />
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspect ratio"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Sumubok ng bagong aspect ratio para tingnan ang app na ito kung hindi pa ito idinisenyo para magkasya sa iyong <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Sumubok ng bagong aspect ratio para tingnan ang app na ito kung hindi pa ito idinisenyo para magkasya sa iyong <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Posibleng hindi naka-optimize ang ilang app para sa ilang partikular na aspect ratio."</string>
@@ -6124,8 +6129,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Fini-filter ang mga app batay sa maturity ng kanilang content"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Iba ang rating ng bawat store sa content. Posibleng mag-iba-iba ang rating ng isang app sa iba\'t ibang store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"I-filter ang mga app ayon sa mga rating ng content"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Mga limitasyon ng app"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Mga filter ng content sa web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Mga filter ng website, I-block ang mga site, Mga filter ng browser, I-block ang mga explicit na site, I-filter ang mga site, I-block ang mga resulta ng paghahanap, I-filter ang mga explicit na resulta ng paghahanap, mga paghihigpit sa content"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Mga Website"</string>
