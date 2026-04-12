@@ -19,19 +19,22 @@ package com.android.settings.connecteddevice.usb;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
+import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.Drawable;
 import android.hardware.usb.UsbDevice;
+import android.hardware.usb.UsbManager;
 import android.view.View;
 import android.widget.TextView;
 
-import androidx.annotation.NonNull;
+import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
@@ -42,6 +45,7 @@ import com.android.settings.R;
 import com.android.settings.testutils.PreferenceExtKt;
 import com.android.settingslib.applications.AppUtils;
 import com.android.settingslib.applications.ApplicationsState;
+import com.android.settingslib.core.lifecycle.Lifecycle;
 import com.android.settingslib.widget.LayoutPreference;
 
 import org.junit.After;
@@ -55,14 +59,13 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
+import org.robolectric.shadows.ShadowLooper;
 import org.robolectric.util.ReflectionHelpers;
 
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import java.util.Map;
 
-// TODO(b/494209201): Add tests for the transition from no apps to one app, and vice versa.
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {UsbDeviceDetailsAppsWithPermissionControllerTest.ShadowAppUtils.class})
 public class UsbDeviceDetailsAppsWithPermissionControllerTest {
@@ -70,6 +73,8 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
     @Mock private ApplicationsState.Session mApplicationsStateSession;
     @Mock private UsbBackend mUsbBackend;
     @Mock private UsbDeviceDetailsFragment mFragment;
+    @Mock private Lifecycle mLifecycle;
+    @Mock private LifecycleOwner mLifecycleOwner;
     @Mock private UsbDevice mUsbDevice;
 
     private AutoCloseable mOpenMocks;
@@ -90,31 +95,6 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
         }
     }
 
-    @Before
-    public void setUp() {
-        mOpenMocks = MockitoAnnotations.openMocks(this);
-
-        mContext = RuntimeEnvironment.getApplication();
-        mScreen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
-
-        ReflectionHelpers.setStaticField(ApplicationsState.class, "sInstance", mApplicationsState);
-        when(mApplicationsState.newSession(any(), any())).thenReturn(mApplicationsStateSession);
-
-        mUsbDeviceDetailsAppsWithPermissionController =
-                new UsbDeviceDetailsAppsWithPermissionController(
-                        mContext, mFragment, mUsbBackend, mUsbDevice);
-
-        final PreferenceCategory preference = new PreferenceCategory(mContext);
-        preference.setKey(mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
-        mScreen.addPreference(preference);
-    }
-
-    @After
-    public void tearDown() throws Exception {
-        ReflectionHelpers.setStaticField(ApplicationsState.class, "sInstance", null);
-        mOpenMocks.close();
-    }
-
     private ApplicationsState.AppEntry mockAppEntry(
             String packageName, String label, Drawable icon, int uid) {
         final ApplicationInfo applicationInfo = new ApplicationInfo();
@@ -130,12 +110,7 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
         return appEntry;
     }
 
-    private void emptyStateCheck(@NonNull PreferenceCategory preferenceCategory) {
-        assertThat(preferenceCategory.getPreferenceCount()).isEqualTo(0);
-        assertThat(preferenceCategory.getTitle()).isNull();
-    }
-
-    private void emptyListPreferenceCheck(@NonNull PreferenceCategory preferenceCategory) {
+    private void emptyPreferenceCategoryCheck(PreferenceCategory preferenceCategory) {
         assertThat(preferenceCategory.getTitle()).isNull();
         assertThat(preferenceCategory.getPreferenceCount()).isEqualTo(1);
 
@@ -150,36 +125,84 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
                 .isEqualTo(mContext.getString(R.string.usb_device_details_no_apps_with_permission));
     }
 
+    private void preferenceCategoryCheck(
+            PreferenceCategory preferenceCategory, int expectedPackageCount) {
+        final CharSequence preferenceCategoryTitle = preferenceCategory.getTitle();
+        assertThat(preferenceCategoryTitle).isNotNull();
+        assertThat(preferenceCategoryTitle.toString())
+                .isEqualTo(mContext.getString(R.string.usb_device_details_apps_with_permission));
+        assertThat(preferenceCategory.getPreferenceCount()).isEqualTo(expectedPackageCount);
+    }
+
+    private String getAppPreferenceKey(ApplicationInfo appInfo) {
+        return UsbDeviceDetailsAppsWithPermissionController.createUsbDeviceDetailsAppPreferenceKey(
+                appInfo.packageName, appInfo.uid);
+    }
+
+    private void appPreferenceCheck(Preference preference, ApplicationsState.AppEntry appEntry) {
+        final Drawable preferenceIcon = preference.getIcon();
+        assertThat(preferenceIcon).isNotNull();
+        assertThat(preferenceIcon).isEqualTo(appEntry.icon);
+
+        final CharSequence preferenceTitle = preference.getTitle();
+        assertThat(preferenceTitle).isNotNull();
+        assertThat(preferenceTitle.toString()).isEqualTo(appEntry.label);
+    }
+
+    @Before
+    public void setUp() {
+        mOpenMocks = MockitoAnnotations.openMocks(this);
+
+        mContext = RuntimeEnvironment.getApplication();
+        mScreen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
+
+        ReflectionHelpers.setStaticField(ApplicationsState.class, "sInstance", mApplicationsState);
+        when(mApplicationsState.newSession(any(), any())).thenReturn(mApplicationsStateSession);
+
+        when(mFragment.getSettingsLifecycle()).thenReturn(mLifecycle);
+
+        mUsbDeviceDetailsAppsWithPermissionController =
+                new UsbDeviceDetailsAppsWithPermissionController(
+                        mContext, mFragment, mUsbBackend, mUsbDevice);
+
+        mUsbDeviceDetailsAppsWithPermissionController.onStart(mLifecycleOwner);
+
+        final PreferenceCategory preference = new PreferenceCategory(mContext);
+        preference.setKey(mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
+        mScreen.addPreference(preference);
+    }
+
+    @After
+    public void tearDown() throws Exception {
+        mUsbDeviceDetailsAppsWithPermissionController.onStop(mLifecycleOwner);
+        ReflectionHelpers.setStaticField(ApplicationsState.class, "sInstance", null);
+        mOpenMocks.close();
+    }
+
     @Test
     public void displayPreferences_noAppsWithPermission_showsEmptyListPreference() {
         when(mUsbBackend.getPackagesWithPermission(mUsbDevice)).thenReturn(Collections.emptyList());
 
         mUsbDeviceDetailsAppsWithPermissionController.displayPreference(mScreen);
+        mUsbDeviceDetailsAppsWithPermissionController.onLoadEntriesCompleted();
+
         final PreferenceCategory preferenceCategory =
                 mScreen.findPreference(
                         mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
-
         assertThat(preferenceCategory).isNotNull();
-        emptyStateCheck(preferenceCategory);
-
-        mUsbDeviceDetailsAppsWithPermissionController.onLoadEntriesCompleted();
-
-        emptyListPreferenceCheck(preferenceCategory);
+        emptyPreferenceCategoryCheck(preferenceCategory);
     }
 
     @Test
     public void onRebuildComplete_noFilteredApps_showsEmptyListPreference() {
         mUsbDeviceDetailsAppsWithPermissionController.displayPreference(mScreen);
+        mUsbDeviceDetailsAppsWithPermissionController.onRebuildComplete(new ArrayList<>());
+
         final PreferenceCategory preferenceCategory =
                 mScreen.findPreference(
                         mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
-
         assertThat(preferenceCategory).isNotNull();
-        emptyStateCheck(preferenceCategory);
-
-        mUsbDeviceDetailsAppsWithPermissionController.onRebuildComplete(new ArrayList<>());
-
-        emptyListPreferenceCheck(preferenceCategory);
+        emptyPreferenceCategoryCheck(preferenceCategory);
     }
 
     @Test
@@ -197,48 +220,25 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
                         /* icon= */ new ColorDrawable(0x00000000),
                         /* uid= */ 2);
 
-        final Map<String, ApplicationsState.AppEntry> expectedPreferenceToAppEntry =
-                Map.of(
-                        UsbDeviceDetailsAppsWithPermissionController
-                                .createUsbDeviceDetailsAppPreferenceKey(
-                                        firstAppEntry.info.packageName, firstAppEntry.info.uid),
-                        firstAppEntry,
-                        UsbDeviceDetailsAppsWithPermissionController
-                                .createUsbDeviceDetailsAppPreferenceKey(
-                                        secondAppEntry.info.packageName, secondAppEntry.info.uid),
-                        secondAppEntry);
-
         mUsbDeviceDetailsAppsWithPermissionController.displayPreference(mScreen);
-        final PreferenceCategory preferenceCategory =
-                mScreen.findPreference(
-                        mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
-
-        assertThat(preferenceCategory).isNotNull();
-        emptyStateCheck(preferenceCategory);
-
         mUsbDeviceDetailsAppsWithPermissionController.onRebuildComplete(
                 new ArrayList<>(List.of(firstAppEntry, secondAppEntry)));
 
-        final CharSequence preferenceCategoryTitle = preferenceCategory.getTitle();
-        assertThat(preferenceCategoryTitle).isNotNull();
-        assertThat(preferenceCategoryTitle.toString())
-                .isEqualTo(mContext.getString(R.string.usb_device_details_apps_with_permission));
-        assertThat(preferenceCategory.getPreferenceCount())
-                .isEqualTo(expectedPreferenceToAppEntry.size());
+        final PreferenceCategory preferenceCategory =
+                mScreen.findPreference(
+                        mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
+        assertThat(preferenceCategory).isNotNull();
+        preferenceCategoryCheck(preferenceCategory, /* expectedPackageCount= */ 2);
 
-        for (int i = 0; i < preferenceCategory.getPreferenceCount(); ++i) {
-            final Preference preference = preferenceCategory.getPreference(i);
-            final ApplicationsState.AppEntry expectedAppEntry =
-                    expectedPreferenceToAppEntry.get(preference.getKey());
+        final Preference firstAppPreference =
+                preferenceCategory.findPreference(getAppPreferenceKey(firstAppEntry.info));
+        assertThat(firstAppPreference).isNotNull();
+        appPreferenceCheck(firstAppPreference, firstAppEntry);
 
-            final Drawable preferenceIcon = preference.getIcon();
-            assertThat(preferenceIcon).isNotNull();
-            assertThat(preferenceIcon).isEqualTo(expectedAppEntry.icon);
-
-            final CharSequence preferenceTitle = preference.getTitle();
-            assertThat(preferenceTitle).isNotNull();
-            assertThat(preferenceTitle.toString()).isEqualTo(expectedAppEntry.label);
-        }
+        final Preference secondAppPreference =
+                preferenceCategory.findPreference(getAppPreferenceKey(secondAppEntry.info));
+        assertThat(secondAppPreference).isNotNull();
+        appPreferenceCheck(secondAppPreference, secondAppEntry);
     }
 
     @Test
@@ -251,21 +251,20 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
                         /* uid= */ 1);
 
         mUsbDeviceDetailsAppsWithPermissionController.displayPreference(mScreen);
-        final PreferenceCategory preferenceCategory =
-                mScreen.findPreference(
-                        mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
-
-        assertThat(preferenceCategory).isNotNull();
-        emptyStateCheck(preferenceCategory);
-
         mUsbDeviceDetailsAppsWithPermissionController.onRebuildComplete(
                 new ArrayList<>(List.of(appEntry)));
 
-        assertThat(preferenceCategory.getPreferenceCount()).isEqualTo(1);
+        final PreferenceCategory preferenceCategory =
+                mScreen.findPreference(
+                        mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
+        assertThat(preferenceCategory).isNotNull();
+        preferenceCategoryCheck(preferenceCategory, /* expectedPackageCount= */ 1);
 
-        final Preference preference = preferenceCategory.getPreference(0);
-        final PreferenceViewHolder holder = PreferenceExtKt.inflateViewHolder(preference);
-        preference.onBindViewHolder(holder);
+        final Preference appPreference = preferenceCategory.getPreference(0);
+        appPreferenceCheck(appPreference, appEntry);
+
+        final PreferenceViewHolder holder = PreferenceExtKt.inflateViewHolder(appPreference);
+        appPreference.onBindViewHolder(holder);
 
         final View removeButton =
                 holder.findViewById(R.id.usb_device_details_remove_permission_button);
@@ -273,5 +272,49 @@ public class UsbDeviceDetailsAppsWithPermissionControllerTest {
         removeButton.performClick();
 
         verify(mUsbBackend).revokeDevicePermission(mUsbDevice, appEntry.info.packageName);
+    }
+
+    @Test
+    public void permissionChanged_schedulesRebuild() {
+        mUsbDeviceDetailsAppsWithPermissionController.displayPreference(mScreen);
+
+        when(mUsbBackend.getPackagesWithPermission(mUsbDevice)).thenReturn(List.of("com.test.app"));
+
+        final Intent intent = new Intent(UsbManager.ACTION_USB_PERMISSION_CHANGED);
+        intent.putExtra(UsbManager.EXTRA_DEVICE, mUsbDevice);
+        mContext.sendBroadcast(intent);
+        ShadowLooper.idleMainLooper();
+
+        verify(mApplicationsStateSession).rebuild(any(), eq(ApplicationsState.ALPHA_COMPARATOR));
+    }
+
+    @Test
+    public void onRebuildComplete_stateChanges() {
+        final ApplicationsState.AppEntry appEntry =
+                mockAppEntry(
+                        /* packageName= */ "com.test.app",
+                        /* label= */ "Test App Label",
+                        /* icon= */ new ColorDrawable(0xFFFFFFFF),
+                        /* uid= */ 1);
+
+        mUsbDeviceDetailsAppsWithPermissionController.displayPreference(mScreen);
+        mUsbDeviceDetailsAppsWithPermissionController.onRebuildComplete(new ArrayList<>());
+
+        final PreferenceCategory preferenceCategory =
+                mScreen.findPreference(
+                        mUsbDeviceDetailsAppsWithPermissionController.getPreferenceKey());
+        assertThat(preferenceCategory).isNotNull();
+        emptyPreferenceCategoryCheck(preferenceCategory);
+
+        mUsbDeviceDetailsAppsWithPermissionController.onRebuildComplete(
+                new ArrayList<>(List.of(appEntry)));
+        preferenceCategoryCheck(preferenceCategory, /* expectedPackageCount= */ 1);
+
+        final Preference appPreference = preferenceCategory.getPreference(0);
+        assertThat(appPreference).isNotNull();
+        appPreferenceCheck(appPreference, appEntry);
+
+        mUsbDeviceDetailsAppsWithPermissionController.onRebuildComplete(new ArrayList<>());
+        emptyPreferenceCategoryCheck(preferenceCategory);
     }
 }

@@ -18,13 +18,19 @@ package com.android.settings.connecteddevice.usb;
 
 import android.annotation.Nullable;
 import android.app.Application;
+import android.content.BroadcastReceiver;
 import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
 import android.graphics.drawable.Drawable;
 import android.hardware.usb.UsbDevice;
+import android.hardware.usb.UsbManager;
 import android.view.View;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
+import androidx.lifecycle.DefaultLifecycleObserver;
+import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
@@ -49,7 +55,7 @@ import java.util.Set;
 
 /** Manages the list of applications with permission to access a specific {@link UsbDevice}. */
 public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetailsController
-        implements ApplicationsState.Callbacks {
+        implements ApplicationsState.Callbacks, DefaultLifecycleObserver {
     private static final String KEY_USB_DEVICE_DETAILS_APPS_WITH_PERMISSION =
             "usb_device_details_apps_with_permission";
     private static final String KEY_USB_DEVICE_DETAILS_EMPTY_APPS_LIST_WITH_PERMISSION =
@@ -97,10 +103,6 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
             mRemovePermissionButtonOnClickListener =
                     (View v) -> {
                         mUsbBackend.revokeDevicePermission(mUsbDevice, appEntry.info.packageName);
-
-                        // TODO(b/494209201): Temporary workaround: Remove this once listener
-                        // for {@code UsbManager.ACTION_USB_PERMISSION_CHANGED} will be added.
-                        refreshAppList();
                     };
 
             setTitle(appEntry.label);
@@ -121,6 +123,26 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
             }
         }
     }
+
+    private final IntentFilter mIntentFilter =
+            new IntentFilter(UsbManager.ACTION_USB_PERMISSION_CHANGED);
+    private final BroadcastReceiver mUsbPermissionChangedReceiver =
+            new BroadcastReceiver() {
+                @Override
+                public void onReceive(Context context, Intent intent) {
+                    if (intent == null) {
+                        return;
+                    }
+
+                    if (UsbManager.ACTION_USB_PERMISSION_CHANGED.equals(intent.getAction())) {
+                        final UsbDevice usbDevice =
+                                intent.getParcelableExtra(UsbManager.EXTRA_DEVICE, UsbDevice.class);
+                        if (usbDevice != null && usbDevice.equals(mUsbDevice)) {
+                            refreshAppList();
+                        }
+                    }
+                }
+            };
 
     private final UsbPermissionAppFilter mPermissionFilter = new UsbPermissionAppFilter();
     private final ApplicationsState mApplicationsState;
@@ -144,6 +166,8 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
                 ApplicationsState.getInstance((Application) mContext.getApplicationContext());
         mApplicationsStateSession =
                 mApplicationsState.newSession(this, mFragment.getSettingsLifecycle());
+
+        mFragment.getSettingsLifecycle().addObserver(this);
     }
 
     @Override
@@ -159,13 +183,22 @@ public class UsbDeviceDetailsAppsWithPermissionController extends UsbDeviceDetai
         mPreferenceCategory.setOrderingAsAdded(false);
     }
 
+    @Override
+    public void onStart(@NonNull LifecycleOwner owner) {
+        mContext.registerReceiver(
+                mUsbPermissionChangedReceiver, mIntentFilter, Context.RECEIVER_NOT_EXPORTED);
+    }
+
+    @Override
+    public void onStop(@NonNull LifecycleOwner owner) {
+        mContext.unregisterReceiver(mUsbPermissionChangedReceiver);
+    }
+
     private void refreshAppList() {
         if (mPreferenceCategory == null) {
             return;
         }
 
-        // TODO(b/494209201): We don't need to call this every time when {@code
-        // UsbManager.ACTION_USB_PERMISSION_CHANGED} is added.
         final List<String> packagesWithPermission =
                 mUsbBackend.getPackagesWithPermission(mUsbDevice);
         if (packagesWithPermission.isEmpty()) {
