@@ -18,7 +18,6 @@ package com.android.settings.supervision
 import android.app.Activity
 import android.app.settings.SettingsEnums.ACTION_SUPERVISION_SET_UP_PIN_ENTRY
 import android.app.supervision.SupervisionManager
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import androidx.activity.result.ActivityResult
@@ -31,11 +30,11 @@ import com.android.settings.overlay.FeatureFactory
 import com.android.settings.supervision.credentialmanagement.SupervisionPinManagementScreen
 import com.android.settings.supervision.shared.isSupervisingCredentialSet
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 
 /** Preference on the Supervision dashboard the invokes the flow to create a device PIN. */
@@ -89,17 +88,12 @@ class SupervisionSetUpPinPreference :
             ACTION_SUPERVISION_SET_UP_PIN_ENTRY,
         )
 
-        if (Flags.enableParentApprovalForPinSetup()) {
-            val supervisionManager =
-                preference.context.getSystemService(SupervisionManager::class.java)
+        val supervisionManager = preference.context.getSystemService(SupervisionManager::class.java)
 
-            val confirmCredentialsIntent =
-                supervisionManager.createConfirmSupervisionCredentialsIntent()
-            if (confirmCredentialsIntent != null) {
-                confirmCredentialsLauncher.launch(confirmCredentialsIntent)
-            } else {
-                startPinSetupFlow(preference.context)
-            }
+        val confirmCredentialsIntent =
+            supervisionManager.createConfirmSupervisionCredentialsIntent()
+        if (confirmCredentialsIntent != null) {
+            confirmCredentialsLauncher.launch(confirmCredentialsIntent)
         } else {
             startPinSetupFlow(preference.context)
         }
