@@ -24,12 +24,12 @@ import static com.android.settings.core.BasePreferenceController.DISABLED_DEPEND
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.anyInt;
-import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.platform.test.annotations.EnableFlags;
+import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
@@ -41,6 +41,9 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @RunWith(RobolectricTestRunner.class)
 public class ShowAutoManagedSimPinControllerTest {
     @Mock
@@ -49,7 +52,6 @@ public class ShowAutoManagedSimPinControllerTest {
     private SubscriptionManager mSubscriptionManager;
     private Context mContext;
     private final int mSubscriptionId = 1234;
-
 
     private ShowAutoManagedSimPinController mController;
 
@@ -61,11 +63,25 @@ public class ShowAutoManagedSimPinControllerTest {
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
 
-        when(mSubscriptionManager.getEnabledSubscriptionId(eq(0))).thenReturn(mSubscriptionId);
+        SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder();
+        builder.setId(mSubscriptionId);
+        builder.setSimSlotIndex(0);
+        builder.setEmbedded(false);
+        SubscriptionInfo info = builder.build();
+
+        List<SubscriptionInfo> infoList = new ArrayList<>();
+        infoList.add(info);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(infoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList()).thenReturn(infoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt()))
+                    .thenReturn(info);
+
         when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(
                 mTelephonyManager);
 
         mController = new ShowAutoManagedSimPinController(mContext, "key");
+        mController.init(0, null);
     }
 
     @Test

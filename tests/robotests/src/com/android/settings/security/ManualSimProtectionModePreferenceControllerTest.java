@@ -36,11 +36,13 @@ import org.robolectric.RobolectricTestRunner;
 public class ManualSimProtectionModePreferenceControllerTest extends
         BaseSimProtectionControllerTest {
     private ManualSimProtectionModePreferenceController mController;
+
     @Before
     public void setUp() {
         super.setUp();
         mController = new ManualSimProtectionModePreferenceController(mContext,
                 "sim_protection_mode_manual_key");
+        mController.init(0, null);
     }
 
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)

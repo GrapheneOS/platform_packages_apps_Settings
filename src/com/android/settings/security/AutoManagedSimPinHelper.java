@@ -36,7 +36,6 @@ import com.google.common.util.concurrent.ListenableFuture;
 
 import java.util.List;
 import java.util.concurrent.Callable;
-import java.util.stream.IntStream;
 
 /**
  * A class for functionality used by various controllers of the automatic SIM card PIN management
@@ -48,6 +47,7 @@ class AutoManagedSimPinHelper {
     private final Context mContext;
     private final TelephonyManager mTelephonyManager;
     private final SubscriptionManager mSubscriptionManager;
+
     AutoManagedSimPinHelper(Context context) {
         mContext = context;
         mTelephonyManager = mContext.getSystemService(TelephonyManager.class);
@@ -149,8 +149,8 @@ class AutoManagedSimPinHelper {
     }
 
     /**
-     * Returns an array of active slots, without duplicates, sorted from the lowest to the highest
-     * slot index.
+     * Returns an array of active slots, without duplicates, ordered by priority:
+     * Physical SIMs (sorted by slot index), followed by eSIMs.
      * @return an array of active slots.
      */
     public int[] getActiveSlots() {
@@ -160,19 +160,25 @@ class AutoManagedSimPinHelper {
             return new int[0];
         }
 
-        int[] activeSlots = new int[subInfoList.size()];
-        int i = 0;
-        for (SubscriptionInfo subInfo : subInfoList) {
-            activeSlots[i] = subInfo.getSimSlotIndex();
-            i++;
-        }
-        return IntStream.of(activeSlots).sorted().distinct().toArray();
+        // Sort: Physical SIMs first, then eSIMs. Tie-breaker is the physical slot index.
+        subInfoList.sort((info1, info2) -> {
+            // If both pSIM or both eSIM
+            if (info1.isEmbedded() == info2.isEmbedded()) {
+                return Integer.compare(info1.getSimSlotIndex(), info2.getSimSlotIndex());
+            }
+            return info1.isEmbedded() ? 1 : -1;
+        });
+
+        return subInfoList.stream()
+                .mapToInt(SubscriptionInfo::getSimSlotIndex)
+                .distinct()
+                .toArray();
     }
 
     public int getSubscriptionIdForSlot(int slotIndex) {
         int[] activeSlots = getActiveSlots();
 
-        if (activeSlots == null || activeSlots.length < (slotIndex + 1)) {
+        if (activeSlots == null || activeSlots.length < (slotIndex + 1) || slotIndex < 0) {
             return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
         }
 

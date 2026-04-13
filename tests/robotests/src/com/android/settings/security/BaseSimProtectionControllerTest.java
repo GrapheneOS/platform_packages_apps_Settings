@@ -74,12 +74,15 @@ public abstract class BaseSimProtectionControllerTest {
         mSubscriptionInfo = builder.build();
         mSubscriptionInfoList = new ArrayList<>();
         mSubscriptionInfoList.add(mSubscriptionInfo);
+
         when(mSubscriptionManager.getAvailableSubscriptionInfoList()).thenReturn(
                 mSubscriptionInfoList);
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(
                 mSubscriptionInfo);
         when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(
                 mSubscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt())).thenReturn(
+                mSubscriptionInfo);
 
         when(mSubscriptionManager.setDisplayName(any(), anyInt(), anyInt())).thenReturn(0);
         when(mSubscriptionManager.getEnabledSubscriptionId(eq(1))).thenReturn(mSubscriptionId);

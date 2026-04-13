@@ -20,6 +20,7 @@ import android.content.Context;
 import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
+import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -36,10 +37,9 @@ import java.util.List;
  * (in general) on/off.
  */
 public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
-    // Key of the CategoryPreference preference for the first active slot.
-    private static final String FIRST_SLOT_CATEGORY = "category_first_sim_card_slot";
-    // Key of the CategoryPreference preference for the second active slot.
-    private static final String SECOND_SLOT_CATEGORY = "category_second_sim_card_slot";
+
+    // Must match the preference category IDs in res/xml/automatic_sim_lock_protection_settings.xml.
+    private static final String SIM_PREFERENCE_CATEGORY_KEY = "category_sim_card_slot_";
     // There are multiple controllers for changing the SIM PIN preferences - one for each slot.
     private List<ChangeSimPinPreferenceController> mChangePinControllers;
     // There are multiple SIM PIN toggle controllers - one for each slot and potentially multiple
@@ -55,29 +55,28 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
 
         mControllers = useAll(SimPinProtectionToggleController.class);
         for (SimPinProtectionToggleController controller : mControllers) {
-            controller.setFragment(this);
             // If the controller's preference key indicates it's for the first slot, set slot
             // index as 0. Otherwise, check if it's for the second slot, and set slot index as 1.
             if (controller.getPreferenceKey().endsWith("_0")) {
-                controller.setSlotIndex(0);
+                controller.init(/* slotIndex= */ 0, this);
             } else if (controller.getPreferenceKey().endsWith("_1")) {
-                controller.setSlotIndex(1);
+                controller.init(/* slotIndex= */ 1, this);
             }
         }
 
         mChangePinControllers = useAll(ChangeSimPinPreferenceController.class);
         for (ChangeSimPinPreferenceController controller : mChangePinControllers) {
-            controller.setFragment(this);
             // If the controller's preference key indicates it's for the first slot, set slot
             // index as 0. Otherwise, check if it's for the second slot, and set slot index as 1.
             if (controller.getPreferenceKey().endsWith("_0")) {
-                controller.setSlotIndex(0);
+                controller.init(/* slotIndex= */ 0, this);
             } else if (controller.getPreferenceKey().endsWith("_1")) {
-                controller.setSlotIndex(1);
+                controller.init(/* slotIndex= */ 1, this);
             }
         }
 
-        int subId = getSubId(context);
+        // TODO: b/503689768 - fix "Convert to eSim" placing
+        int subId = mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot();
         ConvertToEsimPreferenceController convertToEsimController =
                 use(ConvertToEsimPreferenceController.class);
         if (convertToEsimController != null) {
@@ -88,24 +87,6 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
     @Override
     protected int getPreferenceScreenResId() {
         return R.xml.automatic_sim_lock_protection_settings;
-    }
-
-    private static int getSubId(Context context) {
-        SubscriptionManager subscriptionManager =
-                context.getSystemService(SubscriptionManager.class);
-        final List<SubscriptionInfo> subInfoList = subscriptionManager
-                == null ? null : subscriptionManager.getActiveSubscriptionInfoList();
-        if (subInfoList == null) {
-            return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
-        }
-
-        for (SubscriptionInfo subInfo : subInfoList) {
-            if (subInfo.isActive() && !subInfo.isEmbedded()) {
-                return subInfo.getSubscriptionId();
-            }
-        }
-
-        return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     }
 
     @Override
@@ -132,8 +113,12 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
     public void onResume() {
         super.onResume();
 
-        initFirstActiveSlotHeader();
-        initSecondActiveSlotHeader();
+        // 2 maximum UI categories
+        for (int i = 0; i < 2; i++) {
+            initSlotHeader(i);
+        }
+
+        forceUpdatePreferences();
     }
 
     @VisibleForTesting
@@ -141,41 +126,48 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
         mAutoManagedSimPinHelper = helper;
     }
 
-    private void initSlotHeader(String categoryKey, int slotIndex) {
+    private void initSlotHeader(int slotIndex) {
+        String categoryKey = SIM_PREFERENCE_CATEGORY_KEY + slotIndex;
         PreferenceCategory category = findPreference(categoryKey);
+
         if (category == null) {
             Log.d(TAG, "Missing preference for category " + categoryKey);
             return;
         }
 
-        int[] activeSlots = mAutoManagedSimPinHelper.getActiveSlots();
+        int subId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
 
-        if (activeSlots == null || activeSlots.length < (slotIndex + 1)) {
+        // If no SIM maps to this index, hide the category block completely
+        if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
             category.setVisible(false);
             return;
         }
 
-        int activeSlot = activeSlots[slotIndex];
-
         SubscriptionManager subscriptionManager =
                 getContext().getSystemService(SubscriptionManager.class);
-        SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(
-                activeSlot);
-        if (info != null) {
-            category.setTitle(info.getCarrierName());
-        } else {
-            category.setTitle(
-                    getContext().getResources().getString(R.string.sim_editor_title,
-                            slotIndex + 1));
-        }
+        SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
+
+        category.setTitle(getSubscriptionName(info, slotIndex));
         category.setVisible(true);
     }
 
-    private void initFirstActiveSlotHeader() {
-        initSlotHeader(FIRST_SLOT_CATEGORY, 0);
-    }
+    private CharSequence getSubscriptionName(SubscriptionInfo info, int slotIndex) {
+        if (info != null) {
+            // 1. Try getDisplayName
+            CharSequence displayName = info.getDisplayName();
+            if (!TextUtils.isEmpty(displayName)) {
+                return displayName;
+            }
 
-    private void initSecondActiveSlotHeader() {
-        initSlotHeader(SECOND_SLOT_CATEGORY, 1);
+            // 2. Try getCarrierName
+            CharSequence carrierName = info.getCarrierName();
+            if (!TextUtils.isEmpty(carrierName)) {
+                return carrierName;
+            }
+        }
+
+        // 3. Fallback title if info is null, or both names are unavailable
+        return getContext().getResources().getString(R.string.sim_editor_title,
+                slotIndex + 1);
     }
 }

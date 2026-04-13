@@ -38,11 +38,12 @@ public abstract class BaseSimProtectionModePreferenceController extends
     protected static final String TAG = "SimPinController";
 
     @Nullable protected SelectorWithWidgetPreference mPreference;
-    protected final int mSubId;
     @Nullable protected BaseSimPinFragment mFragment;
 
+    protected int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     protected AutoManagedSimPinHelper mAutoManagedSimPinHelper;
     protected TelephonyManager mTelephonyManager;
+    protected SubscriptionManager mSubscriptionManager;
 
     public BaseSimProtectionModePreferenceController(
             @NonNull Context context,
@@ -58,19 +59,14 @@ public abstract class BaseSimProtectionModePreferenceController extends
         super(context, preferenceKey);
         mAutoManagedSimPinHelper = helper;
         mTelephonyManager = context.getSystemService(TelephonyManager.class);
-        mSubId = mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot();
+        mSubscriptionManager = mContext.getSystemService(SubscriptionManager.class);
     }
 
     @Override
     public int getAvailabilityStatus() {
         boolean isFlagEnabled = android.security.Flags.autoSimPinManagement();
-        SubscriptionManager sm = mContext.getSystemService(SubscriptionManager.class);
-        boolean isValidSubscription = sm.isValidSubscriptionId(mSubId);
-        boolean isEmbeddedSim = isValidSubscription && sm.getActiveSubscriptionInfo(
-                mSubId).isEmbedded();
-
-        return isFlagEnabled && isValidSubscription && !isEmbeddedSim ? AVAILABLE
-                : CONDITIONALLY_UNAVAILABLE;
+        boolean isValidSubscription = mSubscriptionManager.isValidSubscriptionId(mSubId);
+        return isFlagEnabled && isValidSubscription ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
     }
 
     @Override
@@ -98,7 +94,9 @@ public abstract class BaseSimProtectionModePreferenceController extends
     @VisibleForTesting
     public abstract boolean isModeCurrentlyActive();
 
-    public void setFragment(BaseSimPinFragment fragment) {
+    /** Initializes the controller with the sim slot and the parent fragment. */
+    public void init(int slotIndex, BaseSimPinFragment fragment) {
+        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
     }
 

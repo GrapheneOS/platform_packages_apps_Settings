@@ -63,6 +63,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController i
 
     private final AutoManagedSimPinHelper mAutoManagedSimPinHelper;
     private final SubscriptionManager mSubscriptionManager;
+
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     // TODO: http://b/487265436 - store state of controller in case of fragment re-creation.
     private int mState = STATE_ENTER_CURRENT_PIN;
@@ -86,6 +87,12 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController i
         super(context, preferenceKey);
         mAutoManagedSimPinHelper = helper;
         mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
+    }
+
+    /** Initializes the controller with the sim slot and the parent fragment. */
+    public void init(int slotIndex, BaseSimPinFragment fragment) {
+        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
+        mFragment = fragment;
     }
 
     /**
@@ -145,10 +152,6 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController i
             mFragment.setCurrentListener(this);
             df.showNow(mFragment.getChildFragmentManager(), "CurrentPin");
         }
-    }
-
-    public void setFragment(BaseSimPinFragment fragment) {
-        mFragment = fragment;
     }
 
     private void resetState() {
@@ -239,16 +242,6 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController i
         if (mFragment != null) {
             mFragment.forceUpdatePreferences();
         }
-    }
-
-    /**
-     * Sets the index of the SIM card slot that this controller is responsible for.
-     * @param slotIndex index in the array of active slots.
-     */
-    public void setSlotIndex(int slotIndex) {
-        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
-        Log.d(TAG, "Preference " + getPreferenceKey() + ": Subscription for slot index " + slotIndex
-                + ": " + mSubId);
     }
 
     private class ChangeSimPin implements Callable<PinResult> {

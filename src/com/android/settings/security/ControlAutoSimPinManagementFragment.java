@@ -17,6 +17,7 @@
 package com.android.settings.security;
 
 import android.content.Context;
+import android.os.Bundle;
 
 import com.android.settings.R;
 
@@ -24,17 +25,25 @@ import com.android.settings.R;
  * Fragment for SIM PIN management features (starting with automatic SIM PIN management, manual
  * SIM PIN management will be migrated to this fragment as well).
  *
- * This is the container fragment for showing the automatically-generated SIM PIN.
+ * <p>This is the container fragment for showing the automatically-generated SIM PIN.
  */
 public class ControlAutoSimPinManagementFragment extends BaseSimPinFragment {
+    private static final String TAG = "ControlAutoSimPinMgmt";
+
     @Override
     public void onAttach(Context context) {
         super.onAttach(context);
 
-        use(ShowAutoManagedSimPinController.class).setFragment(this);
-        use(ManualSimProtectionModePreferenceController.class).setFragment(this);
-        use(AutomaticSimProtectionModePreferenceController.class).setFragment(this);
-        use(ChangeSimPinPreferenceController.class).setFragment(this);
+        Bundle args = getArguments();
+        int slotIndex = 0;
+        if (args != null) {
+            slotIndex = args.getInt("slot_index", 0);
+        }
+
+        use(ShowAutoManagedSimPinController.class).init(slotIndex, this);
+        use(ManualSimProtectionModePreferenceController.class).init(slotIndex, this);
+        use(AutomaticSimProtectionModePreferenceController.class).init(slotIndex, this);
+        use(ChangeSimPinPreferenceController.class).init(slotIndex, this);
     }
 
     @Override

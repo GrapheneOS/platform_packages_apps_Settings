@@ -106,8 +106,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX))).thenReturn(
                 SUBSCRIPTION_ID);
-        mController.setSlotIndex(SLOT_INDEX);
-        mControllerForAutoPinManagement.setSlotIndex(SLOT_INDEX);
+        mController.init(SLOT_INDEX, mParent);
+        mControllerForAutoPinManagement.init(SLOT_INDEX, mParent);
     }
 
     @Test
@@ -327,7 +327,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     private void configureControllerForUiTest() {
         Bundle stateBundle = getBundleForState(
                 SimPinProtectionToggleController.EnrollmentState.ENROLL_TO_MANUAL_PIN_MANAGEMENT);
-        mController.setFragment(mParent);
         mController.loadEnrollmentState(stateBundle);
         mController.displayPreference(mScreen);
     }
