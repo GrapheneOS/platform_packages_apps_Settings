@@ -16,6 +16,7 @@
 package com.android.settings.fuelgauge.batteryusage;
 
 import static com.android.settings.fuelgauge.BatteryBroadcastReceiver.BatteryUpdateType;
+import static com.android.settings.fuelgauge.batteryusage.BatteryAdvanceInfoDialog.DEFAULT;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.INITIAL_REFRESH;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.DATA_UPDATE_REFRESH;
 
@@ -43,6 +44,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.android.internal.content.PackageMonitor;
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
+import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.fuelgauge.BatteryBroadcastReceiver;
 import com.android.settings.fuelgauge.PowerUsageFeatureProvider;
 import com.android.settings.overlay.FeatureFactory;
@@ -287,6 +289,18 @@ public class PowerUsageAdvanced extends PowerUsageBase {
                 || mBatteryUsageMap == null) {
             return;
         }
+
+        if (mBatteryChartPreferenceController.getBatteryAdvanceInfoSettings() == DEFAULT
+                && FeatureFactory.getFeatureFactory()
+                .getPowerUsageFeatureProvider().isBatteryAdvanceInfoEnabled()) {
+            final InstrumentedDialogFragment batteryAdvanceInfoDialog =
+                    FeatureFactory.getFeatureFactory()
+                            .getPowerUsageFeatureProvider().getBatteryAdvanceInfoDialog();
+            if (batteryAdvanceInfoDialog != null) {
+                batteryAdvanceInfoDialog.show(getFragmentManager(), TAG);
+            }
+        }
+
         final int dailyIndex = mBatteryChartPreferenceController.getDailyChartIndex();
         final int hourlyIndex = mBatteryChartPreferenceController.getHourlyChartIndex();
         final String slotInformation =

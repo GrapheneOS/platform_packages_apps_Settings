@@ -52,7 +52,6 @@ import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.Utils;
 import com.android.settings.core.PreferenceControllerMixin;
-import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
@@ -274,19 +273,10 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                                     batteryLevelData)));
         }
         if (mIsFirstLaunch && FeatureFactory.getFeatureFactory()
-                .getPowerUsageFeatureProvider().isBatteryAdvanceInfoEnabled()) {
-            final int batteryAdvanceInfoSettings = getBatteryAdvanceInfoSettings();
-            if (batteryAdvanceInfoSettings == DEFAULT) {
-                final InstrumentedDialogFragment batteryAdvanceInfoDialog =
-                        FeatureFactory.getFeatureFactory()
-                                .getPowerUsageFeatureProvider().getBatteryAdvanceInfoDialog();
-                if (batteryAdvanceInfoDialog != null) {
-                    batteryAdvanceInfoDialog.show(mActivity.getSupportFragmentManager(), TAG);
-                }
-            } else if (batteryAdvanceInfoSettings == ENABLE) {
-                // Select last daily slot instead of all by default once available.
-                mDailyChartIndex = mDailyViewModel.getLastSlotIndex();
-            }
+                .getPowerUsageFeatureProvider().isBatteryAdvanceInfoEnabled() &&
+                getBatteryAdvanceInfoSettings() == ENABLE) {
+            // Select last daily slot instead of all by default once available.
+            mDailyChartIndex = mDailyViewModel.getLastSlotIndex();
             mIsFirstLaunch = false;
         }
         refreshUi();
@@ -537,6 +527,11 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
         return mHourlyViewModels.get(mDailyChartIndex).getSlotBatteryLevelText(mHourlyChartIndex);
     }
 
+    int getBatteryAdvanceInfoSettings() {
+        return Settings.Global.getInt(
+                mContext.getContentResolver(), BATTERY_ADVANCE_INFO_SETTINGS, DEFAULT);
+    }
+
     private String getAccessibilityAnnounceMessage(final boolean isSlotSelected) {
         final String selectedInformation =
                 mPrefContext.getString(
@@ -644,11 +639,6 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                 }
             }
         };
-    }
-
-    private int getBatteryAdvanceInfoSettings() {
-        return Settings.Global.getInt(
-                mContext.getContentResolver(), BATTERY_ADVANCE_INFO_SETTINGS, DEFAULT);
     }
 
     @VisibleForTesting
