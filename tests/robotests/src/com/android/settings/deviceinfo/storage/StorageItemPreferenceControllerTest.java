@@ -55,7 +55,10 @@ import com.android.settings.deviceinfo.StorageItemPreference;
 import com.android.settings.testutils.shadow.ShadowUserManager;
 import com.android.settingslib.deviceinfo.StorageVolumeProvider;
 
+import com.google.common.truth.Expect;
+
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.ArgumentCaptor;
@@ -68,8 +71,12 @@ import org.robolectric.annotation.Config;
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {
         com.android.settings.testutils.shadow.ShadowFragment.class,
+        com.android.settings.testutils.shadow.ShadowUserManager.class,
 })
 public class StorageItemPreferenceControllerTest {
+
+    @Rule
+    public final Expect expect = Expect.create();
 
     private static final long KILOBYTE_IN_BYTES = 1000;
     private static final long MEGABYTE_IN_BYTES = KILOBYTE_IN_BYTES * 1000;
@@ -490,6 +497,25 @@ public class StorageItemPreferenceControllerTest {
         assertThat(mController.mSystemPreference.isVisible()).isFalse();
         assertThat(mController.mTemporaryFilesPreference.isVisible()).isFalse();
         assertThat(mController.mTrashPreference.isVisible()).isFalse();
+    }
+
+    @Test
+    public void testMeasurementCompletedUpdatesPreferences_hsuMode() {
+        // Verify that HSU apps and system space are properly accounted for in the UI.
+        ShadowUserManager.getShadow().setHeadlessSystemUserMode(true);
+        mController.displayPreference(mPreferenceScreen);
+
+        mController.setUsedSize(MEGABYTE_IN_BYTES * 970);
+        final StorageAsyncLoader.StorageResult result = new StorageAsyncLoader.StorageResult();
+        result.systemSize = MEGABYTE_IN_BYTES * 60;
+        result.allAppsExceptGamesSize = MEGABYTE_IN_BYTES * 90;
+
+        final SparseArray<StorageAsyncLoader.StorageResult> results = new SparseArray<>();
+        results.put(0, result);
+        mController.onLoadFinished(results, 0);
+
+        expect.that(mController.mSystemPreference.getSummary().toString()).isEqualTo("60 MB");
+        expect.that(mController.mAppsPreference.getSummary().toString()).isEqualTo("90 MB");
     }
 
     /**
