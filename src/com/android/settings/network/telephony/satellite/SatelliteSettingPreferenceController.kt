@@ -23,22 +23,17 @@ import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID
 import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL
 import android.telephony.SubscriptionManager
 import android.util.Log
-import android.widget.Toast
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
 import androidx.preference.Preference
 import androidx.preference.PreferenceScreen
-import com.android.internal.annotations.VisibleForTesting
 import com.android.settings.R
 import com.android.settings.SettingsActivity
-import com.android.settings.flags.Flags
 import com.android.settings.network.SatelliteRepository
 import com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchItem
 import com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchResult
 import com.android.settings.network.telephony.TelephonyBasePreferenceController
-import com.android.settings.network.telephony.satellite.quicksettings.SatelliteUtils
 import com.android.settings.overlay.FeatureFactory
-import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
@@ -50,24 +45,9 @@ constructor(
     context: Context,
     key: String,
     private val satelliteRepository: SatelliteRepository = SatelliteRepository(context),
-) : TelephonyBasePreferenceController(context, key), Preference.OnPreferenceChangeListener {
+) : TelephonyBasePreferenceController(context, key) {
 
-    private var preference: SatellitePreference? = null
-    private var satelliteToggleClient: SatelliteToggleClient? = null
-
-    private var carrierRoamingNtnConnectedType = CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC
-    private var isSatelliteEnabled = false
-    private var viewScope: CoroutineScope? = null
-
-    @VisibleForTesting
-    constructor(
-        context: Context,
-        key: String,
-        client: SatelliteToggleClient,
-        satelliteRepository: SatelliteRepository = SatelliteRepository(context),
-    ) : this(context, key, satelliteRepository) {
-        satelliteToggleClient = client
-    }
+    private lateinit var preference: Preference
 
     /**
      * Set subId for Satellite Settings page.
@@ -77,53 +57,42 @@ constructor(
     fun initialize(subId: Int) {
         Log.d(TAG, "initialize(), subId= $subId")
         this.mSubId = subId
-        val repository =
-            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
-        carrierRoamingNtnConnectedType = repository.getSatelliteNtnConnectType(mSubId)
-
-        if (satelliteToggleClient == null) {
-            satelliteToggleClient = SatelliteToggleClientImpl(mContext, subId)
-        }
     }
 
     override fun onViewCreated(viewLifecycleOwner: LifecycleOwner) {
-        if (mSubId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+        if (!SubscriptionManager.isValidSubscriptionId(mSubId)) {
             return
         }
 
-        viewScope = viewLifecycleOwner.lifecycleScope
-        viewScope?.launch {
+        viewLifecycleOwner.lifecycleScope.launch {
             val repository =
                 FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
             if (!repository.isSatelliteAttachSupported(mSubId)) {
-                preference?.isVisible = false
+                preference.isVisible = false
                 return@launch
             }
+
+            val carrierRoamingNtnConnectedType = repository.getSatelliteNtnConnectType(mSubId)
 
             val isSatelliteEntitlementSupported = repository.isSatelliteEntitlementSupported(mSubId)
 
             when (carrierRoamingNtnConnectedType) {
                 CARRIER_ROAMING_NTN_CONNECT_MANUAL -> {
-                    // Hide switch widget for manual mode.
-                    preference?.setSwitchVisibility(false)
-                    preference?.isVisible = actionManual()
+                    preference.isVisible = actionManual()
                 }
 
                 CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC -> {
-                    preference?.setSwitchVisibility(Flags.enableSatelliteToggle())
-                    preference?.isVisible = true
+                    preference.isVisible = true
                     if (!isSatelliteEntitlementSupported) {
-                        preference?.setSummary(
+                        preference.setSummary(
                             R.string.satellite_setting_summary_without_entitlement
                         )
-                        // Freeze the switch widget to false if they have no entitlement
-                        preference?.setSwitchEnabled(false)
                         return@launch
                     }
                     val isSatelliteEligible =
                         SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)
 
-                    preference?.setSummary(
+                    preference.setSummary(
                         if (isSatelliteEligible) R.string.satellite_setting_enabled_summary
                         else R.string.satellite_setting_disabled_summary
                     )
@@ -137,12 +106,9 @@ constructor(
                                 mSubId,
                             )
                     ) {
-                        preference?.setSwitchVisibility(Flags.enableSatelliteToggle())
-                        preference?.setSummary(R.string.satellite_setting_enabled_summary)
+                        preference.setSummary(R.string.satellite_setting_enabled_summary)
                     } else {
-                        // Degraded Hybrid state -> hide switch
-                        preference?.setSwitchVisibility(false)
-                        preference?.isVisible = actionManual()
+                        preference.isVisible = actionManual()
                     }
                 }
             }
@@ -154,12 +120,10 @@ constructor(
             satelliteRepository.requestIsSupportedFlow().first() &&
                 satelliteRepository.carrierRoamingNtnAvailableServicesChangedFlow(mSubId).first()
         ) {
-            preference?.setSummary(R.string.satellite_setting_enabled_summary)
-            viewScope?.launch {
-                satelliteRepository
-                    .isSatelliteAccessConfigurationForCurrentLocationFlow(mSubId)
-                    .collect { it -> preference?.isEnabled = it }
-            }
+            preference.setSummary(R.string.satellite_setting_enabled_summary)
+            satelliteRepository
+                .isSatelliteAccessConfigurationForCurrentLocationFlow(mSubId)
+                .collect { preference.isEnabled = it }
             return true
         }
         return false
@@ -171,87 +135,7 @@ constructor(
     }
 
     override fun displayPreference(screen: PreferenceScreen) {
-        super.displayPreference(screen)
-        preference = screen.findPreference<SatellitePreference>(preferenceKey)
-
-        val isSwitchVisible =
-            Flags.enableSatelliteToggle() &&
-                (carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC ||
-                    carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_HYBRID)
-
-        preference?.setSwitchVisibility(isSwitchVisible)
-        preference?.onPreferenceChangeListener = this
-
-        // Sync visual state in case isSatelliteEnabled was updated before this method ran.
-        preference?.isChecked = isSatelliteEnabled
-    }
-
-    override fun updateState(preference: Preference) {
-        super.updateState(preference)
-        if (SatelliteUtils.isLteBasedNtnSupported(mSubId)) {
-            requestIsEnabled()
-        }
-    }
-
-    /**
-     * This method is called when the user toggles the switch. Toggle switch behavior should match
-     * SatelliteSettingMainSwitchController
-     */
-    override fun onPreferenceChange(pref: Preference, newValue: Any): Boolean {
-        val scope = viewScope ?: return false
-
-        if (pref !is SatellitePreference) return false
-        val isChecked = newValue as Boolean
-
-        isSatelliteEnabled = isChecked
-        pref.setSwitchEnabled(false)
-
-        scope.launch {
-            val success =
-                satelliteToggleClient?.requestEnabled(isChecked, carrierRoamingNtnConnectedType)
-                    ?: false
-
-            pref.setSwitchEnabled(true)
-
-            if (!success) {
-                Log.e(TAG, "Failed to set enabled=$isChecked")
-
-                isSatelliteEnabled = !isChecked
-                Toast.makeText(
-                        mContext.applicationContext,
-                        R.string.satellite_toggle_error,
-                        Toast.LENGTH_SHORT,
-                    )
-                    .show()
-            } else {
-                Log.d(TAG, "Successfully set satellite enabled state to $isChecked")
-                isSatelliteEnabled = isChecked
-            }
-            pref.isChecked = isSatelliteEnabled
-        }
-        return true
-    }
-
-    private fun requestIsEnabled() {
-        val client = satelliteToggleClient ?: return
-
-        viewScope?.launch {
-            val isEnabled = client.requestIsEnabled(carrierRoamingNtnConnectedType)
-            if (isEnabled != null) {
-                isSatelliteEnabled = isEnabled
-                preference?.let { satPref ->
-                    // Only update the UI if the state is actually different.
-                    // This breaks the notifyChanged() -> updateState() echo loop!
-                    if (satPref.isChecked != isSatelliteEnabled) {
-                        satPref.isChecked = isSatelliteEnabled
-                    }
-                    satPref.setSwitchEnabled(true)
-                }
-                Log.d(TAG, "Current satellite state for subId $mSubId: $isSatelliteEnabled")
-            } else {
-                Log.e(TAG, "Failed to request enabled state for subId $mSubId")
-            }
-        }
+        preference = screen.findPreference(preferenceKey)!!
     }
 
     override fun handlePreferenceTreeClick(preference: Preference): Boolean {

@@ -234,7 +234,7 @@
             settings:controller="com.android.settings.network.telephony.satellite.SatelliteSettingsPreferenceCategoryController">
 
             <!-- Settings search is handled by SatelliteConnectivitySearchItem. -->
-            <com.android.settings.network.telephony.satellite.SatellitePreference
+            <com.android.settingslib.RestrictedPreference
                 android:key="telephony_satellite_setting_key"
                 android:persistent="false"
                 android:title="@string/title_satellite_setting_connectivity"
