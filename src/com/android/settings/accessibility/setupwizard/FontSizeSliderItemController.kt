@@ -20,11 +20,13 @@ import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.TextReadingPreferenceFragment
 import com.android.settings.accessibility.setupwizard.items.SliderItem
+import com.android.settings.accessibility.textreading.data.FontSize
 import com.android.settings.accessibility.textreading.data.FontSizeDataStore
 import com.android.settings.accessibility.textreading.ui.FontSizeDelegate
 import com.android.settings.accessibility.textreading.ui.FontSizePreference
 import com.android.settingslib.R as SettingsLibR
 import com.google.android.material.slider.Slider
+import kotlinx.coroutines.flow.Flow
 
 /** Controller for the font size slider item in the Accessibility Setup Wizard. */
 internal class FontSizeSliderItemController(
@@ -45,6 +47,8 @@ internal class FontSizeSliderItemController(
     private val delegate by lazy {
         FontSizeDelegate(fontSizeDataStore = fontSizeDataStore, dataStoreKey = KEY)
     }
+    val fontSizeReadingFlow: Flow<FontSize>
+        get() = delegate.sizePreview
 
     override fun bindData(item: SliderItem) {
         item.apply {

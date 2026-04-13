@@ -20,10 +20,12 @@ import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.TextReadingPreferenceFragment
 import com.android.settings.accessibility.setupwizard.items.SliderItem
+import com.android.settings.accessibility.textreading.data.DisplaySize
 import com.android.settings.accessibility.textreading.data.DisplaySizeDataStore
 import com.android.settings.accessibility.textreading.ui.DisplaySizeDelegate
 import com.android.settings.accessibility.textreading.ui.DisplaySizePreference
 import com.google.android.material.slider.Slider
+import kotlinx.coroutines.flow.Flow
 
 /** Controller for the display size slider item in the Accessibility Setup Wizard. */
 internal class DisplaySizeSliderItemController(
@@ -36,6 +38,8 @@ internal class DisplaySizeSliderItemController(
     private val delegate by lazy {
         DisplaySizeDelegate(displaySizeDataStore = displaySizeDataStore, dataStoreKey = KEY)
     }
+    val displaySizeReadingFlow: Flow<DisplaySize>
+        get() = delegate.sizePreview
 
     override fun bindData(item: SliderItem) {
         item.apply {

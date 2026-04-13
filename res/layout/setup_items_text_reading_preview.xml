@@ -44,7 +44,8 @@
             android:layout_width="wrap_content"
             android:layout_height="@dimen/sud_glif_expressive_preview_height"
             android:contentDescription="@string/screen_zoom_preview_title"
-            android:nestedScrollingEnabled="true"/>
+            android:nestedScrollingEnabled="true"
+            android:clipToOutline="true"/>
 
         <LinearLayout
             android:layout_width="match_parent"

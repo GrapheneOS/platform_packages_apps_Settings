@@ -20,14 +20,17 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.lifecycle.lifecycleScope
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils
 import com.android.settings.accessibility.setupwizard.items.SliderItem
+import com.android.settings.accessibility.setupwizard.items.TextReadingPreviewItem
 import com.android.settings.accessibility.textreading.dialogs.TextReadingResetDialog
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.items.RecyclerItemAdapter
 import com.google.android.setupdesign.items.SwitchItem
+import kotlinx.coroutines.flow.emptyFlow
 
 /** TextReading for Setup Wizard. */
 class TextReadingSetupWizardFragment : BaseSetupWizardFragment() {
@@ -35,12 +38,39 @@ class TextReadingSetupWizardFragment : BaseSetupWizardFragment() {
     override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
         buildMap {
             val context = requireContext()
-            findItem<SliderItem>(adapter, R.id.font_size_in_suw)?.let {
-                put(R.id.font_size_in_suw, FontSizeSliderItemController.create(context, it))
+
+            // 1. Find the slider controllers first so we can access their data providers
+            val fontSizeController =
+                findItem<SliderItem>(adapter, R.id.font_size_in_suw)?.let {
+                    FontSizeSliderItemController.create(context, it)
+                }
+            val displaySizeController =
+                findItem<SliderItem>(adapter, R.id.display_size_in_suw)?.let {
+                    DisplaySizeSliderItemController.create(context, it)
+                }
+
+            // 2. Initialize the Preview Controller with the flow providers
+            findItem<TextReadingPreviewItem>(adapter, R.id.text_reading_preview_in_suw)?.let {
+                put(
+                    R.id.text_reading_preview_in_suw,
+                    TextReadingPreviewItemController(
+                        context = context,
+                        item = it,
+                        coroutineScope = viewLifecycleOwner.lifecycleScope,
+                        fontSizeProvider = {
+                            fontSizeController?.fontSizeReadingFlow ?: emptyFlow()
+                        },
+                        displaySizeProvider = {
+                            displaySizeController?.displaySizeReadingFlow ?: emptyFlow()
+                        },
+                    ),
+                )
             }
-            findItem<SliderItem>(adapter, R.id.display_size_in_suw)?.let {
-                put(R.id.display_size_in_suw, DisplaySizeSliderItemController.create(context, it))
-            }
+
+            // 3. Put the rest of the controllers into the map
+            fontSizeController?.let { put(R.id.font_size_in_suw, it) }
+            displaySizeController?.let { put(R.id.display_size_in_suw, it) }
+
             findItem<SwitchItem>(adapter, R.id.bold_text_in_suw)?.let {
                 put(R.id.bold_text_in_suw, BoldTextSwitchItemController(context, it))
             }
