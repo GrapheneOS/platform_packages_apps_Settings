@@ -18,17 +18,16 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.provider.Settings
-import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class FollowKeyboardSwitchPreference :
     SwitchPreference(
@@ -72,11 +71,6 @@ class FollowKeyboardSwitchPreference :
     companion object {
         const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_FOLLOW_KEYBOARD_ENABLED
         private val Context.dataStore: KeyValueStore
-            get() =
-                SettingsSecureStore.get(this).apply {
-                    // Default to true if magnification viewport prioritization is enabled to
-                    // prevent viewport jitter. False otherwise.
-                    setDefaultValue(KEY, Flags.enableMagnificationViewportPrioritization())
-                }
+            get() = SettingsSecureStore.get(this).apply { setDefaultValue(KEY, true) }
     }
 }
