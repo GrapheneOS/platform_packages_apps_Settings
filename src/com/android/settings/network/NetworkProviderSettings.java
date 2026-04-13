@@ -243,13 +243,19 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
                         String packageName = bundle.getString(KEY_PACKAGE_NAME, "");
                         String className = bundle.getString(KEY_CLASS_NAME, "");
                         String action = bundle.getString(KEY_ACTION_OF_PREFERENCE_UI_FOOTER, "");
+                        WifiConfiguration connectedWifiConfig =
+                                connectedEntry.getWifiConfiguration();
+                        int networkId = (connectedWifiConfig != null)
+                                ? connectedWifiConfig.networkId
+                                : WifiConfiguration.INVALID_NETWORK_ID;
                         attachFooter(connectedEntry.getKey(), title, (v) -> {
                             TroubleshootingUtils.startWifiTroubleShootingActivity(
                                     getActivity(),
                                     packageName,
                                     className,
                                     action,
-                                    connectedEntry.getSsid());
+                                    connectedEntry.getSsid(),
+                                    networkId);
                         });
                     }
                 }
