@@ -791,6 +791,9 @@
     <!-- Notifications > Notifications in Lock Screen -->
     <string name="lock_screen_notifications_purpose" translatable="false">Allows users to configure lock screen notification settings, including what content to show and display style.</string>
 
+    <!-- Notifications > Bundles (soon Notifications > Intelligence > Organizer > Bundles). -->
+    <string name="notification_bundles_purpose" translatable="false">Allows users to configure whether and how notifications should be automatically categorized and bundled (as Promotions, News, Social, etc).</string>
+
     <!-- Stylus -->
     <string name="api_stylus_screen_purpose" translatable="false">Allows configuring behavior and viewing details for a specific connected stylus, including enabling handwriting in text fields and managing physical button presses.</string>
     <string name="api_stylus_device_input_id_purpose" translatable="false">The unique input device identifier representing the specific connected stylus to be configured.</string>
