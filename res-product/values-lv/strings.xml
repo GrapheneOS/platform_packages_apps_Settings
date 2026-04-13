@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Koplietojiet ierīces interneta savienojumu, izmantojot tīklu Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Koplietojiet ierīces interneta savienojumu, izmantojot tīklu Ethernet"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Izmantojiet tīklāju un piesaisti, lai varētu lietot internetu citās ierīcēs, izveidojot datu savienojumu. Lietotnes var arī izveidot tīklāju satura kopīgošanai ar tuvumā esošajām ierīcēm."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Izmantojiet tīklāju un piesaisti, lai varētu lietot internetu citās ierīcēs, izveidojot tīkla savienojumu. Lietotnes var arī izveidot tīklāju satura kopīgošanai ar tuvumā esošajām ierīcēm."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Izmantojot tīklāju un piesaisti, jūsu ierīces Wi-Fi vai mobilo datu savienojums var nodrošināt interneta savienojumu citām ierīcēm. Lietotnes var arī izveidot tīklāju satura kopīgošanai ar tuvumā esošajām ierīcēm."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Izmantojiet tīklāju un piesaisti, lai varētu lietot internetu citās ierīcēs, izveidojot tīkla savienojumu. Lietotnes var arī izveidot tīklāju satura kopīgošanai ar tuvumā esošajām ierīcēm."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Par planšetdatoru"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Par tālruni"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Par ierīci"</string>

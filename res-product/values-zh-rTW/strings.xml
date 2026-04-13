@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"透過乙太網路分享裝置的網際網路連線"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"透過乙太網路分享裝置的網際網路連線"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"使用無線基地台和網路共用功能分享行動數據連線，讓其他裝置連上網際網路。應用程式也能建立無線基地台，與鄰近裝置分享內容。"</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"使用熱點和網路共用功能分享網路連線，讓其他裝置連上網際網路。應用程式也能建立熱點，與鄰近裝置分享內容。"</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"使用熱點和網路共用功能，讓其他裝置能夠透過你的 Wi-Fi 或行動數據連線連上網際網路。應用程式也可以建立熱點，與鄰近的裝置分享內容。"</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"使用熱點和網路共用功能分享網路連線，讓其他裝置連上網際網路。應用程式也能建立熱點，與鄰近裝置分享內容。"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"關於平板電腦"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"關於手機"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"關於裝置"</string>

@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"แชร์การเชื่อมต่ออินเทอร์เน็ตของอุปกรณ์ผ่านอีเทอร์เน็ต"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"แชร์การเชื่อมต่ออินเทอร์เน็ตของอุปกรณ์ผ่านอีเทอร์เน็ต"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"ใช้ฮอตสปอตและการเชื่อมต่ออินเทอร์เน็ตผ่านมือถือเพื่อให้อุปกรณ์อื่นๆ ใช้อินเทอร์เน็ตจากการเชื่อมต่ออินเทอร์เน็ตของคุณได้ แอปยังสร้างฮอตสปอตเพื่อแชร์เนื้อหากับอุปกรณ์ที่อยู่ใกล้เคียงได้ด้วย"</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"ใช้ฮอตสปอตและการเชื่อมต่ออินเทอร์เน็ตผ่านมือถือเพื่อให้อุปกรณ์อื่นๆ ใช้อินเทอร์เน็ตจากการเชื่อมต่อเครือข่ายได้ แอปยังสร้างฮอตสปอตเพื่อแชร์เนื้อหากับอุปกรณ์ที่อยู่ใกล้เคียงได้อีกด้วย"</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"ใช้ฮอตสปอตและการเชื่อมต่ออินเทอร์เน็ตผ่านมือถือเพื่อ⁠ให้⁠อุ⁠ป⁠ก⁠ร⁠ณ์อื่นๆ ใช้อินเทอร์เน็ตจาก Wi-Fi หรือการเชื่อมต่ออินเทอร์เน็ตมือถือของคุณได้ แอปยังสร้าง​​ฮอตสปอตเพื่อแชร์เนื้อหากับอุปกรณ์ที่อยู่ใกล้เคียงได้อีกด้วย"</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"ใช้ฮอตสปอตและการเชื่อมต่ออินเทอร์เน็ตผ่านมือถือเพื่อให้อุปกรณ์อื่นๆ ใช้อินเทอร์เน็ตจากการเชื่อมต่อเครือข่ายได้ แอปยังสร้างฮอตสปอตเพื่อแชร์เนื้อหากับอุปกรณ์ที่อยู่ใกล้เคียงได้อีกด้วย"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"เกี่ยวกับแท็บเล็ต"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"เกี่ยวกับโทรศัพท์"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"เกี่ยวกับอุปกรณ์"</string>

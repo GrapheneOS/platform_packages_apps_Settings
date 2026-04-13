@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"ইথারনেটের মাধ্যমে ডিভাইসের ইন্টারনেট কানেকশন শেয়ার করুন"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"ইথারনেটের মাধ্যমে ডিভাইসের ইন্টারনেট কানেকশন শেয়ার করুন"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"আপনার ডেটা কানেকশনের মাধ্যমে অন্যান্য ডিভাইসে ইন্টারনেট কানেকশন দিতে, হটস্পট ও টিথারিং ব্যবহার করুন। আশেপাশের ডিভাইসের সাথে কন্টেন্ট শেয়ার করার জন্য অ্যাপও হটস্পট তৈরি করতে পারে।"</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"আপনার নেটওয়ার্ক কানেকশনের মাধ্যমে অন্যান্য ডিভাইসে ইন্টারনেট কানেকশন দিতে হটস্পট এবং টিথারিং প্রসেস ব্যবহার করুন। অ্যাপগুলিও আশেপাশের ডিভাইসের সাথে কন্টেন্ট শেয়ার করার জন্য হটস্পট তৈরি করে নিতে পারে।"</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"আপনার মোবাইল ডেটা কানেকশন অথবা ওয়াই-ফাই থেকে অন্যান্য ডিভাইসে ইন্টারনেট কানেকশন দিতে হটস্পট এবং টিথারিং ব্যবহার করুন। অ্যাপগুলিও আশেপাশের ডিভাইসের সাথে কন্টেন্ট শেয়ার করার জন্য হটস্পট তৈরি করে নিতে পারে।"</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"আপনার নেটওয়ার্ক কানেকশনের মাধ্যমে অন্যান্য ডিভাইসে ইন্টারনেট কানেকশন দিতে হটস্পট এবং টিথারিং প্রসেস ব্যবহার করুন। অ্যাপগুলিও আশেপাশের ডিভাইসের সাথে কন্টেন্ট শেয়ার করার জন্য হটস্পট তৈরি করে নিতে পারে।"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"ট্যাবলেট সম্পর্কে"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"ফোন সম্পর্কে"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"ডিভাইস সম্বন্ধে"</string>

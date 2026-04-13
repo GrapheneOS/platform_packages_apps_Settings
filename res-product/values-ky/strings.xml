@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Түзмөктүн Интернетин Ethernet аркылуу бөлүшөсүз"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Түзмөктүн Интернетин Ethernet аркылуу бөлүшөсүз"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Башка түзмөктөрдү Интернетке тармагыңыз аркылуу туташтыруу үчүн байланыш түйүнүн же модем режимин колдонуңуз. Ошондой эле, колдонмолор жакын жердеги түзмөктөр менен кандайдыр бир нерселерди бөлүшүү үчүн байланыш түйүнүн түзө алышат."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Мобилдик Интернетиңиз аркылуу башка түзмөктөргө Интернет таратуу үчүн байланыш түйүнү же модем режимин пайдаланыңыз. Жакын жердеги түзмөктөр менен кандайдыр бир нерселерди бөлүшүү үчүн колдонмолор дагы байланыш түйүнү болуп бере алышат."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Башка түзмөктөрдү Wi‑Fi же мобилдик Интернетке туташтыруу үчүн байланыш түйүнүн же модем режимин колдонуңуз. Ошондой эле, колдонмолор жакын жердеги түзмөктөр менен кандайдыр бир нерселерди бөлүшүү үчүн байланыш түйүндөрүн түзө алышат."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Мобилдик Интернетиңиз аркылуу башка түзмөктөргө Интернет таратуу үчүн байланыш түйүнү же модем режимин пайдаланыңыз. Жакын жердеги түзмөктөр менен кандайдыр бир нерселерди бөлүшүү үчүн колдонмолор дагы байланыш түйүнү болуп бере алышат."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Планшет жөнүндө"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Телефон жөнүндө"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Түзмөк тууралуу"</string>

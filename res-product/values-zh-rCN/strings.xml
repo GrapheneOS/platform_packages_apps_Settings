@@ -416,7 +416,7 @@
     <string name="virtual_device_details_footer_title" product="tablet" msgid="1049988675804747535">"如果您取消保存<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，它将不再与此平板电脑关联。部分权限将被移除，并且部分应用和应用串流功能可能会停止运行。"</string>
     <string name="virtual_device_details_footer_title" product="device" msgid="7548402204973923744">"如果您取消保存<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，它将不再与此设备关联。部分权限将被移除，并且部分应用和应用串流功能可能会停止运行。"</string>
     <string name="virtual_device_details_footer_title" product="desktop" msgid="7548402204973923744">"如果您取消保存<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，它将不再与此设备关联。部分权限将被移除，并且部分应用和应用串流功能可能会停止运行。"</string>
-    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"仅允许在屏幕解锁时进行感应式支付"</string>
+    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"仅允许在屏幕解锁后进行感应式支付"</string>
     <string name="wifi_add_app_single_network_summary" product="default" msgid="7742934005022827107">"<xliff:g id="APPNAME">%1$s</xliff:g>想将 1 个网络保存到您的手机"</string>
     <string name="wifi_add_app_single_network_summary" product="tablet" msgid="93466057231937113">"<xliff:g id="APPNAME">%1$s</xliff:g>想将 1 个网络保存到您的平板电脑"</string>
     <string name="wifi_add_app_single_network_summary" product="desktop" msgid="2116663141004049983">"“<xliff:g id="APPNAME">%1$s</xliff:g>”想将某个网络保存到您的设备"</string>
@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"通过以太网共享设备的网络连接"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"通过以太网共享设备的网络连接"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"使用热点和网络共享功能，让其他设备能通过您的数据连接上网。应用还可以通过创建热点，与附近的设备分享内容。"</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"使用热点和网络共享功能，让其他设备能通过您的网络连接到互联网。应用还可以创建热点，与附近的设备分享内容。"</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"使用热点和网络共享功能，让其他设备能通过您的 WLAN 或移动数据网络连接到互联网。应用还可以通过创建热点，与附近的设备共享内容。"</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"使用热点和网络共享功能，让其他设备能通过您的网络连接到互联网。应用还可以创建热点，与附近的设备分享内容。"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"关于本机"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"关于本机"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"关于设备"</string>

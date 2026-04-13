@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Төхөөрөмжийн интернэт холболтыг Этернэтээр хуваалцана"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Төхөөрөмжийн интернэт холболтыг Этернэтээр хуваалцана"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Дата холболтоороо дамжуулан бусад төхөөрөмжөө интернэтээр хангахад сүлжээний цэг, модем болгохыг ашиглана уу. Апп мөн ойролцоох төхөөрөмжтэй контент хуваалцахын тулд сүлжээний цэг үүсгэх боломжтой."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Сүлжээний холболтоороо дамжуулан бусад төхөөрөмжийг интернэтээр хангахад сүлжээний цэг, модем болгохыг ашиглана уу. Аппууд мөн ойролцоох төхөөрөмжтэй контент хуваалцахын тулд сүлжээний цэг үүсгэх боломжтой."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Wi-Fi эсвэл хөдөлгөөнт төхөөрөмжийн дата холболтоороо бусад төхөөрөмжид интернэт цацахын тулд сүлжээний цэг болон модем болгохыг ашиглана уу. Түүнчлэн, аппууд ойролцоох төхөөрөмжүүдтэй контент хуваалцахын тулд сүлжээний цэг үүсгэх боломжтой."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Сүлжээний холболтоороо дамжуулан бусад төхөөрөмжийг интернэтээр хангахад сүлжээний цэг, модем болгохыг ашиглана уу. Аппууд мөн ойролцоох төхөөрөмжтэй контент хуваалцахын тулд сүлжээний цэг үүсгэх боломжтой."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Таблетын тухай"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Утасны тухай"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Төхөөрөмжийн тухай"</string>

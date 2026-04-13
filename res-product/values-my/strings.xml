@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"စက်၏ အင်တာနက်ချိတ်ဆက်မှုကို အီသာနက်မှတစ်ဆင့် မျှဝေပါ"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"စက်၏ အင်တာနက်ချိတ်ဆက်မှုကို အီသာနက်မှတစ်ဆင့် မျှဝေပါ"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"သင်၏ ဒေတာချိတ်ဆက်မှုမှတစ်ဆင့် အခြားစက်များသို့ အင်တာနက်လွှင့်ရန် ဟော့စပေါ့နှင့် မိုဘိုင်းသုံး၍ ချိတ်ဆက်ခြင်းတို့ကို အသုံးပြုပါ။ အနီးတစ်ဝိုက်ရှိ စက်များနှင့် အကြောင်းအရာ မျှဝေရန်အတွက် အက်ပ်များကလည်း ဟော့စပေါ့ ပြုလုပ်နိုင်သည်။"</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"သင်၏ ကွန်ရက်ချိတ်ဆက်မှုမှတစ်ဆင့် အခြားစက်များသို့ အင်တာနက်လွှင့်ရန် ဟော့စပေါ့နှင့် မိုဘိုင်းသုံး၍ ချိတ်ဆက်ခြင်းတို့ကို အသုံးပြုပါ။ အနီးတစ်ဝိုက်ရှိ စက်များသို့ အကြောင်းအရာ မျှဝေရန်အတွက် အက်ပ်များသည်လည်း ဟော့စပေါ့ပြုလုပ်နိုင်သည်။"</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"သင်၏ Wi-Fi သို့မဟုတ် မိုဘိုင်းဒေတာ ချိတ်ဆက်မှုမှတစ်ဆင့် အခြားစက်ပစ္စည်းများသို့ အင်တာနက်လွှင့်ရန် ဟော့စပေါ့နှင့် မိုဘိုင်းမိုဒမ်ကို သုံးပါ။ အနီးရှိစက်ပစ္စည်းများသို့ အကြောင်းအရာ မျှဝေရန်အတွက် အက်ပ်များသည်လည်း ဟော့စပေါ့ပြုလုပ်နိုင်သည်။"</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"သင်၏ ကွန်ရက်ချိတ်ဆက်မှုမှတစ်ဆင့် အခြားစက်များသို့ အင်တာနက်လွှင့်ရန် ဟော့စပေါ့နှင့် မိုဘိုင်းသုံး၍ ချိတ်ဆက်ခြင်းတို့ကို အသုံးပြုပါ။ အနီးတစ်ဝိုက်ရှိ စက်များသို့ အကြောင်းအရာ မျှဝေရန်အတွက် အက်ပ်များသည်လည်း ဟော့စပေါ့ပြုလုပ်နိုင်သည်။"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"တက်ဘလက်အကြောင်း"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"ဖုန်းအကြောင်း"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"စက်ပစ္စည်းအကြောင်း"</string>

@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Comparte la conexión a Internet del dispositivo a través de Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Comparte la conexión a Internet del dispositivo a través de Ethernet"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Usa la función de hotspot y conexión mediante dispositivo móvil para brindar acceso a Internet a otros dispositivos a través de tu conexión de datos móviles. Las apps también pueden crear un hotspot para compartir contenido con dispositivos cercanos."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Usa la función de hotspot y conexión mediante dispositivo móvil para brindar acceso a Internet a otros dispositivos por medio de la conexión de red. Las apps también pueden crear un hotspot para compartir contenido con dispositivos cercanos."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Usa hotspot y conexión mediante dispositivo móvil para brindar acceso a Internet a otros dispositivos a través de una conexión Wi-Fi o de datos móviles. Las apps también pueden crear un hotspot para compartir contenido con dispositivos cercanos."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Usa la función de hotspot y conexión mediante dispositivo móvil para brindar acceso a Internet a otros dispositivos por medio de la conexión de red. Las apps también pueden crear un hotspot para compartir contenido con dispositivos cercanos."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Acerca de la tablet"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Acerca del teléfono"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Acerca del dispositivo"</string>

@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Del enhetens internettilkobling via Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Del enhetens internettilkobling via Ethernet"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Bruk wifi-sone og internettdeling for å gi andre enheter tilgang til internett via datatilkoblingen din. Apper kan også opprette en wifi-sone for å dele innhold med enheter i nærheten."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Bruk wifi-sone og internettdeling for å gi andre enheter tilgang til internett via nettverkstilkoblingen din. Apper kan også opprette en wifi-sone for å dele innhold med enheter i nærheten."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Bruk wifi-sone og internettdeling for å gi andre enheter tilgang til internett via mobildataforbindelsen din. Apper kan også opprette en wifi-sone for å dele innhold med enheter i nærheten."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Bruk wifi-sone og internettdeling for å gi andre enheter tilgang til internett via nettverkstilkoblingen din. Apper kan også opprette en wifi-sone for å dele innhold med enheter i nærheten."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Om nettbrettet"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Om telefonen"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Om enheten"</string>

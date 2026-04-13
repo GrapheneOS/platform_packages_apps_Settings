@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Udostępniaj połączenie internetowe urządzenia przez Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Udostępniaj połączenie internetowe urządzenia przez Ethernet"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Funkcje hotspotu i tetheringu umożliwiają zapewnienie innym urządzeniom dostępu do internetu przez połączenie do transmisji danych. Aplikacje mogą też utworzyć hotspot, aby udostępniać treści urządzeniom w pobliżu."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Funkcje hotspotu i tetheringu umożliwiają zapewnienie innym urządzeniom dostępu do internetu przez połączenie sieciowe. Aplikacje mogą też utworzyć hotspot, aby udostępniać treści urządzeniom w pobliżu."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Funkcje hotspotu i tetheringu pozwalają zapewnić połączenie z internetem innym urządzeniom za pomocą Wi-Fi lub komórkowego połączenia transmisji danych. Aplikacje mogą też utworzyć hotspot, by udostępniać treści urządzeniom w pobliżu."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Funkcje hotspotu i tetheringu umożliwiają zapewnienie innym urządzeniom dostępu do internetu przez połączenie sieciowe. Aplikacje mogą też utworzyć hotspot, aby udostępniać treści urządzeniom w pobliżu."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Informacje o tablecie"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Informacje o telefonie"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"O urządzeniu"</string>

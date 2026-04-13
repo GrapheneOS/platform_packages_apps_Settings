@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Ја споделува интернет-врската на уредот преку етернет"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Ја споделува интернет-врската на уредот преку етернет"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Користете точка на пристап и интернет преку мобилен за да овозможите интернет за другите уреди преку вашата мобилна интернет-врска. И апликациите може да создаваат точка на пристап за споделување содржини со уредите во близина."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Користете точка на пристап и интернет преку мобилен за да овозможите интернет за другите уреди преку вашата мрежна врска. И апликациите може да создаваат точка на пристап за споделување содржини со уредите во близина."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Користете точка на пристап и врзување за да им обезбедите пристап до интернет на други уреди преку Wi‑Fi врската или врската за мобилен интернет. Апликациите исто така може да создаваат точки на пристап за да споделуваат содржини со уредите во близина."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Користете точка на пристап и интернет преку мобилен за да овозможите интернет за другите уреди преку вашата мрежна врска. И апликациите може да создаваат точка на пристап за споделување содржини со уредите во близина."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Информации за таблетот"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Информации за телефонот"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"За уредот"</string>
