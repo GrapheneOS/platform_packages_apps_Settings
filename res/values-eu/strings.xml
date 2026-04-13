@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Murriztu lausotze-efektuak"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Bihurtu atzeko planoak eta panelak ikuserrazago"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Aldi baterako desgaituta, Bateria-aurreztailea dela eta"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Erabili argi gutxiko modua"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Aukeratu zer erakutsi argi gutxiko moduan"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Argi gutxiko erlojua"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Aktibatuta / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desaktibatuta"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Ezin izan da eskuratu PINa"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Eskatu PINa telefonoa erabiltzeko"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIMaren PINa Android-ek kudeatzen du"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Eskatu PINa telefonoa erabiltzeko"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Pantaila blokeatua behar da SIMaren babes automatikoa erabiltzeko; orain, eskuzko babesa soilik dago erabilgarri"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Idatzi PINa SIMaren blokeoa aktibatzeko"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Aurrera egiteko, idatzi oraingo SIMaren PINa"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Idatzi PINa SIMaren blokeoa desaktibatzeko"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Erabili balio lehenetsia"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Aukeratu SIMaren babes-modua"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIMaren PINak 4 eta 8 digitu artean izan behar ditu"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Idatzi berriro SIMaren PINa"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN kodeak ez datoz bat. Berretsi SIMaren PIN berria."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PINa ez da zuzena. # saiakera gelditzen da.}other{PINa ez da zuzena. # saiakera gelditzen dira.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Idatzi SIM txartelaren PIN kodea"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"SIM txarteletarako lehenengo zirrikitua"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"SIM txarteletarako bigarren zirrikitua"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Gordetako gailuak"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Entzumen-gailuak kontrolatzeko aukerak"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Soinuak"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Jakinarazpenak"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Entzumen-gailuetatik erreproduzituko dira soinuak"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Gailuaren bozgorailutik erreproduzituko dira soinuak"</string>
@@ -3978,32 +3979,19 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Jakinarazpenen laburpenak"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Jaso mezu luzeen laburpen bizkorrak"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Une honetan, jakinarazpenen laburpenak darabiltzate aplikazio guztiek"</string>
-    <!-- no translation found for notification_intelligence_title (5107908098658839413) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary (2166340448797352206) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_summary_long (5727610391094162043) -->
-    <skip />
-    <!-- no translation found for notification_intelligence_switch (5706026906607197337) -->
-    <skip />
-    <!-- no translation found for notification_organizer_title (7890496007614798556) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary (6174732145552193241) -->
-    <skip />
-    <!-- no translation found for notification_organizer_summary_long (8745211402487325502) -->
-    <skip />
-    <!-- no translation found for notification_organizer_switch (8198162842453452138) -->
-    <skip />
-    <!-- no translation found for notification_bundle_rule_title (6828378774191603051) -->
-    <skip />
-    <!-- no translation found for notification_rules_title (1464420620105337294) -->
-    <skip />
-    <!-- no translation found for notification_rules_summary (3565929039278976981) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_rule_title (4475011738431178344) -->
-    <skip />
-    <!-- no translation found for notification_system_highlight_no_apps_desc (7359346763448741067) -->
-    <skip />
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Notification Intelligence"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Laburpenak, antolatzailea eta AA bidezko beste eginbide batzuk"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Laburpenak, antolatzailea eta AA bidezko beste eginbide batzuk"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Erabili Notification Intelligence"</string>
+    <string name="notification_organizer_title" msgid="7890496007614798556">"Jakinarazpenen antolatzailea"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"Multzokatu eta nabarmendu jakinarazpenak"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Multzokatu lehentasun txikiagoko jakinarazpenak eta nabarmendu premiazkoak"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"Erabili jakinarazpenen antolatzailea"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Multzokatu lehentasun txikiagoko jakinarazpenak"</string>
+    <string name="notification_rules_title" msgid="1464420620105337294">"Jakinarazpen-arauak"</string>
+    <string name="notification_rules_summary" msgid="3565929039278976981">"Pertsonalizatu jakinarazpenen portaera"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Nabarmendu denbora-muga duten jakinarazpenak"</string>
+    <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Aplikazio bakar batek ere ez du salbuespenik arau honetan"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Istanteko jakinarazpenak"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Zuzeneko informazioa"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Bistaratu aktibo dauden eta denbora-muga duten jakinarazpenak egoera-barran eta pantaila blokeatuan"</string>
@@ -4588,13 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcama eta energia hornitzea"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> saltzailearen identifikatu ezin den gailua"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Identifikatu ezin den gailua [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
-    <!-- no translation found for usb_device_details_preference (5185594829272058353) -->
-    <skip />
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplikaziok gailurako sarbidea du}other{# aplikaziok gailurako sarbidea dute}}"</string>
+    <string name="usb_device_details_preference" msgid="5185594829272058353">"Gailuaren xehetasunak"</string>
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Gailurako sarbidea duten aplikazioak"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Ez dago gailurako sarbidea duen aplikaziorik"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Atzeko planoko egiaztapena"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Erabili pantailako testua"</string>
@@ -4738,7 +4724,7 @@
     <string name="admin_financed_message" msgid="1156197630834947884">"Baliteke gailuaren administratzaileak gailuarekin erlazionatutako datuak atzitu, aplikazioak kudeatu eta gailuaren ezarpenak aldatu ahal izatea."</string>
     <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Babes aurreratua programaren murriztapena"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Zure segurtasuna bermatzeko, Babes aurreratua programak ezarpenak aktibatuta egotea eskatzen du"</string>
-    <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Zure segurtasuna bermatzeko, Babes aurreratua programak ezarpenak desaktibatuta egotea eskatzen du"</string>
+    <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Zure segurtasuna bermatzeko, Babes aurreratua programak ezarpen hau desaktibatuta egotea eskatzen du"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Zure segurtasuna bermatzeko, Babes aurreratua programak hori egitea galarazten du"</string>
     <string name="disabled_by_advanced_protection_help_button_title" msgid="6539346613660731777">"Ezarpenak"</string>
     <string name="wifi_autojoin_disabled_title" msgid="2367026291219253993">"Ez da gomendatzen automatikoki konektatzea"</string>
@@ -4912,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium SMSak"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Desaktibatuta"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> gailura konektatuta"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> konektatuta dago"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> deskonektatuta dago"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Gailu batera baino gehiagotara konektatuta"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Sistemaren erabiltzaile-interfazearen demo modua"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Gai iluna"</string>
@@ -5617,12 +5601,9 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Irakurri informazio gehiago"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Exekutatu aplikazioa orriaren tamainarekin bateragarria den modua erabilita"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"16 KB-ko gailuetan, aplikazioa gelditu egingo da, eta orriaren tamainarekin bateragarria den modua erabilita exekutatuko, aukera hori gaituta dagoenean."</string>
-    <!-- no translation found for disable_userspace_aoa_title (8732081555763285225) -->
-    <skip />
-    <!-- no translation found for disable_userspace_aoa_summary (4494362618840630178) -->
-    <skip />
-    <!-- no translation found for reboot_dialog_disable_userspace_aoa (6012977774706439813) -->
-    <skip />
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Desgaitu Userspace AOA"</string>
+    <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Userspace Android Open Accessory daemon-ari konexioak kudeatzea galarazten dio. Indarrean jartzeko, gailua berrabiarazi behar da."</string>
+    <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Userspace Android Open Accessory daemon-aren aldaketak aplikatzeko, gailua berrabiarazi behar da."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Aplikazioa gelditu nahi duzu?"</string>
     <string name="stop_app_dlg_text" msgid="4373849065005318901">"Aplikazioa geldituko da orriaren tamainarekin bateragarria den moduaren ezarpena aplikatzeko."</string>
     <string name="error_pending_updates" msgid="7196832772265874760">"Ezin izan da eguneratu kernel-a. Egiaztatu eta instalatu zain dauden eguneratzeak."</string>
@@ -5884,8 +5865,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"Pantaila erabiltzeko baimena"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Eman aplikazio honen pantailako edukia atzitzeko baimena laguntza proaktiboa jasotzeko"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Aspektu-erlazioa"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Aplikazioa <xliff:g id="DEVICE_NAME">%1$s</xliff:g> gailura doitzeko diseinatu ez bada, probatu aplikazioa ikusteko beste aspektu-erlazio bat"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Aplikazioa <xliff:g id="DEVICE_NAME">%1$s</xliff:g> gailura doitzeko diseinatu ez bada, probatu aplikazioa ikusteko beste aspektu-erlazio bat. Aplikazio guztiak ez daude aspektu-erlazio jakin batzuetarako optimizatuta."</string>
@@ -6146,8 +6126,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Iragazi aplikazioak haien edukiaren heldutasun-mailaren arabera"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Denda bakoitzak modu ezberdinean sailkatzen du edukia. Baliteke aplikazio baten sailkapena denda batetik bestera aldatzea."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Iragazi aplikazioak edukiaren sailkapenen arabera"</string>
-    <!-- no translation found for supervision_manage_all_apps_title (3039212176976392562) -->
-    <skip />
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Aplikazioen mugak"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Sareko edukia iragazteko aukerak"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Webguneen iragazkiak, webguneak blokeatzea, arakatzaileen iragazkiak, webgune esplizituak blokeatzea, webguneak iragaztea, bilaketa-emaitzak blokeatzea, bilaketa-emaitza esplizituak iragaztea, edukiaren murriztapenak"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Webguneak"</string>

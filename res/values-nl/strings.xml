@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Vervagingseffecten verminderen"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Maak achtergronden en deelvensters beter zichtbaar"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Tijdelijk uit vanwege Batterijbesparing"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Modus voor weinig licht gebruiken"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Kies wat je wilt bekijken in de modus voor weinig licht"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Modus voor weinig licht gebruiken"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Kies wat je wilt tonen in de modus voor weinig licht"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Klok voor weinig licht"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Aan / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Uit"</string>
@@ -2747,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Opgeslagen apparaten"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Bediening van hoortoestel"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Geluiden"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Media"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Meldingen"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Geluiden worden afgespeeld via hoortoestellen"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Geluiden worden afgespeeld via de apparaatspeaker"</string>
@@ -3819,7 +3820,7 @@
     <string name="spatial_audio_wired_headphones" msgid="2237355789145828648">"Bedrade koptelefoon"</string>
     <string name="spatial_audio_text" msgid="8201387855375146000">"Compatibele media leveren een royaler geluid"</string>
     <string name="spatial_summary_off" msgid="8272678804629774378">"Uit"</string>
-    <string name="spatial_summary_on_one" msgid="6239933399496282994">"Aan: <xliff:g id="OUTPUT_DEVICE">%1$s</xliff:g>"</string>
+    <string name="spatial_summary_on_one" msgid="6239933399496282994">"Aan/<xliff:g id="OUTPUT_DEVICE">%1$s</xliff:g>"</string>
     <string name="spatial_summary_on_two" msgid="4526919818832483883">"Aan/<xliff:g id="OUTPUT_DEVICE_0">%1$s</xliff:g> en <xliff:g id="OUTPUT_DEVICE_1">%2$s</xliff:g>"</string>
     <string name="spatial_audio_footer_title" msgid="8775010547623606088">"Je kunt ook ruimtelijke audio voor bluetooth-apparaten aanzetten."</string>
     <string name="spatial_audio_footer_learn_more_text" msgid="3826811708094366301">"Instellingen voor verbonden apparaten"</string>
@@ -4572,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam en stroomvoorziening"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Onbekend apparaat van <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Onbekend apparaat [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# app heeft toegang tot dit apparaat}other{# apps hebben toegang tot dit apparaat}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Apparaatgegevens"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Apps die toegang hebben tot dit apparaat"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Geen apps die toegang hebben tot dit apparaat"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Verwijder het recht voor <xliff:g id="APP_NAME">%1$s</xliff:g> om toegang te krijgen tot <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Achtergrondcontrole"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Tekst van scherm gebruiken"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Sta toe dat de app voor assistentie toegang krijgt tot de scherminhoud als tekst"</string>
@@ -4895,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium sms"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Uit"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Verbonden met <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> is verbonden"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Verbinding met <xliff:g id="DEVICE_NAME">%1$s</xliff:g> is verbroken"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Verbonden met meerdere apparaten"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Demomodus voor systeem-UI"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Donker thema"</string>
@@ -5769,18 +5766,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G-netwerkbeveiliging staat aan"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Je kunt dit uitzetten in Instellingen, maar 2G is minder beveiligd en kan een risico vormen voor je gegevens"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Instellingen"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G-netwerkbeveiliging uit"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Je kunt dit weer aanzetten, maar noodoproepen worden misschien niet verbonden. Je provider ondersteunt misschien geen noodoproepen zonder 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G-netwerkbeveiliging aanzetten?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Je kunt dit weer aanzetten, maar noodoproepen worden misschien niet verbonden. Je provider ondersteunt misschien geen noodoproepen zonder 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Je kunt misschien geen noodoproepen plaatsen"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Aanzetten"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Alle services"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Toegang tot klembord tonen"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Toon een bericht als apps toegang hebben tot tekst, afbeeldingen of andere content die je hebt gekopieerd"</string>
@@ -5862,8 +5853,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps in de afgelopen # maand geïnstalleerd}other{Apps in de afgelopen # maanden geïnstalleerd}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps meer dan # maand geleden geïnstalleerd}other{Apps meer dan # maanden geleden geïnstalleerd}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Schermtoegang"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Personal Context Manager"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"Geef toegang tot de schermcontent van deze app om proactieve hulp te krijgen"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Beeldverhouding"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Geef deze app in een nieuwe beeldverhouding weer als die niet is ontworpen voor je <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

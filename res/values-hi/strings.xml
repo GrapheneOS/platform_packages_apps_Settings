@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"धुंधला करने वाले इफ़ेक्ट कम करें"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"बैकग्राउंड और पैनल आसानी से देखें"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"बैटरी सेवर चालू है, इसलिए कुछ समय के लिए बंद किया गया है"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"कम रोशनी वाला मोड इस्तेमाल करें"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"चुनें कि कम रोशनी वाले मोड में क्या दिखेगा"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"कम रोशनी वाला मोड इस्तेमाल करें"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"यह चुनें कि कम रोशनी वाले मोड में क्या दिखेगा"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"कम रोशनी वाली घड़ी"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"चालू है / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"बंद है"</string>
@@ -2185,7 +2185,7 @@
     <string name="mouse_scrolling_speed_make_slower_description" msgid="349335653732016736">"स्क्रोल करने की स्पीड कम करें"</string>
     <string name="mouse_pointer_speed_make_faster_desc" msgid="7764518379488092305">"कर्सर की स्पीड बढ़ाएं"</string>
     <string name="mouse_pointer_speed_make_slower_desc" msgid="5833674987434163839">"कर्सर की स्पीड कम करें"</string>
-    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"माउस का मुख्य बटन स्वैप करें"</string>
+    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"माउस का प्राइमरी बटन स्विच करें"</string>
     <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"माउस के बाएं बटन को दाएं बटन की तरह इस्तेमाल करें"</string>
     <string name="mouse_pointer_acceleration" msgid="388336576055293329">"कर्सर की स्पीड"</string>
     <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"माउस को तेज़ी से मूव करने पर, कर्सर ज़्यादा दूर तक मूव होगा"</string>
@@ -2747,13 +2747,14 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"सेव किए गए डिवाइस"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"कान की मशीन के कंट्रोल"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"आवाज़ें"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"मीडिया"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"सूचनाएं"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"आवाज़ें, कान की मशीनों पर सुनाई देंगी"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"आवाज़ें, डिवाइस के स्पीकर पर सुनाई देंगी"</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"कान की मशीन और डिवाइस के स्पीकर पर आवाज़ें सुनाई देंगी"</string>
     <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"कान की मशीन ऐक्सेस करने का शॉर्टकट"</string>
     <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"कान की मशीन के साथ काम करने की सुविधा"</string>
-    <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"इस सुविधा के चालू रहने पर, टेलिकॉल के साथ डिवाइस बेहतर तरीके से काम करते हैं और आस-पास का शोर कम होता है"</string>
+    <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"इस सुविधा के चालू रहने पर, टेलिकॉइल के साथ डिवाइस बेहतर तरीके से काम करते हैं और आस-पास का शोर कम होता है"</string>
     <string name="hac_disclaimer_message" msgid="5279579026956312543"></string>
     <string name="accessibility_hearing_device_about_title" msgid="7883758309646288250">"कान की मशीनों के बारे में जानकारी"</string>
     <string name="accessibility_hearing_device_footer_summary" msgid="5513620078219951077">"ASHA या LE Audio के साथ काम नहीं करने वाली कान की अन्य मशीनें ढूंढने के लिए, &lt;b&gt;नया डिवाइस जोड़ें&lt;/b&gt; और फिर &lt;b&gt;ज़्यादा डिवाइस देखें&lt;/b&gt; पर टैप करें"</string>
@@ -3159,7 +3160,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"नेटवर्क से जुड़ी सूचनाएं"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"इन मामलों में सूचना मिलेगीः डिवाइस जब किसी असुरक्षित नेटवर्क से कनेक्ट होगा या कोई नेटवर्क उसका यूनीक आईडी या सिम आईडी रिकॉर्ड करेगा"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"नेटवर्क जनरेशन"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G नेटवर्क से सुरक्षित रखने वाली सुविधा, डिवाइस को ऐसे कनेक्ट होने से रोकती है, क्योंकि ये कम सुरक्षित होते हैं. इस वजह से कुछ जगहों पर कनेक्टिविटी खराब हो सकती है. आपातकालीन कॉल के लिए, 2G नेटवर्क हमेशा उपलब्ध होते हैं. हालांकि, ऐसा हो सकता है कि अंतरराष्ट्रीय रोमिंग के दौरान ऐसे कॉल कनेक्ट न हों."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G नेटवर्क से सुरक्षित रखने वाली सुविधा, डिवाइस को ऐसे नेटवर्क से कनेक्ट होने से रोकती है, क्योंकि ये कम सुरक्षित होते हैं. इस वजह से कुछ जगहों पर कनेक्टिविटी खराब हो सकती है. आपातकालीन कॉल के लिए, 2G नेटवर्क हमेशा उपलब्ध होते हैं. हालांकि, ऐसा हो सकता है कि अंतरराष्ट्रीय रोमिंग के दौरान ऐसे कॉल कनेक्ट न हों."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G नेटवर्क से सुरक्षित रखने वाली सुविधा"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"एन्क्रिप्शन"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"नेटवर्क की जनरेशन"</string>
@@ -4572,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"वेबकैम और पावर सप्लाई"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> का अनजान डिवाइस"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"अनजान डिवाइस [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{इस डिवाइस का ऐक्सेस # ऐप्लिकेशन के पास है}one{इस डिवाइस का ऐक्सेस # ऐप्लिकेशन के पास है}other{इस डिवाइस का ऐक्सेस # ऐप्लिकेशन के पास है}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"डिवाइस की जानकारी"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"इस डिवाइस को ऐक्सेस करने वाले ऐप्लिकेशन"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"इस डिवाइस को कोई ऐप्लिकेशन ऐक्सेस नहीं कर सकता"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g> को <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ऐक्सेस करने के लिए मिली अनुमति हटाएं"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"बैकग्राउंड चेक"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"स्क्रीन के टेक्स्ट का इस्तेमाल करे"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"डिजिटल असिस्टेंट ऐप्लिकेशन को स्क्रीन पर मौजूद टेक्स्ट को ऐक्सेस करने की अनुमति दें"</string>
@@ -4895,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"प्रीमियम एसएमएस"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"बंद"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> से कनेक्‍ट है"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> कनेक्ट किया गया"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"यह <xliff:g id="DEVICE_NAME">%1$s</xliff:g> डिसकनेक्ट किया गया"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"कई डिवाइस से कनेक्ट है"</string>
     <string name="demo_mode" msgid="6566167465451386728">"सिस्टम यूआई डेमो मोड"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"गहरे रंग वाली थीम"</string>
@@ -5769,18 +5766,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G नेटवर्क से सुरक्षित रखने की सुविधा चालू है"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"\'सेटिंग\' में जाकर इस सुविधा को बंद किया जा सकता है. हालांकि, 2G नेटवर्क कम सुरक्षित होता है और इससे आपके डेटा की सुरक्षा को खतरा हो सकता है"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"सेटिंग"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G नेटवर्क से सुरक्षित रखने की सुविधा बंद है"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"इसे फिर से चालू किया जा सकता है, लेकिन हो सकता है कि आपातकालीन कॉल कनेक्ट न हों. ऐसा हो सकता है कि मोबाइल और इंटरनेट सेवा देने वाली कंपनी, 2G नेटवर्क के बिना आपातकालीन कॉल की सुविधा न देती हो."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"क्या आपको 2G नेटवर्क से सुरक्षित रखने की सुविधा चालू करनी है?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"इसे फिर से चालू किया जा सकता है, लेकिन हो सकता है कि आपातकालीन कॉल कनेक्ट न हों. ऐसा हो सकता है कि मोबाइल और इंटरनेट सेवा देने वाली कंपनी, 2G नेटवर्क के बिना आपातकालीन कॉल की सुविधा न देती हो."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"ऐसा हो सकता है कि आप आपातकालीन कॉल न कर पाएं"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"चालू करें"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"सभी सेवाएं"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"क्लिपबोर्ड का डेटा ऐक्सेस किए जाने पर मैसेज पाएं"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"जब ऐप्लिकेशन आपके कॉपी किए गए टेक्स्ट, इमेज या अन्य कॉन्टेंट को ऐक्सेस करे, तो मैसेज दिखाया जाएगा"</string>
@@ -5862,8 +5853,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{पिछले # महीने में इंस्टॉल किए गए ऐप्लिकेशन}one{पिछले # महीने में इंस्टॉल किए गए ऐप्लिकेशन}other{पिछले # महीनों में इंस्टॉल किए गए ऐप्लिकेशन}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ऐप्लिकेशन, # महीने से भी पहले इंस्टॉल किए गए}one{ऐप्लिकेशन, # महीने से भी पहले इंस्टॉल किए गए}other{ऐप्लिकेशन, # महीने से भी पहले इंस्टॉल किए गए}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"स्क्रीन का ऐक्सेस"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"निजी संदर्भ मैनेजर"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"अपने-आप मिलने वाली मदद के लिए, ऐप्लिकेशन की स्क्रीन पर दिख रहे कॉन्टेंट को ऐक्सेस करने की अनुमति दें"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"आसपेक्ट रेशियो"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"अगर इस ऐप्लिकेशन को आपके <xliff:g id="DEVICE_NAME">%1$s</xliff:g> की स्क्रीन के हिसाब से डिज़ाइन नहीं किया गया है, तो इसे देखने के लिए कोई नया आसपेक्ट रेशियो (लंबाई-चौड़ाई का अनुपात) चुनें"</string>

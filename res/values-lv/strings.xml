@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Samazināt aizmiglojuma efektus"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Padariet fonus un paneļus labāk redzamus"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Īslaicīgi atspējots akumulatora enerģijas taupīšanas dēļ"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Izmantot vāja apgaismojuma režīmu"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Izvēlieties, ko rādīt vāja apgaismojuma režīmā"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Vāja apgaismojuma režīma pulkstenis"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Ieslēgts/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Izslēgts"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Neizdevās iegūt PIN."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Lai izmantotu tālruni, ir nepieciešams PIN"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM kartes PIN pārvalda Android."</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Lai varētu izmantot tālruni, ir nepieciešams PIN."</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Lai varētu izmantot automātisko SIM aizsardzību, ir nepieciešama ekrāna bloķēšana. Pašlaik ir pieejama tikai manuālā aizsardzība."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Lai ieslēgtu SIM bloķēšanu, ievadiet PIN"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Lai turpinātu, ievadiet pašreizējo SIM kartes PIN."</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Lai izslēgtu SIM bloķēšanu, ievadiet PIN"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Izmantot operatora noklusējumu"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Izvēlieties SIM aizsardzības režīmu"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM kartes PIN kodam ir jābūt 4–8 ciparus garam"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Atkārtoti ievadiet SIM kartes PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN vērtības neatbilst. Apstipriniet jauno SIM PIN."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Nepareizs PIN. Atlicis # mēģinājums.}zero{Nepareizs PIN. Atlikuši # mēģinājumi.}one{Nepareizs PIN. Atlicis # mēģinājums.}other{Nepareizs PIN. Atlikuši # mēģinājumi.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Ievadiet SIM kartes PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmās SIM kartes slots"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Otrās SIM kartes slots"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Saglabātās ierīces"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Dzirdes aparāta vadīklas"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Skaņas"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Paziņojumi"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Skaņas tiks atskaņotas, izmantojot dzirdes aparātus."</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Skaņas tiks atskaņotas, izmantojot ierīces skaļruni."</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Tīmekļa kamera un ierīces uzlāde"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Nezināma ierīce no: <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nezināma ierīce [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# lietotne var piekļūt šai ierīcei}zero{# lietotnes var piekļūt šai ierīcei}one{# lietotne var piekļūt šai ierīcei}other{# lietotnes var piekļūt šai ierīcei}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Ierīces dati"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Lietotnes, kas var piekļūt šai ierīcei"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nav nevienas lietotnes, kas varētu piekļūt šai ierīcei."</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Fona pārbaude"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Izmantot ekrānā redzamo tekstu"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Maksas īsziņa"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Izslēgts"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Izveidots savienojums ar ierīci <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Izveidots savienojums ar ierīci <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Pārtraukts savienojums ar ierīci <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Izveidots savienojums ar vairākām ierīcēm"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Sistēmas lietotāja saskarnes demonstrācijas režīms"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tumšais motīvs"</string>
@@ -5868,8 +5866,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"Piekļuve ekrānam"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Lai saņemtu proaktīvu palīdzību, atļaujiet piekļuvi šīs lietotnes ekrāna saturam."</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Malu attiecība"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Ja šīs lietotnes noformējums neatbilst jūsu ierīces (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>) izmēriem, lietotnes skatīšanai izmēģiniet jaunu malu attiecību."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Ja šīs lietotnes noformējums neatbilst jūsu ierīces (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>) izmēriem, lietotnes skatīšanai izmēģiniet jaunu malu attiecību. Dažas lietotnes var nebūt optimizētas noteiktām malu attiecībām."</string>

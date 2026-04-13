@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"ลดเอฟเฟกต์เบลอ"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"ทำให้พื้นหลังและแผงมองเห็นได้ง่ายขึ้น"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"ปิดใช้ชั่วคราวเนื่องจากอยู่ในโหมดประหยัดแบตเตอรี่"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"ใช้โหมดแสงน้อย"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"เลือกสิ่งที่จะแสดงในโหมดแสงน้อย"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"ใช้โหมดแสงน้อย"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"เลือกสิ่งที่จะแสดงในโหมดแสงน้อย"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"นาฬิกาในสภาวะแสงน้อย"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"เปิด / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ปิด"</string>
@@ -1513,12 +1513,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"รับ PIN ไม่สำเร็จ"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ต้องมี PIN เพื่อใช้โทรศัพท์"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android จัดการ PIN ของซิม"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ต้องมี PIN เพื่อใช้โทรศัพท์"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"การปกป้องซิมอัตโนมัติต้องใช้การล็อกหน้าจอ ตอนนี้ใช้ได้เฉพาะการปกป้องด้วยตนเอง"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"ป้อน PIN เพื่อเปิดการล็อกซิม"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"ป้อน PIN ของซิมปัจจุบันเพื่อดำเนินการต่อ"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"ป้อน PIN เพื่อปิดการล็อกซิม"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ใช้ค่าเริ่มต้นของผู้ให้บริการ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"เลือกโหมดการปกป้องซิม"</string>
@@ -1528,8 +1526,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN ของซิมต้องเป็นตัวเลข 4 ถึง 8 หลัก"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ป้อน PIN ของซิมอีกครั้ง"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN ไม่ตรงกัน ยืนยัน PIN ใหม่ของซิม"</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}other{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"ป้อนรหัส PIN สำหรับซิมการ์ด"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ช่องซิมการ์ดแรก"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ช่องใส่ซิมการ์ดที่ 2"</string>
@@ -2750,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"อุปกรณ์ที่บันทึกไว้"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"การควบคุมเครื่องช่วยฟัง"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"เสียง"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"สื่อ"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"การแจ้งเตือน"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"เสียงจะเล่นผ่านเครื่องช่วยฟัง"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"เสียงจะเล่นผ่านลำโพงของอุปกรณ์"</string>
@@ -4575,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"เว็บแคมและจ่ายไฟ"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"อุปกรณ์ที่ไม่รู้จักจาก <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"อุปกรณ์ที่ไม่รู้จัก [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# แอปสามารถเข้าถึงอุปกรณ์นี้ได้}other{# แอปที่เข้าถึงอุปกรณ์นี้ได้}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"รายละเอียดอุปกรณ์"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"แอปที่เข้าถึงอุปกรณ์นี้ได้"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ไม่มีแอปที่เข้าถึงอุปกรณ์นี้ได้"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"ยกเลิกสิทธิ์เข้าถึง <xliff:g id="DEVICE_NAME">%2$s</xliff:g> สำหรับ <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"การตรวจสอบเบื้องหลัง"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ใช้ข้อความจากหน้าจอ"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"อนุญาตให้แอปผู้ช่วยสามารถเข้าถึงเนื้อหาบนหน้าจอที่เป็นข้อความ"</string>
@@ -4637,7 +4633,7 @@
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"แอปนี้จะสามารถดูและโต้ตอบกับเนื้อหาบนหน้าจอของแอปอื่นๆ เพื่อช่วยคุณทำงานให้เสร็จ แม้ว่าแอปเหล่านั้นจะทำงานอยู่เบื้องหลังก็ตาม"</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> สามารถดูและโต้ตอบกับเนื้อหาบนหน้าจอของแอปที่คุณอนุญาตเพื่อช่วยคุณทำงานให้เสร็จ"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"แอปที่คุณเลือก&lt;strong&gt;อนุญาตเสมอ&lt;/strong&gt;ในสิทธิ์จะแสดงที่นี่ ระบบจะไม่แสดงแอปที่คุณอนุญาต&lt;strong&gt;เฉพาะครั้งนี้&lt;/strong&gt;หรือไม่อนุญาต"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"หากคุณไม่อนุญาตการทำงานอัตโนมัติของหน้าจอ <xliff:g id="ID_1">%1$s</xliff:g> อาจยังคงสามารถโต้ตอบกับแอปที่เชื่อมต่อกับ <xliff:g id="ID_2">%1$s</xliff:g> ในรูปแบบอื่นๆ"</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"หากคุณไม่อนุญาตการทำงานอัตโนมัติของหน้าจอ <xliff:g id="ID_1">%1$s</xliff:g> อาจยังคงสามารถโต้ตอบกับแอปที่เชื่อมต่อกับ <xliff:g id="ID_2">%1$s</xliff:g> ใน​รูปแบบอื่นๆ"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"เมื่อนำแอปออกในหน้าจอนี้ <xliff:g id="ID_1">%1$s</xliff:g> อาจยังคงสามารถโต้ตอบกับแอปที่เชื่อมต่อกับ <xliff:g id="ID_2">%1$s</xliff:g> ในรูปแบบอื่นๆ"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"อนุญาตให้แอปช่วยคุณทำงานให้เสร็จด้วยการโต้ตอบกับเนื้อหาบนหน้าจอของแอปอื่นๆ"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"อนุญาตให้แอปดูและโต้ตอบกับเนื้อหาบนหน้าจอเพื่อช่วยคุณทำงานให้เสร็จ"</string>
@@ -4898,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS แบบพรีเมียม"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ปิด"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"เชื่อมต่อกับ <xliff:g id="ID_1">%1$s</xliff:g> แล้ว"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> เชื่อมต่อแล้ว"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ถูกตัดการเชื่อมต่อ"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"เชื่อมต่อหลายอุปกรณ์แล้ว"</string>
     <string name="demo_mode" msgid="6566167465451386728">"โหมดสาธิต UI ของระบบ"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"ธีมมืด"</string>
@@ -5772,18 +5766,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"การป้องกันเครือข่าย 2G เปิดอยู่"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"คุณปิดตัวเลือกนี้ได้ในการตั้งค่า แต่ 2G มีความปลอดภัยน้อยกว่าและอาจทำให้ข้อมูลของคุณมีความเสี่ยง"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"การตั้งค่า"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"การป้องกันเครือข่าย 2G ปิดอยู่"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"คุณสามารถเปิดฟีเจอร์นี้อีกครั้งได้ แต่การโทรฉุกเฉินอาจไม่เชื่อมต่อ ผู้ให้บริการของคุณอาจไม่รองรับการโทรฉุกเฉินโดยไม่มี 2G"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"เปิดการป้องกันเครือข่าย 2G ไหม"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"คุณสามารถเปิดฟีเจอร์นี้อีกครั้งได้ แต่การโทรฉุกเฉินอาจไม่เชื่อมต่อ ผู้ให้บริการของคุณอาจไม่รองรับการโทรฉุกเฉินโดยไม่มี 2G"</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"คุณอาจโทรหาหมายเลขฉุกเฉินไม่ได้"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"เปิด"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"บริการทั้งหมด"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"แสดงการเข้าถึงคลิปบอร์ด"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"แสดงข้อความเมื่อแอปเข้าถึงข้อความ รูปภาพ หรือเนื้อหาอื่นๆ ที่คุณคัดลอก"</string>
@@ -5865,10 +5853,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{แอปที่ติดตั้งใน # เดือนที่ผ่านมา}other{แอปที่ติดตั้งใน # เดือนที่ผ่านมา}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{แอปที่ติดตั้งนานกว่า # เดือนที่ผ่านมา}other{แอปที่ติดตั้งนานกว่า # เดือนที่ผ่านมา}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"การเข้าถึงหน้าจอ"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"เครื่องมือจัดการบริบทส่วนบุคคล"</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"อนุญาตให้เข้าถึงเนื้อหาบนหน้าจอของแอปนี้เพื่อรับความช่วยเหลือเชิงรุก"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"สัดส่วนการแสดงผล"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ลองใช้สัดส่วนการแสดงผลใหม่เพื่อดูแอปนี้หากแอปไม่ได้ออกแบบมาให้เหมาะกับ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ของคุณ"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"ลองใช้สัดส่วนการแสดงผลใหม่เพื่อดูแอปนี้หากแอปไม่ได้ออกแบบมาให้เหมาะกับ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ของคุณ บางแอปอาจยังไม่ได้รับการปรับให้เหมาะกับทุกสัดส่วนการแสดงผล"</string>

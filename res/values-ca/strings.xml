@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Redueix els efectes de desenfocament"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Fes que els fons i els taulers siguin més fàcils de veure"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Desactivat temporalment per Estalvi de bateria"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Utilitza el mode de poca llum"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Tria què vols que es mostri en el mode de poca llum"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Rellotge de poca llum"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activat / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desactivat"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"No s\'ha pogut obtenir el PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Sol·licita el PIN per utilitzar el telèfon"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN de la SIM gestionat per Android"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Sol·licita el PIN per utilitzar el telèfon"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Cal una pantalla de bloqueig per a la protecció automàtica de la SIM; ara només està disponible el mode manual."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Introdueix el PIN per activar el bloqueig de SIM"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Introdueix el PIN actual de la SIM per continuar"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Introdueix el PIN per desactivar el bloqueig de SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usa l\'opció de l\'operador"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Tria el mode de protecció de la SIM"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"El PIN de la SIM ha de tenir entre 4 i 8 dígits"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Torna a introduir el PIN de la SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Els PIN no coincideixen. Confirma el PIN de la SIM nou."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{El PIN no és correcte. Queda # intent.}other{El PIN no és correcte. Queden # intents.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Introdueix un codi PIN per a la targeta SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primera ranura de la targeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segona ranura de la targeta SIM"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Dispositius desats"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controls de l\'audiòfon"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sons"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notificacions"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Els sons es reproduiran pels audiòfons"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Els sons es reproduiran per l\'altaveu del dispositiu"</string>
@@ -4577,12 +4578,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Càmera web i subministrament d\'energia"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Dispositiu desconegut de <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositiu desconegut [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>: <xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplicació pot accedir a aquest dispositiu}other{# aplicacions poden accedir a aquest dispositiu}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detalls del dispositiu"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplicacions que poden accedir a aquest dispositiu"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"No hi ha cap aplicació que pugui accedir a aquest dispositiu"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Comprovació en segon pla"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Utilitza el text de la pantalla"</string>
@@ -4900,10 +4900,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS prèmium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Desactivat"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"T\'has connectat a <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> està connectat"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> està desconnectat"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Connectat a diversos dispositius"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Mode de demostració de la IU del sistema"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tema fosc"</string>
@@ -5774,18 +5772,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"La protecció de xarxes 2G està activada"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Pots desactivar-ho a Configuració, però les xarxes 2G són menys segures i poden posar les teves dades en risc"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Configuració"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"La protecció contra xarxes 2G està desactivada"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Pots tornar a activar-la, però és possible que les trucades d\'emergència no es connectin. Pot ser que el teu operador no admeti les trucades d\'emergència sense 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Vols activar la protecció contra xarxes 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Pots tornar a activar-la, però és possible que les trucades d\'emergència no es connectin. Pot ser que el teu operador no admeti les trucades d\'emergència sense 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Pot ser que no puguis fer trucades d\'emergència"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Activa"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Tots els serveis"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Mostra l\'accés al porta-retalls"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Mostra un missatge quan les aplicacions accedeixen al text, a les imatges o a qualsevol altre contingut que hagis copiat"</string>
@@ -5867,10 +5859,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplicacions instal·lades en el # darrer mes}other{Aplicacions instal·lades en els # darrers mesos}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplicacions instal·lades fa més d’# mes}other{Aplicacions instal·lades fa més de # mesos}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Accés a la pantalla"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Gestor de context personal"</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Permet l\'accés al contingut en pantalla d\'aquesta aplicació per obtenir ajuda proactiva"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Relació d\'aspecte"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Prova una nova relació d\'aspecte per veure aquesta aplicació en cas que no s\'hagi dissenyat per adaptar-se al teu dispositiu (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>)"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Prova una nova relació d\'aspecte per veure aquesta aplicació en cas que no s\'hagi dissenyat per adaptar-se al teu dispositiu (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>). Pot ser que algunes aplicacions no estiguin optimitzades per a determinades relacions d\'aspecte."</string>

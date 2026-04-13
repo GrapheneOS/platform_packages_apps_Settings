@@ -654,7 +654,7 @@
     <string name="private_space_fingerprint_enroll_finish_message" msgid="4754797926493316965">"指紋可用於解鎖私人空間或核准購買交易"</string>
     <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"臉孔可用於解鎖私人空間或驗證身分，方便你進行特定操作，例如登入應用程式或核准購買交易"</string>
     <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"使用複雜的圖案、PIN 碼或密碼解鎖私人空間，可能比使用人臉解鎖來得安全"</string>
-    <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"眼睛必須睜開，才能解鎖私人空間。為求順利解鎖，建議取下太陽眼鏡。"</string>
+    <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"眼睛必須睜開，才能解鎖私人空間。為求順利解鎖，建議拿掉太陽眼鏡"</string>
     <string name="private_space_category_ways_to_unlock" msgid="4356631225316950046">"解鎖方式"</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"與裝置螢幕鎖定相同"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"要選擇新的私人空間鎖定方式嗎？"</string>
@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"減少模糊效果"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"更容易看清楚背景和面板"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"因「省電模式」而暫時停用"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"使用低光源模式"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"選擇低光源模式下顯示的內容"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"低光源時鐘"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"已開啟/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"已關閉"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"無法取得 PIN 碼"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"必須輸入 PIN 碼才能使用手機"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"由 Android 管理 SIM 卡 PIN 碼"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"必須輸入 PIN 碼才能使用手機"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"必須設定螢幕鎖定才能啟用自動 SIM 卡防護功能，目前只能使用手動防護"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"輸入 PIN 碼即可啟用 SIM 卡鎖定功能"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"輸入目前的 SIM 卡 PIN 碼即可繼續操作"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"輸入 PIN 碼即可關閉 SIM 卡鎖定功能"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"使用電信業者預設值"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"選擇 SIM 卡防護模式"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡 PIN 碼須為 4 至 8 位數"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新輸入 SIM 卡 PIN 碼"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN 碼不相符。確認新的 SIM 卡 PIN 碼。"</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 碼錯誤，還能再試 # 次。}other{PIN 碼錯誤，還能再試 # 次。}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"請輸入 SIM 卡的 PIN 碼"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一個 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二個 SIM 卡插槽"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"已儲存的裝置"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"助聽器控制項"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"音效"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"通知"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"音效會透過助聽器播放"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"音效會透過裝置喇叭播放"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"網路攝影機和供電"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"來自「<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>」的不明裝置"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"不明裝置 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# 個應用程式可存取這部裝置}other{# 個應用程式可存取這部裝置}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"裝置詳細資料"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"可存取這部裝置的應用程式"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"沒有可存取這部裝置的應用程式"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"背景檢查"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"使用畫面中的文字"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"付費簡訊"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"關閉"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"已連線到「<xliff:g id="ID_1">%1$s</xliff:g>」"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"已連上「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」連線中斷"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"已連線到多個裝置"</string>
     <string name="demo_mode" msgid="6566167465451386728">"系統 UI 展示模式"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"深色主題"</string>
@@ -5173,7 +5171,7 @@
     <string name="credman_confirmation_change_provider_positive_button" msgid="7732302992885116967">"變更"</string>
     <string name="credman_limit_error_msg_title" msgid="1525814645803612135">"最多只能開啟 5 項服務"</string>
     <string name="credman_limit_error_msg" msgid="2521803280130310063">"如要新增其他服務，請先關閉至少 1 項服務"</string>
-    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"選擇偏好服務，用來儲存登入及自動填入建議的資料。如果也想收到其他服務提供的建議，請在下方開啟。"</string>
+    <string name="credman_main_settings_intro_text" msgid="4981603639240772620">"選擇偏好服務，用來儲存登入及自動填入建議的資料。如果也想收到其他服務提供的建議，請開啟所需服務。"</string>
     <string name="credman_enable_confirmation_message" msgid="8407841892310870169">"「%1$s」會根據畫面內容判斷要自動填入的資訊。"</string>
     <string name="credman_error_message_title" msgid="4099557206946333568">"密碼、密碼金鑰和資料服務限制"</string>
     <string name="credman_error_message" msgid="8334797097200415449">"一次最多可選取 5 個密碼、密碼金鑰和資料服務。如要新增其他服務，請先停用其中一項服務。"</string>
@@ -5867,8 +5865,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"螢幕存取權"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"允許存取這個應用程式的畫面內容，以主動提供協助"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"顯示比例"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試新比例"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試其他比例。部分應用程式可能未針對某些顯示比例完成最佳化調整。"</string>

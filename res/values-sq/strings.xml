@@ -58,9 +58,9 @@
     <string name="auto_rotate_settings_primary_switch_title" msgid="3440951924928594520">"Përdor rrotullimin automatik"</string>
     <string name="smart_rotate_text_headline" msgid="5878008933992951904">"\"Zbulimi i fytyrës\" përdor kamerën e përparme për të përmirësuar saktësinë e rrotullimit automatik. Imazhet nuk ruhen apo dërgohen asnjëherë te Google."</string>
     <string name="bluetooth" msgid="8898478620943459654">"Bluetooth-i"</string>
-    <string name="bluetooth_is_discoverable" msgid="4798961627677790935">"E dukshme për të gjitha pajisjet me \"Bluetooth\" në afërsi (<xliff:g id="DISCOVERABLE_TIME_PERIOD">%1$s</xliff:g>)"</string>
-    <string name="bluetooth_is_discoverable_always" msgid="8122823110652921674">"E dukshme për të gjitha pajisjet me \"Bluetooth\" në afërsi"</string>
-    <string name="bluetooth_not_visible_to_other_devices" msgid="6181960579190879601">"Nuk është e dukshme te pajisjet e tjera me \"Bluetooth\""</string>
+    <string name="bluetooth_is_discoverable" msgid="4798961627677790935">"E dukshme për të gjitha pajisjet me Bluetooth në afërsi (<xliff:g id="DISCOVERABLE_TIME_PERIOD">%1$s</xliff:g>)"</string>
+    <string name="bluetooth_is_discoverable_always" msgid="8122823110652921674">"E dukshme për të gjitha pajisjet me Bluetooth në afërsi"</string>
+    <string name="bluetooth_not_visible_to_other_devices" msgid="6181960579190879601">"Nuk është e dukshme te pajisjet e tjera me Bluetooth"</string>
     <string name="bluetooth_only_visible_to_paired_devices" msgid="3574936359739213455">"E dukshme vetëm për pajisjet e çiftuara"</string>
     <string name="bluetooth_devices" msgid="1063177983261608277">"Pajisjet me Bluetooth"</string>
     <string name="bluetooth_device_name" msgid="1294669733490268384">"Emri i pajisjes"</string>
@@ -1053,7 +1053,7 @@
     <string name="wifi_settings_wep_networks_button_allow" msgid="2807926329019873706">"Lejo WEP"</string>
     <string name="wifi_settings_ssid_block_button_close" msgid="3013886895576949908">"Mbyll"</string>
     <string name="wifi_settings_wep_networks_disconnect_title" msgid="2428960671702242156">"Të mos lejohen rrjetet WEP?"</string>
-    <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Je lidhur me një rrjet WEP. Nëse nuk i lejon këto rrjete, do të shkëputesh."</string>
+    <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Je i lidhur me një rrjet WEP. Nëse nuk i lejon këto rrjete, do të shkëputesh."</string>
     <string name="wifi_show_advanced" msgid="2969378109942071741">"Opsionet e përparuara"</string>
     <string name="wifi_advanced_toggle_description" msgid="7299179796727934885">"Opsionet e përparuara të listës me lëshim poshtë"</string>
     <string name="wifi_advanced_toggle_action_expand" msgid="8286882218084659009">"zgjero"</string>
@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Zvogëlo efektet e turbullimit"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Bëji sfondet dhe panelet më të lehta për t\'i shikuar"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Çaktivizuar përkohësisht për shkak të \"Kursyesit të baterisë\""</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Përdor \"Modalitetin e ndriçimit të ulët\""</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Zgjidh se çfarë do të shfaqet në \"Modalitetin e ndriçimit të ulët\""</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Ora me ndriçim të ulët"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Aktiv / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Joaktiv"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Marrja e kodit PIN dështoi"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Kërko kod PIN për të përdorur telefonin"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-i i kartës SIM menaxhohet nga Android"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Kërko kod PIN për të përdorur telefonin"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Ekrani i kyçjes kërkohet për mbrojtjen automatike të kartës SIM. Mbrojtja manuale ofrohet vetëm tani"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Fut kodin PIN dhe aktivizo kyçjen e SIM"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Fut kodin PIN aktual të kartës SIM për të vazhduar"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Fut kodin PIN dhe çaktivizo kyçjen e SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Përdor parazgjedhjen e operatorit celular"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Zgjidh modalitetin e mbrojtjes së kartës SIM"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Kodi PIN i kartës SIM duhet të ketë 4 deri në 8 shifra"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Fut përsëri kodin PIN të kartës SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Kodet PIN nuk përputhen. Konfirmo kodin e ri PIN të kartës SIM."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Kod PIN i gabuar. # përpjekje e mbetur.}other{Kod PIN i gabuar. # përpjekje të mbetura.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Fut një kod PIN për kartën SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Foleja e parë e kartës SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Foleja e dytë e kartës SIM"</string>
@@ -1696,7 +1695,7 @@
     <string name="apn_protocol" msgid="181529867160380010">"Protokolli i APN-së"</string>
     <string name="apn_roaming_protocol" msgid="1645131094105362513">"Protokolli i APN-së në roaming"</string>
     <string name="carrier_enabled" msgid="664074151573150130">"Aktivizo/çaktivizo APN-në"</string>
-    <string name="carrier_enabled_summaryOn" msgid="5212067975273903381">"Rrjeti APN u aktivizua"</string>
+    <string name="carrier_enabled_summaryOn" msgid="5212067975273903381">"APN-ja u aktivizua"</string>
     <string name="carrier_enabled_summaryOff" msgid="8541959867953738521">"Rrjeti APN u çaktivizua"</string>
     <string name="bearer" msgid="3231443241639159358">"Bartësi"</string>
     <string name="network_type" msgid="748590707422733595">"Lloji i rrjetit"</string>
@@ -2099,7 +2098,7 @@
     <string name="running_processes_header_cached_prefix" msgid="839132595831993521">"Në memorien specifike"</string>
     <string name="running_processes_header_ram" msgid="3014991380467004685">"<xliff:g id="RAM_0">%1$s</xliff:g> nga RAM-i"</string>
     <string name="runningservicedetails_settings_title" msgid="1057845389092757121">"Aplikacioni në ekzekutim"</string>
-    <string name="no_services" msgid="3898812785511572899">"Jo aktiv"</string>
+    <string name="no_services" msgid="3898812785511572899">"Joaktiv"</string>
     <string name="runningservicedetails_services_title" msgid="11853795112787355">"Shërbimet"</string>
     <string name="runningservicedetails_processes_title" msgid="5292271587797234038">"Proceset"</string>
     <string name="service_stop" msgid="5712522600201308795">"Ndalo"</string>
@@ -2307,7 +2306,7 @@
     <string name="modifier_keys_settings_summary" msgid="6933143361657444436">"Ndrysho sjelljen e çelësave"</string>
     <string name="modifier_keys_reset_title" msgid="948294258402761066">"Rivendosi të gjitha"</string>
     <string name="modifier_keys_default_summary" msgid="8701640508670973258">"Parazgjedhja"</string>
-    <string name="modifier_keys_reset_message" msgid="5236994817619936058">"E konfirmon që dëshiron t\'i rivendosësh të gjithë çelësat modifikues te parazgjedhja e tyre?"</string>
+    <string name="modifier_keys_reset_message" msgid="5236994817619936058">"E konfirmon që dëshiron t\'i rivendosësh të gjithë tastet modifikues te parazgjedhja e tyre?"</string>
     <string name="modifier_keys_done" msgid="8196199314913909700">"U krye"</string>
     <string name="modifier_keys_cancel" msgid="7136520252570826772">"Anulo"</string>
     <string name="modifier_keys_reset" msgid="551170906710422041">"Rivendos"</string>
@@ -2421,7 +2420,7 @@
     <string name="accessibility_disability_support_title" msgid="6485961044665887515"></string>
     <string name="accessibility_send_survey_notification_channel" msgid="6136555229886306184">"Anketa për qasshmërinë"</string>
     <string name="dark_theme_survey_notification_title" msgid="662387994868661452">"Ndaj komentet e tua"</string>
-    <string name="dark_theme_survey_notification_summary" msgid="8706870943336979672">"Sa i/e kënaqur je me \"Temën e errët\"?"</string>
+    <string name="dark_theme_survey_notification_summary" msgid="8706870943336979672">"Sa i kënaqur je me \"Temën e errët\"?"</string>
     <string name="dark_theme_survey_notification_action" msgid="7693304950750954402">"Plotëso anketën"</string>
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Ndaj komentet e tua"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Sa i kënaqur je me zmadhimin?"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Pajisjet e ruajtura"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Kontrollet e pajisjes së dëgjimit"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Tingujt"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Njoftimet"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Tingujt do të luhen nëpërmjet pajisjeve ndihmëse të dëgjimit"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Tingujt do të luhen nëpërmjet altoparlantit të pajisjes"</string>
@@ -3122,7 +3123,7 @@
     <string name="voice_input_settings" msgid="105821652985768064">"Cilësimet e hyrjes zanore"</string>
     <string name="voice_input_settings_title" msgid="3708147270767296322">"Hyrja zanore"</string>
     <string name="voice_service_preference_section_title" msgid="4807795449147187497">"Shërbime të hyrjes zanore"</string>
-    <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Ndërveprimi dhe fjalëkyçi i aktivizimit (hotword), i plotë"</string>
+    <string name="voice_interactor_preference_summary" msgid="3942881638813452880">"Ndërveprimi i plotë dhe fjala kyçe e plotë e aktivizimit"</string>
     <string name="voice_recognizer_preference_summary" msgid="9195427725367463336">"Shërbim i thjeshtë \"Ligjërim në tekst\""</string>
     <string name="voice_interaction_security_warning" msgid="7962884055885987671">"Ky shërbim i hyrjes së zërit do të kryejë gjithmonë monitorim të zërit si dhe do të kontrollojë në emrin tënd, të gjitha aplikacionet që mundësohen me zë. Ai ofrohet nga aplikacioni <xliff:g id="VOICE_INPUT_SERVICE_APP_NAME">%s</xliff:g>. Të aktivizohet përdorimi e këtij shërbimi?"</string>
     <string name="on_device_recognition_settings" msgid="6503160369314598069">"Cilësimet e njohjes në pajisje"</string>
@@ -3383,8 +3384,8 @@
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"Të caktohet rrjeti VPN gjithmonë aktiv?"</string>
     <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Kur ky cilësim është aktiv, nuk do të kesh një lidhje interneti deri sa rrjeti VPN të lidhet me sukses"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"Rrjeti yt ekzistues VPN do të zëvendësohet dhe nuk do të kesh një lidhje interneti deri sa rrjeti VPN të lidhet me sukses"</string>
-    <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Je tashmë i lidhur me një rrjet VPN gjithmonë aktiv. Nëse je lidhur me një tjetër, rrjeti yt ekzistues VPN do të zëvendësohet dhe modaliteti gjithmonë aktiv do të çaktivizohet."</string>
-    <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Je tashmë i lidhur me një rrjet VPN. Nëse je lidhur me një tjetër, rrjeti yt ekzistues VPN do të zëvendësohet."</string>
+    <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Je tashmë i lidhur me një rrjet VPN gjithmonë aktiv. Nëse lidhesh me një tjetër, rrjeti yt ekzistues VPN do të zëvendësohet dhe modaliteti gjithmonë aktiv do të çaktivizohet."</string>
+    <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Je tashmë i lidhur me një rrjet VPN. Nëse je i lidhur me një tjetër, rrjeti yt ekzistues VPN do të zëvendësohet."</string>
     <string name="vpn_turn_on" msgid="3568307071295211187">"Aktivizo"</string>
     <string name="vpn_cant_connect_title" msgid="5670787575925519386">"<xliff:g id="VPN_NAME">%1$s</xliff:g> nuk mund të lidhet"</string>
     <string name="vpn_cant_connect_message" msgid="2139148820719163694">"Ky aplikacion nuk e mbështet rrjetin VPN gjithmonë aktiv"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Uebkamera dhe furnizimi me energji"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Pajisje e panjohur nga <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Pajisje e panjohur [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplikacion mund të qaset në këtë pajisje}other{# aplikacione mund të qasen në këtë pajisje}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detajet e pajisjes"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplikacionet që mund të qasen në këtë pajisje"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nuk ka aplikacione që mund të qasen në këtë pajisje"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Kontrolli i sfondit"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Përdor tekstin nga ekrani"</string>
@@ -4712,7 +4712,7 @@
     <string name="disabled_by_policy_title_camera" msgid="6616508876399613773">"Kamera nuk mund të përdoret"</string>
     <string name="disabled_by_policy_title_screen_capture" msgid="6085100101044105811">"Pamjet e ekranit nuk mund të nxirren"</string>
     <string name="disabled_by_policy_title_suspend_packages" msgid="4223983156635729793">"Ky aplikacion nuk mund të hapet"</string>
-    <string name="disabled_by_policy_title_financed_device" msgid="2328740314082888228">"Bllokuar nga ofruesi i kreditit"</string>
+    <string name="disabled_by_policy_title_financed_device" msgid="2328740314082888228">"Bllokuar nga ofruesi i blerjes me këste"</string>
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Nevojitet prindi"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Kërko ndihmë"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Për ta ndryshuar këtë cilësim, personi që ka konfiguruar kontrollet për pajisjen ose llogarinë tënde do të duhet ta ndryshojë atë për ty."</string>
@@ -4741,7 +4741,7 @@
     <string name="condition_zen_title" msgid="7674761111934567490">"\"Mos shqetëso\" është aktiv"</string>
     <string name="condition_zen_summary_with_exceptions" msgid="9019937492602199663">"Me përjashtime"</string>
     <string name="condition_battery_title" msgid="6395113995454385248">"Kursyesi i baterisë është i aktivizuar"</string>
-    <string name="condition_battery_summary" msgid="8436806157833107886">"Funksionet e kufizuara"</string>
+    <string name="condition_battery_summary" msgid="8436806157833107886">"Veçori të kufizuara"</string>
     <string name="condition_cellular_title" msgid="155474690792125747">"Të dhënat celulare janë joaktive"</string>
     <string name="condition_cellular_summary" msgid="1678098728303268851">"Interneti ofrohet vetëm nëpërmjet Wi‑Fi"</string>
     <string name="condition_bg_data_title" msgid="2719263664589753094">"Kursyesi i të dhënave"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Joaktiv"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Lidhur me <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Pajisja \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" është lidhur"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Pajisja \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" është shkëputur"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Lidhur me shumë pajisje"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Modaliteti i demonstrimit i ndërfaqes së përdoruesit të sistemit"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tema e errët"</string>
@@ -5330,7 +5328,7 @@
     <string name="default_for_mobile_data" msgid="3725773640392315626">"E parazgjedhur për të dhënat celulare"</string>
     <string name="mobile_data_active" msgid="8683694456401350210">"Të dhënat celulare janë aktive"</string>
     <string name="mobile_data_off" msgid="2702029611959308269">"Të dhënat celulare janë joaktive"</string>
-    <string name="subscription_available" msgid="2659722770210403365">"Në shitje"</string>
+    <string name="subscription_available" msgid="2659722770210403365">"Ofrohet"</string>
     <string name="mobile_network_list_add_more" msgid="5076722903436552813">"Shto kartë SIM"</string>
     <string name="mobile_network_active_sim" msgid="6397581267971410039">"Aktiv / SIM"</string>
     <string name="mobile_network_inactive_sim" msgid="5829757490580409899">"Joaktiv / SIM"</string>
@@ -5772,18 +5770,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Mbrojtja ndaj rrjetit 2G është aktive"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Mund ta çaktivizosh këtë te \"Cilësimet\", por 2G është më pak i sigurt dhe mund t\'i vendosë të dhënat e tua në rrezik"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Cilësimet"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Mbrojtja ndaj rrjetit 2G është joaktive"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Mund ta aktivizosh këtë përsëri, por telefonatat e urgjencës mund të mos lidhen. Operatori yt celular mund të mos i mbështesë telefonatat e urgjencës pa rrjetin 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Të aktivizohet mbrojtja ndaj rrjetit 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Mund ta aktivizosh këtë përsëri, por telefonatat e urgjencës mund të mos lidhen. Operatori yt celular mund të mos i mbështesë telefonatat e urgjencës pa rrjetin 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Mund të mos jesh në gjendje të bësh telefonata urgjence"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Aktivizo"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Të gjitha shërbimet"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Shfaq qasjen te kujtesa e fragmenteve"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Shfaq një mesazh kur aplikacionet qasen te tekstet, imazhet ose përmbajtje të tjera që ke kopjuar"</string>
@@ -5865,10 +5857,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplikacionet e instaluara në # muajin e fundit}other{Aplikacionet e instaluara në # muajt e fundit}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplikacionet e instaluara më shumë se # muaj më parë}other{Aplikacionet e instaluara më shumë se # muaj më parë}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Qasja tek ekrani"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Menaxheri i \"Kontekstit personal\""</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Lejo qasjen te përmbajtjet e ekranit të këtij aplikacioni për të marrë ndihmë proaktive"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Raporti i pamjes"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Provo një raport të ri pamjeje për ta parë këtë aplikacion nëse nuk është projektuar për t\'u përshtatur me pajisjen tënde <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Provo një raport të ri pamjeje për ta parë këtë aplikacion nëse nuk është projektuar për t\'u përshtatur me pajisjen tënde <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Disa aplikacione mund të mos jenë të optimizuara për raporte të caktuara të pamjes."</string>

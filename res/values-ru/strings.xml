@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Уменьшить размытие"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Фоны и панели будут видны отчетливее"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Временно отключено из-за режима энергосбережения"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Режим низкой освещенности"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Выберите, что будет отображаться в режиме низкой освещенности"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Использовать режим низкой освещенности"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Выбрать, что будет показываться в режиме низкой освещенности"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Часы при низкой освещенности"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Включено/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Отключено"</string>
@@ -2031,7 +2031,7 @@
     <string name="filter_apps_running" msgid="535465683273284141">"Работающие"</string>
     <string name="not_installed" msgid="5074606858798519449">"Не установлено для пользователя"</string>
     <string name="installed" msgid="2837449358488825884">"Установлено"</string>
-    <string name="no_applications" msgid="5471491608902031500">"Нет подходящих приложений."</string>
+    <string name="no_applications" msgid="5471491608902031500">"Таких приложений нет."</string>
     <string name="internal_storage" msgid="999496851424448809">"Внутр. накопитель"</string>
     <string name="recompute_size" msgid="1098091228370999128">"Повторное вычисление размера..."</string>
     <string name="clear_data_dlg_title" msgid="180446967743732410">"Удалить данные приложения?"</string>
@@ -2570,7 +2570,7 @@
     <string name="accessibility_button_about_title" msgid="3581116105084067926">"О кнопке специальных возможностей"</string>
     <string name="accessibility_button_gesture_about_title" msgid="8468987303602865536">"О кнопке специальных возможностей и жесте"</string>
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Подробнее о кнопке специальных возможностей и жесте…"</string>
-    <string name="accessibility_button_intro" msgid="2601976470525277903">"Используется кнопка специальных возможностей. При навигации с помощью трех кнопок жест недоступен."</string>
+    <string name="accessibility_button_intro" msgid="2601976470525277903">"Используется кнопка специальных возможностей. При навигации тремя кнопками жест недоступен."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Быстрый доступ к специальным возможностям"</string>
     <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;С чего начать:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Откройте настройки специальных возможностей.&lt;br/&gt; {1,number,integer}. Выберите нужную функцию и нажмите на ее значок.&lt;br/&gt; {2,number,integer}. Назначьте кнопку для функции.&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Расположение"</string>
@@ -2747,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Сохраненные аппараты"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Управление слуховым аппаратом"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Звуки"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Мультимедиа"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Уведомления"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Звуки будут воспроизводиться через слуховые аппараты"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Звуки будут воспроизводиться через динамик устройства"</string>
@@ -4194,7 +4195,7 @@
     <string name="notification_channels_other" msgid="18159805343647908">"Другие"</string>
     <string name="no_channels" msgid="4716199078612071915">"Это приложение не отправляло уведомлений."</string>
     <string name="no_recent_channels" msgid="5068574296267584043">"Показать неиспользуемые категории"</string>
-    <string name="app_settings_link" msgid="6725453466705333311">"Доп. настройки в приложении"</string>
+    <string name="app_settings_link" msgid="6725453466705333311">"Дополнительные настройки в приложении"</string>
     <string name="show_unused_channels" msgid="4956292847964439078">"Показать неиспользуемые категории"</string>
     <string name="hide_unused_channels" msgid="2019739275175707170">"Скрыть неиспользуемые категории"</string>
     <string name="deleted_channels" msgid="8489800381509312964">"{count,plural, =1{# категория удалена}one{# категория удалена}few{# категории удалено}many{# категорий удалено}other{# категории удалено}}"</string>
@@ -4471,7 +4472,7 @@
     <string name="unused_apps_switch_v2" msgid="7464060328451454469">"Приостановить работу в неактивный период"</string>
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Удалить разрешения и временные файлы, прекратить отправку уведомлений и перенести приложение в архив"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Продолжение работы"</string>
-    <string name="continue_across_devices_switch" msgid="3276869201367526007">"Задачи в приложениях"</string>
+    <string name="continue_across_devices_switch" msgid="3276869201367526007">"Задачи в приложении"</string>
     <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Продолжать работу на других устройствах с того места, где вы остановились"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Все приложения"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Установленные приложения"</string>
@@ -4572,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Режим веб-камеры и зарядка"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Неизвестное устройство (<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>)"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Неизвестное устройство [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{У # приложения есть доступ к этому устройству}one{У # приложения есть доступ к этому устройству}few{У # приложений есть доступ к этому устройству}many{У # приложений есть доступ к этому устройству}other{У # приложения есть доступ к этому устройству}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Сведения об устройстве"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Приложения с доступом к этому устройству"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Нет приложений с доступом к этому устройству."</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Запретить приложению \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" доступ к устройству (<xliff:g id="DEVICE_NAME">%2$s</xliff:g>)"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Проверка разрешений для фонового режима"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Использовать текст с экрана"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Разрешить приложению-помощнику доступ к содержимому экрана в виде текста"</string>
@@ -4630,7 +4629,7 @@
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Разрешить доступ к управлению всеми файлами"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Приложение сможет читать, изменять и удалять все файлы на этом устройстве и любых подключенных носителях. Доступ к файлам будет осуществляться без дополнительного уведомления."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Приложения, имеющие доступ ко всем файлам"</string>
-    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Автоматизация экрана"</string>
+    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Автоматические действия"</string>
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Это приложение сможет просматривать контент других приложений на экране и взаимодействовать с ним, чтобы помогать вам выполнять задачи, даже когда приложения работают в фоновом режиме."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"Приложение \"<xliff:g id="ID_1">%1$s</xliff:g>\" может просматривать контент приложений, которым вы разрешили доступ для выполнения задач, и взаимодействовать с ним."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Здесь показаны приложения, для которых вы выбрали &lt;strong&gt;Разрешать всегда&lt;/strong&gt;. В списке нет приложений, для которых указан вариант &lt;strong&gt;Только в этот раз&lt;/strong&gt; или запрещен доступ."</string>
@@ -4895,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Платные SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Отключено"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Подключено к устройству <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Устройство \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" подключено"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Устройство \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" отключено"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Подключено к нескольким устройствам"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Интерфейс системы: деморежим"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Тёмная тема"</string>
@@ -4947,7 +4944,7 @@
     <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Автоматизация и искусственный интеллект"</string>
     <string name="system_management_category_title" msgid="5405726452116686478">"Управление системой"</string>
     <string name="manage_data_category_title" msgid="1663320047422544008">"Управление данными"</string>
-    <string name="swipe_up_to_switch_apps_title" msgid="6677266952021118342">"Навигация с помощью двух кнопок"</string>
+    <string name="swipe_up_to_switch_apps_title" msgid="6677266952021118342">"Навигация двумя кнопками"</string>
     <string name="swipe_up_to_switch_apps_summary" msgid="1415457307836359560">"Чтобы переключиться между приложениями, проведите вверх по кнопке главного экрана. Чтобы увидеть все приложения, снова проведите вверх. Для возврата к предыдущему экрану нажмите кнопку \"Назад\"."</string>
     <string name="shade_panels_title" msgid="6816157397029469997">"Уведомления и быстрые настройки"</string>
     <string name="keywords_shade_panels" msgid="6181844937287087945">"панель уведомлений, панели, уведомления, быстрые настройки, раздельно, вместе, совмещенный, раздельный"</string>
@@ -4963,8 +4960,8 @@
     <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Чтобы перейти на главный экран, проведите вверх от нижнего края. Чтобы переключиться между приложениями, проведите вверх от нижнего края, задержите палец и отпустите. Чтобы вернуться на предыдущий экран, проведите от левого или правого края."</string>
     <string name="legacy_navigation_title" msgid="7877402855994423727">"Навигация тремя кнопками"</string>
     <string name="legacy_navigation_summary" msgid="5905301067778326433">"Чтобы вернуться назад, открыть главный экран или переключиться между приложениями, используйте кнопки в нижней части экрана"</string>
-    <string name="nav_tutorial_button_description" msgid="7195363082216233970">"Открыть руководство по навигации с помощью жестов."</string>
-    <string name="keywords_system_navigation" msgid="3131782378486554934">"навигация в системе, навигация с помощью двух кнопок, навигация с помощью трех кнопок, навигация с помощью жестов, пролистывание"</string>
+    <string name="nav_tutorial_button_description" msgid="7195363082216233970">"Открыть руководство по навигации жестами."</string>
+    <string name="keywords_system_navigation" msgid="3131782378486554934">"навигация в системе, навигация двумя кнопками, навигация тремя кнопками, навигация жестами, пролистывание"</string>
     <string name="assistant_gesture_category_title" msgid="2478251256585807920">"Цифровой помощник"</string>
     <string name="assistant_corner_gesture_title" msgid="1895061522687002106">"Жест вызова помощника"</string>
     <string name="assistant_corner_gesture_summary" msgid="5012534700233017955">"Проведите вверх из нижнего угла экрана, чтобы вызвать цифрового помощника"</string>
@@ -4977,8 +4974,8 @@
     <string name="back_sensitivity_dialog_message" msgid="6638367716784103306">"При высокой чувствительности могут не работать жесты по краям экрана в приложениях."</string>
     <string name="back_sensitivity_dialog_title" msgid="6153608904168908264">"Чувствительность для жеста \"Назад\""</string>
     <string name="gesture_settings_activity_title" msgid="1882463161833981820">"Навигация жестами"</string>
-    <string name="gesture_settings_button_description" msgid="7916105652019436751">"Настройки навигации с помощью жестов"</string>
-    <string name="gesture_settings_extra_button_hint" msgid="5061056396437804198">"Открыть настройки навигации с помощью жестов"</string>
+    <string name="gesture_settings_button_description" msgid="7916105652019436751">"Настройки навигации жестами"</string>
+    <string name="gesture_settings_extra_button_hint" msgid="5061056396437804198">"Открыть настройки навигации жестами"</string>
     <string name="gesture_navigation_tutorial_title" msgid="1605955266131665429">"Как использовать жесты"</string>
     <string name="button_navigation_settings_activity_title" msgid="7335636045504461813">"Навигация кнопками"</string>
     <string name="button_navigation_settings_button_description" msgid="1790810452341767848">"Настройки навигации с помощью кнопок"</string>
@@ -4988,7 +4985,7 @@
     <string name="navbar_back_button" msgid="6386920156044420082">"Назад"</string>
     <string name="navbar_home_button" msgid="951459586446869883">"Главная"</string>
     <string name="navbar_recent_button" msgid="6005580570601162420">"Недавние"</string>
-    <string name="keywords_gesture_navigation_settings" msgid="667561222717238931">"навигация с помощью жестов, чувствительность для жеста \"Назад\", жест \"Назад\""</string>
+    <string name="keywords_gesture_navigation_settings" msgid="667561222717238931">"навигация жестами, чувствительность для жеста \"Назад\", жест \"Назад\""</string>
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"навигация, кнопка главного экрана"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"Режим управления одной рукой"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Режим управления одной рукой"</string>
@@ -4997,7 +4994,7 @@
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Провести вниз"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Использовать быстрый запуск, чтобы"</string>
     <string name="one_handed_mode_intro_text" msgid="7921988617828924342">"Потяните вниз верхнюю половину экрана, чтобы до нее было легче достать одной рукой."</string>
-    <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Как использовать режим управления одной рукой"</b>\n" • Убедитесь, что в системных настройках включена навигация с помощью жестов.\n • Проведите вниз в нижней части экрана."</string>
+    <string name="one_handed_mode_footer_text" msgid="6336209800330679840">" "<b>"Как использовать режим управления одной рукой"</b>\n" • Убедитесь, что в системных настройках включена навигация жестами.\n • Проведите вниз в нижней части экрана."</string>
     <string name="one_handed_action_pull_down_screen_title" msgid="9187194533815438150">"Переместить экран в зону досягаемости"</string>
     <string name="one_handed_action_pull_down_screen_summary" msgid="7582432473450036628">"Переместить верхнюю часть экрана вниз, ближе к вашему большому пальцу"</string>
     <string name="one_handed_action_show_notification_title" msgid="8789305491485437130">"Показать уведомления"</string>
@@ -5771,18 +5768,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Защита от сетей 2G включена"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Ее можно отключить в настройках, но сети 2G менее безопасны и могут подвергать ваши данные риску."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Настройки"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Защита от сетей 2G отключена"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Если вы ее включите, экстренные вызовы могут быть недоступны. Некоторые операторы не поддерживают экстренные вызовы без использования сети 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Включить защиту от сетей 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Если вы ее включите, экстренные вызовы могут быть недоступны. Некоторые операторы не поддерживают экстренные вызовы без использования сети 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Возможно, вы не сможете делать экстренные вызовы."</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Включить"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Все сервисы"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Уведомления о доступе к буферу обмена"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Показывать уведомления, когда приложения обращаются к скопированному тексту, изображениям или другому контенту"</string>
@@ -5864,8 +5855,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Приложения, установленные в течение # последнего месяца}one{Приложения, установленные в течение # последнего месяца}few{Приложения, установленные в течение # последних месяцев}many{Приложения, установленные в течение # последних месяцев}other{Приложения, установленные в течение # последнего месяца}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Приложения, установленные более # месяца назад}one{Приложения, установленные более # месяца назад}few{Приложения, установленные более # месяцев назад}many{Приложения, установленные более # месяцев назад}other{Приложения, установленные более # месяца назад}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Доступ к экрану"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Менеджер персонального контекста"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"Разрешить доступ к содержимому экрана этого приложения, чтобы автоматически получать помощь"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Соотношение сторон"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Если приложение неправильно отображается на устройстве <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, попробуйте другое соотношение сторон."</string>

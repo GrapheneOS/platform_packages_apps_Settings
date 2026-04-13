@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"బ్లర్ ఎఫెక్ట్‌లను తగ్గించండి"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"బ్యాక్‌గ్రౌండ్‌లను, ప్యానెల్స్‌ను సులభంగా చూసేలా చేసుకోండి"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"బ్యాటరీ సేవర్ కారణంగా తాత్కాలికంగా డిజేబుల్ అయింది"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"తక్కువ కాంతి మోడ్‌ను ఉపయోగించండి"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"తక్కువ కాంతి మోడ్‌లో ఏం కనిపించాలో ఎంచుకోండి"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"తక్కువ కాంతి మోడ్‌ను ఉపయోగించండి"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"తక్కువ కాంతి మోడ్‌లో ఏం కనిపించాలో ఎంచుకోండి"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"తక్కువ కాంతి గడియారం"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ఆన్‌లో ఉంది / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ఆఫ్‌లో ఉంది"</string>
@@ -2747,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"సేవ్ చేసిన డివైజ్‌లు"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"వినికిడి డివైజ్ కంట్రోల్స్"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"సౌండ్‌లు"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"మీడియా"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"నోటిఫికేషన్‌లు"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"హియరింగ్ డివైజ్‌ల ద్వారా సౌండ్‌లు ప్లే అవుతాయి"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"సౌండ్‌లు డివైజ్ స్పీకర్ ద్వారా ప్లే అవుతాయి"</string>
@@ -4572,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"వెబ్‌క్యామ్, విద్యుత్తు సరఫరా"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> నుండి తెలియని డివైజ్"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"తెలియని డివైజ్ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# యాప్ ఈ డివైజ్‌ను యాక్సెస్ చేయగలదు}other{# యాప్‌లు ఈ డివైజ్‌ను యాక్సెస్ చేయగలవు}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"డివైజ్ వివరాలు"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ఈ డివైజ్‌ను యాక్సెస్ చేయగల యాప్‌లు"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ఈ డివైజ్‌ను యాక్సెస్ చేయగల యాప్‌లు ఏవీ లేవు"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>‌ను యాక్సెస్ చేయడానికి <xliff:g id="APP_NAME">%1$s</xliff:g>‌కు ఉన్న అనుమతిని తీసివేయండి"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"బ్యాక్‌గ్రౌండ్ చెక్"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"స్క్రీన్‌పై ఉన్న టెక్స్ట్‌ను ఉపయోగించడం"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"స్క్రీన్‌పై ఉన్న కంటెంట్‌ను టెక్స్ట్ రూపంలో యాక్సెస్ చేయడానికి సహాయక యాప్‌ను అనుమతిస్తుంది"</string>
@@ -4895,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"ప్రీమియం SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ఆఫ్"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g>కి కనెక్ట్ చేయబడింది"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> కనెక్ట్ అయింది"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> డిస్‌కనెక్ట్ అయింది"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"బహుళ పరికరాలకు కనెక్ట్ చేయబడింది"</string>
     <string name="demo_mode" msgid="6566167465451386728">"సిస్టమ్ UI డెమో మోడ్"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"డార్క్ థీమ్‌"</string>
@@ -5769,18 +5766,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G నెట్‌వర్క్ ప్రొటెక్షన్ ఆన్‌లో ఉంది"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"మీరు దీన్ని సెట్టింగ్‌లలో ఆఫ్ చేయవచ్చు, కానీ 2G తక్కువ సురక్షితమైనది, మీ డేటాను ప్రమాదంలో పడేస్తుంది"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"సెట్టింగ్‌లు"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G నెట్‌వర్క్ ప్రొటెక్షన్ ఆఫ్ అయింది"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"మీరు దీన్ని మళ్లీ ఆన్ చేయవచ్చు, కానీ ఎమర్జెన్సీ కాల్స్ కనెక్ట్ కాకపోవచ్చు. 2G లేకుండా ఎమర్జెన్సీ కాలింగ్‌ను మీ క్యారియర్ సపోర్ట్ చేయకపోవచ్చు."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G నెట్‌వర్క్ ప్రొటెక్షన్‌ను ఆన్ చేయాలా?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"మీరు దీన్ని మళ్లీ ఆన్ చేయవచ్చు, కానీ ఎమర్జెన్సీ కాల్స్ కనెక్ట్ కాకపోవచ్చు. 2G లేకుండా ఎమర్జెన్సీ కాలింగ్‌ను మీ క్యారియర్ సపోర్ట్ చేయకపోవచ్చు."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"మీరు ఎమర్జెన్సీ కాల్స్ చేయలేకపోవచ్చు"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"ఆన్ చేయండి"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"అన్ని సర్వీస్‌లు"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"క్లిప్‌బోర్డ్ యాక్సెస్‌ను చూపించు"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"మీరు కాపీ చేసిన టెక్స్ట్‌ను, ఇమేజ్‌లను లేదా ఇతర కంటెంట్‌ను యాప్‌లు యాక్సెస్ చేసినప్పుడు ఒక మెసేజ్‌ను చూపుతుంది"</string>
@@ -5862,8 +5853,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{గత # నెలలో ఇన్‌స్టాల్ చేసిన యాప్‌లు}other{గత # నెలలలో ఇన్‌స్టాల్ చేసిన యాప్‌లు}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ఇన్‌స్టాల్ చేసి # నెలకు పైగా అయిన యాప్‌లు}other{ఇన్‌స్టాల్ చేసి # నెలలకు పైగా అయిన యాప్‌లు}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"స్క్రీన్ యాక్సెస్"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"పర్సనల్ కాంటెక్స్ట్ మేనేజర్"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"ముందస్తు సహాయం పొందడానికి ఈ యాప్ స్క్రీన్ కంటెంట్‌కు యాక్సెస్‌ను అనుమతించండి"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ఆకార నిష్పత్తి"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ఈ యాప్ మీ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌కు సరిపోయేలా డిజైన్ చేయకుంటే, దాన్ని చూడటానికి కొత్త ఆకార నిష్పత్తిని ట్రై చేయండి"</string>

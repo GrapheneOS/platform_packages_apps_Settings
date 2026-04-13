@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"دھندلے پن کے ایفیکٹس کو کم کریں"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"پس مناظر اور پینلز کو دیکھنا زیادہ آسان بنائیں"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"بیٹری سیور کی وجہ سے عارضی طور پر غیر فعال ہے"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"کم روشنی کی وضع استعمال کریں"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"منتخب کریں کہ کم روشنی کی وضع میں کیا دکھانا ہے"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"کم روشنی والی گھڑی"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"آن ہے / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"آف ہے"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"‏‫PIN حاصل کرنے میں ناکام"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"‏فون استعمال کرنے کیلئے PIN درکار ہے"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏‫Android کے زیر انتظام SIM PIN"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"‏فون استعمال کرنے کیلئے PIN درکار ہے"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏خودکار SIM تحفظ کے لیے لاک اسکرین درکار ہے، مینوئل صرف ابھی دستیاب ہے"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"‏‫SIM لاک آن کرنے کے لیے PIN درج کریں"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"‏جاری رکھنے کے لیے اپنا موجودہ SIM کا PIN درج کریں"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"‏‫SIM لاک کو آف کرنے کے لیے PIN درج کریں"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"کیریئر ڈیفالٹ استعمال کریں"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"‏‫SIM تحفظ موڈ منتخب کریں"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"‏‫SIM کا PIN‏ 4 سے 8 ہندسوں کا ہونا چاہیے"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏اپنے SIM کا PIN دوبارہ درج کریں"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏‫PINs مماثل نہیں ہیں۔ نئے SIM PIN کی تصدیق کریں۔"</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{‏غلط PIN۔ ‫# کوشش باقی ہے۔}other{‏غلط PIN۔ ‫# کوششیں باقی ہیں}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"‏‫SIM کارڈ کے لیے PIN کوڈ درج کریں"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏پہلا SIM کارڈ سلاٹ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏دوسرے SIM کارڈ کا سلاٹ"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"محفوظ کردہ آلات"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"سماعتی آلہ کے کنٹرولز"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"آوازیں"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"اطلاعات"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"آوازیں سماعت کے آلات کے ذریعے چلیں گی"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"آوازیں آلہ کے اسپیکر کے ذریعے چلیں گی"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ویب کیم اور سپلائی پاور"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"‫<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> کا نامعلوم آلہ"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"نامعلوم آلہ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{‫# ایپ اس آلہ تک رسائی حاصل کر سکتی ہے}other{‫# ایپس اس آلہ تک رسائی حاصل کر سکتی ہیں}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"آلے کی تفصیلات"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"وہ ایپس جو اس آلہ تک رسائی حاصل کر سکتی ہیں"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"کوئی ایپ نہیں ہے جو اس آلہ تک رسائی حاصل کر سکے"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"پس منظر کی جانچ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"اسکرین سے ٹیکسٹ استعمال کریں"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"‏پریمیم SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"آف"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"‫<xliff:g id="ID_1">%1$s</xliff:g> سے منسلک کردہ"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> منسلک ہے"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> غیر منسلک ہے"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"متعدد آلات سے منسلک کردہ"</string>
     <string name="demo_mode" msgid="6566167465451386728">"‏سسٹم UI ڈیمو موڈ"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"گہری تھیم"</string>
@@ -5867,8 +5865,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"اسکرین تک رسائی"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"فعال مدد حاصل کرنے کے لیے اس ایپ کی اسکرین کے مواد تک رسائی کی اجازت دیں"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"تناسبی شرح"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"اگر اسے آپ کے <xliff:g id="DEVICE_NAME">%1$s</xliff:g> کے مطابق ڈیزائن نہیں کیا گیا ہے تو اس ایپ کو دیکھنے کے لیے نئی تناسبی شرح آزمائیں"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"اگر اسے آپ کے <xliff:g id="DEVICE_NAME">%1$s</xliff:g> کے مطابق ڈیزائن نہیں کیا گیا ہے تو اس ایپ کو دیکھنے کے لیے ایک نئی تناسبی شرح آزمائیں۔ ہو سکتا ہے کہ کچھ ایپس مخصوص تناسبی شرحوں کے لیے آپٹمائز نہ کی گئی ہوں۔"</string>

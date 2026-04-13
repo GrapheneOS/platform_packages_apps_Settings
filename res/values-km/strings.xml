@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"បន្ថយបែបផែនធ្វើឱ្យព្រាល"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"ធ្វើឱ្យផ្ទៃខាងក្រោយ និងផ្ទាំងកាន់តែងាយស្រួលមើលឃើញ"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"បានបិទ​ជា​បណ្តោះអាសន្ន ដោយសារ​មុខងារ​សន្សំ​ថ្ម"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"ប្រើមុខងារ​​​ពន្លឺតិច"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"ជ្រើសរើសអ្វីដែលត្រូវបង្ហាញនៅក្នុងមុខងារពន្លឺតិច"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"នាឡិកាដែលមានពន្លឺតិច"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"បើក / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"បិទ"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"មិនអាចយកកូដ PIN បានទេ"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"តម្រូវឱ្យផ្ដល់​កូដ PIN ដើម្បី​ប្រើ​ទូរសព្ទ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"កូដ PIN របស់ស៊ីមដែលគ្រប់គ្រងដោយ Android"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"តម្រូវឱ្យផ្ដល់​កូដ PIN ដើម្បី​ប្រើ​ទូរសព្ទ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"តម្រូវឱ្យមានអេក្រង់ចាក់សោសម្រាប់ការការពារស៊ីមដោយស្វ័យប្រវត្តិ ឥឡូវនេះមានតែការការពារដោយផ្ទាល់ដៃប៉ុណ្ណោះ"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"បញ្ចូលកូដ PIN ដើម្បីបើកការចាក់សោស៊ីម"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នកបច្ចុប្បន្ន ដើម្បីបន្ត"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"បញ្ចូលកូដ PIN ដើម្បីបិទការចាក់សោស៊ីម"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ប្រើលំនាំដើមរបស់ក្រុមហ៊ុន​សេវាទូរសព្ទ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ជ្រើសរើសមុខងារការពារស៊ីម"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"កូដ PIN របស់ស៊ីមត្រូវតែមាន 4 ទៅ 8 ខ្ទង់"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នកឡើងវិញ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"កូដ PIN មិន​ត្រូវគ្នាទេ។ សូមបញ្ជាក់កូដ PIN ស៊ីមថ្មី។"</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{កូដ PIN ខុស។ អាចព្យាយាមបាន # ដងទៀត។}other{កូដ PIN ខុស។ អាច​ព្យាយាម​បាន # ដង​ទៀត។}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"បញ្ចូលកូដ PIN សម្រាប់ស៊ីមកាត"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"រន្ធស៊ីមកាតទីមួយ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"រន្ធស៊ីមកាតទីពីរ"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"ឧបករណ៍ដែលបានរក្សាទុក"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"ផ្ទាំងគ្រប់គ្រងឧបករណ៍ស្តាប់"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"សំឡេង"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"ការ​ជូនដំណឹង"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"សំឡេងនឹងលេងតាមរយៈឧបករណ៍ជំនួយការស្ដាប់"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"សំឡេងនឹងលេងតាមរយៈឧបករណ៍បំពងសំឡេងរបស់ឧបករណ៍"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"កាមេរ៉ាបណ្ដាញ និងការផ្គត់ផ្គង់ថាមពល"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"ឧបករណ៍ដែលមិនស្គាល់ពី <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ឧបករណ៍​ដែលមិន​ស្គាល់ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{កម្មវិធី # អាចចូលប្រើឧបករណ៍នេះបាន}other{កម្មវិធី # អាចចូលប្រើឧបករណ៍នេះបាន}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ព័ត៌មានលម្អិត​អំពី​ឧបករណ៍"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"កម្មវិធីដែលអាចចូលប្រើឧបករណ៍នេះ"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"មិនមានកម្មវិធីដែលអាចចូលប្រើឧបករណ៍នេះបានទេ"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"ពិនិត្យផ្ទៃខាងក្រោយ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ប្រើអត្ថបទពីអេក្រង់"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS លំដាប់ខ្ពស់"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"បិទ"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"បាន​ភ្ជាប់ទៅ <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ត្រូវបានភ្ជាប់"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ត្រូវបានផ្ដាច់"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"បានភ្ជាប់​ទៅ​ឧបករណ៍​ច្រើន"</string>
     <string name="demo_mode" msgid="6566167465451386728">"មុខងារ​សាកល្បង​ UI ​ប្រព័ន្ធ"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"ទម្រង់រចនាងងឹត"</string>
@@ -5867,8 +5865,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"សិទ្ធិចូលប្រើអេក្រង់"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"អនុញ្ញាតឱ្យចូលប្រើខ្លឹមសារអេក្រង់របស់កម្មវិធីនេះ ដើម្បីទទួលបានជំនួយជាមុន"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"សមាមាត្រ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"សាកល្បងប្រើ​សមាមាត្រថ្មី ដើម្បីមើលកម្មវិធីនេះ ប្រសិនបើ​វាមិនត្រូវបានរចនាឡើងឱ្យ​ប៉ុនគ្នានឹងទំហំ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> របស់អ្នកទេ"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"សាកល្បងប្រើ​សមាមាត្រថ្មី ដើម្បីមើលកម្មវិធីនេះ ប្រសិនបើ​វាមិនត្រូវបានរចនាឡើងឱ្យ​ប៉ុនគ្នានឹងទំហំ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> របស់អ្នកទេ។ កម្មវិធីមួយចំនួនប្រហែលជាមិនស័ក្ដិសមសម្រាប់សមាមាត្រជាក់លាក់ទេ។"</string>

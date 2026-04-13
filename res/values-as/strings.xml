@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"ধূসৰ কৰাৰ ইফেক্ট কমাওক"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"পটভূমি আৰু পেনেলসমূহ সহজে দেখা পোৱা কৰক"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"বেটাৰী সঞ্চয়কাৰীৰ বাবে অস্থায়ীভাৱে অক্ষম কৰা হৈছে"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"কম পোহৰৰ ম’ডটো ব্যৱহাৰ কৰক"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"কম পোহৰৰ ম’ডত কি দেখুওৱাব লাগে বাছনি কৰক"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"কম পোহৰৰ ঘড়ী"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"অন / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"অফ আছে"</string>
@@ -2747,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"ছেভ কৰি থোৱা ডিভাইচ"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"শুনাৰ ডিভাইচৰ নিয়ন্ত্ৰণ"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ধ্বনি"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"জাননী"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"ধ্বনি শুনাৰ ডিভাইচৰ জৰিয়তে প্লে’ হ’ব"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"ডিভাইচৰ স্পীকাৰৰ জৰিয়তে ধ্বনি প্লে’ হ’ব"</string>
@@ -4572,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ৱেবকেম আৰু শক্তি যোগান ধৰা"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>ৰ অজ্ঞাত ডিভাইচ"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"অজ্ঞাত ডিভাইচ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# টা এপে এই ডিভাইচটো এক্সেছ কৰিব পাৰে}one{# টা এপে এই ডিভাইচটো এক্সেছ কৰিব পাৰে}other{# টা এপে এই ডিভাইচটো এক্সেছ কৰিব পাৰে}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ডিভাইচৰ সবিশেষ"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"এই ডিভাইচটো এক্সেছ কৰিব পৰা এপ্‌সমূহ"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"কোনো এপে এই ডিভাইচটো এক্সেছ কৰিব নোৱাৰে"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"নেপথ্য পৰীক্ষণ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"স্ক্ৰীনৰ পৰা পাঠ ব্যৱহাৰ কৰক"</string>
@@ -4895,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"প্ৰিমিয়াম এছএমএছ"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"অফ"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g>ৰ সৈতে সংযোগ কৰক"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> সংযোগ কৰা হৈছে"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>ৰ সংযোগ বিচ্ছিন্ন কৰা হৈছে"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"একাধিক ডিভাইচৰ সৈতে সংযোজিত হৈ আছে"</string>
     <string name="demo_mode" msgid="6566167465451386728">"ছিষ্টেম ইউআই প্ৰদৰ্শন ম\'ড"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"গাঢ় ৰঙৰ থীম"</string>
@@ -5769,18 +5770,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G নেটৱৰ্কৰ সুৰক্ষা অন আছে"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"আপুনি ছেটিঙত এইটো অফ কৰিব পাৰে, কিন্তু 2G কম সুৰক্ষিত আৰু ই আপোনাৰ ডেটাৰ বাবে বিপদাশংকাৰ সৃষ্টি কৰিব পাৰে"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ছেটিং"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G নেটৱৰ্কৰ সুৰক্ষা অফ আছে"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"আপুনি এইটো পুনৰ অন কৰিব পাৰে, কিন্তু জৰুৰীকালীন কলসমূহ সংযোগ নহ’বও পাৰে। আপোনাৰ বাহকে 2G অবিহনে জৰুৰীকালীন কল কৰাৰ সুবিধা সমৰ্থন নকৰিবও পাৰে।"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G নেটৱৰ্কৰ সুৰক্ষা অন কৰিব নেকি?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"আপুনি এইটো পুনৰ অন কৰিব পাৰে, কিন্তু জৰুৰীকালীন কলসমূহ সংযোগ নহ’বও পাৰে। আপোনাৰ বাহকে 2G অবিহনে জৰুৰীকালীন কল কৰাৰ সুবিধা সমৰ্থন নকৰিবও পাৰে।"</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"আপুনি জৰুৰীকালীন কল কৰিব নোৱাৰিবও পাৰে"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"অন কৰক"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"আটাইবোৰ সেৱা"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"ক্লিপব’ৰ্ডৰ এক্সেছ দেখুৱাওক"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"এপে আপুনি প্ৰতিলিপি কৰা পাঠ, প্ৰতিচ্ছবি অথবা অন্য সমল এক্সেছ কৰিলে এটা বাৰ্তা দেখুৱাওক"</string>
@@ -5862,8 +5857,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}one{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}other{যোৱা # মাহত ইনষ্টল কৰা এপ্‌}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}one{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}other{# মাহতকৈ আগত ইনষ্টল কৰা এপ্‌}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"স্ক্ৰীনৰ এক্সেছ"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"ব্যক্তিগত প্ৰসংগৰ পৰিচালক"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"সক্ৰিয় সহায় পাবলৈ এই এপ্‌টোৰ স্ক্ৰীনৰ সমলৰ এক্সেছ কৰাৰ অনুমতি দিয়ক"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"আকাৰৰ অনুপাত"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"এই এপ্‌টো চাবলৈ এটা আকাৰৰ অনুপাত ব্যৱহাৰ কৰি চাওক যদি এইটো আপোনাৰ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>ৰ সৈতে মিলাকৈ ডিজাইন কৰা হোৱা নাই"</string>

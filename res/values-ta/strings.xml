@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"மங்கலாக்கும் எஃபெக்ட்டுகளைக் குறை"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"பின்னணியையும் பேனல்களையும் எளிதாகப் பார்க்கும்படி அமைக்கும்"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"பேட்டரி சேமிப்பான் காரணமாகத் தற்காலிகமாக முடக்கப்பட்டுள்ளது"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"குறைவான ஒளி மோட் பயன்படுத்துதல்"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"குறைவான ஒளி மோடில் என்னென்ன காட்ட வேண்டும் என்பதைத் தேர்வுசெய்க"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"குறைவான ஒளி மோடைப் பயன்படுத்துதல்"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"குறைவான ஒளி மோடில் என்னென்ன காட்ட வேண்டும் என்பதைத் தேர்வுசெய்யுங்கள்"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"குறைவான ஒளி உடைய கடிகாரம்"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ஆன் / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ஆஃப்"</string>
@@ -1513,12 +1513,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"பின்னைப் பெற முடியவில்லை"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android மூலம் சிம் பின் நிர்வகிக்கப்படுகிறது"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"தானியங்கு சிம் பாதுகாப்புக்கு பூட்டுத் திரை தேவை. இப்போது நேரடியாக மட்டுமே பூட்ட முடியும்."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"சிம் பூட்டை ஆன் செய்ய பின்னை டைப் செய்க"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"தொடர, உங்கள் தற்போதைய சிம் பின்னை டைப் செய்யுங்கள்"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"சிம் பூட்டை ஆஃப் செய்ய பின்னை டைப் செய்க"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"கேரியர் பின்னை உபயோகி"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"சிம் பாதுகாப்பு மோடைத் தேர்வுசெய்யுங்கள்"</string>
@@ -1528,8 +1526,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"சிம் பின் 4 முதல் 8 இலக்கங்கள் வரை இருக்க வேண்டும்"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"உங்கள் சிம் பின்னை மீண்டும் டைப் செய்யுங்கள்"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"பின்கள் பொருந்தவில்லை. புதிய சிம் பின்னை உறுதிசெய்யுங்கள்."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{தவறான பின். # வாய்ப்பு மீதமுள்ளது.}other{தவறான பின். # வாய்ப்புகள் மீதமுள்ளன.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"சிம் கார்டுக்கான பின் குறியீட்டை டைப் செய்ய வேண்டும்"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"முதல் சிம் கார்டு ஸ்லாட்"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"இரண்டாவது சிம் கார்டு ஸ்லாட்"</string>
@@ -2451,7 +2448,7 @@
     <string name="accessibility_magnification_cursor_following_title" msgid="29531257984012743">"கர்சர் பின்தொடர்தல்"</string>
     <string name="accessibility_magnification_cursor_following_header" msgid="7283095798622223509">"பெரிதாக்கல் உங்கள் கர்சரை எப்படிப் பின்தொடர வேண்டும் எனத் தேர்வுசெய்யுங்கள்."</string>
     <string name="accessibility_magnification_cursor_following_unavailable_summary" msgid="1683880243856242269">"திரையின் ஒரு பகுதியை மட்டும் பெரிதாக்கும்போது கிடைக்காது"</string>
-    <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"கர்சரை நகர்த்தும்போது திரையையும் தொடர்ந்து நகர்த்து"</string>
+    <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"கர்சரை நகர்த்தும்போது திரையையும் தொடர்ந்து நகர்த்தும்"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"திரையின் மையத்தில் கர்சரை வைத்துக்கொண்டு திரையை நகர்த்து"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"திரையின் மூலைகளுக்குக் கர்சரைக் கொண்டுசெல்லும்போது திரையை நகர்த்து"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"டைப் செய்வதைப் பின்தொடர்தல்"</string>
@@ -2606,7 +2603,7 @@
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"விரிவாக்கப்பட்டது"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"விரிவாக்கப்பட்ட டார்க் தீம்"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"டார்க் தீமை ஆதரிக்காத பெரும்பாலான ஆப்ஸில் அந்தத் தீம் தானாகப் பயன்படுத்தப்படும், இது மாற்றுத்திறன் வசதியை மேம்படுத்த உதவுகிறது"</string>
-    <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"சிக்கல் எனில் இயல்பு பயன்படுத்துக."</string>
+    <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"\'விவரிவாக்கப்பட்டது\' அம்சத்தில் சிக்கல் எனில் இயல்புநிலையைப் பயன்படுத்துக"</string>
     <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"உடனே நெகடிவ் ஆக்குதல், கலர் இன்வெர்ஷன், வண்ண மாறுபாடு"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"விரிவாக்கப்பட்ட டார்க் தீம்"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"விரிவாக்கப்பட்ட டார்க் தீம் அமைப்புகள்"</string>
@@ -2750,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"சேமிக்கப்பட்டவை"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"செவித்துணைக் கருவிக் கட்டுப்பாடுகள்"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ஒலிகள்"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"மீடியா"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"அறிவிப்புகள்"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"செவித்துணைக் கருவிகள் மூலம் ஒலிகள் பிளே செய்யப்படும்"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"சாதன ஸ்பீக்கர் மூலம் ஒலிகள் பிளே செய்யப்படும்"</string>
@@ -3169,7 +3167,7 @@
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"3G, 4G, 5G ஆகியவற்றை ஆதரிக்கும் நெட்வொர்க்குகளுடன் மட்டுமே இணைக்க நிறுவப்பட்ட ஒவ்வொரு சிம் கார்டையும் நீங்கள் உள்ளமைக்கலாம். முந்தைய, பாதுகாப்பற்ற 2G நெட்வொர்க்குகளுடன் சிம் இணைக்கப்படாது. 2G நெட்வொர்க் மட்டுமே கிடைத்தால் இந்த அமைப்பு உங்கள் இணைப்புநிலையைக் கட்டுப்படுத்தலாம். அவசரக் காலத்தில், 2G பயன்படுத்தப்படலாம்."</string>
     <string name="credentials_title" msgid="7535942196886123656">"அனுமதிச் சான்று சேமிப்பகம்"</string>
     <string name="credentials_install" msgid="3933218407598415827">"சான்றிதழை நிறுவுதல்"</string>
-    <string name="credentials_reset" msgid="4246628389366452655">"அனுமதிச் சான்றுகளை அழி"</string>
+    <string name="credentials_reset" msgid="4246628389366452655">"அனுமதிச் சான்றுகளை அழித்தல்"</string>
     <string name="credentials_reset_summary" msgid="5400585520572874255">"எல்லா சான்றிதழ்களையும் அகற்றும்"</string>
     <string name="trusted_credentials" msgid="2522784976058244683">"நம்பிக்கைச் சான்றுகள்"</string>
     <string name="trusted_credentials_summary" msgid="345822338358409468">"நம்பகமான CA சான்றிதழ்களைக் காட்டும்"</string>
@@ -3199,7 +3197,7 @@
     <string name="request_manage_credentials_dont_allow" msgid="3630610197644877809">"அனுமதிக்காதே"</string>
     <string name="request_manage_credentials_allow" msgid="4910940118408348245">"அனுமதி"</string>
     <string name="request_manage_credentials_more" msgid="6101210283534101582">"மேலும் காட்டு"</string>
-    <string name="certificate_management_app" msgid="8086699498358080826">"Certificate management ஆப்ஸ்"</string>
+    <string name="certificate_management_app" msgid="8086699498358080826">"சான்றிதழ் மேலாண்மை ஆப்ஸ்"</string>
     <string name="no_certificate_management_app" msgid="3025739370424406717">"ஏதுமில்லை"</string>
     <string name="certificate_management_app_description" msgid="8507306554200869005">"பின்வரும் ஆப்ஸையும் URLகளையும் நீங்கள் பயன்படுத்தும்போது சான்றிதழ்கள் உங்கள் விவரங்களைச் சரிபார்க்கும்"</string>
     <string name="uninstall_certs_credential_management_app" msgid="4945883254446077354">"சான்றிதழ்களை நிறுவல் நீக்கு"</string>
@@ -3993,7 +3991,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"இந்த விதியில் இருந்து எந்த ஆப்ஸுக்கும் விலக்களிக்கப்படாது"</string>
     <string name="live_notifications" msgid="4650406646292963831">"நேரலை அறிவிப்புகள்"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"நேரலை அறிவிப்புகள்"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"நிலைப் பட்டியிலும் பூட்டுத் திரையிலும் தற்போதைய, அதிமுக்கிய அறிவிப்புகளைக் காட்டும்"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"நிலைப் பட்டியிலும் லாக் ஸ்கிரீனிலும் தற்போதைய, அதிமுக்கிய அறிவிப்புகளைக் காட்டும்"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"குமிழ்கள்"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"குமிழ்கள்"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"இந்த உரையாடலைக் குமிழாக்கு"</string>
@@ -4575,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"வெப்கேம் மற்றும் சார்ஜ் செய்தல்"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> இடமிருந்து ஏதோ ஒரு சாதனம்"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ஏதோ ஒரு சாதனம் [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ஆப்ஸ் இந்தச் சாதனத்தை அணுகலாம்}other{# ஆப்ஸ் இந்தச் சாதனத்தை அணுகலாம்}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"சாதன விவரங்கள்"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"இந்தச் சாதனத்தை அணுகக்கூடிய ஆப்ஸ்"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"இந்தச் சாதனத்தை அணுகக்கூடிய ஆப்ஸ் எதுவுமில்லை"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="DEVICE_NAME">%2$s</xliff:g> ஐ அணுகுவதற்கான <xliff:g id="APP_NAME">%1$s</xliff:g> அனுமதியை அகற்றும்"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"பின்புலச் சோதனை"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"திரையிலுள்ள வார்த்தைகளைப் பயன்படுத்து"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"திரையில் வார்த்தைகளாக உள்ளதை  அணுக, அசிஸ்ட் ஆப்ஸை அனுமதிக்கும்"</string>
@@ -4898,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"பிரீமியம் SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ஆஃப்"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ளது"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> இணைக்கப்பட்டது"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> இணைப்பு நீக்கப்பட்டது"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"பல சாதனங்களுடன் இணைக்கப்பட்டுள்ளது"</string>
     <string name="demo_mode" msgid="6566167465451386728">"சிஸ்டம் பயனர் இடைமுக டெமோ பயன்முறை"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"டார்க் தீம்"</string>
@@ -5772,18 +5766,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G நெட்வொர்க் பாதுகாப்பு ஆன் செய்யப்பட்டுள்ளது"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"அமைப்புகளில் இதை ஆஃப் செய்யலாம். ஆனால் 2G நெட்வொர்க்குகள் குறைவான பாதுகாப்பைக் கொண்டவை, உங்கள் தரவிற்கு ஆபத்தை ஏற்படுத்தலாம்."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"அமைப்புகள்"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G நெட்வொர்க் பாதுகாப்பு ஆஃப் செய்யப்பட்டுள்ளது"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"இதை நீங்கள் மீண்டும் ஆன் செய்யலாம், ஆனால் அவசர அழைப்புகளை இணைக்க முடியாமல் போகலாம். 2G நெட்வொர்க் இல்லாத காரணத்தால் அவசர அழைப்பை உங்கள் மொபைல் நிறுவனம் ஆதரிக்காமல் இருக்கலாம்."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G நெட்வொர்க் பாதுகாப்பை ஆன் செய்யவா?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"இதை நீங்கள் மீண்டும் ஆன் செய்யலாம், ஆனால் அவசர அழைப்புகளை இணைக்க முடியாமல் போகலாம். 2G நெட்வொர்க் இல்லாத காரணத்தால் அவசர அழைப்பை உங்கள் மொபைல் நிறுவனம் ஆதரிக்காமல் இருக்கலாம்."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"அவசர அழைப்புகளைச் செய்ய முடியாமல் போகலாம்"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"ஆன் செய்"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"அனைத்துச் சேவைகளும்"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"கிளிப்போர்டுக்கான அணுகலைக் காட்டுதல்"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"நீங்கள் நகலெடுத்த வார்த்தைகளையோ படங்களையோ பிறவற்றையோ ஆப்ஸ் அணுகும்போது ஓர் அறிவிப்பைக் காட்டும்"</string>
@@ -5865,10 +5853,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{கடந்த # மாதத்தில் நிறுவப்பட்ட ஆப்ஸ்}other{கடந்த # மாதங்களில் நிறுவப்பட்ட ஆப்ஸ்}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# மாதத்திற்கு முன்பு நிறுவப்பட்ட ஆப்ஸ்}other{# மாதங்களுக்கு முன்பு நிறுவப்பட்ட ஆப்ஸ்}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"திரை அணுகல்"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"தனிப்பட்ட சூழல் நிர்வாகி"</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"முன்கூட்டிய உதவியைப் பெற இந்த ஆப்ஸின் திரை உள்ளடக்கத்திற்கான அணுகலை அனுமதிக்கும்"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"தோற்ற விகிதம்"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> சாதனத்திற்கு ஏற்றவாறு இந்த ஆப்ஸ் வடிவமைக்கப்படவில்லை எனில் அதைப் பார்ப்பதற்குப் புதிய தோற்ற விகிதத்தைப் பயன்படுத்திப் பாருங்கள்"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> சாதனத்திற்கு ஏற்றவாறு இந்த ஆப்ஸ் வடிவமைக்கப்படவில்லை எனில் அதைப் பார்ப்பதற்குப் புதிய தோற்ற விகிதத்தைப் பயன்படுத்திப் பாருங்கள். குறிப்பிட்ட தோற்ற விகிதங்களில் சில ஆப்ஸைப் பயன்படுத்த முடியாமல் போகலாம்."</string>
