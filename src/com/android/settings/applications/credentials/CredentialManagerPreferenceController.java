@@ -764,9 +764,9 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
                         if (isChecked) {
                             if (hasProviderLimitBeenReached()) {
                                 // Show the error if too many enabled.
-                                final DialogFragment fragment = newErrorDialogFragment();
+                                final DialogFragment fragment = new ErrorDialogFragment();
 
-                                if (fragment == null || mFragmentManager == null) {
+                                if (mFragmentManager == null) {
                                     return false;
                                 }
 
@@ -879,9 +879,9 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
                 activityResult = Activity.RESULT_CANCELED;
 
                 // Show the error if too many enabled.
-                final DialogFragment fragment = newErrorDialogFragment();
+                final DialogFragment fragment = new ErrorDialogFragment();
 
-                if (fragment == null || mFragmentManager == null) {
+                if (mFragmentManager == null) {
                     return activityResult;
                 }
 
@@ -899,19 +899,6 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
         }
 
         return activityResult;
-    }
-
-    private @Nullable ErrorDialogFragment newErrorDialogFragment() {
-        DialogHost host =
-                new DialogHost() {
-                    @Override
-                    public void onDialogClick(int whichButton) {}
-
-                    @Override
-                    public void onCancel() {}
-                };
-
-        return new ErrorDialogFragment(host);
     }
 
     protected int getUser() {
@@ -990,8 +977,20 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
     /** Dialog showing error when too many providers are selected. */
     public static class ErrorDialogFragment extends CredentialManagerDialogFragment {
 
-        ErrorDialogFragment(DialogHost dialogHost) {
-            super(dialogHost);
+        public ErrorDialogFragment() {
+            super(createDummyDialogHost());
+        }
+
+        private static DialogHost createDummyDialogHost() {
+            return new DialogHost() {
+                @Override
+                public void onDialogClick(int whichButton) {
+                }
+
+                @Override
+                public void onCancel() {
+                }
+            };
         }
 
         @Override
