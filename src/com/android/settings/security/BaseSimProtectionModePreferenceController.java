@@ -47,8 +47,16 @@ public abstract class BaseSimProtectionModePreferenceController extends
     public BaseSimProtectionModePreferenceController(
             @NonNull Context context,
             @NonNull String preferenceKey) {
+        this(context, preferenceKey, new AutoManagedSimPinHelper(context));
+    }
+
+    @VisibleForTesting
+    public BaseSimProtectionModePreferenceController(
+            @NonNull Context context,
+            @NonNull String preferenceKey,
+            @NonNull AutoManagedSimPinHelper helper) {
         super(context, preferenceKey);
-        mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(mContext);
+        mAutoManagedSimPinHelper = helper;
         mTelephonyManager = context.getSystemService(TelephonyManager.class);
         mSubId = mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot();
     }

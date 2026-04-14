@@ -86,13 +86,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     private SimPinProtectionToggleController mControllerForAutoPinManagement;
     private BaseSimPinFragment mParent;
 
-    public static class SimPinTestFragment extends BaseSimPinFragment {
-        @Override
-        protected int getPreferenceScreenResId() {
-            return 0;
-        }
-    }
-
     @Before
     public void setUp() {
         super.setUp();

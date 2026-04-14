@@ -25,6 +25,7 @@ import android.telephony.TelephonyManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.VisibleForTesting;
 
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
@@ -48,6 +49,15 @@ public class AutomaticSimProtectionModePreferenceController extends
             @NonNull String preferenceKey) {
         super(context, preferenceKey);
     }
+
+    @VisibleForTesting
+    public AutomaticSimProtectionModePreferenceController(
+            @NonNull Context context,
+            @NonNull String preferenceKey,
+            @NonNull AutoManagedSimPinHelper helper) {
+        super(context, preferenceKey, helper);
+    }
+
 
     @Override
     public void onRadioButtonClicked(SelectorWithWidgetPreference emiter) {
