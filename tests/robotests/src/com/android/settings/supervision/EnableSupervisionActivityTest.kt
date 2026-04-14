@@ -114,6 +114,7 @@ class EnableSupervisionActivityTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_callerAcquiredSupervisionRole_EnablesSupervision() = runBlocking {
         whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
 
@@ -131,6 +132,7 @@ class EnableSupervisionActivityTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_callerDoesNotAcquireSupervisionRole_DoesNotEnableSupervision() = runBlocking {
         whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
 
@@ -262,6 +264,7 @@ class EnableSupervisionActivityTest {
         }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun packageInAllowedSupervisionRolePackages_isAllowed() = runBlocking {
         val resourceId =
             mActivity.resources.getIdentifier(
@@ -280,6 +283,7 @@ class EnableSupervisionActivityTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun packageNotInAllowedSupervisionRolePackages_isNotAllowed() = runBlocking {
         val resourceId =
             mActivity.resources.getIdentifier(
@@ -298,11 +302,13 @@ class EnableSupervisionActivityTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_noCredentials_noRoleApprovalMethods_startsSetupSupervisionActivity() {
         confirmSupervisionApproval(hasSupervisionCredentials = false)
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_hasCredentials_noRoleApprovalMethods_doesNotStartSetupSupervisionActivity() {
         confirmSupervisionApproval(hasSupervisionCredentials = true)
     }
