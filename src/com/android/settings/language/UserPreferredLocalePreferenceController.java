@@ -135,6 +135,7 @@ public class UserPreferredLocalePreferenceController extends BasePreferenceContr
                 summary = mContext.getString(R.string.desc_current_default_language);
             }
             pref.setSummary(summary);
+            pref.setTextLocale(localeInfo.getLocale());
             pref.setKey(localeInfo.toString());
             if (listSize == 1) {
                 pref.setMenuButtonVisible(false);

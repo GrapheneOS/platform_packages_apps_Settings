@@ -42,7 +42,6 @@ import android.util.ArrayMap;
 import androidx.fragment.app.FragmentActivity;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
-import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
@@ -91,7 +90,7 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
     private SystemLocaleSuggestedListPreferenceController mController;
     private List<LocaleStore.LocaleInfo> mLocaleList;
     private List<LocaleStore.LocaleInfo> mSuggestedLocaleList;
-    private Map<String, Preference> mPreferences = new ArrayMap<>();
+    private Map<String, LocalePreference> mPreferences = new ArrayMap<>();
     @Mock
     private PreferenceManager mPreferenceManager;
     @Mock

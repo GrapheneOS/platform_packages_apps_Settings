@@ -35,7 +35,6 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.fragment.app.FragmentManager;
-import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
@@ -92,7 +91,7 @@ public abstract class LocalePickerBaseListPreferenceController extends
     private PreferenceCategory mPreferenceCategory;
     private Set<LocaleStore.LocaleInfo> mLocaleList;
     private List<LocaleStore.LocaleInfo> mLocaleOptions;
-    private Map<String, Preference> mPreferences;
+    private Map<String, LocalePreference> mPreferences;
     private FragmentManager mFragmentManager;
     private boolean mIsCountryMode;
     @Nullable
@@ -135,11 +134,11 @@ public abstract class LocalePickerBaseListPreferenceController extends
                 ? getSuggestedLocaleList()
                 : getSupportedLocaleList());
 
-        final Map<String, Preference> existingPreferences = mPreferences;
+        final Map<String, LocalePreference> existingPreferences = mPreferences;
         mPreferences = new ArrayMap<>();
         setupPreference(result, existingPreferences);
 
-        for (Preference pref : existingPreferences.values()) {
+        for (LocalePreference pref : existingPreferences.values()) {
             mPreferenceCategory.removePreference(pref);
         }
     }
@@ -149,7 +148,7 @@ public abstract class LocalePickerBaseListPreferenceController extends
             @Nullable CharSequence prefix) {
         mPreferenceCategory.removeAll();
         mPreferences.clear();
-        final Map<String, Preference> existingPreferences = mPreferences;
+        final Map<String, LocalePreference> existingPreferences = mPreferences;
 
         List<LocaleStore.LocaleInfo> sortedList =
                 mIsSuggestedCategory ? getSuggestedLocaleList() : getSupportedLocaleList();
@@ -194,7 +193,7 @@ public abstract class LocalePickerBaseListPreferenceController extends
 
     @VisibleForTesting
     void setupPreference(List<LocaleStore.LocaleInfo> localeInfoList,
-            Map<String, Preference> existingPreferences) {
+            Map<String, LocalePreference> existingPreferences) {
         Log.d(getTag(), "setupPreference: isNumberingMode = " + isNumberingMode());
         if (isNumberingMode() && getPreferenceCategoryKey().contains(KEY_SUPPORTED)) {
             mPreferenceCategory.setTitle(
@@ -210,9 +209,9 @@ public abstract class LocalePickerBaseListPreferenceController extends
         localeInfoList.removeIf(localeInfo -> localeList.contains(localeInfo));
         localeInfoList.stream().forEach(locale ->
         {
-            Preference pref = existingPreferences.remove(locale.getId());
+            LocalePreference pref = existingPreferences.remove(locale.getId());
             if (pref == null) {
-                pref = new Preference(mContext);
+                pref = new LocalePreference(mContext);
                 mPreferenceCategory.addPreference(pref);
             }
             String localeName;
@@ -225,6 +224,7 @@ public abstract class LocalePickerBaseListPreferenceController extends
             }
             pref.setTitle(localeName);
             pref.setKey(locale.toString());
+            pref.setTextLocale(locale.getLocale());
             pref.setOnPreferenceClickListener(clickedPref -> {
                 switchFragment(locale);
                 return true;

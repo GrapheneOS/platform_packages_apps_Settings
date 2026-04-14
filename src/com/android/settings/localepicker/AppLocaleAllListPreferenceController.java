@@ -33,7 +33,6 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.app.NotificationCompat;
-import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
@@ -71,7 +70,7 @@ public class AppLocaleAllListPreferenceController extends
     private PreferenceCategory mPreferenceCategory;
     private Set<LocaleStore.LocaleInfo> mLocaleList;
     private List<LocaleStore.LocaleInfo> mLocaleOptions;
-    private Map<String, Preference> mSupportedPreferences;
+    private Map<String, LocalePreference> mSupportedPreferences;
     private boolean mIsCountryMode;
     private boolean mIsNumberingSystemMode;
     @Nullable
@@ -124,10 +123,10 @@ public class AppLocaleAllListPreferenceController extends
             mPreferenceCategory.setTitle(
                     mContext.getString(R.string.all_supported_locales_regions_title));
         }
-        final Map<String, Preference> existingSupportedPreferences = mSupportedPreferences;
+        final Map<String, LocalePreference> existingSupportedPreferences = mSupportedPreferences;
         mSupportedPreferences = new ArrayMap<>();
         setupSupportedPreference(getSupportedLocaleList(), existingSupportedPreferences);
-        for (Preference pref : existingSupportedPreferences.values()) {
+        for (LocalePreference pref : existingSupportedPreferences.values()) {
             mPreferenceCategory.removePreference(pref);
         }
     }
@@ -142,7 +141,7 @@ public class AppLocaleAllListPreferenceController extends
 
         mPreferenceCategory.removeAll();
         mSupportedPreferences.clear();
-        final Map<String, Preference> existingSupportedPreferences = mSupportedPreferences;
+        final Map<String, LocalePreference> existingSupportedPreferences = mSupportedPreferences;
         List<LocaleStore.LocaleInfo> sortedList = getSupportedLocaleList();
         newList = LocaleUtils.getSortedLocaleFromSearchList(prefix, newList, sortedList,
                 mIsCountryMode);
@@ -151,15 +150,15 @@ public class AppLocaleAllListPreferenceController extends
 
     @VisibleForTesting
     void setupSupportedPreference(List<LocaleStore.LocaleInfo> localeInfoList,
-            Map<String, Preference> existingSupportedPreferences) {
+            Map<String, LocalePreference> existingSupportedPreferences) {
         if (mIsNumberingSystemMode) {
             mPreferenceCategory.setTitle("");
         }
 
         for (LocaleStore.LocaleInfo locale : localeInfoList) {
-            Preference pref = existingSupportedPreferences.remove(locale.getId());
+            LocalePreference pref = existingSupportedPreferences.remove(locale.getId());
             if (pref == null) {
-                pref = new Preference(mContext);
+                pref = new LocalePreference(mContext);
                 mPreferenceCategory.addPreference(pref);
                 setupPreference(pref, locale);
             }
@@ -167,11 +166,12 @@ public class AppLocaleAllListPreferenceController extends
         mPreferenceCategory.setVisible(mPreferenceCategory.getPreferenceCount() > 0);
     }
 
-    private void setupPreference(Preference pref, LocaleStore.LocaleInfo locale) {
+    private void setupPreference(LocalePreference pref, LocaleStore.LocaleInfo locale) {
         String localeName = mIsCountryMode ? locale.getFullCountryNameNative()
                 : locale.getFullNameNative();
         pref.setTitle(localeName);
         pref.setKey(locale.toString());
+        pref.setTextLocale(locale.getLocale());
         pref.setOnPreferenceClickListener(clickedPref -> {
             // TODO: b/388199937 - Switch to correct fragment.
             Log.d(TAG, "setupPreference: mIsCountryMode = " + mIsCountryMode);
