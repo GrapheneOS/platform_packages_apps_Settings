@@ -1004,7 +1004,7 @@
     <string name="show_hdr_sdr_ratio" msgid="4188007289024955585">"显示 HDR/SDR 比率"</string>
     <string name="show_hdr_sdr_ratio_summary" msgid="986292785096013733">"显示当前的 HDR/SDR 比率"</string>
     <string name="nfc_quick_toggle_title" msgid="3607620705230351666">"NFC"</string>
-    <string name="nfc_secure_settings_title" msgid="2731645608098399794">"要求解锁设备"</string>
+    <string name="nfc_secure_settings_title" msgid="2731645608098399794">"必须解锁设备"</string>
     <string name="android_beam_settings_title" msgid="2797963824490671295">"Android Beam"</string>
     <string name="android_beam_on_summary" msgid="6067720758437490896">"已准备好通过 NFC 传输应用内容"</string>
     <string name="android_beam_off_summary" msgid="5693961375631325042">"已关闭"</string>
@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"减少模糊效果"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"方便看清背景和面板"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"因省电模式已开启，该功能被暂时停用了"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"启用弱光模式"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"选择在弱光模式下显示的内容"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"弱光时钟"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"已开启 / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"已关闭"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"未能获取 PIN 码"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"需要输入 PIN 码才能使用电话功能"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"由 Android 管理 SIM 卡 PIN 码"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"需要输入 PIN 码才能使用手机"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"必须设置锁屏才能开启自动 SIM 卡保护，目前只能手动开启"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"输入 PIN 码即可开启 SIM 卡锁定功能"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"输入当前 SIM 卡的 PIN 码即可继续"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"输入 PIN 码即可关闭 SIM 卡锁定功能"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"使用运营商默认 PIN 码"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"选择 SIM 卡保护模式"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡的 PIN 码必须为 4 到 8 位数"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新输入 SIM 卡的 PIN 码"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"两次输入的 PIN 码不一致。确认新 SIM 卡的 PIN 码。"</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 码有误，还剩 # 次尝试机会。}other{PIN 码有误，还剩 # 次尝试机会。}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"输入 SIM 卡的 PIN 码"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一个 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二个 SIM 卡插槽"</string>
@@ -2034,7 +2033,7 @@
     <string name="filter_apps_running" msgid="535465683273284141">"正在运行"</string>
     <string name="not_installed" msgid="5074606858798519449">"此用户未安装"</string>
     <string name="installed" msgid="2837449358488825884">"已安装"</string>
-    <string name="no_applications" msgid="5471491608902031500">"没有匹配的应用"</string>
+    <string name="no_applications" msgid="5471491608902031500">"没有相符的应用"</string>
     <string name="internal_storage" msgid="999496851424448809">"内部存储空间"</string>
     <string name="recompute_size" msgid="1098091228370999128">"正在重新计算大小..."</string>
     <string name="clear_data_dlg_title" msgid="180446967743732410">"要删除应用数据吗？"</string>
@@ -2681,8 +2680,8 @@
     <string name="accessibility_autoclick_navigation_settings" msgid="26376319288642658">"导航设置"</string>
     <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"振动和触感反馈"</string>
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"控制各种使用情形的振动强度"</string>
-    <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"已开启/控制来电、通知和闹钟的振动强度"</string>
-    <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"已关闭/控制来电、通知和闹钟的振动强度"</string>
+    <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"已开启 / 控制来电、通知和闹钟的振动强度"</string>
+    <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"已关闭 / 控制来电、通知和闹钟的振动强度"</string>
     <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"设备已设为静音，因此该设置已停用"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"通话"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"通知和闹钟"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"保存的设备"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"助听设备控件"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"声音"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"通知"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"声音将通过助听设备播放"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"声音将通过设备扬声器播放"</string>
@@ -3605,7 +3606,7 @@
     <string name="sim_calls_always_use" msgid="967857230039768111">"一律使用这张卡进行通话"</string>
     <string name="select_sim_for_data" msgid="2642305487659432499">"选择用哪张 SIM 卡上网"</string>
     <string name="select_sim_for_sms" msgid="5335510076282673497">"选择要用于收发短信的 SIM 卡"</string>
-    <string name="data_switch_started" msgid="6292759843974720112">"正在切换用于连接数据网络的 SIM 卡，这最多可能需要 1 分钟的时间…"</string>
+    <string name="data_switch_started" msgid="6292759843974720112">"正在切换用于连接数据网络的 SIM 卡，用时可能多达 1 分钟…"</string>
     <string name="select_specific_sim_for_data_title" msgid="5851980301321577985">"要使用<xliff:g id="NEW_SIM">%1$s</xliff:g>的移动数据吗？"</string>
     <string name="select_specific_sim_for_data_msg" msgid="7401698123430573637">"如果切换到<xliff:g id="NEW_SIM">%1$s</xliff:g>，系统将不再使用<xliff:g id="OLD_SIM">%2$s</xliff:g>的移动数据。"</string>
     <string name="select_specific_sim_for_data_button" msgid="6571935548920603512">"使用“<xliff:g id="NEW_SIM">%1$s</xliff:g>”"</string>
@@ -3780,7 +3781,7 @@
     <string name="remote_media_volume_option_title" msgid="7907330631195715350">"Google Cast 音量"</string>
     <string name="call_volume_option_title" msgid="1461105986437268924">"通话音量"</string>
     <string name="alarm_volume_option_title" msgid="6398641749273697140">"闹钟音量"</string>
-    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Google 助理音量"</string>
+    <string name="assistant_volume_option_title" msgid="7206008753384831048">"数字助理音量"</string>
     <string name="ring_volume_option_title" msgid="1520802026403038560">"铃声和通知音量"</string>
     <string name="separate_ring_volume_option_title" msgid="2212910223857375951">"铃声音量"</string>
     <string name="notification_volume_option_title" msgid="4838818791683615978">"通知音量"</string>
@@ -3993,7 +3994,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"所有应用都必须遵守此规则"</string>
     <string name="live_notifications" msgid="4650406646292963831">"实时通知"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"实时动态"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"在状态栏和锁定的屏幕上显示具有时效性的持续性通知"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"在状态栏和锁屏界面上显示具有时效性的持续通知"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"消息气泡"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"消息气泡"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"以消息气泡形式显示此对话"</string>
@@ -4086,7 +4087,7 @@
     <string name="allow_interruption" msgid="5237201780159482716">"允许打扰"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"允许应用发出提示音、振动，以及/或在屏幕上弹出通知"</string>
     <string name="notification_priority_title" msgid="5554834239080425229">"优先"</string>
-    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"以悬浮消息气泡形式显示在对话部分顶部，如果设备处于锁定状态，则在锁屏界面上显示个人资料照片"</string>
+    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"以悬浮消息气泡形式显示在对话部分顶部，锁屏状态下显示个人资料照片"</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"<xliff:g id="APP_NAME">%1$s</xliff:g>不支持大部分对话功能。您无法设置优先对话，并且对话不会以悬浮消息气泡形式显示。"</string>
     <string name="notification_channel_summary_min" msgid="8823399508450176842">"将下拉通知栏中的通知合拢为一行"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"不发出提示音，也不振动"</string>
@@ -4475,7 +4476,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"撤销权限、删除临时文件、停收通知并归档应用"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"任务连续性"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"应用任务"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"在其他设备上无缝继续上次的任务"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"在其他设备上无缝接续任务进度"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"所有应用"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"已安装的应用"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"免安装应用"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"摄像头和为其他设备充电"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"由“<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>”提供的未知设备"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"未知设备 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# 个应用可以访问此设备}other{# 个应用可以访问此设备}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"设备详细信息"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"可以访问此设备的应用"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"没有可以访问此设备的应用"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"后台检查"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"使用屏幕文字"</string>
@@ -4634,10 +4634,10 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"允许此应用读取、修改和删除此设备或任何已连接的存储设备上的所有文件。如果您授予该权限，应用无需明确通知您即可访问文件。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以访问所有文件"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"屏幕自动化"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"此应用将能查看其他应用的屏幕内容并与之互动，以帮助您完成任务，即使应用在后台运行也无妨。"</string>
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"此应用将能查看其他应用的界面内容并与之互动，帮助您完成各种任务，即使这些应用在后台运行也无妨。"</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"“<xliff:g id="ID_1">%1$s</xliff:g>”可以查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"此处会显示您在权限中选择&lt;strong&gt;始终允许&lt;/strong&gt;的应用。您选择&lt;strong&gt;仅限这一次&lt;/strong&gt;或不允许的应用不会显示。"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"如果您不允许屏幕自动化操作，“<xliff:g id="ID_1">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"即使您不允许屏幕自动化操作，“<xliff:g id="ID_1">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"即使您在此屏幕中移除某个应用，“<xliff:g id="ID_1">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"允许应用与其他应用的屏幕内容互动，助您完成任务"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"允许应用查看屏幕内容并与之互动，以帮助您完成任务"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"付费短信"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"已关闭"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"已连接到“<xliff:g id="ID_1">%1$s</xliff:g>”"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>已连接"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>已断开连接"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"已连接到多部设备"</string>
     <string name="demo_mode" msgid="6566167465451386728">"系统界面演示模式"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"深色主题"</string>
@@ -5772,18 +5770,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G 网络保护已开启"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"您可以在“设置”中关闭此功能，但 2G 网络的安全性较低，可能会使您的数据面临风险"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"设置"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G 网络保护已关闭"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"您可以重新开启此功能，但紧急呼叫可能无法接通。您的运营商可能不支持在没有 2G 网络的情况下进行紧急呼叫。"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"要开启 2G 网络保护吗？"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"您可以重新开启此功能，但紧急呼叫可能无法接通。您的运营商可能不支持在没有 2G 网络的情况下进行紧急呼叫。"</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"您可能无法进行紧急呼叫"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"开启"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"所有服务"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"显示剪贴板访问通知"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"若有应用访问您复制的文字、图片或其他内容，系统会显示通知"</string>
@@ -5865,10 +5857,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{过去 # 个月内安装的应用}other{过去 # 个月内安装的应用}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# 个多月前安装的应用}other{# 个多月前安装的应用}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"屏幕访问权限"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"个人使用场景管理器"</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"允许访问此应用的屏幕内容，以便获得主动帮助"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"宽高比"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果此应用的设计不适配您的<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，请试试在其他宽高比下查看此应用"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"如果此应用的设计不适配您的<xliff:g id="DEVICE_NAME">%1$s</xliff:g>，请试试在其他宽高比下查看此应用。某些应用可能没有针对特定宽高比进行优化。"</string>
@@ -5891,7 +5881,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"指纹传感器"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"闪烁通知"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"闪烁通知简介"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"已关闭/收到通知和闹钟响铃时，会看到相机闪光灯或屏幕闪烁提醒"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"已关闭 / 收到通知及闹钟响铃时，相机闪光灯或屏幕会闪烁"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"已开启 / 收到通知和闹钟响铃时，您会看到相机闪光灯或屏幕闪烁提醒"</string>
     <string name="flash_notifications_intro" msgid="8409873413480928249">"收到通知或闹钟响铃时，闪烁相机闪光灯或屏幕"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"收到通知或闹钟响铃时闪烁屏幕"</string>
@@ -6230,8 +6220,8 @@
     <string name="safety_center_qs_privacy_control" msgid="6195218177331454936">"开关。<xliff:g id="PRIVACY_CONTROL_TITLE">%1$s</xliff:g>。<xliff:g id="PRIVACY_CONTROL_STATUS">%2$s</xliff:g>"</string>
     <string name="safety_center_blocked_label" msgid="2315349461511071065">"已屏蔽"</string>
     <string name="safety_center_toggle" msgid="3349093870782510158">"切换开关"</string>
-    <string name="microphone_toggle_label_qs" msgid="3835703707697050929">"麦克风访问权限"</string>
-    <string name="camera_toggle_label_qs" msgid="7321667331432507064">"相机访问权限"</string>
+    <string name="microphone_toggle_label_qs" msgid="3835703707697050929">"麦克风权限"</string>
+    <string name="camera_toggle_label_qs" msgid="7321667331432507064">"相机权限"</string>
     <string name="location_toggle_label_qs" msgid="1593489235177619829">"位置信息权限"</string>
     <string name="bluetooth_pairing_passkey_dialog_pairing_positive_button_text" msgid="5422642444726463520">"正在配对"</string>
     <string name="bluetooth_pairing_pin_success_message" msgid="5476171772317649183">"已连接“<xliff:g id="DEVICE_NAME">%1$s</xliff:g>”"</string>

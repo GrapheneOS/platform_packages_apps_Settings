@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Reducir efectos de desenfoque"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Fai que os fondos e os paneis se vexan máis nitidamente"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Desactivouse temporalmente debido ao aforro de batería"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Usar modo de pouca luz"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Escolle o que queres que se mostre na pantalla co modo de pouca luz"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Reloxo de pouca luz"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activado / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desactivado"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Produciuse un erro ao obter o PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Solicitar PIN para usar o teléfono"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android xestiona o PIN da SIM"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Solicitar PIN para usar o teléfono"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Para activar a protección automática da SIM, debes configurar a pantalla de bloqueo. De momento, só está dispoñible a opción manual"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Pon o PIN para activar o bloqueo da SIM"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Pon o PIN actual da SIM para continuar"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Pon o PIN e desactiva o bloqueo da SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar opción predeterminada do operador"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Escoller modo de protección da SIM"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"O PIN da SIM debe ter entre 4 e 8 díxitos"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Volver indicar o PIN da SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Os PIN non coinciden. Confirma o novo PIN da SIM."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{O PIN é incorrecto. Queda # intento.}other{O PIN é incorrecto. Quedan # intentos.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Pon un código PIN para a tarxeta SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Rañura da primeira tarxeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Rañura da segunda tarxeta SIM"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Disps. gardados"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controis dos dispositivos auditivos"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sons"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notificacións"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Os sons reproduciranse a través dos dispositivos auditivos"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Os sons reproduciranse a través do altofalante do dispositivo"</string>
@@ -4075,7 +4076,7 @@
     <string name="other_conversations_summary" msgid="3487426787901236273">"Conversas nas que fixeches cambios"</string>
     <string name="recent_conversations" msgid="471678228756995274">"Conversas recentes"</string>
     <string name="conversation_settings_clear_recents" msgid="8940398397663307054">"Borrar conversas recentes"</string>
-    <string name="recent_convos_removed" msgid="2122932798895714203">"Quitáronse as conversa recentes"</string>
+    <string name="recent_convos_removed" msgid="2122932798895714203">"Quitáronse as conversas recentes"</string>
     <string name="recent_convo_removed" msgid="8686414146325958281">"Eliminouse a conversa"</string>
     <string name="clear" msgid="5092178335409471100">"Borrar"</string>
     <string name="clear_conversation" msgid="5564321180363279096">"Borrar <xliff:g id="CONVERSATION_NAME">%1$s</xliff:g>"</string>
@@ -4577,12 +4578,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Cámara web e subministración de enerxía"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Dispositivo descoñecido de <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositivo descoñecido [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplicación pode acceder a este dispositivo}other{# aplicacións poden acceder a este dispositivo}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Datos do dispositivo"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplicacións que poden acceder a este dispositivo"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Non hai ningunha aplicación que poida acceder a este dispositivo"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Comprobación de uso en segundo plano"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Usar texto da pantalla"</string>
@@ -4900,10 +4900,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS de tarificación adicional"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Desactivado"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Conectado a: <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Dispositivo conectado: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Dispositivo desconectado: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Conectado a varios dispositivos"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Modo de demostración da IU do sistema"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tema escuro"</string>
@@ -5140,8 +5138,8 @@
     <string name="launch_instant_app" msgid="8503927414339606561">"Abrir"</string>
     <string name="game_storage_settings" msgid="2521393115726178837">"Xogos"</string>
     <string name="app_info_storage_title" msgid="4076977173803093808">"Espazo utilizado"</string>
-    <string name="webview_uninstalled_for_user" msgid="627352948986275488">"(desinstalado polo usuario <xliff:g id="USER">%s</xliff:g>)"</string>
-    <string name="webview_disabled_for_user" msgid="5809886172032644498">"(desactivado polo usuario <xliff:g id="USER">%s</xliff:g>)"</string>
+    <string name="webview_uninstalled_for_user" msgid="627352948986275488">"(desinstalado para <xliff:g id="USER">%s</xliff:g>)"</string>
+    <string name="webview_disabled_for_user" msgid="5809886172032644498">"(desactivado para <xliff:g id="USER">%s</xliff:g>)"</string>
     <string name="autofill_app" msgid="7595308061826307921">"Servizo de autocompletar"</string>
     <string name="default_autofill_app" msgid="372234803718251606">"Servizo de autocompletar predeterminado"</string>
     <string name="autofill_passwords" msgid="6708057251459761083">"Contrasinais"</string>
@@ -5774,18 +5772,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"A protección de redes 2G está activada"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Podes desactivala en Configuración, pero as redes 2G son menos seguras para os datos"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Configuración"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Protección de redes 2G desactivada"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Podes volver activar esta opción, pero é posible que non poidas facer chamadas de emerxencia. Pode que o teu operador non admita as chamadas de emerxencia sen 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Queres activar a protección de redes 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Podes volver activar esta opción, pero é posible que non poidas facer chamadas de emerxencia. Pode que o teu operador non admita as chamadas de emerxencia sen 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"É posible que non poidas facer chamadas de emerxencia"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Activar"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Todos os servizos"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Mostrar acceso ao portapapeis"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Mostra unha mensaxe cando as aplicacións acceden ao texto, ás imaxes ou ao contido que copiaches"</string>
@@ -5815,7 +5807,7 @@
     <string name="bluetooth_sim_card_access_notification_title" msgid="7351015416346359536">"Solicitude de acceso á SIM"</string>
     <string name="bluetooth_sim_card_access_notification_content" msgid="8685623260103018309">"Un dispositivo quere acceder á túa SIM. Toca para obter información."</string>
     <string name="bluetooth_sim_card_access_dialog_title" msgid="5616323725563125179">"Queres permitir o acceso á SIM?"</string>
-    <string name="bluetooth_sim_card_access_dialog_content" msgid="6281997628405909566">"Un dispositivo Bluetooth, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, quere acceder aos datos da túa SIM, entre os que se inclúen os teus contactos.\n\nDurante a conexión, o dispositivo (<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>) recibirá todas as chamadas que se realicen desde o <xliff:g id="PHONE_NUMBER">%3$s</xliff:g>."</string>
+    <string name="bluetooth_sim_card_access_dialog_content" msgid="6281997628405909566">"Un dispositivo Bluetooth, <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>, quere acceder aos datos da túa SIM, entre os que se inclúen os teus contactos.\n\nDurante a conexión, o dispositivo (<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>) recibirá todas as chamadas dirixidas ao <xliff:g id="PHONE_NUMBER">%3$s</xliff:g>."</string>
     <string name="bluetooth_connect_access_notification_title" msgid="2573547043170883947">"Hai un dispositivo Bluetooth dispoñible"</string>
     <string name="bluetooth_connect_access_notification_content" msgid="1328465545685433304">"Un dispositivo quere establecer conexión. Toca para obter información."</string>
     <string name="bluetooth_connect_access_dialog_title" msgid="1948056782712451381">"Queres establecer conexión co dispositivo Bluetooth?"</string>
@@ -5867,10 +5859,8 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Aplicacións instaladas no último mes}other{Aplicacións instaladas nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Aplicacións instaladas hai máis de # mes}other{Aplicacións instaladas hai máis de # meses}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Acceso á pantalla"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Xestor de contexto persoal"</string>
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Permite o acceso ao contido da pantalla desta aplicación para recibir axuda proactiva"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Proporción"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Proba unha nova proporción para ver esta aplicación no caso de que non se deseñase para adaptarse ao teu dispositivo (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>)"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Proba unha nova proporción para ver esta aplicación no caso de que non se deseñase para adaptarse ao teu dispositivo (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>). É posible que algunhas aplicacións non estean optimizadas para determinadas proporcións."</string>

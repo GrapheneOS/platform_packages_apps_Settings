@@ -27,7 +27,7 @@
     <string name="device_info_protected_single_press" msgid="3810785480060743677">"انقر لإظهار المعلومات."</string>
     <string name="show_dev_countdown" msgid="2936506773086395069">"{count,plural, =1{لا تفصلك الآن عن الوصول إلى مرحلة المطوّرين إلّا خطوة واحدة.}zero{لا تفصلك الآن عن الوصول إلى مرحلة المطوّرين إلّا # خطوة.}two{لا تفصلك الآن عن الوصول إلى مرحلة المطوّرين إلّا خطوتَين.}few{لا تفصلك الآن عن الوصول إلى مرحلة المطوّرين إلّا # خطوات.}many{لا تفصلك الآن عن الوصول إلى مرحلة المطوّرين إلّا # خطوة.}other{لا تفصلك الآن عن الوصول إلى مرحلة المطوّرين إلّا # خطوة.}}"</string>
     <string name="show_dev_on" msgid="2840850085134853754">"أهلاً بك بين المطوّرين"</string>
-    <string name="show_dev_already" msgid="7041756429707644630">"لقد أصبحت الآن مطور برامج."</string>
+    <string name="show_dev_already" msgid="7041756429707644630">"لا حاجة للضغط المتكرّر، فقد تم تفعيل وضع مطوّر البرامج"</string>
     <string name="dev_settings_disabled_warning" msgid="6971867026249671244">"يُرجى تفعيل خيارات المطوري أولاً."</string>
     <string name="dev_settings_available_to_admin_only_warning" msgid="3408243404879083111">"يمكن للمستخدمين المشرفين وحدهم الوصول إلى إعدادات المطوّر."</string>
     <string name="header_category_system" msgid="1665516346845259058">"النظام"</string>
@@ -597,7 +597,7 @@
     <string name="lock_screen_pin_skip_title" msgid="6853866579893458111">"أتريد تخطي إعداد رقم التعريف الشخصي؟"</string>
     <string name="lock_screen_pin_skip_face_title" msgid="8810770395309512358">"هل تريد تخطي إعداد رقم تعريف شخصي ووجه؟"</string>
     <string name="lock_screen_pin_skip_fingerprint_title" msgid="371214283158750976">"هل تريد تخطي إعداد رقم تعريف شخصي وبصمة إصبع؟"</string>
-    <string name="lock_screen_pin_skip_biometrics_title" msgid="1082066572914073311">"هل تريد تخطي إعداد رقم تعريف شخصي ووجه وبصمة إصبع؟"</string>
+    <string name="lock_screen_pin_skip_biometrics_title" msgid="1082066572914073311">"تخطي إعداد رقم تعريف شخصي وبصمة وجه وإصبع؟"</string>
     <string name="lock_screen_password_skip_title" msgid="8891463713793185768">"أتريد تخطّي إعداد كلمة المرور؟"</string>
     <string name="lock_screen_password_skip_face_title" msgid="8166210519462164998">"هل تريد تخطي إعداد كلمة مرور ووجه؟"</string>
     <string name="lock_screen_password_skip_fingerprint_title" msgid="2506392546016772170">"هل تريد تخطي إعداد كلمة مرور وبصمة إصبع؟"</string>
@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"تقليل تأثيرات التمويه"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"تسهيل رؤية الخلفيات واللوحات"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"تم الإيقاف مؤقتًا بسبب تفعيل ميزة \"توفير شحن البطارية\""</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"استخدام \"وضع الإضاءة المنخفضة\""</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"اختيار ما يعرضه \"وضع الإضاءة المنخفضة\""</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"ساعة بإضاءة منخفضة"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"مفعّل / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"غير مفعّل"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"تعذّر الوصول إلى رقم التعريف الشخصي"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"يجب إدخال رقم التعريف الشخصي لاستخدام الهاتف"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏رقم التعريف الشخصي لشريحة SIM مُدار بواسطة Android"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"يجب إدخال رقم التعريف الشخصي لاستخدام الهاتف"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏يجب إعداد قفل الشاشة لتفعيل ميزة \"حماية شريحة SIM\" تلقائيًا، ولا يمكن حاليًا إلا إدارتها يدويًا"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"‏يُرجى إدخال رقم التعريف الشخصي لتفعيل قفل شريحة SIM"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"‏يجب إدخال رقم التعريف الشخصي الحالي لشريحة SIM للمتابعة"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"‏يُرجى إدخال رقم التعريف الشخصي لإيقاف قفل شريحة SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استخدام رقم التعريف الشخصي التلقائي لمشغّل شبكة الجوّال"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"‏اختيار وضع حماية شريحة SIM"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"‏يجب أن يتكوّن رقم التعريف الشخصي لشريحة SIM من 4 إلى 8 أرقام"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏يُرجى إعادة إدخال رقم التعريف الشخصي لشريحة SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏رقمَا التعريف الشخصي غير متطابقَين. يُرجى تأكيد رقم التعريف الشخصي الجديد لشريحة SIM."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{رقم التعريف الشخصي غير صحيح. تتبقّى محاولة واحدة.}zero{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}two{رقم التعريف الشخصي غير صحيح. تتبقّى محاولتان.}few{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولات.}many{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}other{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"‏يُرجى إدخال رقم تعريف شخصي لشريحة SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏فتحة شريحة SIM الأولى"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏فتحة شريحة SIM الثانية"</string>
@@ -2681,8 +2680,8 @@
     <string name="accessibility_autoclick_navigation_settings" msgid="26376319288642658">"إعدادات التنقل"</string>
     <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"الاهتزاز واللمس"</string>
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"التحكّم في قوة الاهتزاز للاستخدامات المختلفة"</string>
-    <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"مفعّل/ التحكم في مستويات الاهتزاز للمكالمات والإشعارات والمنبّهات"</string>
-    <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"غير مفعّل: التحكّم في مستويات الاهتزاز للمكالمات والإشعارات والمنبّهات"</string>
+    <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"الميزة مفعّلة / التحكّم في مستويات الاهتزاز للمكالمات والإشعارات والمنبّهات"</string>
+    <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"الميزة غير مفعّلة / التحكّم في مستويات الاهتزاز للمكالمات والإشعارات والمنبّهات"</string>
     <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"تم إيقاف الخيار بسبب ضبط الجهاز على وضع كتم الصوت."</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"المكالمات"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"الإشعارات والمنبّهات"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"الأجهزة المحفوظة"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"عناصر التحكّم في السماعات الطبية"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"الأصوات"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"الإشعارات"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"سيتم تشغيل الأصوات من خلال سماعات الأذن الطبية"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"سيتم تشغيل الأصوات من خلال مكبّر صوت الجهاز"</string>
@@ -2934,7 +2935,7 @@
     <string name="history_details_title" msgid="8628584613889559355">"تفاصيل السجل"</string>
     <string name="advanced_battery_preference_title" msgid="3790901207877260883">"استخدام البطارية"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"بيانات استخدام البطارية خلال آخر 24 ساعة"</string>
-    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"الاطلاع على الاستخدام منذ آخر شحن كامل"</string>
+    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"الاطلاع على بيانات الاستخدام منذ آخر شحن كامل"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
@@ -4088,11 +4089,11 @@
     <string name="notification_priority_title" msgid="5554834239080425229">"ذات أولوية"</string>
     <string name="notification_channel_summary_priority" msgid="7225362351439076913">"تظهر في أعلى قسم المحادثات في شكل فقاعة عائمة وتعرض صورة الملف الشخصي على شاشة القفل"</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"لا يتوافق تطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" مع معظم ميزات المحادثات. لا يمكنك ضبط محادثة كأولوية ولن تظهر المحادثات كفقاعات عائمة."</string>
-    <string name="notification_channel_summary_min" msgid="8823399508450176842">"في الظل المنسدل، يمكنك تصغير الإشعارات إلى سطر واحد"</string>
+    <string name="notification_channel_summary_min" msgid="8823399508450176842">"تصغير الإشعارات ليظهر سطر واحد من محتواها في لوحة الإشعارات المنسدلة"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"بدون صوت أو اهتزاز"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"بدون صوت أو اهتزاز وتظهر في أسفل قسم المحادثات"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"قد يرنّ الجهاز أو يهتزّ حسب إعداداته"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"عند فتح قفل الجهاز، تظهر الإشعارات في صورة بانر أعلى الشاشة"</string>
+    <string name="notification_channel_summary_high" msgid="3411637309360617621">"تظهر الإشعارات في بانر بأعلى الشاشة عندما لا يكون الجهاز مقفلاً"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"جميع إشعارات <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"جميع إشعارات <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{حوالي إشعار واحد في اليوم}zero{حوالي # إشعار في اليوم}two{حوالي إشعارَين في اليوم}few{حوالي # إشعارات في اليوم}many{حوالي # إشعارًا في اليوم}other{حوالي # إشعار في اليوم}}"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"كاميرا الويب والإمداد بالطاقة"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"جهاز غير معروف من <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"جهاز غير معروف [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{يمكن لتطبيق واحد الوصول إلى هذا الجهاز}zero{يمكن لـ # تطبيق الوصول إلى هذا الجهاز}two{يمكن لتطبيقَين الوصول إلى هذا الجهاز}few{يمكن لـ # تطبيقات الوصول إلى هذا الجهاز}many{يمكن لـ # تطبيقًا الوصول إلى هذا الجهاز}other{يمكن لـ # تطبيق الوصول إلى هذا الجهاز}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"تفاصيل الجهاز"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"التطبيقات التي يمكنها الوصول إلى هذا الجهاز"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ما مِن تطبيقات يمكنها الوصول إلى هذا الجهاز"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"فحص الخلفية"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"استخدام النص من الشاشة"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"الرسائل القصيرة برسوم إضافية"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"غير مفعّل"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"متصل بـ <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"تم الاتصال بـ \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\""</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"تم قطع الاتصال بـ \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\""</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"متصل بأجهزة متعددة"</string>
     <string name="demo_mode" msgid="6566167465451386728">"وضع تجريبي لواجهة مستخدم النظام"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"المظهر الداكن"</string>
@@ -5871,8 +5869,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"الاطّلاع على محتوى الشاشة"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"السماح بالوصول إلى محتوى شاشة هذا التطبيق للحصول على مساعدة استباقية"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"نسبة العرض إلى الارتفاع"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"جرِّب نسبة عرض إلى ارتفاع جديدة لعرض هذا التطبيق في حال لم يكن مصمّمًا ليلائم \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"جرِّب نسبة عرض إلى ارتفاع جديدة لعرض هذا التطبيق في حال لم يكن مصمّمًا ليلائم \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\". قد لا تتوافق بعض التطبيقات مع نِسب عرض إلى ارتفاع محدَّدة."</string>

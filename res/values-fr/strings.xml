@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Réduire les effets de flou"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Rendre les arrière-plans et les panneaux plus visibles"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Temporairement désactivé par l\'économiseur de batterie"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Utiliser le mode faible luminosité"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Choisissez ce que vous voulez afficher en mode faible luminosité"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Horloge à faible luminosité"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activé - <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Désactivé"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Échec de l\'obtention du code PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Exiger le code PIN pour utiliser le téléphone"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Code PIN de la carte SIM géré par Android"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Exiger le code PIN pour utiliser le téléphone"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Verrouillage de l\'écran requis pour la protection automatique de la carte SIM. Seule la protection manuelle est disponible pour le moment."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Saisir le code pour verrouiller la SIM"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Saisissez le code PIN actuel de votre carte SIM pour continuer"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Saisir le code pour déverrouiller la SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Prendre valeur par défaut"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Choisir le mode de protection de la carte SIM"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Le code PIN de la carte SIM doit comporter 4 à 8 chiffres"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Saisir de nouveau le code PIN de votre carte SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Les codes PIN ne correspondent pas. Confirmez le nouveau code PIN de la carte SIM."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Code PIN incorrect. # tentative restante.}one{Code PIN incorrect. # tentative restante.}other{Code PIN incorrect. # tentatives restantes.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Saisissez le code PIN de la carte SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Emplacement de la première carte SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Emplacement de la deuxième carte SIM"</string>
@@ -2605,7 +2604,7 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Active le thème sombre pour votre appareil et les applis compatibles"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Étendu"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Thème sombre étendu"</string>
-    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Applique automatiquement le thème sombre à la plupart des applis non compatibles, afin d\'améliorer l\'accessibilité."</string>
+    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Applique automatiquement le thème sombre à la plupart des applis qui ne le proposent pas, afin d\'améliorer l\'accessibilité."</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"En cas de problème avec l\'option étendue, utilisez l\'option standard."</string>
     <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"forcer l\'inversion, inversion des couleurs, contraste"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Thème sombre étendu"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Appareils enregistrés"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Commandes des appareils auditifs"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Son"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notifications"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Le son sera diffusé sur les appareils auditifs"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Le son sera diffusé sur le haut-parleur de l\'appareil"</string>
@@ -4018,7 +4019,7 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Clignotement"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Confidentialité"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Ignorer l\'écran de verrouillage"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Quand vous déverrouillerez, vous accéderez directement au dernier écran utilisé. Pour voir les notifications, balayez vers le bas."</string>
+    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Après le déverrouillage, accédez directement au dernier écran utilisé. Pour voir les notifications, balayez vers le bas."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Écran de verrouillage, verrouiller l\'écran, passer, ignorer"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Quand le profil professionnel est verrouillé"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Minimalisme des notifications sur l\'écran de verrouillage"</string>
@@ -4475,7 +4476,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Retirer les autorisations, supprimer les fichiers temporaires, arrêter les notifications et archiver l\'appli"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Continuité des tâches"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Tâches de l\'appli"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Reprenez facilement là où vous en étiez sur d\'autres appareils"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Reprendre facilement là où vous en étiez sur d\'autres appareils"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Toutes les applis"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Applications installées"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Applis instantanées"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam et alimentation"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Appareil inconnu de <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Appareil inconnu [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# appli peut accéder à cet appareil}one{# appli peut accéder à cet appareil}other{# applis peuvent accéder à cet appareil}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Détails de l\'appareil"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Applis pouvant accéder à cet appareil"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Aucune appli ne peut accéder à cet appareil"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Vérification en arrière-plan"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Utiliser le texte de l\'écran"</string>
@@ -4634,7 +4634,7 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Autoriser cette appli à lire, modifier et supprimer tous les fichiers sur cet appareil ou sur n\'importe quel volume de stockage connecté. Si cette option est activée, l\'appli pourra accéder à des fichiers à votre insu."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Peut peut accéder à tous les fichiers"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatisation de l\'écran"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Cette appli pourra voir le contenu affiché sur l\'écran d\'autres applis et interagir avec lui pour vous aider à effectuer des tâches, même lorsque les applis sont en arrière-plan."</string>
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Cette appli pourra voir le contenu affiché sur l\'écran par d\'autres applis et interagir avec ce contenu pour vous aider à effectuer des tâches, même lorsque les applis sont en arrière-plan"</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> peut voir le contenu des applis que vous avez autorisées et interagir avec lui afin de vous aider à effectuer des tâches."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Les applis pour lesquelles vous avez choisi &lt;strong&gt;Toujours autoriser&lt;/strong&gt; dans les autorisations s\'affichent ici. Les applis que vous avez autorisées &lt;strong&gt;Cette fois seulement&lt;/strong&gt; ou que vous n\'avez pas autorisées ne s\'affichent pas."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Si vous n\'autorisez pas l\'automatisation de l\'écran, <xliff:g id="ID_1">%1$s</xliff:g> pourra potentiellement continuer d\'interagir avec les applis connectées à <xliff:g id="ID_2">%1$s</xliff:g> par d\'autres moyens."</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Désactivé"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Connecté à <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> est connecté"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> est déconnecté"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Connecté à plusieurs appareils"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Mode démo de l\'UI du système"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Thème sombre"</string>
@@ -5867,8 +5865,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"Accès à l\'écran"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Autoriser l\'accès au contenu de l\'écran de cette appli pour obtenir de l\'aide proactive"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Format"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Essayer un nouveau format dans lequel afficher cette application si elle n\'a pas été conçue pour s\'adapter à votre <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Essayez un nouveau format dans lequel afficher cette application si elle n\'a pas été conçue pour s\'adapter à votre <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Il est possible que certaines applications ne soient pas optimisées pour certains formats."</string>

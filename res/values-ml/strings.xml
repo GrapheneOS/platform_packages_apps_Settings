@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"മങ്ങിക്കൽ ഇഫക്‌റ്റുകൾ കുറയ്ക്കുക"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"പശ്ചാത്തലങ്ങളും പാനലുകളും കാണുന്നത് എളുപ്പമാക്കുക"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"ബാറ്ററി സേവർ കാരണം തൽക്കാലം പ്രവർത്തനരഹിതമാണ്"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"ലോ ലൈറ്റ് മോഡ് ഉപയോഗിക്കുക"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"ലോ ലൈറ്റ് മോഡിൽ കാണിക്കേണ്ടത് എന്താണെന്ന് തിരഞ്ഞെടുക്കുക"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"ലോ ലൈറ്റ് ക്ലോക്ക്"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ഓണാണ് / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ഓഫാണ്"</string>
@@ -2747,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"സംരക്ഷിച്ച ഉപകരണങ്ങൾ"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"ശ്രവണ ഉപകരണ നിയന്ത്രണങ്ങൾ"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ശബ്‌ദങ്ങൾ"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"അറിയിപ്പുകൾ"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"കേൾവിക്കുള്ള ഉപകരണങ്ങളിലൂടെ ശബ്ദങ്ങൾ പ്ലേ ചെയ്യും"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"ഉപകരണത്തിന്റെ സ്പീക്കറിലൂടെ ശബ്ദങ്ങൾ പ്ലേ ചെയ്യും"</string>
@@ -4572,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"വെബ്ക്യാമും പവർ വിതരണവും"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> എന്നതിൽ നിന്നുള്ള അജ്ഞാത ഉപകരണം"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"അജ്ഞാത ഉപകരണം [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ആപ്പിന് ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാനാകും}other{# ആപ്പുകൾക്ക് ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാനാകും}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ഉപകരണ വിശദാംശങ്ങൾ"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാൻ കഴിയുന്ന ആപ്പുകൾ"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാൻ കഴിയുന്ന ആപ്പുകളൊന്നുമില്ല"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"പശ്ചാത്തല പരിശോധന"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"സ്ക്രീനിലെ ടെക്‌സ്റ്റ് ഉപയോഗിക്കുക"</string>
@@ -4895,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"പ്രീമിയം SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ഓഫ്"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> എന്നതിൽ കണക്‌റ്റുചെയ്‌തു"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> കണക്റ്റ് ചെയ്തിരിക്കുന്നു"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> വിച്ഛേദിച്ചിരിക്കുന്നു"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"ഒന്നിലധികം ഉപകരണങ്ങളിൽ കണക്‌റ്റുചെയ്‌തു"</string>
     <string name="demo_mode" msgid="6566167465451386728">"സിസ്റ്റം UI ഡെമോ മോഡ്"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"ഡാർക്ക് തീം"</string>
@@ -5769,18 +5770,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G നെറ്റ്‌വർക്ക് പരിരക്ഷ ഓണാണ്"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"നിങ്ങൾക്ക് ഇത് ക്രമീകരണത്തിൽ ഓഫാക്കാം, എന്നാൽ 2G-ക്ക് സുരക്ഷ കുറവാണ്, നിങ്ങളുടെ ഡാറ്റ അപകടത്തിലാക്കിയേക്കാം"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ക്രമീകരണം"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G നെറ്റ്‌വർക്ക് പരിരക്ഷ ഓഫാണ്"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"നിങ്ങൾക്ക് ഇത് വീണ്ടും ഓണാക്കാം, എന്നാൽ എമർജൻസി കോളുകൾ കണക്റ്റ് ചെയ്തേക്കില്ല. 2G ഇല്ലാതെ, എമർജൻസി കോളിംഗിനെ നിങ്ങളുടെ സേവനദാതാവ് പിന്തുണച്ചേക്കില്ല."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G നെറ്റ്‌വർക്ക് പരിരക്ഷ ഓണാക്കണോ?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"നിങ്ങൾക്ക് ഇത് വീണ്ടും ഓണാക്കാം, എന്നാൽ എമർജൻസി കോളുകൾ കണക്റ്റ് ചെയ്തേക്കില്ല. 2G ഇല്ലാതെ, എമർജൻസി കോളിംഗിനെ നിങ്ങളുടെ സേവനദാതാവ് പിന്തുണച്ചേക്കില്ല."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"നിങ്ങൾക്ക് എമർജൻസി കോളുകൾ ചെയ്യാനാകില്ല"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"ഓണാക്കുക"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"എല്ലാ സേവനങ്ങളും"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"ക്ലിപ്പ്ബോർഡ് ആക്‌സസ് കാണിക്കുക"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"നിങ്ങൾ പകർത്തിയ ടെക്‌സ്‌റ്റോ ചിത്രങ്ങളോ മറ്റ് ഉള്ളടക്കമോ ആപ്പുകൾ ആക്‌സസ് ചെയ്യുമ്പോൾ ഒരു സന്ദേശം കാണിക്കുക"</string>
@@ -5862,8 +5857,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"സ്ക്രീൻ ആക്സസ്"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Personal Context Manager"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"സമയോചിതമായ സഹായം ലഭിക്കാൻ ഈ ആപ്പിന്റെ സ്ക്രീൻ ഉള്ളടക്കത്തിലേക്ക് ആക്സസ് അനുവദിക്കുക"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"വീക്ഷണ അനുപാതം"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ഈ ആപ്പ് നിങ്ങളുടെ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> എന്നതിന് അനുയോജ്യമായ രീതിയിലല്ല രൂപകൽപ്പന ചെയ്‌തിരിക്കുന്നതെങ്കിൽ, അത് കാണാൻ ഒരു പുതിയ വീക്ഷണ അനുപാതം പരീക്ഷിച്ച് നോക്കൂ"</string>

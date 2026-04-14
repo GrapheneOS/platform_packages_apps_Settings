@@ -740,7 +740,7 @@
     <string name="encryption_settings_title" msgid="2848716008695618360">"Crittografia"</string>
     <string name="encrypted_summary" msgid="545623487587251207">"Crittografia attiva"</string>
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Imposta un blocco schermo"</string>
-    <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Per maggiore sicurezza, imposta PIN, sequenza o password per il dispositivo."</string>
+    <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Per maggiore sicurezza, imposta un PIN, una sequenza o una password per questo dispositivo."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Per maggiore sicurezza, imposta un PIN o una password per questo dispositivo."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Imposta un blocco schermo"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Imposta un blocco schermo"</string>
@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Riduci gli effetti di sfocatura"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Rendi sfondi e riquadri più visibili"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Opzione disattivata temporaneamente per risparmio energetico"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Usa la modalità Luce scarsa"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Scegli cosa mostrare in modalità Luce scarsa"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Usa la modalità Luce scarsa"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Scegli cosa mostrare in modalità Luce scarsa"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Orologio notturno"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"On/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Off"</string>
@@ -1513,12 +1513,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Recupero del PIN non riuscito"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Richiedi il PIN per usare lo smartphone"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN della SIM gestito da Android"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Richiedi il PIN per usare lo smartphone"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Blocco schermo necessario per la protezione automatica della SIM. Al momento è disponibile solo la protezione manuale"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Inserisci PIN per attivare blocco SIM"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Inserisci l\'attuale PIN della SIM per continuare"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Inserisci PIN per disattivare blocco SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usa impostazione predefinita dell\'operatore"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Scegli la modalità di protezione della SIM"</string>
@@ -1528,8 +1526,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Il PIN della SIM deve contenere da 4 a 8 cifre"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Inserisci di nuovo il PIN della SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"I PIN non corrispondono. Conferma il nuovo PIN della SIM."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN errato. # tentativo rimanente.}other{PIN errato. # tentativi rimanenti.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Inserisci un codice PIN per la scheda SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primo slot per scheda SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Secondo slot per la scheda SIM"</string>
@@ -2750,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Dispositivi salvati"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controlli della protesi uditiva"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Suoni"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Contenuti multimediali"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notifiche"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"I suoni verranno riprodotti tramite le protesi uditive"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"I suoni verranno riprodotti tramite l\'altoparlante del dispositivo"</string>
@@ -3822,7 +3820,7 @@
     <string name="spatial_audio_wired_headphones" msgid="2237355789145828648">"Cuffie con cavo"</string>
     <string name="spatial_audio_text" msgid="8201387855375146000">"L\'audio dei contenuti multimediali compatibili diventa più immersivo"</string>
     <string name="spatial_summary_off" msgid="8272678804629774378">"Off"</string>
-    <string name="spatial_summary_on_one" msgid="6239933399496282994">"On/<xliff:g id="OUTPUT_DEVICE">%1$s</xliff:g>"</string>
+    <string name="spatial_summary_on_one" msgid="6239933399496282994">"On / <xliff:g id="OUTPUT_DEVICE">%1$s</xliff:g>"</string>
     <string name="spatial_summary_on_two" msgid="4526919818832483883">"On/<xliff:g id="OUTPUT_DEVICE_0">%1$s</xliff:g> e <xliff:g id="OUTPUT_DEVICE_1">%2$s</xliff:g>"</string>
     <string name="spatial_audio_footer_title" msgid="8775010547623606088">"Puoi anche attivare l\'audio spaziale per i dispositivi Bluetooth."</string>
     <string name="spatial_audio_footer_learn_more_text" msgid="3826811708094366301">"Impostazioni dei dispositivi connessi"</string>
@@ -4575,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam e alimentazione"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Dispositivo sconosciuto di <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositivo sconosciuto [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# app può accedere a questo dispositivo}other{# app possono accedere a questo dispositivo}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Dettagli dispositivo"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"App che possono accedere a questo dispositivo"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nessuna app può accedere a questo dispositivo"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Rimuovi l\'autorizzazione a <xliff:g id="APP_NAME">%1$s</xliff:g> per accedere a <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Controllo background"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Utilizza testo sullo schermo"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Consenti all\'app di assistenza di accedere ai contenuti testuali sullo schermo"</string>
@@ -4633,7 +4629,7 @@
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Consenti l\'accesso per gestire tutti i file"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Consenti a questa app di leggere, modificare ed eliminare tutti i file memorizzati su questo dispositivo o su qualsiasi volume di archiviazione collegato. Se concedi l\'autorizzazione, l\'app potrà accedere ai file senza informarti."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Possono accedere a tutti i file"</string>
-    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automazione schermo"</string>
+    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automazione dello schermo"</string>
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Questa app potrà vedere e interagire con i contenuti dello schermo di altre app per aiutarti a completare le attività, anche quando le app sono in background."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> può vedere e interagire con i contenuti dello schermo delle app che hai autorizzato ad aiutarti a completare le attività."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Qui vengono visualizzate le app per le quali hai scelto &lt;strong&gt;Consenti sempre&lt;/strong&gt; nelle autorizzazioni. Non vengono mostrate le app a cui hai concesso l\'accesso &lt;strong&gt;Solo questa volta&lt;/strong&gt; o a cui non hai concesso l\'accesso."</string>
@@ -4898,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"SMS premium"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Disattivato"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Connesso a <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> è connesso"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> è disconnesso"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Connesso a più dispositivi"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Modalità demo dell\'interfaccia utente di sistema"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Tema scuro"</string>
@@ -5867,8 +5861,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"Accesso allo schermo"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Consenti l\'accesso ai contenuti dello schermo di questa app per ricevere assistenza proattiva"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Proporzioni"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Prova un nuovo formato per visualizzare questa app se non è stata progettata per adattarsi a <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Prova un nuovo formato per visualizzare questa app se non è stata progettata per adattarsi a <xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Alcune app potrebbero non essere ottimizzate per alcuni formati."</string>
@@ -5891,8 +5884,8 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Sensore di impronte digitali"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Flash di notifica"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Informazioni sul flash di notifica"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Off/Ricevi avvisi tramite il flash della fotocamera o dello schermo per notifiche e allarmi."</string>
-    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"On - Ricevi avvisi con un flash della fotocamera o dello schermo per notifiche e sveglie"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Off / Ricevi avvisi tramite il flash della fotocamera o dello schermo per notifiche e allarmi"</string>
+    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"On / Ricevi avvisi con un flash della fotocamera o dello schermo per notifiche e allarmi"</string>
     <string name="flash_notifications_intro" msgid="8409873413480928249">"Attiva il flash della fotocamera o dello schermo alla ricezione di notifiche o al suono delle sveglie"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Fai lampeggiare lo schermo quando ricevi notifiche o quando suonano le sveglie"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Se sei fotosensibile, usa con cautela il flash di notifica"</string>

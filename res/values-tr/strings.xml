@@ -428,7 +428,7 @@
     <string name="security_settings_face_enroll_must_re_enroll_subtitle" msgid="3584740139535177961">"Güvenliği ve performansı iyileştirin"</string>
     <string name="security_settings_face_description" msgid="4978624729863151372"></string>
     <string name="security_settings_face_settings_face_category" msgid="60058016983772899">"Yüz"</string>
-    <string name="security_settings_face_settings_use_face_to_category" msgid="3349153603335284583">"Yüzü kullanma amacı"</string>
+    <string name="security_settings_face_settings_use_face_to_category" msgid="3349153603335284583">"Yüzü kullanarak"</string>
     <string name="security_settings_face_settings_require_attention" msgid="4395309855914391104">"Gözlerin açık olması gerekli"</string>
     <string name="security_settings_face_settings_gaze" msgid="7539766717836085281"></string>
     <string name="security_settings_face_settings_gaze_details" msgid="1234235596091247119"></string>
@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Bulanıklaştırma efektlerini azalt"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Arka planları ve panelleri daha kolay görünür hale getirin"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Pil Tasarrufu nedeniyle geçici olarak devre dışı bırakıldı"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Zayıf Işık modunu kullan"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Zayıf Işık modunda nelerin gösterileceğini seçin"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Zayıf ışıklı saat"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Açık / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Kapalı"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN alınamadı"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Telefonu kullanmak için PIN iste"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN\'i, Android tarafından yönetiliyor"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Telefonu kullanmak için PIN iste"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Otomatik SIM koruması için kilit ekranı gerekiyor. Şu anda yalnızca manuel koruma kullanılabilir"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM kilidini etkinleştirmek için PIN girin"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Devam etmek için mevcut SIM PIN\'inizi girin"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM kilidini devre dışı bırakmak için PIN girin"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operatör varsayılanını kullan"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM koruma modunu seçin"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN\'i 4 ila 8 haneli olmalıdır"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN\'inizi tekrar girin"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN\'ler eşleşmiyor. Yeni SIM PIN\'ini onaylayın."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Yanlış PIN. # deneme hakkınız kaldı}other{Yanlış PIN. # deneme hakkınız kaldı.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM kart için PIN kodu girin"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Birinci SIM kart yuvası"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"İkinci SIM kart yuvası"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Kayıtlı cihazlar"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"İşitme cihazı denetimleri"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sesler"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Bildirimler"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Sesler, işitme cihazlarından çalınacak"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Sesler, cihazın hoparlöründen çalınacak"</string>
@@ -4576,12 +4577,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Web kamerası ve güç sağlama"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> firmasından bilinmeyen cihaz"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Bilinmeyen cihaz [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# uygulama bu cihaza erişebilir}other{# uygulama bu cihaza erişebilir}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Cihaz ayrıntıları"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Bu cihaza erişebilen uygulamalar"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Bu cihaza erişebilen uygulama yok"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Arka plan kontrolü"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Ekrandaki metni kullan"</string>
@@ -4899,10 +4899,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Kapalı"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> ile bağlı"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> bağlandı"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> bağlantısı kesildi"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Birden çok cihaza bağlı"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Sistem Kullanıcı Arayüzü demo modu"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Koyu tema"</string>
@@ -5868,8 +5866,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"Ekran erişimi"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Proaktif yardım almak için bu uygulamanın ekran içeriğine erişilmesine izin verin"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"En boy oranı"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Bu uygulama <xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazınıza uyacak şekilde tasarlanmamışsa uygulamayı görüntülemek için yeni bir en boy oranı deneyin"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Bu uygulama <xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazınıza uyacak şekilde tasarlanmamışsa uygulamayı görüntülemek için yeni bir en boy oranı deneyin. Bazı uygulamalar belirli en boy oranları için optimize edilmemiş olabilir."</string>

@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"ಬ್ಲರ್ ಎಫೆಕ್ಟ್‌ಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಿ"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"ಹಿನ್ನೆಲೆಗಳು ಮತ್ತು ಪ್ಯಾನೆಲ್‌ಗಳು ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವ ಹಾಗೆ ಮಾಡಿ"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"ಬ್ಯಾಟರಿ ಸೇವರ್ ಕಾರಣದಿಂದ ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"ಕಡಿಮೆ ಬೆಳಕಿನ ಮೋಡ್ ಅನ್ನು ಬಳಸಿ"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"ಕಡಿಮೆ ಬೆಳಕಿನ ಮೋಡ್‌ನಲ್ಲಿ ಏನನ್ನು ತೋರಿಸಬೇಕು ಎಂಬುದನ್ನು ಆರಿಸಿ"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"ಕಡಿಮೆ ಬೆಳಕಿನ ಮೋಡ್ ಅನ್ನು ಬಳಸಿ"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"ಕಡಿಮೆ ಬೆಳಕಿನ ಮೋಡ್‌ನಲ್ಲಿ ಏನನ್ನು ತೋರಿಸಬೇಕು ಎಂಬುದನ್ನು ಆರಿಸಿ"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"ಕಡಿಮೆ ಬೆಳಕಿನ ಗಡಿಯಾರ"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ಆನ್ / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ಆಫ್ ಆಗಿದೆ"</string>
@@ -2747,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"ಸೇವ್ ಮಾಡಲಾದ ಸಾಧನಗಳು"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"ಶ್ರವಣ ಸಾಧನ ನಿಯಂತ್ರಣಗಳು"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ಸೌಂಡ್‌ಗಳು"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"ಮೀಡಿಯಾ"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"ಶ್ರವಣ ಸಾಧನಗಳ ಮೂಲಕ ಸೌಂಡ್‌ಗಳು ಪ್ಲೇ ಆಗುತ್ತವೆ"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"ಸೌಂಡ್‌ಗಳು ಸಾಧನದ ಸ್ಪೀಕರ್ ಮೂಲಕ ಪ್ಲೇ ಆಗುತ್ತವೆ"</string>
@@ -3790,7 +3791,7 @@
     <string name="sim_ringtone_title" msgid="5253365736568657674">"ರಿಂಗ್‌ಟೋನ್‌"</string>
     <string name="ringtone_title" msgid="3271453110387368088">"ಫೋನ್ ರಿಂಗ್‌ಟೋನ್"</string>
     <string name="notification_ringtone_title" msgid="6924501621312095512">"ಡೀಫಾಲ್ಟ್ ನೋಟಿಫಿಕೇಶನ್‍ ಧ್ವನಿ"</string>
-    <string name="notification_unknown_sound_title" msgid="1319708450698738980">"ಆ್ಯಪ್‌ ಒದಗಿಸಿರುವ ಧ್ವನಿ"</string>
+    <string name="notification_unknown_sound_title" msgid="1319708450698738980">"ಆ್ಯಪ್‌ ಒದಗಿಸಿರುವ ಶಬ್ದ"</string>
     <string name="notification_sound_default" msgid="8630353701915294299">"ಡಿಫಾಲ್ಟ್ ನೋಟಿಫಿಕೇಶನ್ ಧ್ವನಿ"</string>
     <string name="alarm_ringtone_title" msgid="6680761007731764726">"ಡೀಫಾಲ್ಟ್ ಅಲಾರಾಂ ಧ್ವನಿ"</string>
     <string name="vibrate_when_ringing_option_ramping_ringer" msgid="2798848945803840348">"ಮೊದಲು ವೈಬ್ರೇಟ್, ನಂತರ ರಿಂಗ್"</string>
@@ -3990,7 +3991,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳು ಈ ನಿಯಮದಿಂದ ವಿನಾಯಿತಿ ಪಡೆದಿಲ್ಲ"</string>
     <string name="live_notifications" msgid="4650406646292963831">"ಲೈವ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"ಲೈವ್ ಅಪ್‌ಡೇಟ್‌ಗಳು"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"ಜರುಗುತ್ತಿರುವ, ಸಮಯ-ಸೂಕ್ಷ್ಮ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ಥಿತಿ ಪಟ್ಟಿ ಮತ್ತು ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಪ್ರದರ್ಶಿಸಿ"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"ನಡೆಯುತ್ತಿರುವ, ತಕ್ಷಣವೇ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕಾದ ಅಗತ್ಯವಿರುವ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ಥಿತಿ ಪಟ್ಟಿ ಮತ್ತು ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಪ್ರದರ್ಶಿಸಿ"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"ಬಬಲ್ಸ್"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"ಬಬಲ್ಸ್"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"ಈ ಸಂಭಾಷಣೆಗೆ ಬಬಲ್ ಗುರುತು ಮಾಡಿ"</string>
@@ -4572,13 +4573,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ವೆಬ್‌ಕ್ಯಾಮ್ ಮತ್ತು ವಿದ್ಯುತ್ ಸರಬರಾಜು"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> ನಿಂದ ಅಪರಿಚಿತ ಸಾಧನ"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ಅಪರಿಚಿತ ಸಾಧನ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ಆ್ಯಪ್ ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು}one{# ಆ್ಯಪ್‌ಗಳು ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು}other{# ಆ್ಯಪ್‌ಗಳು ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ಸಾಧನದ ವಿವರಗಳು"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
-    <skip />
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದಾದ ಆ್ಯಪ್‌ಗಳು"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದಾದ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳಿಲ್ಲ"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="DEVICE_NAME">%2$s</xliff:g> ಅನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು <xliff:g id="APP_NAME">%1$s</xliff:g> ಗೆ ನೀಡಲಾದ ಅನುಮತಿಯನ್ನು ತೆಗೆದುಹಾಕಿ"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"ಹಿನ್ನೆಲೆ ಪರಿಶೀಲಿಸಿ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ಸ್ಕ್ರೀನ್‍‍ನಲ್ಲಿನ ಪಠ್ಯವನ್ನು ಬಳಸಿ"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ಅಸಿಸ್ಟ್ ಆ್ಯಪ್‌ಗೆ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿನ ಕಂಟೆಂಟ್‌ಗಳನ್ನು ಪಠ್ಯವಾಗಿ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ಅನುಮತಿಸಿ"</string>
@@ -4895,10 +4894,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Premium SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"ಆಫ್"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ಅನ್ನು ಕನೆಕ್ಟ್ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ಅನ್ನು ಡಿಸ್‌ಕನೆಕ್ಟ್ ಮಾಡಲಾಗಿದೆ"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"ಹಲವು ಸಾಧನಗಳಿಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ"</string>
     <string name="demo_mode" msgid="6566167465451386728">"ಸಿಸ್ಟಂ UI ಡೆಮೋ ಮೋಡ್"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"ಡಾರ್ಕ್ ಥೀಮ್"</string>
@@ -5769,18 +5766,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G ನೆಟ್‌ವರ್ಕ್ ರಕ್ಷಣೆ ಆನ್ ಆಗಿದೆ"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"ಇದನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆಫ್ ಮಾಡಬಹುದು, ಆದರೆ 2G ಕಡಿಮೆ ಸುರಕ್ಷಿತವಾಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಅಪಾಯಕ್ಕೆ ಸಿಲುಕಿಸಬಹುದು"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G ನೆಟ್‌ವರ್ಕ್ ರಕ್ಷಣೆ ಆಫ್ ಆಗಿದೆ"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"ನೀವು ಇದನ್ನು ಮರಳಿ ಆನ್ ಮಾಡಬಹುದು, ಆದರೆ ತುರ್ತು ಕರೆಗಳು ಕನೆಕ್ಟ್ ಆಗದೇ ಇರಬಹುದು. ನಿಮ್ಮ ವಾಹಕವು 2G ಇಲ್ಲದೆ ತುರ್ತು ಕರೆ ಮಾಡುವಿಕೆಯನ್ನು ಬೆಂಬಲಿಸದಿರಬಹುದು."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G ನೆಟ್‌ವರ್ಕ್ ರಕ್ಷಣೆಯನ್ನು ಆನ್ ಮಾಡಬೇಕೇ?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"ನೀವು ಇದನ್ನು ಮರಳಿ ಆನ್ ಮಾಡಬಹುದು, ಆದರೆ ತುರ್ತು ಕರೆಗಳು ಕನೆಕ್ಟ್ ಆಗದೇ ಇರಬಹುದು. ನಿಮ್ಮ ವಾಹಕವು 2G ಇಲ್ಲದೆ ತುರ್ತು ಕರೆ ಮಾಡುವಿಕೆಯನ್ನು ಬೆಂಬಲಿಸದಿರಬಹುದು."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"ತುರ್ತು ಕರೆಗಳನ್ನು ಮಾಡಲು ನಿಮಗೆ ಸಾಧ್ಯವಾಗದಿರಬಹುದು"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"ಆನ್ ಮಾಡಿ"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"ಎಲ್ಲಾ ಸೇವೆಗಳು"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ತೋರಿಸಿ"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"ಆ್ಯಪ್‌ಗಳು ನೀವು ನಕಲಿಸಿರುವ ಪಠ್ಯ, ಚಿತ್ರಗಳು ಅಥವಾ ಇತರ ವಿಷಯವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಿದಾಗ ಸಂದೇಶವೊಂದನ್ನು ತೋರಿಸಿ"</string>
@@ -5862,8 +5853,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ಕಳೆದ # ತಿಂಗಳಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು}one{ಕಳೆದ # ತಿಂಗಳಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು}other{ಕಳೆದ # ತಿಂಗಳಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# ತಿಂಗಳ ಹಿಂದೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿದೆ}one{# ತಿಂಗಳುಗಳ ಹಿಂದೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿದೆ}other{# ತಿಂಗಳುಗಳ ಹಿಂದೆ ಆ್ಯಪ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿದೆ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"ಸ್ಕ್ರೀನ್ ಆ್ಯಕ್ಸೆಸ್"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Personal Context Manager"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"ಪ್ರೋಆ್ಯಕ್ಟಿವ್ ಸಹಾಯವನ್ನು ಪಡೆಯಲು ಈ ಆ್ಯಪ್‌ನ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್‌ಗೆ ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ಅನುಮತಿಸಿ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ದೃಶ್ಯಾನುಪಾತ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ಈ ಆ್ಯಪ್ ಅನ್ನು ನಿಮ್ಮ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ಗೆ ಸರಿಹೊಂದುವಂತೆ ವಿನ್ಯಾಸಗೊಳಿಸಿರದಿದ್ದರೆ ಇದನ್ನು ವೀಕ್ಷಿಸಲು ಹೊಸ ದೃಶ್ಯಾನುಪಾತವೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಿ"</string>

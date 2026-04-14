@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Giảm hiệu ứng làm mờ"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Giúp nền và bảng điều khiển dễ thấy hơn"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Tạm thời tắt do Trình tiết kiệm pin"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Sử dụng Chế độ ánh sáng yếu"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Chọn nội dung hiển thị ở Chế độ ánh sáng yếu"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Đồng hồ ở chế độ ánh sáng yếu"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Đang bật/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Đang tắt"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Không lấy được mã PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Cần có mã PIN để dùng điện thoại"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Mã PIN của SIM do Android quản lý"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Cần có mã PIN để dùng điện thoại"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Cần có màn hình khoá để tự động bảo vệ SIM, hiện chỉ có tính năng bảo vệ thủ công"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Nhập mã PIN để bật tính năng khoá SIM"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Nhập mã PIN hiện tại của SIM để tiếp tục"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Nhập mã PIN để tắt tính năng khoá SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Dùng PIN mặc định của nhà mạng"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Chọn chế độ bảo vệ SIM"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Mã PIN của SIM phải có từ 4 đến 8 chữ số"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Nhập lại mã PIN của SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Mã PIN không khớp. Xác nhận mã PIN mới của SIM."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Mã PIN không đúng. Bạn còn # lần thử.}other{Mã PIN không đúng. Bạn còn # lần thử.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Nhập mã PIN của thẻ SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Khe cắm thẻ SIM thứ nhất"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Khe cắm thẻ SIM thứ hai"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Thiết bị đã lưu"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Chế độ điều khiển thiết bị trợ thính"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Âm thanh"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Thông báo"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Âm thanh sẽ phát qua thiết bị trợ thính"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Âm thanh sẽ phát qua loa của thiết bị"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam và nguồn cấp điện"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Thiết bị không xác định của <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Thiết bị không xác định [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ứng dụng có thể truy cập vào thiết bị này}other{# ứng dụng có thể truy cập vào thiết bị này}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Chi tiết về thiết bị"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Những ứng dụng có thể truy cập vào thiết bị này"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Không có ứng dụng nào có thể truy cập vào thiết bị này"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Kiểm tra nền"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Sử dụng văn bản trên màn hình"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Tin nhắn dịch vụ"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Tắt"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Đã kết nối với <xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Đã kết nối <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Đã ngắt kết nối <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Đã kết nối với nhiều thiết bị"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Chế độ thử nghiệm giao diện người dùng hệ thống"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Giao diện tối"</string>
@@ -5867,8 +5865,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"Quyền truy cập vào màn hình"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Cho phép truy cập vào nội dung trên màn hình của ứng dụng này để nhận trợ giúp chủ động"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Tỷ lệ khung hình"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Hãy thử một tỷ lệ khung hình mới để xem ứng dụng, nếu ứng dụng này chưa được thiết kế cho vừa với <xliff:g id="DEVICE_NAME">%1$s</xliff:g> của bạn"</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Hãy thử một tỷ lệ khung hình mới để xem ứng dụng, nếu ứng dụng này chưa được thiết kế cho vừa với <xliff:g id="DEVICE_NAME">%1$s</xliff:g> của bạn. Có thể một số ứng dụng chưa được tối ưu hoá cho một số tỷ lệ khung hình nhất định."</string>

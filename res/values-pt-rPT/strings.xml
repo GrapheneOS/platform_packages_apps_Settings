@@ -1456,8 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Reduzir efeitos esbatidos"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Torne os fundos e os painéis mais fáceis de ver"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Temporariamente desativado devido à Poupança de bateria"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Usar modo de baixa luminosidade"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Escolha o que quer mostrar no modo de baixa luminosidade"</string>
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Use o modo de baixa luminosidade"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Escolha o que quer mostrar no modo de baixa luminosidade"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Relógio para pouca luz"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Ativado/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desativado"</string>
@@ -2747,6 +2747,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Disposit. guardados"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controlos do dispositivo auditivo"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sons"</string>
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Multimédia"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notificações"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Os sons tocam através dos dispositivos auditivos"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Os sons tocam através do altifalante do dispositivo"</string>
@@ -4576,6 +4577,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detalhes do dispositivo"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Apps que podem aceder a este dispositivo"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nenhuma app pode aceder a este dispositivo"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Remova a autorização para a app <xliff:g id="APP_NAME">%1$s</xliff:g> aceder ao dispositivo <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Verificação em segundo plano"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Usar texto do ecrã"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Permitir que a app de assistência aceda ao conteúdo do ecrã como texto"</string>
@@ -5764,18 +5766,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"A proteção de rede 2G está ativada"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Pode desativá-la nas Definições, mas o 2G é menos seguro e pode colocar dados em risco"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Definições"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Proteção de rede 2G desativada"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Pode voltar a ativar esta opção, mas as chamadas de emergência podem não ser estabelecidas. A sua operadora pode não ser compatível com chamadas de emergência sem 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Ativar a proteção de rede 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Pode voltar a ativar esta opção, mas as chamadas de emergência podem não ser estabelecidas. A sua operadora pode não ser compatível com chamadas de emergência sem 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Pode não conseguir fazer chamadas de emergência"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Ativar"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Todos os serviços"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Mostrar acesso à área de transferência"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Apresente uma mensagem quando as apps acedem a texto, imagens ou outro conteúdo que copiou"</string>
@@ -5857,8 +5853,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instaladas há # mês}other{Apps instaladas nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instaladas há mais de # mês}other{Apps instaladas há mais de # meses}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Acesso ao ecrã"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Gestor da Experiência pessoal"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"Permita o acesso ao conteúdo do ecrã desta app para receber ajuda proativa"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Formato"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Experimente um novo formato para ver esta app se esta não tiver sido criada de forma a ajustar-se ao seu dispositivo <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

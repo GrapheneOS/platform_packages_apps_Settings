@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"ब्लर इफेक्ट कमी करा"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"बॅकग्राउंड आणि पॅनल पाहणे सोपे करा"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"बॅटरी सेव्हर मुळे तात्पुरते बंद केले आहे"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"कमी प्रकाश मोड वापरणे"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"कमी प्रकाश मोडमध्ये काय दाखवायचे आहे ते निवडा"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"कमी प्रकाशातील घड्याळ"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"सुरू आहे / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"बंद आहे"</string>
@@ -2676,7 +2678,7 @@
     <string name="accessibility_autoclick_navigation_message" msgid="4985375526457764240">"ऑटोक्लिक वापरताना सहजपणे मागे जाण्यासाठी, होम वर जाण्यासाठी आणि अ‍ॅप्स स्विच करण्यासाठी, जेश्चर नेव्हिगेशनऐवजी तीन बटण नेव्हिगेशन वापरा"</string>
     <string name="accessibility_autoclick_keep_gesture_navigation" msgid="5403212927837555942">"जेश्चर नेव्हिगेशन ठेवा"</string>
     <string name="accessibility_autoclick_navigation_settings" msgid="26376319288642658">"नेव्हिगेशनसंबंधित सेटिंग्ज"</string>
-    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"व्हायब्रेशन आणि हॅप्टिक"</string>
+    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"व्हायब्रेशन आणि हॅप्टिक्स"</string>
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"वेगवेगळ्या वापरांसाठी व्हायब्रेशनची तीव्रता नियंत्रित करा"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"सुरू आहे / कॉल, नोटिफिकेशन आणि अलार्म यांसाठी व्हायब्रेशन पातळ्या नियंत्रित करा"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"बंद आहे / कॉल, नोटिफिकेशन आणि अलार्म यांसाठी व्हायब्रेशन पातळ्या नियंत्रित करा"</string>
@@ -2747,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"सेव्ह केलेली डिव्हाइस"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"श्रवणयंत्र डिव्हाइसची नियंत्रणे"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"आवाज"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"नोटिफिकेशन"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"श्रवणयंत्रांद्वारे आवाज प्ले केले जातील"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"आवाज डिव्हाइस स्पीकरद्वारे प्ले केले जातील"</string>
@@ -4572,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"वेबकॅम आणि विद्युत पुरवठा करणे"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> कडील अज्ञात डिव्हाइस"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"अज्ञात डिव्हाइस [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# अ‍ॅप हे डिव्हाइस अ‍ॅक्सेस करू शकते}other{# अ‍ॅप्स या डिव्हाइसला अ‍ॅक्सेस करू शकतात}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"डिव्हाइसचे तपशील"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"हे डिव्हाइस अ‍ॅक्सेस करू शकणारी अ‍ॅप्स"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"हे डिव्हाइस अ‍ॅक्सेस करू शकणारी कोणतीही अ‍ॅप्स नाहीत"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"बॅकग्राउंड तपासणे"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"स्क्रीनवरील मजकूर वापरा"</string>
@@ -4895,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"प्रीमियम एसएमएस"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"बंद"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g>शी कनेक्ट केले"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> शी कनेक्ट केले आहे"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> डिस्कनेक्ट झाले आहे"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"एकाधिक डिव्हाइसशी कनेक्ट केले"</string>
     <string name="demo_mode" msgid="6566167465451386728">"सिस्टीम UI डेमो मोड"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"गडद थीम"</string>
@@ -5769,18 +5770,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G नेटवर्क संरक्षण सुरू आहे"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"तुम्ही हे सेटिंग्ज मध्ये बंद करू शकता, पण 2G कमी सुरक्षित असते आणि त्यामुळे तुमचा डेटा धोक्यात येऊ शकतो"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"सेटिंग्ज"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G नेटवर्क संरक्षण बंद आहे"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"तुम्ही हे परत सुरू करू शकता, पण आणीबाणी कॉल कनेक्ट होणार नाहीत. तुमचा वाहक 2G शिवाय आणीबाणी कॉलला सपोर्ट करत नाही."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G नेटवर्क संरक्षण सुरू करायचे आहे का?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"तुम्ही हे परत सुरू करू शकता, पण आणीबाणी कॉल कनेक्ट होणार नाहीत. तुमचा वाहक 2G शिवाय आणीबाणी कॉलला सपोर्ट करत नाही."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"तुम्ही आणीबाणी कॉल करू शकणार नाही"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"सुरू करा"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"सर्व सेवा"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"क्लिपबोर्डचा अ‍ॅक्सेस दाखवा"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"तुम्ही कॉपी केलेला मजकूर, इमेज किंवा इतर आशय ॲप्स अ‍ॅक्सेस करतात, तेव्हा मेसेज दाखवा"</string>
@@ -5862,8 +5857,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{मागच्या # महिन्यामध्ये इंस्टॉल केलेली अ‍ॅप्स}other{मागच्या # महिन्यांमध्ये इंस्टॉल केलेली अ‍ॅप्स}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{किमान # महिन्यापूर्वी अ‍ॅप इंस्टॉल केले}other{किमान # ममहिन्यांपूर्वी अ‍ॅप इंस्टॉल केले}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"स्क्रीनचा अ‍ॅक्सेस"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"वैयक्तिक संदर्भ व्यवस्थापक"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"प्रोअ‍ॅक्टिव्ह मदत मिळवण्यासाठी या ॲपच्या स्क्रीनवरील आशयाला अ‍ॅक्सेस करण्याची अनुमती द्या"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"आस्पेक्ट रेशो"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"हे ॲप तुमच्या <xliff:g id="DEVICE_NAME">%1$s</xliff:g> मध्ये फिट होण्यासाठी डिझाइन केलेले नसल्यास, ते पाहण्यासाठी नवीन आस्पेक्ट रेशो वापरून पहा"</string>

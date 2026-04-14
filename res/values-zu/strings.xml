@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Yehlisa imiphumela yokufiphala"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Yenza ingemuva namaphaneli libe lula ukubonwa"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Kukhutshaziwe okwesikhashana ngenxa Yesilondolozi Sebhethri"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Sebenzisa imodi Yokukhanya Okuphansi"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Khetha ongakubonisa kumodi Yokukhanya Okuphansi"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Iwashi lokukhanya eliphansi"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Vuliwe / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Valiwe"</string>
@@ -2748,6 +2750,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Amadivayisi alondoloziwe"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Izilawuli zedivayisi yokuzwa"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Imisindo"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Izaziso"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Imisindo izodlala ngezinsiza kuzwa"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Imisindo izodlala ngesipikha sedivayisi"</string>
@@ -4573,12 +4577,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Ikhamera yewebhu kanye namandla okuhlinzeka"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Idivayisi engaziwa evela ku-<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Idivayisi engaziwa [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{I-app e-# ingafinyelela kule divayisi}one{Ama-app angu-# angafinyelela kule divayisi}other{Ama-app angu-# angafinyelela kule divayisi}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Imininingwane yedivayisi"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Ama-app angafinyelela kule divayisi"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Awekho ama-app angafinyelela kule divayisi"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Ukuhlola kwangasemuva"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Sebenzisa umbhalo kusukela kusikrini"</string>
@@ -4896,10 +4899,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"IPremium SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Valiwe"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"Ixhumeke ku-<xliff:g id="ID_1">%1$s</xliff:g>"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"I-<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ixhunyiwe"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"I-<xliff:g id="DEVICE_NAME">%1$s</xliff:g> inqanyuliwe"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Ixhumeke kumadivayisi amaningi"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Imodi yedemo ye-UI yesistimu"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Itimu emnyama"</string>
@@ -5770,18 +5771,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Ukuvikelwa kwenethiwekhi ye-2G kuvuliwe"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Ungakuvala lokhu Kumasethingi, kodwa i-2G ayivikelekile kangako futhi ingabeka idatha yakho engcupheni"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Amasethingi"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Ukuvikelwa kwenethiwekhi ye-2G kuvaliwe"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Ungakuvula lokhu futhi, kodwa izingcingo zezimo eziphuthumayo zingase zingaxhumeki. Inkampani yakho yenethiwekhi ingase ingasekeli ukushaya ucingo oluphuthumayo ngaphandle kwe-2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Vula ukuvikelwa kwenethiwekhi ye-2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Ungakuvula lokhu futhi, kodwa izingcingo zezimo eziphuthumayo zingase zingaxhumeki. Inkampani yakho yenethiwekhi ingase ingasekeli ukushaya ucingo oluphuthumayo ngaphandle kwe-2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Ungase ungakwazi ukushaya ucingo oluphuthumayo"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Vula"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Amasevisi wonke"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Bonisa ukufinyelela kubhodi yokunamathisela"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Bonisa umlayezo uma ama-app wakho afinyelela umbhalo, izithombe, noma okunye okuqukethwe okukopishile"</string>
@@ -5863,8 +5858,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Ama-app afakwe enyangeni e-# edlule}one{Ama-app afakwe ezinyangeni ezingu-# ezedlule}other{Ama-app afakwe ezinyangeni ezingu-# ezedlule}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Ama-app afakwe ngaphezu kwenyanga e-# edlule}one{Ama-app afakwe ngaphezu kwezinyanga ezingu-# ezidlule}other{Ama-app afakwe ngaphezu kwezinyanga ezingu-# ezidlule}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Ukufinyelela isikrini"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Umphathi Womongo Womuntu"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"Vumela ukufinyelela kukhontenti yesikrini sale app ukuze uthole usizo olusebenzayo"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Ukubukeka kwesilinganiselo"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Zama ukubukeka kwesilinganiselo okusha ukuze ubuke le app ukuthi ayenzelwe yini ukungena ku-<xliff:g id="DEVICE_NAME">%1$s</xliff:g> yakho"</string>

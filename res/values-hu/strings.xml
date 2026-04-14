@@ -1456,8 +1456,10 @@
     <string name="blur_switch" msgid="1391073945502754948">"Elhomályosítási effektusok csökkentése"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Hátterek és panelek könnyebben láthatóvá tétele"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Átmenetileg kikapcsolva az Akkumulátorkímélő mód miatt"</string>
-    <string name="low_light_display_behavior_main_switch_title" msgid="7138165032358139627">"Gyenge fényviszonyok mód használata"</string>
-    <string name="low_light_display_behavior_subtitle" msgid="1833984014035605413">"Válassza ki, hogy mi jelenjen meg gyenge fényviszonyok módban"</string>
+    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
+    <skip />
+    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
+    <skip />
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Gyenge fényviszonyos óra"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Be / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Ki"</string>
@@ -1513,12 +1515,10 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Nem sikerült lekérni a PIN-kódot"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"PIN-kód kérése a telefon használatához"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"A SIM PIN-kódja az Android által kezelt"</string>
-    <!-- no translation found for sim_protection_mode_manually_managed (7363495440176687274) -->
-    <skip />
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"PIN-kód kérése a telefon használatához"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Az automatikus SIM-védelemhez lezárási képernyő szükséges. Jelenleg csak a manuális védelem áll rendelkezésre."</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Az eszköz szolgáltatásfüggésének aktiválásához adjon meg PIN-kódot"</string>
-    <!-- no translation found for provide_current_sim_pin (435509505801766120) -->
-    <skip />
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"A folytatáshoz adja meg a SIM aktuális PIN-kódját"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Az eszköz szolgáltatásfüggésének kikapcsolásához adjon meg PIN-kódot"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Szolgáltatói alapértelmezett érték használata"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM-védelem módjának kiválasztása"</string>
@@ -1528,8 +1528,7 @@
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"A SIM PIN-kódjának 4–8 számjegyből kell állnia"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Adja meg újra a SIM PIN-kódját"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"A megadott PIN-kódok nem egyeznek. Erősítse meg a SIM új PIN-kódját."</string>
-    <!-- no translation found for enter_current_sim_pin_after_mismatch (4551303225366755048) -->
-    <skip />
+    <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Helytelen PIN-kód. # próbálkozás maradt.}other{Helytelen PIN-kód. # próbálkozás maradt.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Adja meg a SIM-kártya PIN-kódját"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Első SIM-kártya-nyílás"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Második SIM-kártya-nyílás"</string>
@@ -2750,6 +2749,8 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Mentett eszközök"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Hallásjavító eszköz vezérlői"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Hangok"</string>
+    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
+    <skip />
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Értesítések"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"A hangok a hallókészülékeken keresztül szólalnak meg"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"A hangok az eszköz hangszóróján keresztül szólalnak meg"</string>
@@ -4575,12 +4576,11 @@
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webkamera és másik eszköz ellátása energiával"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Ismeretlen eszköz a következőtől: <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
     <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Ismeretlen eszköz [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
-    <!-- no translation found for usb_connected_device_summary (4769267723494296135) -->
-    <skip />
+    <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# alkalmazás férhet hozzá ehhez az eszközhöz}other{# alkalmazás férhet hozzá ehhez az eszközhöz}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Eszközadatok"</string>
-    <!-- no translation found for usb_device_details_apps_with_permission (4627380152387548593) -->
-    <skip />
-    <!-- no translation found for usb_device_details_no_apps_with_permission (9168289627657696488) -->
+    <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Alkalmazások, amelyek hozzáférhetnek ehhez az eszközhöz"</string>
+    <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nincs olyan alkalmazás, amely hozzáférhet ehhez az eszközhöz"</string>
+    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
     <skip />
     <string name="background_check_pref" msgid="5304564658578987535">"Háttérellenőrzés"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Képernyő szövegének használata"</string>
@@ -4898,10 +4898,8 @@
     <string name="premium_sms_access" msgid="8487315743197916530">"Emelt díjas SMS"</string>
     <string name="bluetooth_disabled" msgid="835838280837359514">"Kikapcsolva"</string>
     <string name="bluetooth_connected_summary" msgid="8043167194934315712">"<xliff:g id="ID_1">%1$s</xliff:g> – csatlakoztatva"</string>
-    <!-- no translation found for bluetooth_device_connected_state_description (3877912571379850051) -->
-    <skip />
-    <!-- no translation found for bluetooth_device_disconnected_state_description (1974828178422951523) -->
-    <skip />
+    <string name="bluetooth_device_connected_state_description" msgid="3877912571379850051">"Össze van kapcsolva a következő eszköz: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
+    <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Nincs összekapcsolva a következő eszköz:<xliff:g id="DEVICE_NAME">%1$s</xliff:g>."</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Több eszközhöz csatlakozik"</string>
     <string name="demo_mode" msgid="6566167465451386728">"A rendszer kezelőfelületének demó módja"</string>
     <string name="dark_ui_mode" msgid="898146394425795281">"Sötét téma"</string>
@@ -5867,8 +5865,7 @@
     <string name="ai_assist_category" msgid="6115635022788919643">"Képernyő-hozzáférés"</string>
     <!-- no translation found for personal_context_title (103343730520411003) -->
     <skip />
-    <!-- no translation found for personal_context_switch_summary (1766362196303258988) -->
-    <skip />
+    <string name="personal_context_switch_summary" msgid="1766362196303258988">"Engedélyezze az alkalmazás képernyőn megjelenő tartalmaihoz való hozzáférést, hogy proaktív segítséget kaphasson."</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Méretarány"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Próbáljon ki egy új méretarányt az alkalmazás megtekintéséhez, amennyiben nem megfelelő a méretaránya az Ön <xliff:g id="DEVICE_NAME">%1$s</xliff:g> eszközén."</string>
     <string name="aspect_ratio_main_summary" msgid="4141964559612756940">"Próbáljon ki egy új méretarányt az alkalmazás megtekintéséhez, amennyiben nem megfelelő a méretaránya az Ön <xliff:g id="DEVICE_NAME">%1$s</xliff:g> eszközén. Előfordulhat, hogy egyes alkalmazások nem optimalizálhatók bizonyos méretarányokra."</string>
