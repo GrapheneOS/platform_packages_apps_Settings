@@ -3593,8 +3593,8 @@
         other {Wrong PIN. # attempts left.}
         }
     </string>
-    <!-- Accessibility hint - tell the user they should be entering the currend SIM card PIN. [CHAR LIMIT=NONE] -->
-    <string name="enter_current_sim_pin_hint">Enter a PIN code for the SIM card</string>
+    <!-- Accessibility hint - tell the user they should be entering a SIM card PIN. [CHAR LIMIT=NONE] -->
+    <string name="enter_current_sim_pin_hint">Enter the SIM PIN</string>
     <!-- The title for the first SIM card slot preference. [CHAR LIMIT=NONE] -->
     <string name="first_sim_card_slot_title">First SIM card slot</string>
     <!-- The title for the second SIM card slot preference. [CHAR LIMIT=NONE] -->
