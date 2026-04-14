@@ -16,29 +16,53 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import androidx.annotation.VisibleForTesting
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.ViewModelProvider
 import com.android.settings.R
 import com.google.android.setupdesign.items.RecyclerItemAdapter
 
 /** Accessibility Vision Settings for Setup Wizard. */
 class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
 
+    /**
+     * Set a custom [ViewModelProvider.Factory] for testing purposes. If null, the default factory
+     * is used.
+     */
+    @VisibleForTesting var testFactory: ViewModelProvider.Factory? = null
+
+    private val viewModel: AccessibilitySetupWizardViewModel by viewModels {
+        testFactory
+            ?: AccessibilitySetupWizardViewModel.provideFactory(requireActivity().application)
+    }
+
     override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController> =
         buildMap {
             val context = requireContext()
-            val screenReaderComp =
+            val screenReaderCompString =
                 context.getString(com.android.internal.R.string.config_defaultAccessibilityService)
             findItem(adapter, R.id.screen_reader_in_suw)?.let {
                 put(
                     R.id.screen_reader_in_suw,
-                    AccessibilityServiceItemController(context, it, screenReaderComp),
+                    AccessibilityServiceItemController(
+                        context,
+                        it,
+                        screenReaderCompString,
+                        viewModel.screenReaderData,
+                    ),
                 )
             }
-            val selectToSpeakComponent =
+            val selectToSpeakCompString =
                 context.getString(com.android.internal.R.string.config_defaultSelectToSpeakService)
             findItem(adapter, R.id.select_to_speak_in_suw)?.let {
                 put(
                     R.id.select_to_speak_in_suw,
-                    AccessibilityServiceItemController(context, it, selectToSpeakComponent),
+                    AccessibilityServiceItemController(
+                        context,
+                        it,
+                        selectToSpeakCompString,
+                        viewModel.selectToSpeakData,
+                    ),
                 )
             }
             findItem(adapter, R.id.text_reading_options_in_suw)?.let {
