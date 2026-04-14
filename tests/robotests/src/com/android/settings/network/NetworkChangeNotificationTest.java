@@ -32,7 +32,11 @@ import android.app.NotificationManager;
 import android.content.Context;
 import android.content.Intent;
 import android.content.res.Resources;
+import android.os.Bundle;
+import android.os.UserHandle;
 import android.os.UserManager;
+import android.service.notification.StatusBarNotification;
+import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
@@ -49,9 +53,14 @@ import org.mockito.MockitoAnnotations;
 import org.mockito.Spy;
 import org.robolectric.RobolectricTestRunner;
 
+import java.util.ArrayList;
+import java.util.List;
+
+
 @RunWith(RobolectricTestRunner.class)
 public final class NetworkChangeNotificationTest {
     private static final int SUB_ID = 2;
+    private static final int SUB_ID_SECOND = 3;
     private final CharSequence mFakeNotificationChannelTitle = "fake_notification_channel_title";
     private final CharSequence mFakeNotificationTitle = "fake_notification_title";
     private final String mFakeNotificationSummary = "fake_notification_Summary";
@@ -98,7 +107,68 @@ public final class NetworkChangeNotificationTest {
 
         mNetworkChangeNotification.onReceive(mContext, intent);
 
-        verify(intent, never()).getAction();
+        verify(mUserManager).isMainUser();
+        verify(intent).getAction();
+    }
+
+    @Test
+    public void onReceive_withLocaleChanged_singleSim() {
+        Intent intent = new Intent(Intent.ACTION_LOCALE_CHANGED);
+        SubscriptionInfo subscriptionInfo = new SubscriptionInfo.Builder().setId(SUB_ID).build();
+        List<SubscriptionInfo> allSubInfos = new ArrayList<>();
+        allSubInfos.add(subscriptionInfo);
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(allSubInfos);
+        StatusBarNotification statusBarNotification = getStatusBarNotification(SUB_ID,
+                NetworkChangeNotification.NETWORK_PROTECTION_2G_OFF);
+        StatusBarNotification[] notifications = {statusBarNotification};
+        when(mNotificationManager.getActiveNotifications()).thenReturn(notifications);
+
+        mNetworkChangeNotification.onReceive(mContext, intent);
+
+        verify(mUserManager, never()).isMainUser();
+        // Capture the notification it notifies and verify its fields.
+        ArgumentCaptor<Notification> captorNotification = ArgumentCaptor.forClass(
+                Notification.class);
+        verify(mNotificationManager).notify(
+                eq(NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + SUB_ID),
+                captorNotification.capture());
+        assertThat(captorNotification.getValue().contentIntent).isNotNull();
+    }
+
+    @Test
+    public void onReceive_withLocaleChanged_multipleSim() {
+        Intent intent = new Intent(Intent.ACTION_LOCALE_CHANGED);
+        SubscriptionInfo subscriptionInfo = new SubscriptionInfo.Builder().setId(SUB_ID).build();
+        SubscriptionInfo subscriptionInfo2 = new SubscriptionInfo.Builder().setId(SUB_ID_SECOND)
+                                                                           .build();
+        List<SubscriptionInfo> allSubInfos = new ArrayList<>();
+        allSubInfos.add(subscriptionInfo);
+        allSubInfos.add(subscriptionInfo2);
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(allSubInfos);
+        StatusBarNotification statusBarNotification = getStatusBarNotification(SUB_ID,
+                NetworkChangeNotification.NETWORK_PROTECTION_2G_OFF);
+        StatusBarNotification statusBarNotificationSecond = getStatusBarNotification(SUB_ID_SECOND,
+                NetworkChangeNotification.NETWORK_PROTECTION_2G_ON);
+        StatusBarNotification[] notifications = {statusBarNotification,
+                statusBarNotificationSecond};
+        when(mNotificationManager.getActiveNotifications()).thenReturn(notifications);
+
+        mNetworkChangeNotification.onReceive(mContext, intent);
+
+        verify(mUserManager, never()).isMainUser();
+        // Capture the notification it notifies and verify its fields.
+        ArgumentCaptor<Notification> captorNotification = ArgumentCaptor.forClass(
+                Notification.class);
+        verify(mNotificationManager).notify(
+                eq(NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + SUB_ID),
+                captorNotification.capture());
+        assertThat(captorNotification.getValue().contentIntent).isNotNull();
+        ArgumentCaptor<Notification> captorNotificationSecond = ArgumentCaptor.forClass(
+                Notification.class);
+        verify(mNotificationManager).notify(
+                eq(NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + SUB_ID_SECOND),
+                captorNotificationSecond.capture());
+        assertThat(captorNotificationSecond.getValue().contentIntent).isNotNull();
     }
 
     @Test
@@ -237,5 +307,16 @@ public final class NetworkChangeNotificationTest {
         assertThat(notification.getValue().extras.getCharSequence(
                 Notification.EXTRA_BIG_TEXT).toString()).isEqualTo(mFakeNotificationSummary);
         assertThat(notification.getValue().contentIntent).isNotNull();
+    }
+
+    private StatusBarNotification getStatusBarNotification(int subId, int networkProtection2G) {
+        Notification notification = new Notification();
+        Bundle bundle = new Bundle();
+        bundle.putInt(NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID_KEY,
+                networkProtection2G);
+        notification.extras = bundle;
+        return new StatusBarNotification("", "",
+                NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + subId, "", 0, 0,
+                notification, UserHandle.ALL, "", 0L);
     }
 }
