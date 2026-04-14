@@ -229,4 +229,8 @@
         <attr name="iconEnd" />
         <attr name="iconEndContentDescription" />
     </declare-styleable>
+
+    <declare-styleable name="TextReadingPreviewItem">
+        <attr name="android:enabled" />
+    </declare-styleable>
 </resources>

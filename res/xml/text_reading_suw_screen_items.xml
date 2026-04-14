@@ -19,6 +19,9 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:id="@+id/text_reading_in_suw">
 
+    <com.android.settings.accessibility.setupwizard.items.TextReadingPreviewItem
+        android:id="@+id/text_reading_preview_in_suw" />
+
     <SectionItem
         android:id="@+id/display_text_size_in_suw"
         android:title="@string/category_title_display_text_size">
