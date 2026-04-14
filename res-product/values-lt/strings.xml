@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Bendrinti įrenginio interneto ryšį per eternetą"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Bendrinti įrenginio interneto ryšį per eternetą"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Naudodami viešosios interneto prieigos tašką ir įrenginį kaip modemą galite teikti internetą kitiems įrenginiams duomenų ryšiu. Be to, programos gali sukurti viešosios interneto prieigos tašką ir bendrinti turinį su netoliese esančiais įrenginiais."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Naudodami viešosios interneto prieigos tašką ir įrenginį kaip modemą galite teikti internetą kitiems įrenginiams tinklo ryšiu. Be to, programos gali sukurti viešosios interneto prieigos tašką ir bendrinti turinį su netoliese esančiais įrenginiais."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Naudodami viešosios interneto prieigos tašką ir įrenginį kaip modemą galite teikti internetą kitiems įrenginiams „Wi-Fi“ arba mobiliųjų duomenų ryšiu. Be to, programos gali sukurti viešosios interneto prieigos tašką ir bendrinti turinį su netoliese esančiais įrenginiais."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Naudodami viešosios interneto prieigos tašką ir įrenginį kaip modemą galite teikti internetą kitiems įrenginiams tinklo ryšiu. Be to, programos gali sukurti viešosios interneto prieigos tašką ir bendrinti turinį su netoliese esančiais įrenginiais."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Apie planšetinį kompiuterį"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Apie telefoną"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Apie įrenginį"</string>

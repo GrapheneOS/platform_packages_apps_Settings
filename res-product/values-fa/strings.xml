@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"هم‌رسانی اتصال اینترنت دستگاه ازطریق اترنت"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"هم‌رسانی اتصال اینترنت دستگاه ازطریق اترنت"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"برای ارائه اینترنت به سایر دستگاه‌ها ازطریق اتصال داده، از نقطه اتصال و اشتراک‌گذاری اینترنت استفاده کنید. همچنین برنامه‌ها می‌توانند نقطه اتصالی ایجاد کنند تا محتوا را با دستگاه‌های اطراف هم‌رسانی کند."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"از نقطه اتصال و اشتراک‌گذاری اینترنت برای ارائه اینترنت به سایر دستگاه‌ها ازطریق برنامه‌های اتصال شبکه خود استفاده کنید. همچنین می‌توانید نقطه اتصالی ایجاد کنید تا محتوا را با دستگاه‌های اطراف هم‌رسانی کنید."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"‏برای ارائه اینترنت به سایر دستگاه‌ها ازطریق اتصال داده تلفن همراه یا Wi-Fi، از نقطه اتصال و اشتراک‌گذاری اینترنت استفاده کنید. برنامه‌ها نیز می‌توانند نقطه اتصالی ایجاد کنند تا محتوا را با دستگاه‌های اطراف هم‌رسانی کنند."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"از نقطه اتصال و اشتراک‌گذاری اینترنت برای ارائه اینترنت به سایر دستگاه‌ها ازطریق برنامه‌های اتصال شبکه خود استفاده کنید. همچنین می‌توانید نقطه اتصالی ایجاد کنید تا محتوا را با دستگاه‌های اطراف هم‌رسانی کنید."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"دربارهٔ رایانهٔ لوحی"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"درباره تلفن"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"درباره دستگاه"</string>

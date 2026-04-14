@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Partekatu gailuaren Interneteko konexioa Ethernet bidez"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Partekatu gailuaren Interneteko konexioa Ethernet bidez"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Erabili wifi-gunea eta konexioa partekatzea beste gailuei Interneteko konexioa emateko zure datu-konexioaren bidez. Halaber, aplikazioek wifi-guneak sor ditzakete, edukia inguruko gailuekin partekatzeko."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Erabili wifi-gunea eta konexioa partekatzea beste gailuei Interneteko konexioa emateko zure sareko konexioaren bidez. Halaber, aplikazioek wifi-guneak sor ditzakete, edukia inguruko gailuekin partekatzeko."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Erabili wifi-gunea eta konexioa partekatzeko aukera beste gailu batzuei Interneteko konexioa emateko wifi- edo datu-konexioaren bidez. Aplikazioek ere wifi-guneak sor ditzakete edukia inguruko gailuekin partekatzeko."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Erabili wifi-gunea eta konexioa partekatzea beste gailuei Interneteko konexioa emateko zure sareko konexioaren bidez. Halaber, aplikazioek wifi-guneak sor ditzakete, edukia inguruko gailuekin partekatzeko."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Tabletari buruz"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Telefonoari buruz"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Gailuari buruz"</string>

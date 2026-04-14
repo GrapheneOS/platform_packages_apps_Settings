@@ -416,7 +416,7 @@
     <string name="virtual_device_details_footer_title" product="tablet" msgid="1049988675804747535">"Ako zaboravite uređaj <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, on više neće biti povezan s ovim tabletom. Neka će se dopuštenja ukloniti, a neke aplikacije i stream aplikacije možda će prestati funkcionirati."</string>
     <string name="virtual_device_details_footer_title" product="device" msgid="7548402204973923744">"Ako zaboravite uređaj <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, on više neće biti povezan s ovim uređajem. Neka će se dopuštenja ukloniti, a neke aplikacije i stream aplikacije možda će prestati funkcionirati."</string>
     <string name="virtual_device_details_footer_title" product="desktop" msgid="7548402204973923744">"Ako zaboravite uređaj <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, on više neće biti povezan s ovim uređajem. Neka će se dopuštenja ukloniti, a neke aplikacije i stream aplikacije možda će prestati funkcionirati."</string>
-    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"Dopusti beskontaktna plaćanja samo kad je zaslon otključan"</string>
+    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"Dopustite beskontaktna plaćanja samo kad je zaslon otključan"</string>
     <string name="wifi_add_app_single_network_summary" product="default" msgid="7742934005022827107">"Aplikacija <xliff:g id="APPNAME">%1$s</xliff:g> želi spremiti mrežu na vaš telefon"</string>
     <string name="wifi_add_app_single_network_summary" product="tablet" msgid="93466057231937113">"Aplikacija <xliff:g id="APPNAME">%1$s</xliff:g> želi spremiti mrežu na vaš tablet"</string>
     <string name="wifi_add_app_single_network_summary" product="desktop" msgid="2116663141004049983">"<xliff:g id="APPNAME">%1$s</xliff:g> želi spremiti mrežu na vaš uređaj"</string>
@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"DIjeljenje internetske veze uređaja putem etherneta"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"DIjeljenje internetske veze uređaja putem etherneta"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Pomoću žarišne točke i modemskog povezivanja drugi se uređaji mogu povezati s internetom putem podatkovne veze vašeg uređaja. Žarišnu točku mogu izraditi i aplikacije radi dijeljenja sadržaja s uređajima u blizini."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Pomoću žarišne točke i modemskog povezivanja drugi se uređaji mogu povezati s internetom putem mrežne veze vašeg uređaja. Žarišnu točku mogu izraditi i aplikacije radi dijeljenja sadržaja s uređajima u blizini."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Pomoću žarišne točke i modemskog povezivanja drugi se uređaji mogu povezati s internetom putem vašeg Wi-Fija ili podatkovne veze vašeg mobilnog uređaja. Žarišnu točku mogu izraditi i aplikacije radi dijeljenja sadržaja s uređajima u blizini."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Pomoću žarišne točke i modemskog povezivanja drugi se uređaji mogu povezati s internetom putem mrežne veze vašeg uređaja. Žarišnu točku mogu izraditi i aplikacije radi dijeljenja sadržaja s uređajima u blizini."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"O tabletu"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"O telefonu"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"O uređaju"</string>
@@ -691,7 +689,7 @@
     <string name="activity_not_found" product="desktop" msgid="2440711947892938614">"Aplikacija nije instalirana na vašem uređaju."</string>
     <string name="notification_listener_security_warning_summary" product="default" msgid="6430760593378501603">"Aplikacija <xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> moći će čitati sve obavijesti, uključujući osobne podatke, na primjer imena kontakata, fotografije i tekstove poruka koje primate. Aplikacija će moći i odgoditi ili odbaciti obavijesti ili poduzeti radnje povezane s gumbima u obavijestima, uključujući odgovaranje na telefonske pozive. \n\nAplikacija će također moći uključiti ili isključiti značajku Ne uznemiravaj i promijeniti povezane postavke."</string>
     <string name="notification_listener_security_warning_summary" product="desktop" msgid="4220921495800674165">"Aplikacija <xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> moći će čitati sve obavijesti, uključujući osobne podatke, na primjer imena kontakata, fotografije i tekstove poruka koje primate. Aplikacija će moći i odgoditi ili odbaciti obavijesti ili poduzeti radnje povezane s gumbima u obavijestima. \n\nAplikacija će također moći uključiti ili isključiti značajku Ne uznemiravaj i promijeniti povezane postavke."</string>
-    <string name="notif_type_ongoing_summary" product="default" msgid="4609736750050399900">"Obavijesti o aktivnosti u pozadini iz aplikacija koje se upotrebljavaju, uključujući navigaciju, telefonske pozive i ostalo"</string>
+    <string name="notif_type_ongoing_summary" product="default" msgid="4609736750050399900">"Komunikacija u stvarnom vremenu iz aktivnih aplikacija, uključujući navigaciju, pozive i ostalo"</string>
     <string name="notif_type_ongoing_summary" product="desktop" msgid="2095885335561216334">"Obavijesti o aktivnosti u pozadini iz aplikacija koje se upotrebljavaju, uključujući navigaciju i ostalo"</string>
     <string name="usb_default_info" product="default" msgid="3102841746337088387">"Te će se postavke primjenjivati kada je povezan drugi uređaj, a vaš je telefon otključan. Povežite se samo s pouzdanim uređajima."</string>
     <string name="usb_default_info" product="desktop" msgid="4425262755067415698">"Te će se postavke primjenjivati kada je povezan drugi uređaj, a ovaj je uređaj otključan. Povežite se samo s pouzdanim uređajima."</string>
@@ -754,7 +752,7 @@
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Koristi otključavanje pomoću lica za"</string>
     <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"Kada se otključava licem"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"Kada se otključava pomoću lica"</string>
-    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Kada se otključava licem u aplikacijama, uvijek zahtijevaj dodatnu potvrdu"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Kada se u aplikacijama koristi otključavanje licem, uvijek je potrebna dodatna potvrda"</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Kada se otključava pomoću lica u aplikacijama, uvijek zahtijevaj dodatnu potvrdu"</string>
     <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"Postavite otključavanje licem"</string>
     <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"Postavite otključavanje pomoću lica"</string>

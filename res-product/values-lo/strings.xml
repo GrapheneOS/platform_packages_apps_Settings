@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"ແບ່ງປັນການເຊື່ອມຕໍ່ອິນເຕີເນັດຂອງອຸປະກອນຜ່ານອີເທີເນັດ"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"ແບ່ງປັນການເຊື່ອມຕໍ່ອິນເຕີເນັດຂອງອຸປະກອນຜ່ານອີເທີເນັດ"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"ໃຊ້ຮັອດສະປອດ ແລະ ການປ່ອຍສັນຍານເພື່ອສະໜອງອິນເຕີເນັດໃຫ້ອຸປະກອນອື່ນຜ່ານການເຊື່ອມຕໍ່ຂໍ້ມູນຂອງທ່ານ. ແອັບຕ່າງໆຍັງສາມາດສ້າງຮັອດສະປອດເພື່ອແບ່ງປັນເນື້ອຫາກັບອຸປະກອນທີ່ຢູ່ໃກ້ຄຽງໄດ້ນຳ."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"ໃຊ້ຮັອດສະປອດ ແລະ ການປ່ອຍສັນຍານເພື່ອໃຫ້ອຸປະກອນອື່ນໆໃຊ້ອິນເຕີເນັດຈາກການເຊື່ອມຕໍ່ເຄືອຂ່າຍຂອງທ່ານ. ແອັບຍັງສາມາດສ້າງຮັອດສະປອດເພື່ອແບ່ງປັນເນື້ອຫາກັບອຸປະກອນທີ່ຢູ່ໃກ້ຄຽງໄດ້ນຳ."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"ໃຊ້ຮັອດສະປອດ ແລະ ການປ່ອຍສັນຍານເພື່ອສະໜອງອິນເຕີເນັດໃຫ້ກັບອຸປະກອນອື່ນຜ່ານການເຊື່ອມຕໍ່ Wi‑Fi ຫຼື ອິນເຕີເນັດມືຖືຂອງທ່ານ. ແອັບສາມາດສ້າງຮັອດສະປອດເພື່ອແບ່ງປັນເນື້ອຫາກັບອຸປະກອນທີ່ຢູ່ໃກ້ຄຽງໄດ້ນຳ."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"ໃຊ້ຮັອດສະປອດ ແລະ ການປ່ອຍສັນຍານເພື່ອໃຫ້ອຸປະກອນອື່ນໆໃຊ້ອິນເຕີເນັດຈາກການເຊື່ອມຕໍ່ເຄືອຂ່າຍຂອງທ່ານ. ແອັບຍັງສາມາດສ້າງຮັອດສະປອດເພື່ອແບ່ງປັນເນື້ອຫາກັບອຸປະກອນທີ່ຢູ່ໃກ້ຄຽງໄດ້ນຳ."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"ກ່ຽວກັບແທັບເລັດ"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"ກ່ຽວກັບໂທລະສັບ"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"ກ່ຽວກັບອຸປະກອນ"</string>

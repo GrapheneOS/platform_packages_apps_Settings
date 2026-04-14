@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Partager la connexion Internet de l\'appareil par Ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Partager la connexion Internet de l\'appareil par Ethernet"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Utilisez un point d\'accès et le partage de connexion pour fournir un accès à Internet à d\'autres appareils grâce à votre connexion de données. Les applis peuvent également créer un point d\'accès pour partager du contenu avec des appareils à proximité."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Utilisez un point d\'accès et le partage de connexion pour fournir un accès à Internet à d\'autres appareils via votre connexion réseau. Les applications peuvent également créer un point d\'accès pour partager du contenu avec des appareils à proximité."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Créez un point d\'accès et partagez votre connexion pour fournir Internet à d\'autres appareils via votre connexion Wi-Fi ou vos données mobiles. Les applis peuvent aussi créer un point d\'accès pour partager des contenus avec des appareils à proximité."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Utilisez un point d\'accès et le partage de connexion pour fournir un accès à Internet à d\'autres appareils via votre connexion réseau. Les applications peuvent également créer un point d\'accès pour partager du contenu avec des appareils à proximité."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"À propos de la tablette"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"À propos du téléphone"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"À propos de l\'appareil"</string>
@@ -754,7 +752,7 @@
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Reco. visage pour"</string>
     <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"Pour le déverrouillage par reconnaissance faciale"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"Pour le déverrouillage avec le visage"</string>
-    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Toujours confirmer le déverr. par reconnaissance faciale dans applis"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Toujours confirmer le déverrouillage par reconnaissance faciale dans les applis"</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Toujours confirmer le déverrouillage avec le visage dans applis"</string>
     <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"Configurer le déverr. par reco. faciale"</string>
     <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"Configurer le déverr. avec le visage"</string>

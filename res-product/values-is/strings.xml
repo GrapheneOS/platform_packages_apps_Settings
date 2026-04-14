@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Deila nettengingu tækisins í gegnum ethernet"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Deila nettengingu tækisins í gegnum ethernet"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Notaðu heitan reit og tjóðrun til að tengja önnur tæki við internetið í gegnum gagnatenginguna þína. Forrit geta einnig búið til heitan reit til að deila efni með nálægum tækjum."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Notaðu heitan reit og tjóðrun til að tengja önnur tæki við internetið í gegnum nettenginguna þína. Forrit geta einnig búið til heitan reit til að deila efni með nálægum tækjum."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Notaðu heitan reit og tjóðrun til að tengja önnur tæki við internetið í gegnum Wi-Fi eða farsímagagnatenginguna þína. Forrit geta einnig búið til heitan reit til að deila efni með nálægum tækjum."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Notaðu heitan reit og tjóðrun til að tengja önnur tæki við internetið í gegnum nettenginguna þína. Forrit geta einnig búið til heitan reit til að deila efni með nálægum tækjum."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Um spjaldtölvuna"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Um símann"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Um tækið"</string>

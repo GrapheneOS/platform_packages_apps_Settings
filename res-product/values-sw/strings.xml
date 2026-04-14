@@ -416,7 +416,7 @@
     <string name="virtual_device_details_footer_title" product="tablet" msgid="1049988675804747535">"Ukiondoa <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, haitahusishwa tena na kishikwambi hiki. Baadhi ya ruhusa zitaondolewa na huenda baadhi ya programu na huduma za kutiririsha programu zikaacha kufanya kazi."</string>
     <string name="virtual_device_details_footer_title" product="device" msgid="7548402204973923744">"Ukiondoa <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, haitahusishwa tena na kifaa hiki. Baadhi ya ruhusa zitaondolewa na huenda baadhi ya programu na huduma za kutiririsha programu zikaacha kufanya kazi."</string>
     <string name="virtual_device_details_footer_title" product="desktop" msgid="7548402204973923744">"Ukiondoa <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, haitahusishwa tena na kifaa hiki. Baadhi ya ruhusa zitaondolewa na huenda baadhi ya programu na huduma za kutiririsha programu zikaacha kufanya kazi."</string>
-    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"Ruhusu Malipo ya kielektroniki wakati tu skrini imefunguliwa"</string>
+    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"Ruhusu Malipo ya kielektroniki wakati skrini imefunguliwa pekee"</string>
     <string name="wifi_add_app_single_network_summary" product="default" msgid="7742934005022827107">"<xliff:g id="APPNAME">%1$s</xliff:g> inataka kuhifadhi mtandao kwenye simu yako"</string>
     <string name="wifi_add_app_single_network_summary" product="tablet" msgid="93466057231937113">"<xliff:g id="APPNAME">%1$s</xliff:g> inataka kuhifadhi mtandao kwenye kompyuta yako kibao"</string>
     <string name="wifi_add_app_single_network_summary" product="desktop" msgid="2116663141004049983">"<xliff:g id="APPNAME">%1$s</xliff:g> inataka kuhifadhi mtandao kwenye kifaa chako"</string>
@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Tumia kwa pamoja muunganisho wa intaneti kupitia Ethaneti"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Tumia kwa pamoja muunganisho wa intaneti kupitia Ethaneti"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Tumia mtandao pepe na huduma ya kusambaza mtandao ili uruhusu vifaa vingine vifikie intaneti kupitia muunganisho wako wa data. Programu zinaweza pia kubuni mtandao pepe ili kutuma maudhui kwenye vifaa vilivyo karibu."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Tumia mtandao pepe na huduma ya kusambaza mtandao ili uruhusu vifaa vingine vifikie intaneti kupitia muunganisho wako wa mtandao. Programu zinaweza pia kubuni mtandao pepe ili kutuma maudhui kwenye vifaa vilivyo karibu."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Tumia mtandaopepe na huduma ya kusambaza mtandao ili uvisambazie vifaa vingine intaneti kupitia muunganisho wa data wa simu au Wi-Fi. Programu pia zinaweza kuunda mtandaopepe ili kutuma na kupokea maudhui kutoka kwenye vifaa vilivyo karibu."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Tumia mtandao pepe na huduma ya kusambaza mtandao ili uruhusu vifaa vingine vifikie intaneti kupitia muunganisho wako wa mtandao. Programu zinaweza pia kubuni mtandao pepe ili kutuma maudhui kwenye vifaa vilivyo karibu."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"Kuhusu kishikwambi"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"Kuhusu simu"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"Kuhusu kifaa"</string>

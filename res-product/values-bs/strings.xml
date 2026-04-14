@@ -485,11 +485,9 @@
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"Dijelite internetsku vezu uređaja putem Etherneta"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"Dijelite internetsku vezu uređaja putem Etherneta"</string>
     <string name="tethering_footer_info" product="default" msgid="236251915039869478">"Koristite pristupnu tačku i dijeljenje internetske veze da omogućite internet drugim uređajima putem veze za prenos podataka. Aplikacije također mogu kreirati pristupnu tačku za dijeljenje sadržaja s uređajima u blizini."</string>
-    <!-- no translation found for tethering_footer_info (659811790993138866) -->
-    <skip />
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"Koristite pristupnu tačku i dijeljenje internetske veze da omogućite internet drugim uređajima putem mrežne veze. Aplikacije također mogu kreirati pristupnu tačku za dijeljenje sadržaja s uređajima u blizini."</string>
     <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"Koristite pristupnu tačku i dijeljenje internetske veze da omogućite internet drugim uređajima putem WiFi-ja ili prenosa podataka na mobilnoj mreži. Aplikacije također mogu kreirati pristupne tačke za dijeljenje sadržaja s uređajima u blizini."</string>
-    <!-- no translation found for tethering_footer_info_sta_ap_concurrency (2996293432652235846) -->
-    <skip />
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"Koristite pristupnu tačku i dijeljenje internetske veze da omogućite internet drugim uređajima putem mrežne veze. Aplikacije također mogu kreirati pristupnu tačku za dijeljenje sadržaja s uređajima u blizini."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"O tabletu"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"O telefonu"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"O uređaju"</string>
@@ -752,9 +750,9 @@
     <string name="security_settings_face_enroll_improve_face_alert_title" product="desktop" msgid="194826533308033819">"Postavite otključavanje licem"</string>
     <string name="security_settings_face_settings_use_face_category" product="default" msgid="6762864609006881666">"Koristi otključavanje licem za"</string>
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Koristi otključavanje licem za"</string>
-    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"Kada koristite otključavanje licem"</string>
-    <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"Kada koristite otključavanje licem"</string>
-    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Za korištenje otključavanja licem u aplikacijama uvijek se traži potvrda"</string>
+    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"Kada se koristi otključavanje licem"</string>
+    <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"Kada se koristi otključavanje licem"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Za korištenje otključavanja licem u aplikacijama uvijek se traži potvrda."</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Za korištenje otključavanja licem u aplikacijama uvijek se traži potvrda"</string>
     <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"Postavite otključavanje licem"</string>
     <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"Postavite otključavanje licem"</string>
