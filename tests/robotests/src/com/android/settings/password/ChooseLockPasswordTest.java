@@ -50,6 +50,7 @@ import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.View;
+import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.TextView;
 
@@ -67,6 +68,7 @@ import com.android.settings.testutils.shadow.ShadowUtils;
 import com.android.settings.widget.ScrollToParentEditText;
 import com.android.settingslib.widget.theme.flags.Flags;
 
+import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupdesign.GlifLayout;
 
 import org.junit.After;
@@ -619,6 +621,40 @@ public class ChooseLockPasswordTest {
         textView = (TextView)view.getLayoutManager().findViewByPosition(0);
 
         assertThat(textView.getCurrentTextColor()).isEqualTo(colorError);
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_CHOOSE_LOCK_PASSWORD_KEYBOARD_NAVIGATION)
+    public void testKeyboardNavigationFocusChain() {
+        ChooseLockPassword passwordActivity = setupActivityWithPinTypeAndDefaultPolicy();
+
+        ChooseLockPasswordFragment fragment = getChooseLockPasswordFragment(passwordActivity);
+        ScrollToParentEditText passwordEntry = passwordActivity.findViewById(R.id.password_entry);
+
+        // Enter a valid PIN to ensure the Next button is enabled and visible
+        passwordEntry.setText("12345678");
+        fragment.updateUi();
+
+        // Get the buttons from the layout's FooterBarMixin
+        GlifLayout layout = passwordActivity.findViewById(R.id.setup_wizard_layout);
+        FooterBarMixin mixin = layout.getMixin(FooterBarMixin.class);
+        Button secondaryButton = mixin.getSecondaryButtonView();
+        Button primaryButton = mixin.getPrimaryButtonView();
+
+        // Tab forward from the password entry should go to the secondary/clear button if visible
+        int nextFocusId = passwordEntry.getNextFocusForwardId();
+        if (secondaryButton != null && secondaryButton.getVisibility() == View.VISIBLE) {
+            assertThat(nextFocusId).isEqualTo(secondaryButton.getId());
+        } else if (primaryButton != null && primaryButton.getVisibility() == View.VISIBLE) {
+            assertThat(nextFocusId).isEqualTo(primaryButton.getId());
+        }
+
+        // Back button should go to the credential entry widget
+        View backButton = passwordActivity.findViewById(
+                com.google.android.setupdesign.R.id.sud_floating_back_button);
+        if (backButton != null) {
+            assertThat(backButton.getNextFocusForwardId()).isEqualTo(passwordEntry.getId());
+        }
     }
 
     private ChooseLockPassword setupActivityWithPinTypeAndDefaultPolicy() {
