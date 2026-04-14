@@ -137,18 +137,21 @@ constructor(
         private val previousMode: Mode,
         scope: CoroutineScope,
         private val onSuccess: (target: Mode, previous: Mode) -> Unit,
-        private val onFailure: (target: Mode, previous: Mode) -> Unit,
+        private val onFailure: (target: Mode, previous: Mode, lastSeen: Mode?) -> Unit,
     ) {
+        // The last display mode recorded from onDisplayUpdate during this mode change transaction
+        private var lastSeenMode: Mode? = null
+
         // Automatically start the "failure" timer upon creation
-        private val timeoutJob =
-            scope.launch {
-                delay(RESOLVING_MODE_CHANGE_WAIT_TIMEOUT.inWholeMilliseconds)
-                onFailure(targetMode, previousMode)
-            }
+        private val timeoutJob = scope.launch {
+            delay(RESOLVING_MODE_CHANGE_WAIT_TIMEOUT.inWholeMilliseconds)
+            onFailure(targetMode, previousMode, lastSeenMode)
+        }
 
         /** Checks if the current display mode matches target mode change */
         fun handleDisplayUpdate(display: DisplayDevice): Boolean {
             val displayMode = display.mode ?: return false
+            lastSeenMode = displayMode
 
             if (displayMode.modeId == targetMode.modeId) {
                 timeoutJob.cancel()
@@ -174,6 +177,12 @@ constructor(
     override fun onCleared() {
         super.onCleared()
         injector.unregisterDisplayListener(displayListener)
+        if (_uiState.value?.isApplying == true) {
+            logInfo("User exit settings page during applying, reverting mode change")
+            injector.resetUserPreferredDisplayMode(displayId)
+        }
+        pendingTransaction?.cancel()
+        pendingTransaction = null
     }
 
     private fun reloadData(display: DisplayDevice? = injector.getDisplay(displayId)) {
@@ -376,15 +385,40 @@ constructor(
                     )
                     _confirmationDialogEvent.value = ConfirmationDialogEvent(target, previous)
                 },
-                onFailure = { target, previous ->
-                    // Revert UI state, mode change request wasn't confirmed by DisplayManager to be
-                    // success. We treat request as rejected, and revert the UI states
+                onFailure = { target, previous, lastSeen ->
                     logWarn(
-                        "Active modeId ${previous.modeId} doesn't match with requested modeId " +
-                            "${previous.modeId} after timeout, reverting UI"
+                        "Active modeId ${lastSeen?.modeId} doesn't match with requested modeId " +
+                            "${target.modeId} after timeout (last seen mode: $lastSeen)"
                     )
                     pendingTransaction = null
-                    updateState { it.copy(isApplying = false, pendingMode = previous) }
+
+                    val convergedMode = lastSeen ?: previous
+                    if (!allowedModes.containsKey(convergedMode.modeId)) {
+                        allowedModes += (convergedMode.modeId to convergedMode)
+                    }
+
+                    if (convergedMode.modeId != previous.modeId) {
+                        logDebug(
+                            "Display converged to a different mode, showing confirmation dialog for: $convergedMode"
+                        )
+                        _confirmationDialogEvent.value =
+                            ConfirmationDialogEvent(convergedMode, previous)
+                        updateState {
+                            it.copy(
+                                pendingMode = convergedMode,
+                                refreshRateItems = buildRefreshRateItems(convergedMode),
+                            )
+                        }
+                    } else {
+                        logDebug("Mode didn't change, reverting UI state to: $previous")
+                        updateState {
+                            it.copy(
+                                isApplying = false,
+                                pendingMode = previous,
+                                refreshRateItems = buildRefreshRateItems(previous),
+                            )
+                        }
+                    }
                 },
             )
 
@@ -409,6 +443,7 @@ constructor(
                 it.copy(
                     pendingMode = previousMode,
                     currentActiveMode = previousMode,
+                    refreshRateItems = buildRefreshRateItems(previousMode),
                     isApplying = false,
                 )
             }
