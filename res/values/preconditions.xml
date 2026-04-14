@@ -179,10 +179,13 @@
     <string name="mouse_keys_unsupported" translatable="false">Mouse keys are not supported without a physical keyboard.</string>
     <string name="hearing_device_preset_control_preconditions" translatable="false">The hearing device must be connected and support preset control.</string>
     <string name="hearing_device_preset_control_value_preconditions" translatable="false">The selected preset must be one of the available programs supported by the hearing device.</string>
+    <string name="hearing_device_ambient_volume_control_preconditions" translatable="false">The hearing device must be connected and support ambient volume control.</string>
     <string name="hearing_device_control_unsupported" translatable="false">The requested control is not supported for this hearing device.</string>
     <string name="hearing_device_control_bt_address_missing" translatable="false">Bluetooth address parameter is missing.</string>
     <string name="hearing_device_control_device_not_found" translatable="false">The hearing device with the specified address was not found.</string>
     <string name="hearing_device_control_preset_not_found" translatable="false">The preset is not found on the hearing device.</string>
+    <string name="hearing_device_control_invalid_volume_range" translatable="false">The hearing device returned an invalid ambient volume range.</string>
+    <string name="hearing_device_control_invalid_volume" translatable="false">The hearing device returned an invalid ambient volume.</string>
     <string name="user_profile_enabled_precondition" translatable="false">The user profile must be enabled.</string>
     <string name="app_hibernation_available_precondition" translatable="false">App hibernation must be available on the device.</string>
     <string name="app_hibernation_available_hardware_unsupported" translatable="false">App hibernation is not available on this device.</string>
