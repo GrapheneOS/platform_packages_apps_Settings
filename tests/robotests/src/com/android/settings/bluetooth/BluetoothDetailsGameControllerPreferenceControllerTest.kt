@@ -30,8 +30,14 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceScreen
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.SubSettings
+import com.android.settings.SettingsActivity
+import com.android.settings.input.gamecontroller.GameControllerFragment
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.core.lifecycle.Lifecycle
+import kotlin.test.assertEquals
+import kotlin.test.assertFalse
+import kotlin.test.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -110,7 +116,7 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     fun isAvailable_isGamepad_returnsTrue() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
 
-        assert(controller.isAvailable)
+        assertTrue(controller.isAvailable)
     }
 
     @Test
@@ -118,7 +124,7 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     fun isAvailable_isJoystick_returnsTrue() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_JOYSTICK))
 
-        assert(controller.isAvailable)
+        assertTrue(controller.isAvailable)
     }
 
     @Test
@@ -126,7 +132,7 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     fun isAvailable_notGamepad_returnsFalse() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_MOUSE))
 
-        assert(!controller.isAvailable)
+        assertFalse(controller.isAvailable)
     }
 
     @Test
@@ -134,7 +140,7 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     fun isAvailable_featureFlagOff_returnsFalse() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
 
-        assert(!controller.isAvailable)
+        assertFalse(controller.isAvailable)
     }
 
     @Test
@@ -189,12 +195,22 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
         verify(context).startActivity(intentCaptor.capture())
 
         val capturedIntent = intentCaptor.value
-        assert(capturedIntent.action == Settings.ACTION_GAME_CONTROLLER_SETTINGS)
-        assert(
-            capturedIntent.getParcelableExtra(
+
+        assertEquals(Intent.ACTION_MAIN, capturedIntent.action)
+        assertEquals(
+            SubSettings::class.java.name,
+            capturedIntent.component!!.className,
+        )
+        assertEquals(
+            GameControllerFragment::class.java.name,
+            capturedIntent.getStringExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT),
+        )
+        val args = capturedIntent.getBundleExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS)!!
+        assertEquals(inputDevice.identifier,
+            args.getParcelable(
                 Settings.EXTRA_INPUT_DEVICE_IDENTIFIER,
                 InputDeviceIdentifier::class.java,
-            ) == inputDevice.identifier
+            )
         )
     }
 
@@ -224,7 +240,7 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
 
         controller.onInputDeviceRemoved(DEVICE_ID)
 
-        assert(!controller.isAvailable)
+        assertFalse(controller.isAvailable)
         verify(preferenceGroup).removeAll()
     }
 
@@ -237,7 +253,7 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
 
         controller.onInputDeviceRemoved(DEVICE_ID + 1)
 
-        assert(controller.isAvailable)
+        assertTrue(controller.isAvailable)
         verify(preferenceGroup, never()).removeAll()
     }
 

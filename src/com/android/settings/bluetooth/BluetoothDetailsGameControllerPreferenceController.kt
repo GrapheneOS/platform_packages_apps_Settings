@@ -16,8 +16,10 @@
 
 package com.android.settings.bluetooth
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
+import android.os.Bundle
 import android.hardware.input.InputManager
 import android.provider.Settings
 import android.view.InputDevice
@@ -25,6 +27,8 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceGroup
 import androidx.preference.PreferenceScreen
 import com.android.settings.R
+import com.android.settings.core.SubSettingLauncher
+import com.android.settings.input.gamecontroller.GameControllerFragment
 import com.android.settingslib.bluetooth.BluetoothUtils
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.core.AbstractPreferenceController
@@ -70,14 +74,15 @@ class BluetoothDetailsGameControllerPreferenceController(
 
     override fun onPreferenceClick(preference: Preference): Boolean {
         if (preference.key == KEY_GAME_CONTROLLER_SETTINGS_PREF) {
-            val intent =
-                Intent(Settings.ACTION_GAME_CONTROLLER_SETTINGS).apply {
-                    `package` = mContext.packageName
-                    inputDevice?.let {
-                        putExtra(Settings.EXTRA_INPUT_DEVICE_IDENTIFIER, it.identifier)
-                    }
-                }
-            mContext.startActivity(intent)
+            val args = Bundle().apply {
+                putParcelable(Settings.EXTRA_INPUT_DEVICE_IDENTIFIER, inputDevice?.identifier)
+            }
+
+            SubSettingLauncher(mContext)
+                .setSourceMetricsCategory(SettingsEnums.SETTINGS_GAME_CONTROLLER)
+                .setDestination(GameControllerFragment::class.java.name)
+                .setArguments(args)
+                .launch()
             return true
         }
         return false
