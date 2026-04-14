@@ -24,7 +24,6 @@ import android.icu.text.NumberFormat
 import android.os.Bundle
 import android.provider.Settings
 import android.provider.Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY
-import android.window.DesktopExperienceFlags
 import androidx.annotation.VisibleForTesting
 import androidx.lifecycle.ViewModelProvider
 import androidx.preference.ListPreference
@@ -251,10 +250,7 @@ open class SelectedDisplayPreferenceFragment(
     }
 
     private fun mirroringPreference(): MirrorPreference {
-        return MirrorPreference(
-                requireContext(),
-                DesktopExperienceFlags.ENABLE_DISPLAY_CONTENT_MODE_MANAGEMENT.isTrue(),
-            )
+        return MirrorPreference(requireContext())
             .apply {
                 setTitle(PrefInfo.DISPLAY_MIRRORING.titleResource)
                 key = PrefInfo.DISPLAY_MIRRORING.key
