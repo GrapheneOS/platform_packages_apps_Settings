@@ -36,8 +36,8 @@ public class ZenModeNewCustomFragment extends ZenModeEditNameIconFragmentBase {
     }
 
     @Override
-    public void onStart() {
-        super.onStart();
+    public void onResume() {
+        super.onResume();
         requireActivity().setTitle(R.string.zen_mode_new_custom_title);
     }
 
