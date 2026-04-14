@@ -70,6 +70,7 @@ import android.hardware.face.FaceManager;
 import android.hardware.face.FaceSensorPropertiesInternal;
 import android.hardware.fingerprint.Fingerprint;
 import android.hardware.fingerprint.FingerprintManager;
+import android.icu.util.ULocale;
 import android.net.ConnectivityManager;
 import android.net.LinkAddress;
 import android.net.LinkProperties;
@@ -146,6 +147,8 @@ import java.util.Set;
 public final class Utils extends com.android.settingslib.Utils {
 
     private static final String TAG = "Settings";
+
+    private static final char ARABIC_LETTER_MARK = '\u061C';
 
     public static final String FILE_PROVIDER_AUTHORITY = "com.android.settings.files";
 
@@ -1808,4 +1811,21 @@ public final class Utils extends com.android.settingslib.Utils {
                         .config_biometric_protected_package_names));
         return protectedPackageNames != null && protectedPackageNames.contains(packageName);
     }
+
+    /**
+     * Fixes the rendering of percentage values for locales using the Arabic script.
+     * Prepend the Arabic Letter Mark character to ensure the percentage sign
+     * is correctly placed on the visual left in RTL contexts.
+     */
+    public static String fixArabicPercentage(String str) {
+        if (str != null && !str.isEmpty()) {
+            ULocale ulocale = ULocale.forLocale(Locale.getDefault(Locale.Category.FORMAT));
+            String script = ULocale.addLikelySubtags(ulocale).getScript();
+            if ("Arab".equals(script)) {
+                return ARABIC_LETTER_MARK + str;
+            }
+        }
+        return str;
+    }
+
 }

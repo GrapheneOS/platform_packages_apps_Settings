@@ -65,18 +65,10 @@ public class LowStorageSlice implements CustomSliceable {
 
         // Generate Low storage Slice.
         final String freeSizeString = Formatter.formatFileSize(mContext, info.freeBytes);
+        String percentageString = NumberFormat.getPercentInstance().format(usedPercentage);
 
-        final String percentageString;
         if (Flags.storageSummaryPercentageAlignment()) {
-            // Use semantic deconstruction to ensure the percentage sign is
-            // correctly placed visually on the left for RTL languages like Persian.
-            final NumberFormat numberFormatter = NumberFormat.getIntegerInstance();
-            final int percentValue = (int) (usedPercentage * 100);
-            final String localizedDigits = numberFormatter.format(percentValue);
-            percentageString = mContext.getString(
-                    R.string.storage_percentage_format, localizedDigits);
-        } else {
-            percentageString = NumberFormat.getPercentInstance().format(usedPercentage);
+            percentageString = Utils.fixArabicPercentage(percentageString);
         }
 
         final ListBuilder listBuilder = new ListBuilder(mContext,
