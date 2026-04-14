@@ -1178,20 +1178,6 @@
         <item>either_charging_or_docked</item>
     </string-array>
 
-    <string-array name="when_to_start_hubmode_entries" translatable="false">
-        <item>@string/when_to_show_hubmode_never</item>
-        <item>@string/when_to_show_hubmode_charging</item>
-        <item>@string/when_to_show_hubmode_charging_and_upright</item>
-        <item>@string/when_to_show_hubmode_docked</item>
-    </string-array>
-
-    <string-array name="when_to_start_hubmode_values" translatable="false">
-        <item>never</item>
-        <item>while_charging</item>
-        <item>while_charging_and_upright</item>
-        <item>while_docked</item>
-    </string-array>
-
     <string-array name="low_light_display_behavior_entries" translatable="false">
         <item>@string/low_light_display_behavior_low_light_clock_dream</item>
     </string-array>

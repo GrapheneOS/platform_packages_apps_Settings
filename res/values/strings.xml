@@ -3950,20 +3950,6 @@
     <!-- Label for a 'beta' tag. [CHAR LIMIT=NONE] -->
     <string name="settings_beta_tag">Beta</string>
 
-    <!-- Title of a setting to control when to automatically show widgets on the lockscreen. [CHAR LIMIT=NONE] -->
-    <string name="when_to_auto_show_hubmode_title">When to automatically show</string>
-    <!-- Summary for when to automatically show hub mode (widgets on lockscreen): never  [CHAR LIMIT=100] -->
-    <string name="when_to_show_hubmode_never">Never</string>
-    <!-- Summary for when to automatically show hub mode (widgets on lockscreen): charging  [CHAR LIMIT=100] -->
-    <string name="when_to_show_hubmode_charging">While charging</string>
-    <!-- Summary for when to automatically show hub mode (widgets on lockscreen): upright and charging  [CHAR LIMIT=100] -->
-    <string name="when_to_show_hubmode_charging_and_upright">While upright and charging</string>
-    <!-- Summary for when to automatically show hub mode (widgets on lockscreen): docked and charging [CHAR LIMIT=100] -->
-    <string name="when_to_show_hubmode_docked">While docked and charging</string>
-
-    <!-- Title of toggle preference in glanceable hub "when to start" screen to restrict to starting only when charging wirelessly [CHAR LIMIT=NONE] -->
-    <string name="hub_restrict_to_wireless_charging_title">Restrict to wireless charging</string>
-
     <!-- APN Settings -->
     <!-- APN settings screen title -->
     <string name="apn_settings">APNs</string>

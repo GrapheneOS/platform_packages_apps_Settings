@@ -33,11 +33,6 @@
         android:title="@string/widgets_on_lockscreen_title"
         settings:controller="com.android.settings.display.WidgetsOnLockscreenMainPreferenceController"/>
 
-    <Preference
-        android:key="when_to_start_hubmode"
-        android:title="@string/when_to_auto_show_hubmode_title"
-        android:fragment="com.android.settings.communal.WhenToStartHubPicker"
-        settings:controller="com.android.settings.communal.WhenToStartHubPreferenceController" />
 
     <com.android.settingslib.widget.FooterPreference
         android:key="footer_pref"
