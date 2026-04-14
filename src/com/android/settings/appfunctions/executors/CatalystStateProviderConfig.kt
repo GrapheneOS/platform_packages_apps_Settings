@@ -189,6 +189,7 @@ import com.android.settings.notification.SpatialAudioApiScreen
 import com.android.settings.notification.app.AppNotificationSettingsApiScreen
 import com.android.settings.notification.app.ConversationListApiScreen
 import com.android.settings.notification.modes.ZenModeApiScreen
+import com.android.settings.notification.modes.ZenModeNewCustomApiScreen
 import com.android.settings.notification.modes.ZenModesListScreen
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
@@ -681,6 +682,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = ZenModeApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = ZenModeNewCustomApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardScreen.KEY),

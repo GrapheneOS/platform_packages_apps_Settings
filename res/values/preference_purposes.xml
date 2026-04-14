@@ -794,6 +794,9 @@
     <!-- Notifications > Bundles (soon Notifications > Intelligence > Organizer > Bundles). -->
     <string name="notification_bundles_purpose" translatable="false">Allows users to configure whether and how notifications should be automatically categorized and bundled (as Promotions, News, Social, etc).</string>
 
+    <!-- Modes -->
+    <string name="modes_new_custom_purpose" translatable="false">Allows users to create new custom Modes (to control interruptions such as notifications in a similar way to built-in modes such as Do Not Disturb, Bedtime, etc). They can be set to trigger on a fixed weekly schedule or by calendar events.</string>
+
     <!-- Stylus -->
     <string name="api_stylus_screen_purpose" translatable="false">Allows configuring behavior and viewing details for a specific connected stylus, including enabling handwriting in text fields and managing physical button presses.</string>
     <string name="api_stylus_device_input_id_purpose" translatable="false">The unique input device identifier representing the specific connected stylus to be configured.</string>
