@@ -15651,4 +15651,15 @@
     <!-- Search keywords for Human interface device access setting -->
     <string name="keywords_access_hid">hid, human, access, device</string>
     <!-- Access HID end -->
+
+    <!-- Manage Peripheral Customization start -->
+    <!-- Title of manage peripheral customization screen for input peripheral devices [CHAR LIMIT=40] -->
+    <string name="peripheral_customization_page_title">Manage peripheral customization</string>
+    <!-- Label for a setting that controls whether an app can manage customization for input peripheral devices [CHAR LIMIT=NONE] -->
+    <string name="peripheral_customization_switch_title">Allow app to customize the peripheral</string>
+    <!-- A description for a setting that controls whether an app can manage customization for input peripheral devices [CHAR LIMIT=NONE] -->
+    <string name="peripheral_customization_description">This permission allows the app to customize key and button functionalities of peripherals.</string>
+    <!-- Search keywords for manage peripheral customization setting for input peripheral devices -->
+    <string name="keywords_peripheral_customization">keyboard, mouse, peripheral, customization</string>
+    <!-- Manage Peripheral Customization end -->
 </resources>

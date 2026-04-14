@@ -87,5 +87,12 @@ object SpecialAppAccessPageProvider : SettingsPageProvider {
                         .build()
                 )
             }
+            .runIfPeripheralCustomizationEnabled {
+                plus(
+                    PeripheralCustomizationAppListProvider.buildAppListInjectEntry()
+                        .setLink(fromPage = owner)
+                        .build()
+                )
+            }
     }
 }
