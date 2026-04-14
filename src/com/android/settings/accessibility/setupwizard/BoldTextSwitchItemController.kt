@@ -22,24 +22,21 @@ import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoi
 import com.android.settings.accessibility.textreading.ui.BoldTextPreference
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.SwitchItem
 
 /** Controller for the bold text switch item in the Accessibility Setup Wizard. */
 class BoldTextSwitchItemController(
     private val context: Context,
-    item: Item,
+    item: SwitchItem,
     private val boldTextDataStore: KeyValueStore =
         BoldTextPreference(context, EntryPoint.SUW_VISION_SETTINGS, true).storage(context),
-) : BaseItemController(item) {
+) : BaseItemController<SwitchItem>(item) {
 
     private var boldTextObserver: KeyedObserver<String>? = null
 
-    override fun bindData(item: Item) {
-        if (item is SwitchItem) {
-            item.isChecked = boldTextDataStore.getBoolean(BoldTextPreference.KEY) ?: false
-            item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
-        }
+    override fun bindData(item: SwitchItem) {
+        item.isChecked = boldTextDataStore.getBoolean(BoldTextPreference.KEY) ?: false
+        item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
     override fun onStart() {
@@ -58,8 +55,7 @@ class BoldTextSwitchItemController(
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
-        val switchItem = targetItem as? SwitchItem ?: return
-        updateDataStore(!switchItem.isChecked)
+        updateDataStore(!targetItem.isChecked)
     }
 
     private fun updateDataStore(value: Boolean) {

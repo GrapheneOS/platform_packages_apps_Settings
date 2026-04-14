@@ -20,16 +20,16 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.settings.R
+import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
-import com.google.android.setupdesign.items.Item
 
 /**
  * Controller for the Color Inversion shortcut two target item in the Accessibility Setup Wizard.
  */
 class ColorInversionShortcutTwoTargetItemController(
     context: Context,
-    item: Item,
+    item: TwoTargetItem,
     metadata: AccessibilityShortcutPreference,
     dataStore: KeyValueStore,
 ) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore) {
@@ -39,7 +39,10 @@ class ColorInversionShortcutTwoTargetItemController(
     companion object {
         private const val KEY = "color_inversion_shortcut_key"
 
-        fun create(context: Context, item: Item): ColorInversionShortcutTwoTargetItemController {
+        fun create(
+            context: Context,
+            item: TwoTargetItem,
+        ): ColorInversionShortcutTwoTargetItemController {
             val metadata =
                 AccessibilityShortcutPreference(
                     context = context,

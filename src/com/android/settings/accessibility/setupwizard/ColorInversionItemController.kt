@@ -24,7 +24,7 @@ import com.google.android.setupdesign.items.Item
 
 /** Controller for the color inversion item in the Accessibility Setup Wizard. */
 class ColorInversionItemController(private val context: Context, item: Item) :
-    BaseItemController(item) {
+    BaseItemController<Item>(item) {
 
     override fun bindData(item: Item) {
         item.isVisible = isAvailable()

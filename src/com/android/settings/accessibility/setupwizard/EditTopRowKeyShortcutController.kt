@@ -21,12 +21,11 @@ import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.accessibility.shortcuts.ui.TopRowKeyShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the edit top row key shortcut item in the Accessibility Setup Wizard. */
 class EditTopRowKeyShortcutController(
     context: Context,
-    item: Item,
+    item: IllustrationCheckBoxItem,
     private val metadata: TopRowKeyShortcutPreference,
     dataStore: KeyValueStore,
 ) : BaseShortcutController(context, item, dataStore, KEY) {
@@ -45,7 +44,7 @@ class EditTopRowKeyShortcutController(
         @JvmStatic
         fun create(
             context: Context,
-            item: Item,
+            item: IllustrationCheckBoxItem,
             targets: Set<String>,
         ): EditTopRowKeyShortcutController {
             val metadata = TopRowKeyShortcutPreference(context, targets)

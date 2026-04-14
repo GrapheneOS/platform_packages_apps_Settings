@@ -30,16 +30,18 @@ class BrightnessLevelItemController(
     item: Item,
     private val brightnessLevelDataStore: KeyValueStore =
         BrightnessLevelPreference().storage(context),
-) : BaseItemController(item) {
+) : BaseItemController<Item>(item) {
 
     private val brightnessLevelMetadata: BrightnessLevelPreference = BrightnessLevelPreference()
     private var brightnessObserver: KeyedObserver<String>? = null
 
-    override fun bindData(item: Item) = updateSummary()
+    override fun bindData(item: Item) {
+        item.summary = brightnessLevelMetadata.getSummary(context)
+    }
 
     override fun onStart() {
         super.onStart()
-        val observer = KeyedObserver<String> { _, _ -> updateSummary() }
+        val observer = KeyedObserver<String> { _, _ -> bindData(targetItem) }
         brightnessObserver = observer
 
         brightnessLevelDataStore.addObserver(
@@ -66,9 +68,5 @@ class BrightnessLevelItemController(
                 )
             activity.startActivityForResult(intent, 0, options.toBundle())
         }
-    }
-
-    private fun updateSummary() {
-        targetItem.summary = brightnessLevelMetadata.getSummary(context)
     }
 }

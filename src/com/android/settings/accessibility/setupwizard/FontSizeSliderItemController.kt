@@ -25,14 +25,13 @@ import com.android.settings.accessibility.textreading.ui.FontSizeDelegate
 import com.android.settings.accessibility.textreading.ui.FontSizePreference
 import com.android.settingslib.R as SettingsLibR
 import com.google.android.material.slider.Slider
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the font size slider item in the Accessibility Setup Wizard. */
 internal class FontSizeSliderItemController(
     private val context: Context,
-    item: Item,
+    item: SliderItem,
     private val metadata: FontSizePreference,
-) : BaseItemController(item) {
+) : BaseItemController<SliderItem>(item) {
 
     private val fontSizeDataStore = metadata.storage(context) as FontSizeDataStore
     private val fontSizes by lazy { fontSizeDataStore.fontSizeData.value.values }
@@ -47,8 +46,8 @@ internal class FontSizeSliderItemController(
         FontSizeDelegate(fontSizeDataStore = fontSizeDataStore, dataStoreKey = KEY)
     }
 
-    override fun bindData(item: Item) {
-        (item as? SliderItem)?.apply {
+    override fun bindData(item: SliderItem) {
+        item.apply {
             with(metadata) {
                 min = getMinValue(context)
                 max = getMaxValue(context)
@@ -87,7 +86,7 @@ internal class FontSizeSliderItemController(
 
         /** Creates a new instance of [FontSizeSliderItemController]. */
         @JvmStatic
-        fun create(context: Context, item: Item): FontSizeSliderItemController {
+        fun create(context: Context, item: SliderItem): FontSizeSliderItemController {
             val metadata =
                 FontSizePreference(
                     context,

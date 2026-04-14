@@ -19,16 +19,16 @@ package com.android.settings.accessibility.setupwizard
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.screenmagnification.ui.MagnificationFooterPreference
-import com.google.android.setupdesign.items.Item
+import com.android.settings.accessibility.setupwizard.items.FooterItem
 
 /** Controller for the Magnification footer item in the Accessibility Setup Wizard. */
-class MagnificationFooterItemController(private val context: Context, item: Item) :
-    BaseItemController(item) {
+class MagnificationFooterItemController(private val context: Context, item: FooterItem) :
+    BaseItemController<FooterItem>(item) {
 
     // helpResource = 0 avoids showing "Learn more" links in Setup Wizard flow
     private val magnificationFooterMetadata = MagnificationFooterPreference(helpResource = 0)
 
-    override fun bindData(item: Item) {
+    override fun bindData(item: FooterItem) {
         val title = magnificationFooterMetadata.getTitle(context)
         val intro = context.getString(magnificationFooterMetadata.introductionTitle)
         item.summary = title

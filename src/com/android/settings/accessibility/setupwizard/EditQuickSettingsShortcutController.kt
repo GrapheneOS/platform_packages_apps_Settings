@@ -21,12 +21,11 @@ import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.accessibility.shortcuts.ui.QuickSettingsShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the edit quick settings shortcut item in the Accessibility Setup Wizard. */
 class EditQuickSettingsShortcutController(
     context: Context,
-    item: Item,
+    item: IllustrationCheckBoxItem,
     private val metadata: QuickSettingsShortcutPreference,
     dataStore: KeyValueStore,
 ) : BaseShortcutController(context, item, dataStore, KEY) {
@@ -46,7 +45,7 @@ class EditQuickSettingsShortcutController(
         @JvmStatic
         fun create(
             context: Context,
-            item: Item,
+            item: IllustrationCheckBoxItem,
             targets: Set<String>,
         ): EditQuickSettingsShortcutController {
             val metadata = QuickSettingsShortcutPreference(context, targets)

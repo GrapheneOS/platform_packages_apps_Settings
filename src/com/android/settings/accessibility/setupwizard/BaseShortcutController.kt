@@ -21,29 +21,24 @@ import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
 
 /** Abstract controller for accessibility shortcut items in the Setup Wizard. */
 abstract class BaseShortcutController(
     protected val context: Context,
-    item: Item,
+    item: IllustrationCheckBoxItem,
     private val dataStore: KeyValueStore,
     private val preferenceKey: String,
-) : BaseItemController(item) {
+) : BaseItemController<IllustrationCheckBoxItem>(item) {
 
     private var shortcutObserver: KeyedObserver<String>? = null
 
     init {
-        (item as? IllustrationCheckBoxItem)?.setOnCheckedChangeListener { _, isChecked ->
-            updateDataStore(isChecked)
-        }
+        item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
-    override fun bindData(item: Item) {
-        if (item is IllustrationCheckBoxItem) {
-            updateItemVisuals(item)
-            item.isChecked = dataStore.getBoolean(preferenceKey) ?: false
-        }
+    override fun bindData(item: IllustrationCheckBoxItem) {
+        updateItemVisuals(item)
+        item.isChecked = dataStore.getBoolean(preferenceKey) ?: false
     }
 
     /** Subclasses should override this to set specific icons and summaries, etc. */
@@ -66,8 +61,7 @@ abstract class BaseShortcutController(
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
-        val checkBoxItem = targetItem as? IllustrationCheckBoxItem ?: return
-        updateDataStore(!checkBoxItem.isChecked)
+        updateDataStore(!targetItem.isChecked)
     }
 
     private fun updateDataStore(value: Boolean) {

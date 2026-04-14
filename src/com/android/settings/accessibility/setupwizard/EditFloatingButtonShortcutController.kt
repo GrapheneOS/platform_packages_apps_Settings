@@ -21,12 +21,11 @@ import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.accessibility.shortcuts.ui.FloatingButtonShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the edit floating button shortcut item in the Accessibility Setup Wizard. */
 class EditFloatingButtonShortcutController(
     context: Context,
-    item: Item,
+    item: IllustrationCheckBoxItem,
     private val metadata: FloatingButtonShortcutPreference,
     dataStore: KeyValueStore,
 ) : BaseShortcutController(context, item, dataStore, KEY) {
@@ -46,7 +45,7 @@ class EditFloatingButtonShortcutController(
         @JvmStatic
         fun create(
             context: Context,
-            item: Item,
+            item: IllustrationCheckBoxItem,
             targets: Set<String>,
         ): EditFloatingButtonShortcutController {
             val metadata = FloatingButtonShortcutPreference(context, targets)

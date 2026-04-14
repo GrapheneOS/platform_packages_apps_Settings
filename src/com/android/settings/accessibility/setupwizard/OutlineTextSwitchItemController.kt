@@ -22,13 +22,12 @@ import com.android.settings.accessibility.TextReadingPreferenceFragment
 import com.android.settings.accessibility.textreading.ui.OutlineTextPreference
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.SwitchItem
 
 /** Controller for the outline text switch item in the Accessibility Setup Wizard. */
 class OutlineTextSwitchItemController(
     private val context: Context,
-    item: Item,
+    item: SwitchItem,
     private val outlineTextDataStore: KeyValueStore =
         OutlineTextPreference(
                 context,
@@ -36,15 +35,13 @@ class OutlineTextSwitchItemController(
                 true,
             )
             .storage(context),
-) : BaseItemController(item) {
+) : BaseItemController<SwitchItem>(item) {
 
     private var outlineTextObserver: KeyedObserver<String>? = null
 
-    override fun bindData(item: Item) {
-        if (item is SwitchItem) {
-            item.isChecked = outlineTextDataStore.getBoolean(OutlineTextPreference.KEY) ?: false
-            item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
-        }
+    override fun bindData(item: SwitchItem) {
+        item.isChecked = outlineTextDataStore.getBoolean(OutlineTextPreference.KEY) ?: false
+        item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
     override fun onStart() {
@@ -63,8 +60,7 @@ class OutlineTextSwitchItemController(
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
-        val switchItem = targetItem as? SwitchItem ?: return
-        updateDataStore(!switchItem.isChecked)
+        updateDataStore(!targetItem.isChecked)
     }
 
     private fun updateDataStore(value: Boolean) {

@@ -20,19 +20,19 @@ import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Context
 import com.android.settings.R
 import com.android.settings.accessibility.extensions.getFeatureName
+import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
 import com.android.settings.accessibility.shared.ui.ShortcutFeatureNameProvider
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.PreferenceTitleProvider
-import com.google.android.setupdesign.items.Item
 
 /**
  * Controller for the Color Inversion shortcut two target item in the Accessibility Setup Wizard.
  */
 class AccessibilityServiceShortcutTwoTargetItemController(
     context: Context,
-    item: Item,
+    item: TwoTargetItem,
     metadata: AccessibilityShortcutPreference,
     dataStore: KeyValueStore,
 ) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore) {
@@ -44,7 +44,7 @@ class AccessibilityServiceShortcutTwoTargetItemController(
 
         fun create(
             context: Context,
-            item: Item,
+            item: TwoTargetItem,
             serviceInfo: AccessibilityServiceInfo,
         ): AccessibilityServiceShortcutTwoTargetItemController {
             val metricsCategory =

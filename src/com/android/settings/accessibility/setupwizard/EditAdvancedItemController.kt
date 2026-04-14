@@ -38,7 +38,7 @@ class EditAdvancedItemController(
     item: Item,
     private val metadata: AdvancedPreference,
     private val expandableStateProvider: () -> StateFlow<Boolean>,
-) : BaseItemController(item) {
+) : BaseItemController<Item>(item) {
 
     init {
         CoroutineScope(Dispatchers.Main).launch {

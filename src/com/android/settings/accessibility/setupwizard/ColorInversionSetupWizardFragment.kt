@@ -22,6 +22,9 @@ import android.view.View
 import android.view.ViewGroup
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils
+import com.android.settings.accessibility.setupwizard.items.FooterItem
+import com.android.settings.accessibility.setupwizard.items.IllustrationItem
+import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.items.RecyclerItemAdapter
@@ -29,22 +32,22 @@ import com.google.android.setupdesign.items.RecyclerItemAdapter
 /** Color inversion for Setup Wizard. */
 class ColorInversionSetupWizardFragment : BaseSetupWizardFragment() {
 
-    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController> =
+    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
         buildMap {
             val context = requireContext()
-            findItem(adapter, R.id.color_inversion_illustration_in_suw)?.let {
+            findItem<IllustrationItem>(adapter, R.id.color_inversion_illustration_in_suw)?.let {
                 put(
                     R.id.color_inversion_illustration_in_suw,
                     ColorInversionIllustrationItemController(context, it),
                 )
             }
-            findItem(adapter, R.id.color_inversion_shortcut_in_suw)?.let {
+            findItem<TwoTargetItem>(adapter, R.id.color_inversion_shortcut_in_suw)?.let {
                 put(
                     R.id.color_inversion_shortcut_in_suw,
                     ColorInversionShortcutTwoTargetItemController.create(context, it),
                 )
             }
-            findItem(adapter, R.id.color_inversion_footer_in_suw)?.let {
+            findItem<FooterItem>(adapter, R.id.color_inversion_footer_in_suw)?.let {
                 put(
                     R.id.color_inversion_footer_in_suw,
                     ColorInversionFooterItemController(context, it),

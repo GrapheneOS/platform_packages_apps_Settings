@@ -21,20 +21,18 @@ import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.colorinversion.ui.ColorInversionIllustrationPreference
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the color inversion illustration item in the Accessibility Setup Wizard. */
-class ColorInversionIllustrationItemController(private val context: Context, item: Item) :
-    BaseItemController(item) {
+class ColorInversionIllustrationItemController(
+    private val context: Context,
+    item: IllustrationItem,
+) : BaseItemController<IllustrationItem>(item) {
 
     private val colorInversionIllustrationMetadata = ColorInversionIllustrationPreference()
 
-    override fun bindData(item: Item) {
-        if (item is IllustrationItem) {
-            item.imageResId = R.raw.accessibility_color_inversion_banner
-            item.contentDescription =
-                colorInversionIllustrationMetadata.getContentDescription(context)
-        }
+    override fun bindData(item: IllustrationItem) {
+        item.imageResId = R.raw.accessibility_color_inversion_banner
+        item.contentDescription = colorInversionIllustrationMetadata.getContentDescription(context)
     }
 
     override fun onItemSelected(activity: FragmentActivity) {}

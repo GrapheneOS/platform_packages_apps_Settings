@@ -41,7 +41,6 @@ import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.never
-import org.mockito.kotlin.reset
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
@@ -54,7 +53,7 @@ class BrightnessLevelItemControllerTest {
 
     @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
 
-    private val mockItem = mock<Item>()
+    private val item = Item()
     private val mockDataStore = mock<KeyValueStore>()
     private val mockDisplay = mock<Display>()
     private val mockDisplayManager = mock<DisplayManager>()
@@ -70,7 +69,7 @@ class BrightnessLevelItemControllerTest {
                 on { display } doReturn mockDisplay
                 on { getSystemService(DisplayManager::class.java) } doReturn mockDisplayManager
             }
-            controller = BrightnessLevelItemController(spyActivity, mockItem, mockDataStore)
+            controller = BrightnessLevelItemController(spyActivity, item, mockDataStore)
         }
     }
 
@@ -128,11 +127,10 @@ class BrightnessLevelItemControllerTest {
         controller.onStart()
         verify(mockDataStore)
             .addObserver(eq(BrightnessLevelPreference.KEY), captor.capture(), any())
-        reset(mockItem)
 
         captor.firstValue.onKeyChanged(BrightnessLevelPreference.KEY, brightnessPercentage)
 
-        verify(mockItem).summary = expected
+        assertThat(item.summary).isEqualTo(expected)
     }
 
     @Test

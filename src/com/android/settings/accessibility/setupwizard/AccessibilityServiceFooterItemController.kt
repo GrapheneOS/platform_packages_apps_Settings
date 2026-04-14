@@ -21,14 +21,14 @@ import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.a11yservice.ui.A11yServiceFooterPreference
-import com.google.android.setupdesign.items.Item
+import com.android.settings.accessibility.setupwizard.items.FooterItem
 
 /** Controller for the accessibility service footer item in the Accessibility Setup Wizard. */
 class AccessibilityServiceFooterItemController(
     private val context: Context,
     serviceInfo: AccessibilityServiceInfo,
-    item: Item,
-) : BaseItemController(item) {
+    item: FooterItem,
+) : BaseItemController<FooterItem>(item) {
 
     private val accessibilityServiceFooterMetadata =
         A11yServiceFooterPreference(
@@ -38,7 +38,7 @@ class AccessibilityServiceFooterItemController(
             loadHtmlFooter = true,
         )
 
-    override fun bindData(item: Item) {
+    override fun bindData(item: FooterItem) {
         with(accessibilityServiceFooterMetadata) {
             val title = getTitle(context)
             val intro = getIntroductionTitle(context)

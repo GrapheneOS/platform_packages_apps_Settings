@@ -24,8 +24,8 @@ import androidx.annotation.IdRes
 import androidx.annotation.LayoutRes
 import androidx.fragment.app.Fragment
 import com.google.android.setupdesign.GlifRecyclerLayout
+import com.google.android.setupdesign.items.AbstractItemHierarchy
 import com.google.android.setupdesign.items.IItem
-import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
 
 /** Base fragment for Accessibility Setup Wizard screens that utilize a [GlifRecyclerLayout]. */
@@ -34,9 +34,9 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
 
     @get:IdRes abstract val glifLayoutId: Int
 
-    abstract fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController>
+    abstract fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>>
 
-    private var controllers: Map<Int, BaseItemController> = emptyMap()
+    private var controllers: Map<Int, BaseItemController<*>> = emptyMap()
 
     private var focusDelegate: SudRecyclerViewFocusDelegate? = null
 
@@ -67,7 +67,7 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
     }
 
     override fun onItemSelected(item: IItem) {
-        val itemId = (item as? Item)?.id ?: return
+        val itemId = (item as? AbstractItemHierarchy)?.getId() ?: return
         controllers[itemId]?.onItemSelected(requireActivity())
     }
 
@@ -81,6 +81,7 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
         controllers.values.forEach { it.onStop() }
     }
 
-    protected fun findItem(adapter: RecyclerItemAdapter, @IdRes id: Int): Item? =
-        adapter.findItemById(id)?.getItemAt(0) as? Item
+    @Suppress("UNCHECKED_CAST")
+    protected fun <T : IItem> findItem(adapter: RecyclerItemAdapter, @IdRes id: Int): T? =
+        adapter.findItemById(id)?.let { (it as? T) ?: (it.getItemAt(0) as? T) }
 }
