@@ -39,6 +39,7 @@ import com.android.settings.bluetooth.BluetoothSwitchPreferenceController;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.password.PasswordUtils;
 import com.android.settings.search.BaseSearchIndexProvider;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settings.widget.MainSwitchBarController;
 import com.android.settings.widget.SettingsMainSwitchBar;
 import com.android.settingslib.core.lifecycle.Lifecycle;
@@ -194,6 +195,11 @@ public class BluetoothDashboardFragment extends DashboardFragment {
                     raw.className = BluetoothDashboardFragment.class.getName();
                     result.add(raw);
                     return result;
+                }
+
+                @Override
+                protected boolean isPageSearchEnabled(Context context) {
+                    return !DesktopSettingsUtils.isTopLevelBluetoothEnabled();
                 }
             };
 

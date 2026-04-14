@@ -21,14 +21,19 @@ import static org.mockito.Mockito.spy;
 
 import android.content.Context;
 import android.nfc.NfcAdapter;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.SearchIndexableResource;
 
+import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowConnectivityManager;
 import com.android.settings.testutils.shadow.ShadowNfcAdapter;
 import com.android.settings.testutils.shadow.ShadowUserManager;
 import com.android.settingslib.drawer.CategoryKey;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.MockitoAnnotations;
@@ -36,13 +41,17 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
+import org.robolectric.shadows.ShadowSystemProperties;
+import org.robolectric.util.ReflectionHelpers;
 
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowUserManager.class,
-        ShadowConnectivityManager.class, ShadowNfcAdapter.class})
+        ShadowConnectivityManager.class, ShadowNfcAdapter.class, ShadowSystemProperties.class})
 public class AdvancedConnectedDeviceDashboardFragmentTest {
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private AdvancedConnectedDeviceDashboardFragment mFragment;
 
@@ -76,5 +85,31 @@ public class AdvancedConnectedDeviceDashboardFragmentTest {
     @Test
     public void testGetCategoryKey_returnCategoryDevice() {
         assertThat(mFragment.getCategoryKey()).isEqualTo(CategoryKey.CATEGORY_DEVICE);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    public void isPageSearchEnabled_topLevelBluetoothEnabled_returnsFalse() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true");
+
+        boolean enabled = (Boolean) ReflectionHelpers.callInstanceMethod(
+                AdvancedConnectedDeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER,
+                "isPageSearchEnabled",
+                ReflectionHelpers.ClassParameter.from(Context.class, mContext));
+
+        assertThat(enabled).isFalse();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    public void isPageSearchEnabled_topLevelBluetoothDisabled_returnsTrue() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "false");
+
+        boolean enabled = (Boolean) ReflectionHelpers.callInstanceMethod(
+                AdvancedConnectedDeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER,
+                "isPageSearchEnabled",
+                ReflectionHelpers.ClassParameter.from(Context.class, mContext));
+
+        assertThat(enabled).isTrue();
     }
 }
