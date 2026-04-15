@@ -23,18 +23,16 @@ import com.android.settingslib.RestrictedSwitchPreference
 const val MIRROR_SETTING = Settings.Secure.MIRROR_BUILT_IN_DISPLAY
 
 /** A switch preference which is backed by the MIRROR_BUILT_IN_DISPLAY global setting. */
-class MirrorPreference(context: Context, val contentModeEnabled: Boolean) :
+class MirrorPreference(context: Context) :
     RestrictedSwitchPreference(context) {
 
     override fun onClick() {
         super.onClick()
 
-        if (contentModeEnabled) {
-            Settings.Secure.putInt(
-                context.contentResolver,
-                MIRROR_SETTING,
-                if (isChecked()) 1 else 0,
-            )
-        }
+        Settings.Secure.putInt(
+            context.contentResolver,
+            MIRROR_SETTING,
+            if (isChecked()) 1 else 0,
+        )
     }
 }
