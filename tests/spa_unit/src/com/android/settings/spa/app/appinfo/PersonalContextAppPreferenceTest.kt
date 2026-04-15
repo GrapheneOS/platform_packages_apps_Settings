@@ -33,6 +33,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
+import org.mockito.kotlin.doAnswer
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
@@ -56,13 +57,13 @@ class PersonalContextAppPreferenceTest {
 
     private val personalContextManager = mock<PersonalContextManager>()
 
-    private val context =
-        mock<Context> {
-            on { getSystemService(eq(PersonalContextManager::class.java)) } doReturn
-                personalContextManager
-            on { resources } doReturn resources
-            on { getString(any()) } doReturn "string"
-        }
+    private val context: Context = mock {
+        on { getSystemService(eq(PersonalContextManager::class.java)) } doReturn
+            personalContextManager
+        on { resources } doReturn resources
+        on { getString(any()) } doReturn "string"
+        on { createContextAsUser(any(), any()) } doAnswer { it.mock as Context }
+    }
 
     private fun setContent() {
         rule.setContent {
