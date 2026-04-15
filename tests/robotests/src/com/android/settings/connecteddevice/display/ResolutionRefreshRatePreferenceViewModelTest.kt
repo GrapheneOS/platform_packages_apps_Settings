@@ -463,8 +463,7 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    fun isAllowed_withHighResActiveMode2560x1440_doesNotFilter1024x768_bug_496815734() {
-        // This test mimics Case 1 from b/496815734.
+    fun isAllowed_withHighResActiveMode2560x1440_doesNotFilter1024x768() {
         val displayId = 101
         val activeMode = Mode(1, 2560, 1440, 60f)
         val lowResMode = Mode(2, 1024, 768, 60f)
@@ -500,8 +499,7 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    fun isAllowed_withHighResActiveMode1920x1200_doesNotFilter1024x768_bug_496815734() {
-        // This test mimics Case 2 from b/496815734.
+    fun isAllowed_withHighResActiveMode1920x1200_doesNotFilter1024x768() {
         val displayId = 102
         val activeMode = Mode(1, 1920, 1200, 60f)
         val lowResMode = Mode(2, 1024, 768, 60f)
