@@ -752,7 +752,7 @@
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Používať odomykanie tvárou na"</string>
     <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"Pri používaní odomknutia tvárou"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"Pri používaní odomykania tvárou"</string>
-    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Pri používaní odomknutia tvárou v aplikáciách vždy vyžad. potvrdenie"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Pri odomykaní tvárou v aplikáciách vždy vyžadovať potvrdenie"</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Pri používaní odomykania tvárou v aplikáciách vždy vyžadovať potvrdenie"</string>
     <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"Nastavte odomknutie tvárou"</string>
     <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"Nastavte odomykanie tvárou"</string>
