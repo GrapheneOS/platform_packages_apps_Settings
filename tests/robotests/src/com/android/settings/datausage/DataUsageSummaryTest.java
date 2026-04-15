@@ -194,4 +194,16 @@ public class DataUsageSummaryTest {
 
         verify(mDataUsageSummary).finish();
     }
+
+    @Test
+    public void onCreate_hsuAppManagementFlagOn_doesNotFinish() {
+        // Verify that when headless system user mode is enabled, the settings page
+        // loads successfully for the system user to allow managing HSU apps' data usage.
+        ShadowUserManager.getShadow().setHeadlessSystemUserMode(true);
+        doReturn(false).when(mUserManager).isGuestUser();
+
+        mDataUsageSummary.onCreate(null);
+
+        verify(mDataUsageSummary, never()).finish();
+    }
 }
