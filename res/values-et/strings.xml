@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Vähenda häguefekte"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Muuda taust ja paneelid nähtavamaks"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Akusäästja tõttu ajutiselt keelatud"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Kasuta vähese valguse režiimi"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Valige, mida vähese valgusega režiimis kuvada"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Vähese valgusega kell"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Sees / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Väljas"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Sisestage SIM-i PIN-kood uuesti"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-koodid ei ühti. Kinnitage uus SIM-i PIN-kood."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Vale PIN-kood. Jäänud on # katse.}other{Vale PIN-kood. Jäänud on # katset.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Sisestage SIM-kaardi PIN-kood."</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Esimene SIM-kaardi pesa"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Teine SIM-kaardi pesa"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Kas kasutada <xliff:g id="CARRIER">%1$s</xliff:g> andmesidet?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Lukustuskuva vidinad"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Lemmikvidinatele juurdepääsemiseks pühkige lukustuskuvast vasakule. \n\nKui avate rakenduse vidina abil, peate kinnitama, et see olete teie. Samuti pidage meeles, et kõik saavad vidinaid vaadata."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beeta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Automaatne kuvamine"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Mitte kunagi"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Laadimise ajal"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Kui on püsti ja laeb"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Kui on dokitud ja laeb"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Luba ainult juhtmeta laadimise korral"</string>
     <string name="apn_settings" msgid="4295467389400441299">"Pääsupunktid (APN-id)"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Pääsupunkti muutmine"</string>
     <string name="apn_add" msgid="9069613192201630934">"Pääsupunkti lisamine"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Salvestatud seadmed"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Kuuldeseadme juhtimisvidinad"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Helid"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Meedia"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Märguanded"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Helid esitatakse kuuldeseadmete kaudu."</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Helid esitatakse seadme kõlari kaudu."</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Seadme üksikasjad"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Rakendused, millel on juurdepääs sellele seadmele"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Ühelgi rakendusel pole sellele seadmele juurdepääsu"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Eemalda rakenduse <xliff:g id="APP_NAME">%1$s</xliff:g> juurdepääsuluba seadmele <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Taustakontroll"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Ekraanil oleva teksti kasutamine"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Abirakendusele lubatakse juurdepääs ekraanil olevale tekstile"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Pole ühendatud"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Ühendus puudub"</string>
     <string name="apps_summary" msgid="4007416751775414252">"Installitud on <xliff:g id="COUNT">%1$d</xliff:g> rakendust"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> on kasutatud – <xliff:g id="FREE_SPACE">%2$s</xliff:g> on vaba"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tume teema, fondi suurus, eredus"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Keskmiselt on kasutusel <xliff:g id="USED_MEMORY">%1$s</xliff:g> mälu <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>-st"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Luba rakendusel tuvastada inimliidesega seadmeid (HID-sid)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Kui lubate juurdepääsu, võivad pahatahtlikud rakendused teie HID-sid ümber programmeerida, et teie süsteemi kahjustada. Näiteks võivad rakendused simuleerida teie klaviatuuri või hiire sisendeid, et juhtida teie süsteemi, kui see pole avatud. Juurdepääsu lubades veenduge, et rakendused oleksid usaldusväärsed."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, inimene, juurdepääs, seade"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

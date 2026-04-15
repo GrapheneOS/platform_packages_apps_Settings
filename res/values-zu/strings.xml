@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Yehlisa imiphumela yokufiphala"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Yenza ingemuva namaphaneli libe lula ukubonwa"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Kukhutshaziwe okwesikhashana ngenxa Yesilondolozi Sebhethri"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Sebenzisa imodi yokukhanya okuphansi"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Khetha ongakubonisa kumodi yokukhanya okuphansi"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Iwashi lokukhanya eliphansi"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Vuliwe / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Valiwe"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Faka kabusha Iphinikhodi yakho ye-SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Amaphinikhodi awafani. Qinisekisa Iphinikhodi entsha ye-SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Iphinikhodi okungeyona. Kusele umzamo ongu-#.}one{Iphinikhodi okungeyona. Kusele imizamo engu-#}other{Iphinikhodi okungeyona. Kusele imizamo engu-#}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Faka ikhodi Yephinikhodi ye-SIM card"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Isikhala sokuqala se-SIM card"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Isikhala sesibili se-SIM card"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Sebenzisa i-<xliff:g id="CARRIER">%1$s</xliff:g> yedatha yeselula?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Amawijethi ekukhiyeni isikrini"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Ukuze ufinyelele amawijethi akho ayintandokazi, swayiphela kwesokunxele ukusuka kokuthi Khiya Isikrini sakho. \n\nUma uvula i-app usebenzisa iwijethi, uzodinga ukuqinisekisa ukuthi uwena. Futhi khumbula ukuthi noma ubani angakwazi ukuwabuka."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Lapho kufanele kuboniswe ngokuzenzekelayo"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Akusoze"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Ngenkathi ishaja"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Ngenkathi iqondile futhi ishaja"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Ngenkathi ishuthekiwe futhi ishaja"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Ikhawulelwe ekushajeni okungenantambo"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Hlela indawo yokungena"</string>
     <string name="apn_add" msgid="9069613192201630934">"Faka iphoyinti lokufinyelela"</string>
@@ -2750,8 +2743,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Amadivayisi alondoloziwe"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Izilawuli zedivayisi yokuzwa"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Imisindo"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Imidiya"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Izaziso"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Imisindo izodlala ngezinsiza kuzwa"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Imisindo izodlala ngesipikha sedivayisi"</string>
@@ -4581,8 +4573,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Imininingwane yedivayisi"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Ama-app angafinyelela kule divayisi"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Awekho ama-app angafinyelela kule divayisi"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Susa imvume ye-<xliff:g id="APP_NAME">%1$s</xliff:g> yokufinyelela i-<xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Ukuhlola kwangasemuva"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Sebenzisa umbhalo kusukela kusikrini"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Vumela uhlelo lokusebenza lokusiza ukuthi lufinyelele kokuqukethwe kwesikrini njengombhalo"</string>
@@ -4698,8 +4689,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Akuxhunyiwe"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Akuxhunyiwe"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> izinhlelo zokusebenza ezifakiwe"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"U-<xliff:g id="PERCENTAGE">%1$s</xliff:g> usetshenzisiwe - u-<xliff:g id="FREE_SPACE">%2$s</xliff:g> uvulekile"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Itimu emnyama, usayizi wefonti, ukukhanya"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Okumaphakathi okungu-<xliff:g id="USED_MEMORY">%1$s</xliff:g> kokungu-<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> imemori esetshenzisiwe"</string>
@@ -6269,4 +6258,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Vumela i-app ukuthi ithole amadivayisi esixhumi esibonakalayo somuntu (ama-HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Uma uvumela ukufinyelela, ama-app anonya angase ahlele kabusha ama-HID akho ukuze ahlasele isistimu yakho. Ngokwesibonelo, ama-app angalingisa ikhibhodi yakho noma okokufaka kwemawusi ukuze alawule isistimu yakho uma ingavuliwe. Qiniseka ukuthi uwathembile ama-app uma uvumela ukufinyelela."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"fihla, umuntu, ukufinyelela, idivayisi"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

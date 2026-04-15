@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Անջատել շաղման էֆեկտները"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Ֆոնային տարրերն ու վահանակներն ավելի տեսանելի դարձնել"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Ժամանակավորապես անջատվել է մարտկոցի տնտեսման համար"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Օգտագործել թույլ լուսավորության ռեժիմը"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Ընտրեք, թե ինչ պետք է ցուցադրվի թույլ լուսավորության ռեժիմում"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Թույլ լուսավորությամբ ժամացույց"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Միացված է / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Անջատված է"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Նորից մուտքագրեք SIM քարտի PIN կոդը"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN կոդերն իրար չեն համապատասխանում։ Հաստատեք SIM քարտի նոր PIN կոդը։"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN-ը սխալ է: Մնաց # փորձ։}one{PIN-ը սխալ է: Մնաց # փորձ}other{PIN-ը սխալ է: Մնաց # փորձ։}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Մուտքագրեք SIM քարտի PIN կոդը"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Առաջին SIM քարտի բնիկ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Երկրորդ SIM քարտի բնիկ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Անցնե՞լ <xliff:g id="CARRIER">%1$s</xliff:g>-ի բջջային ինտերնետին"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Վիջեթներ կողպէկրանին"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Ձեր սիրելի վիջեթները բացելու համար կողպէկրանից մատը սահեցրեք ձախ։ \n\nՎիջեթի միջոցով հավելված բացելիս դուք պետք է հաստատեք ձեր ինքնությունը։ Նաև նկատի ունեցեք, որ ցանկացած մեկը կարող է դիտել վիջեթները։"</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Բետա"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Երբ ավտոմատ ցուցադրել"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Երբեք"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Լիցքավորման ընթացքում"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Երբ ուղղաձիգ դիրքով է և լիցքավորվում է"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Երբ դոկ-կայանում է և լիցքավորվում է"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Միայն անլար լիցքավորման ժամանակ"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN-ներ"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Խմբագրել մուտքի կետը"</string>
     <string name="apn_add" msgid="9069613192201630934">"Ավելացրեք մուտքի կետ"</string>
@@ -2598,7 +2591,7 @@
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_summary" msgid="9034532513972547720">"Թարմացնել էկրանի խոշորությունը ծրագրի տարանցումների վրա"</string>
     <string name="accessibility_power_button_ends_call_prerefence_title" msgid="8187306131979612144">"Սնուցման կոճակը ավարտում է զանգը"</string>
     <string name="dark_theme_version_category" msgid="3555549588764154187">"Տարբերակներ"</string>
-    <string name="dark_theme_timing_category" msgid="8115211396437085819">"Ժամադրոշմներ"</string>
+    <string name="dark_theme_timing_category" msgid="8115211396437085819">"Ժամեր"</string>
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"Ստանդարտ"</string>
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"Ստանդարտ մուգ թեմա"</string>
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Միացնում է մուգ թեման ձեր սարքում և հավելվածներում, որոնք աջակցում են այն։"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Պահված սարքեր"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Լսողական սարքի կառավարում"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Ձայներ"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Մեդիա"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Ծանուցումներ"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Ձայները կնվագարկվեն լսողական սարքերի միջոցով"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Ձայները կնվագարկվեն սարքի բարձրախոսի միջոցով"</string>
@@ -3779,7 +3771,7 @@
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Ձայնի ուժգնություն և թրթռոց"</string>
     <string name="media_volume_option_title" msgid="5966569685119475630">"Մուլտիմեդիա"</string>
     <string name="remote_media_volume_option_title" msgid="7907330631195715350">"Google Cast ձայնի ուժգնություն"</string>
-    <string name="call_volume_option_title" msgid="1461105986437268924">"Զրույց"</string>
+    <string name="call_volume_option_title" msgid="1461105986437268924">"Զանգի ձայնի բարձրություն"</string>
     <string name="alarm_volume_option_title" msgid="6398641749273697140">"Զարթուցիչ"</string>
     <string name="assistant_volume_option_title" msgid="7206008753384831048">"Օգնականի ձայնի ուժգնություն"</string>
     <string name="ring_volume_option_title" msgid="1520802026403038560">"Զանգեր և ծանուցումներ"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Տեղեկություններ սարքի մասին"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Հավելվածներ, որոնց հասանելի է այս սարքը"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Այս սարքը հասանելի չէ որևէ հավելվածի"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Հեռացնել <xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածի՝ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> սարքից օգտվելու թույլտվությունը"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Ֆոնային ստուգում"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Օգտվել էկրանի տեքստային բովանդակությունից"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Թույլ տալ օգնական հավելվածին օգտվել էկրանի տեքստային բովանդակությունից"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Միացած չէ"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Միացված չէ"</string>
     <string name="apps_summary" msgid="4007416751775414252">"Տեղադրված հավելվածներ՝ <xliff:g id="COUNT">%1$d</xliff:g>"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"Օգտագործված է՝ <xliff:g id="PERCENTAGE">%1$s</xliff:g>, ազատ է՝ <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Մուգ թեմա, տառաչափ, պայծառություն"</string>
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>-ից օգտագործվել է <xliff:g id="USED_MEMORY">%1$s</xliff:g>"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Թույլատրել հավելվածին հայտնաբերել HID սարքեր"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Եթե հասանելիություն տրամադրեք, վնասաբեր հավելվածները կարող են վերածրագրավորել HID սարքերը՝ ձեր համակարգը վտանգելու համար։ Օրինակ՝ հավելվածները կարող են նմանակել ստեղնաշարի կամ մկնիկի կառավարումը՝ ձեր համակարգը կառավարելու համար, երբ այն բացված չէ։ Համոզվեք, որ վստահում եք հավելվածներին, երբ տրամադրում եք HID սարքերը կառավարելու թույլտվություն։"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, մարդ, հասանելիություն, սարք"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

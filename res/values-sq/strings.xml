@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Zvogëlo efektet e turbullimit"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Bëji sfondet dhe panelet më të lehta për t\'i shikuar"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Çaktivizuar përkohësisht për shkak të \"Kursyesit të baterisë\""</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Përdor modalitetin e ndriçimit të ulët"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Zgjidh se çfarë do të shfaqet në modalitetin e ndriçimit të ulët"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Ora me ndriçim të ulët"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Aktiv / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Joaktiv"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Fut përsëri kodin PIN të kartës SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Kodet PIN nuk përputhen. Konfirmo kodin e ri PIN të kartës SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Kod PIN i gabuar. # përpjekje e mbetur.}other{Kod PIN i gabuar. # përpjekje të mbetura.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Fut një kod PIN për kartën SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Foleja e parë e kartës SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Foleja e dytë e kartës SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Do të përdorësh <xliff:g id="CARRIER">%1$s</xliff:g> për të dhënat celulare?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Miniaplikacionet në ekranin e kyçjes"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Për t\'u qasur te miniaplikacionet e tua të preferuara, rrëshqit shpejt majtas nga ekrani i kyçjes. \n\nKur hap një aplikacion duke përdorur një miniaplikacion, do të duhet të verifikosh që je ti. Ki parasysh gjithashtu që çdo person mund t\'i shikojë ato."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Kur të shfaqen automatikisht"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Asnjëherë"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Gjatë karikimit"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Kur është vertikal dhe në karikim"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Kur është në stacion dhe në karikim"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Kufizo në karikimin wireless"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN-të"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Redakto pikën e qasjes"</string>
     <string name="apn_add" msgid="9069613192201630934">"Shto pikën e qasjes"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Pajisjet e ruajtura"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Kontrollet e pajisjes së dëgjimit"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Tingujt"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Media"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Njoftimet"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Tingujt do të luhen nëpërmjet pajisjeve ndihmëse të dëgjimit"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Tingujt do të luhen nëpërmjet altoparlantit të pajisjes"</string>
@@ -4018,7 +4010,7 @@
     <string name="silent_notifications_status_bar" msgid="6113307620588767516">"Fshih njoftimet në heshtje në shiritin e statusit"</string>
     <string name="notification_pulse_title" msgid="8013178454646671529">"Drita me pulsim"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Privatësia"</string>
-    <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Kapërce ekranin e kyçjes"</string>
+    <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Anashkalo ekranin e kyçjes"</string>
     <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Pas shkyçjes, shko drejtpërdrejt tek ekrani i fundit i përdorur. Njoftimet nuk do të shfaqen në ekranin e kyçjes. Rrëshqit poshtë për t\'i parë."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Ekrani i kyçjes, ekrani i bllokimit, kapërce, anashkalo"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Kur profili i punës është i kyçur"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detajet e pajisjes"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplikacionet që mund të qasen në këtë pajisje"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nuk ka aplikacione që mund të qasen në këtë pajisje"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Hiq lejen për <xliff:g id="APP_NAME">%1$s</xliff:g> për t\'u qasur te <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Kontrolli i sfondit"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Përdor tekstin nga ekrani"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Lejo që aplikacioni i asistentit të qaset te përmbajtjet e ekranit si tekst"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Nuk është i lidhur"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Nuk është e lidhur"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> aplikacione të instaluara"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> hapësirë e përdorur - <xliff:g id="FREE_SPACE">%2$s</xliff:g> të lira"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema e errët, madhësia e fontit, ndriçimi"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Mesatarisht <xliff:g id="USED_MEMORY">%1$s</xliff:g> nga <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> memorie të përdorura"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Lejo që aplikacioni të zbulojë pajisjet për ndërveprim me përdoruesin (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Nëse lejon qasjen, aplikacionet keqdashëse mund t\'i riprogramojnë pajisjet HID për të komprometuar sistemin tënd. Për shembull, aplikacionet mund të simulojnë veprimet e tastierës ose të miut për të kontrolluar sistemin tënd kur ai nuk është i hapur. Sigurohu që u beson aplikacioneve kur lejon qasjen."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, njerëzore, qasje, pajisje"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

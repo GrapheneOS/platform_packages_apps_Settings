@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"නොපැහැදිලි කිරීමේ බලපෑම් අඩු කරන්න"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"පසුබිම් සහ පැනල දැකීම පහසු කරන්න"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"බැටරි සුරැකුම හේතුවෙන් තාවකාලිකව අබල කරන ලදි"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"අඩු ආලෝක ප්‍රකාරය භාවිත කරන්න"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"අඩු ආලෝක ප්‍රකාරයේ දී පෙන්විය යුතු දේ තෝරා ගන්න"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"අඩු ආලෝක ඔරලෝසුව"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ක්‍රියාත්මකයි / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ක්‍රියාවිරහිතයි"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ඔබේ SIM PIN නැවත ඇතුළු කරන්න"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN නොගැළපෙයි. නව SIM PIN අංකය තහවුරු කරන්න."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN වැරදියි. # උත්සාහයක් ඉතුරුයි.}one{PIN වැරදියි. උත්සාහයන් #ක් ඉතුරුයි.}other{PIN වැරදියි. උත්සාහයන් #ක් ඉතුරුයි.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM කාඩ්පත සඳහා PIN කේතයක් ඇතුළු කරන්න"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"පළමු SIM කාඩ්පත් කොටස"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"දෙවන SIM කාඩ්පත් කොටස"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ජංගම දත්ත සඳහා <xliff:g id="CARRIER">%1$s</xliff:g> භාවිත කරන්නේද?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"අගුළු තිරයෙහි විජට්"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"ඔබේ ප්‍රියතම විජට් වෙත ප්‍රවේශ වීමට, ඔබේ අගුළු තිරයෙන් වමට ස්වයිප් කරන්න. \n\nඔබ විජට් එකක් භාවිතයෙන් යෙදුමක් විවෘත කරන විට, ඒ ඔබ බව සත්‍යාපනය කිරීමට අවශ්‍ය වනු ඇත. එසේම ඕනෑම කෙනෙකුට ඒවා බැලිය හැකි බව මතක තබා ගන්න."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"බීටා"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"ස්වයංක්‍රීයව පෙන්විය යුත්තේ කෙවිට ද"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"කවදාවත් නෑ"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"ආරෝපණය වන අතරේ"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"කෙළින් තබා ආරෝපණය වන අතරේ"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"ඈදා ආරෝපණය වන අතරේ"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"රැහැන් රහිත ආරෝපණයට සීමා කරන්න"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"ප්‍රවේශ ස්ථානය සංස්කරණය"</string>
     <string name="apn_add" msgid="9069613192201630934">"ප්‍රවේශ ස්ථානය එක් කරන්න"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"සුරැකි උපාංග"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"ශ්‍රවණ උපාංග පාලනයන්"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ශබ්ද"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"මාධ්‍ය"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"දැනුම්දීම්"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"ශ්‍රවණ උපාංග හරහා ශබ්ද වාදනය වනු ඇත"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"උපාංග ස්පීකරය හරහා ශබ්ද වාදනය වනු ඇත"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"උපාංග විස්තර"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"මෙම උපාංගයට ප්‍රවේශ විය හැකි යෙදුම්"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"මෙම උපාංගයට ප්‍රවේශ විය හැකි යෙදුම් නොමැත"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="DEVICE_NAME">%2$s</xliff:g> වෙත ප්‍රවේශ වීමට <xliff:g id="APP_NAME">%1$s</xliff:g> සඳහා අවසරය ඉවත් කරන්න"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"පසුබිම් පරීක්ෂාව"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"තිරයේ ඇති පෙළ භාවිතා කරන්න"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"සහාය යෙදුමට තිර අන්තර්ගත පෙළ ලෙස ලබා ගැනීමට ඉඩ දෙන්න"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"සම්බන්ධ වී නොමැත"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"සම්බන්ධ නැති"</string>
     <string name="apps_summary" msgid="4007416751775414252">"යෙදුම් <xliff:g id="COUNT">%1$d</xliff:g>ක් ස්ථාපනය කරන ලදී"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> භාවිත කරන ලදී - <xliff:g id="FREE_SPACE">%2$s</xliff:g> හිස්ය"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"අඳුරු තේමාව, ෆොන්ට තරම, දීප්තිය"</string>
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> මතකයෙන් සාමාන්‍යයෙන් <xliff:g id="USED_MEMORY">%1$s</xliff:g>ක් භාවිත කෙරේ"</string>
@@ -5770,18 +5759,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G ජාල ආරක්ෂණය ක්‍රියාත්මකයි"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"ඔබට මෙය සැකසීම් තුළ ක්‍රියා විරහිත කළ හැක, නමුත් 2G අඩු ආරක්ෂිත වන අතර ඔබේ දත්ත අවදානමට ලක් විය හැක"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"සැකසීම්"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G ජාල ආරක්ෂණය ක්‍රියාවිරහිතයි"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"ඔබට මෙය නැවත ක්‍රියාත්මක කළ හැක, නමුත් හදිසි ඇමතුම් සම්බන්ධ නොවනු ඇත. ඔබේ වාහකයා 2G නොමැතිව හදිසි ඇමතුම් සඳහා සහය නොදක්වයි."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G ජාල ආරක්ෂණය ක්‍රියාත්මක කරන්න ද?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"ඔබට මෙය නැවත ක්‍රියාත්මක කළ හැක, නමුත් හදිසි ඇමතුම් සම්බන්ධ නොවනු ඇත. ඔබේ වාහකයා 2G නොමැතිව හදිසි ඇමතුම් සඳහා සහය නොදක්වයි."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"ඔබට හදිසි ඇමතුම් ගැනීමට නොහැකි විය හැක"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"ක්‍රියාත්මක කරන්න"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"සියලු සේවා"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"පසුරු ප්‍රවේශය පෙන්වන්න"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"යෙදුම් ඔබ පිටපත් කර ඇති පෙළ, රූප හෝ වෙනත් අන්තර්ගතයට ප්‍රවේශ වන විට පණිවිඩයක් පෙන්වන්න"</string>
@@ -5863,8 +5846,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{පසුගිය මාස # තුළ ස්ථාපනය කරන ලද යෙදුම්}one{පසුගිය මාස # තුළ ස්ථාපනය කරන ලද යෙදුම්}other{පසුගිය මාස # තුළ ස්ථාපනය කරන ලද යෙදුම්}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{මාස #කට පෙර ස්ථාපනය කර ඇති යෙදුම්}one{මාස #කට පෙර ස්ථාපනය කර ඇති යෙදුම්}other{මාස #කට පෙර ස්ථාපනය කර ඇති යෙදුම්}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"තිර ප්‍රවේශය"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"පුද්ගලික සන්දර්භ කළමනාකරු"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"ක්‍රියාශීලී උදවු ලබා ගැනීමට මෙම යෙදුමේ තිර අන්තර්ගතයට ප්‍රවේශයට ඉඩ දෙන්න"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"දර්ශන අනුපාතය"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"මෙම යෙදුම ඔබේ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> වෙත ගැළපෙන පරිදි නිර්මාණය කර නොමැති නම් එය බැලීමට නව දර්ශන අනුපාතයක් උත්සාහ කරන්න"</string>
@@ -6275,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"මිනිස් අතුරු මුහුණත් උපාංග (HIDs) සොයා ගැනීමට යෙදුමට ඉඩ දෙන්න"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ඔබ ප්‍රවේශයට ඉඩ දෙන්නේ නම්, අනිෂ්ට යෙදුම් ඔබේ පද්ධතිය අවදානමට ලක් කිරීමට ඔබේ HID නැවත වැඩසටහන්ගත කළ හැක. උදාහරණයක් ලෙස, යෙදුම් ඔබේ පද්ධතිය විවෘත නොවන විට එය පාලනය කිරීමට ඔබේ යතුරුපුවරු හෝ මූසික ආදාන අනුකරණය කළ හැක. ප්‍රවේශයට ඉඩ දෙන විට ඔබ යෙදුම් විශ්වාස කරන බව සහතික කර ගන්න."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"සැඟවුණු, මානව, ප්‍රවේශය, උපාංගය"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

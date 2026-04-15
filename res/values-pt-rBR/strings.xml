@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Reduzir efeitos de desfoque"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Facilita ver planos de fundo e painéis"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Desativado temporariamente pela economia de bateria"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Usar o Modo Pouca Luz"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Escolha o que vai aparecer no Modo Pouca Luz"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Relógio de pouca luz"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Ativado / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desativado"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Digite o PIN do chip de novo"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Os PINs não correspondem. Confirme o novo PIN do chip."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorreto. # tentativa restante.}one{PIN incorreto. # tentativa restante.}other{PIN incorreto. # tentativas restantes.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Digite um código PIN para o chip"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primeiro slot do chip"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segundo slot do chip"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Usar <xliff:g id="CARRIER">%1$s</xliff:g> para dados móveis?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgets na tela de bloqueio"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Para acessar seus widgets favoritos, deslize da direita para a esquerda na tela de bloqueio. \n\nAo abrir um app usando um widget, você precisará confirmar sua identidade. Além disso, não se esqueça de que qualquer pessoa pode ver os widgets."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Quando mostrar automaticamente"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Nunca"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Ao carregar"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Ao carregar na vertical"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Ao carregar na base"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Restringir ao carregamento sem fio"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Editar ponto de acesso"</string>
     <string name="apn_add" msgid="9069613192201630934">"Adicionar ponto de acesso"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Dispositivos salvos"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controles de aparelhos auditivos"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sons"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Mídia"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notificações"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Os sons vão tocar nos aparelhos auditivos"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Os sons vão tocar no alto-falante do dispositivo"</string>
@@ -3046,10 +3038,10 @@
     <string name="battery_saver_turn_on_automatically_never" msgid="6194649389871448663">"Nunca"</string>
     <string name="battery_saver_turn_on_automatically_pct" msgid="4294335680892392449">"com <xliff:g id="PERCENT">%1$s</xliff:g> de bateria"</string>
     <string name="battery_percentage" msgid="1779934245963043490">"Porcentagem da bateria"</string>
-    <string name="battery_percentage_description" msgid="2321465139126125541">"Mostra a porcentagem da bateria na barra de status"</string>
+    <string name="battery_percentage_description" msgid="2321465139126125541">"Mostra a porcentagem de bateria na barra de status"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Nível da bateria desde a última carga completa"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Nível da bateria nas últimas 24h"</string>
-    <string name="battery_app_usage" msgid="8976453608783133770">"Uso de apps desde a última carga completa"</string>
+    <string name="battery_app_usage" msgid="8976453608783133770">"Uso do app desde a última carga completa"</string>
     <string name="battery_app_usage_for_past_24" msgid="1234770810563940656">"Uso do app nas últimas 24h"</string>
     <string name="battery_system_usage" msgid="1395943945140097585">"Uso do sistema desde a última carga completa"</string>
     <string name="battery_system_usage_for_past_24" msgid="3341520273114616263">"Uso do sistema nas últimas 24h"</string>
@@ -3982,7 +3974,7 @@
     <string name="notification_intelligence_title" msgid="5107908098658839413">"Inteligência das notificações"</string>
     <string name="notification_intelligence_summary" msgid="2166340448797352206">"Resumos, organizador e outros recursos de IA"</string>
     <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Resumos, organizador e outros recursos de IA"</string>
-    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Usar a inteligência das notificações"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Usar recursos inteligentes de notificação"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"Organizador de Notificações"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Agrupar e destacar notificações"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Agrupar notificações de menor prioridade e destacar notificações urgentes"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detalhes do dispositivo"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Apps que podem acessar este dispositivo"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nenhum app pode acessar este dispositivo"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Remover a permissão de acesso do app <xliff:g id="APP_NAME">%1$s</xliff:g> ao <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Verificação em segundo plano"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Usar texto da tela"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Permite que o app assistivo acesse o conteúdo da tela como texto"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Não conectado"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Não conectado"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> apps instalados"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"Usado: <xliff:g id="PERCENTAGE">%1$s</xliff:g> - Livre: <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema escuro, tamanho da fonte, brilho"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Média de <xliff:g id="USED_MEMORY">%1$s</xliff:g> de <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> de memória usados"</string>
@@ -5770,18 +5759,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"A proteção contra rede 2G está ativada"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"É possível desativar essa opção nas Configurações, mas o 2G é menos seguro e pode colocar seus dados em risco"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Configurações"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Proteção contra rede 2G desativada"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Você pode reativar esse recurso, mas as chamadas de emergência podem não funcionar. Sua operadora talvez não permita chamadas de emergência sem 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Ativar a proteção contra rede 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Você pode reativar esse recurso, mas as chamadas de emergência podem não funcionar. Sua operadora talvez não permita chamadas de emergência sem 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Pode não ser possível fazer chamadas de emergência"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Ativar"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Todos os serviços"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Mostrar acesso à área de transferência"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Mostrar uma mensagem quando os apps acessarem textos, imagens ou outros conteúdos copiados"</string>
@@ -5863,8 +5846,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instalados no último # mês}one{Apps instalados no último # mês}other{Apps instalados nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instalados há mais de # mês}one{Apps instalados há mais de # mês}other{Apps instalados há mais de # meses}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Acesso à tela"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Gerenciador de contexto pessoal"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"Permita o acesso ao conteúdo da tela deste app para receber ajuda proativa"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Proporção"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Teste uma nova proporção para esse app caso ele não tenha sido criado para caber no seu dispositivo <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6126,7 +6108,7 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtrar apps com base na classificação etária do conteúdo"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada loja categoriza o conteúdo de maneira diferente. A classificação de um app pode variar."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrar apps por classificação do conteúdo"</string>
-    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites de apps"</string>
+    <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites para apps"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de conteúdo da Web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de sites, Bloquear sites, Filtros do navegador, Bloquear sites explícitos, Filtrar sites, Bloquear resultados de pesquisa, Filtrar resultados de pesquisa com linguagem explícita, restrições de conteúdo"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Sites"</string>
@@ -6275,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que o app descubra dispositivos de interface humana (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Se você permitir o acesso, apps maliciosos poderão reprogramar seus HIDs para comprometer o sistema. Por exemplo, os apps podem simular as entradas do teclado ou mouse para controlar o sistema quando ele não está aberto. Confirme se você confia nos apps ao permitir o acesso."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humano, acesso, dispositivo"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Redueix els efectes de desenfocament"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Fes que els fons i els taulers siguin més fàcils de veure"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Desactivat temporalment per Estalvi de bateria"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Utilitza el mode de poca llum"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Tria què vols que es mostri en el mode de poca llum"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Rellotge de poca llum"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activat / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desactivat"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Torna a introduir el PIN de la SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Els PIN no coincideixen. Confirma el PIN de la SIM nou."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{El PIN no és correcte. Queda # intent.}other{El PIN no és correcte. Queden # intents.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Introdueix un codi PIN per a la targeta SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primera ranura de la targeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segona ranura de la targeta SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Utilitzar <xliff:g id="CARRIER">%1$s</xliff:g> per a dades mòbils?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgets a la pantalla de bloqueig"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Per accedir als teus widgets preferits, llisca cap a l\'esquerra des de la pantalla de bloqueig. \n\nQuan obris una aplicació utilitzant un widget, hauràs de verificar la teva identitat. També has de tenir en compte que qualsevol persona pot veure els widgets."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Quan es mostraran automàticament"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Mai"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Mentre es carrega"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"En vertical i carregant-se"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Dispositiu acoblat i carregant-se"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Restringeix a la càrrega sense fil"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Edita el punt d\'accés"</string>
     <string name="apn_add" msgid="9069613192201630934">"Afegeix un punt d\'accés"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Dispositius desats"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controls de l\'audiòfon"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sons"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Contingut multimèdia"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notificacions"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Els sons es reproduiran pels audiòfons"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Els sons es reproduiran per l\'altaveu del dispositiu"</string>
@@ -3996,7 +3988,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Cap aplicació no està exempta d\'aquesta regla"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Notificacions en temps real"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Actualitzacions en temps real"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"Mostra les notificacions en curs i les notificacions importants a la barra d\'estat i a la pantalla de bloqueig"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"Mostra les notificacions en curs de caràcter urgent a la barra d\'estat i a la pantalla de bloqueig"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"Bombolles"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Bombolles"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"Mostra aquesta conversa com a bombolla"</string>
@@ -4105,7 +4097,7 @@
     <string name="manage_notification_access_summary" msgid="2907135226478903997">"Controla quins dispositius i aplicacions poden llegir notificacions"</string>
     <string name="work_profile_notification_access_blocked_summary" msgid="8643809206612366067">"S\'ha bloquejat l\'accés a les notificacions del perfil de treball"</string>
     <string name="notification_assistant_title" msgid="5889201903272393099">"Notificacions millorades"</string>
-    <string name="notification_assistant_summary" msgid="1957783114840908887">"Rep accions suggerides, respostes i més"</string>
+    <string name="notification_assistant_summary" msgid="1957783114840908887">"Rep accions i respostes suggerides, i més"</string>
     <string name="no_notification_assistant" msgid="2533323397091834096">"Cap"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Cap aplicació instal·lada no ha sol·licitat accés a les notificacions."</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Permet l\'accés a les notificacions"</string>
@@ -4582,8 +4574,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detalls del dispositiu"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplicacions que poden accedir a aquest dispositiu"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"No hi ha cap aplicació que pugui accedir a aquest dispositiu"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Suprimeix el permís de <xliff:g id="APP_NAME">%1$s</xliff:g> per accedir a <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Comprovació en segon pla"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Utilitza el text de la pantalla"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Permet que l\'aplicació d\'assistència accedeixi als continguts de la pantalla en forma de text"</string>
@@ -4639,8 +4630,8 @@
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Aquesta aplicació podrà veure el contingut de la pantalla d\'altres aplicacions i interaccionar-hi per ajudar-te a completar tasques, fins i tot quan les aplicacions estiguin en segon pla."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> pot veure el contingut de la pantalla de les aplicacions que has permès i interaccionar-hi per ajudar-te a completar tasques."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aquí es mostren les aplicacions per a les quals has triat &lt;strong&gt;Permet sempre&lt;/strong&gt; als permisos. No es mostren les aplicacions per a les quals has triat &lt;strong&gt;Només aquesta vegada&lt;/strong&gt; o que no has permès."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Si no permets l\'automatització de pantalla, és possible que <xliff:g id="ID_1">%1$s</xliff:g> pugui continuar interaccionant amb les aplicacions que estan connectades a <xliff:g id="ID_2">%1$s</xliff:g> d\'altres maneres."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Si suprimeixes una aplicació en aquesta pantalla, és possible que <xliff:g id="ID_1">%1$s</xliff:g> pugui continuar interaccionant amb les aplicacions que estan connectades a <xliff:g id="ID_2">%1$s</xliff:g> d\'altres maneres."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Si no permets l\'automatització de pantalla, és possible que <xliff:g id="ID_1">%1$s</xliff:g> pugui continuar interaccionant d\'altres maneres amb les aplicacions que estan connectades a <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Si suprimeixes una aplicació en aquesta pantalla, és possible que <xliff:g id="ID_1">%1$s</xliff:g> pugui continuar interaccionant d\'altres maneres amb les aplicacions que estan connectades a <xliff:g id="ID_2">%1$s</xliff:g>."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Permet que les aplicacions t\'ajudin a completar tasques interaccionant amb el contingut de la pantalla d\'altres aplicacions"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Permet que les aplicacions vegin el contingut de la pantalla i hi interaccionin per ajudar-te a completar tasques"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Pregunta sempre"</string>
@@ -4699,8 +4690,6 @@
     <string name="disconnected" msgid="3469373726996129247">"No connectat"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"No connectat"</string>
     <string name="apps_summary" msgid="4007416751775414252">"S\'han instal·lat <xliff:g id="COUNT">%1$d</xliff:g> aplicacions"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> utilitzat - <xliff:g id="FREE_SPACE">%2$s</xliff:g> lliures"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema fosc, cos de font, brillantor"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Ús mitjà de memòria: <xliff:g id="USED_MEMORY">%1$s</xliff:g> de <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -6270,4 +6259,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permet que l\'aplicació detecti dispositius d\'interfície humana (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Si permets l\'accés, és possible que les aplicacions malicioses reprogramin els teus HID per posar en perill el sistema. Per exemple, les aplicacions podrien simular entrades del teclat o del ratolí per controlar el teu sistema quan no està obert. Assegura\'t que confies en les aplicacions quan permetis l\'accés."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humà, accés, dispositiu"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

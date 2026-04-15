@@ -1527,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ป้อน PIN ของซิมอีกครั้ง"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN ไม่ตรงกัน ยืนยัน PIN ใหม่ของซิม"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}other{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"ป้อนรหัส PIN สำหรับซิมการ์ด"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ช่องซิมการ์ดแรก"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ช่องใส่ซิมการ์ดที่ 2"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ใช้อินเทอร์เน็ตมือถือของ <xliff:g id="CARRIER">%1$s</xliff:g> ไหม"</string>
@@ -1665,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"วิดเจ็ตในหน้าจอล็อก"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"หากต้องการเข้าถึงวิดเจ็ตโปรด ให้ปัดไปทางซ้ายจากหน้าจอล็อก \n\nเมื่อเปิดแอปโดยใช้วิดเจ็ต คุณจะต้องยืนยันตัวตนของคุณ นอกจากนี้ โปรดทราบว่าผู้อื่นจะดูวิดเจ็ตเหล่านี้ได้"</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"เบต้า"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"เวลาที่ต้องการให้แสดงโดยอัตโนมัติ"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"ไม่เลย"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"ขณะชาร์จ"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"ขณะวางตั้งตรงและชาร์จ"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"ขณะชาร์จอยู่บนแท่นชาร์จ"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"จำกัดไว้ที่การชาร์จแบบไร้สาย"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"แก้ไขจุดเข้าใช้งาน"</string>
     <string name="apn_add" msgid="9069613192201630934">"เพิ่มจุดเข้าใช้งาน"</string>
@@ -4693,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"ไม่เชื่อมต่อ"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"ไม่ได้เชื่อมต่อ"</string>
     <string name="apps_summary" msgid="4007416751775414252">"ติดตั้งแล้ว <xliff:g id="COUNT">%1$d</xliff:g> แอป"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"ใช้ไป <xliff:g id="PERCENTAGE">%1$s</xliff:g> - มีพื้นที่ว่าง <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"ธีมมืด ขนาดตัวอักษร ความสว่าง"</string>
     <string name="memory_summary" msgid="8221954450951651735">"ใช้หน่วยความจำไป <xliff:g id="USED_MEMORY">%1$s</xliff:g> จาก <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> โดยเฉลี่ย"</string>
@@ -6264,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"อนุญาตให้แอปค้นพบอุปกรณ์ที่โต้ตอบกับคนโดยตรง (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"หากอนุญาตให้เข้าถึง แอปที่เป็นอันตรายอาจตั้งโปรแกรม HID ใหม่เพื่อบุกรุกระบบของคุณ ตัวอย่างเช่น แอปอาจจำลองอินพุตจากแป้นพิมพ์หรือเมาส์เพื่อควบคุมระบบเมื่อไม่ได้เปิดอยู่ โปรดตรวจสอบว่าเชื่อถือแอปได้เมื่ออนุญาตให้เข้าถึง"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, คน, การเข้าถึง, อุปกรณ์"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

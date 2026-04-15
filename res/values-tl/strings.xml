@@ -1527,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ilagay ulit ang iyong PIN ng SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Hindi nagtutugma ang mga PIN. Kumpirmahin ang bagong PIN ng SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Maling PIN. # pagsubok na lang.}one{Maling PIN. # pagsubok na lang.}other{Maling PIN. # (na) pagsubok na lang.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Ilagay ang PIN code para sa SIM card"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Unang SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Pangalawang SIM card slot"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Gamitin ang <xliff:g id="CARRIER">%1$s</xliff:g> sa mobile data?"</string>
@@ -1665,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Mga widget sa lock screen"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Para ma-access ang iyong mga paboritong widget, mag-swipe pakaliwa mula sa Lock Screen mo. \n\nKapag nagbukas ka ng app gamit ang isang widget, kakailanganin mong i-verify na ikaw iyan. Bukod pa rito, tandaang puwedeng tingnan ng kahit na sino ang mga ito."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Kailan awtomatikong ipapakita"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Hindi kailanman"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Habang nagcha-charge"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Habang nakatayo at nagcha-charge"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Habang naka-dock at nagcha-charge"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Limitahan sa wireless na pag-charge"</string>
     <string name="apn_settings" msgid="4295467389400441299">"Mga APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"I-edit ang access point"</string>
     <string name="apn_add" msgid="9069613192201630934">"Magdagdag ng access point"</string>
@@ -4693,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Hindi nakakonekta"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Hindi nakakonekta"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> (na) app ang naka-install"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> ang ginagamit - <xliff:g id="FREE_SPACE">%2$s</xliff:g> ang bakante"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Madilim na tema, laki ng font, liwanag"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Avg <xliff:g id="USED_MEMORY">%1$s</xliff:g> ng <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> ng ginamit na memory"</string>
@@ -6264,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Payagan ang app na tumuklas ng mga human interface device (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Kung papayagan mo ang access, posibleng i-reprogram ng mga nakakapinsalang app ang iyong mga HID para makompromiso ang system mo. Halimbawa, puwedeng i-simulate ng mga app ang mga input ng iyong keyboard o mouse para kontrolin ang system mo kapag hindi ito nakabukas. Tiyaking pinagkakatiwalaan mo ang mga app kapag nagbibigay ng access."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

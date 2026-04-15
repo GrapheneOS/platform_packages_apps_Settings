@@ -1527,7 +1527,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Re-enter your SIM PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINs do not match. Confirm the new SIM PIN."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Wrong PIN. # attempt left.}other{Wrong PIN. # attempts left.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Enter a PIN code for the SIM card"</string>
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Enter the SIM PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"First SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Second SIM card slot"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Use <xliff:g id="CARRIER">%1$s</xliff:g> for mobile data?"</string>
@@ -1665,12 +1665,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgets on lock screen"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"To access your favorite widgets, swipe left from your Lock Screen. \n\nWhen you open an app using a widget, you’ll need to verify it’s you. Also keep in mind that anyone can view them."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"When to automatically show"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Never"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"While charging"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"While upright and charging"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"While docked and charging"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Restrict to wireless charging"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Edit access point"</string>
     <string name="apn_add" msgid="9069613192201630934">"Add access point"</string>
@@ -4693,8 +4687,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Not connected"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Not connected"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> apps installed"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> used - <xliff:g id="FREE_SPACE">%2$s</xliff:g> free"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Dark theme, font size, brightness"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Avg <xliff:g id="USED_MEMORY">%1$s</xliff:g> of <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> memory used"</string>
@@ -6264,4 +6256,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Allow app to discover human interface devices (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"If you allow access, malicious apps may reprogram your HIDs to compromise your system. For example, apps could simulate your keyboard or mouse inputs to control your system when it isn\'t open. Make sure you trust apps when allowing access."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Manage peripheral customization"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Allow app to customize the peripheral"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"This permission allows the app to customize key and button functionalities of peripherals."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"keyboard, mouse, peripheral, customization"</string>
 </resources>

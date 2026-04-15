@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Бүдгэрүүлэх эффектүүдийг багасгах"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Дэвсгэр болон түр зуурын самбарыг харахад хялбар болгох"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Батарей хэмнэгчийн улмаас түр зуур идэвхгүй болгосон"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Бүдэг гэрэлтэй горимыг ашиглах"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Бүдэг гэрэлтэй горимд юу харуулахыг сонгоно уу"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Бүдэг гэрэлтэй цаг"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Асаалттай / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Унтраалттай"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM-н ПИН-ээ дахин оруулна уу"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ПИН-үүд тохирохгүй байна. Шинэ SIM-н ПИН-г баталгаажуулна уу."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ПИН буруу байна. # оролдлого үлдсэн.}other{ПИН буруу байна. # оролдлого үлдсэн.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM картын ПИН код оруулна уу"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Эхний SIM картын үүр"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"SIM картын хоёр дахь үүр"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"<xliff:g id="CARRIER">%1$s</xliff:g>-г мобайл датад ашиглах уу?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Түгжээтэй дэлгэц дээрх виджет"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Дуртай виджетүүддээ хандахын тулд Түгжээтэй дэлгэцээсээ зүүн тийш шударна уу. \n\nТа виджет ашиглан аппыг нээх үед өөрийгөө мөн болохыг баталгаажуулах шаардлагатай. Мөн тэдгээрийг дурын хүн үзэж болохыг санаарай."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Бета"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Хэзээ автоматаар харуулах вэ?"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Хэзээ ч үгүй"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Цэнэглэж байхад"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Эгц босоо бөгөөд цэнэглэж байхад"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Суурилуулсан бөгөөд цэнэглэж байхад"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Утасгүй цэнэглэх үед эхлүүлэхээр хязгаарлах"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Хандалтын цэгийг засах"</string>
     <string name="apn_add" msgid="9069613192201630934">"Хандалтын цэг нэмэх"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Хадгалсан төхөөрөмж"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Сонсголын төхөөрөмжийн хяналт"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Дуу чимээ"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Медиа"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Мэдэгдэл"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Дуу чимээг сонсголын төхөөрөмжөөр дамжуулан тоглуулна"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Дуу чимээг төхөөрөмжийн чанга яригчаар дамжуулан тоглуулна"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Төхөөрөмжийн дэлгэрэнгүй"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Энэ төхөөрөмжид хандах боломжтой аппууд"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Энэ төхөөрөмжид хандах боломжтой ямар ч апп байхгүй"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g>-н <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-д хандах зөвшөөрлийг хасна"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Дэвсгэрийг шалгах"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Дэлгэцийн текстийг ашиглах"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Туслах аппад дэлгэцийн агуулгад текстээр хандахыг зөвшөөрөх"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Холбогдоогүй"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Холбогдоогүй"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> апп суулгасан"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g>-ийг ашигласан - <xliff:g id="FREE_SPACE">%2$s</xliff:g> сул"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Бараан загвар, фонтын хэмжээ, гэрэлтүүлэг"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Ойролцоогоор <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>-н <xliff:g id="USED_MEMORY">%1$s</xliff:g> санах ойг ашигласан"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Аппад хүний интерфейсийн төхөөрөмж (HID) илрүүлэхийг зөвшөөрөх"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Хэрэв та хандах эрх олговол хортой апп таны системийн нууцлалыг алдагдуулахын тулд таны HID-г дахин програмчилж магадгүй. Жишээлбэл: Апп таны системийг нээлттэй биш байхад нь удирдахын тулд таны гар эсвэл хулганын оролтыг симуляц хийх боломжтой. Та хандах эрх өгөхдөө аппад итгэдэг эсэхээ нягтална уу."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, хүний, хандалт, төхөөрөмж"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

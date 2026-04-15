@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"മങ്ങിക്കൽ ഇഫക്‌റ്റുകൾ കുറയ്ക്കുക"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"പശ്ചാത്തലങ്ങളും പാനലുകളും കാണുന്നത് എളുപ്പമാക്കുക"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"ബാറ്ററി സേവർ കാരണം തൽക്കാലം പ്രവർത്തനരഹിതമാണ്"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"വെളിച്ചം കുറഞ്ഞ മോഡ് ഉപയോഗിക്കുക"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"വെളിച്ചം കുറഞ്ഞ മോഡിൽ കാണിക്കേണ്ടത് എന്താണെന്ന് തിരഞ്ഞെടുക്കുക"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"ലോ ലൈറ്റ് ക്ലോക്ക്"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ഓണാണ് / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ഓഫാണ്"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"നിങ്ങളുടെ സിം പിൻ വീണ്ടും നൽകുക"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"പിന്നുകൾ പൊരുത്തപ്പെടുന്നില്ല. പുതിയ സിം പിൻ സ്ഥിരീകരിക്കുക."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{പിൻ തെറ്റാണ്. # ശ്രമം ശേഷിക്കുന്നു.}other{പിൻ തെറ്റാണ്. # ശ്രമങ്ങൾ ശേഷിക്കുന്നു.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"സിം കാർഡിനായി ഒരു പിൻ കോഡ് നൽകുക"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ആദ്യത്തെ സിം കാർഡ് സ്ലോട്ട്"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"രണ്ടാമത്തെ സിം കാർഡ് സ്ലോട്ട്"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"മൊബൈൽ ഡാറ്റയ്ക്ക് <xliff:g id="CARRIER">%1$s</xliff:g> വേണോ?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"ലോക്ക് സ്‌ക്രീനിലെ വിജറ്റുകൾ"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"നിങ്ങളുടെ പ്രിയപ്പെട്ട വിജറ്റുകൾ ആക്‌സസ് ചെയ്യാൻ, നിങ്ങളുടെ ലോക്ക് സ്‌ക്രീനിൽ നിന്ന് ഇടത്തേക്ക് സ്വൈപ്പ് ചെയ്യുക. \n\nവിജറ്റ് ഉപയോഗിച്ച് ഒരു ആപ്പ് തുറക്കുമ്പോൾ, ഇത് നിങ്ങൾ തന്നെയാണെന്ന് പരിശോധിച്ചുറപ്പിക്കേണ്ടതുണ്ട്. അത് എല്ലാവർക്കും കാണാനാകുമെന്നതും ഓർക്കുക."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"ബീറ്റ"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"സ്വയമേവ കാണിക്കേണ്ട സമയത്ത്"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"ഒരിക്കലും വേണ്ട"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"ചാർജ് ചെയ്യുമ്പോൾ"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"ഉയർത്തിവച്ച് ചാർജ് ചെയ്യുമ്പോൾ"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"ഡോക്ക് ചെയ്ത് ചാർജ് ചെയ്യുമ്പോൾ"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"വയർലെസ് ചാർജിംഗ് ആയി പരിമിതപ്പെടുത്തുക"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN-കൾ"</string>
     <string name="apn_edit" msgid="2003683641840248741">"ആക്‌സസ് പോയിന്റ് എഡിറ്റ് ചെയ്യുക"</string>
     <string name="apn_add" msgid="9069613192201630934">"ആക്സസ് പോയിന്റ് ചേർക്കുക"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"സംരക്ഷിച്ച ഉപകരണങ്ങൾ"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"ശ്രവണ ഉപകരണ നിയന്ത്രണങ്ങൾ"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ശബ്‌ദങ്ങൾ"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"മീഡിയ"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"അറിയിപ്പുകൾ"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"കേൾവിക്കുള്ള ഉപകരണങ്ങളിലൂടെ ശബ്ദങ്ങൾ പ്ലേ ചെയ്യും"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"ഉപകരണത്തിന്റെ സ്പീക്കറിലൂടെ ശബ്ദങ്ങൾ പ്ലേ ചെയ്യും"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ഉപകരണ വിശദാംശങ്ങൾ"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാൻ കഴിയുന്ന ആപ്പുകൾ"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാൻ കഴിയുന്ന ആപ്പുകളൊന്നുമില്ല"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="DEVICE_NAME">%2$s</xliff:g> ആക്‌സസ് ചെയ്യാൻ <xliff:g id="APP_NAME">%1$s</xliff:g> എന്നതിനുള്ള അനുമതി നീക്കം ചെയ്യുക"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"പശ്ചാത്തല പരിശോധന"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"സ്ക്രീനിലെ ടെക്‌സ്റ്റ് ഉപയോഗിക്കുക"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ടെക്സ്റ്റ് ആയി സ്ക്രീൻ ഉള്ളടക്കങ്ങൾ ആക്സസ് ചെയ്യാൻ സഹായ ആപ്പിനെ അനുവദിക്കുക"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"കണ‌ക്റ്റ് ചെയ്‌തിട്ടില്ല"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"കണ‌ക്‌റ്റ് ചെയ്‌തിട്ടില്ല"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> ആപ്സ് ഇൻസ്റ്റാൾ ചെയ്തു"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> ഉപയോഗിച്ചു - <xliff:g id="FREE_SPACE">%2$s</xliff:g> ലഭ്യമാണ്"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"ഡാർക്ക് തീം, ഫോണ്ട് വലുപ്പം, തെളിച്ചം"</string>
     <string name="memory_summary" msgid="8221954450951651735">"ശരാശരി <xliff:g id="USED_MEMORY">%1$s</xliff:g> / <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> മെമ്മറി ഉപയോഗിച്ചു"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ഹ്യൂമൻ ഇന്റർഫേസ് ഉപകരണങ്ങൾ (HID-കൾ) കണ്ടെത്താൻ ആപ്പിനെ അനുവദിക്കുക"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"നിങ്ങൾ ആക്‌സസ് അനുവദിക്കുകയാണെങ്കിൽ, നിങ്ങളുടെ സിസ്റ്റം അപകടത്തിലാക്കാൻ ക്ഷുദ്രകരമായ ആപ്പുകൾ നിങ്ങളുടെ HID-കൾ റീപ്രോഗ്രാം ചെയ്തേക്കാം. ഉദാഹരണത്തിന്, നിങ്ങളുടെ സിസ്റ്റം തുറന്നിട്ടില്ലാത്തപ്പോൾ അത് നിയന്ത്രിക്കാൻ ആപ്പുകൾക്ക് നിങ്ങളുടെ കീബോർഡ് അല്ലെങ്കിൽ മൗസ് ഇൻപുട്ടുകൾ അനുകരിക്കാനാകും. ആക്‌സസ് അനുവദിക്കുമ്പോൾ, നിങ്ങൾ ആപ്പുകളെ വിശ്വസിക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കുക."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, ഹ്യൂമൻ, ആക്സസ്, ഉപകരണം"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

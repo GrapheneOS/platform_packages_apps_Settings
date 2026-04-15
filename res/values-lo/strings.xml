@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"ຫຼຸດເອັບເຟັກມົວ"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"ເຮັດໃຫ້ພື້ນຫຼັງ ແລະ ແຜງເບິ່ງເຫັນໄດ້ງ່າຍຂຶ້ນ"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"ປິດການນຳໃຊ້ຊົ່ວຄາວເນື່ອງຈາກຢູ່ໃນໂໝດຕົວປະຢັດແບັດເຕີຣີ"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"ໃຊ້ໂໝດແສງໜ້ອຍ"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"ເລືອກສິ່ງທີ່ຈະສະແດງໃນໂໝດແສງໜ້ອຍ"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"ໂມງແສງໜ້ອຍ"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ເປີດ / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ປິດ"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ລະບຸ PIN ຂອງຊິມຂອງທ່ານອີກຄັ້ງ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN ບໍ່ກົງກັນ. ຢືນຢັນ PIN ໃໝ່ຂອງຊິມ."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN ບໍ່ຖືກຕ້ອງ. ລອງໄດ້ອີກ # ເທື່ອ.}other{PIN ບໍ່ຖືກຕ້ອງ. ລອງໄດ້ອີກ # ເທື່ອ.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"ລະບຸລະຫັດ PIN ສຳລັບຊິມກາດ"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ຊ່ອງຊິມກາດທຳອິດ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ຊ່ອງຊິມກາດທີສອງ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ໃຊ້ <xliff:g id="CARRIER">%1$s</xliff:g> ສຳລັບອິນເຕີເນັດມືຖືບໍ?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"ວິດເຈັດຢູ່ໜ້າຈໍລັອກ"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"ເພື່ອເຂົ້າເຖິງວິດເຈັດທີ່ທ່ານມັກ, ໃຫ້ປັດໄປທາງຊ້າຍຈາກໜ້າຈໍລັອກຂອງທ່ານ. \n\nເມື່ອທ່ານເປີດແອັບໂດຍໃຊ້ວິດເຈັດ, ທ່ານຈະຕ້ອງຢັ້ງຢືນວ່າແມ່ນທ່ານ. ນອກຈາກນີ້, ກະລຸນາຮັບຊາບວ່າທຸກຄົນສາມາດເບິ່ງວິດເຈັດເຫຼົ່ານີ້ໄດ້."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"ເບຕ້າ"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"ເມື່ອໃດຄວນສະແດງອັດຕະໂນມັດ"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"ບໍ່ໃຊ້"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"ໃນຂະນະທີ່ກຳລັງສາກໄຟຢູ່"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"ໃນຂະນະທີ່ຕັ້ງ ແລະ ກຳລັງສາກໄຟຢູ່"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"ໃນຂະນະທີ່ດັອກແລ້ວ ແລະ ກຳລັງສາກໄຟຢູ່"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"ຈຳກັດການສາກໄຟໄຮ້ສາຍ"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"ແກ້ໄຂຈຸດການເຊື່ອມຕໍ່"</string>
     <string name="apn_add" msgid="9069613192201630934">"ເພີ່ມຈຸດເຂົ້າເຖິງ"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"ອຸປະກອນທີ່ບັນທຶກໄວ້"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"ການຄວບຄຸມອຸປະກອນຊ່ວຍຟັງ"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ສຽງ"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"ສື່"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"ການແຈ້ງເຕືອນ"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"ສຽງຈະຫຼິ້ນຜ່ານອຸປະກອນຊ່ວຍຟັງ"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"ສຽງຈະຫຼິ້ນຜ່ານລຳໂພງຂອງອຸປະກອນ"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ລາຍລະອຽດອຸປະກອນ"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ແອັບທີ່ສາມາດເຂົ້າເຖິງອຸປະກອນນີ້ໄດ້"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ບໍ່ມີແອັບທີ່ສາມາດເຂົ້າເຖິງອຸປະກອນນີ້ໄດ້"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"ລຶບການອະນຸຍາດສຳລັບ <xliff:g id="APP_NAME">%1$s</xliff:g> ເພື່ອເຂົ້າເຖິງ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ອອກ"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"ການກວດໃນພື້ນຫຼັງ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ໃຊ້​ຂໍ້​ຄວາມ​ຈາກ​ໜ້າ​ຈໍ"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ອະ​ນຸ​ຍາດ​ໃຫ້​ແອັບຜູ້​ຊ່ວຍ​ເຂົ້າ​ຫາ​ເນື້ອ​ໃນ​ໜ້າ​ຈໍ​ເປັນ​ຂໍ້​ຄວາມ"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"ບໍ່ໄດ້ເຊື່ອມຕໍ່"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"ບໍ່ໄດ້ເຊື່ອມຕໍ່"</string>
     <string name="apps_summary" msgid="4007416751775414252">"ຕິດຕັ້ງ <xliff:g id="COUNT">%1$d</xliff:g> ແອັບແລ້ວ"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"ໃຊ້ໄປແລ້ວ <xliff:g id="PERCENTAGE">%1$s</xliff:g> - ເຫຼືອ <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"ຮູບແບບສີສັນມືດ, ຂະໜາດຟອນ, ຄວາມສະຫວ່າງ"</string>
     <string name="memory_summary" msgid="8221954450951651735">"ໂດຍສະເລ່ຍ ໃຊ້ຄວາມຈຳໄປແລ້ວ <xliff:g id="USED_MEMORY">%1$s</xliff:g> ຈາກທັງໝົດ <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -5770,18 +5759,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"ການປົກປ້ອງເຄືອຂ່າຍ 2G ເປີດຢູ່"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"ທ່ານສາມາດປິດຕົວເລືອກນີ້ໄດ້ໃນການຕັ້ງຄ່າ, ແຕ່ 2G ມີຄວາມປອດໄພໜ້ອຍກວ່າ ແລະ ອາດເຮັດໃຫ້ຂໍ້ມູນຂອງທ່ານມີຄວາມສ່ຽງ"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ການຕັ້ງຄ່າ"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"ການປົກປ້ອງເຄືອຂ່າຍ 2G ປິດຢູ່"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"ທ່ານສາມາດເປີດຄຸນສົມບັດນີ້ອີກຄັ້ງໄດ້, ແຕ່ການໂທສຸກເສີນອາດບໍ່ເຊື່ອມຕໍ່. ຜູ້ໃຫ້ບໍລິການຂອງທ່ານອາດບໍ່ຮອງຮັບການໂທສຸກເສີນໂດຍບໍ່ມີ 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"ເປີດການປົກປ້ອງເຄືອຂ່າຍ 2G ບໍ?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"ທ່ານສາມາດເປີດຄຸນສົມບັດນີ້ອີກຄັ້ງໄດ້, ແຕ່ການໂທສຸກເສີນອາດບໍ່ເຊື່ອມຕໍ່. ຜູ້ໃຫ້ບໍລິການຂອງທ່ານອາດບໍ່ຮອງຮັບການໂທສຸກເສີນໂດຍບໍ່ມີ 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"ທ່ານອາດບໍ່ສາມາດໂທສຸກເສີນໄດ້"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"ເປີດ"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"ບໍລິການທັງໝົດ"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"ສະແດງການເຂົ້າເຖິງຄລິບບອດ"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"ສະແດງຂໍ້ຄວາມເມື່ອແອັບເຂົ້າເຖິງຂໍ້ຄວາມ, ຮູບພາບ ຫຼື ເນື້ອຫາອື່ນທີ່ທ່ານສຳເນົາໄວ້"</string>
@@ -5863,8 +5846,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ແອັບທີ່ຕິດຕັ້ງໃນ # ເດືອນທີ່ຜ່ານມາ}other{ແອັບທີ່ຕິດຕັ້ງໃນ # ເດືອນທີ່ຜ່ານມາ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ແອັບທີ່ຕິດຕັ້ງຫຼາຍກວ່າ # ເດືອນທີ່ຜ່ານມາ}other{ແອັບທີ່ຕິດຕັ້ງຫຼາຍກວ່າ # ເດືອນທີ່ຜ່ານມາ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"ສິດເຂົ້າເຖິງໜ້າຈໍ"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"ຕົວຈັດການບໍລິບົດສ່ວນຕົວ"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"ອະນຸຍາດໃຫ້ເຂົ້າເຖິງເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບນີ້ເພື່ອຮັບຄວາມຊ່ວຍເຫຼືອແບບບໍ່ຕ້ອງຮ້ອງຂໍ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ອັດຕາສ່ວນຮູບ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ລອງໃຊ້ອັດຕາສ່ວນຮູບໃໝ່ເພື່ອເບິ່ງແອັບນີ້ ຫາກມັນບໍ່ໄດ້ຖືກອອກແບບມາໃຫ້ເໝາະສົມກັບ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ຂອງທ່ານ"</string>
@@ -6275,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ອະນຸຍາດໃຫ້ແອັບຄົ້ນພົບອຸປະກອນສ່ວນຕິດຕໍ່ກັບຄົນ (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ຫາກທ່ານອະນຸຍາດໃຫ້ເຂົ້າເຖິງ, ແອັບທີ່ເປັນອັນຕະລາຍອາດຕັ້ງໂປຣແກຣມ HID ຂອງທ່ານໃໝ່ເພື່ອໂຈມຕີລະບົບຂອງທ່ານ. ຕົວຢ່າງ: ແອັບອາດຈຳລອງອິນພຸດແປ້ນພິມ ຫຼື ອິນພຸດເມົ້າຂອງທ່ານເພື່ອຄວບຄຸມລະບົບຂອງທ່ານເມື່ອບໍ່ໄດ້ເປີດຢູ່. ກະລຸນາກວດສອບວ່າທ່ານເຊື່ອຖືແອັບໄດ້ເມື່ອອະນຸຍາດໃຫ້ເຂົ້າເຖິງ."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ຄົນ, ສິດເຂົ້າເຖິງ, ອຸປະກອນ"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>
