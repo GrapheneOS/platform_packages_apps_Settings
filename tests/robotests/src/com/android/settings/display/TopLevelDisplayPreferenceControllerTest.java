@@ -68,12 +68,14 @@ public class TopLevelDisplayPreferenceControllerTest {
         when(mConnectedDisplayInjector.getDisplays()).thenReturn(new ArrayList<>());
 
         mController = new TopLevelDisplayPreferenceController(mContext, "test_key");
-        ReflectionHelpers.setField(mController, "mConnectedDisplayInjector", mConnectedDisplayInjector);
+        ReflectionHelpers.setField(mController, "mConnectedDisplayInjector",
+                mConnectedDisplayInjector);
     }
 
     private void setupController() {
         mController = new TopLevelDisplayPreferenceController(mContext, "test_key");
-        ReflectionHelpers.setField(mController, "mConnectedDisplayInjector", mConnectedDisplayInjector);
+        ReflectionHelpers.setField(mController, "mConnectedDisplayInjector",
+                mConnectedDisplayInjector);
     }
 
     @Test
@@ -100,7 +102,22 @@ public class TopLevelDisplayPreferenceControllerTest {
     public void getSummary_topLevelDeviceCategory_shouldUseDeviceDisplaySummary() {
         ShadowDesktopSettingsUtils.setShouldShow(true);
         setupController();
-        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)).thenReturn(false);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN))
+                .thenReturn(false);
+        when(mConnectedDisplayInjector.getDisplays()).thenReturn(new ArrayList<>());
+
+        assertThat(mController.getSummary().toString()).isEqualTo(
+                mContext.getString(R.string.device_display_dashboard_summary));
+    }
+
+    @Test
+    public void getSummary_topLevelDeviceCategoryHasFakeTouch_shouldNotIncludeTouch() {
+        ShadowDesktopSettingsUtils.setShouldShow(true);
+        setupController();
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN))
+                .thenReturn(false);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_FAKETOUCH))
+                .thenReturn(true);
         when(mConnectedDisplayInjector.getDisplays()).thenReturn(new ArrayList<>());
 
         assertThat(mController.getSummary().toString()).isEqualTo(
@@ -111,7 +128,8 @@ public class TopLevelDisplayPreferenceControllerTest {
     public void getSummary_topLevelDeviceCategoryHasTouch_shouldIncludeTouch() {
         ShadowDesktopSettingsUtils.setShouldShow(true);
         setupController();
-        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)).thenReturn(true);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN))
+                .thenReturn(true);
         when(mConnectedDisplayInjector.getDisplays()).thenReturn(new ArrayList<>());
 
         assertThat(mController.getSummary().toString()).isEqualTo(
@@ -119,32 +137,62 @@ public class TopLevelDisplayPreferenceControllerTest {
     }
 
     @Test
-    public void getSummary_topLevelDeviceCategoryHasExternalDisplay_shouldIncludeConnectedDisplay() {
+    public void getSummary_hasExternalDisplay_shouldIncludeConnectedDisplay() {
         ShadowDesktopSettingsUtils.setShouldShow(true);
         setupController();
-        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)).thenReturn(false);
-        when(mConnectedDisplayInjector.getDisplays()).thenReturn(createExternalDisplays());
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN))
+                .thenReturn(false);
+        when(mConnectedDisplayInjector.getDisplays()).thenReturn(
+                createExternalDisplays(DisplayIsEnabled.YES, /* isConnected= */ true));
 
         assertThat(mController.getSummary().toString()).isEqualTo(
                 mContext.getString(R.string.device_display_dashboard_summary_with_external));
     }
 
     @Test
+    public void getSummary_hasDisabledExternalDisplay_shouldNotIncludeConnectedDisplay() {
+        ShadowDesktopSettingsUtils.setShouldShow(true);
+        setupController();
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN))
+                .thenReturn(false);
+        when(mConnectedDisplayInjector.getDisplays()).thenReturn(
+                createExternalDisplays(DisplayIsEnabled.NO, /* isConnected= */ true));
+
+        assertThat(mController.getSummary().toString()).isEqualTo(
+                mContext.getString(R.string.device_display_dashboard_summary));
+    }
+
+    @Test
+    public void getSummary_hasDisconnectedExternalDisplay_shouldNotIncludeConnectedDisplay() {
+        ShadowDesktopSettingsUtils.setShouldShow(true);
+        setupController();
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN))
+                .thenReturn(false);
+        when(mConnectedDisplayInjector.getDisplays()).thenReturn(
+                createExternalDisplays(DisplayIsEnabled.YES, /* isConnected= */ false));
+
+        assertThat(mController.getSummary().toString()).isEqualTo(
+                mContext.getString(R.string.device_display_dashboard_summary));
+    }
+
+    @Test
     public void getSummary_topLevelDeviceCategoryHasBoth_shouldIncludeBoth() {
         ShadowDesktopSettingsUtils.setShouldShow(true);
         setupController();
-        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)).thenReturn(true);
-        when(mConnectedDisplayInjector.getDisplays()).thenReturn(createExternalDisplays());
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN))
+                .thenReturn(true);
+        when(mConnectedDisplayInjector.getDisplays()).thenReturn(
+                createExternalDisplays(DisplayIsEnabled.YES, /* isConnected= */ true));
 
         assertThat(mController.getSummary().toString()).isEqualTo(
                 mContext.getString(R.string.device_display_dashboard_summary_with_touch_external));
     }
 
-    private List<DisplayDevice> createExternalDisplays() {
+    private List<DisplayDevice> createExternalDisplays(DisplayIsEnabled isEnabled,
+            boolean isConnected) {
         List<DisplayDevice> displays = new ArrayList<>();
-        DisplayDevice externalDisplay = new DisplayDevice(
-                0, "test_id", "test_name", null, new ArrayList<>(),
-                DisplayIsEnabled.YES, true, 0, false);
+        DisplayDevice externalDisplay = new DisplayDevice(0, "test_id", "test_name", null,
+                new ArrayList<>(), isEnabled, isConnected, 0, false);
         displays.add(externalDisplay);
         return displays;
     }
