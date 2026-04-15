@@ -14,17 +14,13 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.binarytransparency;
 
 import android.content.Context;
-import android.content.Intent;
-import android.content.pm.PackageManager;
-import android.content.pm.ResolveInfo;
-import android.provider.Settings;
-import com.android.settings.flags.Flags;
+import android.os.SystemProperties;
 
 import com.android.settings.core.BasePreferenceController;
-import java.util.List;
+import com.android.settings.flags.Flags;
 
 /**
  * Preference controller for Android Binary Transparency.
@@ -35,11 +31,8 @@ import java.util.List;
  * Build is present on the system.
  */
 public class BinaryTransparencyPreferenceController extends BasePreferenceController {
-    private final PackageManager mPackageManager;
-
     public BinaryTransparencyPreferenceController(Context context, String key) {
         super(context, key);
-        mPackageManager = context.getPackageManager();
     }
 
     @Override
@@ -48,12 +41,8 @@ public class BinaryTransparencyPreferenceController extends BasePreferenceContro
             return CONDITIONALLY_UNAVAILABLE;
         }
 
-        // TODO: b/469390058 - Update the name of the launcher intent action when finalized.
-        final List<ResolveInfo> resolved =
-                mPackageManager.queryIntentActivities(
-                        new Intent("com.android.binarytransparency.LAUNCHER")
-                                .setPackage("com.google.attestation.verifier"),
-                        PackageManager.MATCH_DEFAULT_ONLY);
-        return resolved != null && !resolved.isEmpty() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        final boolean transparencySupported =
+            SystemProperties.getBoolean("android.transparency.enabled", false);
+        return transparencySupported ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
     }
 }

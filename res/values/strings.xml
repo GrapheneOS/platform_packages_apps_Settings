@@ -10832,12 +10832,60 @@
          This is not translatable because it's the technical name for the technology. -->
     <string name="keywords_memtag" translatable="false">MTE, Memory Tagging Extension</string>
 
-    <!-- [CHAR LIMIT=NONE] Label for Android OS Diagnostics setting. -->
-    <string name="binary_transparency_title">Android OS Diagnostics</string>
-    <!-- [CHAR LIMIT=NONE] Summary for Android OS Diagnostics setting. -->
-    <string name="binary_transparency_summary">Validate OS builds</string>
-    <!-- [CHAR LIMIT=NONE] Search keywords for Android OS Diagnostics app. -->
-    <string name="keywords_binary_transparency">diagnostics, transparency, binary</string>
+    <!-- Android Binary Transparency start -->
+    <!-- [CHAR LIMIT=60] Label for Android OS verification setting. -->
+    <string name="binary_transparency_title">Android OS verification</string>
+    <!-- [CHAR LIMIT=NONE] Summary for Android OS verification setting. -->
+    <string name="binary_transparency_summary">Check the security of your device build</string>
+    <!-- [CHAR LIMIT=NONE] Search keywords for Android OS verification app. -->
+    <string name="keywords_binary_transparency">verification, transparency, binary</string>
+    <!-- [CHAR LIMIT=NONE] About the Android OS verification application. -->
+    <string name="abt_about_app">Android OS verification checks that your device is running an official and secure Android version.\n\nFor extra security, you can use a trusted second device to perform an independent verification.</string>
+    <!-- [CHAR LIMIT=60] Label when no information is available. -->
+    <string name="abt_device_no_information_available">No information available.</string>
+    <!-- [CHAR LIMIT=60] Title for Play Protect certification. -->
+    <string name="abt_official_certified_android_build_title">Play Protect certification</string>
+    <!-- [CHAR LIMIT=60] Label when build is Play Protect certified. -->
+    <string name="abt_official_certified_android_build_summary_positive">Certified</string>
+    <!-- [CHAR LIMIT=60] Label when build is not Play Protect certified. -->
+    <string name="abt_official_certified_android_build_summary_negative">Not certified</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for Play Protect certification when build is Play Protect certified. -->
+    <string name="abt_official_certified_android_build_summary_explanation_positive">Certified\n\nThis device passed Android compatibility testing and can securely run apps from Google and the Play Store.</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for Play Protect certification when build is not Play Protect certified. -->
+    <string name="abt_official_certified_android_build_summary_explanation_negative">This device has not passed Android compatibility testing and may be unsafe.</string>
+    <!-- [CHAR LIMIT=60] Title for build prevalence. -->
+    <string name="abt_build_prevalence_title">Build prevalence</string>
+    <!-- [CHAR LIMIT=60] Summary for build prevalence when build is widely distributed. -->
+    <string name="abt_build_prevalence_summary_positive">Widely distributed</string>
+    <!-- [CHAR LIMIT=60] Summary for build prevalence when build is uncommon. -->
+    <string name="abt_build_prevalence_summary_negative">Uncommon</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for build prevalence when build is widely distributed. -->
+    <string name="abt_build_prevalence_summary_explanation_positive">This build is currently installed on a large number of Android devices. Widely distributed builds are verified and less likely to be tampered with.</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for build prevalence when build is uncommon. -->
+    <string name="abt_build_prevalence_summary_explanation_negative">This build is found only on small number of devices of the same type as your device. Uncommon builds are more likely to be unsafe. Updating your device may fix this issue.</string>
+    <!-- [CHAR LIMIT=60] Title for bootloader. -->
+    <string name="abt_bootloader_locked_title">Bootloader</string>
+    <!-- [CHAR LIMIT=60] Summary for bootloader when bootloader is locked. -->
+    <string name="abt_bootloader_locked_summary_positive">Locked</string>
+    <!-- [CHAR LIMIT=60] Summary for bootloader when bootloader is unlocked. -->
+    <string name="abt_bootloader_locked_summary_negative">Unlocked</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for bootloader when bootloader is locked. -->
+    <string name="abt_bootloader_locked_summary_explanation_positive">While the bootloader is locked, only official, verified Android builds can be installed on this device.</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for bootloader when bootloader is unlocked. -->
+    <string name="abt_bootloader_locked_summary_explanation_negative">While the bootloader is unlocked, unofficial and potentially dangerous builds can be installed on this device. To lock the bootloader, follow the instructions from the device manufacturer.</string>
+    <!-- [CHAR LIMIT=60] Title for root access. -->
+    <string name="abt_root_access_title">Root access</string>
+    <!-- [CHAR LIMIT=60] Summary for root access when root access is restricted. -->
+    <string name="abt_root_access_summary_positive">Restricted</string>
+    <!-- [CHAR LIMIT=60] Summary for root access when root access is unrestricted. -->
+    <string name="abt_root_access_summary_negative">Unrestricted</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for root access when root access is restricted. -->
+    <string name="abt_root_access_summary_explanation_positive">Restricted root access limits potential damage that malware can do on the device.</string>
+    <!-- [CHAR LIMIT=NONE] Explanation for root access when root access is unrestricted. -->
+    <string name="abt_root_access_summary_explanation_negative">Unrestricted root access exposes your device to serious security breaches and even potential damage. To restrict root access, follow the instructions from the device manufacturer.</string>
+    <!-- [CHAR LIMIT=60] Title for verify with another device. -->
+    <string name="abt_verify_another_device_title">Verify with another device</string>
+    <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->
     <string name="opening_paragraph_delete_profile_unknown_company">This work profile is managed by:</string>

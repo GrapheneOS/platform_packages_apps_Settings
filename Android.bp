@@ -82,6 +82,7 @@ android_library {
         "androidx.datastore_datastore-preferences-core",
         "gson",
         "guava",
+        "keyattestation",
 
         // Android internal dependencies
         "BiometricsSharedLib",
