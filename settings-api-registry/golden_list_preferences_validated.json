@@ -110,11 +110,6 @@
     "is_writable": false
   },
   {
-    "screen_key": "my_device_info_pref_screen",
-    "preference_key": "eid_info",
-    "is_writable": false
-  },
-  {
     "screen_key": "restrict_background_parent_entry",
     "preference_key": "use_data_saver",
     "is_writable": true
