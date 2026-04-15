@@ -156,6 +156,7 @@ import com.android.settings.gestures.SwipeToNotificationApiScreen
 import com.android.settings.gestures.SystemNavigationGestureScreen
 import com.android.settings.gestures.TapScreenGestureApiScreen
 import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
+import com.android.settings.inputmethod.MouseKeysApiScreen
 import com.android.settings.inputmethod.SpellCheckerApiScreen
 import com.android.settings.inputmethod.UserDictionaryListApiScreen
 import com.android.settings.language.LanguageAndRegionApiFirstScreen
@@ -830,4 +831,5 @@ private fun getCatalystScreenConfigs() =
             screenKey = FilesStorageManagerScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_STORAGE),
         ),
+        PerScreenCatalystConfig(enabled = true, screenKey = MouseKeysApiScreen.KEY),
     )

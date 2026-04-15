@@ -52,6 +52,7 @@ import com.android.settingslib.widget.LayoutPreference;
 
 import java.util.List;
 
+// LINT.IfChange
 @SearchIndexable
 public class MouseKeysMainPageFragment extends DashboardFragment
         implements InputManager.InputDeviceListener {
@@ -274,3 +275,4 @@ public class MouseKeysMainPageFragment extends DashboardFragment
                 }
             };
 }
+// LINT.ThenChange(MouseKeysApiScreen.kt)

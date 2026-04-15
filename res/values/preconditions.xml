@@ -167,4 +167,6 @@
     <string name="uwb_settings_unavailable_regulation" translatable="false">Ultra-wideband is unavailable due to local regulatory restrictions in your current region.</string>
     <string name="uwb_settings_unavailable_airplane_mode" translatable="false">Ultra-wideband is disabled while Airplane Mode is active.</string>
     <string name="power_background_usage_detail_screen_preconditions" translatable="false">The device must be configured to allow the specific app to change background power consumption mode.</string>
+    <string name="mouse_keys_precondition" translatable="false">Physical keyboard must be attached.</string>
+    <string name="mouse_keys_unsupported" translatable="false">Mouse keys are not supported without a physical keyboard.</string>
 </resources>
