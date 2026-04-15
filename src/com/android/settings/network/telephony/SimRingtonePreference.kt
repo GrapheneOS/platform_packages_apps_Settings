@@ -22,9 +22,7 @@ import android.content.Context
 import android.content.Intent
 import android.media.RingtoneManager
 import android.media.audio.Flags as AudioFlags
-import android.telecom.PhoneAccount
 import android.telecom.PhoneAccountHandle
-import android.telecom.TelecomManager
 import android.telephony.SubscriptionManager
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.preference.Preference
@@ -33,6 +31,7 @@ import com.android.settings.R
 import com.android.settings.network.SubscriptionUtil
 import com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchItem
 import com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchResult
+import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
@@ -54,8 +53,8 @@ class SimRingtonePreference(private val context: Context, private val subId: Int
     PreferenceAvailabilityProvider {
 
     private lateinit var ringtonePreference: DefaultRingtonePreference
-    private val telecomManager by lazy {
-        context.applicationContext.getSystemService(TelecomManager::class.java)
+    private val telephonyRepository by lazy {
+        featureFactory.telephonyFeatureProvider.telephonyRepository
     }
 
     override val title: Int
@@ -64,7 +63,8 @@ class SimRingtonePreference(private val context: Context, private val subId: Int
     override val key: String
         get() = KEY
 
-    override fun getSummary(context: Context): CharSequence? = getRingtoneSummary(context)
+    override fun getSummary(context: Context): CharSequence? =
+        telephonyRepository.getRingtoneName(subId)
 
     override val availabilityDescription =
         "The device must have more than 1 active SIM and have the corresponding config enabled."
@@ -101,7 +101,8 @@ class SimRingtonePreference(private val context: Context, private val subId: Int
         context.requirePreference<Preference>(key).onPreferenceClickListener =
             Preference.OnPreferenceClickListener {
                 ringtonePreference = DefaultRingtonePreference(context, null)
-                val phoneAccountHandle = getCurrentPhoneAccountHandle()
+                val phoneAccountHandle =
+                    telephonyRepository.getPhoneAccountHandleForSubscriptionId(subId)
                 ringtonePreference.phoneAccountHandle = phoneAccountHandle
                 val ringtonePickerIntent = Intent(RingtoneManager.ACTION_RINGTONE_PICKER)
                 ringtonePreference.onPrepareRingtonePickerIntent(ringtonePickerIntent)
@@ -111,50 +112,11 @@ class SimRingtonePreference(private val context: Context, private val subId: Int
             }
     }
 
-    private fun getCurrentPhoneAccountHandle(): PhoneAccountHandle? {
-        val accountHandles = getPhoneAccountHandles()
-        val id = subId
-
-        // Iterates through accountHandles and returns the one where the ID matches
-        return accountHandles.find { it.id == id.toString() }
-    }
-
-    // This method is to get the available phone account handles of the SIMs.
-    private fun getPhoneAccountHandles(): List<PhoneAccountHandle> {
-        val tm = telecomManager ?: return emptyList()
-
-        val accountHandles = tm.getCallCapablePhoneAccounts(true)
-        return accountHandles.filter { accountHandle ->
-            val phoneAccount = tm.getPhoneAccount(accountHandle)
-
-            val hasSubscriptionCapability =
-                phoneAccount?.hasCapabilities(PhoneAccount.CAPABILITY_SIM_SUBSCRIPTION) == true
-            val isNotEmergency = accountHandle.id != EMERGENCY_PHONE_ACCOUNT_HANDLE_ID
-
-            hasSubscriptionCapability && isNotEmergency
-        }
-    }
-
-    private fun getRingtoneSummary(context: Context): CharSequence {
-        var simRingtoneUri =
-            RingtoneManager.getRingtoneUriForPhoneAccountHandle(
-                context,
-                getCurrentPhoneAccountHandle(),
-            )
-
-        // Use 'let' and the Elvis operator to resolve the title or return the default string
-        return simRingtoneUri?.let { uri ->
-            RingtoneManager.getRingtone(context, uri)?.getTitle(context)
-        } ?: context.getString(R.string.owner_info_settings_summary)
-    }
-
     override val purpose: Int
         get() = R.string.sim_ringtone_pref_purpose
 
     companion object {
-        private const val TAG = "SimRingtonePreference"
         const val KEY = "sim_ringtone_info"
-        const val EMERGENCY_PHONE_ACCOUNT_HANDLE_ID = "E"
         private const val RINGTONE_PICKER_REQUEST_CODE = 9001
 
         class SimRingtoneSearchItem(private val context: Context) :

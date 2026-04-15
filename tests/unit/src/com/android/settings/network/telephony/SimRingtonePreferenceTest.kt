@@ -27,6 +27,8 @@ import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
+import com.android.settings.network.telephony.TelephonySettingsRepository
+import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -46,6 +48,7 @@ class SimRingtonePreferenceTest {
     private val mockLifecycleContext = mock<PreferenceLifecycleContext>()
     private val mockLauncher = mock<ActivityResultLauncher<Intent>>()
     private val mockResources = mock<Resources>()
+    private val mockTelephonyRepository = mock<TelephonySettingsRepository>()
 
     private val context =
         object : ContextWrapper(ApplicationProvider.getApplicationContext()) {
@@ -65,6 +68,10 @@ class SimRingtonePreferenceTest {
 
     @Before
     fun setUp() {
+        val mockFeatureFactory = FakeFeatureFactory.setupForTest()
+        mockFeatureFactory.telephonyFeatureProvider.stub {
+            on { telephonyRepository } doReturn mockTelephonyRepository
+        }
         preference = SimRingtonePreference(context, subId)
 
         mockPreference.stub {
@@ -92,6 +99,13 @@ class SimRingtonePreferenceTest {
     fun title_isCorrect() {
         assertThat(context.getString(preference.title))
             .isEqualTo(context.getString(R.string.sim_ringtone_title))
+    }
+
+    @Test
+    fun getSummary_returnsCorrectValue() {
+        val expectedSummary = "Test Ringtone"
+        mockTelephonyRepository.stub { on { getRingtoneName(subId) } doReturn expectedSummary }
+        assertThat(preference.getSummary(context)).isEqualTo(expectedSummary)
     }
 
     @Test
