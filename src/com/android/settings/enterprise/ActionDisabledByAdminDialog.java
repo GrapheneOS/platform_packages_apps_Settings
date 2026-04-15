@@ -205,6 +205,12 @@ public class ActionDisabledByAdminDialog extends Activity
     }
 
     private int getUserIdFromIntent(Intent intent) {
+        if (intent.hasExtra(Intent.EXTRA_USER)) {
+            UserHandle userHandle = intent.getParcelableExtra(Intent.EXTRA_USER, UserHandle.class);
+            if (userHandle != null) {
+                return userHandle.getIdentifier();
+            }
+        }
         return intent.getIntExtra(Intent.EXTRA_USER_ID, UserHandle.myUserId());
     }
 
