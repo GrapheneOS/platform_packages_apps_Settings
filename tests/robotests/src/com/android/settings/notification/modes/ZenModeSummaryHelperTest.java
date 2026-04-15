@@ -386,7 +386,7 @@ public class ZenModeSummaryHelperTest {
                         .build())
                 .build();
 
-        assertThat(mSummaryHelper.getAppsSummary(zenMode, null)).isEqualTo("Selected apps");
+        assertThat(mSummaryHelper.getAppsSummary(zenMode, null)).isEqualTo("Priority apps");
     }
 
     @Test
