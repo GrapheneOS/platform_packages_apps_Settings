@@ -26,6 +26,7 @@ import android.view.MenuInflater
 import android.view.MenuItem
 import android.view.View
 import android.widget.Button
+import android.widget.FrameLayout
 import android.widget.ProgressBar
 import androidx.core.view.MenuProvider
 import androidx.lifecycle.Lifecycle
@@ -308,8 +309,10 @@ class ResolutionRefreshRatePreferenceFragment(
             ProgressBar(requireContext(), null, android.R.attr.progressBarStyleSmall).apply {
                 val padding = (16 * resources.displayMetrics.density).toInt()
                 setPadding(padding, 0, padding, 0)
+                tag = RES_REFRESH_RATE_PREF_SPINNER_TAG
             }
 
+        (applyActionView as FrameLayout).addView(spinnerActionView)
         applyItem.actionView = applyActionView
     }
 
@@ -320,20 +323,17 @@ class ResolutionRefreshRatePreferenceFragment(
             logWarn("Missing UiState, fragment will exit")
             return
         }
-        val applyItem = menu.findItem(Menu.FIRST) ?: return
+        menu.findItem(Menu.FIRST) ?: return
+
+        val applyButton: Button? =
+            applyActionView?.findViewById(R.id.resolution_change_apply_button_view)
 
         if (uiState.isApplying) {
-            if (applyItem.actionView !== spinnerActionView) {
-                applyItem.actionView = spinnerActionView
-            }
+            applyButton?.visibility = View.GONE
+            spinnerActionView?.visibility = View.VISIBLE
         } else {
-            if (applyItem.actionView !== applyActionView) {
-                applyItem.actionView = applyActionView
-            }
-
+            spinnerActionView?.visibility = View.GONE
             val isVisible = uiState.pendingMode.modeId != uiState.currentActiveMode.modeId
-            val applyButton: Button? =
-                applyActionView?.findViewById(R.id.resolution_change_apply_button_view)
             applyButton?.visibility = if (isVisible) View.VISIBLE else View.INVISIBLE
         }
     }
@@ -364,6 +364,7 @@ class ResolutionRefreshRatePreferenceFragment(
         const val DISPLAY_ID_ARG = "display_id"
         const val INVALID_DISPLAY = -1
         private const val TAG = "ResRefreshRatePref"
+        const val RES_REFRESH_RATE_PREF_SPINNER_TAG = "ResRefreshRatePrefApplySpinner"
     }
 }
 // LINT.ThenChange(ResolutionRefreshRateApiScreen.kt)

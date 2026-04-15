@@ -17,6 +17,7 @@
 package com.android.settings.connecteddevice.display
 
 import android.app.Application
+import android.os.Looper
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.view.Display.Mode
@@ -32,6 +33,7 @@ import com.android.settings.connecteddevice.display.ResolutionRefreshRatePrefere
 import com.android.settings.connecteddevice.display.ResolutionRefreshRatePreferenceViewModel.UiState
 import com.android.settings.testutils.InstantTaskExecutorRule
 import com.google.common.truth.Truth.assertThat
+import java.time.Duration
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
@@ -40,6 +42,7 @@ import org.junit.runner.RunWith
 import org.mockito.Mock
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
+import org.robolectric.Shadows.shadowOf
 
 /** Unit test for [ResolutionRefreshRatePreferenceViewModel] */
 @RunWith(AndroidJUnit4::class)
@@ -530,5 +533,36 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
 
         val allResolutions = state.topResolutionItems + state.moreResolutionItems
         assertThat(allResolutions).contains(ResolutionItem(1024, 768))
+    }
+
+    @Test
+    fun displayUpdate_withDifferentModeIdAfterApply_showsConfirmationDialogForConvergedMode() {
+        setupViewModel()
+        val originalMode = viewModel.uiState.value!!.currentActiveMode
+        // Select 640x480 @ 60Hz (modeId 3)
+        val targetResolution = ResolutionItem(physicalWidth = 640, physicalHeight = 480)
+        viewModel.onResolutionSelected(targetResolution)
+        val requestedMode = viewModel.uiState.value!!.pendingMode
+        assertThat(requestedMode.modeId).isEqualTo(3)
+
+        viewModel.onApplyClicked()
+
+        // Simulate hardware converging to 640x480 @ 50Hz (modeId 4) instead of requested 60Hz
+        val convergedMode = externalDisplay.supportedModes.find { it.modeId == 4 }!!
+        // We call simulateModeApplied but it won't trigger onSuccess because IDs don't match
+        simulateModeApplied(convergedMode)
+
+        // Wait for the 3-second timeout in ViewModel
+        shadowOf(Looper.getMainLooper()).idleFor(Duration.ofMillis(3000))
+
+        val confirmationDialogEvent = viewModel.confirmationDialogEvent.value
+        assertThat(confirmationDialogEvent).isNotNull()
+        assertThat(confirmationDialogEvent!!.newMode.modeId).isEqualTo(convergedMode.modeId)
+        assertThat(confirmationDialogEvent.previousMode.modeId).isEqualTo(originalMode.modeId)
+
+        // Verify UI state updated to the converged mode
+        val state = viewModel.uiState.value!!
+        assertThat(state.pendingMode.modeId).isEqualTo(convergedMode.modeId)
+        assertThat(state.refreshRateItems.map { it.modeId }).contains(4)
     }
 }

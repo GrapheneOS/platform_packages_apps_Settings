@@ -376,13 +376,16 @@ class ResolutionRefreshRatePreferenceFragmentTest : ExternalDisplayTestBase() {
         assertThat(viewModel.uiState.value?.isApplying).isTrue()
         verify(mMockedInjector)
             .setUserPreferredDisplayMode(EXTERNAL_DISPLAY_ID, pendingMode, /* storeMode= */ false)
-
         // Verifying UI responds to isApplying = true
         scenario.onFragment { fragment ->
             val (menuItem, menu) = getApplyMenuItemAndMenuFromFragment(fragment)
             fragment.onPrepareMenu(menu)
-            // Should swap to ProgressBar
-            assertThat(menuItem.actionView).isInstanceOf(ProgressBar::class.java)
+            val spinner =
+                menuItem.actionView!!.findViewWithTag<ProgressBar>(
+                    ResolutionRefreshRatePreferenceFragment.RES_REFRESH_RATE_PREF_SPINNER_TAG
+                )
+            assertThat(spinner).isNotNull()
+            assertThat(spinner.visibility).isEqualTo(View.VISIBLE)
 
             // Other preferences should be disabled
             val topCategory =
