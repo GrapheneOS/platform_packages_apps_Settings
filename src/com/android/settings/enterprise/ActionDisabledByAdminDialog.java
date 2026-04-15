@@ -38,10 +38,10 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.AlertDialog;
 
+import com.android.settings.R;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.widget.SettingsThemeHelper;
-import com.android.settingslib.widget.theme.R;
 import com.android.settingslib.widget.theme.flags.Flags;
 
 public class ActionDisabledByAdminDialog extends Activity
@@ -52,7 +52,7 @@ public class ActionDisabledByAdminDialog extends Activity
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         if (Flags.isExpressiveDesignEnabled() && SettingsThemeHelper.isExpressiveTheme(this)) {
-            setTheme(R.style.Theme_AlertDialog_SettingsLib_Expressive);
+            setTheme(R.style.Transparent_Expressive);
         }
         super.onCreate(savedInstanceState);
         final RestrictedLockUtils.EnforcedAdmin enforcedAdmin =
