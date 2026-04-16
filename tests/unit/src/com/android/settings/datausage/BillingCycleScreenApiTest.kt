@@ -22,11 +22,11 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
-import android.telephony.SubscriptionInfo
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_WARNING_SWITCH_KEY
+import com.android.settings.datausage.lib.NetworkPolicyRepository
 import com.android.settings.flags.Flags
-import com.android.settings.network.telephony.SubscriptionSettingsRepository
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.Parameters
@@ -37,30 +37,31 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.Mock
+import org.mockito.junit.MockitoJUnit
+import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.doReturn
-import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 
 @RunWith(AndroidJUnit4::class)
 class BillingCycleScreenApiTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
-    private lateinit var tester: ApiTester
+    @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
+
+    @Mock private lateinit var mockNetworkPolicyRepository: NetworkPolicyRepository
+
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val subInfo1 =
-        SubscriptionInfo.Builder().setId(TEST_SUB_ID).setDisplayName("test_1").build()
-    private val mockSubscriptionRepository = mock<SubscriptionSettingsRepository>()
+    private lateinit var tester: ApiTester
 
     @Before
     fun setUp() = runTest {
         val telephonyFeatureProvider = FakeFeatureFactory.setupForTest().telephonyFeatureProvider
         telephonyFeatureProvider.stub {
-            on { subscriptionRepository } doReturn mockSubscriptionRepository
+            on { networkPolicyRepository } doReturn mockNetworkPolicyRepository
         }
 
-        mockSubscriptionRepository.stub {
-            on { visibleActiveSubscriptionInfoList } doReturn listOf(subInfo1)
-        }
         val billingCycleScreenApi = BillingCycleScreenApi()
         val allParameters = billingCycleScreenApi.getAllPossibleParameters(context).first()
         billingCycleScreenApi.initializeParameters(allParameters)
@@ -96,6 +97,56 @@ class BillingCycleScreenApiTest {
         tester.initializeScreenParameters(parameters)
 
         assertThat(tester.getLaunchIntent()).isNotNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun getDataWarningSwitch_dataWarningIsEnabled_returnTrue() = runTest {
+        mockNetworkPolicyRepository.stub {
+            onBlocking { isDataWarningEnabled(TEST_SUB_ID) } doReturn true
+        }
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        val result = tester.get<Boolean>(DATA_WARNING_SWITCH_KEY, parameters)
+
+        assertThat(result).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun getDataWarningSwitch_dataWarningIsNotEnabled_returnTrue() = runTest {
+        mockNetworkPolicyRepository.stub {
+            onBlocking { isDataWarningEnabled(TEST_SUB_ID) } doReturn false
+        }
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        val result = tester.get<Boolean>(DATA_WARNING_SWITCH_KEY, parameters)
+
+        assertThat(result).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun setDataWarningSwitch_toTrue_setDataWarningEnabledTrue() = runTest {
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        tester.set(DATA_WARNING_SWITCH_KEY, true, parameters)
+
+        verify(mockNetworkPolicyRepository).setDataWarningEnabled(TEST_SUB_ID, true)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun setDataWarningSwitch_toFalse_setDataWarningEnabledFalse() = runTest {
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        tester.set(DATA_WARNING_SWITCH_KEY, false, parameters)
+
+        verify(mockNetworkPolicyRepository).setDataWarningEnabled(TEST_SUB_ID, false)
     }
 
     companion object {
