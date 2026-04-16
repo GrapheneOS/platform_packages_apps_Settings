@@ -5463,6 +5463,9 @@
     <!-- Summary text for the 'Speech' preference. [CHAR LIMIT=45] -->
     <string name="speech_preference_summary">Control speech recognition and output</string>
 
+    <!-- Title for the 'Camera' preference category. [CHAR LIMIT=45] -->
+    <string name="camera_category_title" translatable="false">Camera</string>
+
     <!-- On Languages & input settings screen, setting summary.  Setting for mouse cursor speed. [CHAR LIMIT=35] -->
     <string name="pointer_speed">Cursor speed</string>
     <!-- Setting for mouse cursor scale. [CHAR LIMIT=35] -->

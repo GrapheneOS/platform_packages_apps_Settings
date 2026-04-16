@@ -39,6 +39,9 @@ import android.content.pm.ResolveInfo;
 import android.content.pm.ServiceInfo;
 import android.database.ContentObserver;
 import android.os.Build;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 import android.view.accessibility.AccessibilityManager;
 
@@ -51,6 +54,7 @@ import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.XmlTestUtils;
+import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager;
 import com.android.settings.testutils.shadow.ShadowApplicationPackageManager;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
@@ -85,6 +89,7 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
+import java.util.Objects;
 
 /** Test for {@link AccessibilitySettings}. */
 @RunWith(RobolectricTestRunner.class)
@@ -95,6 +100,7 @@ import java.util.List;
         ShadowColorDisplayManager.class,
         ShadowApplicationPackageManager.class,
         ShadowRestrictedLockUtilsInternal.class,
+        SettingsShadowResources.class,
 })
 public class AccessibilitySettingsTest {
     private static final String PACKAGE_NAME = "com.android.test";
@@ -111,6 +117,8 @@ public class AccessibilitySettingsTest {
 
     @Rule
     public final MockitoRule mocks = MockitoJUnit.rule();
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     private final Context mContext = ApplicationProvider.getApplicationContext();
     @Spy
     private final AccessibilityServiceInfo mServiceInfo = getMockAccessibilityServiceInfo(
@@ -405,9 +413,9 @@ public class AccessibilitySettingsTest {
     @Test
     public void testAccessibilityMenuInSystem_IncludedInInteractionControl() {
         mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
-                List.of(getMockAccessibilityServiceInfo(
+                List.of(Objects.requireNonNull(getMockAccessibilityServiceInfo(
                         AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM,
-                        /*isSystemApp=*/true)));
+                        /*isSystemApp=*/ true))));
         setupFragment();
 
         assertThat(getPreferenceCategory(AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM))
@@ -417,9 +425,9 @@ public class AccessibilitySettingsTest {
     @Test
     public void testNonPreinstalledApp_IncludedInDownloadedCategory() {
         mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
-                List.of(getMockAccessibilityServiceInfo(
+                List.of(Objects.requireNonNull(getMockAccessibilityServiceInfo(
                         AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM,
-                        /*isSystemApp=*/false)));
+                        /*isSystemApp=*/ false))));
         setupFragment();
 
         assertThat(getPreferenceCategory(AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM))
@@ -434,6 +442,38 @@ public class AccessibilitySettingsTest {
         final RestrictedPreference pref = mFragment.getPreferenceScreen().findPreference(
                 AccessibilityUtils.ACCESSIBILITY_MENU_IN_SYSTEM.flattenToString());
         assertThat(pref).isNull();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_CAMERA_CATEGORY)
+    public void testCameraExperienceCategory_Enabled_IncludedInCameraCategory() {
+        SettingsShadowResources.overrideResource(
+                R.array.config_preinstalled_camera_services,
+                new String[]{SERVICE_COMPONENT_NAME.flattenToString()});
+        mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
+                List.of(Objects.requireNonNull(
+                        getMockAccessibilityServiceInfo(SERVICE_COMPONENT_NAME,
+                                /*isSystemApp=*/ true))));
+        setupFragment();
+
+        assertThat(getPreferenceCategory(SERVICE_COMPONENT_NAME))
+                .isEqualTo(AccessibilitySettings.CATEGORY_CAMERA);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_CAMERA_CATEGORY)
+    public void testCameraExperienceCategory_Disabled_IncludedInDownloadedCategory() {
+        SettingsShadowResources.overrideResource(
+                R.array.config_preinstalled_camera_services,
+                new String[]{SERVICE_COMPONENT_NAME.flattenToString()});
+        mShadowAccessibilityManager.setInstalledAccessibilityServiceList(
+                List.of(Objects.requireNonNull(
+                        getMockAccessibilityServiceInfo(SERVICE_COMPONENT_NAME,
+                                /*isSystemApp=*/ true))));
+        setupFragment();
+
+        assertThat(getPreferenceCategory(SERVICE_COMPONENT_NAME))
+                .isEqualTo(AccessibilitySettings.CATEGORY_DOWNLOADED_SERVICES);
     }
 
     @Test
