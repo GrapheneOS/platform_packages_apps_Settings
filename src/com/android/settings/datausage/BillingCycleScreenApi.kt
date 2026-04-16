@@ -16,15 +16,22 @@
 
 package com.android.settings.datausage
 
+import android.Manifest
+import android.annotation.SuppressLint
 import android.provider.Settings
+import android.telephony.SubscriptionManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
+import com.android.settingslib.datastore.Permissions.Companion.allOf
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.SubscriptionId
 
+@SuppressLint("MissingPermission")
 @ProvidePreferenceScreen(BillingCycleScreenApi.KEY, parameterized = true)
 class BillingCycleScreenApi :
     PreferencesApiScreen(
@@ -38,7 +45,7 @@ class BillingCycleScreenApi :
     init {
         flag { Flags.catalystMigration26q3() }
 
-        val subscriptionRepository = featureFactory.telephonyFeatureProvider.subscriptionRepository
+        val repository = featureFactory.telephonyFeatureProvider.networkPolicyRepository
 
         parameters {
             parameter(
@@ -57,10 +64,35 @@ class BillingCycleScreenApi :
                 }
             }
         }
+
+        preference(DATA_WARNING_SWITCH_KEY, R.string.data_warning_switch_purpose, AnyBoolean) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute {
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.isDataWarningEnabled(subId)
+                }
+            }
+            set {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute { value ->
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.setDataWarningEnabled(subId, value)
+                }
+            }
+        }
     }
 
     companion object {
+        private const val TAG = "BillingCycleScreenApi"
         const val KEY = "api_billing_preference_catalyst"
         const val PARAM_KEY = Settings.EXTRA_SUB_ID
+        const val DATA_WARNING_SWITCH_KEY = "data_warning_switch"
+        val SUBSCRIBER_ID_PERMISSIONS = allOf(Manifest.permission.READ_PHONE_STATE)
     }
 }

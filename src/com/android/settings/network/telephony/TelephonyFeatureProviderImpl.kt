@@ -17,6 +17,7 @@
 package com.android.settings.network.telephony
 
 import android.content.Context
+import com.android.settings.datausage.lib.NetworkPolicyRepository
 import com.android.settings.network.telephony.satellite.SatelliteSettingsRepository
 
 class TelephonyFeatureProviderImpl(appContext: Context) : TelephonyFeatureProvider {
@@ -24,4 +25,5 @@ class TelephonyFeatureProviderImpl(appContext: Context) : TelephonyFeatureProvid
     override val subscriptionRepository = SubscriptionSettingsRepository(appContext)
     override val carrierConfigRepository = CarrierConfigRepository(appContext)
     override val satelliteSettingsRepository = SatelliteSettingsRepository(appContext)
+    override val networkPolicyRepository = NetworkPolicyRepository(appContext)
 }
