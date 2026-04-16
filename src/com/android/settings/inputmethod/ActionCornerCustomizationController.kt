@@ -39,7 +39,6 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
-import com.android.settings.flags.Flags.actionCornerCustomization
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils.isMouse
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils.isTouchpad
 import com.android.settings.overlay.FeatureFactory
@@ -58,8 +57,7 @@ class ActionCornerCustomizationController(context: Context, preferenceKey: Strin
     private val roleManager: RoleManager? = mContext.getSystemService(RoleManager::class.java)
 
     override fun getAvailabilityStatus(): Int {
-        return if (actionCornerCustomization() && (isTouchpad() || isMouse())) AVAILABLE
-        else CONDITIONALLY_UNAVAILABLE
+        return if (isTouchpad() || isMouse()) AVAILABLE else CONDITIONALLY_UNAVAILABLE
     }
 
     override fun displayPreference(screen: PreferenceScreen) {
