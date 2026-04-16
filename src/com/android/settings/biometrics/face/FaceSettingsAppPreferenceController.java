@@ -11,7 +11,7 @@
  * distributed under the License is distributed on an "AS IS" BASIS,
  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  * See the License for the specific language governing permissions and
- * limitations under the License
+ * limitations under the License.
  */
 
 package com.android.settings.biometrics.face;
@@ -19,6 +19,7 @@ package com.android.settings.biometrics.face;
 import static android.provider.Settings.Secure.FACE_UNLOCK_APP_ENABLED;
 
 import android.content.Context;
+import android.hardware.biometrics.BiometricManager;
 import android.hardware.face.FaceManager;
 import android.provider.Settings;
 
@@ -39,10 +40,12 @@ public class FaceSettingsAppPreferenceController extends FaceSettingsPreferenceC
     private static final int DEFAULT = ON;  // face unlock is enabled for BiometricPrompt by default
 
     private FaceManager mFaceManager;
+    private BiometricManager mBiometricManager;
 
     public FaceSettingsAppPreferenceController(Context context, String preferenceKey) {
         super(context, preferenceKey);
         mFaceManager = Utils.getFaceManagerOrNull(context);
+        mBiometricManager = context.getSystemService(BiometricManager.class);
     }
 
     public FaceSettingsAppPreferenceController(Context context) {
@@ -83,8 +86,14 @@ public class FaceSettingsAppPreferenceController extends FaceSettingsPreferenceC
             return UNSUPPORTED_ON_DEVICE;
         }
 
-        if(mFaceManager == null){
+        if (mFaceManager == null) {
             return AVAILABLE_UNSEARCHABLE;
+        }
+
+        if (mBiometricManager == null
+                || mBiometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_WEAK)
+                != BiometricManager.BIOMETRIC_SUCCESS) {
+            return UNSUPPORTED_ON_DEVICE;
         }
 
         // By only allowing this preference controller to be searchable when the feature is turned
