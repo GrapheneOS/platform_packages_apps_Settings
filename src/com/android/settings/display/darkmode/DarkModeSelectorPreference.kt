@@ -105,12 +105,15 @@ class StandardDarkModeSelectorPreference(dataStore: DarkThemeModeStorage, val is
         const val KEY = "standard_dark_theme"
     }
 }
+
 // LINT.ThenChange(DarkModeApiFirstScreen.kt)
 
 /** The "Expanded Dark Theme" preference. */
 // LINT.IfChange
-class ExpandedDarkModeSelectorPreference(dataStore: DarkThemeModeStorage, val isUiOnly: Boolean) :
-    DarkModeSelectorPreference(dataStore), View.OnClickListener {
+open class ExpandedDarkModeSelectorPreference(
+    dataStore: DarkThemeModeStorage,
+    val isUiOnly: Boolean,
+) : DarkModeSelectorPreference(dataStore), View.OnClickListener {
 
     override val key
         get() = KEY

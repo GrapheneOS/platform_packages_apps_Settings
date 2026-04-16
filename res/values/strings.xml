@@ -6129,12 +6129,16 @@
     <string name="accessibility_expanded_dark_theme_title">Expanded</string>
     <!-- Title in the search result for expanded dark theme mode. [BACKUP_MESSAGE_ID: 7467343853315678576] -->
     <string name="accessibility_expanded_dark_theme_title_in_search">Expanded dark theme</string>
+    <!-- Title in the search result for expanded dark theme mode app exceptions. [CHAR LIMIT=NONE] -->
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search">Individual apps</string>
     <!-- Summary for the accessibility preference for forcing all apps to use dark theme. [CHAR LIMIT=NONE] -->
     <string name="accessibility_expanded_dark_theme_summary">Automatically applies dark theme to most apps that don\'t support it, helping to improve accessibility</string>
     <!-- Footer for the feature of forcing all apps to use dark theme. [CHAR LIMIT=NONE] -->
     <string name="accessibility_expanded_dark_theme_footer">If you experience issues with the expanded option, use the standard option.</string>
     <!-- Search keywords for the Expanded dark theme settings. [CHAR_LIMIT=NONE] -->
-    <string name="keywords_expanded_dark_theme">force invert, color inversion, contrast</string>
+    <string name="keywords_expanded_dark_theme">force invert, color inversion, contrast, smart invert</string>
+    <!-- Search keywords for the Expanded dark theme exceptions settings. [CHAR_LIMIT=NONE] -->
+    <string name="keywords_expanded_dark_theme_exceptions">force invert, color inversion, contrast, smart invert, per-app, exceptions, individual apps, dark mode for apps</string>
     <!-- Title for the Expanded dark theme per-app settings page. [CHAR LIMIT=35] -->
     <string name="accessibility_expanded_dark_theme_exceptions_title">Expanded dark theme</string>
     <!-- Description for the Expanded dark theme per-app settings gear icon. [CHAR LIMIT=NONE] -->
