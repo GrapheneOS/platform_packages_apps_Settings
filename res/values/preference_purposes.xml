@@ -236,6 +236,7 @@
     <!-- Double press power button screen end -->
     <!-- Swipe fingerprint for notifications screen begin -->
     <string name="gesture_swipe_down_fingerprint_screen_purpose" translatable="false">Allows the user to enable or disable the gesture of swiping down on the fingerprint sensor to open the notification panel</string>
+    <string name="gesture_swipe_down_fingerprint_purpose" translatable="false">Enables the gesture of swiping down on the fingerprint sensor to open the notification panel</string>
     <!-- Swipe fingerprint for notifications screen end -->
     <!-- Flip camera for selfie screen begin -->
     <string name="double_twist_gesture_screen_purpose" translatable="false">Allows the user to toggle the feature that enables switching between the front and rear cameras when in the camera app by twisting the device twice</string>

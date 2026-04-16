@@ -16,18 +16,24 @@
 
 package com.android.settings.gestures
 
+import android.Manifest.permission.WRITE_SECURE_SETTINGS
+import android.app.Application
 import android.content.Context
 import android.content.pm.PackageManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.HardwareUnsupportedException
+import com.android.settings.testutils2.MissingPermissionException
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -46,9 +52,11 @@ class SwipeToNotificationApiScreenTest {
     private val tester = ApiTester(SwipeToNotificationApiScreen())
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val shadowPackageManager: ShadowPackageManager = shadowOf(context.packageManager)
+    private val shadowApplication = shadowOf(context as Application)
 
     @Before
     fun setUp() {
+        shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         SettingsShadowResources.overrideResource(
             com.android.internal.R.bool.config_supportSystemNavigationKeys,
             true,
@@ -73,12 +81,85 @@ class SwipeToNotificationApiScreenTest {
     fun getLaunchIntent_hasIntent() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
+
+    @Test
+    @Config(shadows = [ShadowUtils::class])
+    fun getLaunchIntent_noHardware_throwsHardwareUnsupportedException() {
+        shadowPackageManager.setSystemFeature(PackageManager.FEATURE_FINGERPRINT, false)
+
+        assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
+    }
+
+    @Test
+    @Config(shadows = [ShadowUtils::class])
+    fun getPreference_returnTrue() {
+        Settings.Secure.putInt(
+            context.contentResolver,
+            Settings.Secure.SYSTEM_NAVIGATION_KEYS_ENABLED,
+            1,
+        )
+
+        assertThat(tester.get<Boolean>(SwipeToNotificationApiScreen.PREFERENCE_KEY)).isTrue()
+    }
+
+    @Test
+    @Config(shadows = [ShadowUtils::class])
+    fun getPreference_returnFalse() {
+        Settings.Secure.putInt(
+            context.contentResolver,
+            Settings.Secure.SYSTEM_NAVIGATION_KEYS_ENABLED,
+            0,
+        )
+
+        assertThat(tester.get<Boolean>(SwipeToNotificationApiScreen.PREFERENCE_KEY)).isFalse()
+    }
+
+    @Test
+    @Config(shadows = [ShadowUtils::class])
+    fun setPreference_asTrue_returnOn() {
+        tester.set(SwipeToNotificationApiScreen.PREFERENCE_KEY, true)
+
+        assertThat(
+                Settings.Secure.getInt(
+                    context.contentResolver,
+                    Settings.Secure.SYSTEM_NAVIGATION_KEYS_ENABLED,
+                    0,
+                )
+            )
+            .isEqualTo(1)
+    }
+
+    @Test
+    @Config(shadows = [ShadowUtils::class])
+    fun setPreference_asFalse_returnOff() {
+        tester.set(SwipeToNotificationApiScreen.PREFERENCE_KEY, false)
+
+        assertThat(
+                Settings.Secure.getInt(
+                    context.contentResolver,
+                    Settings.Secure.SYSTEM_NAVIGATION_KEYS_ENABLED,
+                    1,
+                )
+            )
+            .isEqualTo(0)
+    }
+
+    @Test
+    @Config(shadows = [ShadowUtils::class])
+    fun setPreference_noPermission_throwsException() {
+        shadowApplication.denyPermissions(WRITE_SECURE_SETTINGS)
+
+        assertFailsWith<MissingPermissionException> {
+            tester.set(SwipeToNotificationApiScreen.PREFERENCE_KEY, true)
+        }
+    }
 }
 
 @Implements(Utils::class)
 class ShadowUtils {
 
     companion object {
-        @Implementation @JvmStatic fun hasFingerprintHardware(context: Context): Boolean = true
+        @Implementation @JvmStatic fun hasFingerprintHardware(context: Context): Boolean =
+            context.packageManager.hasSystemFeature(PackageManager.FEATURE_FINGERPRINT)
     }
 }
