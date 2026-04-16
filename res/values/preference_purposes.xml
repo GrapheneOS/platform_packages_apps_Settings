@@ -846,4 +846,5 @@
     <string name="hearing_device_control_purpose" translatable="false">Control hearing device settings like ambient volume and presets.</string>
     <string name="hearing_device_bluetooth_address_purpose" translatable="false">The MAC address of the connected Bluetooth hearing device.</string>
     <!-- Hearing device control screen end -->
+    <string name="ethernet_screen_purpose" translatable="false">Allows the user to view the connectivity status, network configuration details (such as IP address and DNS), and data usage for a wired Ethernet connection.</string>
 </resources>

@@ -173,6 +173,7 @@ import com.android.settings.network.MobileNetworkListScreen
 import com.android.settings.network.NetworkDashboardScreen
 import com.android.settings.network.NetworkProviderScreen
 import com.android.settings.network.apn.ApnSettingsScreen
+import com.android.settings.network.ethernet.EthernetScreen
 import com.android.settings.network.telephony.CellularSecurityScreenApi
 import com.android.settings.network.telephony.MobileNetworkScreen
 import com.android.settings.network.telephony.MobileNetworkScreenApi
@@ -810,4 +811,5 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = LocationSettingsScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LocationServicesScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = TextToSpeechApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = EthernetScreen.KEY),
     )
