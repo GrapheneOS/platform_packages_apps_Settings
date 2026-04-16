@@ -179,6 +179,7 @@ import com.android.settings.network.tether.TetherApiScreen
 import com.android.settings.network.tether.TetherScreen
 import com.android.settings.nfc.NfcAndPaymentApiScreen
 import com.android.settings.notification.BubbleNotificationScreen
+import com.android.settings.notification.ConfigureNotificationSettingsApiScreen
 import com.android.settings.notification.LockScreenNotificationsApiScreen
 import com.android.settings.notification.PoliteNotificationsApiScreen
 import com.android.settings.notification.SoundApiScreen
@@ -638,6 +639,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = AppDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ConnectedDeviceDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = EmergencyDashboardScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = ConfigureNotificationSettingsApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = AppListNotificationsApiScreen.KEY,

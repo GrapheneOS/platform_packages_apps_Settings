@@ -31,6 +31,9 @@ import com.android.settings.flags.Flags
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.CannotSetException
+import com.android.settings.testutils2.DisabledByDeviceConfigurationException
+import com.android.settings.testutils2.DisabledForUserException
+import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.HardwareUnsupportedException
 import com.android.settings.testutils2.InvalidValueException
@@ -42,8 +45,12 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledForUser
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.preconditions.RegionalRestriction
+import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
@@ -51,12 +58,11 @@ import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import com.google.common.truth.Truth
 import kotlin.test.assertFailsWith
 import kotlinx.coroutines.runBlocking
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
-import com.android.settingslib.metadata.preferencesapi.safe
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @RunWith(AndroidJUnit4::class)
 class ApiTesterTest {
@@ -188,6 +194,31 @@ class ApiTesterTest {
                 set { execute {} }
             }
             preference(
+                key = "preference_with_fails_precondition_with_disabled_for_user",
+                purpose = 0,
+                type = AnyString,
+            ) {
+                preconditions(0) { DisabledForUser("Disabled for user") }
+                get { execute { "Hello" } }
+                set { execute {} }
+            }
+            preference(
+                key = "preference_with_fails_precondition_with_disabled_by_device_configuration",
+                purpose = 0,
+                type = AnyString,
+            ) {
+                preconditions(0) {
+                    DisabledByDeviceConfiguration("Disabled by device configuration")
+                }
+                get { execute { "Hello" } }
+                set { execute {} }
+            }
+            preference(key = "preference_with_flag", purpose = 0, type = AnyString) {
+                flag { Flags.catalystMigration26q3() }
+                get { execute { "Hello" } }
+                set { execute {} }
+            }
+            preference(
                 key = "preference_with_setter_and_getter_cant_set_a",
                 purpose = 0,
                 type = AnyString,
@@ -196,7 +227,12 @@ class ApiTesterTest {
                 get { execute { theValue } }
                 set {
                     valuePreconditions(0) { value ->
-                        if (value == "a") Custom(R.string.custom_exception, stability = PreconditionStability.UNSTABLE) else Allowed
+                        if (value == "a")
+                            Custom(
+                                R.string.custom_exception,
+                                stability = PreconditionStability.UNSTABLE,
+                            )
+                        else Allowed
                     }
                     execute { value -> theValue = value }
                 }
@@ -285,8 +321,14 @@ class ApiTesterTest {
                     type =
                         GeneratedParameterType(R.string.parameter_type_description) {
                             listOf(
-                                GeneratedValue("parameter1".safe(), "first parameter description".safe()),
-                                GeneratedValue("parameter2".safe(), "second parameter description".safe()),
+                                GeneratedValue(
+                                    "parameter1".safe(),
+                                    "first parameter description".safe(),
+                                ),
+                                GeneratedValue(
+                                    "parameter2".safe(),
+                                    "second parameter description".safe(),
+                                ),
                             )
                         },
                 )
@@ -302,15 +344,15 @@ class ApiTesterTest {
                 preconditions(R.string.parameterized_precondition) {
                     if (parameters["package"] == "parameter1") {
                         Allowed
-                    } else Custom(R.string.parameter_must_be_parameter1, stability = PreconditionStability.UNSTABLE)
+                    } else
+                        Custom(
+                            R.string.parameter_must_be_parameter1,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                 }
                 get { execute { "hello" } }
             }
-            preference(
-                key = "preference_of_parameterized_screen",
-                purpose = 0,
-                type = AnyString,
-            ) {
+            preference(key = "preference_of_parameterized_screen", purpose = 0, type = AnyString) {
                 var storageForParameter1 = ""
                 var storageForParameter2 = ""
                 get {
@@ -376,8 +418,14 @@ class ApiTesterTest {
                     type =
                         GeneratedParameterType(R.string.parameter_type_description) {
                             listOf(
-                                GeneratedValue("parameter1".safe(), "first parameter description".safe()),
-                                GeneratedValue("parameter2".safe(), "second parameter description".safe()),
+                                GeneratedValue(
+                                    "parameter1".safe(),
+                                    "first parameter description".safe(),
+                                ),
+                                GeneratedValue(
+                                    "parameter2".safe(),
+                                    "second parameter description".safe(),
+                                ),
                             )
                         },
                 )
@@ -541,6 +589,62 @@ class ApiTesterTest {
         assertFailsWith<RegionalRestrictionException> {
             tester.set("preference_with_fails_precondition_with_regional_restriction", "v")
         }
+    }
+
+    @Test
+    fun get_disabledForUser_throwsException() {
+        val exception =
+            assertFailsWith<DisabledForUserException> {
+                tester.get<String>("preference_with_fails_precondition_with_disabled_for_user")
+            }
+        Truth.assertThat(exception.reason).isEqualTo("Disabled for user")
+    }
+
+    @Test
+    fun set_disabledForUser_throwsException() {
+        val exception =
+            assertFailsWith<DisabledForUserException> {
+                tester.set("preference_with_fails_precondition_with_disabled_for_user", "v")
+            }
+        Truth.assertThat(exception.reason).isEqualTo("Disabled for user")
+    }
+
+    @Test
+    fun get_disabledByDeviceConfiguration_throwsException() {
+        val exception =
+            assertFailsWith<DisabledByDeviceConfigurationException> {
+                tester.get<String>(
+                    "preference_with_fails_precondition_with_disabled_by_device_configuration"
+                )
+            }
+        Truth.assertThat(exception.reason).isEqualTo("Disabled by device configuration")
+    }
+
+    @Test
+    fun set_disabledByDeviceConfiguration_throwsException() {
+        val exception =
+            assertFailsWith<DisabledByDeviceConfigurationException> {
+                tester.set(
+                    "preference_with_fails_precondition_with_disabled_by_device_configuration",
+                    "v",
+                )
+            }
+        Truth.assertThat(exception.reason).isEqualTo("Disabled by device configuration")
+    }
+
+    // TODO: b/502580946 - Enable once tests are adjusted and the check is reintroduced.
+    @Test
+    @Ignore("b/502580946")
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    fun get_screenFlagNotMet_throwsException() {
+        assertFailsWith<FailedFlagCheckException> { tester.get("preference_with_flag") }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun get_preferenceFlagNotMet_throwsException() {
+        assertFailsWith<FailedFlagCheckException> { tester.get<String>("preference_with_flag") }
     }
 
     @Test
