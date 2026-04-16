@@ -17,20 +17,15 @@
 package com.android.settings.development
 
 import android.content.Context
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
-import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.view.View
 import androidx.preference.PreferenceScreen
 import androidx.preference.PreferenceViewHolder
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.colorandmotion.ui.TextCursorBlinkRateSliderPreference
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.argumentCaptor
@@ -42,7 +37,6 @@ import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
 class TextCursorBlinkRatePreferenceControllerTest {
-    @get:Rule val setFlagsRule = SetFlagsRule()
     val context: Context = ApplicationProvider.getApplicationContext()
 
     val controller = TextCursorBlinkRatePreferenceController(context)
@@ -80,18 +74,6 @@ class TextCursorBlinkRatePreferenceControllerTest {
         val rootView = View.inflate(context, preference.layoutResource, null /* parent */)
         val holder = PreferenceViewHolder.createInstanceForTests(rootView)
         preference.onBindViewHolder(holder)
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_TEXT_CURSOR_BLINKING_USER_SETTING)
-    fun getAvailabilityStatus_availableWhenFlagDisabled() {
-        assertThat(controller.isAvailable()).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_TEXT_CURSOR_BLINKING_USER_SETTING)
-    fun getAvailabilityStatus_unavailableWhenFlagEnabled() {
-        assertThat(controller.isAvailable()).isFalse()
     }
 
     @Test

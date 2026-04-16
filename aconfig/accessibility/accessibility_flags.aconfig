@@ -162,15 +162,6 @@ flag {
   }
 }
 
-flag {
-  name: "text_cursor_blinking_user_setting"
-  namespace: "accessibility"
-  description: "Moves the text cursor blinking setting to the Color and Motion settings page."
-  bug: "405251212"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
-}
 
 flag {
     name: "hearing_device_control_api_screen"
