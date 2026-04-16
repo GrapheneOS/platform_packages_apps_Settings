@@ -75,6 +75,11 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="camera_category"
+        android:persistent="false"
+        android:title="@string/camera_category_title"/>
+
+    <PreferenceCategory
         android:key="interaction_control_category"
         android:persistent="false"
         android:title="@string/interaction_control_category_title">

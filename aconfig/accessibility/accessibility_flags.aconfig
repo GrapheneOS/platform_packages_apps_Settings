@@ -94,6 +94,13 @@ flag {
 }
 
 flag {
+  name: "enable_camera_category"
+  namespace: "accessibility"
+  description: "Display in the camera_category. If that category is unavailable, the allowlist app should appear in the default downloads category"
+  bug: "500056538"
+}
+
+flag {
     name: "enable_edt_app_exceptions"
     namespace: "accessibility"
     description: "Allow users to opt-out selected apps from Expanded Dark Theme."
