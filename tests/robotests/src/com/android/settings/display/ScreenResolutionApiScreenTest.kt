@@ -80,6 +80,7 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_notEnoughModes_throwsException() {
         // This overrides the modes set in setUp()
         ShadowDisplayManager.setSupportedModes(Display.DEFAULT_DISPLAY, modeHigh)
@@ -88,11 +89,13 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_enoughModes_isNotNull() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getPreference_whenHighRes_returnsHigh() {
         defaultDisplay.setUserPreferredDisplayMode(modeHigh)
 
@@ -101,6 +104,7 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getPreference_whenFullRes_returnsFull() {
         defaultDisplay.setUserPreferredDisplayMode(modeFull)
 
@@ -109,6 +113,7 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setPreference_toFullRes_setsFullMode() {
         // Start with HIGH resolution
         defaultDisplay.setUserPreferredDisplayMode(modeHigh)
@@ -120,6 +125,7 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setPreference_toHighRes_setsHighMode() {
         // Start with FULL resolution
         defaultDisplay.setUserPreferredDisplayMode(modeFull)
@@ -131,6 +137,7 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setPreference_noPermission_throwsException() {
         defaultDisplay.setUserPreferredDisplayMode(modeFull)
         shadowApplication.denyPermissions(MODIFY_USER_PREFERRED_DISPLAY_MODE)
@@ -140,6 +147,5 @@ class ScreenResolutionApiScreenTest {
         }
 
         assertThat(defaultDisplay.getMode()).isEqualTo(modeFull)
-
     }
 }

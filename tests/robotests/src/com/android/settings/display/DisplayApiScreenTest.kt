@@ -76,11 +76,13 @@ class DisplayApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_isNotNull() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_topLevelDisplayNotAvailable_fails() {
         setShowTopLevelDisplaySettings(false)
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
@@ -88,6 +90,7 @@ class DisplayApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getBrightnessLevel_returnsSettingsValue() {
         setDefaultDisplayBrightnessPercentage(0.0f)
         assertThat(tester.get<Int>(BRIGHTNESS_LEVEL_KEY)).isEqualTo(0)
@@ -100,6 +103,7 @@ class DisplayApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setBrightnessLevel_updatesSettings() {
         shadowApplication.grantPermissions(WRITE_SETTINGS)
         tester.set(BRIGHTNESS_LEVEL_KEY, 0)
@@ -113,6 +117,7 @@ class DisplayApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setBrightnessLevel_missingPermission_fails() {
         shadowApplication.denyPermissions(WRITE_SETTINGS)
         setDefaultDisplayBrightnessPercentage(0.0f)

@@ -96,17 +96,20 @@ class PowerUsageAdvancedApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_noBatteryDiffData_returnZero() {
         assertThat(tester.get<TimeDuration>(SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY)).isEqualTo(0)
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_screenTimeLessThanHalfSeconds_returnZero() {
         setBatteryDiffDataWithScreenTime(screenTimeMs = 499L)
         assertThat(tester.get<TimeDuration>(SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY)).isEqualTo(0)
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_screenTimeRoundToOneSecond_returnOneSecond() {
         setBatteryDiffDataWithScreenTime(screenTimeMs = 500L)
 
@@ -114,6 +117,7 @@ class PowerUsageAdvancedApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_screenTimeLargerThanOneMinutes_returnExpectedInt() {
         setBatteryDiffDataWithScreenTime(
             screenTimeMs = DateUtils.HOUR_IN_MILLIS + DateUtils.MINUTE_IN_MILLIS * 12L

@@ -77,11 +77,13 @@ class ColorModeApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_isNotNull() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_accessibilityTransformsEnabled_disallowed() {
         shadowColorDisplayManager.setDeviceColorManaged(true)
         setAccessibilityTransformsEnabled(true)
@@ -90,6 +92,7 @@ class ColorModeApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_deviceColorManaged_disallowed() {
         shadowColorDisplayManager.setDeviceColorManaged(false)
         setAccessibilityTransformsEnabled(false)
@@ -110,6 +113,7 @@ class ColorModeApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getSetting() {
         shadowColorDisplayManager.setColorMode(ColorDisplayManager.COLOR_MODE_BOOSTED)
         shadowColorDisplayManager.setDeviceColorManaged(true)
@@ -120,12 +124,14 @@ class ColorModeApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getSetting_notSet_returnsDefault() {
         assertThat(tester.get<Int>(COLOR_MODE_KEY))
             .isEqualTo(ColorDisplayManager.COLOR_MODE_NATURAL)
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setSetting() {
         shadowColorDisplayManager.setColorMode(ColorDisplayManager.COLOR_MODE_BOOSTED)
         shadowColorDisplayManager.setDeviceColorManaged(true)
@@ -138,6 +144,7 @@ class ColorModeApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setSetting_accessibilityTransformsEnabled_disallowed() {
         shadowColorDisplayManager.setDeviceColorManaged(true)
         setAccessibilityTransformsEnabled(true)
@@ -148,6 +155,7 @@ class ColorModeApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setSetting_deviceColorManaged_disallowed() {
         shadowColorDisplayManager.setDeviceColorManaged(false)
         setAccessibilityTransformsEnabled(false)
