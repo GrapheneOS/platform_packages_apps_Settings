@@ -24,10 +24,10 @@ import com.android.settings.accessibility.HearingAidHelper
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceBinding
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceMetadata
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.FooterPreference
 
 class HearingDevicesFooterPreference(
@@ -61,14 +61,21 @@ class HearingDevicesFooterPreference(
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun getTitle(context: Context): CharSequence? {
-        // We use html tag inside footer string, so it is better to load from html to have better
-        // html tag support.
-        return Html.fromHtml(
-            context.getString(getSummaryResId(false)),
-            Html.FROM_HTML_MODE_COMPACT,
-            /* imageGetter= */ null,
-            /* tagHandler= */ null,
-        )
+        val resId = getSummaryResId(false)
+        return if (resId != 0) {
+            // We use HTML tag inside footer string, so it is better to load from HTML to have
+            // better HTML tag support.
+            Html.fromHtml(
+                context.getString(resId),
+                Html.FROM_HTML_MODE_COMPACT,
+                /* imageGetter= */ null,
+                /* tagHandler= */ null,
+            )
+        } else {
+            // Should not enter to this section, isAvailable() should handle visibility
+            // for none-supported case.
+            ""
+        }
     }
 
     private fun getSummaryResId(isTts: Boolean): Int {

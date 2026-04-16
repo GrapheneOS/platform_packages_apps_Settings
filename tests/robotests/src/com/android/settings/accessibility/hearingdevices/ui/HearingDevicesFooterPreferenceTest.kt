@@ -111,6 +111,16 @@ class HearingDevicesFooterPreferenceTest {
     }
 
     @Test
+    fun getTitle_noneSupported_titleEmpty() {
+        helper.stub {
+            on { isAshaProfileSupported } doReturn false
+            on { isHapClientProfileSupported } doReturn false
+        }
+
+        assertThat(preference.getTitle(context).toString()).isEmpty()
+    }
+
+    @Test
     fun bind_ashaHapSupported_contentDescriptionCorrect() {
         helper.stub {
             on { isAshaProfileSupported } doReturn true
