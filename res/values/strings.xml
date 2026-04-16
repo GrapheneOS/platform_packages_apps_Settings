@@ -8732,7 +8732,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode">Bluetooth, Android Auto</string>
 
     <!-- Title for setting tile leading to Device settings [CHAR LIMIT=40]-->
-    <string name="device_dashboard_title">Device</string>
+    <string name="device_dashboard_title">Device &amp; accessories</string>
     <!-- Summary for Device settings, explaining it contains Touchpad, Keyboard, Display, and Sound setting [CHAR LIMIT=NONE]-->
     <string name="device_dashboard_summary">Touchpad, keyboard, display, sound</string>
     <!-- Summary for Display settings under Device dashboard [CHAR LIMIT=NONE]-->

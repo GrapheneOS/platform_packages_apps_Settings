@@ -26,21 +26,31 @@
 
     <com.android.settingslib.widget.UntitledPreferenceCategory
         android:order="-130"
+        android:key="top_level_device_category">
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.device.DeviceDashboardFragment"
+            android:icon="@drawable/ic_homepage_device"
+            android:key="top_level_device_desktop"
+            android:order="-10"
+            android:title="@string/device_dashboard_title"
+            android:summary="@string/device_dashboard_summary"
+            settings:highlightableMenuKey="@string/menu_key_device"
+            settings:controller="com.android.settings.device.TopLevelDevicePreferenceController"/>
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:order="-125"
         android:key="top_level_connectivity_category">
         <com.android.settings.widget.HomepagePreference
             android:fragment="com.android.settings.network.NetworkDashboardFragment"
             android:icon="@drawable/ic_homepage_network"
             android:key="top_level_network"
-            android:order="-20"
+            android:order="-30"
             android:title="@string/network_dashboard_title"
             android:summary="@string/summary_placeholder"
             settings:highlightableMenuKey="@string/menu_key_network"
             settings:controller="com.android.settings.network.TopLevelNetworkEntryPreferenceController"/>
-    </com.android.settingslib.widget.UntitledPreferenceCategory>
 
-    <com.android.settingslib.widget.UntitledPreferenceCategory
-        android:order="-125"
-        android:key="top_level_device_category">
         <com.android.settings.widget.HomepagePreference
             android:fragment="com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment"
             android:icon="@drawable/ic_homepage_connected_device"
@@ -50,16 +60,6 @@
             android:summary="@string/connected_devices_dashboard_default_summary"
             settings:highlightableMenuKey="@string/menu_key_connected_devices"
             settings:controller="com.android.settings.connecteddevice.TopLevelConnectedDevicesPreferenceController"/>
-
-        <com.android.settings.widget.HomepagePreference
-            android:fragment="com.android.settings.device.DeviceDashboardFragment"
-            android:icon="@drawable/ic_homepage_device"
-            android:key="top_level_device_desktop"
-            android:order="-5"
-            android:title="@string/device_dashboard_title"
-            android:summary="@string/device_dashboard_summary"
-            settings:highlightableMenuKey="@string/menu_key_device"
-            settings:controller="com.android.settings.device.TopLevelDevicePreferenceController"/>
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <com.android.settingslib.widget.UntitledPreferenceCategory
