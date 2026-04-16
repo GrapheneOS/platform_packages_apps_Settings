@@ -46,9 +46,7 @@ import org.robolectric.shadows.ShadowApplication
 
 // LINT.IfChange
 @RunWith(AndroidJUnit4::class)
-@Config(
-    shadows = [SettingsShadowResources::class, ShadowUserManager::class]
-)
+@Config(shadows = [SettingsShadowResources::class, ShadowUserManager::class])
 class AutoBrightnessApiScreenTest {
     private val tester = ApiTester(AutoBrightnessApiScreen())
     @get:Rule val setFlagsRule = SetFlagsRule()
@@ -76,6 +74,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_preconditionNotMet_isNull() {
         SettingsShadowResources.overrideResource(
             R.bool.config_automatic_brightness_available,
@@ -86,13 +85,14 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_preconditionMet_isNotNull() {
 
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getSetting_manualMode() {
         Settings.System.putInt(
             context.contentResolver,
@@ -107,7 +107,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getSetting_automaticMode() {
 
         Settings.System.putInt(
@@ -120,7 +120,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setSetting_manualMode() {
         val isAutomatic = false
 
@@ -138,7 +138,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setSetting_automaticMode() {
         val isAutomatic = true
 
@@ -156,7 +156,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun autoBrightnessConfigDisabled_throwsException() {
         SettingsShadowResources.overrideResource(
             R.bool.config_automatic_brightness_available,
@@ -176,7 +176,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun userRestrictionDisallowConfigBrightness_set_throwsException() {
         shadowUserManager.addBaseUserRestriction(UserManager.DISALLOW_CONFIG_BRIGHTNESS)
 
@@ -187,7 +187,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setSetting_failPermission() {
         shadowApplication.denyPermissions(WRITE_SETTINGS)
         val isAutomatic = true

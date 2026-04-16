@@ -74,6 +74,7 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
+    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun getMainSwitchPreference_defaultOn_returnTrue() {
         Settings.System.putInt(
             context.contentResolver,
@@ -85,6 +86,7 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
+    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun getMainSwitchPreference_defaultOff_returnFalse() {
         Settings.System.putInt(
             context.contentResolver,
@@ -96,6 +98,7 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
+    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun setMainSwitchPreference_asTrue_returnOn() {
         tester.set(PoliteNotificationsApiScreen.MAIN_SWITCH_KEY, true)
 
@@ -110,6 +113,7 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
+    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun setMainSwitchPreference_asFalse_returnOff() {
         tester.set(PoliteNotificationsApiScreen.MAIN_SWITCH_KEY, false)
 
@@ -124,6 +128,7 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
+    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun setMainSwitchPreference_noPermission_throwsException() {
         shadowApplication.denyPermissions(WRITE_SETTINGS)
 

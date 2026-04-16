@@ -106,6 +106,7 @@ class PowerUsageSummaryApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getBatteryStatus_chargingOptModeDoneCharged_returnDoneCharging() {
         batteryInfo = BatteryInfo().apply { batteryStatus = BatteryManager.BATTERY_STATUS_CHARGING }
         setDoneChargingUnderChargingOptimizationMode(batteryInfo, true)
@@ -117,6 +118,7 @@ class PowerUsageSummaryApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getBatteryStatus_chargingOptModeStillCharging_returnExpectedResult() {
         batteryInfo =
             BatteryInfo().apply {
@@ -133,6 +135,7 @@ class PowerUsageSummaryApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getPluggedStatus_returnExpectedResults() {
         // Unplug to a power source
         batteryInfo = BatteryInfo().apply { pluggedStatus = 0 }
@@ -149,6 +152,7 @@ class PowerUsageSummaryApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getTimeUntilDoneCharging_disallowedPrecondition_throwFailedPreconditionException() {
         // Battery is not charging.
         batteryInfo = BatteryInfo().apply { discharging = true }
@@ -203,6 +207,7 @@ class PowerUsageSummaryApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getTimeUntilDoneCharging_allowedPrecondition_returnExpectedResults() {
         val seconds = (1.hours + 2.minutes).inWholeSeconds.toInt()
         batteryInfo =
@@ -218,6 +223,7 @@ class PowerUsageSummaryApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getExpectedRemainingTime_disallowedPrecondition_throwFailedPreconditionException() {
         batteryInfo = BatteryInfo().apply { discharging = false }
         setChargingStatus(batteryInfo)
@@ -237,6 +243,7 @@ class PowerUsageSummaryApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getExpectedRemainingTime_allowedPrecondition_returnExpectedResults() {
         val seconds = (1.hours + 2.minutes).inWholeSeconds.toInt()
         batteryInfo =

@@ -86,11 +86,13 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_isNotNull() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_hardwareUnsupported_fails() {
         disableHdrSupport()
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
@@ -98,6 +100,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getHdrBrightnessEnabled_returnsSettingsValue() {
         // Default value is ON.
         assertThat(tester.get<Boolean>(HDR_BRIGHTNESS_ENABLED_KEY)).isTrue()
@@ -110,6 +113,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getHdrBrightnessEnabled_hardwareUnsupported_fails() {
         disableHdrSupport()
         val failure =
@@ -120,6 +124,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setHdrBrightnessEnabled_updatesSettings() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         tester.set(HDR_BRIGHTNESS_ENABLED_KEY, false)
@@ -130,6 +135,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setHdrBrightnessEnabled_hardwareUnsupported_fails() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         disableHdrSupport()
@@ -143,6 +149,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setHdrBrightnessEnabled_missingPermission_fails() {
         shadowApplication.denyPermissions(WRITE_SECURE_SETTINGS)
         setHdrBrightnessEnabledInSettingsProvider(ON)
@@ -154,6 +161,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getHdrBrightnessBoostLevel_returnsSettingsValue() {
         setHdrBrightnessEnabledInSettingsProvider(ON)
         // Default value is 100%.
@@ -167,6 +175,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getHdrBrightnessBoostLevel_hardwareUnsupported_fails() {
         setHdrBrightnessEnabledInSettingsProvider(ON)
         disableHdrSupport()
@@ -178,6 +187,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getHdrBrightnessBoostLevel_hdrBrightnessDisabled_fails() {
         setHdrBrightnessEnabledInSettingsProvider(OFF)
         val failure =
@@ -188,6 +198,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setHdrBrightnessBoostLevel_updatesSettings() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         setHdrBrightnessEnabledInSettingsProvider(ON)
@@ -202,6 +213,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setHdrBrightnessBoostLevel_hardwareUnsupported_fails() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         setHdrBrightnessEnabledInSettingsProvider(ON)
@@ -216,6 +228,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setHdrBrightnessBoostLevel_hdrBrightnessDisabled_fails() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         setHdrBrightnessEnabledInSettingsProvider(OFF)
@@ -229,6 +242,7 @@ class HdrBrightnessApiScreenTest {
     }
 
     @Test
+    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setHdrBrightnessBoostLevel_missingPermission_fails() {
         shadowApplication.denyPermissions(WRITE_SECURE_SETTINGS)
         setHdrBrightnessEnabledInSettingsProvider(ON)

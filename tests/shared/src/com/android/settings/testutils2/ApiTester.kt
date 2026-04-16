@@ -132,10 +132,9 @@ class ApiTester(
         instance.preferences.first { it.key == key } as ApiPreference<*, V>
 
     private fun checkFlags(preference: ApiPreference<*, *>) {
-        // TODO: b/502580946 - Fix existing tests and enable this check.
-        // if (!instance.isFlagEnabled(context)) {
-        //     throw FailedFlagCheckException("Screen ${instance.key} flag condition not met")
-        // }
+        if (!instance.isFlagEnabled(context)) {
+            throw FailedFlagCheckException("Screen ${instance.key} flag condition not met")
+        }
 
         if (!preference.isFlagEnabled(context)) {
             throw FailedFlagCheckException("Preference ${preference.key} flag condition not met")
@@ -324,6 +323,7 @@ class ApiTester(
         val keyParameters = preference.getScreenParameters.invoke() ?: ValidatedKeyParameters.EMPTY
         val operationContext = ApiOperationContext(context = context, parameters = keyParameters)
 
+        checkFlags(preference)
         checkSetPermissions(preference)
         checkSetPreconditions(preference, value, operationContext)
         runBlocking {

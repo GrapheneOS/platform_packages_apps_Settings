@@ -100,6 +100,7 @@ class AdvancedPowerUsageDetailScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun getLaunchIntent_mutableMode_hasIntent() {
         ShadowBatteryOptimizeUtils.setDisableForOptimizeModeOnly(false)
@@ -114,6 +115,7 @@ class AdvancedPowerUsageDetailScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun getLaunchIntent_immutableMode_hasIntent() {
         ShadowBatteryOptimizeUtils.setDisableForOptimizeModeOnly(true)
@@ -128,6 +130,7 @@ class AdvancedPowerUsageDetailScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun getBackgroundUsageAllowabilitySwitch_returnExpectedResult() {
         ShadowBatteryOptimizeUtils.setDisableForOptimizeModeOnly(false)
@@ -146,6 +149,7 @@ class AdvancedPowerUsageDetailScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun setBackgroundUsageAllowabilitySwitch_disableForOptimizeModeOnly_throwFailedPreconditionException() {
         setupTesterAndShadows(disableForOptimizeModeOnly = true, isSystemOrDefaultApp = false)
@@ -154,6 +158,7 @@ class AdvancedPowerUsageDetailScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun setBackgroundUsageAllowabilitySwitch_systemApp_throwFailedPreconditionException() {
         setupTesterAndShadows(disableForOptimizeModeOnly = false, isSystemOrDefaultApp = true)
@@ -162,6 +167,7 @@ class AdvancedPowerUsageDetailScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun setBackgroundUsageAllowabilitySwitch_normalApp_returnExpectedResult() {
         setupTesterAndShadows(disableForOptimizeModeOnly = false, isSystemOrDefaultApp = false)
