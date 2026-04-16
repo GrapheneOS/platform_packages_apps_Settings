@@ -18,12 +18,27 @@ package com.android.settings.network.telephony;
 
 import android.annotation.Nullable;
 import android.content.Context;
+import android.media.Ringtone;
+import android.media.RingtoneManager;
+import android.net.Uri;
+import android.telecom.PhoneAccount;
+import android.telecom.PhoneAccountHandle;
+import android.telecom.TelecomManager;
 import android.telephony.TelephonyManager;
 
+import androidx.annotation.NonNull;
+
+import com.android.settings.R;
 import com.android.settings.Utils;
+
+import java.util.List;
+import java.util.Objects;
 
 /** A repository for Telephony feature with application context. */
 public class TelephonySettingsRepository {
+
+    private static final String EMERGENCY_ACCOUNT_HANDLE_ID = "E";
+
     private final Context mContext;
     @Nullable
     private TelephonyManager mTelephonyManager;
@@ -92,5 +107,46 @@ public class TelephonySettingsRepository {
             return "";
         }
         return mTelephonyManager.getSimOperatorName(subId);
+    }
+
+    /**
+     * Get the ringtone name for the given subscription id.
+     *
+     * @param subId The subscription id.
+     * @return The ringtone name.
+     */
+    @NonNull
+    public String getRingtoneName(int subId) {
+        PhoneAccountHandle phoneAccountHandle = getPhoneAccountHandleForSubscriptionId(subId);
+        Uri ringtoneUri =
+                RingtoneManager.getRingtoneUriForPhoneAccountHandle(mContext, phoneAccountHandle);
+
+        if (ringtoneUri != null) {
+            Ringtone ringtone = RingtoneManager.getRingtone(mContext, ringtoneUri);
+            if (ringtone != null) {
+                return ringtone.getTitle(mContext);
+            }
+        }
+        return mContext.getString(R.string.owner_info_settings_summary);
+    }
+
+    @Nullable
+    public PhoneAccountHandle getPhoneAccountHandleForSubscriptionId(int subId) {
+        TelecomManager telecomManager = mContext.getSystemService(TelecomManager.class);
+        if (telecomManager == null) {
+            return null;
+        }
+
+        List<PhoneAccountHandle> accountHandles = telecomManager.getCallCapablePhoneAccounts(true);
+        for (PhoneAccountHandle handle : accountHandles) {
+            PhoneAccount phoneAccount = telecomManager.getPhoneAccount(handle);
+            if (phoneAccount != null
+                    && phoneAccount.hasCapabilities(PhoneAccount.CAPABILITY_SIM_SUBSCRIPTION)
+                    && !Objects.equals(handle.getId(), EMERGENCY_ACCOUNT_HANDLE_ID)
+                    && Objects.equals(handle.getId(), String.valueOf(subId))) {
+                return handle;
+            }
+        }
+        return null;
     }
 }
