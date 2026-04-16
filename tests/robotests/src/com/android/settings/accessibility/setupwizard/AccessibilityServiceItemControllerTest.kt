@@ -33,11 +33,6 @@ import org.junit.After
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.kotlin.argThat
-import org.mockito.kotlin.doReturn
-import org.mockito.kotlin.mock
-import org.mockito.kotlin.stub
-import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowLooper
@@ -48,16 +43,11 @@ class AccessibilityServiceItemControllerTest {
 
     @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
 
-    private val mockItem = mock<Item>()
     private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val item = Item()
     private val serviceDataFlow = MutableStateFlow<ServiceData?>(null)
     private val controller: AccessibilityServiceItemController =
-        AccessibilityServiceItemController(
-            appContext,
-            mockItem,
-            TEST_COMPONENT_NAME,
-            serviceDataFlow,
-        )
+        AccessibilityServiceItemController(appContext, item, TEST_COMPONENT_NAME, serviceDataFlow)
 
     @After
     fun cleanUp() {
@@ -66,21 +56,21 @@ class AccessibilityServiceItemControllerTest {
 
     @Test
     fun bindData_serviceInstalled_setsTitleAndIcon() {
-        controller.bindData(mockItem)
+        controller.bindData(item)
         serviceDataFlow.value = ServiceData(isVisible = true, title = TEST_LABEL, iconBitmap = null)
         ShadowLooper.idleMainLooper()
 
-        verify(mockItem).title = argThat { this.toString() == TEST_LABEL }
-        verify(mockItem).isVisible = true
+        assertThat(item.title.toString()).isEqualTo(TEST_LABEL)
+        assertThat(item.isVisible).isTrue()
     }
 
     @Test
     fun bindData_noServicesInstalled_hidesItems() {
-        controller.bindData(mockItem)
+        controller.bindData(item)
         serviceDataFlow.value = ServiceData(isVisible = false)
         ShadowLooper.idleMainLooper()
 
-        verify(mockItem).isVisible = false
+        assertThat(item.isVisible).isFalse()
     }
 
     @Test
@@ -91,8 +81,8 @@ class AccessibilityServiceItemControllerTest {
         val a11yManager: ShadowAccessibilityManager =
             Shadow.extract(appContext.getSystemService(AccessibilityManager::class.java))
         a11yManager.setInstalledAccessibilityServiceList(listOf(serviceInfo))
-        mockItem.stub { on { summary } doReturn TEST_SUMMARY }
-        controller.bindData(mockItem)
+        item.summary = TEST_SUMMARY
+        controller.bindData(item)
         ShadowLooper.idleMainLooper()
         activityScenarioRule.scenario.onActivity { activity ->
             activity.setContentView(R.layout.accessibility_suw_activity)

@@ -20,12 +20,11 @@ import android.content.Context
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.accessibility.shortcuts.ui.KeyboardShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the edit keyboard shortcut item in the Accessibility Setup Wizard. */
 class EditKeyboardShortcutController(
     context: Context,
-    item: Item,
+    item: IllustrationCheckBoxItem,
     private val metadata: KeyboardShortcutPreference,
     dataStore: KeyValueStore,
 ) : BaseShortcutController(context, item, dataStore, KEY) {
@@ -45,7 +44,7 @@ class EditKeyboardShortcutController(
         @JvmStatic
         fun create(
             context: Context,
-            item: Item,
+            item: IllustrationCheckBoxItem,
             targets: Set<String>,
         ): EditKeyboardShortcutController {
             val metadata = KeyboardShortcutPreference(context, targets)

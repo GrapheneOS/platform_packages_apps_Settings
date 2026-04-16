@@ -22,18 +22,15 @@ import android.content.Context
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.setupwizard.items.FooterItem
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
-import com.google.android.setupdesign.items.Item
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
-import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.doReturn
-import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
-import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowLooper
@@ -43,7 +40,7 @@ import org.robolectric.shadows.ShadowLooper
 class AccessibilityServiceFooterItemControllerTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val mockItem = mock<Item>()
+    private val item = FooterItem()
     private val a11yManager: ShadowAccessibilityManager =
         Shadow.extract(context.getSystemService(AccessibilityManager::class.java))
 
@@ -57,7 +54,7 @@ class AccessibilityServiceFooterItemControllerTest {
                 on { loadHtmlDescription(any()) } doReturn TEST_SUMMARY
             }
         a11yManager.setInstalledAccessibilityServiceList(listOf(serviceInfo))
-        controller = AccessibilityServiceFooterItemController(context, serviceInfo, mockItem)
+        controller = AccessibilityServiceFooterItemController(context, serviceInfo, item)
     }
 
     @Test
@@ -66,15 +63,11 @@ class AccessibilityServiceFooterItemControllerTest {
         val introTitle = context.getString(R.string.accessibility_introduction_title, TEST_LABEL)
         val expectedContentDescription = "$introTitle\n\n$TEST_SUMMARY"
 
-        controller.bindData(mockItem)
+        controller.bindData(item)
         ShadowLooper.idleMainLooper()
 
-        val summaryCaptor = argumentCaptor<CharSequence>()
-        verify(mockItem).summary = summaryCaptor.capture()
-        assertThat(summaryCaptor.firstValue.toString()).isEqualTo(expectedSummary)
-        val contentDescCaptor = argumentCaptor<CharSequence>()
-        verify(mockItem).contentDescription = contentDescCaptor.capture()
-        assertThat(contentDescCaptor.firstValue.toString()).isEqualTo(expectedContentDescription)
+        assertThat(item.summary?.toString()).isEqualTo(expectedSummary)
+        assertThat(item.contentDescription?.toString()).isEqualTo(expectedContentDescription)
     }
 
     companion object {

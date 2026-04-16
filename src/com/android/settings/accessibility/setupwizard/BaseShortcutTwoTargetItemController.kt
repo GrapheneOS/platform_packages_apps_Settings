@@ -24,7 +24,6 @@ import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPrefere
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.metadata.getPreferenceTitle
-import com.google.android.setupdesign.items.Item
 
 /**
  * Abstract controller for a two-target shortcut item in the Accessibility Setup Wizard.
@@ -44,26 +43,22 @@ import com.google.android.setupdesign.items.Item
  */
 abstract class BaseShortcutTwoTargetItemController(
     protected val context: Context,
-    item: Item,
+    item: TwoTargetItem,
     private val metadata: AccessibilityShortcutPreference,
     private val dataStore: KeyValueStore,
-) : BaseItemController(item) {
+) : BaseItemController<TwoTargetItem>(item) {
 
     private var shortcutObserver: KeyedObserver<String>? = null
     protected abstract val key: String
 
     init {
-        (item as? TwoTargetItem)?.setOnCheckedChangeListener { _, isChecked ->
-            updateDataStore(isChecked)
-        }
+        item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
-    override fun bindData(item: Item) {
-        if (item is TwoTargetItem) {
-            item.title = metadata.getPreferenceTitle(context)
-            item.summary = metadata.getSummary(context)
-            item.isChecked = dataStore.getBoolean(key) ?: false
-        }
+    override fun bindData(item: TwoTargetItem) {
+        item.title = metadata.getPreferenceTitle(context)
+        item.summary = metadata.getSummary(context)
+        item.isChecked = dataStore.getBoolean(key) ?: false
     }
 
     override fun onStart() {

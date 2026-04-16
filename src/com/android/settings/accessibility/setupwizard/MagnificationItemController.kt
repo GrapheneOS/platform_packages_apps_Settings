@@ -21,7 +21,7 @@ import com.android.settings.R
 import com.google.android.setupdesign.items.Item
 
 /** Controller for the Magnification item in the Accessibility Setup Wizard. */
-class MagnificationItemController(item: Item) : BaseItemController(item) {
+class MagnificationItemController(item: Item) : BaseItemController<Item>(item) {
 
     override fun bindData(item: Item) {}
 

@@ -21,25 +21,23 @@ import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.screenmagnification.ui.MagnificationIllustrationPreference
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem
-import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.util.ThemeHelper
 
 /** Controller for the Magnification illustration item in the Accessibility Setup Wizard. */
-class MagnificationIllustrationItemController(private val context: Context, item: Item) :
-    BaseItemController(item) {
+class MagnificationIllustrationItemController(
+    private val context: Context,
+    item: IllustrationItem,
+) : BaseItemController<IllustrationItem>(item) {
 
     private val magnificationIllustrationMetadata = MagnificationIllustrationPreference()
 
-    override fun bindData(item: Item) {
-        if (item is IllustrationItem) {
-            if (ThemeHelper.shouldApplyGlifExpressiveStyle(context)) {
-                item.imageResId = R.raw.accessibility_magnification_banner_expressive
-            } else {
-                item.imageResId = R.raw.accessibility_magnification_banner
-            }
-            item.contentDescription =
-                magnificationIllustrationMetadata.getContentDescription(context)
+    override fun bindData(item: IllustrationItem) {
+        if (ThemeHelper.shouldApplyGlifExpressiveStyle(context)) {
+            item.imageResId = R.raw.accessibility_magnification_banner_expressive
+        } else {
+            item.imageResId = R.raw.accessibility_magnification_banner
         }
+        item.contentDescription = magnificationIllustrationMetadata.getContentDescription(context)
     }
 
     override fun onItemSelected(activity: FragmentActivity) {}

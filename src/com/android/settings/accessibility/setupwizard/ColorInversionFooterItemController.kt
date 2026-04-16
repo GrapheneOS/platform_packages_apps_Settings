@@ -19,16 +19,16 @@ package com.android.settings.accessibility.setupwizard
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.colorinversion.ui.FooterPreference
-import com.google.android.setupdesign.items.Item
+import com.android.settings.accessibility.setupwizard.items.FooterItem
 
 /** Controller for the color inversion footer item in the Accessibility Setup Wizard. */
-class ColorInversionFooterItemController(private val context: Context, item: Item) :
-    BaseItemController(item) {
+class ColorInversionFooterItemController(private val context: Context, item: FooterItem) :
+    BaseItemController<FooterItem>(item) {
 
     // helpResource = 0 avoids showing "Learn more" links in Setup Wizard flow
     private val colorInversionFooterMetadata = FooterPreference(helpResource = 0)
 
-    override fun bindData(item: Item) {
+    override fun bindData(item: FooterItem) {
         val title = colorInversionFooterMetadata.getTitle(context)
         val intro = context.getString(colorInversionFooterMetadata.introductionTitle)
         item.summary = title

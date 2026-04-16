@@ -17,17 +17,16 @@
 package com.android.settings.accessibility.setupwizard
 
 import androidx.fragment.app.FragmentActivity
-import com.google.android.setupdesign.items.Item
+import com.google.android.setupdesign.items.IItem
 
 /**
- * Abstract base controller for managing the state and behavior of a specific [Item] within a Setup
+ * Abstract base controller for managing the state and behavior of a specific [IItem] within a Setup
  * Wizard list.
  *
- * This class serves as a bridge between the business logic (e.g., checking if a service is enabled)
- * and the [Item] UI component. It ensures that data binding and interaction logic for a single list
- * entry are encapsulated.
+ * @param T The specific type of [IItem] this controller manages.
+ * @property targetItem The specific item instance managed by this controller.
  */
-abstract class BaseItemController(val targetItem: Item) {
+abstract class BaseItemController<T : IItem>(val targetItem: T) {
 
     /**
      * Prepares the controller's structural state.
@@ -39,14 +38,13 @@ abstract class BaseItemController(val targetItem: Item) {
     open fun initialize() {}
 
     /**
-     * Binds data to the managed [item].
+     * Binds data to the managed [targetItem].
      *
-     * Implementations must ensure this method is safe to call multiple times during the lifecycle
-     * (e.g., on initial start, after dynamic data changes, or when returning from the backstack).
+     * Implementations must ensure this method is safe to call multiple times during the lifecycle.
      *
-     * @param item The non-null item instance managed by this controller.
+     * @param item The item instance to bind data to.
      */
-    abstract fun bindData(item: Item)
+    abstract fun bindData(item: T)
 
     /**
      * Called when the controller becomes visible. Synchronizes the UI state.

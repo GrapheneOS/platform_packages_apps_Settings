@@ -22,7 +22,6 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -108,7 +107,7 @@ class BaseShortcutControllerTest {
         /** Concrete implementation for testing the Base class logic. */
         private class TestShortcutController(
             context: android.content.Context,
-            item: Item,
+            item: IllustrationCheckBoxItem,
             dataStore: KeyValueStore,
             key: String,
         ) : BaseShortcutController(context, item, dataStore, key) {

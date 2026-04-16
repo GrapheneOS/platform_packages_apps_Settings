@@ -22,26 +22,23 @@ import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.a11yservice.ui.A11yServiceIllustrationPreference
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem.OnBindListener
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the accessibility service illustration item in the Accessibility Setup Wizard. */
 class AccessibilityServiceIllustrationItemController(
     private val context: Context,
     serviceInfo: AccessibilityServiceInfo,
-    item: Item,
-) : BaseItemController(item) {
+    item: IllustrationItem,
+) : BaseItemController<IllustrationItem>(item) {
 
     private val accessibilityServiceIllustrationMetadata =
         A11yServiceIllustrationPreference(serviceInfo)
 
-    override fun bindData(item: Item) {
-        if (item is IllustrationItem) {
-            with(accessibilityServiceIllustrationMetadata) {
-                item.imageUri = getImageUri(context)
-                item.onBindListener = OnBindListener { _ ->
-                    if (item.isLottieAnimation) {
-                        item.contentDescription = getContentDescription(context)
-                    }
+    override fun bindData(item: IllustrationItem) {
+        with(accessibilityServiceIllustrationMetadata) {
+            item.imageUri = getImageUri(context)
+            item.onBindListener = OnBindListener { _ ->
+                if (item.isLottieAnimation) {
+                    item.contentDescription = getContentDescription(context)
                 }
             }
         }

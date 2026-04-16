@@ -24,22 +24,21 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.kotlin.mock
 import org.robolectric.RobolectricTestRunner
 
 /** Tests for [TextReadingItemController]. */
 @RunWith(RobolectricTestRunner::class)
 class TextReadingItemControllerTest {
 
-    private val mockItem = mock<Item>()
-
     @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
+
+    private val item = Item()
+    private val controller: TextReadingItemController = TextReadingItemController(item)
 
     @Test
     fun onItemSelected_navigatesToTextReadingSetupWizardFragment() {
         activityScenarioRule.scenario.onActivity { activity ->
             activity.setContentView(R.layout.accessibility_suw_activity)
-            val controller = TextReadingItemController(mockItem)
 
             controller.onItemSelected(activity)
             activity.supportFragmentManager.executePendingTransactions()

@@ -278,6 +278,11 @@
     <dimen name="sud_slider_thumb_track_gap_size">6dp</dimen>
     <dimen name="sud_slider_tick_radius">2dp</dimen>
 
+    <!-- Text Reading Preview -->
+    <dimen name="sud_glif_expressive_preview_height">240dp</dimen>
+    <dimen name="sud_glif_expressive_preview_padding">12dp</dimen>
+    <dimen name="sud_glif_expressive_indicator_size">6dp</dimen>
+
     <!-- Accessibility Settings -->
     <dimen name="accessibility_layout_margin_start_end">16dp</dimen>
     <dimen name="accessibility_imageview_size">160dp</dimen>

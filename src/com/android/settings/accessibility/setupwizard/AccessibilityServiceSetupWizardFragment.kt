@@ -27,6 +27,10 @@ import com.android.settings.R
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.extensions.getFeatureName
+import com.android.settings.accessibility.setupwizard.items.FooterItem
+import com.android.settings.accessibility.setupwizard.items.IllustrationItem
+import com.android.settings.accessibility.setupwizard.items.MainSwitchItem
+import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.items.RecyclerItemAdapter
@@ -55,22 +59,24 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
         descriptionText = arguments?.getString(ARG_DESCRIPTION) ?: ""
     }
 
-    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController> =
+    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
         buildMap {
             val context = requireContext()
-            findItem(adapter, R.id.accessibility_service_illustration_in_suw)?.let { item ->
-                put(
-                    R.id.accessibility_service_illustration_in_suw,
-                    AccessibilityServiceIllustrationItemController(context, serviceInfo, item),
-                )
-            }
-            findItem(adapter, R.id.accessibility_service_main_switch_in_suw)?.let { item ->
+            findItem<IllustrationItem>(adapter, R.id.accessibility_service_illustration_in_suw)
+                ?.let { item ->
+                    put(
+                        R.id.accessibility_service_illustration_in_suw,
+                        AccessibilityServiceIllustrationItemController(context, serviceInfo, item),
+                    )
+                }
+            findItem<MainSwitchItem>(adapter, R.id.accessibility_service_main_switch_in_suw)?.let {
+                item ->
                 put(
                     R.id.accessibility_service_main_switch_in_suw,
                     AccessibilityServiceMainSwitchItemController(context, serviceInfo, item),
                 )
             }
-            findItem(adapter, R.id.accessibility_service_shortcut_in_suw)?.let {
+            findItem<TwoTargetItem>(adapter, R.id.accessibility_service_shortcut_in_suw)?.let {
                 put(
                     R.id.accessibility_service_shortcut_in_suw,
                     AccessibilityServiceShortcutTwoTargetItemController.create(
@@ -80,7 +86,7 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
                     ),
                 )
             }
-            findItem(adapter, R.id.accessibility_service_footer_in_suw)?.let { item ->
+            findItem<FooterItem>(adapter, R.id.accessibility_service_footer_in_suw)?.let { item ->
                 put(
                     R.id.accessibility_service_footer_in_suw,
                     AccessibilityServiceFooterItemController(context, serviceInfo, item),

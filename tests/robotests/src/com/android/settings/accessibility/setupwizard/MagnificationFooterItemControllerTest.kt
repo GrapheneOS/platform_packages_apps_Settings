@@ -19,13 +19,10 @@ package com.android.settings.accessibility.setupwizard
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.accessibility.screenmagnification.ui.MagnificationFooterPreference
-import com.google.android.setupdesign.items.Item
+import com.android.settings.accessibility.setupwizard.items.FooterItem
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.kotlin.argumentCaptor
-import org.mockito.kotlin.mock
-import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadows.ShadowLooper
 
@@ -33,27 +30,22 @@ import org.robolectric.shadows.ShadowLooper
 @RunWith(RobolectricTestRunner::class)
 class MagnificationFooterItemControllerTest {
 
-    private val mockItem = mock<Item>()
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val controller = MagnificationFooterItemController(context, mockItem)
+    private val item = FooterItem()
+    private val controller = MagnificationFooterItemController(context, item)
 
     @Test
     fun bindData_setsFooterSummaryAndContentDescription() {
-        // Use 0 to hide help links, matching the implementation logic.
         val metadata = MagnificationFooterPreference(helpResource = 0)
-        val expectedTitle = metadata.getTitle(context)
+        val expectedTitle = metadata.getTitle(context).toString()
         val intro = context.getString(metadata.introductionTitle)
-        val expectedContentDescription = metadata.getContentDescription(intro, expectedTitle)
+        val expectedContentDescription =
+            metadata.getContentDescription(intro, expectedTitle).toString()
 
-        controller.bindData(mockItem)
+        controller.bindData(item)
         ShadowLooper.idleMainLooper()
 
-        val summaryCaptor = argumentCaptor<CharSequence>()
-        verify(mockItem).summary = summaryCaptor.capture()
-        assertThat(summaryCaptor.firstValue.toString()).isEqualTo(expectedTitle.toString())
-        val contentDescCaptor = argumentCaptor<CharSequence>()
-        verify(mockItem).contentDescription = contentDescCaptor.capture()
-        assertThat(contentDescCaptor.firstValue.toString())
-            .isEqualTo(expectedContentDescription.toString())
+        assertThat(item.summary?.toString()).isEqualTo(expectedTitle)
+        assertThat(item.contentDescription?.toString()).isEqualTo(expectedContentDescription)
     }
 }

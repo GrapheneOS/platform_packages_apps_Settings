@@ -22,27 +22,29 @@ import android.view.View
 import android.view.ViewGroup
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils
+import com.android.settings.accessibility.setupwizard.items.SliderItem
 import com.android.settings.accessibility.textreading.dialogs.TextReadingResetDialog
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.items.RecyclerItemAdapter
+import com.google.android.setupdesign.items.SwitchItem
 
 /** TextReading for Setup Wizard. */
 class TextReadingSetupWizardFragment : BaseSetupWizardFragment() {
 
-    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController> =
+    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
         buildMap {
             val context = requireContext()
-            findItem(adapter, R.id.font_size_in_suw)?.let {
+            findItem<SliderItem>(adapter, R.id.font_size_in_suw)?.let {
                 put(R.id.font_size_in_suw, FontSizeSliderItemController.create(context, it))
             }
-            findItem(adapter, R.id.display_size_in_suw)?.let {
+            findItem<SliderItem>(adapter, R.id.display_size_in_suw)?.let {
                 put(R.id.display_size_in_suw, DisplaySizeSliderItemController.create(context, it))
             }
-            findItem(adapter, R.id.bold_text_in_suw)?.let {
+            findItem<SwitchItem>(adapter, R.id.bold_text_in_suw)?.let {
                 put(R.id.bold_text_in_suw, BoldTextSwitchItemController(context, it))
             }
-            findItem(adapter, R.id.outline_text_in_suw)?.let {
+            findItem<SwitchItem>(adapter, R.id.outline_text_in_suw)?.let {
                 put(R.id.outline_text_in_suw, OutlineTextSwitchItemController(context, it))
             }
         }

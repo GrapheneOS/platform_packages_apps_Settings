@@ -23,29 +23,25 @@ import com.android.settings.accessibility.a11yservice.ui.UseServicePreference
 import com.android.settings.accessibility.setupwizard.items.MainSwitchItem
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
-import com.google.android.setupdesign.items.SwitchItem
 
 class AccessibilityServiceMainSwitchItemController(
     private val context: Context,
     serviceInfo: AccessibilityServiceInfo,
-    item: Item,
+    item: MainSwitchItem,
     private val useServiceMetadata: UseServicePreference =
         UseServicePreference(context, serviceInfo, sourceMetricsCategory = 0),
     private val useServiceMetadataDataStore: KeyValueStore = useServiceMetadata.storage(context),
-) : BaseItemController(item) {
+) : BaseItemController<MainSwitchItem>(item) {
 
     private var useServiceObserver: KeyedObserver<String>? = null
 
-    override fun bindData(item: Item) {
-        if (item is MainSwitchItem) {
-            with(useServiceMetadata) {
-                item.isVisible = isAvailable(context)
-                item.title = getTitle(context)
-                item.isChecked =
-                    useServiceMetadataDataStore.getBoolean(UseServicePreference.KEY) ?: false
-                item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
-            }
+    override fun bindData(item: MainSwitchItem) {
+        with(useServiceMetadata) {
+            item.isVisible = isAvailable(context)
+            item.title = getTitle(context)
+            item.isChecked =
+                useServiceMetadataDataStore.getBoolean(UseServicePreference.KEY) ?: false
+            item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
         }
     }
 
@@ -73,8 +69,7 @@ class AccessibilityServiceMainSwitchItemController(
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
-        val switchItem = targetItem as? SwitchItem ?: return
-        updateDataStore(!switchItem.isChecked)
+        updateDataStore(!targetItem.isChecked)
     }
 
     private fun updateDataStore(value: Boolean) {

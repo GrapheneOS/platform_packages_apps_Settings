@@ -20,14 +20,14 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
 import com.android.settings.R
+import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the Magnification shortcut two target item in the Accessibility Setup Wizard. */
 class MagnificationShortcutTwoTargetItemController(
     context: Context,
-    item: Item,
+    item: TwoTargetItem,
     metadata: AccessibilityShortcutPreference,
     dataStore: KeyValueStore,
 ) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore) {
@@ -37,7 +37,10 @@ class MagnificationShortcutTwoTargetItemController(
     companion object {
         private const val KEY = "magnification_shortcut_preference"
 
-        fun create(context: Context, item: Item): MagnificationShortcutTwoTargetItemController {
+        fun create(
+            context: Context,
+            item: TwoTargetItem,
+        ): MagnificationShortcutTwoTargetItemController {
             val metadata =
                 AccessibilityShortcutPreference(
                     context = context,

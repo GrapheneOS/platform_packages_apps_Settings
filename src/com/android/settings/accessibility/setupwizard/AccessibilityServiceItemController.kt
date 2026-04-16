@@ -34,7 +34,7 @@ import kotlinx.coroutines.launch
 /**
  * A controller that manages a Setup Wizard item representing a specific Accessibility Service.
  *
- * This controller dynamically updates the [Item]'s title and icon by observing a [StateFlow] of
+ * This controller dynamically updates the [IItem]'s title and icon by observing a [StateFlow] of
  * [ServiceData]. It handles the visibility of the item and defines the behavior when the item is
  * selected.
  */
@@ -43,7 +43,7 @@ class AccessibilityServiceItemController(
     targetItem: Item,
     private val serviceComponentString: String,
     private val serviceDataFlow: StateFlow<ServiceData?>,
-) : BaseItemController(targetItem) {
+) : BaseItemController<Item>(targetItem) {
 
     private val coroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private var job: Job? = null

@@ -19,13 +19,10 @@ package com.android.settings.accessibility.setupwizard
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.accessibility.colorinversion.ui.FooterPreference
-import com.google.android.setupdesign.items.Item
+import com.android.settings.accessibility.setupwizard.items.FooterItem
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.kotlin.argumentCaptor
-import org.mockito.kotlin.mock
-import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadows.ShadowLooper
 
@@ -33,27 +30,23 @@ import org.robolectric.shadows.ShadowLooper
 @RunWith(RobolectricTestRunner::class)
 class ColorInversionFooterItemControllerTest {
 
-    private val mockItem = mock<Item>()
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val controller = ColorInversionFooterItemController(context, mockItem)
+    private val footerItem = FooterItem()
+    private val controller = ColorInversionFooterItemController(context, footerItem)
 
     @Test
     fun bindData_setsFooterSummaryAndContentDescription() {
         // Use 0 to hide help links, matching the implementation logic.
         val metadata = FooterPreference(helpResource = 0)
-        val expectedTitle = metadata.getTitle(context)
+        val expectedTitle = metadata.getTitle(context).toString()
         val intro = context.getString(metadata.introductionTitle)
-        val expectedContentDescription = metadata.getContentDescription(intro, expectedTitle)
+        val expectedContentDescription =
+            metadata.getContentDescription(intro, expectedTitle).toString()
 
-        controller.bindData(mockItem)
+        controller.bindData(footerItem)
         ShadowLooper.idleMainLooper()
 
-        val summaryCaptor = argumentCaptor<CharSequence>()
-        verify(mockItem).summary = summaryCaptor.capture()
-        assertThat(summaryCaptor.firstValue.toString()).isEqualTo(expectedTitle.toString())
-        val contentDescCaptor = argumentCaptor<CharSequence>()
-        verify(mockItem).contentDescription = contentDescCaptor.capture()
-        assertThat(contentDescCaptor.firstValue.toString())
-            .isEqualTo(expectedContentDescription.toString())
+        assertThat(footerItem.summary?.toString()).isEqualTo(expectedTitle)
+        assertThat(footerItem.contentDescription?.toString()).isEqualTo(expectedContentDescription)
     }
 }

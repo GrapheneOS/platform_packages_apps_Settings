@@ -21,7 +21,6 @@ import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.accessibility.shortcuts.ui.TripleTapShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
-import com.google.android.setupdesign.items.Item
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.StateFlow
@@ -30,7 +29,7 @@ import kotlinx.coroutines.launch
 /** Controller for the edit triple tap shortcut item in the Accessibility Setup Wizard. */
 class EditTripleTapShortcutController(
     context: Context,
-    item: Item,
+    item: IllustrationCheckBoxItem,
     private val metadata: TripleTapShortcutPreference,
     dataStore: KeyValueStore,
     private val expandableStateProvider: () -> StateFlow<Boolean>,
@@ -59,7 +58,7 @@ class EditTripleTapShortcutController(
         @JvmStatic
         fun create(
             context: Context,
-            item: Item,
+            item: IllustrationCheckBoxItem,
             targets: Set<String>,
             expandableStateProvider: () -> StateFlow<Boolean>,
         ): EditTripleTapShortcutController {

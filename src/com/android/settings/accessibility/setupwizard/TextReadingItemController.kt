@@ -21,7 +21,7 @@ import com.android.settings.R
 import com.google.android.setupdesign.items.Item
 
 /** Controller for the TextReading item in the Accessibility Setup Wizard. */
-class TextReadingItemController(item: Item) : BaseItemController(item) {
+class TextReadingItemController(item: Item) : BaseItemController<Item>(item) {
 
     override fun bindData(item: Item) {}
 

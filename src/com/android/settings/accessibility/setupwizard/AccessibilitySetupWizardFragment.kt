@@ -20,7 +20,9 @@ import androidx.annotation.VisibleForTesting
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.ViewModelProvider
 import com.android.settings.R
+import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
+import com.google.android.setupdesign.items.SwitchItem
 
 /** Accessibility Vision Settings for Setup Wizard. */
 class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
@@ -36,12 +38,12 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             ?: AccessibilitySetupWizardViewModel.provideFactory(requireActivity().application)
     }
 
-    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController> =
+    override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
         buildMap {
             val context = requireContext()
             val screenReaderCompString =
                 context.getString(com.android.internal.R.string.config_defaultAccessibilityService)
-            findItem(adapter, R.id.screen_reader_in_suw)?.let {
+            findItem<Item>(adapter, R.id.screen_reader_in_suw)?.let {
                 put(
                     R.id.screen_reader_in_suw,
                     AccessibilityServiceItemController(
@@ -54,7 +56,7 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             }
             val selectToSpeakCompString =
                 context.getString(com.android.internal.R.string.config_defaultSelectToSpeakService)
-            findItem(adapter, R.id.select_to_speak_in_suw)?.let {
+            findItem<Item>(adapter, R.id.select_to_speak_in_suw)?.let {
                 put(
                     R.id.select_to_speak_in_suw,
                     AccessibilityServiceItemController(
@@ -65,19 +67,19 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
                     ),
                 )
             }
-            findItem(adapter, R.id.text_reading_options_in_suw)?.let {
+            findItem<Item>(adapter, R.id.text_reading_options_in_suw)?.let {
                 put(R.id.text_reading_options_in_suw, TextReadingItemController(it))
             }
-            findItem(adapter, R.id.color_inversion_in_suw)?.let {
+            findItem<Item>(adapter, R.id.color_inversion_in_suw)?.let {
                 put(R.id.color_inversion_in_suw, ColorInversionItemController(context, it))
             }
-            findItem(adapter, R.id.screen_magnification_in_suw)?.let {
+            findItem<Item>(adapter, R.id.screen_magnification_in_suw)?.let {
                 put(R.id.screen_magnification_in_suw, MagnificationItemController(it))
             }
-            findItem(adapter, R.id.auto_brightness_in_suw)?.let {
+            findItem<SwitchItem>(adapter, R.id.auto_brightness_in_suw)?.let {
                 put(R.id.auto_brightness_in_suw, AutoBrightnessSwitchItemController(context, it))
             }
-            findItem(adapter, R.id.brightness_level_in_suw)?.let {
+            findItem<Item>(adapter, R.id.brightness_level_in_suw)?.let {
                 put(R.id.brightness_level_in_suw, BrightnessLevelItemController(context, it))
             }
         }

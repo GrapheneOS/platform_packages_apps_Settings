@@ -21,24 +21,20 @@ import androidx.fragment.app.FragmentActivity
 import com.android.settings.display.AutoBrightnessScreen
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.SwitchItem
 
 /** Controller for the Auto-Brightness switch item in the Accessibility Setup Wizard. */
 class AutoBrightnessSwitchItemController(
     private val context: Context,
-    item: Item,
+    item: SwitchItem,
     private val autoBrightnessDataStore: KeyValueStore = AutoBrightnessScreen().storage(context),
-) : BaseItemController(item) {
+) : BaseItemController<SwitchItem>(item) {
 
     private var autoBrightnessObserver: KeyedObserver<String>? = null
 
-    override fun bindData(item: Item) {
-        if (item is SwitchItem) {
-            item.isChecked = autoBrightnessDataStore.getBoolean(AutoBrightnessScreen.KEY) ?: false
-
-            item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
-        }
+    override fun bindData(item: SwitchItem) {
+        item.isChecked = autoBrightnessDataStore.getBoolean(AutoBrightnessScreen.KEY) ?: false
+        item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
     override fun onStart() {
@@ -61,8 +57,7 @@ class AutoBrightnessSwitchItemController(
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
-        val switchItem = targetItem as? SwitchItem ?: return
-        updateDataStore(!switchItem.isChecked)
+        updateDataStore(!targetItem.isChecked)
     }
 
     private fun updateDataStore(value: Boolean) {

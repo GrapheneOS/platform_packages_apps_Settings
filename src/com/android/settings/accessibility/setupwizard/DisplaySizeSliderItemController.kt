@@ -24,22 +24,21 @@ import com.android.settings.accessibility.textreading.data.DisplaySizeDataStore
 import com.android.settings.accessibility.textreading.ui.DisplaySizeDelegate
 import com.android.settings.accessibility.textreading.ui.DisplaySizePreference
 import com.google.android.material.slider.Slider
-import com.google.android.setupdesign.items.Item
 
 /** Controller for the display size slider item in the Accessibility Setup Wizard. */
 internal class DisplaySizeSliderItemController(
     private val context: Context,
-    item: Item,
+    item: SliderItem,
     private val metadata: DisplaySizePreference,
-) : BaseItemController(item) {
+) : BaseItemController<SliderItem>(item) {
 
     private val displaySizeDataStore = metadata.storage(context) as DisplaySizeDataStore
     private val delegate by lazy {
         DisplaySizeDelegate(displaySizeDataStore = displaySizeDataStore, dataStoreKey = KEY)
     }
 
-    override fun bindData(item: Item) {
-        (item as? SliderItem)?.apply {
+    override fun bindData(item: SliderItem) {
+        item.apply {
             with(metadata) {
                 val minValue = getMinValue(context)
                 val maxValue = getMaxValue(context)
@@ -82,7 +81,7 @@ internal class DisplaySizeSliderItemController(
 
         /** Creates a new instance of [DisplaySizeSliderItemController]. */
         @JvmStatic
-        fun create(context: Context, item: Item): DisplaySizeSliderItemController {
+        fun create(context: Context, item: SliderItem): DisplaySizeSliderItemController {
             val metadata =
                 DisplaySizePreference(
                     context,
