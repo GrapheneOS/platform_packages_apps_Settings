@@ -77,3 +77,13 @@ flag {
       purpose: PURPOSE_BUGFIX
   }
 }
+
+flag {
+  name: "show_user_selection_device_type_pairing_dialog"
+  namespace: "cross_device_experiences"
+  description: "Show a device type dialog during the pairing flow."
+  bug: "490091643"
+  metadata {
+      purpose: PURPOSE_BUGFIX
+  }
+}

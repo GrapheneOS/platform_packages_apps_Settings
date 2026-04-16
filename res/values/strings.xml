@@ -14730,6 +14730,10 @@
     <string name="bluetooth_details_audio_device_type_other">Other</string>
     <!-- The audio device type corresponding to watch [CHAR LIMIT=none] -->
     <string name="bluetooth_details_audio_device_type_watch">Watch</string>
+    <!-- Dialog title for device type info pairing screen [CHAR LIMIT = none] -->
+    <string name="bluetooth_pairing_device_type_info_title">Select device type</string>
+    <!-- Informational text explaining to the user to select the correct device type [CHAR LIMIT=none] -->
+    <string name="bluetooth_pairing_device_type_info_subtitle">Selecting the right device type helps this phone with auto connection logic</string>
 
     <!-- Developer Settings: Title for network bandwidth ingress rate limit [CHAR LIMIT=none] -->
     <string name="ingress_rate_limit_title">Network download rate limit</string>

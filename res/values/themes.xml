@@ -83,6 +83,14 @@
         <item name="colorAccent">?android:attr/colorAccent</item>
     </style>
 
+    <!-- Settings theme with transparent background -->
+    <style name="Theme.Settings.Transparent" parent="Theme.Settings">
+        <item name="alertDialogTheme">@style/Theme.AlertDialog</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
     <!-- Variant of the settings theme with no action bar. -->
     <style name="Theme.Settings.NoActionBar">
         <item name="android:windowActionBar">false</item>
