@@ -133,6 +133,11 @@ public class DreamSettingsTest {
     @After
     public void tearDown() {
         ReflectionHelpers.setStaticField(DreamBackend.class, "sInstance", null);
+        android.provider.Settings.Secure.putString(
+                ApplicationProvider.getApplicationContext().getContentResolver(),
+                android.provider.Settings.Secure.SCREENSAVER_COMPONENTS,
+                null
+        );
     }
 
     @Test
@@ -187,16 +192,57 @@ public class DreamSettingsTest {
 
     @Test
     public void summaryTest_WhenDreamsAreOn() {
+        final Context context = ApplicationProvider.getApplicationContext();
         final String fakeName = "test_name";
         final DreamBackend mockBackend = mock(DreamBackend.class);
-        final Context mockContext = mock(Context.class);
         when(mockBackend.isEnabled()).thenReturn(true);
         when(mockBackend.getActiveDreamName()).thenReturn(fakeName);
-        when(mockContext.getString(eq(R.string.screensaver_settings_summary_on), anyString()))
-                .thenAnswer(i -> i.getArgument(1) + " test dream is on");
+        when(mockBackend.getActiveDreams()).thenReturn(
+                Arrays.asList(new android.content.ComponentName("pkg", "comp1"))
+        );
 
-        assertThat(DreamSettings.getSummaryTextFromBackend(mockBackend, mockContext)).isEqualTo(
-                fakeName + " test dream is on");
+        String expected = "On / " + fakeName;
+        assertThat(DreamSettings.getSummaryTextFromBackend(mockBackend, context).toString())
+                .isEqualTo(expected);
+    }
+
+    @Test
+    public void summaryTest_WhenMultipleDreamsAreOn() {
+        final Context context = ApplicationProvider.getApplicationContext();
+        final String fakeName = "test_name";
+        final DreamBackend mockBackend = mock(DreamBackend.class);
+        when(mockBackend.isEnabled()).thenReturn(true);
+        when(mockBackend.getActiveDreamName()).thenReturn(fakeName);
+        when(mockBackend.getActiveDreams()).thenReturn(
+                Arrays.asList(
+                        new android.content.ComponentName("pkg", "comp1"),
+                        new android.content.ComponentName("pkg", "comp2")
+                )
+        );
+
+        String expected = "On / " + fakeName + " and 1 more";
+        assertThat(DreamSettings.getSummaryTextFromBackend(mockBackend, context).toString())
+                .isEqualTo(expected);
+    }
+
+    @Test
+    public void summaryTest_WhenMoreThanTwoDreamsAreOn() {
+        final Context context = ApplicationProvider.getApplicationContext();
+        final String fakeName = "test_name";
+        final DreamBackend mockBackend = mock(DreamBackend.class);
+        when(mockBackend.isEnabled()).thenReturn(true);
+        when(mockBackend.getActiveDreamName()).thenReturn(fakeName);
+        when(mockBackend.getActiveDreams()).thenReturn(
+                Arrays.asList(
+                        new android.content.ComponentName("pkg", "comp1"),
+                        new android.content.ComponentName("pkg", "comp2"),
+                        new android.content.ComponentName("pkg", "comp3")
+                )
+        );
+
+        String expected = "On / " + fakeName + " and 2 more";
+        assertThat(DreamSettings.getSummaryTextFromBackend(mockBackend, context).toString())
+                .isEqualTo(expected);
     }
 
     @Test

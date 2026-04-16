@@ -3420,6 +3420,8 @@
     <string name="screensaver_settings_summary_on">
         On / <xliff:g id="screen_saver" example="Art gallery">%1$s</xliff:g>
     </string>
+    <!-- Display settings screen, summary for screen saver options, multiple selected. {dream_name} is the first, {count} is the number of additional ones. [CHAR LIMIT=50] -->
+    <string name="screensaver_settings_summary_multiple">On / {dream_name} and {count, plural, =1 {1 more} other {# more}}</string>
     <!-- Display settings screen, summary for screen saver options, screen saver is turned off [CHAR LIMIT=20] -->
     <string name="screensaver_settings_summary_off">Off</string>
     <!-- Dream settings screen, action label, when to dream [CHAR LIMIT=20] -->

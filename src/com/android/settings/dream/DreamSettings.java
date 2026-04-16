@@ -54,7 +54,9 @@ import com.android.settingslib.search.SearchIndexable;
 import com.android.settingslib.widget.MainSwitchPreference;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 // LINT.IfChange
 @SearchIndexable
@@ -197,8 +199,19 @@ public class DreamSettings extends DashboardFragment implements OnCheckedChangeL
     @VisibleForTesting
     static CharSequence getSummaryTextFromBackend(DreamBackend backend, Context context) {
         if (backend.isEnabled()) {
-            return context.getString(R.string.screensaver_settings_summary_on,
-                    backend.getActiveDreamName());
+            final int selectedCount = backend.getActiveDreams().size();
+
+            if (selectedCount > 1) {
+                int extraCount = selectedCount - 1;
+                String pattern = context.getString(R.string.screensaver_settings_summary_multiple);
+                Map<String, Object> arguments = new HashMap<>();
+                arguments.put("dream_name", backend.getActiveDreamName());
+                arguments.put("count", extraCount);
+                return android.icu.text.MessageFormat.format(pattern, arguments);
+            } else {
+                return context.getString(R.string.screensaver_settings_summary_on,
+                        backend.getActiveDreamName());
+            }
         } else {
             return context.getString(R.string.screensaver_settings_summary_off);
         }
