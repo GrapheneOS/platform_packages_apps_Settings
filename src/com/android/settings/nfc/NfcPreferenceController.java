@@ -22,6 +22,7 @@ import android.content.IntentFilter;
 import android.net.Uri;
 import android.nfc.NfcAdapter;
 import android.os.UserManager;
+import android.provider.Settings;
 import android.util.Log;
 import android.widget.CompoundButton;
 import android.widget.CompoundButton.OnCheckedChangeListener;
@@ -39,10 +40,22 @@ import com.android.settingslib.core.lifecycle.events.OnResume;
 
 import java.io.IOException;
 
+
 public class NfcPreferenceController extends TogglePreferenceController
         implements LifecycleObserver, OnResume, OnPause, OnCheckedChangeListener {
 
+    private static final String TAG = "NfcPreferenceController";
     public static final String KEY_TOGGLE_NFC = "toggle_nfc";
+    /**
+     * @hide constant copied from {@link Settings.Global}
+     * TODO(b/274636414): Migrate to official API in Android V.
+     */
+    public static final String SETTINGS_SATELLITE_MODE_RADIOS = "satellite_mode_radios";
+    /**
+     * @hide constant copied from {@link Settings.Global}
+     * TODO(b/274636414): Migrate to official API in Android V.
+     */
+    public static final String SETTINGS_SATELLITE_MODE_ENABLED = "satellite_mode_enabled";
     private final NfcAdapter mNfcAdapter;
     private NfcEnabler mNfcEnabler;
 
@@ -67,11 +80,7 @@ public class NfcPreferenceController extends TogglePreferenceController
 
     @Override
     public void updateState(Preference preference) {
-        if (isNfcUserChangeRestricted()) {
-            preference.setEnabled(false);
-        } else {
-            preference.setEnabled(true);
-        }
+        preference.setEnabled(isNfcAvailable(mContext));
     }
 
     @Override
@@ -88,8 +97,8 @@ public class NfcPreferenceController extends TogglePreferenceController
 
     @Override
     public boolean setChecked(boolean isChecked) {
-        if (isNfcUserChangeRestricted()) {
-            // Avoid turn on/off NFC if it was restricted.
+        if (!isNfcAvailable(mContext)) {
+            Log.d(TAG, "setChecked: Unable to change NFC status");
             return false;
         }
         if (isChecked) {
@@ -143,14 +152,32 @@ public class NfcPreferenceController extends TogglePreferenceController
         }
     }
 
-    private boolean isNfcUserChangeRestricted() {
-        final UserManager userManager = mContext.getSystemService(UserManager.class);
-        if (userManager == null) {
-            Log.e("NfcPreferenceController", "UserManager is null");
+    /** Returns true if turn on/off NFC is available. */
+    public static boolean isNfcAvailable(Context context) {
+        if (isSatelliteModeOn(context)) {
             return false;
         }
-        return userManager.hasUserRestriction(
+        final UserManager userManager = context.getSystemService(UserManager.class);
+        if (userManager == null) {
+            Log.e(TAG, "UserManager is null");
+            return true;
+        }
+        return !userManager.hasUserRestriction(
                         UserManager.DISALLOW_CHANGE_NEAR_FIELD_COMMUNICATION_RADIO);
+    }
+
+    private static boolean isSatelliteModeSensitive(Context context) {
+        final String satelliteRadios =
+                Settings.Global.getString(context.getContentResolver(),
+                        SETTINGS_SATELLITE_MODE_RADIOS);
+        return satelliteRadios == null || satelliteRadios.contains(Settings.Global.RADIO_NFC);
+    }
+
+    /** Returns true if satellite mode is turned on. */
+    private static boolean isSatelliteModeOn(Context context) {
+        if (!isSatelliteModeSensitive(context)) return false;
+        return Settings.Global.getInt(
+                context.getContentResolver(), SETTINGS_SATELLITE_MODE_ENABLED, 0) == 1;
     }
 
     /**
@@ -166,7 +193,7 @@ public class NfcPreferenceController extends TogglePreferenceController
      */
     public static class NfcSliceWorker extends SliceBackgroundWorker<Void> {
 
-        private static final String TAG = "NfcSliceWorker";
+        private static final String TAGSW = "NfcSliceWorker";
 
         private static final IntentFilter NFC_FILTER =
                 new IntentFilter(NfcAdapter.ACTION_ADAPTER_STATE_CHANGED);
@@ -216,11 +243,11 @@ public class NfcPreferenceController extends TogglePreferenceController
                 if ((nfcStateExtra == NO_EXTRA)
                         || (nfcStateExtra == NfcAdapter.STATE_TURNING_ON)
                         || (nfcStateExtra == NfcAdapter.STATE_TURNING_OFF)) {
-                    Log.d(TAG, "Transitional update, dropping broadcast");
+                    Log.d(TAGSW, "Transitional update, dropping broadcast");
                     return;
                 }
 
-                Log.d(TAG, "Nfc broadcast received, updating Slice.");
+                Log.d(TAGSW, "Nfc broadcast received, updating Slice.");
                 mSliceBackgroundWorker.updateSlice();
             }
         }
