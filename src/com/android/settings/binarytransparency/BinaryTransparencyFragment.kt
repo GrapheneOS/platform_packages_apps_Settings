@@ -20,10 +20,10 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.Bundle
 import android.util.Log
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.withStarted
-import androidx.preference.PreferenceCategory
 import com.android.keyattestation.verifier.VerifiedBootState
 import com.android.settings.R
 import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInformation
@@ -34,8 +34,6 @@ import kotlinx.coroutines.launch
 
 /** Fragment for displaying binary transparency information. */
 class BinaryTransparencyFragment() : DashboardFragment() {
-
-    private lateinit var deviceInformationPreferenceCategory: PreferenceCategory
 
     private val expandableInformation: MutableMap<String, Boolean> = mutableMapOf<String, Boolean>()
 
@@ -101,6 +99,7 @@ class BinaryTransparencyFragment() : DashboardFragment() {
 
                 use(ExpandableOptionsPreferenceController::class.java)
                     .displayPreference(preferenceScreen)
+                setDeviceInformationPreference(buildInformation)
 
                 val learnMoreIntent = Intent(Intent.ACTION_VIEW)
                 learnMoreIntent.data = Uri.parse("https://www.android.com/safety/security/")
@@ -116,11 +115,44 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         }
     }
 
+    private fun setDeviceInformationPreference(buildInfo: Map<AttestedBuildInformation, String?>) {
+        val preference = checkNotNull(preferenceScreen.findPreference(DEVICE_INFO_PREFERENCE_KEY))
+        val extra: Bundle = preference.extras
+
+        extra.putString(
+            DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation,
+            buildInfo[AttestedBuildInformation.MODEL_KEY] ?: "",
+        )
+        extra.putString(
+            DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.representation,
+            android.os.Build.ID ?: "",
+        )
+        extra.putString(
+            DeviceIdentifierFragment.DeviceIdentifier.BOOT_HASH.representation,
+            buildInfo[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY] ?: "",
+        )
+        extra.putString(
+            DeviceIdentifierFragment.DeviceIdentifier.IMEI.representation,
+            getImeiInformation(
+                buildInfo[AttestedBuildInformation.IMEI_KEY] ?: "",
+                buildInfo[AttestedBuildInformation.IMEI_2_KEY] ?: "",
+            ),
+        )
+    }
+
+    private fun getImeiInformation(imei: String, imei2: String): String {
+        if (imei2 != "") {
+            return "$imei\n$imei2"
+        }
+        return imei
+    }
+
     companion object {
         private const val TAG = "BinaryTransparencyFragment"
         private const val VERIFIER_WEB_SERVICE_URL = ""
         private const val BINARY_TRANSPARENCY_API_URL = ""
         private const val BINARY_TRANSPARENCY_API_PATH = "/v1:fetchBuildInformation/vbmeta/"
+        private const val DEVICE_INFO_PREFERENCE_KEY = "abt_device_information_preference"
         private const val FOOTER_PREFERENCE_KEY = "abt_footer_preference_key"
 
         private const val CHALLENGE_LENGTH = 32

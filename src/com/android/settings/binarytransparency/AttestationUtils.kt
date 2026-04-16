@@ -69,6 +69,8 @@ object AttestationUtils {
         VERIFIED_BOOT_STATE_KEY,
         VERIFIED_BOOT_HASH_KEY,
         BUILD_SECURITY_LEVEL_KEY,
+        IMEI_KEY,
+        IMEI_2_KEY,
     }
 
     /**
@@ -162,6 +164,10 @@ object AttestationUtils {
                     keyDescription.hardwareEnforced.rootOfTrust?.verifiedBootHash?.toHex(),
                 AttestedBuildInformation.BUILD_SECURITY_LEVEL_KEY to
                     keyDescription.keyMintSecurityLevel.toString(),
+                AttestedBuildInformation.IMEI_KEY to
+                    keyDescription.hardwareEnforced.attestationIdImei,
+                AttestedBuildInformation.IMEI_2_KEY to
+                    keyDescription.hardwareEnforced.attestationIdSecondImei,
             )
         } catch (e: Exception) {
             Log.e(TAG, "Failed to extract build information", e)
