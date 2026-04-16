@@ -546,7 +546,7 @@
     <string name="top_level_apps_purpose" translatable="false">Provides a centralized hub for application management, allowing users to view recently opened apps, configure default applications, manage assistant settings, monitor screen time, and access special app permissions.</string>
     <string name="top_level_connected_devices_purpose" translatable="false">Allows users to manage and configure connections to other devices, including Bluetooth pairing, USB settings, and various connection protocols such as NFC and Android Auto.</string>
     <string name="top_level_emergency_purpose" translatable="false">Allows users to manage safety and emergency settings, including medical info, emergency contacts, SOS triggers, and various emergency alerts.</string>
-    <string name="top_level_priority_modes_purpose" translatable="false">Allows users to manage and create focus modes that control how notifications and other distractions are handled during specific activities or times of day.</string>
+    <string name="top_level_priority_modes_purpose" translatable="false">Allows users to manage and create Modes that control how notifications and other distractions are handled during specific activities or times of day.</string>
     <string name="zen_mode_screen_purpose" translatable="false">Allows users to manage and customize a specific mode (including Do Not Disturb, Bedtime, Driving, etc.) , including its name, icon, people, apps, display settings, and automatic activation triggers.</string>
     <string name="zen_mode_screen_parameter_purpose" translatable="false">The mode to be managed.</string>
     <string name="zen_mode_type_description" translatable="false">The name of the mode on the device.</string>
@@ -793,6 +793,12 @@
 
     <!-- Notifications > Notifications in Lock Screen -->
     <string name="lock_screen_notifications_purpose" translatable="false">Allows users to configure lock screen notification settings, including what content to show and display style.</string>
+
+    <!-- Notifications > Bundles (soon Notifications > Intelligence > Organizer > Bundles). -->
+    <string name="notification_bundles_purpose" translatable="false">Allows users to configure whether and how notifications should be automatically categorized and bundled (as Promotions, News, Social, etc).</string>
+
+    <!-- Modes -->
+    <string name="modes_new_custom_purpose" translatable="false">Allows users to create new custom Modes (to control interruptions such as notifications in a similar way to built-in modes such as Do Not Disturb, Bedtime, etc). They can be set to trigger on a fixed weekly schedule or by calendar events.</string>
 
     <!-- Stylus -->
     <string name="api_stylus_screen_purpose" translatable="false">Allows configuring behavior and viewing details for a specific connected stylus, including enabling handwriting in text fields and managing physical button presses.</string>

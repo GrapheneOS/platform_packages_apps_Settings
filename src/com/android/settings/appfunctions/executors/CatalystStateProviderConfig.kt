@@ -179,7 +179,9 @@ import com.android.settings.network.tether.TetherApiScreen
 import com.android.settings.network.tether.TetherScreen
 import com.android.settings.nfc.NfcAndPaymentApiScreen
 import com.android.settings.notification.BubbleNotificationScreen
+import com.android.settings.notification.BundlePreferenceApiScreen
 import com.android.settings.notification.ConfigureNotificationSettingsApiScreen
+import com.android.settings.notification.IntelligenceBundlePreferenceApiScreen
 import com.android.settings.notification.LockScreenNotificationsApiScreen
 import com.android.settings.notification.PoliteNotificationsApiScreen
 import com.android.settings.notification.SoundApiScreen
@@ -188,6 +190,8 @@ import com.android.settings.notification.SpatialAudioApiScreen
 import com.android.settings.notification.app.AppNotificationSettingsApiScreen
 import com.android.settings.notification.app.ConversationListApiScreen
 import com.android.settings.notification.modes.ZenModeApiScreen
+import com.android.settings.notification.modes.ZenModeNewCustomApiScreen
+import com.android.settings.notification.modes.ZenModesListApiScreen
 import com.android.settings.notification.modes.ZenModesListScreen
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
@@ -644,6 +648,19 @@ private fun getCatalystScreenConfigs() =
             screenKey = ConfigureNotificationSettingsApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
+        if (android.app.Flags.nmContextualDisplayLaunch()) {
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = IntelligenceBundlePreferenceApiScreen.KEY,
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+            )
+        } else {
+            PerScreenCatalystConfig(
+                enabled = true,
+                screenKey = BundlePreferenceApiScreen.KEY,
+                appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+            )
+        },
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = AppListNotificationsApiScreen.KEY,
@@ -666,7 +683,17 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(
             enabled = true,
+            screenKey = ZenModesListApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
             screenKey = ZenModeApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = ZenModeNewCustomApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardScreen.KEY),
