@@ -240,30 +240,6 @@ class EnableSupervisionActivityTest {
         }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_CONFIRMATION_DIALOG_BYPASS)
-    fun onCreate_SystemSupervisionHolderAndNotProfileOwnerAndUserSetupCompletedBypassFlagDisabled_CannotSkipUserConfirmation() =
-        runBlocking {
-            whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
-            whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
-            whenever(mockDevicePolicyManager.isProfileOwnerApp(any())).thenReturn(false)
-            putInt(mActivity.contentResolver, USER_SETUP_COMPLETE, 1)
-            val resourceId =
-                mActivity.resources.getIdentifier(
-                    "config_allowedSupervisionRolePackages",
-                    "string",
-                    "android",
-                )
-            SettingsShadowResources.overrideResource(resourceId, "some.other.package")
-
-            mActivityController.setup()
-
-            assertThat(mActivity.canSkipUserConfirmation(callingPackage)).isFalse()
-
-            assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
-            assertThat(mActivity.isFinishing).isFalse()
-        }
-
-    @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun packageInAllowedSupervisionRolePackages_isAllowed() = runBlocking {
         val resourceId =

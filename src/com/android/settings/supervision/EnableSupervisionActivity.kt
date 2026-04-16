@@ -118,15 +118,10 @@ class EnableSupervisionActivity : FragmentActivity() {
             (isCallerSystemSupervision && isCallerProfileOwner) ||
             canBypassConfirmationDialog(packageName)
     }
-
-    fun canBypassConfirmationDialog(packageName: String): Boolean {
-        if (!Flags.enableConfirmationDialogBypass()) {
-            return false
-        }
-        return isAllowedPackage(packageName) &&
+    fun canBypassConfirmationDialog(packageName: String): Boolean =
+        isAllowedPackage(packageName) &&
             AppGlobals.getPackageManager().isDeviceUpgrading() &&
             Build.VERSION.SDK_INT_FULL == Build.VERSION_CODES_FULL.BAKLAVA_1
-    }
 
     @VisibleForTesting
     fun isAllowedPackage(packageName: String): Boolean {
