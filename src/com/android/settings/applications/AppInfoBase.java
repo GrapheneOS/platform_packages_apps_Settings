@@ -122,21 +122,15 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
         super.onResume();
         if (Flags.policyTransparencyRefactorEnabled()) {
             DevicePolicyManager dpm = getActivity().getSystemService(DevicePolicyManager.class);
-            PolicyEnforcementInfo appsControlEnforcementInfo;
-            if (Flags.userControlDisabledPackagesSettingsFix()) {
-                PolicyEnforcementInfo userRestrictionEnforcement = dpm.getEnforcingAdminsForPolicy(
-                        DevicePolicyIdentifiers.getIdentifierForUserRestriction(
-                                UserManager.DISALLOW_APPS_CONTROL), mUserId);
-                PolicyEnforcementInfo policyEnforcement = getUserControlDisabledPolicyForPackage();
-                List<EnforcingAdmin> combinedAdmins = new ArrayList<>(
-                        userRestrictionEnforcement.getAllAdmins());
-                combinedAdmins.addAll(policyEnforcement.getAllAdmins());
-                appsControlEnforcementInfo = new PolicyEnforcementInfo(combinedAdmins);
-            } else {
-                appsControlEnforcementInfo = dpm.getEnforcingAdminsForPolicy(
-                        DevicePolicyIdentifiers.getIdentifierForUserRestriction(
-                                UserManager.DISALLOW_APPS_CONTROL), mUserId);
-            }
+            PolicyEnforcementInfo userRestrictionEnforcement = dpm.getEnforcingAdminsForPolicy(
+                    DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                            UserManager.DISALLOW_APPS_CONTROL), mUserId);
+            PolicyEnforcementInfo policyEnforcement = getUserControlDisabledPolicyForPackage();
+            List<EnforcingAdmin> combinedAdmins = new ArrayList<>(
+                    userRestrictionEnforcement.getAllAdmins());
+            combinedAdmins.addAll(policyEnforcement.getAllAdmins());
+            PolicyEnforcementInfo appsControlEnforcementInfo = new PolicyEnforcementInfo(
+                    combinedAdmins);
             mAppsControlEnforcingAdmin =
                     appsControlEnforcementInfo.getMostImportantEnforcingAdmin();
             mAppsControlDisallowedBySystem = appsControlEnforcementInfo.isEnforcedBySystem();
@@ -145,12 +139,11 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
                     getActivity(), UserManager.DISALLOW_APPS_CONTROL, mUserId);
             mAppsControlDisallowedAdmin = RestrictedLockUtilsInternal.checkIfRestrictionEnforced(
                     getActivity(), UserManager.DISALLOW_APPS_CONTROL, mUserId);
-            if (Flags.userControlDisabledPackagesSettingsFix()
-                    // If the admin is not null, it means the user restriction
-                    // DISALLOW_APPS_CONTROL is already enforced by an admin. This will show up
-                    // in as restricted by admin already so we don't need to do check for user
-                    // control disabled packages policy.
-                    && mAppsControlDisallowedAdmin == null) {
+            // If the admin is not null, it means the user restriction
+            // DISALLOW_APPS_CONTROL is already enforced by an admin. This will show up
+            // in as restricted by admin already so we don't need to do check for user
+            // control disabled packages policy.
+            if (mAppsControlDisallowedAdmin == null) {
                 if (getUserControlDisabledPolicyForPackage().isEnforced()) {
                     mAppsControlDisallowedAdmin = new EnforcedAdmin();
                 }
