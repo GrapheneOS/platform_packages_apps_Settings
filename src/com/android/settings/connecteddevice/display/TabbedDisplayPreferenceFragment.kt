@@ -24,6 +24,7 @@ import android.view.LayoutInflater
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
+import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import com.android.internal.annotations.VisibleForTesting
@@ -205,6 +206,9 @@ open class TabbedDisplayPreferenceFragment(
     }
 
     private fun hideMainViews() {
+        childFragmentManager.fragments.forEach { fragment ->
+            (fragment as? DialogFragment)?.dismiss()
+        }
         appBarLayout.visibility = View.GONE
         selectedDisplayPrefContainer.visibility = View.GONE
         noDisplayConnectedLayout.visibility = View.VISIBLE
