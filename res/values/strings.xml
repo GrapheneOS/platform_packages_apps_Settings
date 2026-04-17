@@ -10894,6 +10894,8 @@
     <string name="abt_root_access_summary_explanation_negative">Unrestricted root access exposes your device to serious security breaches and even potential damage. To restrict root access, follow the instructions from the device manufacturer.</string>
     <!-- [CHAR LIMIT=60] Title for verify with another device. -->
     <string name="abt_verify_another_device_title">Verify with another device</string>
+    <!-- [CHAR LIMIT=60] Title for verified boot hash. -->
+    <string name="abt_device_information_verified_boot_hash">Verified boot hash</string>
     <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->

@@ -39,6 +39,7 @@
 
     <Preference
         android:key="abt_device_information_preference"
+        android:fragment="com.android.settings.binarytransparency.DeviceIdentifierFragment"
         android:title="@string/my_device_info_device_identifiers_category_title" />
 
   </PreferenceCategory>
