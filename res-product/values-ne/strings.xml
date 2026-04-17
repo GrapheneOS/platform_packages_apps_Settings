@@ -718,7 +718,7 @@
     <string name="dream_setup_description" product="default" msgid="8438386366154615008">"तपाईंको ट्याब्लेट डक गरिएका बेला तपाईंको डिभाइसमा देखाइनु पर्ने कुराहरू छान्नुहोस्। स्क्रिन सेभर प्रयोग गरिएका बेला तपाईंको डिभाइसले अरू बेलाको तुलनामा बढी ब्याट्री खपत गर्न सक्छ।"</string>
     <string name="dream_setup_description" product="desktop" msgid="5397812906934631491">"तपाईंको डिभाइस डक गरिएका बेला तपाईंको डिभाइसमा देखाइनु पर्ने कुराहरू छान्नुहोस्। स्क्रिन सेभर प्रयोग गरिएका बेला तपाईंको डिभाइसले अरू बेलाको तुलनामा बढी ब्याट्री खपत गर्न सक्छ।"</string>
     <string name="display_settings" product="default" msgid="3387606354749476666">"डिस्प्ले"</string>
-    <string name="sound_settings" product="default" msgid="1962377912191328861">"आवाज तथा भाइब्रेसन"</string>
+    <string name="sound_settings" product="default" msgid="1962377912191328861">"साउन्ड तथा भाइब्रेसन"</string>
     <string name="sound_settings" product="desktop" msgid="9077346630096747379">"साउन्ड"</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="default" msgid="4756935885820420260">"फेस अनलक प्रयोग गर्न दिनुहोस्"</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="desktop" msgid="7194334858085778245">"अनुहार प्रयोग गरी अनलक गर्न दिनुहोस्"</string>

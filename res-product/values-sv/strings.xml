@@ -750,7 +750,7 @@
     <string name="security_settings_face_enroll_improve_face_alert_title" product="desktop" msgid="194826533308033819">"Ställ in upplåsning med ansiktet"</string>
     <string name="security_settings_face_settings_use_face_category" product="default" msgid="6762864609006881666">"Använd ansiktslås för"</string>
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Använd upplåsning med ansiktet för"</string>
-    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"När du använ der ansiktslås"</string>
+    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"När du använder ansiktslås"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"När du använder upplåsning med ansiktet"</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Ansiktslås i appar måste alltid bekräftas"</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Upplåsning med ansiktet i appar måste alltid bekräftas"</string>
