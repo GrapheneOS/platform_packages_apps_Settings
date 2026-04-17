@@ -29,8 +29,9 @@ import com.android.settings.R
 import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInformation
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settingslib.widget.FooterPreference
-import java.security.cert.X509Certificate
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /** Fragment for displaying binary transparency information. */
 class BinaryTransparencyFragment() : DashboardFragment() {
@@ -45,73 +46,78 @@ class BinaryTransparencyFragment() : DashboardFragment() {
 
     override fun onAttach(context: Context) {
         super.onAttach(context)
-        generateAndValidateKeyAttestationCertificate()
+
+        lifecycleScope.launch {
+            setFooterPreference()
+            generateAndValidateKeyAttestationCertificate()
+        }
     }
 
-    private fun generateAndValidateKeyAttestationCertificate() {
-        lifecycleScope.launch {
-            withStarted {
-                Log.i(TAG, "generateAndValidateKeyAttestationCertificate")
-                val challenge = ByteArray(CHALLENGE_LENGTH)
-                java.security.SecureRandom().nextBytes(challenge)
-                val certs = AttestationUtils.generateAttestationCertificate(challenge)
-                if (certs == null) {
-                    Log.e(TAG, "Failed to generate attestation certificate")
-                    return@withStarted
-                }
-                validateCertificateChainAndDisplayBuildInformation(certs, challenge)
+    private suspend fun setFooterPreference() {
+        withStarted {
+            val learnMoreIntent = Intent(Intent.ACTION_VIEW)
+            learnMoreIntent.data = Uri.parse("https://www.android.com/safety/security/")
+            val footerPreference =
+                preferenceScreen.findPreference(FOOTER_PREFERENCE_KEY) as FooterPreference?
+            if (footerPreference != null) {
+                footerPreference.setLearnMoreText(requireActivity().getString(R.string.learn_more))
+                footerPreference.setLearnMoreAction { startActivity(learnMoreIntent) }
             }
         }
     }
 
-    private fun validateCertificateChainAndDisplayBuildInformation(
-        certs: List<X509Certificate>,
-        challenge: ByteArray,
+    private suspend fun generateAndValidateKeyAttestationCertificate() {
+        Log.i(TAG, "generateAndValidateKeyAttestationCertificate")
+        val challenge = ByteArray(CHALLENGE_LENGTH)
+        java.security.SecureRandom().nextBytes(challenge)
+
+        val buildInformation = withContext(Dispatchers.IO) { getBuildInformation(challenge) }
+
+        displayBuildInformation(buildInformation)
+    }
+
+    private suspend fun getBuildInformation(
+        challenge: ByteArray
+    ): Map<AttestedBuildInformation, String?> {
+        val certs = AttestationUtils.generateAttestationCertificate(challenge)
+        if (certs == null) {
+            Log.e(TAG, "Failed to generate attestation certificate")
+            return emptyMap<AttestedBuildInformation, String?>()
+        }
+
+        if (!AttestationUtils.validateCertificateChain(certs, challenge)) {
+            Log.e(TAG, "Failed to validate attestation certificate")
+            return emptyMap<AttestedBuildInformation, String?>()
+        }
+
+        return AttestationUtils.extractBuildInformation(certs)
+    }
+
+    private suspend fun displayBuildInformation(
+        buildInformation: Map<AttestedBuildInformation, String?>
     ) {
-        lifecycleScope.launch {
-            val buildInformation =
-                if (!AttestationUtils.validateCertificateChain(certs, challenge)) {
-                    Log.e(TAG, "Failed to validate attestation certificate")
-                    emptyMap<AttestedBuildInformation, String?>()
-                } else {
-                    AttestationUtils.extractBuildInformation(certs)
-                }
+        withStarted {
+            val vbmetaDigest = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY]
 
-            withStarted {
-                val vbmetaDigest = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY]
+            // TODO(b/498739337): fetchBuildInformation(vbmetaDigest) from the server.
+            val bootloaderLocked = buildInformation[AttestedBuildInformation.BOOTLOADER_LOCKED_KEY]
 
-                // TODO(b/498739337): fetchBuildInformation(vbmetaDigest) from the server.
-                val bootloaderLocked =
-                    buildInformation[AttestedBuildInformation.BOOTLOADER_LOCKED_KEY]
-
-                if (bootloaderLocked != null) {
-                    expandableInformation[BOOTLOADER_LOCKED_KEY] = bootloaderLocked.toBoolean()
-                }
-
-                val rootedBuild = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_STATE_KEY]
-                if (rootedBuild != null) {
-                    expandableInformation[ROOT_ACCESS_KEY] =
-                        rootedBuild.equals(VerifiedBootState.VERIFIED.toString(), ignoreCase = true)
-                }
-
-                use(ExpandableOptionsPreferenceController::class.java)
-                    .setExpandableInformation(expandableInformation)
-
-                use(ExpandableOptionsPreferenceController::class.java)
-                    .displayPreference(preferenceScreen)
-                setDeviceInformationPreference(buildInformation)
-
-                val learnMoreIntent = Intent(Intent.ACTION_VIEW)
-                learnMoreIntent.data = Uri.parse("https://www.android.com/safety/security/")
-                val footerPreference =
-                    preferenceScreen.findPreference(FOOTER_PREFERENCE_KEY) as FooterPreference?
-                if (footerPreference != null) {
-                    footerPreference.setLearnMoreText(
-                        requireActivity().getString(R.string.learn_more)
-                    )
-                    footerPreference.setLearnMoreAction { startActivity(learnMoreIntent) }
-                }
+            if (bootloaderLocked != null) {
+                expandableInformation[BOOTLOADER_LOCKED_KEY] = bootloaderLocked.toBoolean()
             }
+
+            val rootedBuild = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_STATE_KEY]
+            if (rootedBuild != null) {
+                expandableInformation[ROOT_ACCESS_KEY] =
+                    rootedBuild.equals(VerifiedBootState.VERIFIED.toString(), ignoreCase = true)
+            }
+
+            use(ExpandableOptionsPreferenceController::class.java)
+                .setExpandableInformation(expandableInformation)
+
+            use(ExpandableOptionsPreferenceController::class.java)
+                .displayPreference(preferenceScreen)
+            setDeviceInformationPreference(buildInformation)
         }
     }
 
