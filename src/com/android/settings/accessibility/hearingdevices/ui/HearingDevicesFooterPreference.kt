@@ -72,8 +72,8 @@ class HearingDevicesFooterPreference(
                 /* tagHandler= */ null,
             )
         } else {
-            // Should not enter to this section, isAvailable() should handle visibility
-            // for none-supported case.
+            // Return an empty string if no specific hearing device profiles (ASHA or HAP) are
+            // supported on this device.
             ""
         }
     }
