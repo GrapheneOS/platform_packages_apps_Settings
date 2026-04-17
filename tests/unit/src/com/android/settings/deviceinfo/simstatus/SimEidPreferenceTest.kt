@@ -23,7 +23,7 @@ import android.telephony.TelephonyManager
 import android.telephony.euicc.EuiccManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.R
+import com.android.settings.testutils.ResourcesUtils
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
@@ -108,7 +108,8 @@ class SimEidPreferenceTest {
 
     @Test
     fun getTitle_returnEid() {
-        assertThat(preference.getTitle(context)).isEqualTo(context.getString(R.string.status_eid))
+        assertThat(preference.getTitle(context))
+            .isEqualTo(ResourcesUtils.getResourcesString(context, "status_eid"))
     }
 
     companion object {
