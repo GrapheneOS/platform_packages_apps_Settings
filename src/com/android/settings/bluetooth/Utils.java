@@ -58,7 +58,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.utils.ThreadUtils;
 
 import com.google.common.base.Supplier;
-import com.google.common.collect.ImmutableList;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -67,7 +66,6 @@ import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.FutureTask;
-import java.util.stream.Collectors;
 
 /**
  * Utils is a helper class that contains constants for various Android resource IDs, debug logging
@@ -336,38 +334,54 @@ public final class Utils {
      */
     public static boolean shouldBlockPairingInAudioSharing(
             @NonNull LocalBluetoothManager localBtManager) {
-        if (!BluetoothUtils.isBroadcasting(localBtManager)) return false;
+        if (!BluetoothUtils.isBroadcasting(localBtManager)) {
+            return false;
+        }
+
         LocalBluetoothLeBroadcastAssistant assistant =
                 localBtManager.getProfileManager().getLeAudioBroadcastAssistantProfile();
         CachedBluetoothDeviceManager deviceManager = localBtManager.getCachedDeviceManager();
-        List<BluetoothDevice> connectedDevices =
-                assistant == null ? ImmutableList.of() : assistant.getAllConnectedDevices();
-        Collection<CachedBluetoothDevice> bondedDevices =
-                deviceManager == null ? ImmutableList.of() : deviceManager.getCachedDevicesCopy();
-        // Block the pairing if there is ongoing audio sharing session and
+
+        // If we don't have the assistant or device manager, we can't perform the checks.
+        if (assistant == null || deviceManager == null) {
+            return false;
+        }
+
+        List<BluetoothDevice> connectedDevices = assistant.getAllConnectedDevices();
+        Collection<CachedBluetoothDevice> bondedDevices = deviceManager.getCachedDevicesCopy();
+
+        // Block the pairing if there is ongoing audio sharing session and:
         // a) there is already one temp bond sink bonded
+        boolean hasTempBondDevice = bondedDevices.stream().anyMatch(Utils::isTemporaryBonded);
+
+        if (hasTempBondDevice) {
+            return true;
+        }
+
         // or b) there are already two sinks joining the audio sharing
-        return assistant != null
-                && deviceManager != null
-                && (bondedDevices.stream()
-                                .anyMatch(
-                                        d ->
-                                                BluetoothUtils.isTemporaryBondDevice(d.getDevice())
-                                                        && d.getBondState()
-                                                                == BluetoothDevice.BOND_BONDED)
-                        || connectedDevices.stream()
-                                        .filter(
-                                                d ->
-                                                        BluetoothUtils
-                                                                .hasActiveLocalBroadcastSourceForBtDevice(
-                                                                        d, localBtManager))
-                                        .map(
-                                                d ->
-                                                        BluetoothUtils.getGroupId(
-                                                                deviceManager.findDevice(d)))
-                                        .collect(Collectors.toSet())
-                                        .size()
-                                >= 2);
+        long activeSinksCount =
+                connectedDevices.stream()
+                        .filter(d -> hasActiveBroadcast(d, localBtManager))
+                        .map(d -> getGroupId(d, deviceManager))
+                        .distinct()
+                        .count();
+
+        return activeSinksCount >= 2;
+    }
+
+    private static boolean isTemporaryBonded(CachedBluetoothDevice device) {
+        return BluetoothUtils.isTemporaryBondDevice(device.getDevice())
+                && device.getBondState() == BluetoothDevice.BOND_BONDED;
+    }
+
+    private static boolean hasActiveBroadcast(
+            BluetoothDevice device, LocalBluetoothManager localBtManager) {
+        return BluetoothUtils.hasActiveLocalBroadcastSourceForBtDevice(device, localBtManager);
+    }
+
+    private static int getGroupId(
+            BluetoothDevice device, CachedBluetoothDeviceManager deviceManager) {
+        return BluetoothUtils.getGroupId(deviceManager.findDevice(device));
     }
 
     /**
