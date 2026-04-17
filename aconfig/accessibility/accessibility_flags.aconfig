@@ -74,16 +74,6 @@ flag {
 }
 
 flag {
-  name: "desktop_magnification_settings_polish"
-  namespace: "accessibility"
-  description: "Enables polish of magnification settings related to input form factors (touch and keyboard)."
-  bug: "422204290"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
-}
-
-flag {
   name: "enable_a11y_menu_survey"
   namespace: "accessibility"
   description: "Allows a11y menu users to take survey."

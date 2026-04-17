@@ -199,12 +199,9 @@ public final class AccessibilityUtil {
 
     /** Determines if a touch shortcut should be made available. */
     public static boolean isTouchShortcutAvailable(Context context) {
-        final boolean isTouchEnabled = context.getPackageManager()
+        return context.getPackageManager()
                 .hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)
                 || context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_FAKETOUCH);
-
-        return isTouchEnabled
-                || !com.android.settings.accessibility.Flags.desktopMagnificationSettingsPolish();
     }
 
     /**

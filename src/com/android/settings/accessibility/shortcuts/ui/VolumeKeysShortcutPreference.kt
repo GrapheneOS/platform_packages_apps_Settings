@@ -21,7 +21,6 @@ import android.content.pm.PackageManager
 import androidx.preference.Preference
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.shortcuts.ShortcutOptionPreference as ShortcutOptionWidget
 import com.android.settingslib.metadata.PreferenceMetadata
 
@@ -54,8 +53,7 @@ class VolumeKeysShortcutPreference(context: Context, targets: Set<String>) :
     }
 
     fun isDesktopKeyboardShortcutEnabled() =
-        Flags.desktopMagnificationSettingsPolish() &&
-            context.packageManager.run { hasSystemFeature(PackageManager.FEATURE_PC) }
+        context.packageManager.run { hasSystemFeature(PackageManager.FEATURE_PC) }
 
     companion object {
         private const val KEY = "shortcut_volume_keys_pref"
