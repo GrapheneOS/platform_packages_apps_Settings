@@ -50,10 +50,12 @@ public class AiCategoryPreferenceController extends NotificationPreferenceContro
 
     @Override
     public boolean isAvailable() {
-        return (AdjustmentKeyPreferenceController.isAvailable(KEY_TYPE, mBackend, mAppRow.pkg,
-                        mAppRow.uid)
-                || AdjustmentKeyPreferenceController.isAvailable(KEY_SUMMARIZATION, mBackend,
-                        mAppRow.pkg, mAppRow.uid))
-                && super.isAvailable();
+        return super.isAvailable()
+                && (isAdjustmentAvailable(KEY_TYPE) || isAdjustmentAvailable(KEY_SUMMARIZATION));
+    }
+
+    private boolean isAdjustmentAvailable(String key) {
+        return AdjustmentKeyPreferenceController.isAvailable(key, mBackend, mAppRow.pkg,
+                mAppRow.uid);
     }
 }
