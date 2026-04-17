@@ -36,11 +36,7 @@ import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.os.UserHandle;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 
-import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
@@ -68,7 +64,6 @@ import java.util.stream.Collectors;
 @Config(shadows = {ShadowBluetoothAdapter.class, ShadowBluetoothUtils.class})
 public class BluetoothKeyMissingReceiverTest {
     @Rule public final MockitoRule mMockitoRule = MockitoJUnit.rule();
-    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final String TEST_EXCLUSIVE_MANAGER = "com.test.manager";
 
@@ -117,18 +112,6 @@ public class BluetoothKeyMissingReceiverTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_BLUETOOTH_KEY_MISSING_DIALOG)
-    public void broadcastReceiver_receiveKeyMissingIntentFlagOff_doNothing() {
-        Intent intent = spy(new Intent(BluetoothDevice.ACTION_KEY_MISSING));
-        when(intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE)).thenReturn(mBluetoothDevice);
-        BluetoothKeyMissingReceiver bluetoothKeyMissingReceiver = getReceiver(intent);
-        bluetoothKeyMissingReceiver.onReceive(mContext, intent);
-
-        verifyNoInteractions(mNm);
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_KEY_MISSING_DIALOG)
     public void broadcastReceiver_exclusiveManaged_skip() throws Exception {
         Intent intent = spy(new Intent(BluetoothDevice.ACTION_KEY_MISSING));
         when(intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE)).thenReturn(mBluetoothDevice);
@@ -147,7 +130,6 @@ public class BluetoothKeyMissingReceiverTest {
 
     @Test
     @Ignore("Cannot test reflection")
-    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_KEY_MISSING_DIALOG)
     public void broadcastReceiver_background_showNotification() {
         Intent intent = spy(new Intent(BluetoothDevice.ACTION_KEY_MISSING));
         when(intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE)).thenReturn(mBluetoothDevice);
@@ -161,7 +143,6 @@ public class BluetoothKeyMissingReceiverTest {
 
     @Test
     @Ignore("Cannot test reflection")
-    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_KEY_MISSING_DIALOG)
     public void broadcastReceiver_foreground_receiveKeyMissingIntent_showDialog() {
         when(mLocalBtManager.isForegroundActivity()).thenReturn(true);
         Intent intent = spy(new Intent(BluetoothDevice.ACTION_KEY_MISSING));
