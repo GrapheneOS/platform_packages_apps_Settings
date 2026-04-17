@@ -18,6 +18,7 @@ package com.android.settings.network.telephony;
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
+import static com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchResult;
 import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.BUTTON_ACTION_KEY;
 import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.REQUEST_KEY;
 
@@ -77,6 +78,7 @@ import java.util.List;
 public final class Enable2gPreferenceControllerTest {
     private static final int SUB_ID = 2;
     private static final String PREFERENCE_KEY = "TEST_2G_PREFERENCE";
+    private static final String KEY_ENABLE_2G = "enable_2g";
     private static final String ENABLE_2G_SUMMARY = "Avoids 2G networks, which are less secure."
             + " This may limit connectivity in some places. 2G is always allowed for emergency"
             + " calls, but calls may not connect if you're roaming internationally.";
@@ -184,6 +186,74 @@ public final class Enable2gPreferenceControllerTest {
     }
 
     @Test
+    public void getAvailabilityStatus_static_telephonyManagerNull_returnUnavailable() {
+        int status = Enable2gPreferenceController.getAvailabilityStatus(null, SUB_ID);
+        assertThat(status).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_static_capabilityNotSupported_returnUnsupported() {
+        when(mTelephonyManager.isRadioInterfaceCapabilitySupported(
+                TelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK)).thenReturn(false);
+
+        int status = Enable2gPreferenceController.getAvailabilityStatus(mTelephonyManager, SUB_ID);
+        assertThat(status).isEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_static_2gUnsupported_returnUnsupported() {
+        when(mTelephonyManager.getSupportedRadioAccessFamily()).thenReturn(
+                (long) RadioAccessFamily.getRafFromNetworkType(
+                        TelephonyManager.NETWORK_MODE_NR_LTE_WCDMA));
+
+        int status = Enable2gPreferenceController.getAvailabilityStatus(
+                mTelephonyManager, SUB_ID);
+        assertThat(status).isEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_static_invalidSubId_returnUnavailable() {
+        int status = Enable2gPreferenceController.getAvailabilityStatus(
+                mTelephonyManager, SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        assertThat(status).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_static_returnAvailable() {
+        when(mTelephonyManager.isRadioInterfaceCapabilitySupported(
+                TelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK))
+                .thenReturn(true);
+        when(mTelephonyManager.getSupportedRadioAccessFamily()).thenReturn(
+                (long) RadioAccessFamily.getRafFromNetworkType(
+                        TelephonyManager.NETWORK_MODE_LTE_GSM_WCDMA));
+
+        int status = Enable2gPreferenceController.getAvailabilityStatus(mTelephonyManager, SUB_ID);
+        assertThat(status).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    public void getSearchResult_availableDevice_returnsSearchResult() {
+        Enable2gPreferenceController.Enable2gSearchItem searchItem =
+                new Enable2gPreferenceController.Enable2gSearchItem(mContext);
+
+        MobileNetworkSettingsSearchResult result = searchItem.getSearchResult(SUB_ID);
+        assertThat(result).isNotNull();
+        assertThat(result.getKey()).isEqualTo(KEY_ENABLE_2G);
+    }
+
+    @Test
+    public void getSearchResult_unsupportedDevice_returnsNull() {
+        doReturn(false).when(mTelephonyManager)
+                .isRadioInterfaceCapabilitySupported(
+                mTelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK);
+        Enable2gPreferenceController.Enable2gSearchItem searchItem =
+                new Enable2gPreferenceController.Enable2gSearchItem(mContext);
+
+        MobileNetworkSettingsSearchResult result = searchItem.getSearchResult(SUB_ID);
+        assertThat(result).isNull();
+    }
+
+    @Test
     public void setChecked_invalidSubIdAndIsCheckedTrue_returnFalse() {
         mController.init(mFragment, SubscriptionManager.INVALID_SUBSCRIPTION_ID);
         assertThat(mController.setChecked(true)).isFalse();
@@ -245,6 +315,10 @@ public final class Enable2gPreferenceControllerTest {
         mCarrierConfig.putBoolean(
                 CarrierConfigManager.KEY_CARRIER_DEFAULT_2G_PROTECTION_ENABLED_BOOL, false);
         mCarrierConfig.putBoolean(CarrierConfigManager.KEY_ENABLE_2G_FOR_EMERGENCY_CALL, true);
+
+        when(mTelephonyManager.getAllowedNetworkTypesForReason(
+                TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G))
+                .thenReturn(TelephonyManager.NETWORK_TYPE_BITMASK_GSM);
 
         mController.setChecked(true);
 

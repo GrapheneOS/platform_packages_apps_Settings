@@ -332,11 +332,13 @@
               settings:controller="com.android.settings.network.telephony.CarrierPreferenceController">
           </Preference>
 
+            <!-- Settings search is handled by Enable2gSearchItem. -->
           <com.android.settingslib.RestrictedSwitchPreference
               android:key="enable_2g"
               android:title="@string/enable_2g_title"
               android:summary="@string/enable_2g_summary"
-              settings:controller="com.android.settings.network.telephony.Enable2gPreferenceController"/>
+              settings:controller="com.android.settings.network.telephony.Enable2gPreferenceController"
+              settings:searchable="false"/>
 
           <SwitchPreferenceCompat
               android:key="require_cellular_encryption"
