@@ -243,10 +243,7 @@
         android:title="@string/binary_transparency_title"
         android:summary="@string/binary_transparency_summary"
         settings:keywords="@string/keywords_binary_transparency"
-        settings:controller="com.android.settings.security.BinaryTransparencyPreferenceController" >
-        <!-- TODO: b/469390058 - Update these values once these are finalized with UX. -->
-        <intent android:action="com.android.binarytransparency.LAUNCHER"
-                android:targetPackage="com.google.attestation.verifier" />
-    </Preference>
+        android:fragment="com.android.settings.binarytransparency.BinaryTransparencyFragment"
+        settings:controller="com.android.settings.binarytransparency.BinaryTransparencyPreferenceController" />
 
 </PreferenceScreen>
