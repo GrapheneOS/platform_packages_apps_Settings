@@ -21,7 +21,6 @@ import android.provider.Settings
 import android.view.View
 import androidx.preference.Preference
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.colorandmotion.data.TextCursorBlinkRateDataStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.IntRangeValuePreference
@@ -113,7 +112,7 @@ class TextCursorBlinkRatePreference(context: Context) :
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
-        return Flags.textCursorBlinkingUserSetting()
+        return true
     }
 
     companion object {

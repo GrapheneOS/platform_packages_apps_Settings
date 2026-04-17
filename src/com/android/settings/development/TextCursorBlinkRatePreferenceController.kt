@@ -149,7 +149,7 @@ class TextCursorBlinkRatePreferenceController(val context: Context) :
 
     override fun isAvailable(): Boolean {
         // If the text cursor blinking is in user settings, do not show in developer settings.
-        return !com.android.settings.accessibility.Flags.textCursorBlinkingUserSetting()
+        return false
     }
 
     private fun setSliderStateDescription(preference: Preference, index: Int) {

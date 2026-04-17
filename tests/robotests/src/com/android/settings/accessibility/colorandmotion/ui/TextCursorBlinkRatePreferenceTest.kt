@@ -17,24 +17,18 @@
 package com.android.settings.accessibility.colorandmotion.ui
 
 import android.content.Context
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
-import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.colorandmotion.data.TextCursorBlinkRateDataStore
 import com.android.settings.testutils.inflateViewHolder
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class TextCursorBlinkRatePreferenceTest {
-    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
 
@@ -56,18 +50,6 @@ class TextCursorBlinkRatePreferenceTest {
     private val defaultDurationMs = 500
     private val defaultSliderValue = 6
     private val defaultBlinkLabel = "100% (default)"
-
-    @Test
-    @DisableFlags(Flags.FLAG_TEXT_CURSOR_BLINKING_USER_SETTING)
-    fun isAvailable_returnsFalseWhenFlagDisabled() {
-        assertThat(preference.isAvailable(appContext)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_TEXT_CURSOR_BLINKING_USER_SETTING)
-    fun isAvailable_returnsTrueWhenFlagEnabled() {
-        assertThat(preference.isAvailable(appContext)).isTrue()
-    }
 
     @Test
     fun value_default() {
