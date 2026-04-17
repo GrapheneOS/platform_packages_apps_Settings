@@ -47,8 +47,6 @@ import androidx.annotation.VisibleForTesting;
 import androidx.localbroadcastmanager.content.LocalBroadcastManager;
 
 import com.android.settings.R;
-import com.android.settings.development.bluetooth.LeAudioHwOffloadPreferenceController;
-import com.android.settings.development.bluetooth.A2dpHwOffloadPreferenceController;
 import com.android.settings.SettingsActivity;
 import com.android.settings.Utils;
 import com.android.settings.biometrics.IdentityCheckBiometricErrorDialog;
@@ -56,6 +54,8 @@ import com.android.settings.dashboard.RestrictedDashboardFragment;
 import com.android.settings.development.autofill.AutofillCategoryController;
 import com.android.settings.development.autofill.AutofillLoggingLevelPreferenceController;
 import com.android.settings.development.autofill.AutofillResetOptionsPreferenceController;
+import com.android.settings.development.bluetooth.A2dpHwOffloadPreferenceController;
+import com.android.settings.development.bluetooth.LeAudioHwOffloadPreferenceController;
 import com.android.settings.development.desktopexperience.DesktopExperiencePreferenceController;
 import com.android.settings.development.desktopexperience.DesktopModePreferenceController;
 import com.android.settings.development.desktopexperience.DesktopModeSecondaryDisplayPreferenceController;
@@ -629,7 +629,6 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
         controllers.add(new GrammaticalGenderPreferenceController(context));
         controllers.add(new SensitiveContentProtectionPreferenceController(context));
         controllers.add(new ShadeDisplayAwarenessPreferenceController(context));
-        controllers.add(new TextCursorBlinkRatePreferenceController(context));
 
         return controllers;
     }
