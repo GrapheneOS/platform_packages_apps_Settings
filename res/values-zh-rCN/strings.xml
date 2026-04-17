@@ -761,7 +761,7 @@
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"屏锁方式"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"屏锁方式"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"自动确认解锁"</string>
-    <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"正确输入不低于 6 位数的 PIN 码后，设备会自动解锁。与通过点按 Enter 键来确认 PIN 码相比，此确认方式的安全性略低。"</string>
+    <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"正确输入不低于 6 位数的数字密码后，设备会自动解锁。与通过点按 Enter 键来确认数字密码相比，此确认方式的安全性略低。"</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"自动确认正确的 PIN 码"</string>
     <string name="auto_pin_confirm_opt_in_security_message" msgid="580773976736184893">"通过点按 Enter 键确认 PIN 码比使用自动确认功能更加安全"</string>
     <string name="auto_confirm_on_pin_verify_description" msgid="2052240431173223502">"输入设备 PIN 码以启用自动确认功能"</string>
@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"减少模糊效果"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"方便看清背景和面板"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"因省电模式已开启，该功能被暂时停用了"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"启用弱光模式"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"选择在弱光模式下显示的内容"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"弱光时钟"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"已开启 / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"已关闭"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新输入 SIM 卡的 PIN 码"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"两次输入的 PIN 码不一致。确认新 SIM 卡的 PIN 码。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 码有误，还剩 # 次尝试机会。}other{PIN 码有误，还剩 # 次尝试机会。}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"输入 SIM 卡的 PIN 码"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一个 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二个 SIM 卡插槽"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"要使用<xliff:g id="CARRIER">%1$s</xliff:g>的移动数据吗？"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"锁屏界面上的微件"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"如需访问喜爱的微件，请从锁屏界面上向左滑动。\n\n使用微件打开应用时，您需要验证身份。另外请注意，任何人都可以查看此类微件。"</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta 版"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"何时自动显示"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"永不"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"充电时"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"直立充电时"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"插入基座充电期间"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"仅限无线充电"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"修改接入点"</string>
     <string name="apn_add" msgid="9069613192201630934">"添加接入点"</string>
@@ -1944,8 +1937,8 @@
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"需要解锁图案"</string>
     <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"必须绘制图案才能解锁屏幕"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"显示解锁图案"</string>
-    <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"增强型 PIN 码隐私保护"</string>
-    <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"输入 PIN 码时停用动画功能"</string>
+    <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"增强型数字密码隐私保护"</string>
+    <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"输入数字密码时停用动画"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"显示资料解锁图案"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"点按时振动"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"按下电源按钮后即刻锁定"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"保存的设备"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"助听设备控件"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"声音"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"媒体"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"通知"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"声音将通过助听设备播放"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"声音将通过设备扬声器播放"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"设备详细信息"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"可以访问此设备的应用"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"没有可以访问此设备的应用"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"撤销“<xliff:g id="APP_NAME">%1$s</xliff:g>”访问<xliff:g id="DEVICE_NAME">%2$s</xliff:g>的权限"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"后台检查"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"使用屏幕文字"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"允许辅助应用获取屏幕上的文字内容"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"未连接"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"未连接"</string>
     <string name="apps_summary" msgid="4007416751775414252">"已安装 <xliff:g id="COUNT">%1$d</xliff:g> 个应用"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"已使用 <xliff:g id="PERCENTAGE">%1$s</xliff:g> - 还剩 <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"深色主题、字体大小、亮度"</string>
     <string name="memory_summary" msgid="8221954450951651735">"平均内存用量为 <xliff:g id="USED_MEMORY">%1$s</xliff:g>，共 <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"允许应用发现人体学接口设备 (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"如果您允许访问，恶意应用可能会重新编写人体学接口设备的程序，从而危及您的系统。例如，应用可以在未运行的情况下，模拟键盘或鼠标输入来控制您的系统。请先确保信任应用，再授予访问权限。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"人机交互设备, HID, 访问权限, 设备"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

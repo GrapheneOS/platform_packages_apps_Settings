@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"تقليل تأثيرات التمويه"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"تسهيل رؤية الخلفيات واللوحات"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"تم الإيقاف مؤقتًا بسبب تفعيل ميزة \"توفير شحن البطارية\""</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"استخدام \"وضع الإضاءة المنخفضة\""</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"اختيار ما يتم عرضه في \"وضع الإضاءة المنخفضة\""</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"ساعة بإضاءة منخفضة"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"مفعّل / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"غير مفعّل"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏يُرجى إعادة إدخال رقم التعريف الشخصي لشريحة SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏رقمَا التعريف الشخصي غير متطابقَين. يُرجى تأكيد رقم التعريف الشخصي الجديد لشريحة SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{رقم التعريف الشخصي غير صحيح. تتبقّى محاولة واحدة.}zero{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}two{رقم التعريف الشخصي غير صحيح. تتبقّى محاولتان.}few{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولات.}many{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}other{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"‏يُرجى إدخال رقم تعريف شخصي لشريحة SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏فتحة شريحة SIM الأولى"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏فتحة شريحة SIM الثانية"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"هل تريد بيانات الجوّال من <xliff:g id="CARRIER">%1$s</xliff:g>؟"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"التطبيقات المصغّرة على شاشة القفل"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"للوصول إلى تطبيقاتك المصغّرة المفضّلة، مرّر سريعًا إلى اليمين من شاشة القفل. \n\nعند فتح تطبيق باستخدام تطبيق مصغَّر، عليك إثبات هويتك. يُرجى أيضًا ملاحظة أنّ أي شخص يمكنه الاطّلاع على محتوى التطبيقات المصغَّرة."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"ميزة تجريبية"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"وقت العرض التلقائي"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"أبدًا"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"أثناء الشحن"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"أثناء الشحن في وضع عمودي"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"أثناء الشحن في وضع الإرساء"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"البدء فقط عند الشحن لاسلكيًا"</string>
     <string name="apn_settings" msgid="4295467389400441299">"أسماء نقاط الوصول"</string>
     <string name="apn_edit" msgid="2003683641840248741">"تعديل نقطة الوصول"</string>
     <string name="apn_add" msgid="9069613192201630934">"إضافة نقطة وصول"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"الأجهزة المحفوظة"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"عناصر التحكّم في السماعات الطبية"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"الأصوات"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"الوسائط"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"الإشعارات"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"سيتم تشغيل الأصوات من خلال سماعات الأذن الطبية"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"سيتم تشغيل الأصوات من خلال مكبّر صوت الجهاز"</string>
@@ -4019,7 +4011,7 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"وميض الضوء"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"الخصوصية"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"تخطي شاشة القفل"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"بعد فتح القفل، انتقل مباشرةً إلى آخر شاشة مُستخدَمة. لن تظهر الإشعارات على شاشة القفل. لعرضها، يمكنك التمرير سريعًا من أعلى الشاشة لأسفلها."</string>
+    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"بعد فتح القفل، انتقل مباشرةً إلى آخر شاشة استخدمتها. لن تظهر الإشعارات على شاشة القفل. لعرضها، يمكنك التمرير سريعًا من أعلى الشاشة لأسفلها."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"شاشة القفل، شاشة القفل، التخطي، التجاوز"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"عند قفل ملف العمل"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"تقليل عدد الإشعارات المعروضة على شاشة القفل"</string>
@@ -4476,7 +4468,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"إزالة الأذونات وحذف الملفات المؤقتة وإيقاف الإشعارات وأرشفة التطبيق"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"استمرارية المهام"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"مهام التطبيق"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"يمكنك المتابعة بسلاسة من حيث توقفت على أجهزة أخرى"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"المتابعة بسلاسة من حيث توقفت على أجهزة أخرى"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"جميع التطبيقات"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"التطبيقات المثبَّتة"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"التطبيقات الفورية"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"تفاصيل الجهاز"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"التطبيقات التي يمكنها الوصول إلى هذا الجهاز"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ما مِن تطبيقات يمكنها الوصول إلى هذا الجهاز"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"إزالة إذن وصول \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" إلى \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\""</string>
     <string name="background_check_pref" msgid="5304564658578987535">"فحص الخلفية"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"استخدام النص من الشاشة"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"السماح للتطبيق المساعد بالوصول إلى محتوى الشاشة كنص"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"غير متصل"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"لوحة المفاتيح غير متّصِلة."</string>
     <string name="apps_summary" msgid="4007416751775414252">"تم تثبيت <xliff:g id="COUNT">%1$d</xliff:g> تطبيق"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"‫<xliff:g id="PERCENTAGE">%1$s</xliff:g> مستخدَمة - <xliff:g id="FREE_SPACE">%2$s</xliff:g> فارغة"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"المظهر الداكن وحجم الخط والسطوع"</string>
     <string name="memory_summary" msgid="8221954450951651735">"تم استخدام متوسط ذاكرة بحجم <xliff:g id="USED_MEMORY">%1$s</xliff:g> من إجمالي <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -5774,18 +5763,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"ميزة \"الحماية من شبكات الجيل الثاني\" مفعَّلة"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"يمكنك إيقاف هذا الخيار في \"الإعدادات\"، ولكن شبكة الجيل الثاني أقل أمانًا وقد تعرّض بياناتك للخطر"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"الإعدادات"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"ميزة \"الحماية من شبكات الجيل الثاني\" غير مفعَّلة"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"يمكنك إعادة تفعيل هذه الميزة، ولكن قد لا يكون بإمكانك الاتصال بخدمات الطوارئ، لأن مشغّل شبكة الجوال قد لا يسمح بذلك بدون توفّر شبكات الجيل الثاني."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"تفعيل ميزة \"الحماية من شبكات الجيل الثاني\"؟"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"يمكنك إعادة تفعيل هذه الميزة، ولكن قد لا يكون بإمكانك الاتصال بخدمات الطوارئ، لأن مشغّل شبكة الجوال قد لا يسمح بذلك بدون توفّر شبكات الجيل الثاني."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"قد يتعذّر إجراء مكالمات الطوارئ"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"تفعيل"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"جميع الخدمات"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"إظهار الوصول إلى الحافظة"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"عرض رسالة عندما يصل التطبيق إلى نص أو صور أو محتوى آخر نسخته"</string>
@@ -5867,8 +5850,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{التطبيقات التي تم تثبيتها خلال آخر شهر}zero{التطبيقات التي تم تثبيتها خلال آخر # شهر}two{التطبيقات التي تم تثبيتها خلال آخر شهرَين}few{التطبيقات التي تم تثبيتها خلال آخر # شهور}many{التطبيقات التي تم تثبيتها خلال آخر # شهرًا}other{التطبيقات التي تم تثبيتها خلال آخر # شهر}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{التطبيقات التي تم تثبيتها قبل أكثر من شهر واحد}zero{التطبيقات التي تم تثبيتها قبل أكثر من # شهر}two{التطبيقات التي تم تثبيتها قبل أكثر من شهرَين}few{التطبيقات التي تم تثبيتها قبل أكثر من # شهور}many{التطبيقات التي تم تثبيتها قبل أكثر من # شهرًا}other{التطبيقات التي تم تثبيتها قبل أكثر من # شهر}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"الاطّلاع على محتوى الشاشة"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"مدير السياق الشخصي"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"السماح بالوصول إلى محتوى شاشة هذا التطبيق للحصول على مساعدة استباقية"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"نسبة العرض إلى الارتفاع"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"جرِّب نسبة عرض إلى ارتفاع جديدة لعرض هذا التطبيق في حال لم يكن مصمّمًا ليلائم \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"."</string>
@@ -6279,4 +6261,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"‏السماح للتطبيق بالعثور على أجهزة الواجهة البشرية (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"‏في حال منح الإذن، قد تعيد التطبيقات الضارة برمجة أجهزة الواجهة البشرية (HID) لاختراق نظامك. على سبيل المثال، يمكن للتطبيقات محاكاة إدخالات لوحة المفاتيح أو الماوس للتحكّم في نظامك عندما لا يكون مفتوحًا. لذا يُرجى التأكّد من أنّ تلك التطبيقات موثوقة عند منحها إذن الوصول."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"جهاز واجهة بشرية، بشرية، وصول، جهاز"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

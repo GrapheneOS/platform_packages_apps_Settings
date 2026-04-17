@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Смањи ефекте замагљивања"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Омогућава вам да лакше видите позадину и окна"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Привремено је онемогућено због уштеде батерије"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Користи режим слабог осветљења"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Одаберите шта ће се приказивати у режиму слабог осветљења"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Слабо осветљен сат"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Укључено / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Искључено"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Поново унесите PIN за SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-ови се не подударају. Потврдите нови PIN за SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Погрешан PIN. Преостао је # покушај.}one{Погрешан PIN. Преостао је # покушај.}few{Погрешан PIN. Преостала су # покушаја.}other{Погрешан PIN. Преостало је # покушаја.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Унесите PIN кôд за SIM картицу"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Први отвор за SIM картицу"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Други отвор за SIM картицу"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Користити <xliff:g id="CARRIER">%1$s</xliff:g> за моб. податке?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Виџети на закључаном екрану"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Да бисте приступили омиљеним виџетима, превуците налево на закључаном екрану. \n\nКада отворите апликацију помоћу виџета, треба да потврдите да сте то ви. Имајте у виду да свако може да види виџете."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Бета"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Када да се аутоматски приказују"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Никад"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Док се пуни"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Док је усправан и пуни се"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Док је на базној станици и пуни се"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Ограничи на бежично пуњење"</string>
     <string name="apn_settings" msgid="4295467389400441299">"Називи приступних тачака"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Измена приступне тачке"</string>
     <string name="apn_add" msgid="9069613192201630934">"Додајте приступну тачку"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Сачувани уређаји"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Контроле слушног апарата"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Звуци"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Медијски садржај"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Обавештења"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Звукови ће се пуштати преко слушних апарата"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Звукови ће се пуштати преко звучника уређаја"</string>
@@ -3987,7 +3979,7 @@
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Групишите и истакните обавештења"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Групишите обавештења нижег приоритета и истакните хитна обавештења"</string>
     <string name="notification_organizer_switch" msgid="8198162842453452138">"Користи организатор обавештења"</string>
-    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Групиши обавештења нижег приоритета"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Групишите обавештења нижег приоритета"</string>
     <string name="notification_rules_title" msgid="1464420620105337294">"Правила обавештења"</string>
     <string name="notification_rules_summary" msgid="3565929039278976981">"Прилагодите понашање обавештења"</string>
     <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Истакните временски ограничена обавештења"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Детаљи о уређају"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Апликације које могу да приступају овом уређају"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Нема апликација које могу да приступају овом уређају"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Уклоните дозволу да <xliff:g id="APP_NAME">%1$s</xliff:g> приступа уређају <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Провера у позадини"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Користи текст са екрана"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Дозволите апликацији за помоћ да приступи садржају екрана као тексту"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Није повезано"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Није повезана"</string>
     <string name="apps_summary" msgid="4007416751775414252">"Инсталираних апликација: <xliff:g id="COUNT">%1$d</xliff:g>"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"Користи се <xliff:g id="PERCENTAGE">%1$s</xliff:g> – доступно је <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Тамна тема, величина фонта, осветљеност"</string>
     <string name="memory_summary" msgid="8221954450951651735">"У просеку је у употреби <xliff:g id="USED_MEMORY">%1$s</xliff:g> од <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> меморије"</string>
@@ -5601,7 +5590,7 @@
     <string name="page_agnostic_notification_action" msgid="2309805437430150456">"Прочитајте више"</string>
     <string name="enable_16k_app_compat_title" msgid="4173159228844992989">"Покрени апликацију у режиму компатибилности са величином странице"</string>
     <string name="enable_16k_app_compat_details" msgid="5382562613011853452">"Апликација ће бити заустављена и покретаће се у режиму компатибилности величине странице на уређају на ком је укључена величина странице од 16 kB."</string>
-    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Онемогући AOA у простору корисника"</string>
+    <string name="disable_userspace_aoa_title" msgid="8732081555763285225">"Онемогућите AOA у простору корисника"</string>
     <string name="disable_userspace_aoa_summary" msgid="4494362618840630178">"Спречава системску услугу Android Open Accessory у простору корисника да управља везама. Захтева рестартовање да би се применило."</string>
     <string name="reboot_dialog_disable_userspace_aoa" msgid="6012977774706439813">"Морате да рестартујете да би промене системске услуге Android Open Accessory у простору корисника ступиле на снагу."</string>
     <string name="stop_app_dlg_title" msgid="3153921585174512587">"Желите да зауставите апликацију?"</string>
@@ -6269,4 +6258,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Дозволи апликацији да открива уређаје за људски интерфејс (HID-ове)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ако дозволите приступ, злонамерне апликације могу да репрограмирају уређаје за људски интерфејс и угрозе систем. На пример, апликације могу да симулирају уносе тастатуром или мишем да би контролисале систем када није отворен. Уверите се да имате поверења у апликације када дозвољавате приступ."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"уређај за људски интерфејс, људски, приступ, уређај"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

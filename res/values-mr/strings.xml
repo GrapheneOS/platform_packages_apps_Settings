@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"ब्लर इफेक्ट कमी करा"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"बॅकग्राउंड आणि पॅनल पाहणे सोपे करा"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"बॅटरी सेव्हर मुळे तात्पुरते बंद केले आहे"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"कमी प्रकाश मोड वापरा"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"कमी प्रकाश मोडमध्ये काय दाखवायचे आहे ते निवडा"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"कमी प्रकाशातील घड्याळ"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"सुरू आहे / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"बंद आहे"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"तुमचा सिम पिन पुन्हा एंटर करा"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"पिन जुळत नाहीत. नवीन सिम पिन कन्फर्म करा."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{पिन चुकीचा आहे. # प्रयत्न शिल्लक आहे.}other{पिन चुकीचा आहे. # प्रयत्न शिल्लक}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"सिम कार्डसाठी पिन कोड एंटर करा"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"पहिला सिम कार्ड स्लॉट"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"दुसरे सिम कार्ड स्लॉट"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"मोबाइल डेटासाठी <xliff:g id="CARRIER">%1$s</xliff:g> वापरायचे?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"लॉक स्क्रीनवरील विजेट"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"तुमची आवडती विजेट अ‍ॅक्सेस करण्यासाठी, तुमच्या लॉक स्‍क्रीन वरून डावीकडे स्वाइप करा. \n\nतुम्ही विजेट वापरून अ‍ॅप उघडता, तेव्हा तुम्हाला हे तुम्हीच असल्याची पडताळणी करावी लागेल. तसेच, लक्षात ठेवा, कोणीही ती पाहू शकते."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"बीटा"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"आपोआप कधी दाखवायचे"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"कधीही नाही"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"चार्ज करताना"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"सरळ ठेवलेले असताना आणि चार्ज करताना"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"डॉक केले असताना आणि चार्ज करताना"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"वायरलेस चार्जिंगपुरते प्रतिबंधित करा"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"अ‍ॅक्सेस पॉइंट संपादित करा"</string>
     <string name="apn_add" msgid="9069613192201630934">"ॲक्सेस पॉइंट जोडा"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"सेव्ह केलेली डिव्हाइस"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"श्रवणयंत्र डिव्हाइसची नियंत्रणे"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"आवाज"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"मीडिया"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"नोटिफिकेशन"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"श्रवणयंत्रांद्वारे आवाज प्ले केले जातील"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"आवाज डिव्हाइस स्पीकरद्वारे प्ले केले जातील"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"डिव्हाइसचे तपशील"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"हे डिव्हाइस अ‍ॅक्सेस करू शकणारी अ‍ॅप्स"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"हे डिव्हाइस अ‍ॅक्सेस करू शकणारी कोणतीही अ‍ॅप्स नाहीत"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g> ची <xliff:g id="DEVICE_NAME">%2$s</xliff:g> अ‍ॅक्सेस करण्याची परवानगी काढून टाका"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"बॅकग्राउंड तपासणे"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"स्क्रीनवरील मजकूर वापरा"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"स्क्रीनवरील आशय मजकूर म्हणून अ‍ॅक्सेस करण्याची साहाय्य अ‍ॅपला अनुमती द्या"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"कनेक्ट केलेले नाही"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"कनेक्ट केलेले नाही"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> अ‍ॅप्स इंस्टॉल केले"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> वापरले आहे - <xliff:g id="FREE_SPACE">%2$s</xliff:g> मोकळे आहे"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"गडद थीम, फॉंटचा आकार, ब्राइटनेस"</string>
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> पैकी सरासरी <xliff:g id="USED_MEMORY">%1$s</xliff:g> मेमरी वापरली"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ह्यूमन इंटरफेस डिव्हाइस (HIDs) डिस्कव्हर करण्यासाठी ॲपला अनुमती द्या"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"तुम्ही अ‍ॅक्सेसला अनुमती दिल्यास, दुर्भावनापूर्ण अ‍ॅप्स तुमची सिस्टीम धोक्यात आणण्यासाठी तुमची HIDs पुन्हा प्रोग्राम करू शकतात. उदाहरणार्थ, तुमची सिस्टीम उघडी नसताना ती नियंत्रित करण्यासाठी ॲप्स तुमचा कीबोर्ड किंवा माउस इनपुट सिम्युलेट करू शकतात. अ‍ॅक्सेसला अनुमती देताना तुमचा अ‍ॅप्सवर विश्वास असल्याची खात्री करा."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ह्यूमन, अ‍ॅक्सेस, डिव्हाइस"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Xiralashtirish effektlarini kamaytirish"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Fon va panellarni yanada aniq koʻrsatish"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Quvvat tejash maqsadida vaqtinchalik faolsizlantirilgan"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Past yoritilganlik rejimidan foydalaning"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Past yoritilganlik rejimida nimalar chiqishini tanlang"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Past yoritilganlik soati"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Yoniq / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Yoqilmagan"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM karta PIN kodini qayta kiriting"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN kodlar bir xil emas. Yangi SIM karta PIN kodini tasdiqlang."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN kod xato. # urinish qoldi.}other{PIN kod xato. # urinish qoldi.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM karta PIN kodini kiriting"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Birinchi SIM karta uyasi"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Ikkinchi SIM karta uyasi"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Mobil internet uchun <xliff:g id="CARRIER">%1$s</xliff:g> ishlatilsinmi?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Ekran qulfidagi vidjetlar"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Sevimli vidjetlardan foydalanish uchun qulf ekranda chapga suring. \n\nIlovani vidjet orqali ochsangiz, shaxsingizni tasdiqlashingiz kerak boʻladi. Shuningdek, bu axborotlar hammaga koʻrinishini unutmang."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Qachon avtomatik chiqsin"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Hech qachon"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Quvvat olayotganda"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Tik holatda quvvat olayotganda"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Dok-stansiyada quvvat olayotganda"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Faqat simsiz quvvatlashda"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Ulanish nuqtasini tahrirlash"</string>
     <string name="apn_add" msgid="9069613192201630934">"Ulanish nuqtasini kiritish"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Saqlangan qurilmalar"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Eshitish qurilmasi boshqaruvi"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Tovushlar"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Media"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Bildirishnomalar"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Tovushlar eshitish qurilmalari orqali ijro etiladi"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Tovushlar qurilma karnayi orqali ijro etiladi"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Qurilma tafsilotlari"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Bu qurilmadan foydalanishi mumkin ilovalar"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Hech qaysi ilova bu qurilmadan foydalana olmaydi"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g> ilovasining <xliff:g id="DEVICE_NAME">%2$s</xliff:g> qurilmasidan foydalanish ruxsatini olib tashlash"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Fonda tekshirish"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Ekrandagi matndan foydalanish"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Yordamchi ilovaga ekrandagi matnlarni ko‘rishga ruxsat bering"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Ulanmagan"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Ulanmagan"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> ta ilova o‘rnatilgan"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> band – <xliff:g id="FREE_SPACE">%2$s</xliff:g> joy bor"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tungi mavzu, shrift hajmi, yorqinlik"</string>
     <string name="memory_summary" msgid="8221954450951651735">"O‘rtacha <xliff:g id="USED_MEMORY">%1$s</xliff:g> ishlatilmoqda, jami: <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Ilovaga inson interfeysi qurilmalarini (HID) topish ruxsatini berish"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ruxsat bersangiz, zararli ilovalar tizimingizni buzish maqsadida HID qurilmalaringizni qayta dasturlashi mumkin. Masalan, ilovalar tizimni boshqarish maqsadida klaviatura yoki sichqoncha orqali kiritishni simulyatsiya qilishi mumkin. Ruxsat berishda ilovalar ishonchli ekanini tekshiring."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"berkitish, inson, ruxsat, qurilma"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

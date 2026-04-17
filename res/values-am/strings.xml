@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"የብዥታ ተጽዕኖዎችን ቀንስ"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"ዳራዎች እና ፓነሎችን ለማየት ቀላል ያድርጉ"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"በባትሪ ኃይል ቆጣቢ ምክንያት በጊዜያዊነት ተሰናክሏል"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"የዝቅተኛ ብርሃን ሁነታ ሰዓት ይጠቀሙ"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"የዝቅተኛ ብርሃን ሁነታ ውስጥ ምን እንደሚታይ ይምረጡ"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"ዝቅተኛ ብርሃን ያለው ሰዓት"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"በርቷል / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ጠፍቷል"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"የሲም ፒንዎን እንደገና ያስገቡ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ፒኖቹ አይዛመዱም። አዲሱን የሲም ፒን ያረጋግጡ።"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{የተሳሳተ ፒን። # ሙከራ ቀርቷል።}one{የተሳሳተ ፒን። # ሙከራ ቀርቷል።}other{የተሳሳተ ፒን። # ሙከራዎች ቀርተዋል።}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"ለSIM ካርዱ ፒን ኮድ ያስገቡ"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"የመጀመሪያው የSIM ካርድ ማስገቢያ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ሁለተኛ የSIM ካርድ ማስገቢያ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ለተንቀሳቃሽ ውሂብ <xliff:g id="CARRIER">%1$s</xliff:g> ን ይጠቀም?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"በማያ ገጽ ቁልፍ ላይ ያሉ ምግብሮች"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"ተወዳጅ ምግብሮችዎን ለመድረስ ከማያ ገጽ ቁልፍዎ ላይ ወደ ግራ ያንሸራትቱ። \n\nምግብር በመጠቀም መተግበሪያ ሲከፍቱ እርስዎ መሆንዎን ማረጋገጥ ይኖርብዎታል። እንዲሁም ማንኛውም ሰው ሊመለከታቸው እንድሚችል ያስታውሱ።"</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"ቅድመ ይሁንታ"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"መቼ በራሰ-ር እንደሚያሳዩ"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"በጭራሽ"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"ባትሪ በመሙላት ላይ ሳለ"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"ቆሞ እና ኃይል በመሙላት ላይ ሳለ"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"ተተክሎ እና ኃይል በመሙላት ላይ እያለ"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"በሽቦ አልባ ኋይል መሙላት ይገድቡ"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"የመዳረሻ ነጥብ አርትዕ"</string>
     <string name="apn_add" msgid="9069613192201630934">"የመዳረሻ ነጥብ ያክሉ"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"የተቀመጡ መሣሪያዎች"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"የመስሚያ መሣሪያ መቆጣጠሪያዎች"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ድምፆች"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"ሚዲያ"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"ማሳወቂያዎች"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"ድምፆች በመስሚያ መሣሪያዎች በኩል ይጫወታሉ"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"ድምፆች በመሣሪያ ድምፅ ማውጫ በኩል ይጫወታሉ"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"የመሣሪያ ዝርዝሮች"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ይህን መሣሪያ መድረስ የሚችሉ መተግበሪያዎች"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ይህን መሣሪያ መድረስ የሚችሉ ምንም መተግበሪያዎች የሉም"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g> <xliff:g id="DEVICE_NAME">%2$s</xliff:g>ን እንዲደርስ የተሰጠውን ፈቃድ ያስወግዱ"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"የዳራ ፍተሻ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ከማያ ገፅ ላይ ጽሁፍ ተጠቀም"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ረዳት መተግበሪያው የማያ ገጹን ይዘቶች እንደ ጽሁፍ እንዲደርሳባቸው ይፍቀዱ"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"አልተያያዘም"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"አልተገናኘም"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> መተግበሪያዎች ተጭነዋል"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> ጥቅም ላይ ውሏል - <xliff:g id="FREE_SPACE">%2$s</xliff:g> ነፃ"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"ጠቆር ያለ ገጽታ፣ የቅርጸ-ቁምፊ መጠን፣ ብሩህነት"</string>
     <string name="memory_summary" msgid="8221954450951651735">"በአማካይ <xliff:g id="USED_MEMORY">%1$s</xliff:g> ከ<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> ማህደረ ትውስጥ ሥራ ላይ ውሏል"</string>
@@ -5663,7 +5652,7 @@
     <string name="media_controls_resume_title" msgid="855076860336652370">"ሚዲያ ማጫወቻ ይሰኩ"</string>
     <string name="media_controls_resume_description" msgid="3163482266454802097">"መልሶ ማጫዎትን በፍጥነት ካቆሙበት ለመቀጠል ሚዲያ ማጫወቻን በፈጣን ቅንብሮች ውስጥ ክፍት ሆኖ ይቆያል"</string>
     <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"ሚዲያን በማያ ገጽ መቆለፊያው ላይ አሳይ"</string>
-    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"መልሶ ማጫወትን በፍጥነት ካቆሙበት ለመቀጠል የሚዲያ ማጫወቻ በማያ ገፅ መቆለፊያው ላይ ክፍት ሆኖ ይቆያል"</string>
+    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"መልሶ ማጫወትን በፍጥነት ካቆሙበት ለመቀጠል የሚዲያ ማጫወቻ በማያ ገጽ መቆለፊያው ላይ ክፍት ሆኖ ይቆያል"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"ተጫዋች ደብቅ"</string>
     <string name="media_controls_show_player" msgid="8504571042365814021">"ተጫዋች አሳይ"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"ሚዲያ"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"መተግበሪያ የሰው በይነገጽ መሣሪያዎችን (ኤችአይዲዎች) እንዲያገኝ ይፍቀዱ"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"መዳረሻ ከፈቀዱ፣ ተንኮል አዘል መተግበሪያዎች ሥርዓትዎን ለመጉዳት የእርስዎን ኤችአይዲዎች እንደገና ፕሮግራም ሊያደርጉ ይችላሉ። ለምሳሌ፣ መተግበሪያዎች ስርዓትዎን ለመቆጣጠር የእርስዎን የቁልፍ ሰሌዳ ወይም የመዳፊት ግብዓቶች መክፈት አይችሉም። መዳረሻን በሚፈቅዱበት ጊዜ መተግበሪያዎችን እንደሚያምኗቸው ያረጋግጡ።"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"የተደበቀ፣ ሰው፣ መዳረሻ፣ መሣሪያ"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

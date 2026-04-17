@@ -372,7 +372,7 @@
     <string name="location_settings_title" msgid="8375074508036087178">"Ubicación"</string>
     <string name="location_settings_primary_switch_title" msgid="8849081766644685127">"Usar ubicación"</string>
     <string name="location_settings_summary_location_off" msgid="4797932754681162262">"Desactivada"</string>
-    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{Activada/# aplicación tiene acceso a la ubicación}other{Activada/# aplicaciones tienen acceso a la ubicación}}"</string>
+    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{Activada/ # aplicación tiene acceso a la ubicación}other{Activada/ # aplicaciones tienen acceso a la ubicación}}"</string>
     <string name="location_settings_loading_app_permission_stats" msgid="6054103701535557342">"Cargando…"</string>
     <string name="location_settings_footer_general" msgid="3447585552176173502">"Las aplicaciones que tengan permiso para detectar dispositivos cercanos podrán determinar la posición relativa de los dispositivos conectados."</string>
     <string name="location_settings_footer_location_off_with_telephony" msgid="5600725945541382556">"Las aplicaciones y los servicios no pueden acceder a la ubicación. Aun así, la ubicación de tu dispositivo puede enviarse a los servicios de emergencias si te pones en contacto con un número de emergencia."</string>
@@ -761,7 +761,7 @@
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Opciones de bloqueo de pantalla"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Opciones de bloqueo de pantalla"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Desbloqueo con confirmación automática"</string>
-    <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Desbloquea automáticamente si introduces un PIN correcto de 6 dígitos o más. Esta opción es un poco menos segura que tocar Intro para confirmar"</string>
+    <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Desbloquea automáticamente si introduces un PIN correcto de 6 dígitos o más. Esta opción es un poco menos segura que tocar Intro para confirmar."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Confirmar automáticamente el PIN correcto"</string>
     <string name="auto_pin_confirm_opt_in_security_message" msgid="580773976736184893">"La confirmación del PIN tocando Intro es más segura que la confirmación automática"</string>
     <string name="auto_confirm_on_pin_verify_description" msgid="2052240431173223502">"Introduce el PIN del dispositivo para habilitar la confirmación automática"</string>
@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Reducir efectos de desenfoque"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Facilita la visualización de fondos y paneles"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Inhabilitado temporalmente debido a Ahorro de batería"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Usar modo de poca luz"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Elige lo que quieres mostrar en el modo de poca luz"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Reloj de poca luz"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activado / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desactivado"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Vuelve a introducir el PIN de la SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Los PINs no coinciden. Confirma el nuevo PIN de la SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorrecto. Queda # intento.}other{PIN incorrecto. Quedan # intentos.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Introduce un código PIN para la tarjeta SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Ranura para primera tarjeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Ranura para segunda tarjeta SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"¿Usar <xliff:g id="CARRIER">%1$s</xliff:g> para los datos móviles?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgets en pantalla de bloqueo"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Para acceder a tus widgets favoritos, desliza hacia la izquierda en la pantalla de bloqueo. \n\nCuando abras una aplicación a través de un widget, tendrás que verificar que eres tú. Además, ten en cuenta que cualquier persona podrá verlos."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Cuándo mostrar automáticamente"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Nunca"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Mientras esté cargándose"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Cuando esté vertical y cargándose"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Cuando esté cargándose en la base"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Solo durante la carga inalámbrica"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Editar punto de acceso"</string>
     <string name="apn_add" msgid="9069613192201630934">"Añadir punto de acceso"</string>
@@ -2604,7 +2597,7 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Activa el tema oscuro en tu dispositivo y en las aplicaciones que lo admiten"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Ampliada"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema oscuro ampliado"</string>
-    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplica automáticamente el tema oscuro a la mayoría de las aplicaciones que no lo admiten para mejorar la accesibilidad"</string>
+    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplicar automáticamente el tema oscuro a la mayoría de las aplicaciones que no lo admiten para mejorar la accesibilidad"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Usa la opción Estándar si tienes problemas con la opción Ampliada."</string>
     <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"forzar inversión, inversión de colores, contraste"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema oscuro ampliado"</string>
@@ -2680,8 +2673,8 @@
     <string name="accessibility_autoclick_navigation_settings" msgid="26376319288642658">"Ajustes de navegación"</string>
     <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"Vibración y vibración al pulsar"</string>
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Controla la intensidad de la vibración en distintos usos"</string>
-    <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Activadas / Controla los niveles de vibración de llamadas, notificaciones y alarmas"</string>
-    <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Desactivadas / Controla los niveles de vibración de llamadas, notificaciones y alarmas"</string>
+    <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Activadas / Controlan los niveles de vibración de llamadas, notificaciones y alarmas"</string>
+    <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Desactivadas / Controlan los niveles de vibración de llamadas, notificaciones y alarmas"</string>
     <string name="accessibility_vibration_setting_disabled_for_silent_mode_summary" msgid="3982701772953323190">"Ajuste inhabilitado porque el dispositivo está en silencio"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Llamadas"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Notificaciones y alarmas"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Dispositivos guardados"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controles de audífonos"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sonidos"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Multimedia"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notificaciones"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Los sonidos se reproducirán a través de los audífonos"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Los sonidos se reproducirán a través del altavoz del dispositivo"</string>
@@ -4475,7 +4467,7 @@
     <string name="unused_apps_switch_v2" msgid="7464060328451454469">"Gestionar la aplicación si no se usa"</string>
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Quita permisos, elimina archivos temporales, detiene las notificaciones y archiva la aplicación"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Continuidad de tareas"</string>
-    <string name="continue_across_devices_switch" msgid="3276869201367526007">"Tareas de la app"</string>
+    <string name="continue_across_devices_switch" msgid="3276869201367526007">"Tareas de la aplicación"</string>
     <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Continúa sin problemas donde lo dejaste en otros dispositivos"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Todas las apps"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Aplicaciones instaladas"</string>
@@ -4504,7 +4496,7 @@
     <string name="open_supported_links_footer" msgid="3188808142432787933">"La aplicación quiere abrir los siguientes enlaces:"</string>
     <string name="assist_and_voice_input_title" msgid="6317935163145135914">"Asistencia y entrada de voz"</string>
     <string name="default_assist_title" msgid="1182435129627493758">"Aplicación de asistente digital"</string>
-    <string name="default_digital_assistant_title" msgid="5654663086385490838">"Aplicación de asistente digital predeterminada"</string>
+    <string name="default_digital_assistant_title" msgid="5654663086385490838">"Asistente digital por defecto"</string>
     <string name="assistant_security_warning_agree" msgid="9013334158753473359">"Aceptar"</string>
     <string name="default_browser_title" msgid="8342074390782390458">"Aplicación de navegador"</string>
     <string name="default_phone_title" msgid="7616730756650803827">"Aplicación Teléfono"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detalles del dispositivo"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplicaciones que pueden acceder a este dispositivo"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"No hay aplicaciones que puedan acceder a este dispositivo"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Quitar permiso de <xliff:g id="APP_NAME">%1$s</xliff:g> para acceder a <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Comprobación de uso en segundo plano"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Usar texto de la pantalla"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Permite que la aplicación de asistencia acceda a los contenidos de la pantalla como texto"</string>
@@ -4637,7 +4628,7 @@
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Esta aplicación podrá ver e interactuar con el contenido de la pantalla de otras aplicaciones para ayudarte a completar tareas, incluso cuando las aplicaciones estén en segundo plano."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> puede ver e interactuar con el contenido de la pantalla de las aplicaciones que hayas permitido para ayudarte a completar tareas."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aquí se muestran las aplicaciones para las que has elegido &lt;strong&gt;Permitir siempre&lt;/strong&gt; en los permisos. No se muestran las aplicaciones a las que has permitido el acceso &lt;strong&gt;Solo esta vez&lt;/strong&gt; o a las que no has permitido el acceso."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Aunque no permitas la automatización de pantalla, es posible que <xliff:g id="ID_1">%1$s</xliff:g> aún pueda interactuar con las aplicaciones conectadas a <xliff:g id="ID_2">%1$s</xliff:g> de otras formas."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Aunque no permitas la automatización de pantalla, es posible que <xliff:g id="ID_1">%1$s</xliff:g> pueda seguir interactuando con las aplicaciones conectadas a <xliff:g id="ID_2">%1$s</xliff:g> de otras formas."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Aunque quites una aplicación de esta pantalla, es posible que <xliff:g id="ID_1">%1$s</xliff:g> aún pueda interactuar con las aplicaciones conectadas a <xliff:g id="ID_2">%1$s</xliff:g> de otras formas."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Permite que las aplicaciones te ayuden a completar tareas interactuando con el contenido de la pantalla de otras aplicaciones"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Permite que las aplicaciones vean e interactúen con el contenido de la pantalla para ayudarte a completar tareas"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"No conectado"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"No conectado"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> aplicaciones instaladas"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> usado - <xliff:g id="FREE_SPACE">%2$s</xliff:g> disponibles"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema oscuro, tamaño de la fuente, brillo"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Se usa una media de <xliff:g id="USED_MEMORY">%1$s</xliff:g> de <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> de memoria"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que la aplicación encuentre dispositivos de interfaz humana (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Si das permiso, las aplicaciones maliciosas podrían reprogramar tus HIDs y poner en riesgo tu sistema. Por ejemplo, las aplicaciones podrían imitar las acciones de tu teclado o ratón para tomar el control de tu sistema incluso cuando no lo estás usando. Asegúrate de que las aplicaciones sean de confianza antes de darles acceso."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humana, acceso, dispositivo"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

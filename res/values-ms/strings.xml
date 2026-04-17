@@ -1406,7 +1406,7 @@
     <string name="dark_ui_auto_mode_title" msgid="9027528859262295099">"Jadual"</string>
     <string name="dark_ui_auto_mode_never" msgid="3980412582267787662">"Tiada"</string>
     <string name="dark_ui_auto_mode_auto" msgid="6658909029498623375">"Hidup dari senja hingga syuruk"</string>
-    <string name="dark_ui_auto_mode_custom" msgid="3800138185265182170">"Dihidupkan pada waktu tersuai"</string>
+    <string name="dark_ui_auto_mode_custom" msgid="3800138185265182170">"Hidup pada waktu tersuai"</string>
     <string name="dark_ui_auto_mode_custom_bedtime" msgid="8465023741946439266">"Dihidupkan pada waktu tidur"</string>
     <string name="dark_ui_status_title" msgid="3505119141437774329">"Status"</string>
     <string name="dark_ui_summary_off_auto_mode_never" msgid="5828281549475697398">"Tidak akan dihidupkan secara automatik"</string>
@@ -1527,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Masukkan semula PIN SIM anda"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN tidak sepadan. Sahkan PIN SIM baharu."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN salah. # percubaan lagi.}other{PIN salah. # percubaan lagi.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Masukkan kod PIN untuk kad SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Slot kad SIM pertama"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Slot kad SIM kedua"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Gunakan <xliff:g id="CARRIER">%1$s</xliff:g> utk data mudah alih?"</string>
@@ -1665,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widget pada skrin kunci"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Untuk mengakses widget kegemaran anda, leret ke kiri daripada Skrin Kunci anda. \n\nApabila anda membuka apl menggunakan widget, anda perlu mengesahkan identiti anda. Selain itu, perlu diingat bahawa sesiapa sahaja boleh melihat widget tersebut."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Waktu untuk paparkan secara automatik"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Tidak sekali-kali"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Semasa mengecas"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Dalam keadaan tegak dan dicas"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Semasa didok dan dicas"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Hadkan kepada pengecasan wayarles"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Edit titik akses"</string>
     <string name="apn_add" msgid="9069613192201630934">"Tambahkan titik akses"</string>
@@ -4473,7 +4468,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Alih keluar kebenaran, padamkan fail sementara, hentikan pemberitahuan dan arkibkan apl tersebut"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Kesinambungan tugas"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Tugas Apl"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Teruskan proses dengan lancar daripada tempat anda berhenti pada peranti lain"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Teruskan aktiviti dengan lancar dari tempat anda berhenti pada peranti lain"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Semua apl"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Apl yang dipasang"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Apl segera"</string>
@@ -4642,7 +4637,7 @@
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Jangan benarkan"</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apl yang telah anda benarkan"</string>
     <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Anda belum membenarkan sebarang apl lagi"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Hanya apl yang telah anda tetapkan sebagai pembantu digital lalai anda boleh menggunakan automasi skrin."</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Hanya apl yang telah anda tetapkan sebagai pembantu digital lalai boleh menggunakan automasi skrin."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Apl dialih keluar"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Semua apl dialih keluar"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Tetapan Assistant"</string>
@@ -4693,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Tidak disambungkan"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Tidak disambungkan"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> apl dipasang"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> digunakan - <xliff:g id="FREE_SPACE">%2$s</xliff:g> ruang kosong"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema gelap, saiz fon, kecerahan"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Purata <xliff:g id="USED_MEMORY">%1$s</xliff:g> daripada <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> memori digunakan"</string>
@@ -6264,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Benarkan apl menemukan peranti antara muka manusia (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Jika anda membenarkan akses, apl hasad boleh mengatur cara semula HID anda untuk menjejaskan sistem anda. Sebagai contoh, apl boleh mensimulasikan input papan kekunci atau tetikus anda untuk mengawal sistem anda apabila sistem tidak dibuka. Pastikan anda mempercayai apl apabila membenarkan akses."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, manusia, akses, peranti"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

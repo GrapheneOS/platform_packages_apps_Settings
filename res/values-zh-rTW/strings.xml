@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"減少模糊效果"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"更容易看清楚背景和面板"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"因「省電模式」而暫時停用"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"使用低光源模式"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"選擇低光源模式下顯示的內容"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"低光源時鐘"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"已開啟/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"已關閉"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新輸入 SIM 卡 PIN 碼"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN 碼不相符。確認新的 SIM 卡 PIN 碼。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 碼錯誤，還能再試 # 次。}other{PIN 碼錯誤，還能再試 # 次。}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"請輸入 SIM 卡的 PIN 碼"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一個 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二個 SIM 卡插槽"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"要使用「<xliff:g id="CARRIER">%1$s</xliff:g>」的行動數據網路嗎？"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"螢幕鎖定畫面上的小工具"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"如要使用喜愛的小工具，請在螢幕鎖定畫面上向左滑動。\n\n如要使用小工具開啟應用程式，系統會要求你驗證身分。請注意，所有人都能查看這些小工具。"</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta 版"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"自動顯示時機"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"一律不要"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"充電時"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"裝置直立充電時"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"在座架充電時"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"僅限無線充電"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"編輯存取點"</string>
     <string name="apn_add" msgid="9069613192201630934">"新增存取點"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"已儲存的裝置"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"助聽器控制項"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"音效"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"媒體"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"通知"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"音效會透過助聽器播放"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"音效會透過裝置喇叭播放"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"裝置詳細資料"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"可存取這部裝置的應用程式"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"沒有可存取這部裝置的應用程式"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"移除「<xliff:g id="APP_NAME">%1$s</xliff:g>」的「<xliff:g id="DEVICE_NAME">%2$s</xliff:g>」存取權限"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"背景檢查"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"使用畫面中的文字"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"允許小幫手應用程式存取畫面中的文字內容"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"未連線"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"未連接"</string>
     <string name="apps_summary" msgid="4007416751775414252">"已安裝 <xliff:g id="COUNT">%1$d</xliff:g> 個應用程式"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"已使用：<xliff:g id="PERCENTAGE">%1$s</xliff:g> - 可用空間：<xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"深色主題、字型大小、亮度"</string>
     <string name="memory_summary" msgid="8221954450951651735">"平均記憶體用量為 <xliff:g id="USED_MEMORY">%1$s</xliff:g> (共 <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>)"</string>
@@ -5770,18 +5759,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G 網路安全防護功能已開啟"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"你可以前往「設定」關閉這項功能，但 2G 網路安全性較低，資料恐有風險"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"設定"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G 網路安全防護功能已關閉"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"你可以重新開啟這項功能，但可能無法接通緊急電話。如果沒有 2G，你的電信業者可能不支援撥打緊急電話。"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"要開啟 2G 網路安全防護功能嗎？"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"你可以重新開啟這項功能，但可能無法接通緊急電話。如果沒有 2G，你的電信業者可能不支援撥打緊急電話。"</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"你可能無法撥打緊急電話"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"開啟"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"所有服務"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"顯示剪貼簿存取通知"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"系統會在應用程式存取你複製的文字、圖片或其他內容時顯示通知訊息"</string>
@@ -5863,8 +5846,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{過去 # 個月內安裝的應用程式}other{過去 # 個月內安裝的應用程式}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{超過 # 個月前安裝的應用程式}other{超過 # 個月前安裝的應用程式}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"螢幕存取權"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"個人化建議管理工具"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"允許存取這個應用程式的畫面內容，以主動提供協助"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"顯示比例"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試新比例"</string>
@@ -6275,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"允許應用程式尋找人機介面裝置 (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"如果允許存取，惡意應用程式可能會竄改 HID，危及系統安全。例如應用程式可能會在未開啟時，模擬你的鍵盤或滑鼠輸入，藉此控制系統。請先確定可信任應用程式，再授予存取權。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, 人機, 存取, 裝置"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

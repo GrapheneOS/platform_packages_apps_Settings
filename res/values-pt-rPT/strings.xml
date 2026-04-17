@@ -1527,7 +1527,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintroduza o PIN do SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Os PINs não coincidem. Confirme o novo PIN do SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorreto. # tentativa restante.}other{PIN incorreto. # tentativas restantes.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Introduza um código PIN para o cartão SIM"</string>
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Introduza o PIN do SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primeira ranhura para cartão SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segunda ranhura para cartão SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Usar <xliff:g id="CARRIER">%1$s</xliff:g> para dados móveis?"</string>
@@ -1665,12 +1665,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgets no ecrã de bloqueio"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Para aceder aos seus widgets favoritos, deslize para a esquerda a partir do ecrã de bloqueio. \n\nQuando abre uma app através de um widget, tem de validar a sua identidade. Além disso, tenha em atenção que qualquer pessoa pode ver os widgets."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Quando apresentar automaticamente"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Nunca"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Durante o carregamento"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Durante o carregamento e na vertical"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Durante o carregamento e na estação"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Restringir ao carregamento sem fios"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Edite o ponto de acesso"</string>
     <string name="apn_add" msgid="9069613192201630934">"Adicione o ponto de acesso"</string>
@@ -4163,8 +4157,8 @@
     <string name="picture_in_picture_app_detail_switch" msgid="8544190716075624017">"Permitir ecrã no ecrã"</string>
     <string name="picture_in_picture_app_detail_summary" msgid="2503211101305358849">"Permita que esta app crie uma janela de ecrã no ecrã enquanto está aberta ou depois de sair dela (por exemplo, para continuar a ver um vídeo). Esta janela é apresentada sobre as outras apps que estiver a usar."</string>
     <string name="interact_across_profiles_title" msgid="7285906999927669971">"Apps pessoais e de trabalho associadas"</string>
-    <string name="interact_across_profiles_summary_allowed" msgid="1365881452153799092">"Associadas"</string>
-    <string name="interact_across_profiles_summary_not_allowed" msgid="5802674212788171790">"Desassociadas"</string>
+    <string name="interact_across_profiles_summary_allowed" msgid="1365881452153799092">"Associado"</string>
+    <string name="interact_across_profiles_summary_not_allowed" msgid="5802674212788171790">"Não associado"</string>
     <string name="interact_across_profiles_empty_text" msgid="419061031064397168">"Nenhuma app associada"</string>
     <string name="interact_across_profiles_keywords" msgid="5996472773111665049">"vários perfis app associada apps de trabalho e pessoais"</string>
     <string name="interact_across_profiles_switch_enabled" msgid="7294719120282287495">"Associadas"</string>
@@ -4693,8 +4687,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Não ligado"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Desligado"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> apps instaladas"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> usado – <xliff:g id="FREE_SPACE">%2$s</xliff:g> livre(s)"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema escuro, tamanho do tipo de letra, brilho"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Média de <xliff:g id="USED_MEMORY">%1$s</xliff:g> de <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> de memória utilizado(s)"</string>
@@ -5906,7 +5898,7 @@
     <string name="contrast_high" msgid="3988567609694797696">"Alto"</string>
     <string name="dock_multi_instances_not_supported_text" msgid="3513493664467667084">"Esta app só pode ser aberta em 1 janela"</string>
     <string name="generic_accessibility_service_on" msgid="4466229372357726824">"Funcionalidade ativada"</string>
-    <string name="generic_accessibility_service_off" msgid="4759859497651675724">"Funcionalidade desativada"</string>
+    <string name="generic_accessibility_service_off" msgid="4759859497651675724">"Desativado"</string>
     <string name="generic_accessibility_feature_shortcut_off" msgid="4022872394514077907">"Opção desativada"</string>
     <string name="accessibility_shortcut_state_off" msgid="8158137799007601475">"Desativado"</string>
     <string name="daltonizer_state_on" msgid="131013270022603983">"Ativado"</string>
@@ -6264,4 +6256,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que a app descubra dispositivos de interface humana (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Se permitir o acesso, as apps maliciosas podem reprogramar os seus HIDs para comprometer o sistema. Por exemplo, as apps podem simular as entradas de rato ou teclado para controlar o sistema quando não estão abertas. Certifique-se de que confia nas apps quando permite o acesso."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, humano, acesso, dispositivo"</string>
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Gerir personalização de periféricos"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Permitir que a app personalize o periférico"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Esta autorização permite que a app personalize as funcionalidades das teclas e dos botões dos periféricos."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"teclado, rato, periférico, personalização"</string>
 </resources>

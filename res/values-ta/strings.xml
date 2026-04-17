@@ -1431,7 +1431,7 @@
     <string name="wallpaper_settings_title" msgid="5635129851136006383">"வால்பேப்பர்"</string>
     <string name="style_and_wallpaper_settings_title" msgid="2232042809407308946">"வால்பேப்பரும் ஸ்டைலும்"</string>
     <string name="wallpaper_dashboard_summary" msgid="2324472863981057118">"முகப்பு, பூட்டுத் திரை"</string>
-    <string name="wallpaper_suggestion_title" msgid="3812842717939877330">"வால்பேப்பரை மாற்று"</string>
+    <string name="wallpaper_suggestion_title" msgid="3812842717939877330">"வால்பேப்பரை மாற்றுங்கள்"</string>
     <string name="wallpaper_suggestion_summary" msgid="9077061486716754784">"திரையைப் பிரத்தியேகமாக்கு"</string>
     <string name="wallpaper_settings_fragment_title" msgid="8445963841717633149">"வால்பேப்பர் தேர்வு"</string>
     <string name="style_suggestion_summary" msgid="4271131877800968159">"மாறுபட்ட ஸ்டைல்கள், வால்பேப்பர்கள் மற்றும் பலவற்றை முயல்க"</string>
@@ -1527,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"உங்கள் சிம் பின்னை மீண்டும் டைப் செய்யுங்கள்"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"பின்கள் பொருந்தவில்லை. புதிய சிம் பின்னை உறுதிசெய்யுங்கள்."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{தவறான பின். # வாய்ப்பு மீதமுள்ளது.}other{தவறான பின். # வாய்ப்புகள் மீதமுள்ளன.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"சிம் கார்டுக்கான பின் குறியீட்டை டைப் செய்ய வேண்டும்"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"முதல் சிம் கார்டு ஸ்லாட்"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"இரண்டாவது சிம் கார்டு ஸ்லாட்"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"டேட்டாவிற்கு <xliff:g id="CARRIER">%1$s</xliff:g>ஐ உபயோகிக்கவா?"</string>
@@ -1665,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"லாக் ஸ்கிரீன் விட்ஜெட்கள்"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"உங்களுக்கு விருப்பமான விட்ஜெட்களை அணுக, உங்கள் பூட்டுத் திரையில் இடதுபுறமாக ஸ்வைப் செய்யவும். \n\nவிட்ஜெட்டைப் பயன்படுத்தி ஆப்ஸைத் திறக்கும்போது, அது நீங்கள்தான் என்பதை உறுதிசெய்ய வேண்டும். மேலும், அவற்றை யார் வேண்டுமானாலும் பார்க்கலாம் என்பதை நினைவில்கொள்ளுங்கள்."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"பீட்டா"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"எப்போது தானாகக் காட்டுவது"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"ஒருபோதும் காட்டாதே"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"சார்ஜிங்கின்போது"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"நேராக இருந்து சார்ஜாகும்போது"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"டாக்கில் இணைக்கப்பட்டு சார்ஜாகும்போது"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"வயர்லெஸ் சார்ஜிங்கின்போது மட்டும்"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN பட்டியல்"</string>
     <string name="apn_edit" msgid="2003683641840248741">"ஆக்சஸ் பாயிண்ட்டைத் திருத்து"</string>
     <string name="apn_add" msgid="9069613192201630934">"ஆக்சஸ் பாயின்ட்டைச் சேர்த்தல்"</string>
@@ -1943,7 +1938,7 @@
     <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"திரையை அன்லாக் செய்வதற்கான பேட்டர்னை வரைய வேண்டும்"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"வடிவத்தைக் காணும்படி செய்"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"மேம்படுத்தப்பட்ட பின் (PIN) தனியுரிமை"</string>
-    <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"பின்னை (PIN) உள்ளிடும்போது அனிமேஷன்களை முடக்கலாம்"</string>
+    <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"பின்னை (PIN) உள்ளிடும்போது அனிமேஷன்களை முடக்கும்"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"சுயவிவரப் பேட்டர்னை வரையும் போது காட்டு"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"தட்டும் போது அதிர்வது"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"பவர் அழுத்தினால் பூட்டும் சூழல்"</string>
@@ -4693,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"இணைக்கப்படவில்லை"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"இணைக்கப்படவில்லை"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> ஆப்ஸ் நிறுவப்பட்டுள்ளன"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"பயன்படுத்தியது: <xliff:g id="PERCENTAGE">%1$s</xliff:g>, காலியிடம்: <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"டார்க் தீம், எழுத்து அளவு, ஒளிர்வு"</string>
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> இல் சராசரியாக <xliff:g id="USED_MEMORY">%1$s</xliff:g> நினைவகம் பயன்படுத்தப்பட்டுள்ளது"</string>
@@ -6264,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"மனித இடைமுகச் சாதனங்களை (HIDs - Human Interface Devices) கண்டறிய ஆப்ஸை அனுமதித்தல்"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"நீங்கள் அணுகலை வழங்கினால், தீங்கிழைக்கும் ஆப்ஸ் உங்கள் சிஸ்டத்தைப் பாதிக்கும் வகையில் உங்கள் HIDகளை மறுநிரலாக்கம் செய்யலாம். உதாரணமாக, உங்கள் சிஸ்டம் திறக்கப்படாதபோது கூட அதைக் கட்டுப்படுத்த உங்கள் கீபோர்டு அல்லது மவுஸ் உள்ளீடுகளை ஆப்ஸ் சிமுலேட் செய்யலாம். அணுகலை வழங்கும்போது அந்த ஆப்ஸ் நம்பகமானது என்பதை உறுதிசெய்துகொள்ளுங்கள்."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, மனிதன், அணுகல், சாதனம்"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

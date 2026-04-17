@@ -761,7 +761,7 @@
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Способы разблокировки экрана"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Способы разблокировки экрана"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Разблокировать с автоподтверждением"</string>
-    <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Устройство разблокируется автоматически после ввода верного PIN-кода длиной не менее 6 цифр. Этот способ менее безопасный, чем подтверждение вручную."</string>
+    <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Устройство разблокируется автоматически при вводе правильного PIN-кода из 6 и более цифр. Это чуть менее безопасно, чем подтверждение кнопкой ввода."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Автоматическое подтверждение верного PIN-кода"</string>
     <string name="auto_pin_confirm_opt_in_security_message" msgid="580773976736184893">"Подтверждение PIN-кода вручную безопаснее автоматического"</string>
     <string name="auto_confirm_on_pin_verify_description" msgid="2052240431173223502">"Введите PIN-код устройства, чтобы включить автоматическое подтверждение."</string>
@@ -1527,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Введите PIN-код SIM-карты снова"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-коды не совпадают. Подтвердите новый PIN-код SIM-карты."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Неверный PIN-код. Осталась # попытка.}one{Неверный PIN-код. Осталась # попытка.}few{Неверный PIN-код. Осталось # попытки.}many{Неверный PIN-код. Осталось # попыток.}other{Неверный PIN-код. Осталось # попытки.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Укажите PIN-код SIM-карты"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Первый слот для SIM-карты"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Второй слот для SIM-карты"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Переключиться на оператора \"<xliff:g id="CARRIER">%1$s</xliff:g>\"?"</string>
@@ -1665,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Виджеты на заблокированном экране"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Чтобы открыть виджеты, проведите по заблокированному экрану влево. \n\nПри открытии приложения с помощью виджета необходимо подтвердить личность. Обратите внимание, что виджеты видны всем."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Бета"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Когда показывать автоматически"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Никогда"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Во время зарядки"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"В вертикальном положении на зарядке"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Во время зарядки на док-станции"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Только при беспроводной зарядке"</string>
     <string name="apn_settings" msgid="4295467389400441299">"Точки доступа"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Изменить точку доступа"</string>
     <string name="apn_add" msgid="9069613192201630934">"Добавить точку доступа"</string>
@@ -4693,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Не подключено"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Не подключена"</string>
     <string name="apps_summary" msgid="4007416751775414252">"Установлено приложений: <xliff:g id="COUNT">%1$d</xliff:g>"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"Занято: <xliff:g id="PERCENTAGE">%1$s</xliff:g>. Свободно: <xliff:g id="FREE_SPACE">%2$s</xliff:g>."</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Тёмная тема, размер шрифта, яркость"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Используется в среднем <xliff:g id="USED_MEMORY">%1$s</xliff:g> из <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -6266,4 +6259,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Разрешить приложению обнаруживать HID-устройства"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Если вы предоставите доступ к HID-устройствам, вредоносные приложения смогут перепрограммировать их и поставить под угрозу безопасность вашей системы. Например, приложения могут имитировать ввод с клавиатуры или мыши, чтобы управлять системой, когда она закрыта. Предоставляйте доступ только тем приложениям, которым доверяете."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, человек, доступ, устройство"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

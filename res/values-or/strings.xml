@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"ବ୍ଲର ଇଫେକ୍ଟକୁ ହ୍ରାସ କରନ୍ତୁ"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"ବେକଗ୍ରାଉଣ୍ଡ ଏବଂ ପେନେଲଗୁଡ଼ିକୁ ଦେଖିବା ସହଜ କରନ୍ତୁ"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"ବେଟେରୀ ସେଭର ଯୋଗୁଁ ଅସ୍ଥାୟୀ ଭାବେ ଅକ୍ଷମ କରାଯାଇଛି"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"କମ ଲାଇଟ ମୋଡ ବ୍ୟବହାର କରନ୍ତୁ"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"କମ ଲାଇଟ ମୋଡରେ କ\'ଣ ଦେଖାଇବେ ତାହା ବାଛନ୍ତୁ"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"କମ ଆଲୋକଯୁକ୍ତ ଘଣ୍ଟା"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"ଚାଲୁ ଅଛି / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"ବନ୍ଦ ଅଛି"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ଆପଣଙ୍କ SIM PIN ପୁଣି-ଲେଖନ୍ତୁ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINଗୁଡ଼ିକ ମେଳ ହେଉନାହିଁ। ନୂଆ SIM PINକୁ ସୁନିଶ୍ଚିତ କରନ୍ତୁ।"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ଭୁଲ PIN। # ପ୍ରଚେଷ୍ଟା ବାକି ଅଛି।}other{ଭୁଲ PIN। # ପ୍ରଚେଷ୍ଟା ବାକି ଅଛି।}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM କାର୍ଡ ପାଇଁ ଏକ PIN କୋଡ ଲେଖନ୍ତୁ"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ପ୍ରଥମ SIM କାର୍ଡ ସ୍ଲଟ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ଦ୍ୱିତୀୟ SIM କାର୍ଡ ସ୍ଲଟ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ମୋବାଇଲ୍ ଡାଟା ପାଇଁ <xliff:g id="CARRIER">%1$s</xliff:g> ବ୍ୟବହାର କରିବେ?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"ଲକ ସ୍କ୍ରିନରେ ଥିବା ୱିଜେଟ"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"ଆପଣଙ୍କ ପସନ୍ଦର ୱିଜେଟଗୁଡ଼ିକୁ ଆକ୍ସେସ କରିବା ପାଇଁ, ଆପଣଙ୍କର ଲକ ସ୍କ୍ରିନରୁ ବାମକୁ ସ୍ୱାଇପ କରନ୍ତୁ। \n\nଏକ ୱିଜେଟ ବ୍ୟବହାର କରି ଆପଣ ଏକ ଆପ ଖୋଲିଲେ, ଏହା ଆପଣ ଅଟନ୍ତି ବୋଲି ଆପଣଙ୍କୁ ଯାଞ୍ଚ କରିବାକୁ ହେବ। ଆହୁରି ମଧ୍ୟ, ଯେ କୌଣସି ବ୍ୟକ୍ତି ଏହାକୁ ଭ୍ୟୁ କରିପାରିବେ ବୋଲି ମନେ ରଖନ୍ତୁ।"</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"ବିଟା"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"ସ୍ୱତଃ ଦେଖାଇବା ସମୟରେ"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"କେବେ ବି ନୁହେଁ"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"ଚାର୍ଜିଂ ସମୟରେ"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"ଅପରାଇଟ ଏବଂ ଚାର୍ଜିଂ ସମୟରେ"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"ଡକ ଏବଂ ଚାର୍ଜିଂ ହେଉଥିବା ସମୟରେ"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"ୱାୟାରଲେସ ଚାର୍ଜିଂକୁ ପ୍ରତିବନ୍ଧିତ କରନ୍ତୁ"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APNs"</string>
     <string name="apn_edit" msgid="2003683641840248741">"ଆକ୍ସେସ ପଏଣ୍ଟକୁ ଏଡିଟ କରନ୍ତୁ"</string>
     <string name="apn_add" msgid="9069613192201630934">"ଆକ୍ସେସ ପଏଣ୍ଟ ଯୋଗ କରନ୍ତୁ"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"ସେଭ ହୋଇଥିବା ଡିଭାଇସ"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"ହିଅରିଂ ଡିଭାଇସର ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକ"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"ସାଉଣ୍ଡ"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"ମିଡିଆ"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"ବିଜ୍ଞପ୍ତି"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"ଶ୍ରବଣ ଡିଭାଇସ ମାଧ୍ୟମରେ ସାଉଣ୍ଡ ଚାଲିବ"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"ଡିଭାଇସ ସ୍ପିକର ମାଧ୍ୟମରେ ସାଉଣ୍ଡ ଚାଲିବ"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ଡିଭାଇସର ବିବରଣୀ"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ଏହି ଡିଭାଇସକୁ ଆକ୍ସେସ କରିପାରୁଥିବା ଆପ୍ସ"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ଏହି ଡିଭାଇସକୁ ଆକ୍ସେସ କରିପାରୁଥିବା କୌଣସି ଆପ୍ସ ନାହିଁ"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>କୁ ଆକ୍ସେସ କରିବା ପାଇଁ <xliff:g id="APP_NAME">%1$s</xliff:g>ର ଅନୁମତିକୁ କାଢ଼ି ଦିଅନ୍ତୁ"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"ବ୍ୟାକ୍‌ଗ୍ରାଉଣ୍ଡ ଯାଞ୍ଚ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ସ୍କ୍ରିନ୍‌ରୁ ଟେକ୍ସଟ୍‌ ବ୍ୟବହାର କରନ୍ତୁ"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ସ୍କ୍ରିନ୍ ବିଷୟବସ୍ତୁଗୁଡ଼ିକୁ ଟେକ୍ସଟ୍‌ ଭଳି ଆକ୍ସେସ୍‌ କରିବା ପାଇଁ ସହାୟକ ଆପ୍‌କୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"କନେକ୍ଟ ହୋଇନାହିଁ"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"କନେକ୍ଟ ହୋ‍ଇନାହିଁ"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g>ଟି ଆପ୍‌ ଇନ୍‌ଷ୍ଟଲ୍‌ ହୋଇଛି"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> ବ୍ୟବହୃତ ହୋଇଛି - <xliff:g id="FREE_SPACE">%2$s</xliff:g> ଖାଲି ଅଛି"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"ଗାଢ଼ା ଥିମ୍, ଫଣ୍ଟର ଆକାର, ଉଜ୍ଜ୍ୱଳତା"</string>
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> ମେମୋରୀର ହାରାହାରି <xliff:g id="USED_MEMORY">%1$s</xliff:g> ବ୍ୟବହୃତ"</string>
@@ -5770,18 +5759,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G ନେଟୱାର୍କ ସୁରକ୍ଷା ଚାଲୁ ଅଛି"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"ଆପଣ ଏହାକୁ ସେଟିଂସରେ ବନ୍ଦ କରିପାରିବେ, କିନ୍ତୁ 2G କମ ସୁରକ୍ଷିତ ଅଟେ ଓ ଏହା ଆପଣଙ୍କ ଡାଟାକୁ ବିପଦରେ ପକାଇପାରେ"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ସେଟିଂସ"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G ନେଟୱାର୍କ ସୁରକ୍ଷା ବନ୍ଦ ଅଛି"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"ଆପଣ ଏହାକୁ ପୁଣି ଚାଲୁ କରିପାରିବେ, କିନ୍ତୁ ଜରୁରୀକାଳୀନ କଲଗୁଡ଼ିକ କନେକ୍ଟ ହୋଇନପାରେ। 2G ବିନା ଜରୁରୀକାଳୀନ କଲିଂକୁ ଆପଣଙ୍କ କେରିଅର ସପୋର୍ଟ କରିନପାରେ।"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G ନେଟୱାର୍କ ସୁରକ୍ଷାକୁ ଚାଲୁ କରିବେ?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"ଆପଣ ଏହାକୁ ପୁଣି ଚାଲୁ କରିପାରିବେ, କିନ୍ତୁ ଜରୁରୀକାଳୀନ କଲଗୁଡ଼ିକ କନେକ୍ଟ ହୋଇନପାରେ। 2G ବିନା ଜରୁରୀକାଳୀନ କଲିଂକୁ ଆପଣଙ୍କ କେରିଅର ସପୋର୍ଟ କରିନପାରେ।"</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"ଆପଣ ଜରୁରୀକାଳୀନ କଲଗୁଡ଼ିକ କରିବାକୁ ସକ୍ଷମ ହୋଇନପାରନ୍ତି"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"ଚାଲୁ କରନ୍ତୁ"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"ସମସ୍ତ ସେବା"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"କ୍ଲିପବୋର୍ଡ ଆକ୍ସେସ୍ ଦେଖାନ୍ତୁ"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"ଯେତେବେଳେ ଆପଣ କପି କରିଥିବା ଟେକ୍ସଟ୍, ଛବି କିମ୍ବା ଅନ୍ୟ ବିଷୟବସ୍ତୁକୁ ଆପଗୁଡ଼ିକ ଆକ୍ସେସ୍ କରେ, ସେତେବେଳେ ଏକ ମେସେଜ୍ ଦେଖାନ୍ତୁ"</string>
@@ -5863,8 +5846,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ଗତ # ମାସରେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}other{ଗତ # ମାସରେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# ମାସରୁ ଅଧିକ ସମୟ ପୂର୍ବେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}other{# ମାସରୁ ଅଧିକ ସମୟ ପୂର୍ବେ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ୍ସ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"ସ୍କ୍ରିନ ଆକ୍ସେସ"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"ବ୍ୟକ୍ତିଗତ ପ୍ରସଙ୍ଗ ପରିଚାଳକ"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"ପ୍ରୋଆକ୍ଟିଭ ସହାୟତା ପାଇବାକୁ ଏହି ଆପର ସ୍କ୍ରିନ ବିଷୟବସ୍ତୁକୁ ଆକ୍ସେସ କରିବା ପାଇଁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"ଚଉଡ଼ା ଓ ଉଚ୍ଚତାର ଅନୁପାତ"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ଆପଣଙ୍କ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ସହ ଫିଟ ହେବା ପାଇଁ ଯଦି ଏହି ଆପକୁ ଡିଜାଇନ କରାଯାଇନାହିଁ ତେବେ ଏହାକୁ ଭ୍ୟୁ କରିବା ପାଇଁ ଏକ ନୂଆ ଚଉଡ଼ା ଓ ଉଚ୍ଚତାର ଅନୁପାତ ବ୍ୟବହାର କରି ଦେଖନ୍ତୁ"</string>
@@ -6275,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ହ୍ୟୁମାନ ଇଣ୍ଟରଫେସ ଡିଭାଇସ (HID) ଡିସ୍କଭର କରିବାକୁ ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ଯଦି ଆପଣ ଆକ୍ସେସକୁ ଅନୁମତି ଦିଅନ୍ତି, ତେବେ କ୍ଷତିକାରକ ଆପ୍ସ ଆପଣଙ୍କ ସିଷ୍ଟମକୁ ବିପଦରେ ପକାଇବା ପାଇଁ ଆପଣଙ୍କର HIDଗୁଡ଼ିକୁ ରିପ୍ରୋଗ୍ରାମ କରିପାରେ। ଉଦାହରଣ ସ୍ୱରୂପ, ଆପଣଙ୍କ ସିଷ୍ଟମ ଖୋଲା ନଥିବା ସମୟରେ ଏହାକୁ ନିୟନ୍ତ୍ରଣ କରିବା ପାଇଁ ଆପ୍ସ ଆପଣଙ୍କ କୀବୋର୍ଡ କିମ୍ବା ମାଉସ ଇନପୁଟଗୁଡ଼ିକୁ ସିମୁଲେଟ କରିପାରେ। ଆକ୍ସେସ ଅନୁମତି ଦେବା ସମୟରେ ଆପଣ ଆପ୍ସକୁ ବିଶ୍ୱାସ କରୁଥିବା ସୁନିଶ୍ଚିତ କରନ୍ତୁ।"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, ହ୍ୟୁମାନ, ଆକ୍ସେସ, ଡିଭାଇସ"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

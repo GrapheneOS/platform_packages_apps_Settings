@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Vähennä sumennustehosteita"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Tee taustoista ja paneeleista helpommin nähtäviä"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Tilapäisesti pois käytöstä virransäästön takia"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Käytä vähäisen valon tilaa"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Valitse, mitä vähäisen valon tilassa näytetään"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Vähäisen valon kello"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Päällä / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Poissa päältä"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Lisää SIM-kortin PIN-koodi uudelleen"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-koodit eivät täsmää. Vahvista uusi SIM-kortin PIN-koodi."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Väärä PIN-koodi. # yritys jäljellä.}other{Väärä PIN-koodi. # yritystä jäljellä.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Lisää SIM-kortin PIN-koodi"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Ensimmäinen SIM-korttipaikka"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Toinen SIM-korttipaikka"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Käytetäänkö mobiilidataa (<xliff:g id="CARRIER">%1$s</xliff:g>)?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgetit lukitusnäytöllä"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Pääset suosikkiwidgeteihin pyyhkäisemällä lukitusnäytöltä vasemmalle. \n\nKun avaat sovelluksen widgetin avulla, sinun täytyy vahvistaa henkilöllisyytesi. Muista myös, että widgetit näkyvät kaikille."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Automaattinen näkyminen"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Ei koskaan"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Latauksen aikana"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Pystyasennossa ja latauksessa"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Telakoituna ja latauksessa"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Rajoita langattomaan lataukseen"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN:t"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Muokkaa tukiasemaa"</string>
     <string name="apn_add" msgid="9069613192201630934">"Lisää tukiasema"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Tallennetut laitteet"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Kuulolaitteen ohjaimet"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Äänet"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Media"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Ilmoitukset"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Äänet toistetaan kuulolaitteiden kautta"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Äänet toistetaan laitteen kaiuttimen kautta"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Laitteen tiedot"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Sovellukset, joilla on pääsy tähän laitteeseen"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Ei sovelluksia, jotka voivat käyttää tätä laitetta"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Poista sovelluksen (<xliff:g id="APP_NAME">%1$s</xliff:g>) pääsy laitteeseen (<xliff:g id="DEVICE_NAME">%2$s</xliff:g>)"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Taustatarkistus"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Käytä näytön tekstiä"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Salli avustajasovellukselle pääsy näytön sisältöön tekstinä"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Ei yhdistetty"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Ei yhteyttä"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> sovellusta asennettu"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> käytetty – <xliff:g id="FREE_SPACE">%2$s</xliff:g> käytettävissä"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tumma teema, fonttikoko, kirkkaus"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Muistia käytetty keskimäärin <xliff:g id="USED_MEMORY">%1$s</xliff:g>/<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Salli sovelluksen löytää HID-laitteita"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Jos sallit pääsyn, haitalliset sovellukset voivat ohjelmoida HID-laitteet uudelleen ja vaarantaa järjestelmäsi. Sovellukset voivat esimerkiksi simuloida näppäimistön tai hiiren syötteitä järjestelmän ohjaamiseksi, kun se ei ole auki. Varmista, että luotat sovelluksiin, kun sallit pääsyn."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ihminen, pääsy, laite"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

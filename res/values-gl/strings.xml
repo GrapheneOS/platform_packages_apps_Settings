@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Reducir efectos de desenfoque"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Fai que os fondos e os paneis se vexan máis nitidamente"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Desactivouse temporalmente debido ao aforro de batería"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Usar modo de pouca luz"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Escolle o que queres que se mostre na pantalla co modo de pouca luz"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Reloxo de pouca luz"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activado / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Desactivado"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Volver indicar o PIN da SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Os PIN non coinciden. Confirma o novo PIN da SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{O PIN é incorrecto. Queda # intento.}other{O PIN é incorrecto. Quedan # intentos.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Pon un código PIN para a tarxeta SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Rañura da primeira tarxeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Rañura da segunda tarxeta SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Usar <xliff:g id="CARRIER">%1$s</xliff:g> para os datos móbiles?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgets na pantalla de bloqueo"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Para acceder aos teus widgets favoritos, pasa o dedo cara á esquerda desde a pantalla de bloqueo. \n\nAo abrir unha aplicación mediante un widget, tes que verificar a túa identidade. Ten en conta que calquera persoa pode velos."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Cando se deben mostrar automaticamente"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Nunca"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Mentres está cargando"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Mentres está en vertical e cargando"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Mentres está na base e cargando"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Restrinxir á carga sen fíos"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Editar o punto de acceso"</string>
     <string name="apn_add" msgid="9069613192201630934">"Engadir o punto de acceso"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Disps. gardados"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Controis dos dispositivos auditivos"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sons"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Multimedia"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notificacións"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Os sons reproduciranse a través dos dispositivos auditivos"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Os sons reproduciranse a través do altofalante do dispositivo"</string>
@@ -4582,8 +4574,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Datos do dispositivo"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplicacións que poden acceder a este dispositivo"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Non hai ningunha aplicación que poida acceder a este dispositivo"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Quitar o permiso para que <xliff:g id="APP_NAME">%1$s</xliff:g> acceda a <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Comprobación de uso en segundo plano"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Usar texto da pantalla"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Permite que a aplicación de asistencia acceda aos contidos da pantalla en forma de texto"</string>
@@ -4699,8 +4690,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Sen conexión"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Non conectado"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> aplicacións instaladas"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> en uso. Espazo libre: <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema escuro, tamaño do tipo de letra, brillo"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Uso medio da memoria: <xliff:g id="USED_MEMORY">%1$s</xliff:g> de <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -5551,17 +5540,17 @@
     <string name="content_capture" msgid="868372905432812238">"Contido das aplicacións"</string>
     <string name="content_capture_summary" msgid="49720773699715531">"Permite que as aplicacións envíen contido ao sistema Android"</string>
     <string name="capture_system_heap_dump_title" msgid="9210974110606886455">"Capturar baleirado da zona de memoria dinámica do sistema"</string>
-    <string name="development_memtag_page_title" msgid="3546667618748029188">"Extensión etiquetado de memoria"</string>
+    <string name="development_memtag_page_title" msgid="3546667618748029188">"Extensión etiquetaxe de memoria"</string>
     <string name="development_memtag_intro" msgid="8032596625527637164">"A MTE permite detectar máis facilmente problemas de seguranza da memoria na túa aplicación e protexe o seu código nativo."</string>
-    <string name="development_memtag_footer" msgid="5681925148773626562">"É posible que o dispositivo funcione máis lento se activas a extensión de etiquetado de memoria (MTE)."</string>
-    <string name="development_memtag_learn_more" msgid="8961984806973926704">"Máis información sobre a extensión de etiquetado de memoria"</string>
-    <string name="development_memtag_toggle" msgid="2474420239518386894">"Activar extensión de etiquetado de memoria ata que a desactives"</string>
-    <string name="development_memtag_reboot_message_on" msgid="8100075676107327847">"Debes reiniciar o dispositivo para activar a extensión de etiquetado de memoria."</string>
-    <string name="development_memtag_reboot_message_off" msgid="3703925647922079456">"Debes reiniciar o dispositivo para desactivar a extensión de etiquetado de memoria."</string>
-    <string name="reboot_with_mte_title" msgid="2320125810211279">"Activar extensión de etiquetado de memoria para unha soa sesión"</string>
-    <string name="reboot_with_mte_message" msgid="1232881567956207641">"O sistema reiniciarase e permitirache probar a extensión de etiquetado de memoria (MTE). Esta podería prexudicar o rendemento e a estabilidade do sistema, o cal se restablecerá no seguinte reinicio."</string>
-    <string name="reboot_with_mte_summary" msgid="3896537791216432882">"Reinicia para unha soa sesión coa extensión de etiquetado de memoria activada"</string>
-    <string name="reboot_with_mte_already_enabled" msgid="4439168867613407167">"A extensión de etiquetado de memoria xa está activada"</string>
+    <string name="development_memtag_footer" msgid="5681925148773626562">"É posible que o dispositivo funcione máis lento se activas a extensión de etiquetaxe de memoria (MTE)."</string>
+    <string name="development_memtag_learn_more" msgid="8961984806973926704">"Máis información sobre a extensión de etiquetaxe de memoria"</string>
+    <string name="development_memtag_toggle" msgid="2474420239518386894">"Activar extensión de etiquetaxe de memoria ata que a desactives"</string>
+    <string name="development_memtag_reboot_message_on" msgid="8100075676107327847">"Debes reiniciar o dispositivo para activar a extensión de etiquetaxe de memoria."</string>
+    <string name="development_memtag_reboot_message_off" msgid="3703925647922079456">"Debes reiniciar o dispositivo para desactivar a extensión de etiquetaxe de memoria."</string>
+    <string name="reboot_with_mte_title" msgid="2320125810211279">"Activar extensión de etiquetaxe de memoria para unha soa sesión"</string>
+    <string name="reboot_with_mte_message" msgid="1232881567956207641">"O sistema reiniciarase e permitirache probar a extensión de etiquetaxe de memoria (MTE). Esta podería prexudicar o rendemento e a estabilidade do sistema, o cal se restablecerá no seguinte reinicio."</string>
+    <string name="reboot_with_mte_summary" msgid="3896537791216432882">"Reinicia para unha soa sesión coa extensión de etiquetaxe de memoria activada"</string>
+    <string name="reboot_with_mte_already_enabled" msgid="4439168867613407167">"A extensión de etiquetaxe de memoria xa está activada"</string>
     <string name="capturing_system_heap_dump_message" msgid="8410503247477360622">"Capturando baleirado da zona de memoria dinámica do sistema"</string>
     <string name="error_capturing_system_heap_dump_message" msgid="2352983250048200052">"Non se puido capturar o baleirado da zona de memoria dinámica do sistema"</string>
     <string name="automatic_system_heap_dump_title" msgid="4093306504711109479">"Capturar automaticamente baleirado da zona de memoria dinámica do sistema"</string>
@@ -6270,4 +6259,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que a aplicación detecte dispositivos de interface humana (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Se permites o acceso, as aplicacións maliciosas poderían reprogramar os teus dispositivos de interface humana para pór en perigo o teu sistema. Por exemplo, as aplicacións poderían simular as entradas do teclado ou do rato para controlar o teu sistema cando non estea aberto. Concédelles só o acceso ás aplicacións que consideres fiables."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"dispositivo de interface humana, humano, acceso, dispositivo"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

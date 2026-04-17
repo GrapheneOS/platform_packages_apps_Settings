@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Réduire les effets de flou"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Rendez les arrière-plans et les panneaux plus faciles à voir"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Temporairement désactivé par l\'Économiseur de pile"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Utiliser le mode Luminosité faible"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Choisir ce que vous voulez afficher en mode Luminosité faible"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Horloge à faible luminosité"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activé/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Désactivé"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Entrez à nouveau le NIP de votre carte SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Les NIP ne correspondent pas. Confirmez le nouveau NIP de la carte SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{NIP incorrect. Il vous reste # tentative.}one{NIP incorrect. Il vous reste # tentative.}other{NIP incorrect. Il vous reste # tentatives.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Entrez un NIP pour la carte SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Première fente pour carte SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Deuxième fente pour carte SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Utiliser <xliff:g id="CARRIER">%1$s</xliff:g> pour les donn. cell.?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgets sur l\'écran de verrouillage"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Pour accéder à vos widgets préférés, balayez l\'écran de verrouillage vers la gauche. \n\nLorsque vous ouvrez une appli à l\'aide d\'un widget, vous devez confirmer votre identité. Gardez également à l\'esprit que tout le monde peut les voir."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Bêta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Quand l\'afficher automatiquement"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Jamais"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Pendant la recharge"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Pendant la recharge en position verticale"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Pendant la recharge sur la station"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Limiter à la recharge sans fil"</string>
     <string name="apn_settings" msgid="4295467389400441299">"Noms des points d\'accès"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Modifier le point d\'accès"</string>
     <string name="apn_add" msgid="9069613192201630934">"Ajouter un point d\'accès"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Appareils enregistrés"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Commandes de l\'appareil auditif"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Sons"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Contenu multimédia"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Notifications"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Les sons seront diffusés par les appareils auditifs"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Les sons seront diffusés par le haut-parleur de l\'appareil"</string>
@@ -3049,14 +3041,14 @@
     <string name="battery_percentage_description" msgid="2321465139126125541">"Affichez le pourcentage de charge de la pile dans la barre d\'état"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Niveau de la pile depuis la dernière recharge complète"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Niveau de la pile, dernières 24 h"</string>
-    <string name="battery_app_usage" msgid="8976453608783133770">"Utilisation des applis depuis la dernière charge complète"</string>
+    <string name="battery_app_usage" msgid="8976453608783133770">"Utilisation par les applis depuis la dernière recharge complète"</string>
     <string name="battery_app_usage_for_past_24" msgid="1234770810563940656">"Utilisation par appli, dernières 24 h"</string>
     <string name="battery_system_usage" msgid="1395943945140097585">"Utilisation du système depuis la dernière recharge complète"</string>
     <string name="battery_system_usage_for_past_24" msgid="3341520273114616263">"Utilisation par le système, dernières 24 h"</string>
     <string name="battery_system_usage_for" msgid="3248552137819897140">"Utilisation par le système : <xliff:g id="SLOT">%s</xliff:g>"</string>
     <string name="battery_app_usage_for" msgid="7309909074935858949">"Utilisation par l\'appli : <xliff:g id="SLOT">%s</xliff:g>"</string>
     <string name="battery_system_usage_since_last_full_charge_to" msgid="4196795733829841971">"Utilisation du système depuis la dernière recharge complète jusqu\'à <xliff:g id="SLOT_TIMESTAMP">%s</xliff:g>"</string>
-    <string name="battery_app_usage_since_last_full_charge_to" msgid="4339201995118102114">"Utilisation des applis depuis la dernière recharge complète jusqu\'à <xliff:g id="SLOT_TIMESTAMP">%s</xliff:g>"</string>
+    <string name="battery_app_usage_since_last_full_charge_to" msgid="4339201995118102114">"Utilisation par les applis depuis la dernière recharge complète jusqu\'à <xliff:g id="SLOT_TIMESTAMP">%s</xliff:g>"</string>
     <string name="battery_usage_total_less_than_one_minute" msgid="951460680288855780">"Total : moins d\'une minute"</string>
     <string name="battery_usage_background_less_than_one_minute" msgid="267133882897827276">"Arrière-plan : moins d\'une minute"</string>
     <string name="battery_usage_screen_time_less_than_one_minute" msgid="578511021578427369">"Temps d\'écran : moins d\'une minute"</string>
@@ -3994,11 +3986,11 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Aucune appli n\'est exemptée de cette règle"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Notifications en direct"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Mises à jour en direct"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"Afficher les notifications en cours et urgentes sur la barre d\'état et l\'écran de verrouillage"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"Affichez les notifications en cours et urgentes sur la barre d\'état et l\'écran de verrouillage"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"Bulles"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Bulles"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"Afficher cette conversation sous forme de bulles"</string>
-    <string name="bubbles_conversation_toggle_summary" msgid="720229032254323578">"Afficher une icône flottante par-dessus les applis"</string>
+    <string name="bubbles_conversation_toggle_summary" msgid="720229032254323578">"Affichez une icône flottante par-dessus les applis"</string>
     <string name="bubbles_feature_disabled_dialog_title" msgid="1794193899792284007">"Activer les bulles à l\'échelle de l\'appareil?"</string>
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"L\'activation des bulles pour cette appli activera aussi les bulles pour votre appareil.\n\nCela a un impact sur les autres applis ou les conversations qui peuvent s\'afficher en bulles."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Activer"</string>
@@ -4019,7 +4011,7 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Faire clignoter le voyant"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Confidentialité"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Ignorer l\'écran de verrouillage"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Après le déverrouillage, vous accéderez au dernier écran utilisé, sans voir l\'écran de verrouillage. Pour voir les notifications, balayez vers le bas."</string>
+    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Après le déverrouillage, accédez au dernier écran utilisé, sans voir l\'écran de verrouillage. Pour voir les notifications, balayez vers le bas."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Écran de verrouillage, écran verrouillé, ignorer, contourner"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Lorsque le profil professionnel est verrouillé"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Minimalisme des notifications sur l\'écran de verrouillage"</string>
@@ -4062,7 +4054,7 @@
     <string name="conversation_section_switch_summary" msgid="6123587625929439674">"Autoriser l\'appli à utiliser la section des conversations"</string>
     <string name="conversation_section_switch_complete_summary" msgid="6326149637059423284">"Autorisez l\'appli à utiliser la section conversations (fonctionnalités conversation non compatibles)."</string>
     <string name="demote_conversation_title" msgid="6355383023376508485">"Ce n\'est pas une conversation"</string>
-    <string name="demote_conversation_summary" msgid="4319929331165604112">"Supprimer de la section des conversations"</string>
+    <string name="demote_conversation_summary" msgid="4319929331165604112">"Supprimez l\'élément de la section des conversations"</string>
     <string name="promote_conversation_title" msgid="4731148769888238722">"C\'est une conversation"</string>
     <string name="promote_conversation_summary" msgid="3890724115743515035">"Ajouter à la section des conversations"</string>
     <string name="priority_conversation_count_zero" msgid="3862289535537564713">"Aucune conversation prioritaire"</string>
@@ -4093,7 +4085,7 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Aucun son ni vibration"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Aucun son ni vibration, et s\'affiche plus bas dans la section des conversations"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Peut sonner ou vibrer, selon les paramètres de l\'appareil"</string>
-    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Lorsque l\'appareil est déverrouillé, afficher les notifications dans une bannière dans le haut de l\'écran"</string>
+    <string name="notification_channel_summary_high" msgid="3411637309360617621">"Lorsque l\'appareil est déverrouillé, affichez les notifications dans une bannière dans le haut de l\'écran"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Toutes les notifications de l\'appli « <xliff:g id="APP_NAME">%1$s</xliff:g> »"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Toutes les notifications de l\'appli <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Environ # notification par jour}one{Environ # notification par jour}other{Environ # notifications par jour}}"</string>
@@ -4123,9 +4115,9 @@
     <string name="notif_type_conversation" msgid="4383931408641374979">"Conversations"</string>
     <string name="notif_type_conversation_summary" msgid="179142405410217101">"Messages texte et autres communications"</string>
     <string name="notif_type_alerting" msgid="4713073696855718576">"Notifications"</string>
-    <string name="notif_type_alerting_summary" msgid="4681068287836313604">"Peut sonner ou vibrer, selon les paramètres"</string>
+    <string name="notif_type_alerting_summary" msgid="4681068287836313604">"Peuvent faire sonner ou vibrer le téléphone, selon les paramètres"</string>
     <string name="notif_type_silent" msgid="6273951794420331010">"Mode Silencieux"</string>
-    <string name="notif_type_silent_summary" msgid="7820923063105060844">"Votre téléphone ne sonnera ou ne vibrera pas lorsqu\'il reçoit ces notifications"</string>
+    <string name="notif_type_silent_summary" msgid="7820923063105060844">"Votre téléphone ne sonne pas et ne vibre pas quand il reçoit ces notifications"</string>
     <string name="notification_listener_allowed" msgid="5536962633536318551">"Autorisées"</string>
     <string name="notification_listener_not_allowed" msgid="3352962779597846538">"Élément non autorisé"</string>
     <string name="notif_listener_excluded_app_title" msgid="6679316209330349730">"Afficher toutes les applis"</string>
@@ -4211,7 +4203,7 @@
     <string name="notification_badge_title" msgid="6854537463548411313">"Autoriser la pastille de notification"</string>
     <string name="notification_channel_badge_title" msgid="6505542437385640049">"Afficher la pastille de notification"</string>
     <string name="app_notification_override_dnd_title" msgid="3769539356442226691">"Ignorer le mode Ne pas déranger"</string>
-    <string name="app_notification_override_dnd_summary" msgid="4894641191397562920">"Activer ces notifications même lorsque le mode Ne pas déranger est activé"</string>
+    <string name="app_notification_override_dnd_summary" msgid="4894641191397562920">"Activez ces notifications même lorsque le mode Ne pas déranger est activé"</string>
     <string name="app_notification_visibility_override_title" msgid="7778628150022065920">"Écran de verrouillage"</string>
     <string name="app_notifications_dialog_done" msgid="573716608705273004">"Terminé"</string>
     <string name="notification_show_lights_title" msgid="5564315979007438583">"Faire clignoter le voyant"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Détails de l\'appareil"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Applis qui peuvent accéder à cet appareil"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Aucune appli ne peut accéder à cet appareil"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Retirer l\'autorisation pour que <xliff:g id="APP_NAME">%1$s</xliff:g> accède à <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Vérification en arrière-plan"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Utiliser le texte affiché à l\'écran"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Autorisez l\'appli d\'assistance à accéder au contenu affiché à l\'écran sous forme de texte"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Non connecté"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Non connecté"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> applis installées"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"Utilisé : <xliff:g id="PERCENTAGE">%1$s</xliff:g>; libre : <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Thème sombre, taille de la police, luminosité"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Mémoire utilisée en moyenne : <xliff:g id="USED_MEMORY">%1$s</xliff:g> sur <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -5770,18 +5759,12 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"La protection contre les réseaux 2G est activée"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Vous pouvez désactiver ceci, mais le 2G est moins sécurisé et met à risque vos données"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Paramètres"</string>
-    <!-- no translation found for network_protection_2g_off_notification_title (9191292171312239140) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_off_notification_summary (2457440311534108647) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_title (7154829017396454280) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_desc (8771122306454253511) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_on_alert_dialog_warning_msg (7638521371067098433) -->
-    <skip />
-    <!-- no translation found for network_protection_2g_alert_dialog_turn_on_btn (2150286038649337412) -->
-    <skip />
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Protection contre les réseaux 2G désactivée"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Vous pouvez réactiver cette protection, mais les appels d\'urgence peuvent ne pas se connecter. Votre opérateur ne prend peut-être pas en charge les appels d\'urgence sans la connection 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Activer la protection contre les réseaux 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Vous pouvez réactiver cette protection, mais les appels d\'urgence peuvent ne pas se connecter. Votre opérateur ne prend peut-être pas en charge les appels d\'urgence sans la connection 2G."</string>
+    <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Les appels d\'urgence seront peut-être impossibles"</string>
+    <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Activer"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"Tous les services"</string>
     <string name="show_clip_access_notification" msgid="7782300987639778542">"Afficher l\'accès au presse-papiers"</string>
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Un message s\'affiche lorsque les applis accèdent à du texte, à des images ou à d\'autres contenus que vous avez copiés"</string>
@@ -5863,8 +5846,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Applis installées au cours du dernier mois}one{Applis installées au cours du dernier (#) mois}other{Applis installées au cours des # derniers mois}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Applis installées il y a plus de # mois}one{Applis installées il y a plus de # mois}other{Applis installées il y a plus de # mois}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Accès à l\'écran"</string>
-    <!-- no translation found for personal_context_title (103343730520411003) -->
-    <skip />
+    <string name="personal_context_title" msgid="103343730520411003">"Gestionnaire de Contexte personnel"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"Autoriser l\'accès au contenu de l\'écran de cette appli pour obtenir une aide proactive"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Proportions"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Essayez d\'autres proportions pour afficher cette appli si elle n\'a pas été conçue pour s\'adapter à votre <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6275,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Autoriser l\'appli à découvrir les appareils d\'interface humaine (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Si vous autorisez l\'accès, des applis malveillantes peuvent reprogrammer vos HID pour compromettre votre système. Par exemple, les applis peuvent simuler les entrées au clavier ou à la souris pour contrôler votre système lorsqu\'il n\'est pas ouvert. Assurez-vous de faire confiance aux applis lorsque vous autorisez l\'accès."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humain, accès, appareil"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

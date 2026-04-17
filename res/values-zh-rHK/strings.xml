@@ -1527,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"請重新輸入 SIM 卡 PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN 不符。請確認新 SIM 卡的 PIN。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 錯誤。剩餘嘗試次數：# 次。}other{PIN 錯誤。剩餘嘗試次數：# 次。}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"輸入 SIM 卡 PIN"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一個 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二個 SIM 卡插槽"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"是否使用<xliff:g id="CARRIER">%1$s</xliff:g>提供的流動數據服務？"</string>
@@ -1665,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"上鎖畫面上的小工具"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"在上鎖畫面向左滑動，即可存取常用小工具。\n\n使用小工具開啟應用程式時，系統會要求你驗證身分。請注意，任何人都可查看小工具。"</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta 版本"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"自動顯示時機"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"一律不要"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"充電時"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"垂直充電時"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"放上插座充電時"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"只限無線充電"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"編輯存取點"</string>
     <string name="apn_add" msgid="9069613192201630934">"新增存取點"</string>
@@ -4693,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"未連線"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"未連接"</string>
     <string name="apps_summary" msgid="4007416751775414252">"已安裝 <xliff:g id="COUNT">%1$d</xliff:g> 個應用程式"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"已使用 <xliff:g id="PERCENTAGE">%1$s</xliff:g> - <xliff:g id="FREE_SPACE">%2$s</xliff:g> 可用"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"深色主題、字型大小、亮度"</string>
     <string name="memory_summary" msgid="8221954450951651735">"平均記憶體用量為 <xliff:g id="USED_MEMORY">%1$s</xliff:g> (共 <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>)"</string>
@@ -6264,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"允許應用程式探索人體學介面裝置 (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"如允許存取，惡意應用程式可能會將人體學介面裝置 (HID) 重新編程，從而危害系統安全。例如，應用程式可以在系統未開啟時模擬鍵盤或滑鼠輸入，以控制系統。請確保你信任應用程式，才允許存取。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, 人體學, 存取權, 裝置"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

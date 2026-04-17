@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Znížiť efekty rozmazania"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Zlepšiť viditeľnosť pozadí a panelov"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Dočasne vypnuté šetričom batérie"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Používať režim slabého svetla"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Vyberte, čo sa má zobrazovať v režime slabého svetla"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Hodiny v režime slabého svetla"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Zapnuté / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Vypnuté"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Znova zadajte PIN SIM karty"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Čísla PIN sa nezhodujú. Potvrďte nový kód PIN SIM karty."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Nesprávny kód PIN. Zostáva # pokus.}few{Nesprávny kód PIN. Zostávajú # pokusy.}many{Wrong PIN. # attempts left.}other{Nesprávny kód PIN. Zostáva # pokusov.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Zadajte kód PIN SIM karty"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prvá priehradka na SIM kartu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Priehradka na druhú SIM kartu"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Používať <xliff:g id="CARRIER">%1$s</xliff:g> na mobilné dáta?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Miniaplikácie na uzamknutej obrazovke"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Ak chcete získať prístup k svojim obľúbeným miniaplikáciám, potiahnite po uzamknutej obrazovke doľava. \n\nKeď otvoríte aplikáciu pomocou miniaplikácie, budete musieť overiť svoju totožnosť. Pamätajte, že miniaplikácie si môže pozrieť ktokoľvek."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Kedy automaticky zobrazovať"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Nikdy"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Keď sa nabíja"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Keď je kolmo a nabíja sa"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Keď je v doku a nabíja sa"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Obmedziť na bezdrôtové nabíjanie"</string>
     <string name="apn_settings" msgid="4295467389400441299">"Prístupové body"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Úprava prístup. bodu"</string>
     <string name="apn_add" msgid="9069613192201630934">"Pridanie prístup. bodu"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Uložené zariadenia"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Ovládanie načúvacích zariadení"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Zvuky"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Médiá"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Upozornenia"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Zvuky sa budú prehrávať cez načúvacie zariadenia"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Zvuky sa budú prehrávať cez reproduktor zariadenia"</string>
@@ -3170,12 +3162,12 @@
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Každú nainštalovanú SIM kartu môžete nakonfigurovať, aby sa pripájala iba k sieťam podporujúcim 3G, 4G a 5G. SIM karta sa nepripojí k starším nezabezpečeným sieťam 2G. Toto nastavenie môže obmedziť vaše pripojenie v prípade, že jediná dostupná sieť je 2G. V prípade tiesne sa môže použiť 2G."</string>
     <string name="credentials_title" msgid="7535942196886123656">"Úložisko poverení"</string>
     <string name="credentials_install" msgid="3933218407598415827">"Inštalovať certifikát"</string>
-    <string name="credentials_reset" msgid="4246628389366452655">"Vymazať prihlasovacie údaje"</string>
+    <string name="credentials_reset" msgid="4246628389366452655">"Vymazať poverenia"</string>
     <string name="credentials_reset_summary" msgid="5400585520572874255">"Odstrániť všetky certifikáty"</string>
-    <string name="trusted_credentials" msgid="2522784976058244683">"Dôveryhodné prihlasovacie údaje"</string>
+    <string name="trusted_credentials" msgid="2522784976058244683">"Dôveryhodné poverenia"</string>
     <string name="trusted_credentials_summary" msgid="345822338358409468">"Zobraziť dôveryhodné certifikáty CA"</string>
-    <string name="user_credentials" msgid="4044405430790970775">"Prihlasovacie údaje používateľa"</string>
-    <string name="user_credentials_summary" msgid="686471637627271856">"Zobraziť a zmeniť uložené prihlasovacie údaje"</string>
+    <string name="user_credentials" msgid="4044405430790970775">"Poverenia používateľa"</string>
+    <string name="user_credentials_summary" msgid="686471637627271856">"Zobraziť a zmeniť uložené poverenia"</string>
     <string name="advanced_security_title" msgid="7117581975877192652">"Rozšírené"</string>
     <string name="credentials_settings_not_available" msgid="7433088409177429600">"Poverenia nie sú pre tohto používateľa k dispozícii"</string>
     <string name="credential_for_vpn_and_apps" msgid="2208229692860871136">"Nainštalované pre sieť VPN a aplikácie"</string>
@@ -4019,7 +4011,7 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Blikať"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Ochrana súkromia"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Preskakovať uzamknutú obrazovku"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Po odomknutí prejdete priamo na poslednú obrazovku. Upozornenia sa nebudú zobrazovať na uzamknutej obrazovke. Zobrazíte ich potiahnutím zhora nadol."</string>
+    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Po odomknutí sa otvorí posledná používaná obrazovka. Upozornenia sa nebudú zobrazovať na uzamknutej obrazovke. Zobrazíte ich potiahnutím zhora nadol."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Uzamknutá obrazovka, preskočiť, obísť"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Keď je pracovný profil zamknutý"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Minimalizmus upozornení na uzamknutej obrazovke"</string>
@@ -4476,7 +4468,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Odobrať povolenia, odstrániť dočasné súbory, zastaviť upozornenia a archivovať aplikáciu"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Kontinuita úloh"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Úlohy aplikácie"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Plynule pokračujte tam, kde ste prestali v iných zariadeniach"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Plynule pokračovať tam, kde ste prestali, v iných zariadeniach"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Všetky aplikácie"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Nainštalované aplikácie"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Okamžité aplikácie"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Podrobnosti o zariadení"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplikácie, ktoré majú prístup k tomuto zariadeniu"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"K tomuto zariadeniu nemajú prístup žiadne aplikácie"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Odstrániť povolenie aplikácie <xliff:g id="APP_NAME">%1$s</xliff:g> na prístup k zariadeniu <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Kontrola na pozadí"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Používať text z obrazovky"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Povoliť asistenčnej aplikácii prístup k obsahu obrazovky ako k textu"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Nepripojené"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Nepripojené"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> nainštalovaných aplikácií"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"Využité: <xliff:g id="PERCENTAGE">%1$s</xliff:g>, voľné: <xliff:g id="FREE_SPACE">%2$s</xliff:g>"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tmavý motív, veľkosť písma, jas"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Využíva sa v priemere <xliff:g id="USED_MEMORY">%1$s</xliff:g> z celkovej pamäte <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -6270,4 +6259,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Povoliť aplikácii rozpoznávať zariadenia s ľudským rozhraním (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ak povolíte prístup, škodlivé aplikácie môžu vaše zariadenia HID preprogramovať a ohroziť tak váš systém. Aplikácie by napríklad mohli simulovať vstupy klávesnice alebo myši a ovládať tak váš systém, keď nie je otvorený. Pri povoľovaní prístupu sa uistite, že aplikáciám dôverujete."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"skryté, človek, prístup, zariadenie"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

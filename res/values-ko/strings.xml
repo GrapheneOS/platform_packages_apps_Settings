@@ -1422,7 +1422,7 @@
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"어두운 배경을 사용하면 화면을 더 편하게 볼 수 있으며 일부 화면에서 배터리 사용량을 줄일 수 있습니다. 일정을 설정해 둔 경우 화면이 꺼져 있을 때 테마가 변경됩니다."</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"어두운 테마는 현재 취침 모드 일정을 따릅니다."</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"취침 모드 설정"</string>
-    <string name="dark_ui_modes_footer_summary" msgid="8510284128378660986">"{count,plural,offset:2 =0{모드에서도 어두운 테마가 사용 설정됩니다.}=1{{mode_1}에서도 어두운 테마가 사용 설정됩니다.}=2{{mode_1} 및 {mode_2}에서도 어두운 테마가 사용 설정됩니다.}=3{{mode_1}, {mode_2}, {mode_3}에서도 어두운 테마가 사용 설정됩니다.}other{{mode_1}, {mode_2} 외 #개 모드에서도 어두운 테마가 사용 설정됩니다.}}"</string>
+    <string name="dark_ui_modes_footer_summary" msgid="8510284128378660986">"{count,plural,offset:2 =0{모드를 통해 어두운 테마가 사용 설정될 수도 있습니다.}=1{{mode_1}에서도 어두운 테마가 사용 설정됩니다.}=2{{mode_1} 및 {mode_2}에서도 어두운 테마가 사용 설정됩니다.}=3{{mode_1}, {mode_2}, {mode_3}에서도 어두운 테마가 사용 설정됩니다.}other{{mode_1}, {mode_2} 외 #개 모드에서도 어두운 테마가 사용 설정됩니다.}}"</string>
     <string name="dark_ui_modes_footer_action" msgid="80671811848446248">"모드 설정"</string>
     <string name="hdr_brigtness_text" msgid="1912629316654528876">"HDR(High Dynamic Range) 이미지 및 동영상의 색상 범위와 선명도를 확장하고 밝기를 향상시킵니다. HDR 콘텐츠가 더 밝게 표시됩니다."</string>
     <string name="screen_timeout" msgid="7709947617767439410">"화면 자동 잠금 시간"</string>
@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"블러 효과 낮추기"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"배경 및 패널의 가시성 높이기"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"절전 모드로 인해 일시적으로 사용 중지되었습니다."</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"어두운 조명 모드 사용"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"어두운 조명 모드에서 표시할 항목 선택"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"저조도 시계"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"켬/<xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"끔"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN을 다시 입력하세요"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN이 일치하지 않습니다. 새 SIM PIN을 확인하세요."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}other{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"SIM 카드의 PIN 코드를 입력하세요"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"첫 번째 SIM 카드 슬롯"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"두 번째 SIM 카드 슬롯"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"<xliff:g id="CARRIER">%1$s</xliff:g>의 모바일 데이터를 사용하시겠습니까?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"잠금 화면의 위젯"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"즐겨 찾는 위젯에 액세스하려면 잠금 화면에서 왼쪽으로 스와이프하세요. \n\n위젯을 사용하여 앱을 열려면 본인 인증을 해야 합니다. 또한 누구나 위젯을 볼 수 있다는 점에 유의해야 합니다."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"베타"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"자동으로 표시되는 경우"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"사용 안함"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"충전 중"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"똑바로 세워져 있고 충전 중일 때"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"도킹 및 충전 중일 때"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"무선 충전으로 제한"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN"</string>
     <string name="apn_edit" msgid="2003683641840248741">"액세스 포인트 수정"</string>
     <string name="apn_add" msgid="9069613192201630934">"액세스 포인트 추가"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"저장된 기기"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"보청기 제어"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"소리"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"미디어"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"알림"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"청각 보조 기기를 통해 소리 재생"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"기기 스피커를 통해 소리가 재생됩니다."</string>
@@ -3994,7 +3986,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"이 규칙에서 제외되는 앱이 없습니다"</string>
     <string name="live_notifications" msgid="4650406646292963831">"실시간 알림"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"실시간 업데이트"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"상태 표시줄 및 잠금 화면에 시간에 민감한 진행 중 알림 표시"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"상태 표시줄 및 잠금 화면에 실시간 업데이트 알림 표시"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"대화창"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"대화창"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"이 대화를 대화창으로 표시"</string>
@@ -4476,7 +4468,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"권한 제거, 임시 파일 삭제, 알림 중지, 앱 보관처리"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"작업 연속성"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"앱 작업"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"다른 기기에서 중단한 부분부터 이어서 계속하세요"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"다른 기기에서 중단한 부분부터 이어서 계속하기"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"모든 앱"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"설치된 앱"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"인스턴트 앱"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"기기 세부정보"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"이 기기에 액세스할 수 있는 앱"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"이 기기에 액세스할 수 있는 앱이 없습니다"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g>의 <xliff:g id="DEVICE_NAME">%2$s</xliff:g> 액세스 권한 삭제"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"백그라운드 확인"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"화면의 텍스트 사용"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"지원 앱이 화면의 텍스트 콘텐츠를 사용하도록 허용합니다."</string>
@@ -4633,8 +4624,8 @@
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"모든 파일 관리 허용"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"앱이 이 기기 또는 연결된 모든 저장장치에 있는 파일을 모두 읽고 수정하고 삭제하도록 허용합니다. 권한을 부여하면 앱이 나에게 명시적으로 알리지 않고도 파일에 액세스할 수 있습니다."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"모든 파일에 액세스 가능"</string>
-    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"화면 자동화"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"이 앱은 사용자가 작업을 완료할 수 있도록 돕기 위해 앱이 백그라운드에 있는 경우에도 다른 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
+    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"스마트 화면 비서"</string>
+    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"이 앱에서 사용자가 작업을 완료하도록 돕기 위해 앱이 백그라운드에 있는 경우에도 다른 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g>에서 사용자가 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"권한에서 &lt;strong&gt;항상 허용&lt;/strong&gt;을 선택한 앱이 여기에 표시됩니다. &lt;strong&gt;이번만 허용&lt;/strong&gt;을 선택했거나 허용하지 않은 앱은 표시되지 않습니다."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"스마트 화면 비서를 허용하지 않더라도 <xliff:g id="ID_1">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="ID_2">%1$s</xliff:g>에 연결된 앱과 상호작용할 수 있습니다."</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"연결되지 않음"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"연결되지 않음"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g>개의 앱이 설치됨"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> 사용 - <xliff:g id="FREE_SPACE">%2$s</xliff:g> 사용 가능"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"어두운 테마, 글꼴 크기, 밝기"</string>
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> 중 평균 <xliff:g id="USED_MEMORY">%1$s</xliff:g> 사용됨"</string>
@@ -6268,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"앱에서 인간 인터페이스 기기(HID)를 검색하도록 허용"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"액세스를 허용하면 악성 앱이 HID를 재프로그래밍하여 시스템을 손상시킬 수 있습니다. 예를 들어 시스템이 닫혀 있을 때 앱이 키보드 또는 마우스 입력을 시뮬레이션하여 시스템을 제어할 수 있습니다. 액세스를 허용할 때는 신뢰할 수 있는 앱인지 확인하세요."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, 인간, 액세스, 기기"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

@@ -1456,10 +1456,8 @@
     <string name="blur_switch" msgid="1391073945502754948">"Smanji efekte zamućenja"</string>
     <string name="blur_switch_summary" msgid="5025895302219948597">"Omogućuje lakši pregled pozadina i ploča"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Privremeno onemogućeno zbog štednje baterije"</string>
-    <!-- no translation found for low_light_display_behavior_main_switch_title (6496618581758790862) -->
-    <skip />
-    <!-- no translation found for low_light_display_behavior_subtitle (7210662444463577132) -->
-    <skip />
+    <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Koristi način rada u uvjetima slabog osvjetljenja"</string>
+    <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Odaberite što prikazati u načinu rada u uvjetima slabog osvjetljenja"</string>
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Sat u uvjetima slabog osvjetljenja"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Uključeno / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Isključeno"</string>
@@ -1529,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ponovno unesite PIN za SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-ovi se ne podudaraju. Potvrdite novi PIN za SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Pogrešan PIN. Preostao je # pokušaj.}one{Pogrešan PIN. Preostao je # pokušaj.}few{Pogrešan PIN. Preostala su # pokušaja.}other{Pogrešan PIN. Preostalo je # pokušaja.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"Unesite PIN kôd za SIM karticu"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prvi utor za SIM karticu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Drugi utor za SIM karticu"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Želite li koristiti <xliff:g id="CARRIER">%1$s</xliff:g> za mobilne podatke?"</string>
@@ -1667,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"Widgeti na zaključanom zaslonu"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"Da biste pristupili omiljenim widgetima, prijeđite prstom ulijevo na zaključanom zaslonu. \n\nKad aplikaciju otvorite pomoću widgeta, trebat ćete potvrditi svoj identitet. Također napominjemo da svatko može vidjeti widgete."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"Beta"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"Kada automatski prikazati"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"Nikad"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"Tijekom punjenja"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"Tijekom punjenja u uspravnom položaju"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"Na priključnoj stanici i tijekom punjenja"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"Ograniči na bežično punjenje"</string>
     <string name="apn_settings" msgid="4295467389400441299">"APN-ovi"</string>
     <string name="apn_edit" msgid="2003683641840248741">"Uredite pristupnu točku"</string>
     <string name="apn_add" msgid="9069613192201630934">"Dodajte pristupnu točku"</string>
@@ -2749,8 +2742,7 @@
     <string name="accessibility_hearing_device_saved_title" msgid="7573926212664909296">"Spremljeni uređaji"</string>
     <string name="accessibility_hearing_device_control" msgid="2661965917013100611">"Kontrole slušnih uređaja"</string>
     <string name="accessibility_hearing_device_routing_title" msgid="6091797237224624114">"Zvukovi"</string>
-    <!-- no translation found for accessibility_hearing_device_media_routing_title (759291135082668228) -->
-    <skip />
+    <string name="accessibility_hearing_device_media_routing_title" msgid="759291135082668228">"Mediji"</string>
     <string name="accessibility_hearing_device_notification_routing_title" msgid="793772286292835373">"Obavijesti"</string>
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Zvukovi će se reproducirati putem slušnih uređaja"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Zvukovi će se reproducirati putem zvučnika uređaja"</string>
@@ -4580,8 +4572,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Pojedinosti o uređaju"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplikacije koje mogu pristupiti ovom uređaju"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"Nema aplikacija koje mogu pristupiti ovom uređaju"</string>
-    <!-- no translation found for usb_device_details_remove_device_access_permission_for_app (7262430525693606784) -->
-    <skip />
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"Uklonite dopuštenje za pristup uređaju <xliff:g id="DEVICE_NAME">%2$s</xliff:g> za aplikaciju <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"Provjera u pozadini"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"Koristi tekst sa zaslona"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"Dopustite aplikaciji za pomoć da pristupa sadržaju zaslona kao tekstu"</string>
@@ -4697,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"Nije povezano"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Nije povezana"</string>
     <string name="apps_summary" msgid="4007416751775414252">"Broj instaliranih aplikacija: <xliff:g id="COUNT">%1$d</xliff:g>"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> iskorišteno – <xliff:g id="FREE_SPACE">%2$s</xliff:g> slobodno"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tamna tema, veličina fonta, svjetlina"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Iskorišteno je prosječno <xliff:g id="USED_MEMORY">%1$s</xliff:g> od <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g>"</string>
@@ -6269,4 +6258,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Dopusti aplikaciji da otkrije ljudska sučelja (HID-ove)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ako dopustite pristup, zlonamjerne aplikacije mogu reprogramirati vaše HID-ove kako bi ugrozile vaš sustav. Na primjer, aplikacije mogu simulirati unose s tipkovnice ili miša kako bi upravljale vašim sustavom kad nije otvoren. Prije nego što dopustite pristup, provjerite radi li se o pouzdanim aplikacijama."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, čovjek, pristup, uređaj"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>

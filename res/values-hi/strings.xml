@@ -1403,10 +1403,10 @@
     <string name="dark_ui_activation_on_auto" msgid="4824339634784765049">"सूर्योदय तक के लिए चालू करें"</string>
     <string name="dark_ui_activation_off_auto" msgid="9136717444658505208">"सूर्यास्त तक के लिए बंद करें"</string>
     <string name="dark_ui_title" msgid="3373976268671557416">"गहरे रंग वाला मोड"</string>
-    <string name="dark_ui_auto_mode_title" msgid="9027528859262295099">"शेड्यूल करें"</string>
+    <string name="dark_ui_auto_mode_title" msgid="9027528859262295099">"शेड्यूल"</string>
     <string name="dark_ui_auto_mode_never" msgid="3980412582267787662">"कोई नहीं"</string>
     <string name="dark_ui_auto_mode_auto" msgid="6658909029498623375">"सूर्यास्त से सूर्योदय तक"</string>
-    <string name="dark_ui_auto_mode_custom" msgid="3800138185265182170">"अपने हिसाब से समय सेट करें"</string>
+    <string name="dark_ui_auto_mode_custom" msgid="3800138185265182170">"तय किए गए समय पर सेट हो जाए"</string>
     <string name="dark_ui_auto_mode_custom_bedtime" msgid="8465023741946439266">"सोने के समय चालू होती है"</string>
     <string name="dark_ui_status_title" msgid="3505119141437774329">"स्थिति"</string>
     <string name="dark_ui_summary_off_auto_mode_never" msgid="5828281549475697398">"कभी भी अपने-आप चालू नहीं होगी"</string>
@@ -1527,7 +1527,8 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"अपने सिम का पिन फिर से डालें"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"पिन मेल नहीं खा रहे हैं. सिम के नए पिन की पुष्टि करें."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{डाला गया पिन गलत है. आपके पास # मौका और बचा है.}one{डाला गया पिन गलत है. आपके पास # मौका और बचा है.}other{डाला गया पिन गलत है. आपके पास # मौके और बचे हैं.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="7302389904411211171">"सिम कार्ड के लिए पिन कोड डालें"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"पहला सिम कार्ड स्लॉट"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"दूसरा सिम कार्ड स्लॉट"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"मोबाइल डेटा के लिए <xliff:g id="CARRIER">%1$s</xliff:g> का इस्तेमाल करें?"</string>
@@ -1665,12 +1666,6 @@
     <string name="widgets_on_lockscreen_title" msgid="6979558402208585885">"लॉक स्क्रीन पर विजेट"</string>
     <string name="widgets_on_lockscreen_footer" msgid="4167358720910932731">"अपने पसंदीदा विजेट ऐक्सेस करने के लिए, लॉक स्क्रीन पर बाईं ओर स्वाइप करें. \n\nकिसी विजेट का इस्तेमाल करके कोई ऐप्लिकेशन खोलने के लिए, आपको अपनी पहचान की पुष्टि करनी होगी. साथ ही, इस बात का ध्यान रखें कि कोई भी व्यक्ति विजेट देख सकता है."</string>
     <string name="settings_beta_tag" msgid="8646243453760353582">"बीटा"</string>
-    <string name="when_to_auto_show_hubmode_title" msgid="2307148913387518369">"विजेट कब अपने-आप दिखें"</string>
-    <string name="when_to_show_hubmode_never" msgid="976644329215156021">"कभी नहीं"</string>
-    <string name="when_to_show_hubmode_charging" msgid="1874391105066805128">"चार्ज करते समय"</string>
-    <string name="when_to_show_hubmode_charging_and_upright" msgid="537039046490426922">"जब डिवाइस सीधा रखा हो और चार्ज हो रहा हो"</string>
-    <string name="when_to_show_hubmode_docked" msgid="8876633401873168284">"जब टैबलेट डॉक से जुड़ा हुआ हो और चार्ज हो रहा हो"</string>
-    <string name="hub_restrict_to_wireless_charging_title" msgid="2234080978449692163">"सिर्फ़ वायरलेस चार्जिंग के दौरान दिखें"</string>
     <string name="apn_settings" msgid="4295467389400441299">"एपीएन"</string>
     <string name="apn_edit" msgid="2003683641840248741">"ऐक्सेस पॉइंट में बदलाव करें"</string>
     <string name="apn_add" msgid="9069613192201630934">"ऐक्सेस पॉइंट जोड़ें"</string>
@@ -2932,7 +2927,7 @@
     <string name="history_details_title" msgid="8628584613889559355">"इतिहास विवरण"</string>
     <string name="advanced_battery_preference_title" msgid="3790901207877260883">"बैटरी खर्च"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"पिछले 24 घंटों में हुए इस्तेमाल की जानकारी"</string>
-    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"पूरा चार्ज होने के बाद से बैटरी खर्च"</string>
+    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"पूरी चार्ज होने के बाद से खर्च हुई बैटरी"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
@@ -3046,7 +3041,7 @@
     <string name="battery_percentage_description" msgid="2321465139126125541">"स्टेटस बार में दिखाएं कि कितने प्रतिशत बैटरी बची है"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"पूरी तरह से चार्ज होने के बाद से लेकर अब तक बैटरी का लेवल"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"पिछले 24 घंटों में बैटरी लेवल की जानकारी"</string>
-    <string name="battery_app_usage" msgid="8976453608783133770">"पिछली बार पूरी तरह चार्ज होने के बाद से अब तक, ऐप्लिकेशन के इस्तेमाल में खर्च हुई बैटरी"</string>
+    <string name="battery_app_usage" msgid="8976453608783133770">"डिवाइस पूरा चार्ज होने के बाद से अब तक, ऐप्लिकेशन के इस्तेमाल में खर्च हुई बैटरी"</string>
     <string name="battery_app_usage_for_past_24" msgid="1234770810563940656">"पिछले 24 घंटों में, ऐप्लिकेशन ने कितनी बैटरी इस्तेमाल की"</string>
     <string name="battery_system_usage" msgid="1395943945140097585">"पिछली बार पूरी तरह चार्ज होने के बाद से अब तक, सिस्टम के इस्तेमाल में खर्च हुई बैटरी"</string>
     <string name="battery_system_usage_for_past_24" msgid="3341520273114616263">"पिछले 24 घंटों में, सिस्टम ने कितनी बैटरी इस्तेमाल की"</string>
@@ -3791,7 +3786,7 @@
     <string name="sim_ringtone_title" msgid="5253365736568657674">"रिंगटोन"</string>
     <string name="ringtone_title" msgid="3271453110387368088">"फ़ोन की रिंगटोन"</string>
     <string name="notification_ringtone_title" msgid="6924501621312095512">"सूचना की डिफ़ॉल्ट आवाज़"</string>
-    <string name="notification_unknown_sound_title" msgid="1319708450698738980">"ऐप की ओर से दी जाने वाली ध्वनि"</string>
+    <string name="notification_unknown_sound_title" msgid="1319708450698738980">"ऐप की ओर से दी जाने वाली आवाज़"</string>
     <string name="notification_sound_default" msgid="8630353701915294299">"सूचना की डिफ़ॉल्ट आवाज़"</string>
     <string name="alarm_ringtone_title" msgid="6680761007731764726">"अलार्म की डिफ़ॉल्ट आवाज़"</string>
     <string name="vibrate_when_ringing_option_ramping_ringer" msgid="2798848945803840348">"पहले वाइब्रेट हो, फिर धीरे-धीरे घंटी बजे"</string>
@@ -4206,7 +4201,7 @@
     <string name="app_notification_fsi_permission_title" msgid="2260977598430154428">"फ़ुल-स्क्रीन पर सूचनाएं दिखाने की अनुमति दें"</string>
     <string name="app_notification_fsi_permission_summary" msgid="7673487977631068039">"डिवाइस के लॉक होने पर, सूचनाओं को फ़ुल स्क्रीन पर दिखाने की अनुमति दें"</string>
     <string name="notification_badge_title" msgid="6854537463548411313">"\'सूचनाएं बताने वाला डॉट\' सुविधा चालू करें"</string>
-    <string name="notification_channel_badge_title" msgid="6505542437385640049">"सूचनाओं वाला डॉट दिखाएं"</string>
+    <string name="notification_channel_badge_title" msgid="6505542437385640049">"सूचनाएं बताने वाला डॉट दिखाएं"</string>
     <string name="app_notification_override_dnd_title" msgid="3769539356442226691">"\'परेशान न करें\' मोड को बायपास करें"</string>
     <string name="app_notification_override_dnd_summary" msgid="4894641191397562920">"\'परेशान न करें\' मोड चालू होने पर भी ये सूचनाएं दिखाना जारी रखें"</string>
     <string name="app_notification_visibility_override_title" msgid="7778628150022065920">"लॉक स्क्रीन पर दिखाएं"</string>
@@ -4633,7 +4628,7 @@
     <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"यह ऐप्लिकेशन, अन्य ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख पाएगा और उससे इंटरैक्ट कर पाएगा, ताकि आपको टास्क पूरे करने में मदद मिल सके. ऐसा तब भी होगा, जब ऐप्लिकेशन बैकग्राउंड में चल रहे हों."</string>
     <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g>, उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख सकता है और उससे इंटरैक्ट कर सकता है जिन्हें आपने टास्क पूरा करने में मदद करने की अनुमति दी है."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"जिन ऐप्लिकेशन के लिए आपने अनुमतियों में &lt;strong&gt;हमेशा के लिए अनुमति दें&lt;/strong&gt; को चुना है वे यहां दिखते हैं. जिन ऐप्लिकेशन के लिए आपने &lt;strong&gt;सिर्फ़ इस बार अनुमति दें&lt;/strong&gt; को चुना है या अनुमति नहीं दी है वे नहीं दिखते."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"अगर स्क्रीन ऑटोमेशन की अनुमति नहीं दी जाती है, तो <xliff:g id="ID_1">%1$s</xliff:g> अब भी उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
+    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"स्क्रीन ऑटोमेशन की अनुमति नहीं मिलने के बाद भी, <xliff:g id="ID_1">%1$s</xliff:g> उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"इस स्क्रीन से किसी ऐप्लिकेशन को हटाने पर, <xliff:g id="ID_1">%1$s</xliff:g> अब भी उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ऐप्लिकेशन को अन्य ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट के साथ इंटरैक्ट करके, टास्क पूरे करने में आपकी मदद करने की अनुमति दें"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ऐप्लिकेशन को स्क्रीन पर मौजूद कॉन्टेंट देखने और उससे इंटरैक्ट करने की अनुमति दें. इससे आपको टास्क पूरे करने में मदद मिलेगी"</string>
@@ -4693,8 +4688,6 @@
     <string name="disconnected" msgid="3469373726996129247">"कनेक्ट नहीं है"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"कनेक्ट नहीं है"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> ऐप्‍स इंस्‍टॉल किए गए हैं"</string>
-    <!-- no translation found for storage_percentage_format (420113039071073589) -->
-    <skip />
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> स्टोरेज का इस्तेमाल किया गया - <xliff:g id="FREE_SPACE">%2$s</xliff:g> खाली है"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"गहरे रंग वाली थीम, फ़ॉन्ट का साइज़, स्क्रीन की रोशनी"</string>
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> में से <xliff:g id="USED_MEMORY">%1$s</xliff:g> स्टोरेज का औसत इस्तेमाल किया गया"</string>
@@ -5015,7 +5008,7 @@
     <string name="fingerprint_swipe_for_notifications_title" msgid="2271217256447175017">"सूचनाओं के लिए फ़िंगरप्रिंट स्वाइप करें"</string>
     <string name="fingerprint_gesture_screen_title" msgid="9086261338232806522">"फ़िंगरप्रिंट स्वाइप करें"</string>
     <string name="fingerprint_swipe_for_notifications_suggestion_title" msgid="2956636269742745449">"झटपट सूचनाएं देखें"</string>
-    <string name="gesture_setting_on" msgid="3223448394997988591">"चालू"</string>
+    <string name="gesture_setting_on" msgid="3223448394997988591">"चालू है"</string>
     <string name="gesture_setting_off" msgid="3444029475726294919">"बंद"</string>
     <string name="oem_unlock_enable_disabled_summary_bootloader_unlocked" msgid="65713754674288193">"बूटलोडर पहले से ही अनलाॅक किया हुआ है"</string>
     <string name="oem_unlock_enable_disabled_summary_connectivity_or_locked" msgid="7425519481227423860">"इंटरनेट से जोड़ें या मोबाइल सेवा देने वाली कंपनी से संपर्क करें"</string>
@@ -5324,7 +5317,7 @@
     <string name="default_for_mobile_data" msgid="3725773640392315626">"मोबाइल डेटा के लिए डिफ़ॉल्ट"</string>
     <string name="mobile_data_active" msgid="8683694456401350210">"मोबाइल डेटा चालू है"</string>
     <string name="mobile_data_off" msgid="2702029611959308269">"मोबाइल डेटा बंद है"</string>
-    <string name="subscription_available" msgid="2659722770210403365">"उपलब्ध"</string>
+    <string name="subscription_available" msgid="2659722770210403365">"उपलब्ध है"</string>
     <string name="mobile_network_list_add_more" msgid="5076722903436552813">"सिम जोड़ें"</string>
     <string name="mobile_network_active_sim" msgid="6397581267971410039">"चालू / सिम"</string>
     <string name="mobile_network_inactive_sim" msgid="5829757490580409899">"बंद / सिम"</string>
@@ -5877,7 +5870,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"फ़िंगरप्रिंट सेंसर"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"फ़्लैश के साथ मिलने वाली सूचनाएं"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"फ़्लैश के साथ मिलने वाली सूचनाओं की जानकारी"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"बंद है / सूचनाओं और अलार्म का अलर्ट, कैमरे या स्क्रीन के फ़्लैश से पाएं"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"बंद है / सूचनाओं और अलार्म के अलर्ट, कैमरे या स्क्रीन के फ़्लैश से पाएं"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"चालू है / सूचनाओं और अलार्म के लिए, स्क्रीन के फ़्लैश या कैमरे की सुविधा चालू करें"</string>
     <string name="flash_notifications_intro" msgid="8409873413480928249">"सूचनाएं मिलने या अलार्म बजने पर कैमरे की लाइट या स्क्रीन फ़्लैश होगी"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"सूचनाएं मिलने या अलार्म बजने पर स्क्रीन का फ़्लैश चालू होने की सुविधा पाएं"</string>
@@ -6201,7 +6194,7 @@
     <string name="safety_center_app_data_sharing_updates_search_terms" msgid="2041373488015575634">"डेटा, डेटा शेयर करना, डेटा शेयर करने से जुड़े अपडेट, जगह की जानकारी का डेटा शेयर करने से जुड़े अपडेट, शेयर करना"</string>
     <string name="safety_center_permission_usage_search_terms" msgid="3015527940068111714">"प्राइवसी, प्राइवसी डैशबोर्ड"</string>
     <string name="safety_center_private_space_search_terms" msgid="6748750858253093118">"प्राइवेट स्पेस"</string>
-    <string name="safety_center_issues_banner_group_expandable_title" msgid="3710448986851994773">"ज़्यादा चेतावनियां"</string>
+    <string name="safety_center_issues_banner_group_expandable_title" msgid="3710448986851994773">"और चेतावनियां"</string>
     <string name="safety_center_issues_banner_group_collapsible_title" msgid="7634388110493742279">"कम सूचनाएं"</string>
     <string name="safety_center_dismissed_issues_subsection_title" msgid="3097430988082288937">"खारिज की गई चेतावनियां"</string>
     <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"खारिज की गई सूचनाओं को छोटा करें"</string>
@@ -6264,4 +6257,12 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ऐप्लिकेशन को ह्यूमन इंटरफ़ेस डिवाइसों को (एचआईडी) खोजने की अनुमति दें"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"एचआईडी का ऐक्सेस देने पर, नुकसान पहुंचाने वाले ऐप्लिकेशन आपके सिस्टम को नुकसान पहुंचाने के लिए, एचआईडी फिर से प्रोग्राम कर सकते हैं. उदाहरण के लिए, ऐप्लिकेशन आपके कीबोर्ड या माउस इनपुट को सिम्युलेट करके, सिस्टम को कंट्रोल कर सकते हैं, भले ही ऐप्लिकेशन खुले न हों. ऐक्सेस की अनुमति देते समय, यह पक्का करें कि आपको ऐप्लिकेशन पर भरोसा हो."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"एचआईडी, ह्यूमन, ऐक्सेस, डिवाइस"</string>
+    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
+    <skip />
+    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
+    <skip />
 </resources>
