@@ -23,7 +23,7 @@ import android.telephony.SubscriptionManager
 import android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID
 import android.telephony.TelephonyManager
 import androidx.test.core.app.ApplicationProvider
-import com.android.settings.R
+import com.android.settings.testutils.ResourcesUtils
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
@@ -129,7 +129,8 @@ class MobileNetworkDataTest {
         val imeiInfoData = mobileNetworkData.imeiInfoDataFlow.value
         assertThat(imeiInfoData.isAvailable).isTrue()
         assertThat(imeiInfoData.imeiData?.imei).isEqualTo(IMEI_1)
-        assertThat(imeiInfoData.title).isEqualTo(context.getString(R.string.status_imei))
+        val expectedTitle = ResourcesUtils.getResourcesString(context, "status_imei")
+        assertThat(imeiInfoData.title).isEqualTo(expectedTitle)
         assertThat(imeiInfoData.summary.toString()).isEqualTo(IMEI_1)
     }
 
@@ -146,7 +147,8 @@ class MobileNetworkDataTest {
         delay(500)
 
         val imeiInfoData = mobileNetworkData.imeiInfoDataFlow.value
-        assertThat(imeiInfoData.title).isEqualTo(context.getString(R.string.imei_multi_sim, 1))
+        val expectedTitle = ResourcesUtils.getResourcesString(context, "imei_multi_sim", 1)
+        assertThat(imeiInfoData.title).isEqualTo(expectedTitle)
         assertThat(imeiInfoData.imeiData?.imei).isEqualTo(IMEI_1)
     }
 
