@@ -84,6 +84,7 @@ class NightDisplayApiScreen :
             purpose = R.string.night_display_temperature_purpose,
             type = PercentageInt,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             preconditions(R.string.night_display_temperature_preconditions) {
                 if (context.colorDisplayManager.isNightDisplayActivated) {
                     Allowed
@@ -113,6 +114,7 @@ class NightDisplayApiScreen :
                     description = R.string.night_display_auto_mode_description_purpose,
                 ),
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 permissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
                 execute { context.getNightDisplayAutoMode() }
@@ -144,6 +146,7 @@ class NightDisplayApiScreen :
             purpose = R.string.night_display_custom_start_time_purpose,
             type = TimeOfDay,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             preconditions(R.string.night_display_custom_start_end_times_preconditions) {
                 if (context.getNightDisplayAutoMode() == NightDisplayAutoMode.CUSTOM_TIME) {
                     Allowed
@@ -171,6 +174,7 @@ class NightDisplayApiScreen :
             purpose = R.string.night_display_custom_end_time_purpose,
             type = TimeOfDay,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             preconditions(R.string.night_display_custom_start_end_times_preconditions) {
                 if (context.getNightDisplayAutoMode() == NightDisplayAutoMode.CUSTOM_TIME) {
                     Allowed

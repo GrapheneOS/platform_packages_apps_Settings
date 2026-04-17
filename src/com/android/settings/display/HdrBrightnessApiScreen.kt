@@ -22,6 +22,7 @@ import com.android.settings.R
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -59,6 +60,7 @@ class HdrBrightnessApiScreen :
             purpose = R.string.hdr_brightness_enabled_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { context.isHdrBrightnessEnabled() } }
 
             set {
@@ -78,6 +80,7 @@ class HdrBrightnessApiScreen :
             purpose = R.string.hdr_brightness_boost_level_purpose,
             type = PercentageInt,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             preconditions(R.string.hdr_brightness_boost_level_preconditions) {
                 if (context.isHdrBrightnessEnabled()) {
                     Allowed

@@ -22,6 +22,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.dream.DreamBackend
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -115,6 +116,7 @@ class DreamSettingsApiScreen :
             purpose = R.string.when_to_dream_purpose,
             type = WhenToDreamType,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             preconditions(R.string.when_to_dream_preconditions) {
                 if (context.resources.getBoolean(
                         com.android.internal.R.bool.config_dreamsShowWhenToDreamSetting)

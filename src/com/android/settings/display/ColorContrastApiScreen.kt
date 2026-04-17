@@ -22,6 +22,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
@@ -49,6 +50,7 @@ class ColorContrastApiScreen :
                 ),
             purpose = R.string.color_contrast_selector_preference_purpose,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     SettingsSecureStore.get(context).getFloat(CONTRAST_LEVEL)?.let { contrast ->

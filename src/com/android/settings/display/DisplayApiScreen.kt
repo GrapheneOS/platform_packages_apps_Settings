@@ -24,6 +24,7 @@ import com.android.settings.DisplaySettings
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -66,6 +67,7 @@ class DisplayApiScreen :
             purpose = R.string.display_settings_api_screen_brightness_level_purpose,
             type = PercentageInt,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             preconditions(R.string.brightness_level_preconditions) {
                 if (context.isBrightnessLevelSettingsAvailable) {
                     Allowed

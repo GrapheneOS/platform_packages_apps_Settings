@@ -97,7 +97,7 @@ class AppDataUsageScreenApi :
             purpose = R.string.app_unrestricted_mobile_data_usage_switch_purpose,
             type = AnyBoolean,
         ) {
-            //not reviewed by security & privacy
+            sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             preconditions(R.string.app_unrestricted_mobile_data_usage_switch_preconditions) {
                 val packageName =
                     getPackageName()

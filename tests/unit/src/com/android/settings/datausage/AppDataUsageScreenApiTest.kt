@@ -208,7 +208,7 @@ class AppDataUsageScreenApiTest {
         val preference =
             screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
 
-        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.DO_NOT_EXPOSE)
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.DEEP_LINK_ONLY)
     }
 
     @Test
