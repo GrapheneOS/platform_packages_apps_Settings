@@ -44,7 +44,6 @@ import android.hardware.biometrics.BiometricConstants;
 import android.hardware.biometrics.BiometricManager;
 import android.hardware.biometrics.BiometricPrompt;
 import android.hardware.biometrics.BiometricPrompt.AuthenticationCallback;
-import android.hardware.biometrics.Flags;
 import android.hardware.biometrics.PromptInfo;
 import android.os.Bundle;
 import android.os.Handler;
@@ -396,16 +395,11 @@ public class ConfirmDeviceCredentialActivity extends FragmentActivity {
                 setBiometricPromptPropertiesForPrivateProfile(promptInfo);
                 showBiometricPrompt(promptInfo, effectiveUserId);
                 launchedBiometric = true;
-            } else if (Flags.privateSpaceBp()) {
+            } else {
                 promptInfo.setAuthenticators(BiometricManager.Authenticators.DEVICE_CREDENTIAL);
                 setBiometricPromptPropertiesForPrivateProfile(promptInfo);
                 showBiometricPrompt(promptInfo, mUserId);
                 launchedBiometric = true;
-            } else {
-                // TODO(b/376328272): Remove custom private space behavior
-                mDetails = Utils.getConfirmCredentialStringForUser(this, mUserId, credentialType);
-                showConfirmCredentials();
-                launchedCDC = true;
             }
         } else {
             if (isBiometricAllowed(effectiveUserId, mUserId)) {
