@@ -19,14 +19,11 @@ import android.app.Application
 import android.app.KeyguardManager
 import android.app.settings.SettingsEnums.ACTION_SUPERVISION_SET_UP_PIN_ENTRY
 import android.app.supervision.SupervisionManager
-import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import android.content.pm.UserInfo
 import android.os.UserManager
 import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
@@ -140,26 +137,6 @@ class SupervisionSetUpPinPreferenceTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_PARENT_APPROVAL_FOR_PIN_SETUP)
-    fun onPreferenceClick_launchesPinSetupFlowIntent() {
-        ActivityScenario.launch(EmptyFragmentActivity::class.java).use { scenario ->
-            scenario.onActivity { activity ->
-                val widget: Preference = supervisionSetUpPinPreference.createAndBindWidget(activity)
-
-                val result = supervisionSetUpPinPreference.onPreferenceClick(widget)
-
-                assertThat(result).isTrue()
-                val intent = shadowOf(activity).nextStartedActivity
-                assertThat(intent.component?.className)
-                    .isEqualTo(SetupSupervisionActivity::class.java.name)
-
-                verify(mockConfirmCredentialsLauncher, never()).launch(any())
-            }
-        }
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PARENT_APPROVAL_FOR_PIN_SETUP)
     fun onPreferenceClick_hasOtherApprovalMethods_launchesCredentialIsConfirmed() {
         val expectedIntent = mock<Intent>()
         whenever(mockSupervisionManager.createConfirmSupervisionCredentialsIntent())
@@ -176,7 +153,6 @@ class SupervisionSetUpPinPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PARENT_APPROVAL_FOR_PIN_SETUP)
     fun onPreferenceClick_noOtherApprovalMethods_launchesPinSetupFlowIntent() {
         whenever(mockSupervisionManager.createConfirmSupervisionCredentialsIntent())
             .thenReturn(null)
