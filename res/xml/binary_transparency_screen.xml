@@ -19,7 +19,11 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:title="@string/binary_transparency_title">
 
-  <!-- TODO(b/498739337): Add illustration here. -->
+  <com.android.settingslib.widget.IllustrationPreference
+      android:key="abt_illustration_preference_key"
+      android:selectable="false"
+      app:lottie_rawRes="@drawable/binary_transparency_illustration" />
+
   <!-- TODO(b/498739337): Add status card here. -->
   <PreferenceCategory
       android:key="abt_expandable_preference_category"
