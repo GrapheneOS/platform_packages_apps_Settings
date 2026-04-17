@@ -74,6 +74,12 @@ public class AiCategoryPreferenceControllerTest {
     }
 
     @Test
+    public void testIsAvailable_noCrashIfWrongPackage() {
+        mController.onResume(null, null, null, null, null, null, null);
+        assertThat(mController.isAvailable()).isFalse();
+    }
+
+    @Test
     public void testIsAvailable_notIfAppBlocked() {
         NotificationBackend.AppRow appRow = new NotificationBackend.AppRow();
         appRow.banned = true;
