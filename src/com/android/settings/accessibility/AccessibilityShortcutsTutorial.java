@@ -17,7 +17,6 @@
 package com.android.settings.accessibility;
 
 import static android.provider.Settings.Secure.ACCESSIBILITY_BUTTON_MODE_FLOATING_MENU;
-import static android.provider.Settings.Secure.ACCESSIBILITY_BUTTON_MODE_GESTURE;
 import static android.view.View.GONE;
 import static android.view.View.VISIBLE;
 
@@ -294,7 +293,7 @@ public final class AccessibilityShortcutsTutorial {
             @NonNull Context context, @UserShortcutType int shortcutType, int buttonMode) {
         return switch (shortcutType) {
             case HARDWARE -> context.getText(R.string.accessibility_tutorial_dialog_title_volume);
-            case SOFTWARE -> getSoftwareTitle(context, buttonMode);
+            case SOFTWARE -> context.getText(R.string.accessibility_tutorial_dialog_title_button);
             case GESTURE -> context.getText(R.string.accessibility_tutorial_dialog_title_gesture);
             case TRIPLETAP -> context.getText(R.string.accessibility_tutorial_dialog_title_triple);
             case QUICK_SETTINGS -> context.getText(
@@ -388,12 +387,6 @@ public final class AccessibilityShortcutsTutorial {
 
     private static View createSoftwareImage(Context context, int buttonMode) {
         return switch(buttonMode) {
-            case ACCESSIBILITY_BUTTON_MODE_GESTURE ->
-                    createIllustrationView(context,
-                            AccessibilityUtil.isTouchExploreEnabled(context)
-                                    ? R.drawable
-                                    .accessibility_shortcut_type_gesture_touch_explore_on
-                                    : R.drawable.accessibility_shortcut_type_gesture);
             case ACCESSIBILITY_BUTTON_MODE_FLOATING_MENU ->
                 createIllustrationViewWithImageRawResource(
                         context, R.raw.accessibility_shortcut_type_fab);
@@ -402,20 +395,10 @@ public final class AccessibilityShortcutsTutorial {
         };
     }
 
-    private static CharSequence getSoftwareTitle(Context context, int buttonMode) {
-        return context.getText(buttonMode == ACCESSIBILITY_BUTTON_MODE_GESTURE
-                ? R.string.accessibility_tutorial_dialog_title_gesture
-                : R.string.accessibility_tutorial_dialog_title_button);
-    }
-
     private static CharSequence getSoftwareInstruction(Context context, int buttonMode) {
         return switch(buttonMode) {
             case ACCESSIBILITY_BUTTON_MODE_FLOATING_MENU -> context.getText(
                     R.string.accessibility_tutorial_dialog_message_floating_button);
-            case ACCESSIBILITY_BUTTON_MODE_GESTURE -> StringUtil.getIcuPluralsString(
-                    context,
-                    AccessibilityUtil.isTouchExploreEnabled(context) ? 3 : 2,
-                    R.string.accessibility_tutorial_dialog_gesture_shortcut_instruction);
             default -> getSoftwareInstructionWithIcon(context,
                     context.getText(R.string.accessibility_tutorial_dialog_message_button));
         };
