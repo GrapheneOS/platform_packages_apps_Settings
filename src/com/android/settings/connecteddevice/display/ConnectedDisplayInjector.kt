@@ -127,20 +127,28 @@ open class ConnectedDisplayInjector(open val context: Context) {
         display: Display,
         isEnabled: DisplayIsEnabled,
         isConnectedDisplay: Boolean,
-    ): DisplayDevice =
-        DisplayDevice(
+    ): DisplayDevice {
+        val displayInfo = DisplayInfo()
+        display.getDisplayInfo(displayInfo)
+        val supportedModes = displayInfo.supportedModes.asList()
+        return DisplayDevice(
             display.displayId,
-            display.uniqueId ?: "",
-            display.name,
-            getDisplayMode(display),
-            display.supportedModes.asList(),
+            displayInfo.uniqueId ?: "",
+            displayInfo.name ?: "",
+            getDisplayMode(display, displayInfo, supportedModes),
+            supportedModes,
             isEnabled,
             isConnectedDisplay,
-            display.rotation,
-            display.supportedModes.any { !it.supportedHdrTypes.isEmpty() },
+            displayInfo.rotation,
+            supportedModes.any { !it.supportedHdrTypes.isEmpty() },
         )
+    }
 
-    private fun getDisplayMode(display: Display): Display.Mode {
+    private fun getDisplayMode(
+        display: Display,
+        displayInfo: DisplayInfo,
+        supportedModes: List<Display.Mode>,
+    ): Display.Mode {
         val userPreferredMode = display.userPreferredDisplayMode
         if (userPreferredMode != null && (userPreferredMode.flags and FLAG_SIZE_OVERRIDE) != 0) {
             return userPreferredMode
@@ -149,17 +157,18 @@ open class ConnectedDisplayInjector(open val context: Context) {
             userPreferredMode != null &&
                 (userPreferredMode.flags and FLAG_ANISOTROPY_CORRECTION) != 0
         ) {
-            val parentMode =
-                display.supportedModes.find { it.modeId == userPreferredMode.parentModeId }
+            val parentMode = supportedModes.find { it.modeId == userPreferredMode.parentModeId }
             // active mode size matches with parent mode size
             if (
                 parentMode != null &&
-                    display.mode.matches(parentMode.physicalWidth, parentMode.physicalHeight)
+                    displayInfo
+                        .getMode()
+                        .matches(parentMode.physicalWidth, parentMode.physicalHeight)
             ) {
                 return userPreferredMode
             }
         }
-        return display.mode
+        return displayInfo.getMode()
     }
 
     /**
