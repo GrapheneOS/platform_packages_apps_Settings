@@ -46,7 +46,6 @@ import android.graphics.BitmapFactory;
 import android.graphics.BlendMode;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.LayerDrawable;
-import android.multiuser.Flags;
 import android.net.Uri;
 import android.os.AsyncTask;
 import android.os.Bundle;
@@ -1378,10 +1377,8 @@ public class UserSettings extends SettingsPreferenceFragment
             } else {
                 pref.setSummary(null);
             }
-            boolean isUserSetupComplete = Flags.upgradeUserSummaryBehaviour()
-                    ? Settings.Secure.getIntForUser(getContentResolver(),
-                            Settings.Secure.USER_SETUP_COMPLETE, 0, user.id) == 1
-                    : user.isInitialized();
+            boolean isUserSetupComplete = Settings.Secure.getIntForUser(getContentResolver(),
+                            Settings.Secure.USER_SETUP_COMPLETE, 0, user.id) == 1;
             if (user.id != UserHandle.myUserId() && !user.isGuest() && !isUserSetupComplete) {
                 // sometimes after creating a guest the initialized flag isn't immediately set
                 // and we don't want to show "Not set up" summary for them
