@@ -163,7 +163,7 @@ public final class Utils {
     }
 
     public static LocalBluetoothManager getLocalBtManager(Context context) {
-        return LocalBluetoothManager.getInstance(context, mOnInitCallback);
+        return LocalBluetoothManager.getInstance(context, sOnInitCallback);
     }
 
     /**
@@ -194,7 +194,7 @@ public final class Utils {
         return mRemoteName;
     }
 
-    private static final ErrorListener mErrorListener =
+    private static final ErrorListener sErrorListener =
             new ErrorListener() {
                 @Override
                 public void onShowError(Context context, String name, int messageResId) {
@@ -202,12 +202,12 @@ public final class Utils {
                 }
             };
 
-    private static final BluetoothManagerCallback mOnInitCallback =
+    private static final BluetoothManagerCallback sOnInitCallback =
             new BluetoothManagerCallback() {
                 @Override
                 public void onBluetoothManagerInitialized(
                         Context appContext, LocalBluetoothManager bluetoothManager) {
-                    BluetoothUtils.setErrorListener(mErrorListener);
+                    BluetoothUtils.setErrorListener(sErrorListener);
                 }
             };
 
