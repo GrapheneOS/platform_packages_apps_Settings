@@ -30,16 +30,22 @@ import android.provider.Settings.Secure.USER_SETUP_COMPLETE
 import android.provider.Settings.Secure.getInt
 import android.provider.Settings.SettingNotFoundException
 import android.util.Log
+import android.widget.TextView
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.VisibleForTesting
 import androidx.core.content.ContextCompat
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.lifecycleScope
+import com.android.settings.R
+import com.android.settings.SetupWizardUtils
 import com.android.settings.supervision.EnableSupervisionDialogFragment.Companion.DIALOG_DISMISSED
 import com.android.settings.supervision.EnableSupervisionDialogFragment.Companion.DIALOG_NEGATIVE_BUTTON_CLICKED
 import com.android.settings.supervision.EnableSupervisionDialogFragment.Companion.DIALOG_POSITIVE_BUTTON_CLICKED
 import com.android.settings.supervision.shared.systemSupervisionPackageName
 import com.android.settingslib.supervision.SupervisionLog.TAG
+import com.google.android.setupcompat.template.FooterBarMixin
+import com.google.android.setupcompat.template.FooterButton
+import com.google.android.setupdesign.GlifLayout
 import kotlin.coroutines.suspendCoroutine
 import kotlinx.coroutines.launch
 
@@ -118,6 +124,7 @@ class EnableSupervisionActivity : FragmentActivity() {
             (isCallerSystemSupervision && isCallerProfileOwner) ||
             canBypassConfirmationDialog(packageName)
     }
+
     fun canBypassConfirmationDialog(packageName: String): Boolean =
         isAllowedPackage(packageName) &&
             AppGlobals.getPackageManager().isDeviceUpgrading() &&
@@ -226,6 +233,51 @@ class EnableSupervisionActivity : FragmentActivity() {
     }
 
     fun requestSupervision(savedInstanceState: Bundle?) {
+        if (Flags.enableSupervisionFullScreenConsent() && !hasUserSetupCompleted()) {
+            val packageName = callingPackage!!
+            setTheme(SetupWizardUtils.getTheme(this, intent))
+            setContentView(R.layout.enable_supervision_screen)
+            val layout = findViewById<GlifLayout>(R.id.setup_wizard_layout)
+
+            try {
+                val supervisionAppInfo = packageManager.getApplicationInfo(packageName, 0)
+                layout.icon = packageManager.getApplicationIcon(supervisionAppInfo)
+                val supervisionAppName = packageManager.getApplicationLabel(supervisionAppInfo)
+                layout.headerText =
+                    getString(R.string.supervision_confirmation_title, supervisionAppName)
+
+                val description = findViewById<TextView>(R.id.supervision_description)
+                description.text =
+                    getString(R.string.supervision_role_holder_warning, supervisionAppName)
+            } catch (e: PackageManager.NameNotFoundException) {
+                Log.w(TAG, "Could not find package info for $packageName", e)
+                setResult(RESULT_CANCELED)
+                finish()
+                return
+            }
+
+            val mixin = layout.getMixin(FooterBarMixin::class.java)
+            mixin.primaryButton =
+                FooterButton.Builder(this)
+                    .setText(R.string.allow)
+                    .setListener { enableSupervisionAndFinish() }
+                    .setButtonType(FooterButton.ButtonType.NEXT)
+                    .setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Primary)
+                    .build()
+            mixin.secondaryButton =
+                FooterButton.Builder(this)
+                    .setText(R.string.cancel)
+                    .setListener {
+                        setResult(RESULT_CANCELED)
+                        finish()
+                    }
+                    .setButtonType(FooterButton.ButtonType.CANCEL)
+                    .setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Secondary)
+                    .build()
+
+            return
+        }
+
         // Only show the dialog if it hasn't been shown before.
         // The FragmentManager will reattach the existing dialog fragment if it exists.
         if (savedInstanceState == null) {

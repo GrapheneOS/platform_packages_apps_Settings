@@ -23,6 +23,8 @@ import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ActivityInfo
+import android.content.pm.ApplicationInfo
+import android.content.pm.PackageInfo
 import android.content.pm.ResolveInfo
 import android.content.pm.UserInfo
 import android.os.Looper
@@ -35,7 +37,10 @@ import android.provider.Settings.Secure.USER_SETUP_COMPLETE
 import android.provider.Settings.Secure.putInt
 import android.widget.TextView
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.R
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.google.android.setupcompat.template.FooterBarMixin
+import com.google.android.setupdesign.GlifLayout
 import com.google.common.truth.Truth.assertThat
 import java.util.function.Consumer
 import kotlinx.coroutines.runBlocking
@@ -86,19 +91,6 @@ class EnableSupervisionActivityTest {
 
         shadowActivity = shadowOf(mActivity)
         shadowActivity.setCallingPackage(callingPackage)
-        val shadowPackageManager = shadowOf(mActivity.packageManager)
-        val resolveInfo =
-            ResolveInfo().apply {
-                activityInfo =
-                    ActivityInfo().apply {
-                        packageName = callingPackage
-                        name = "TestActivity"
-                    }
-            }
-        shadowPackageManager.addResolveInfoForIntent(
-            Intent(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL),
-            resolveInfo,
-        )
 
         Shadow.extract<ShadowContextImpl>(mActivity.baseContext).apply {
             setSystemService(Context.DEVICE_POLICY_SERVICE, mockDevicePolicyManager)
@@ -128,6 +120,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
     fun onCreate_callerAcquiredSupervisionRole_enablesSupervision() = runBlocking {
         setupSupervisingUser()
 
@@ -154,6 +147,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
     fun onCreate_callerDoesNotAcquireSupervisionRole_doesNotEnableSupervision() = runBlocking {
         setupSupervisingUser()
 
@@ -166,6 +160,7 @@ class EnableSupervisionActivityTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
     fun onCreate_systemSupervisionHolderAndIsProfileOwnerAndUserSetupComplete_skipsUserConfirmation() =
         withSystemSupervisionRole(isProfileOwner = true, userSetupComplete = 1) {
             grantSupervisionRole(isSuccessful = true)
@@ -174,7 +169,10 @@ class EnableSupervisionActivityTest {
         }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
+    @DisableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP,
+        Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT,
+    )
     fun onCreate_systemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_flagOff_skipsUserConfirmation() =
         withSystemSupervisionRole(isProfileOwner = false, userSetupComplete = 0) {
             grantSupervisionRole(isSuccessful = true)
@@ -184,6 +182,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
     fun onCreate_systemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_doesNotSkipUserConfirmation() =
         withSystemSupervisionRole(isProfileOwner = false, userSetupComplete = 0) {
             assertThat(mActivity.canSkipUserConfirmation(callingPackage)).isFalse()
@@ -192,28 +191,62 @@ class EnableSupervisionActivityTest {
         }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_noCredentials_noRoleApprovalMethods_flagOff_startsSetupSupervisionActivity() {
-        confirmSupervisionApproval(hasSupervisionCredentials = false, acceptConfirmation = false)
-    }
+    @DisableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP,
+        Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT,
+    )
+    fun onCreate_noCredentials_noRoleApprovalMethods_flagOff_startsSetupSupervisionActivity() =
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasSupervisionCredentials = false,
+            hasCustomApprovalMethod = false,
+        ) {
+            verifySetupSupervisionActivityStarted()
+        }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_noCredentials_noRoleApprovalMethods_startsSetupSupervisionActivity() {
-        confirmSupervisionApproval(hasSupervisionCredentials = false)
-    }
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
+    fun onCreate_noCredentials_noRoleApprovalMethods_startsSetupSupervisionActivity() =
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasSupervisionCredentials = false,
+            hasCustomApprovalMethod = false,
+        ) {
+            acceptConfirmationDialog()
+            verifySetupSupervisionActivityStarted()
+        }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_hasCredentials_noRoleApprovalMethods_flagOff_doesNotStartSetupSupervisionActivity() {
-        confirmSupervisionApproval(hasSupervisionCredentials = true, acceptConfirmation = false)
-    }
+    @DisableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP,
+        Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT,
+    )
+    fun onCreate_hasCredentials_noRoleApprovalMethods_flagOff_doesNotStartSetupSupervisionActivity() =
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasSupervisionCredentials = true,
+            hasCustomApprovalMethod = false,
+        ) {
+            verifyNoActivityStarted()
+        }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_hasCredentials_noRoleApprovalMethods_doesNotStartSetupSupervisionActivity() {
-        confirmSupervisionApproval(hasSupervisionCredentials = true)
-    }
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
+    fun onCreate_hasCredentials_noRoleApprovalMethods_doesNotStartSetupSupervisionActivity() =
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasSupervisionCredentials = true,
+            hasCustomApprovalMethod = false,
+        ) {
+            acceptConfirmationDialog()
+            verifyNoActivityStarted()
+        }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
@@ -257,6 +290,7 @@ class EnableSupervisionActivityTest {
         }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
     fun onCreate_systemSupervisionHolderAndNotProfileOwnerAndUserSetupCompletedBypassFlagDisabled_cannotSkipUserConfirmation() =
         withSystemSupervisionRole(isProfileOwner = false, userSetupComplete = 1) {
             val resourceId =
@@ -271,6 +305,49 @@ class EnableSupervisionActivityTest {
 
             assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
             assertThat(mActivity.isFinishing).isFalse()
+        }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP,
+        Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT,
+    )
+    fun onCreate_fullScreenConsentFlagEnabled_showsFullScreenConsent() =
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasSupervisionCredentials = false,
+            hasCustomApprovalMethod = false,
+        ) {
+            acceptConfirmationFullScreen()
+            verifySetupSupervisionActivityStarted()
+        }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP,
+        Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT,
+    )
+    fun onCreate_fullScreenConsentFlagEnabled_packageNotFound_finishesWithCanceledResult() =
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            setupSupervisionPackage = false,
+        ) {
+            assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+            assertThat(mActivity.isFinishing).isTrue()
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
+    fun onCreate_fullScreenConsentFlagDisabled_showsDialog() =
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasCustomApprovalMethod = false,
+        ) {
+            assertThat(ShadowDialog.getLatestDialog()).isNotNull()
         }
 
     @Test
@@ -311,53 +388,43 @@ class EnableSupervisionActivityTest {
         assertThat(mActivity.isAllowedPackage(callingPackage)).isFalse()
     }
 
-    private fun confirmSupervisionApproval(
-        hasSupervisionCredentials: Boolean,
-        acceptConfirmation: Boolean = true,
-    ) {
-        val intent = Intent(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL)
-        val shadowPackageManager = shadowOf(mActivity.packageManager)
-        val originalResolveInfo = mActivity.packageManager.resolveActivity(intent, 0)
-
-        try {
-            shadowPackageManager.removeResolveInfosForIntent(intent, callingPackage)
-
-            whenever(mockSupervisionManager.hasSupervisionCredentials())
-                .thenReturn(hasSupervisionCredentials)
-            whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
-
-            mActivityController.setup()
-
-            if (acceptConfirmation) {
-                acceptConfirmationDialog()
-            }
-
-            if (hasSupervisionCredentials) {
-                shadowOf(Looper.getMainLooper()).runToEndOfTasks()
-                assertThat(shadowActivity.nextStartedActivity).isNull()
-            } else {
-                val startedIntent = shadowActivity.nextStartedActivity
-                assertThat(startedIntent.component!!.className)
-                    .isEqualTo(SetupSupervisionActivity::class.java.name)
-            }
-        } finally {
-            // Restore state for other tests
-            shadowPackageManager.addResolveInfoForIntent(intent, originalResolveInfo)
-        }
-    }
-
     // TODO: b/393418334 - Add show dialog tests when full versions are supported and
     //  setDeviceUpgrading faking is possible.
 
     private fun withSystemSupervisionRole(
         isProfileOwner: Boolean,
         userSetupComplete: Int,
+        hasSupervisionCredentials: Boolean = true,
+        setupSupervisionPackage: Boolean = true,
+        hasCustomApprovalMethod: Boolean = true,
         action: suspend () -> Unit,
     ) = runBlocking {
+        val shadowPackageManager = shadowOf(mActivity.packageManager)
+        val intent = Intent(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL)
+
+        if (hasCustomApprovalMethod) {
+            val resolveInfo =
+                ResolveInfo().apply {
+                    activityInfo =
+                        ActivityInfo().apply {
+                            packageName = callingPackage
+                            name = "TestActivity"
+                        }
+                }
+            shadowPackageManager.addResolveInfoForIntent(intent, resolveInfo)
+        } else {
+            shadowPackageManager.removeResolveInfosForIntent(intent, callingPackage)
+        }
+
+        if (setupSupervisionPackage) {
+            setupSupervisionPackageInfo()
+        }
         setupSupervisingUser()
         setupSystemSupervision(callingPackage)
         setupProfileOwner(callingPackage, isProfileOwner = isProfileOwner)
         putInt(mActivity.contentResolver, USER_SETUP_COMPLETE, userSetupComplete)
+        whenever(mockSupervisionManager.hasSupervisionCredentials())
+            .thenReturn(hasSupervisionCredentials)
 
         mActivityController.setup()
 
@@ -377,6 +444,20 @@ class EnableSupervisionActivityTest {
         whenever(mockDevicePolicyManager.isProfileOwnerApp(packageName)).thenReturn(isProfileOwner)
     }
 
+    private fun setupSupervisionPackageInfo() {
+        val shadowPackageManager = shadowOf(mActivity.packageManager)
+        val packageInfo =
+            PackageInfo().apply {
+                packageName = callingPackage
+                applicationInfo =
+                    ApplicationInfo().apply {
+                        packageName = callingPackage
+                        name = "TestApp"
+                    }
+            }
+        shadowPackageManager.addPackage(packageInfo)
+    }
+
     private fun grantSupervisionRole(isSuccessful: Boolean) {
         val captor = argumentCaptor<Consumer<Boolean>>()
         verify(mockRoleManager)
@@ -388,6 +469,21 @@ class EnableSupervisionActivityTest {
         assertThat(ShadowDialog.getLatestDialog()).isNotNull()
         val dialog = ShadowDialog.getLatestDialog()
         dialog.findViewById<TextView>(android.R.id.button1).performClick()
+        shadowOf(Looper.getMainLooper()).idle()
+    }
+
+    private fun acceptConfirmationFullScreen() {
+        shadowOf(Looper.getMainLooper()).idle()
+        val layout = mActivity.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+        assertThat(layout).isNotNull()
+
+        val description = mActivity.findViewById<TextView>(R.id.supervision_description)
+        assertThat(description).isNotNull()
+        // verify application label is in the description
+        assertThat(description.text.toString()).contains("TestApp")
+
+        val mixin = layout.getMixin(FooterBarMixin::class.java)
+        mixin.primaryButton.onClick(null)
         shadowOf(Looper.getMainLooper()).idle()
     }
 
@@ -409,6 +505,16 @@ class EnableSupervisionActivityTest {
     private fun verifyActivityFinishingWithResult(expectedResult: Int) {
         assertThat(shadowActivity.resultCode).isEqualTo(expectedResult)
         assertThat(mActivity.isFinishing).isTrue()
+    }
+
+    private fun verifySetupSupervisionActivityStarted() {
+        val startedIntent = shadowActivity.nextStartedActivity
+        assertThat(startedIntent.component!!.className)
+            .isEqualTo(SetupSupervisionActivity::class.java.name)
+    }
+
+    private fun verifyNoActivityStarted() {
+        assertThat(shadowActivity.nextStartedActivity).isNull()
     }
 
     private companion object {
