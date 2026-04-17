@@ -22,9 +22,13 @@ import android.view.LayoutInflater
 import android.view.View
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.display.PreviewPagerAdapter
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.stub
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 
@@ -61,6 +65,48 @@ class TextReadingPreviewItemTest {
         val itemWithAttrs = TextReadingPreviewItem(context, attrs)
 
         assertThat(itemWithAttrs.isEnabled).isFalse()
+    }
+
+    @Test
+    fun setCurrentItem_updatesValueAndTriggersChange() {
+        val mockAdapter = mock<PreviewPagerAdapter> { on { count } doReturn 3 }
+        textReadingPreviewItem.previewAdapter = mockAdapter
+        val newItemIndex = 2
+
+        textReadingPreviewItem.currentItem = newItemIndex
+        textReadingPreviewItem.onBindView(rootView)
+
+        val viewPager =
+            rootView.findViewById<androidx.viewpager.widget.ViewPager>(R.id.preview_pager)
+        assertThat(viewPager.currentItem).isEqualTo(newItemIndex)
+    }
+
+    @Test
+    fun setPreviewAdapter_updatesAdapterOnBinding() {
+        val mockAdapter = mock<PreviewPagerAdapter> { on { count } doReturn 3 }
+
+        textReadingPreviewItem.previewAdapter = mockAdapter
+        textReadingPreviewItem.onBindView(rootView)
+
+        val viewPager =
+            rootView.findViewById<androidx.viewpager.widget.ViewPager>(R.id.preview_pager)
+        assertThat(viewPager.adapter).isEqualTo(mockAdapter)
+    }
+
+    @Test
+    fun onBindView_pagerIndicatorVisibility_dependsOnAdapterCount() {
+        val mockAdapter = mock<PreviewPagerAdapter> { on { count } doReturn 3 }
+        val indicator = rootView.findViewById<View>(R.id.page_indicator)
+
+        mockAdapter.stub { on { count } doReturn 2 }
+        textReadingPreviewItem.previewAdapter = mockAdapter
+        textReadingPreviewItem.onBindView(rootView)
+        assertThat(indicator.visibility).isEqualTo(View.VISIBLE)
+
+        mockAdapter.stub { on { count } doReturn 1 }
+        textReadingPreviewItem.previewAdapter = mockAdapter
+        textReadingPreviewItem.onBindView(rootView)
+        assertThat(indicator.visibility).isEqualTo(View.GONE)
     }
 
     @Test
