@@ -1,10 +1,4 @@
 package: "com.android.settings.flags"
 container: "system_ext"
 
-flag {
-  name: "catalyst_accessibility_screen"
-  namespace: "android_settings"
-  description: "Flag for Accessibility"
-  bug: "405344827"
-}
 
