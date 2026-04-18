@@ -36,13 +36,8 @@ import android.content.pm.ActivityInfo;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.preference.Preference;
-
-import com.android.settings.flags.Flags;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -67,9 +62,6 @@ public class TimeFeedbackPreferenceControllerTest {
 
     @Rule
     public final MockitoRule mMockitoRule = MockitoJUnit.rule();
-
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Mock
     private PackageManager mMockPackageManager;
     private Context mContext;
@@ -80,7 +72,6 @@ public class TimeFeedbackPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_DATETIME_FEEDBACK})
     public void emptyIntentUri_controllerNotAvailable() {
         String emptyIntentUri = "";
         TimeFeedbackPreferenceController controller =
@@ -90,16 +81,6 @@ public class TimeFeedbackPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags({Flags.FLAG_DATETIME_FEEDBACK})
-    public void datetimeFeedbackDisabled_controllerNotAvailable() {
-        TimeFeedbackPreferenceController controller =
-                new TimeFeedbackPreferenceController(
-                        mContext, mContext.getPackageManager(), "test_key", TEST_INTENT_URI);
-        assertThat(controller.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
-    }
-
-    @Test
-    @EnableFlags({Flags.FLAG_DATETIME_FEEDBACK})
     public void validIntentUri_targetHandlerNotFound_returnsConditionallyUnavailable() {
         when(mMockPackageManager.resolveActivity(any(), anyInt())).thenReturn(null);
 
@@ -111,7 +92,6 @@ public class TimeFeedbackPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_DATETIME_FEEDBACK})
     public void validIntentUri_targetHandlerAvailable_returnsAvailable() {
         when(mMockPackageManager.resolveActivity(any(), anyInt())).thenReturn(
                 createDummyResolveInfo());
@@ -124,7 +104,6 @@ public class TimeFeedbackPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_DATETIME_FEEDBACK})
     public void clickPreference() {
         Preference preference = new Preference(mContext);
 

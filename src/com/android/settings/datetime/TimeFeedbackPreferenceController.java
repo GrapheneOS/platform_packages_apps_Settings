@@ -32,7 +32,6 @@ import com.android.internal.annotations.VisibleForTesting;
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.core.PreferenceControllerMixin;
-import com.android.settings.flags.Flags;
 
 import java.net.URISyntaxException;
 
@@ -74,7 +73,7 @@ public class TimeFeedbackPreferenceController
 
     @Override
     public int getAvailabilityStatus() {
-        if (!Flags.datetimeFeedback() || TextUtils.isEmpty(mIntentUri)) {
+        if (TextUtils.isEmpty(mIntentUri)) {
             return UNSUPPORTED_ON_DEVICE;
         } else if (!isTimeFeedbackTargetAvailable()) {
             return CONDITIONALLY_UNAVAILABLE;

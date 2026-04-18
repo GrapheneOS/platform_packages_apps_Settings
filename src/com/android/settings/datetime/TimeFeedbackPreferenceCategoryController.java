@@ -20,7 +20,6 @@ import android.content.Context;
 import androidx.annotation.NonNull;
 
 import com.android.settings.core.BasePreferenceController;
-import com.android.settings.flags.Flags;
 import com.android.settingslib.core.AbstractPreferenceController;
 
 import java.util.ArrayList;
@@ -48,11 +47,6 @@ public class TimeFeedbackPreferenceCategoryController extends BasePreferenceCont
 
     @Override
     public int getAvailabilityStatus() {
-        // Firstly, hide the category if it is not enabled by flags.
-        if (!Flags.datetimeFeedback()) {
-            return UNSUPPORTED_ON_DEVICE;
-        }
-
         // Secondly, only show the category if there's one or more controllers available within it.
         for (AbstractPreferenceController childController : mChildControllers) {
             if (childController.isAvailable()) {

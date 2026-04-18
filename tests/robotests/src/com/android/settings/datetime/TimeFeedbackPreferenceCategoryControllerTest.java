@@ -24,11 +24,7 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 
-import com.android.settings.flags.Flags;
 import com.android.settingslib.core.AbstractPreferenceController;
 
 import org.junit.Before;
@@ -48,7 +44,6 @@ public class TimeFeedbackPreferenceCategoryControllerTest {
     @Mock private AbstractPreferenceController mChildController;
 
     @Rule public final MockitoRule mMockitoRule = MockitoJUnit.rule();
-    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Before
     public void setUp() {
@@ -59,15 +54,6 @@ public class TimeFeedbackPreferenceCategoryControllerTest {
     }
 
     @Test
-    @DisableFlags({Flags.FLAG_DATETIME_FEEDBACK})
-    public void getAvailabilityStatus_featureEnabledPrimary() {
-        when(mChildController.isAvailable()).thenReturn(true);
-
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
-    }
-
-    @Test
-    @EnableFlags({Flags.FLAG_DATETIME_FEEDBACK})
     public void getAvailabilityStatus_childControllerSecondary() {
         when(mChildController.isAvailable()).thenReturn(false);
 
