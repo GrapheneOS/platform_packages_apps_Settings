@@ -69,7 +69,7 @@ open class NetworkDashboardScreen : PreferenceScreenMixin, PreferenceIconProvide
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
-            if (Flags.catalystMobileNetworkList()) +MobileNetworkListScreen.KEY order -15
+            +MobileNetworkListScreen.KEY order -15
             if (ConnectivityFlags.syncAirplaneModeWithWatches()) {
                 // Note : The following 2 preferences are mutually exclusive and only at most one of
                 // them can be shown at a time. This is because they use different Preferences under

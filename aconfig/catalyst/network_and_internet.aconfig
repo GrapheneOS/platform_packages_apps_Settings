@@ -16,13 +16,6 @@ flag {
 }
 
 flag {
-  name: "catalyst_mobile_network_list"
-  namespace: "android_settings"
-  description: "Flag for SIMs"
-  bug: "323791114"
-}
-
-flag {
   name: "catalyst_tether_settings"
   namespace: "android_settings"
   description: "Flag for Hotspot & tethering"
