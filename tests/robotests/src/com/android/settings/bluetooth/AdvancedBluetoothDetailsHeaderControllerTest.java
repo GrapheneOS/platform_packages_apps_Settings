@@ -17,7 +17,6 @@
 package com.android.settings.bluetooth;
 
 import static com.android.settings.flags.Flags.FLAG_ENABLE_EXPRESSIVE_BLUETOOTH_BATTERY_HEADER;
-import static com.android.settingslib.flags.Flags.FLAG_FIX_BATTERY_LEVEL_IN_CONNECTION_SUMMARY;
 import static com.android.settingslib.flags.Flags.FLAG_REFACTOR_BATTERY_LEVEL_DISPLAY;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -851,36 +850,7 @@ public class AdvancedBluetoothDetailsHeaderControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_FIX_BATTERY_LEVEL_IN_CONNECTION_SUMMARY)
-    public void refresh_fixBatteryFlagOffAndDisconnected_showsConnectionSummary() {
-        // Setup: Untethered headset is disconnected
-        when(mBluetoothDevice.getMetadata(
-                BluetoothDevice.METADATA_IS_UNTETHERED_HEADSET)).thenReturn(
-                String.valueOf(true).getBytes());
-        when(mCachedDevice.isConnected()).thenReturn(false);
-        when(mCachedDevice.getConnectionSummary(true)).thenReturn(DEVICE_SUMMARY);
-        when(mBluetoothDevice.getMetadata(BluetoothDevice.METADATA_UNTETHERED_LEFT_BATTERY))
-                .thenReturn(String.valueOf(BATTERY_LEVEL_LEFT).getBytes());
-        when(mBluetoothDevice.getMetadata(BluetoothDevice.METADATA_UNTETHERED_RIGHT_BATTERY))
-                .thenReturn(String.valueOf(BATTERY_LEVEL_RIGHT).getBytes());
-        when(mBluetoothDevice.getMetadata(BluetoothDevice.METADATA_UNTETHERED_CASE_BATTERY))
-                .thenReturn(String.valueOf(BATTERY_LEVEL_MAIN).getBytes());
-        when(mBluetoothDevice.getMetadata(METADATA_FAST_PAIR_CUSTOMIZED_FIELDS))
-                .thenReturn("<BATT>true</BATT>".getBytes());
-        when(mCachedDevice.getBatteryLevelsInfo()).thenReturn(
-                new BatteryLevelsInfo(BATTERY_LEVEL_LEFT, BATTERY_LEVEL_RIGHT, BATTERY_LEVEL_MAIN,
-                        BATTERY_LEVEL_LEFT));
-        // Action
-        mController.refresh();
-
-        // Assertion: Summary text should show the normal (disconnected) connection summary
-        final TextView summary = mLayoutPreference.findViewById(R.id.entity_header_summary);
-        assertThat(summary.getText().toString()).isEqualTo(DEVICE_SUMMARY);
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_BATTERY_LEVEL_IN_CONNECTION_SUMMARY)
-    public void refresh_fixBatteryFlagOnAndDisconnected_summaryIsEmpty() {
+    public void refresh_untetheredHeadsetDisconnected_summaryIsEmpty() {
         // Setup: Untethered headset is disconnected
         when(mBluetoothDevice.getMetadata(
                 BluetoothDevice.METADATA_IS_UNTETHERED_HEADSET)).thenReturn(
@@ -907,8 +877,7 @@ public class AdvancedBluetoothDetailsHeaderControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_FIX_BATTERY_LEVEL_IN_CONNECTION_SUMMARY)
-    public void refresh_fixBatteryFlagOnAndConnected_showsConnectionSummary() {
+    public void refresh_untetheredHeadsetConnected_showsConnectionSummary() {
         // Setup: Untethered headset is connected
         when(mBluetoothDevice.getMetadata(
                 BluetoothDevice.METADATA_IS_UNTETHERED_HEADSET)).thenReturn(
