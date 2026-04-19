@@ -418,7 +418,7 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
 
     /** Whether it's a repairing request(caused by bonding loss). */
     public boolean isRepairing() {
-        return Flags.enableBondingLossUiFix() && mIsRepairing;
+        return mIsRepairing;
     }
 
     /**
