@@ -20,13 +20,11 @@ import static com.google.common.truth.Truth.assertThat;
 
 import android.content.Context;
 import android.os.Bundle;
-import android.platform.test.annotations.EnableFlags;
 import android.util.AttributeSet;
 import android.view.ContextThemeWrapper;
 import android.view.View;
 
 import com.android.settings.R;
-import com.android.settings.flags.Flags;
 
 import org.junit.Before;
 import org.junit.Test;
@@ -76,7 +74,6 @@ public class UdfpsEnrollEnrollingViewTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENROLL_LAYOUT_TRUNCATE_IMPROVEMENT)
     public void testDefaultTemplate() {
         TestUdfpsEnrollEnrollingView layout = new TestUdfpsEnrollEnrollingView(mThemeContext,
                 mAttributeSet);
@@ -84,7 +81,6 @@ public class UdfpsEnrollEnrollingViewTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENROLL_LAYOUT_TRUNCATE_IMPROVEMENT)
     public void testGlifHeaderScrollView() {
         TestUdfpsEnrollEnrollingView layout = new TestUdfpsEnrollEnrollingView(mThemeContext,
                 mAttributeSet);

@@ -73,7 +73,6 @@ import com.android.settings.biometrics.BiometricsEnrollEnrolling;
 import com.android.settings.biometrics.BiometricsSplitScreenDialog;
 import com.android.settings.biometrics.fingerprint.feature.SfpsEnrollmentFeature;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
-import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.display.DisplayDensityUtils;
 import com.android.systemui.unfold.compat.ScreenSizeFoldProvider;
@@ -251,15 +250,13 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
 
             final UdfpsEnrollEnrollingView layout =
                     (UdfpsEnrollEnrollingView) getLayoutInflater().inflate(
-                            Flags.enrollLayoutTruncateImprovement()
-                                    ? R.layout.udfps_enroll_enrolling :
-                                    R.layout.udfps_enroll_enrolling_non_scroll, null, false);
+                            R.layout.udfps_enroll_enrolling, null, false);
             setUdfpsEnrollHelper();
             layout.initView(props.get(0), mUdfpsEnrollHelper, mAccessibilityManager);
             setContentView(layout);
             setDescriptionText(R.string.security_settings_udfps_enroll_start_message);
 
-            if (Flags.enrollLayoutTruncateImprovement() && isPortrait) {
+            if (isPortrait) {
                 final UdfpsEnrollEnrollingView layoutView = (UdfpsEnrollEnrollingView) getLayout();
                 if (layoutView != null) {
                     final ScrollView headerScrollView = layout.findViewById(
@@ -549,8 +546,7 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
 
     private void updateTitleAndDescriptionForUdfps() {
         final UdfpsEnrollEnrollingView layoutView = (UdfpsEnrollEnrollingView) getLayout();
-        final boolean shouldSetFocusOnDescription = Flags.enrollLayoutTruncateImprovement()
-                && mIsAccessibilityEnabled;
+        final boolean shouldSetFocusOnDescription = mIsAccessibilityEnabled;
         switch (getCurrentStage()) {
             case STAGE_CENTER:
                 setHeaderText(R.string.security_settings_fingerprint_enroll_repeat_title);
@@ -1260,9 +1256,7 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
     @Override
     public void onWindowFocusChanged(boolean hasWindowFocus) {
         super.onWindowFocusChanged(hasWindowFocus);
-        if (Flags.enrollLayoutTruncateImprovement()) {
-            adjustEnrollViewIfOverlappedWithFooterBar();
-        }
+        adjustEnrollViewIfOverlappedWithFooterBar();
     }
 
     private void adjustEnrollViewIfOverlappedWithFooterBar() {
