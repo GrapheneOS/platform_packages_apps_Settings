@@ -28,6 +28,7 @@ import androidx.window.embedding.ActivityEmbeddingController;
 import androidx.window.embedding.SplitController;
 
 import com.android.settings.R;
+import com.android.settings.flags.Flags;
 
 import com.google.android.setupcompat.util.WizardManagerHelper;
 
@@ -133,5 +134,11 @@ public class ActivityEmbeddingUtils {
     public static boolean isAlreadyEmbedded(Activity activity) {
         return isEmbeddingActivityEnabled(activity) && ActivityEmbeddingController.getInstance(
                 activity).isActivityEmbedded(activity);
+    }
+
+    /** Whether to enable search in primary pane of a two-pane layout. */
+    public static boolean isSearchInPrimaryPaneEnabled(Context context) {
+        return Flags.enableSearchInPrimaryPane() &&
+            context.getResources().getBoolean(R.bool.config_enable_search_in_primary_pane);
     }
 }

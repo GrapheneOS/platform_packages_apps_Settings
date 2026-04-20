@@ -1117,4 +1117,7 @@
 
     <!-- TODO(b/496286136): Whether to force showing the icon on the locale picker screen. -->
     <bool name="config_force_showing_icon_on_locale_picker_screen">false</bool>
+
+    <!-- Whether to show search in the primary pane of the two-pane layout. -->
+    <bool name="config_enable_search_in_primary_pane">false</bool>
 </resources>
