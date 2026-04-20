@@ -21,9 +21,15 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
 
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.flags.Flags;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
+import android.os.UserHandle;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 import android.provider.SettingsSlicesContract;
 import android.util.Pair;
@@ -37,15 +43,20 @@ import androidx.slice.widget.SliceLiveData;
 
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
+import com.android.settings.testutils.DevicePolicyUtils;
 import com.android.settings.testutils.FakeInvalidSliderController;
 import com.android.settings.testutils.FakeSliderController;
 import com.android.settings.testutils.FakeToggleController;
 import com.android.settings.testutils.FakeUnavailablePreferenceController;
 import com.android.settings.testutils.SliceTester;
+import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal;
 
+import java.util.ArrayList;
+import java.util.List;
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -53,7 +64,10 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = ShadowRestrictedLockUtilsInternal.class)
+@Config(shadows =  {
+    ShadowRestrictedLockUtilsInternal.class,
+    ShadowDevicePolicyManager.class
+})
 public class SliceBuilderUtilsTest {
 
     private static final String KEY = "KEY";
@@ -71,6 +85,8 @@ public class SliceBuilderUtilsTest {
     private static final Class CONTEXT_CONTROLLER = FakeContextOnlyPreferenceController.class;
 
     private Context mContext;
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Before
     public void setUp() {
@@ -128,6 +144,31 @@ public class SliceBuilderUtilsTest {
 
         SliceTester.testSettingsIntentSlice(mContext, slice, mockData);
     }
+
+    @Test
+    @EnableFlags(Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    public void buildToggleSlice_withoutAdminEnforcement_shouldReturnToggleSlice() {
+        final SliceData mockData = getMockData(TOGGLE_CONTROLLER, SliceData.SliceType.SWITCH,
+                RESTRICTION);
+        setEnforcedByAdmin(RESTRICTION, false);
+
+        final Slice slice = SliceBuilderUtils.buildSlice(mContext, mockData);
+
+        SliceTester.testSettingsToggleSlice(mContext, slice, mockData);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    public void buildToggleSlice_withAdminEnforcement_shouldReturnIntentSlice() {
+        final SliceData mockData = getMockData(TOGGLE_CONTROLLER, SliceData.SliceType.SWITCH,
+                RESTRICTION);
+        setEnforcedByAdmin(RESTRICTION, true);
+
+        final Slice slice = SliceBuilderUtils.buildSlice(mContext, mockData);
+
+        SliceTester.testSettingsIntentSlice(mContext, slice, mockData);
+    }
+
 
     @Test
     public void testGetPreferenceController_buildsMatchingController() {
@@ -483,5 +524,12 @@ public class SliceBuilderUtilsTest {
                 .setUnavailableSliceSubtitle(unavailableSliceSubtitle)
                 .setUserRestriction(userRestriction)
                 .build();
+    }
+
+    private void setEnforcedByAdmin(String userRestriction, boolean enforcedByAdmin) {
+        List<EnforcingAdmin> enforcingAdmins = enforcedByAdmin ?
+                List.of(DevicePolicyUtils.DPC_ADMIN) : new ArrayList<>();
+        ShadowDevicePolicyManager.getShadow().setPolicyEnforcementInfoForUserRestriction(
+                userRestriction, new PolicyEnforcementInfo(enforcingAdmins));
     }
 }
