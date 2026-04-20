@@ -38,6 +38,7 @@ import com.android.settings.Utils;
 import com.android.settings.slices.SettingsSliceProvider;
 import com.android.settings.slices.SliceData;
 import com.android.settings.slices.Sliceable;
+import com.android.settingslib.RestrictedPreferenceHelper;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.search.SearchIndexableRaw;
 
@@ -361,6 +362,21 @@ public abstract class BasePreferenceController extends AbstractPreferenceControl
                 .setUserHandle(mWorkProfileUser)
                 .launch();
         return true;
+    }
+
+    /**
+     * Checks if the preference is enforced by an admin either by a user restriction for the given
+     * user.
+     *
+     * @param userRestriction the user restriction to check.
+     * @param userId the user id to check.
+     * @return {@code true} if the preference is enforced by an admin by a user restriction.
+     * Override this method to add custom logic for preference enforcement. (e.g. if the preference
+     * is enforced by a policy.)
+     */
+    public boolean isPreferenceEnforcedByAdmin(@NonNull String userRestriction, int userId) {
+        return RestrictedPreferenceHelper.checkAdminRestrictionEnforced(mContext, userRestriction,
+                userId) != null;
     }
 
     /**
