@@ -33,9 +33,13 @@ import com.android.settings.core.instrumentation.SettingsStatsLog
 import com.android.settingslib.display.DisplayDensityConfiguration
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.seconds
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class ResolutionRefreshRatePreferenceViewModel
 @JvmOverloads
@@ -44,6 +48,7 @@ constructor(
     private val displayId: Int,
     val injector: ConnectedDisplayInjector =
         ConnectedDisplayInjector(application.applicationContext),
+    private val backgroundDispatcher: CoroutineDispatcher = Dispatchers.IO,
 ) : AndroidViewModel(application) {
 
     data class UiState(
@@ -83,44 +88,55 @@ constructor(
     private val _confirmationDialogEvent = MutableLiveData<ConfirmationDialogEvent?>(null)
     val confirmationDialogEvent: LiveData<ConfirmationDialogEvent?> = _confirmationDialogEvent
 
+    private var pendingUpdateJob: Job? = null
+
     private val displayListener =
         object : ExternalDisplaySettingsConfiguration.DisplayListener() {
             override fun update(updatedDisplayId: Int) {
                 if (displayId != updatedDisplayId) return
 
-                val display = injector.getDisplay(displayId)
-                if (display == null) {
-                    // Let reloadData handles null display disconnection to clear UI states
-                    reloadData(null)
-                    return
-                }
+                pendingUpdateJob?.cancel()
+                pendingUpdateJob =
+                    viewModelScope.launch {
+                        // Offload display fetch
+                        val display =
+                            withContext(backgroundDispatcher) { injector.getDisplay(displayId) }
+                        if (display == null) {
+                            // Let reloadData handles null display disconnection to clear UI states
+                            reloadData(null)
+                            return@launch
+                        }
 
-                if (pendingTransaction?.handleDisplayUpdate(display) == true) {
-                    pendingTransaction = null
-                }
-                // If a transaction is still pending, skip reloadData to prevent UI flickering
-                if (pendingTransaction != null) {
-                    logDebug(
-                        "Display update received but hasn't matched target mode yet. " +
-                            "Skipping UI refresh."
-                    )
-                    return
-                }
-                // Ignore updating states until confirmation dialog is resolved or if the user
-                // has a pending selection
-                val state = _uiState.value
-                if (
-                    _confirmationDialogEvent.value != null ||
-                        (state != null &&
-                            state.pendingMode.modeId != state.currentActiveMode.modeId)
-                ) {
-                    logDebug(
-                        "Ignoring display update event during pending user selection or " +
-                            "confirmation dialog."
-                    )
-                    return
-                }
-                reloadData(display)
+                        if (
+                            pendingTransaction?.hasRequestedAndAppliedModeConverged(display) == true
+                        ) {
+                            pendingTransaction = null
+                        }
+                        // If a transaction is still pending, skip reloadData to prevent UI
+                        // flickering
+                        if (pendingTransaction != null) {
+                            logDebug(
+                                "Display update received but hasn't matched target mode yet. " +
+                                    "Skipping UI refresh."
+                            )
+                            return@launch
+                        }
+                        // Ignore updating states until confirmation dialog is resolved or if the
+                        // user has a pending selection
+                        val state = _uiState.value
+                        if (
+                            _confirmationDialogEvent.value != null ||
+                                (state != null &&
+                                    state.pendingMode.modeId != state.currentActiveMode.modeId)
+                        ) {
+                            logDebug(
+                                "Ignoring display update event during pending user selection or " +
+                                    "confirmation dialog."
+                            )
+                            return@launch
+                        }
+                        reloadData(display)
+                    }
             }
         }
 
@@ -143,13 +159,14 @@ constructor(
         private var lastSeenMode: Mode? = null
 
         // Automatically start the "failure" timer upon creation
-        private val timeoutJob = scope.launch {
-            delay(RESOLVING_MODE_CHANGE_WAIT_TIMEOUT.inWholeMilliseconds)
-            onFailure(targetMode, previousMode, lastSeenMode)
-        }
+        private val timeoutJob =
+            scope.launch {
+                delay(RESOLVING_MODE_CHANGE_WAIT_TIMEOUT.inWholeMilliseconds)
+                onFailure(targetMode, previousMode, lastSeenMode)
+            }
 
         /** Checks if the current display mode matches target mode change */
-        fun handleDisplayUpdate(display: DisplayDevice): Boolean {
+        fun hasRequestedAndAppliedModeConverged(display: DisplayDevice): Boolean {
             val displayMode = display.mode ?: return false
             lastSeenMode = displayMode
 

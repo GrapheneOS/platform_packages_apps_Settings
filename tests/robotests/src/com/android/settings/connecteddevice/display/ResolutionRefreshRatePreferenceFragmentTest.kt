@@ -45,6 +45,8 @@ import com.android.settings.connecteddevice.display.ResolutionRefreshRatePrefere
 import com.android.settings.testutils.InstantTaskExecutorRule
 import com.android.settingslib.widget.SelectorWithWidgetPreference
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -74,6 +76,8 @@ class ResolutionRefreshRatePreferenceFragmentTest : ExternalDisplayTestBase() {
 
     private val externalDisplay by lazy { mDisplays.find { it.id == EXTERNAL_DISPLAY_ID }!! }
 
+    @OptIn(ExperimentalCoroutinesApi::class) private val testDispatcher = UnconfinedTestDispatcher()
+
     @Before
     override fun setUp() {
         super.setUp()
@@ -84,6 +88,7 @@ class ResolutionRefreshRatePreferenceFragmentTest : ExternalDisplayTestBase() {
                 application,
                 EXTERNAL_DISPLAY_ID,
                 mMockedInjector,
+                testDispatcher,
             )
     }
 
