@@ -31,6 +31,7 @@ import android.content.Intent;
 import android.content.res.ColorStateList;
 import android.content.res.Resources.Theme;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.util.Log;
@@ -43,6 +44,7 @@ import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.widget.TextView;
 
+import androidx.activity.OnBackPressedCallback;
 import androidx.annotation.Nullable;
 import androidx.core.view.insets.ProtectionLayout;
 import androidx.fragment.app.Fragment;
@@ -63,6 +65,9 @@ import com.android.settings.core.InstrumentedFragment;
 import com.android.settings.flags.Flags;
 import com.android.settings.msds.MSDLPlayerWrapper;
 import com.android.settings.notification.RedactionInterstitial;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingScreen;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 
 import com.google.android.collect.Lists;
 import com.google.android.msdl.data.model.MSDLToken;
@@ -230,6 +235,9 @@ public class ChooseLockPattern extends SettingsActivity {
         private ColorStateList mDefaultHeaderColorList;
         private View mSudContent;
 
+        @Nullable
+        protected LockSettingsOnboardingHelper mOnboardingHelper;
+
         /**
          * The patten used during the help screen to show how to draw a pattern.
          */
@@ -248,7 +256,8 @@ public class ChooseLockPattern extends SettingsActivity {
             switch (requestCode) {
                 case CONFIRM_EXISTING_REQUEST:
                     if (resultCode != Activity.RESULT_OK) {
-                        getActivity().setResult(RESULT_FINISHED);
+                        getActivity().setResult(RESULT_FINISHED, mOnboardingHelper != null
+                                ? mOnboardingHelper.intentWithOnBoardingEvent() : null);
                         getActivity().finish();
                     } else {
                         mCurrentCredential = data.getParcelableExtra(
@@ -325,17 +334,21 @@ public class ChooseLockPattern extends SettingsActivity {
                 try (LockscreenCredential confirmPattern =
                              LockscreenCredential.createPattern(pattern)) {
                     if (mChosenPattern.equals(confirmPattern)) {
+                        addOnboardingAction(OnboardingAction.ACTION_CHOICE_CONFIRMED_VALUE);
                         updateStage(Stage.ChoiceConfirmed);
                     } else {
+                        addOnboardingAction(OnboardingAction.ACTION_CHOICE_CONFIRM_WRONG_VALUE);
                         updateStage(Stage.ConfirmWrong);
                     }
                 }
             } else if (mUiStage == Stage.Introduction || mUiStage == Stage.FirstInputInProgress
                     || mUiStage == Stage.ChoiceTooShort) {
                 if (pattern.size() < LockPatternUtils.MIN_LOCK_PATTERN_SIZE) {
+                    addOnboardingAction(OnboardingAction.ACTION_FIRST_CHOICE_INVALID_VALUE);
                     updateStage(Stage.ChoiceTooShort);
                 } else {
                     mChosenPattern = LockscreenCredential.createPattern(pattern);
+                    addOnboardingAction(OnboardingAction.ACTION_FIRST_CHOICE_VALID_VALUE);
                     if (mInputMode == InputMode.Click) {
                         updateStage(Stage.NeedToConfirm);
                     } else {
@@ -517,6 +530,32 @@ public class ChooseLockPattern extends SettingsActivity {
                     ChooseLockSettingsHelper.EXTRA_KEY_FOR_FACE, false);
             mForBiometrics = intent.getBooleanExtra(
                     ChooseLockSettingsHelper.EXTRA_KEY_FOR_BIOMETRICS, false);
+
+            if (savedInstanceState != null) {
+                mOnboardingHelper = LockSettingsOnboardingHelper.fromBundle(savedInstanceState);
+            }
+
+            if (mOnboardingHelper == null) {
+                mOnboardingHelper = LockSettingsOnboardingHelper.fromIntent(intent);
+            }
+
+            if (mOnboardingHelper != null) {
+                mOnboardingHelper.setScreenStartTime(SystemClock.elapsedRealtime());
+                mOnboardingHelper.setScreenId(OnboardingScreen.SCREEN_CHOOSE_LOCK_PATTERN_VALUE);
+            }
+
+            requireActivity().getOnBackPressedDispatcher().addCallback(this,
+                    new OnBackPressedCallback(true) {
+                        @Override
+                        public void handleOnBackPressed() {
+                            addOnboardingAction(OnboardingAction.ACTION_CANCEL_VALUE);
+                            if (mOnboardingHelper != null) {
+                                requireActivity().setResult(RESULT_CANCELED,
+                                        mOnboardingHelper.intentWithOnBoardingEvent());
+                            }
+                            requireActivity().finish();
+                        }
+                    });
         }
 
         private void updateActivityTitle() {
@@ -745,6 +784,7 @@ public class ChooseLockPattern extends SettingsActivity {
         }
 
         public void handleLeftButton() {
+            addOnboardingAction(OnboardingAction.ACTION_CLEAR_VALUE);
             if (mUiStage.leftMode != LeftButtonMode.Retry) {
                 throw new IllegalStateException("left footer button pressed, but stage of "
                         + mUiStage + " doesn't make sense");
@@ -769,6 +809,7 @@ public class ChooseLockPattern extends SettingsActivity {
 
         public void handleRightButton() {
             if (mUiStage.rightMode == RightButtonMode.ContinueDisabled) {
+                addOnboardingAction(OnboardingAction.ACTION_NEXT_VALUE);
                 if (mUiStage != Stage.Introduction && mUiStage != Stage.FirstInputInProgress
                         && mUiStage != Stage.ChoiceTooShort) {
                     throw new IllegalStateException("expected ui stage "
@@ -779,6 +820,7 @@ public class ChooseLockPattern extends SettingsActivity {
                     verifyPattern(mInputPattern);
                 }
             } else if (mUiStage.rightMode == RightButtonMode.Continue) {
+                addOnboardingAction(OnboardingAction.ACTION_NEXT_VALUE);
                 if (mUiStage != Stage.FirstChoiceValid) {
                     throw new IllegalStateException("expected ui stage "
                             + Stage.FirstChoiceValid + " when button is "
@@ -786,6 +828,7 @@ public class ChooseLockPattern extends SettingsActivity {
                 }
                 updateStage(Stage.NeedToConfirm);
             } else if (mUiStage.rightMode == RightButtonMode.ConfirmDisabled) {
+                addOnboardingAction(OnboardingAction.ACTION_CONFIRM_VALUE);
                 if (mUiStage != Stage.NeedToConfirm && mUiStage != Stage.ConfirmWrong) {
                     throw new IllegalStateException("expected ui stage " + Stage.NeedToConfirm
                             + " or " + Stage.ConfirmWrong + " when button is "
@@ -795,12 +838,14 @@ public class ChooseLockPattern extends SettingsActivity {
                     verifyPattern(mInputPattern);
                 }
             } else if (mUiStage.rightMode == RightButtonMode.Confirm) {
+                addOnboardingAction(OnboardingAction.ACTION_CONFIRM_VALUE);
                 if (mUiStage != Stage.ChoiceConfirmed) {
                     throw new IllegalStateException("expected ui stage " + Stage.ChoiceConfirmed
                             + " when button is " + RightButtonMode.Confirm);
                 }
                 startSaveAndFinish();
             } else if (mUiStage.rightMode == RightButtonMode.Ok) {
+                addOnboardingAction(OnboardingAction.ACTION_OK_VALUE);
                 if (mUiStage != Stage.HelpScreen) {
                     throw new IllegalStateException("Help screen is only mode with ok button, "
                             + "but stage is " + mUiStage);
@@ -854,6 +899,10 @@ public class ChooseLockPattern extends SettingsActivity {
                 if (patternBytes != null) {
                     outState.putString(KEY_INPUT_PATTERN, new String(patternBytes));
                 }
+            }
+
+            if (mOnboardingHelper != null) {
+                mOnboardingHelper.saveInstanceState(outState);
             }
         }
 
@@ -993,8 +1042,6 @@ public class ChooseLockPattern extends SettingsActivity {
 
         @Override
         public void onChosenLockSaveFinished(boolean wasSecureBefore, Intent resultData) {
-            getActivity().setResult(RESULT_FINISHED, resultData);
-
             if (mChosenPattern != null) {
                 mChosenPattern.zeroize();
             }
@@ -1009,7 +1056,15 @@ public class ChooseLockPattern extends SettingsActivity {
                 }
             }
 
+            getActivity().setResult(RESULT_FINISHED, mOnboardingHelper != null
+                    ? mOnboardingHelper.intentWithOnBoardingEvent(resultData) : null);
             getActivity().finish();
+        }
+
+        protected void addOnboardingAction(int action) {
+            if (mOnboardingHelper != null) {
+                mOnboardingHelper.addAction(action);
+            }
         }
 
         private boolean isPrivateProfile() {

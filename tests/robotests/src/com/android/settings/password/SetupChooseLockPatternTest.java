@@ -50,6 +50,9 @@ import com.android.settings.R;
 import com.android.settings.SetupRedactionInterstitial;
 import com.android.settings.password.ChooseLockPattern.ChooseLockPatternFragment;
 import com.android.settings.password.ChooseLockPattern.IntentBuilder;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
@@ -66,6 +69,7 @@ import org.junit.Ignore;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.Shadows;
 import org.robolectric.android.controller.ActivityController;
@@ -478,5 +482,32 @@ public class SetupChooseLockPatternTest {
                 Cell.class,
                 ClassParameter.from(int.class, row),
                 ClassParameter.from(int.class, column));
+    }
+
+    @Test
+    public void onSkipButtonClick_shouldPopulateOnboardingEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        Intent intent = new IntentBuilder(mContext)
+                .setUserId(UserHandle.myUserId())
+                .build();
+        intent.putExtra(LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT, event);
+
+        SetupChooseLockPattern activity = Robolectric.buildActivity(
+                SetupChooseLockPattern.class, intent).setup().get();
+        ChooseLockPatternFragment fragment = (ChooseLockPatternFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+
+        fragment.onSkipOrClearButtonClick(null);
+        fragment.getFragmentManager().executePendingTransactions();
+
+        SetupSkipDialog dialog = (SetupSkipDialog) fragment.getFragmentManager()
+                .findFragmentByTag("skip_dialog");
+        assertThat(dialog).isNotNull();
+
+        dialog.getOnButtonClickListener().onPositiveButtonClicked();
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+        int[] actions = event.getScreenInfos().get(0).getActions();
+        assertThat(actions).asList().contains(OnboardingAction.ACTION_SKIP_DIALOG_SKIP_VALUE);
     }
 }

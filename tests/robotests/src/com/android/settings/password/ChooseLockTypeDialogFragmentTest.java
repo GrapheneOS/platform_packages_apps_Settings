@@ -23,8 +23,10 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
+import static org.robolectric.Shadows.shadowOf;
 
 import android.content.Context;
+import android.content.Intent;
 
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.Fragment;
@@ -33,6 +35,8 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.password.ChooseLockTypeDialogFragment.OnLockTypeSelectedListener;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
 
@@ -57,6 +61,22 @@ public class ChooseLockTypeDialogFragmentTest {
         mFragment = new TestFragment();
         FragmentController.setupFragment(mFragment, FragmentActivity.class, 0 /* containerViewId */,
                 null /* bundle */);
+    }
+
+    @Test
+    public void startChooseLockActivity_withOnboardingHelper_shouldPassEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        LockSettingsOnboardingHelper helper = new LockSettingsOnboardingHelper(event);
+
+        mFragment.startChooseLockActivity(ScreenLockType.PIN, mFragment.getActivity(), helper);
+
+        Intent nextIntent = shadowOf(mFragment.getActivity()).getNextStartedActivity();
+        assertThat(nextIntent).isNotNull();
+        assertThat(nextIntent.hasExtra(
+                LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT)).isTrue();
+        byte[] bytes = nextIntent.getByteArrayExtra(
+                LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT);
+        assertThat(bytes).isEqualTo(event.toByteArray());
     }
 
     @Test
@@ -110,5 +130,8 @@ public class ChooseLockTypeDialogFragmentTest {
                 mDelegate.onLockTypeSelected(lock);
             }
         }
+
+        @Override
+        public void onDialogCanceled() {}
     }
 }

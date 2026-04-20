@@ -46,6 +46,7 @@ import android.app.admin.PasswordMetrics;
 import android.app.admin.PasswordPolicy;
 import android.content.Intent;
 import android.os.Looper;
+import android.os.SystemClock;
 import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -60,6 +61,10 @@ import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.password.ChooseLockPassword.ChooseLockPasswordFragment;
 import com.android.settings.password.ChooseLockPassword.IntentBuilder;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingScreen;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
@@ -215,6 +220,33 @@ public class ChooseLockPasswordTest {
         ChooseLockPassword activity = buildChooseLockPasswordActivity(intent);
         final int flags = activity.getWindow().getAttributes().flags;
         assertThat(flags & FLAG_SECURE).isEqualTo(FLAG_SECURE);
+    }
+
+    @Test
+    public void handleOnBackPressed_shouldPopulateOnboardingEvent() {
+        ChooseLockPassword activity = buildChooseLockPasswordActivity(
+                new IntentBuilder(application).build());
+        ChooseLockPasswordFragment fragment = (ChooseLockPasswordFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        fragment.mOnboardingHelper = new LockSettingsOnboardingHelper(event);
+        fragment.mOnboardingHelper.setScreenId(OnboardingScreen.SCREEN_CHOOSE_LOCK_PASSWORD_VALUE);
+        fragment.mOnboardingHelper.setScreenStartTime(SystemClock.elapsedRealtime());
+
+        activity.getOnBackPressedDispatcher().onBackPressed();
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+        assertThat(event.getScreenInfos().get(0).getScreen()).isEqualTo(
+                OnboardingScreen.SCREEN_CHOOSE_LOCK_PASSWORD_VALUE);
+        int[] actions = event.getScreenInfos().get(0).getActions();
+        boolean hasCancelAction = false;
+        for (int action : actions) {
+            if (action == OnboardingAction.ACTION_CANCEL_VALUE) {
+                hasCancelAction = true;
+                break;
+            }
+        }
+        assertThat(hasCancelAction).isTrue();
     }
 
     @Test
@@ -680,5 +712,23 @@ public class ChooseLockPasswordTest {
         intent.putExtra(ChooseLockPassword.EXTRA_KEY_MIN_METRICS, minMetrics);
         intent.putExtra(ChooseLockPassword.EXTRA_KEY_MIN_COMPLEXITY, minComplexity);
         return intent;
+    }
+
+    @Test
+    public void onChosenLockSaveFinished_shouldPopulateOnboardingEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        Intent intent = new IntentBuilder(application)
+                .setUserId(UserHandle.myUserId())
+                .build();
+        intent.putExtra(LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT, event);
+
+        ChooseLockPassword activity = Robolectric.buildActivity(ChooseLockPassword.class, intent)
+                .setup().get();
+        ChooseLockPasswordFragment fragment = (ChooseLockPasswordFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+
+        fragment.onChosenLockSaveFinished(false, null);
+
+        assertThat(event.getScreenInfos()).hasSize(1);
     }
 }

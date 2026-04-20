@@ -26,6 +26,7 @@ import static org.junit.Assert.assertThrows;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.View;
@@ -40,7 +41,10 @@ import com.android.settings.R;
 import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment;
 import com.android.settings.password.ChooseLockPassword.ChooseLockPasswordFragment.Stage;
 import com.android.settings.password.ChooseLockPassword.IntentBuilder;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
 import com.android.settings.password.SetupChooseLockPassword.SetupChooseLockPasswordFragment;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
@@ -58,6 +62,7 @@ import org.junit.Ignore;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.Shadows;
 import org.robolectric.android.controller.ActivityController;
@@ -278,5 +283,32 @@ public class SetupChooseLockPasswordTest {
         protected List<ScreenLockType> getVisibleAndEnabledScreenLockTypes() {
             return Collections.emptyList();
         }
+    }
+
+    @Test
+    public void onSkipButtonClick_shouldPopulateOnboardingEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        Intent intent = new IntentBuilder(mApplication)
+                .setUserId(UserHandle.myUserId())
+                .build();
+        intent.putExtra(LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT, event);
+
+        SetupChooseLockPassword activity = Robolectric.buildActivity(
+                SetupChooseLockPassword.class, intent).setup().get();
+        SetupChooseLockPasswordFragment fragment = (SetupChooseLockPasswordFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+
+        fragment.onSkipOrClearButtonClick(null);
+        fragment.getFragmentManager().executePendingTransactions();
+
+        SetupSkipDialog dialog = (SetupSkipDialog) fragment.getFragmentManager()
+                .findFragmentByTag("skip_dialog");
+        assertThat(dialog).isNotNull();
+
+        dialog.getOnButtonClickListener().onPositiveButtonClicked();
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+        int[] actions = event.getScreenInfos().get(0).getActions();
+        assertThat(actions).asList().contains(OnboardingAction.ACTION_SKIP_DIALOG_SKIP_VALUE);
     }
 }

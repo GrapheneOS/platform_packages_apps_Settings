@@ -37,6 +37,7 @@ import android.view.View;
 import android.view.inputmethod.InputMethodManager;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.StringRes;
 import androidx.fragment.app.FragmentManager;
 
@@ -58,6 +59,8 @@ public class SetupSkipDialog extends InstrumentedDialogFragment
     private static final String TAG_SKIP_DIALOG = "skip_dialog";
     public static final int RESULT_SKIP = Activity.RESULT_FIRST_USER + 10;
 
+    private @Nullable OnButtonClickListener mListener;
+
     public static SetupSkipDialog newInstance(@LockPatternUtils.CredentialType int credentialType,
             boolean isFrpSupported, boolean forFingerprint, boolean forFace,
             boolean forBiometrics, boolean isSuw, boolean isExpressiveStyle) {
@@ -72,6 +75,20 @@ public class SetupSkipDialog extends InstrumentedDialogFragment
         args.putBoolean(EXTRA_KEY_USE_EXPRESSIVE_STYLE, isExpressiveStyle);
         dialog.setArguments(args);
         return dialog;
+    }
+
+    public interface OnButtonClickListener {
+        void onPositiveButtonClicked();
+        void onNegativeButtonClicked();
+    }
+
+    public void setOnButtonClickListener(OnButtonClickListener listener) {
+        mListener = listener;
+    }
+
+    @Nullable
+    public OnButtonClickListener getOnButtonClickListener() {
+        return mListener;
     }
 
     @Override
@@ -196,18 +213,30 @@ public class SetupSkipDialog extends InstrumentedDialogFragment
         Activity activity = getActivity();
         switch (button) {
             case DialogInterface.BUTTON_POSITIVE:
-                activity.setResult(RESULT_SKIP);
-                activity.finish();
+                if (mListener != null) {
+                    mListener.onPositiveButtonClicked();
+                }
                 break;
             case DialogInterface.BUTTON_NEGATIVE:
                 View view = activity.getCurrentFocus();
                 if(view != null) {
+                    if (mListener != null) {
+                        mListener.onNegativeButtonClicked();
+                    }
                     view.requestFocus();
                     InputMethodManager imm = (InputMethodManager) activity
                             .getSystemService(Activity.INPUT_METHOD_SERVICE);
                     imm.showSoftInput(view, InputMethodManager.SHOW_IMPLICIT);
                 }
                 break;
+        }
+    }
+
+    @Override
+    public void onCancel(@NonNull DialogInterface dialog) {
+        super.onCancel(dialog);
+        if (mListener != null) {
+            mListener.onNegativeButtonClicked();
         }
     }
 
