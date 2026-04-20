@@ -24,7 +24,7 @@ import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 import org.robolectric.annotation.Resetter;
 
-@Implements(value = QrCamera.class, callThroughByDefault = false)
+@Implements(value = QrCamera.class)
 public class ShadowQrCamera {
 
     private static QrCamera sMockQrCamera;
