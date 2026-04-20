@@ -247,4 +247,81 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
         verify(mPreferenceHelper, never()).checkRestrictionAndSetDisabled(
                 DISALLOW_CONFIG_DATE_TIME, UserHandle.myUserId());
     }
+
+    @Test
+    public void isPolicyEnforcedByAdmin_returnTrue_ifUserRestrictionSet() {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED +"}",
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
+    public void isPolicyEnforcedByAdmin_returnTrue_ifEnforcedByPolicyValues(
+        int autoTimePolicyValue) {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
+        setupEnforcingAdminForAutoTimePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
+    public void isPolicyEnforcedByAdmin_returnFalse_ifUnEnforcedByPolicyValues(
+        int autoTimePolicyValue) {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
+        setupEnforcingAdminForAutoTimePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isFalse();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
+    public void isPolicyEnforcedByAdmin_returnTrue_ifUnEnforcedByPolicyValues_userRestrictionSet(
+        int autoTimePolicyValue) {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
+        setupEnforcingAdminForAutoTimePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
 }
