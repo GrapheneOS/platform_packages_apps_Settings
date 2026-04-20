@@ -23,9 +23,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.android.settings.R
+import com.android.settings.utils.HsuUtils
 import com.android.settingslib.spa.framework.compose.OverridableFlow
 import com.android.settingslib.spa.widget.preference.SwitchPreference
 import com.android.settingslib.spa.widget.preference.SwitchPreferenceModel
+import com.android.settingslib.spaprivileged.model.app.userHandle
 import kotlinx.coroutines.flow.flow
 
 @Composable
@@ -53,7 +55,17 @@ fun PersonalContextAppPreference(app: ApplicationInfo) {
 }
 
 class PersonalContextPresenter(context: Context, app: ApplicationInfo) {
-    val preferenceController = PersonalContextAppPreferenceController(context, app.packageName)
+    // Use the app's user context to prevent NameNotFoundException for HSU apps that are not
+    // installed for the current user.
+    private val appUserContext =
+        if (android.multiuser.Flags.hsuAppManagement() && HsuUtils.isHsuApp(context, app)) {
+            context.createContextAsUser(app.userHandle, 0)
+        } else {
+            context
+        }
+
+    val preferenceController =
+        PersonalContextAppPreferenceController(appUserContext, app.packageName)
 
     val appEnabledFlow =
         OverridableFlow(flow { emit(preferenceController.isPersonalContextForAppEnabled()) })
