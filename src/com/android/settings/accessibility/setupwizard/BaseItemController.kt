@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.os.Bundle
 import androidx.fragment.app.FragmentActivity
 import com.google.android.setupdesign.items.IItem
 
@@ -63,6 +64,22 @@ abstract class BaseItemController<T : IItem>(val targetItem: T) {
      * Use this to unregister listeners or perform cleanup to prevent memory leaks.
      */
     open fun onStop() {}
+
+    /**
+     * Called to retrieve per-instance state from a controller before being killed so that the state
+     * can be restored in [onRestoreInstanceState].
+     *
+     * @param outState Bundle in which to place your saved state.
+     */
+    open fun onSaveInstanceState(outState: Bundle) {}
+
+    /**
+     * This method is called after [initialize] when the fragment is being re-initialized from a
+     * previously saved state, given here in [savedInstanceState].
+     *
+     * @param savedInstanceState the data most recently supplied in [onSaveInstanceState].
+     */
+    open fun onRestoreInstanceState(savedInstanceState: Bundle) {}
 
     /**
      * Action to perform when the managed item is selected or clicked.

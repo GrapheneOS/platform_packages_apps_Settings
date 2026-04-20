@@ -55,6 +55,14 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
 
         controllers = createControllers(adapter)
         controllers.values.forEach { it.initialize() }
+        if (savedInstanceState != null) {
+            controllers.forEach { (id, controller) ->
+                val controllerState = savedInstanceState.getBundle(getControllerKey(id))
+                if (controllerState != null) {
+                    controller.onRestoreInstanceState(controllerState)
+                }
+            }
+        }
 
         val recyclerView = layout.recyclerView
         focusDelegate = SudRecyclerViewFocusDelegate(recyclerView)
@@ -64,6 +72,13 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         focusDelegate?.onSaveInstanceState(outState)
+        controllers.forEach { (id, controller) ->
+            val controllerState = Bundle()
+            controller.onSaveInstanceState(controllerState)
+            if (!controllerState.isEmpty) {
+                outState.putBundle(getControllerKey(id), controllerState)
+            }
+        }
     }
 
     override fun onItemSelected(item: IItem) {
@@ -84,4 +99,21 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
     @Suppress("UNCHECKED_CAST")
     protected fun <T : IItem> findItem(adapter: RecyclerItemAdapter, @IdRes id: Int): T? =
         adapter.findItemById(id)?.let { (it as? T) ?: (it.getItemAt(0) as? T) }
+
+    /**
+     * Generates a unique state key for a controller based on its ID.
+     *
+     * Using a prefixed string instead of the raw integer ID prevents potential key collisions with
+     * other internal fragment state or system-level Bundle keys.
+     */
+    private fun getControllerKey(id: Int): String = "$KEY_CONTROLLER_PREFIX$id"
+
+    companion object {
+        /**
+         * Prefix used for controller state keys in the saved instance state [Bundle]. This provides
+         * a namespace for controller data, making the bundle easier to debug and safer from key
+         * collisions.
+         */
+        private const val KEY_CONTROLLER_PREFIX = "controller_state_"
+    }
 }

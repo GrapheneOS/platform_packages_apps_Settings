@@ -17,8 +17,10 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
+import android.os.Bundle
 import androidx.test.ext.junit.rules.ActivityScenarioRule
 import com.android.settings.EmptySetupWizardActivity
+import com.android.settings.accessibility.setupwizard.TextReadingPreviewItemController.Companion.KEY_CURRENT_ITEM
 import com.android.settings.accessibility.setupwizard.items.TextReadingPreviewItem
 import com.android.settings.accessibility.textreading.data.DisplaySize
 import com.android.settings.accessibility.textreading.data.FontSize
@@ -108,5 +110,25 @@ class TextReadingPreviewItemControllerTest {
         controller.bindData(previewItem)
 
         assertThat(previewItem.previewAdapter).isNull()
+    }
+
+    @Test
+    fun onSaveInstanceState_savesCurrentItem() {
+        previewItem.currentItem = 2
+        val bundle = Bundle()
+        controller.onSaveInstanceState(bundle)
+
+        assertThat(bundle.getInt(KEY_CURRENT_ITEM)).isEqualTo(2)
+    }
+
+    @Test
+    fun onRestoreInstanceState_restoresCurrentItem() {
+        val bundle = Bundle()
+        bundle.putInt(KEY_CURRENT_ITEM, 2)
+        controller.onRestoreInstanceState(bundle)
+
+        controller.bindData(previewItem)
+
+        assertThat(previewItem.currentItem).isEqualTo(2)
     }
 }

@@ -28,9 +28,11 @@ import androidx.test.espresso.matcher.RootMatchers.isDialog
 import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.settings.R
+import com.android.settings.accessibility.setupwizard.items.TextReadingPreviewItem
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.GlifRecyclerLayout
+import com.google.android.setupdesign.items.RecyclerItemAdapter
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -115,6 +117,38 @@ class TextReadingSetupWizardFragmentTest {
             onView(withText(R.string.accessibility_text_reading_confirm_dialog_message))
                 .inRoot(isDialog())
                 .check(matches(isDisplayed()))
+        }
+    }
+
+    @Test
+    fun recreate_previewStateIsPreserved() {
+        launchFragment().use { scenario ->
+            scenario.onFragment { fragment ->
+                val layout =
+                    fragment
+                        .requireView()
+                        .findViewById<GlifRecyclerLayout>(R.id.text_reading_suw_screen_layout)
+                val adapter = layout.adapter as RecyclerItemAdapter
+                val previewItem =
+                    adapter.findItemById(R.id.text_reading_preview_in_suw) as TextReadingPreviewItem
+
+                // Set a non-default current item
+                previewItem.currentItem = 2
+            }
+
+            scenario.recreate()
+
+            scenario.onFragment { fragment ->
+                val layout =
+                    fragment
+                        .requireView()
+                        .findViewById<GlifRecyclerLayout>(R.id.text_reading_suw_screen_layout)
+                val adapter = layout.adapter as RecyclerItemAdapter
+                val previewItem =
+                    adapter.findItemById(R.id.text_reading_preview_in_suw) as TextReadingPreviewItem
+
+                assertThat(previewItem.currentItem).isEqualTo(2)
+            }
         }
     }
 
