@@ -24,6 +24,7 @@ import android.os.Bundle
 import android.util.Log
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.withStarted
+import androidx.preference.Preference
 import com.android.keyattestation.verifier.VerifiedBootState
 import com.android.settings.R
 import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInformation
@@ -122,22 +123,23 @@ class BinaryTransparencyFragment() : DashboardFragment() {
     }
 
     private fun setDeviceInformationPreference(buildInfo: Map<AttestedBuildInformation, String?>) {
-        val preference = checkNotNull(preferenceScreen.findPreference(DEVICE_INFO_PREFERENCE_KEY))
-        val extra: Bundle = preference.extras
+        val preference = preferenceScreen.findPreference(DEVICE_INFO_PREFERENCE_KEY) as Preference?
 
-        extra.putString(
+        val extra: Bundle? = preference?.extras
+
+        extra?.putString(
             DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation,
             buildInfo[AttestedBuildInformation.MODEL_KEY] ?: "",
         )
-        extra.putString(
+        extra?.putString(
             DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.representation,
             android.os.Build.ID ?: "",
         )
-        extra.putString(
+        extra?.putString(
             DeviceIdentifierFragment.DeviceIdentifier.BOOT_HASH.representation,
             buildInfo[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY] ?: "",
         )
-        extra.putString(
+        extra?.putString(
             DeviceIdentifierFragment.DeviceIdentifier.IMEI.representation,
             getImeiInformation(
                 buildInfo[AttestedBuildInformation.IMEI_KEY] ?: "",
