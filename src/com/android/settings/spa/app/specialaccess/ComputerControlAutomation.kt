@@ -18,6 +18,7 @@ package com.android.settings.spa.app.specialaccess
 
 import android.app.AppOpsManager
 import android.companion.virtual.VirtualDeviceManager
+import android.companion.virtual.computercontrol.ComputerControlConsentManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -111,28 +112,30 @@ internal class ComputerControlConsentController(
         appOpsManager.setMode(appOps.op, app.uid, app.packageName, mode)
     }
 
-    fun getAutomatablePackages(): Set<String> {
-        return consentManager?.getAutomatableAppListForAgent(app.uid, app.packageName)?.toSet()
-            ?: emptySet()
+    fun getUserConsents(): Map<String, Int> {
+        return consentManager?.getUserConsents(app.uid, app.packageName) ?: emptyMap()
     }
 
-    fun clearAutomatablePackages() {
-        consentManager?.clearAutomatableAppListForAgent(app.uid, app.packageName)
+    fun clearAllUserConsents() {
+        consentManager?.clearAllUserConsents(app.uid, app.packageName)
     }
 
-    fun removeAutomatablePackage(targetPackageName: String) {
-        consentManager?.removeAppFromAutomatableAppListForAgent(
-            app.uid,
-            app.packageName,
-            targetPackageName,
-        )
+    fun removeUserConsent(targetPackageName: String) {
+        setUserConsent(targetPackageName, ComputerControlConsentManager.DEFAULT)
+    }
+
+    fun setUserConsent(targetPackageName: String, consentState: Int) {
+        consentManager?.setUserConsent(app.uid, app.packageName, targetPackageName, consentState)
     }
 
     /**
-     * Converts a set of package names into a sorted list of [ApplicationInfo] objects for display.
+     * Converts user consents into a sorted list of [ApplicationInfo] objects that user has
+     * consented to be automated.
      */
-    fun getDisplayApps(packageNames: Set<String>): List<ApplicationInfo> {
-        return packageNames
+    fun getAllowedApps(consents: Map<String, Int>): List<ApplicationInfo> {
+        return consents
+            .filterValues { it == ComputerControlConsentManager.ALLOWED }
+            .keys
             .mapNotNull { pkgName ->
                 PackageManagers.getPackageInfoAsUser(pkgName, app.userId)?.applicationInfo
             }
@@ -149,7 +152,7 @@ fun <T> T.runIfComputerControlEnabled(block: T.() -> T): T {
     return this
 }
 
-internal fun getAgentsForTarget(
+internal fun getAgentsAllowedToAutomateTarget(
     context: Context,
     targetApp: ApplicationInfo,
 ): List<ApplicationInfo> {
@@ -161,8 +164,7 @@ internal fun getAgentsForTarget(
         }
     return agents.filter { agent ->
         ComputerControlConsentController(userContext, agent)
-            .getAutomatablePackages()
-            .contains(targetApp.packageName)
+            .getUserConsents()[targetApp.packageName] == ComputerControlConsentManager.ALLOWED
     }
 }
 

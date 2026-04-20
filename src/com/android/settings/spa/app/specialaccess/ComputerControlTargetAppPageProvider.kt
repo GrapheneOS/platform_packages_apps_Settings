@@ -18,6 +18,8 @@ package com.android.settings.spa.app.specialaccess
 
 import android.app.role.RoleManager
 import android.companion.virtual.VirtualDeviceManager
+import android.companion.virtual.computercontrol.ComputerControlConsentManager
+import android.companion.virtual.computercontrol.ComputerControlConsentManager.ALLOWED
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
@@ -235,7 +237,7 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
         }
 
         val vdm = remember { context.getSystemService(VirtualDeviceManager::class.java) }
-        val agents = remember(app, reloadState) { getAgentsForTarget(context, app) }
+        val agents = remember(app, reloadState) { getAgentsAllowedToAutomateTarget(context, app) }
         val isAlwaysAllowedByAnyAgent = agents.isNotEmpty()
         val isTargetAllowed =
             isAlwaysAllowedByAnyAgent ||
@@ -319,9 +321,8 @@ class ComputerControlTargetAppListModel(
                 appList
                     .filter { agent ->
                         agent.hasRequestPermission(permission) &&
-                            ComputerControlConsentController(context, agent)
-                                .getAutomatablePackages()
-                                .contains(targetApp.packageName)
+                                ComputerControlConsentController(context, agent)
+                                    .getUserConsents()[targetApp.packageName] == ALLOWED
                     }
                     .map {
                         ComputerControlAgentRecord(

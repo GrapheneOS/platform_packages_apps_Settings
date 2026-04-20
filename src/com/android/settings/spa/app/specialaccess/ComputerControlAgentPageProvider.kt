@@ -20,6 +20,7 @@ import android.Manifest
 import android.app.AppOpsManager
 import android.app.role.RoleManager
 import android.companion.virtual.VirtualDeviceManager
+import android.companion.virtual.computercontrol.ComputerControlConsentManager
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
@@ -436,9 +437,9 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
         val appRepository = rememberAppRepository()
         val appLabel = appRepository.produceLabel(app).value
         val consentController = rememberContext { ComputerControlConsentController(it, app) }
-        var automatablePackages by
+        var consents by
             remember(app.uid, app.packageName) {
-                mutableStateOf(consentController.getAutomatablePackages())
+                mutableStateOf(consentController.getUserConsents())
             }
         // Refresh list on focus gain (in case it changed externally, e.g. in split-screen)
         // TODO (b/485637560): Consider a listener style callback API for app list changes
@@ -447,14 +448,13 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
             val listener =
                 ViewTreeObserver.OnWindowFocusChangeListener { hasFocus ->
                     if (hasFocus) {
-                        automatablePackages = consentController.getAutomatablePackages()
+                        consents = consentController.getUserConsents()
                     }
                 }
             view.viewTreeObserver.addOnWindowFocusChangeListener(listener)
             onDispose { view.viewTreeObserver.removeOnWindowFocusChangeListener(listener) }
         }
-        val displayApps =
-            remember(automatablePackages) { consentController.getDisplayApps(automatablePackages) }
+        val displayApps = remember(consents) { consentController.getAllowedApps(consents) }
         if (displayApps.isNotEmpty()) {
             // Allowed app list header
             Text(
@@ -479,8 +479,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                             enabled = isTargetListEnabled,
                             shape = getAppItemShape(index, displayApps.size),
                         ) {
-                            consentController.removeAutomatablePackage(targetApp.packageName)
-                            automatablePackages = automatablePackages - targetApp.packageName
+                            consentController.removeUserConsent(targetApp.packageName)
+                            consents = consents - targetApp.packageName
                             Toast.makeText(context, removeMessage, Toast.LENGTH_SHORT).show()
                         }
 
@@ -495,8 +495,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                 stringResource(R.string.computer_control_automation_automatable_all_apps_removed)
             Button(
                 onClick = {
-                    consentController.clearAutomatablePackages()
-                    automatablePackages = emptySet()
+                    consentController.clearAllUserConsents()
+                    consents = emptyMap()
                     Toast.makeText(context, removeAllMessage, Toast.LENGTH_SHORT).show()
                 },
                 modifier =
@@ -620,10 +620,9 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
 
     fun getSummary(context: Context, app: ApplicationInfo): String {
         if (perAppConsentEnabled) {
-            val count =
-                vdm?.computerControlConsentManager
-                    ?.getAutomatableAppListForAgent(app.uid, app.packageName)
-                    ?.size ?: 0
+            val consentController = ComputerControlConsentController(context, app)
+            val consents = consentController.getUserConsents()
+            val count = consents.filterValues { it == ComputerControlConsentManager.ALLOWED }.size
             if (count == 0) {
                 return context.getString(R.string.computer_control_automation_no_apps_allowed)
             }
