@@ -75,11 +75,21 @@ public class AutomaticSimProtectionModePreferenceController extends
 
     @Override
     public int getAvailabilityStatus() {
+        int status = super.getAvailabilityStatus();
+        if (status != AVAILABLE) {
+            return status;
+        }
+
+        // Gray out Automatic Mode for eSIMs
+        if (mSubscriptionManager.getActiveSubscriptionInfo(mSubId).isEmbedded()) {
+            return DISABLED_DEPENDENT_SETTING;
+        }
+
         if (!isDeviceSecure()) {
             return DISABLED_DEPENDENT_SETTING;
         }
 
-        return super.getAvailabilityStatus();
+        return AVAILABLE;
     }
 
     @Override

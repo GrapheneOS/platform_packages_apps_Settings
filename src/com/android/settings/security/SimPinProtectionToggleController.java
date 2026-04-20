@@ -63,7 +63,6 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
         /** Bundle extra key for the enum value. */
         public static final String EXTRA_ENROLLMENT_STATE_VALUE = "enrollment_state_value";
-
         private final int mIntValue;
 
         EnrollmentState(int intValue) {
@@ -109,8 +108,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
     private TelephonyManager mTelephonyManager;
     private SubscriptionManager mSubscriptionManager;
-    private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 
+    private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     private EnrollmentState mEnrollmentState;
 
     // Used when android.security.Flags.enableAutoSimPinUi() is false.
@@ -120,7 +119,6 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     // Used when android.security.Flags.enableAutoSimPinUi() is true.
     @Nullable
     private PrimarySwitchPreference mPrimarySwitchPreference = null;
-
     @Nullable
     private BaseSimPinFragment mFragment;
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
@@ -277,22 +275,14 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         mEnrollmentState = EnrollmentState.fromBundle(bundle);
     }
 
-    /**
-     * Sets the index of the SIM card slot that this controller is responsible for.
-     * @param slotIndex index in the array of active slots.
-     */
-    public void setSlotIndex(int slotIndex) {
-        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
-        Log.d(TAG, "Preference " + getPreferenceKey() + ": Subscription for slot index " + slotIndex
-                + ": " + mSubId);
-    }
-
     private boolean isDeviceSecure() {
         return mKeyguardManager != null ? mKeyguardManager.isDeviceSecure() : false;
     }
 
-    public void setFragment(BaseSimPinFragment fragment) {
+    /** Initializes the controller with the sim slot and the parent fragment. */
+    public void init(int slotIndex, BaseSimPinFragment fragment) {
         mFragment = fragment;
+        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
     }
 
     private class EnrollmentResultReceiver implements

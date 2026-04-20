@@ -41,10 +41,9 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController im
     // The tag used for the DialogFragment's showNow method.
     private static final String FRAGMENT_TAG = "PinShow";
 
-    private final SubscriptionManager mSubscriptionManager;
     private TelephonyManager mTelephonyManager;
 
-    private int mSubId;
+    private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 
     @Nullable
     private Fragment mFragment;
@@ -56,10 +55,7 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController im
     public ShowAutoManagedSimPinController(@NonNull Context context,
             @NonNull String preferenceKey) {
         super(context, preferenceKey);
-        mSubscriptionManager = mContext.getSystemService(SubscriptionManager.class);
         mTelephonyManager = context.getSystemService(TelephonyManager.class);
-        mSubId = mSubscriptionManager.getEnabledSubscriptionId(0);
-
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(mContext);
     }
 
@@ -97,7 +93,9 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController im
         return true;
     }
 
-    public void setFragment(Fragment fragment) {
+    /** Initializes the controller with the sim slot and the parent fragment. */
+    public void init(int slotIndex, Fragment fragment) {
+        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
     }
 

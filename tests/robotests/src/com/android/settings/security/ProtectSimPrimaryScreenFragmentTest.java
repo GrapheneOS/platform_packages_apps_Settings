@@ -98,10 +98,10 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
         mFragment.onAttach(mContext);
 
-        verify(controller0).setSlotIndex(0);
-        verify(controller1).setSlotIndex(1);
-        verify(changeController0).setSlotIndex(0);
-        verify(changeController1).setSlotIndex(1);
+        verify(controller0).init(0, mFragment);
+        verify(controller1).init(1, mFragment);
+        verify(changeController0).init(0, mFragment);
+        verify(changeController1).init(1, mFragment);
     }
 
     @Test
@@ -119,18 +119,19 @@ public class ProtectSimPrimaryScreenFragmentTest {
         PreferenceCategory category0 = new PreferenceCategory(mContext);
         PreferenceCategory category1 = new PreferenceCategory(mContext);
 
-        doReturn(category0).when(mFragment).findPreference("category_first_sim_card_slot");
-        doReturn(category1).when(mFragment).findPreference("category_second_sim_card_slot");
+        doReturn(category0).when(mFragment).findPreference("category_sim_card_slot_0");
+        doReturn(category1).when(mFragment).findPreference("category_sim_card_slot_1");
 
-        when(mAutoManagedSimPinHelper.getActiveSlots()).thenReturn(new int[]{0, 1});
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(0)).thenReturn(0);
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(1)).thenReturn(1);
 
         SubscriptionInfo subInfo0 = mock(SubscriptionInfo.class);
         when(subInfo0.getCarrierName()).thenReturn("Carrier 0");
-        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(0)).thenReturn(subInfo0);
+        when(mSubscriptionManager.getActiveSubscriptionInfo(0)).thenReturn(subInfo0);
 
         SubscriptionInfo subInfo1 = mock(SubscriptionInfo.class);
         when(subInfo1.getCarrierName()).thenReturn("Carrier 1");
-        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(1)).thenReturn(subInfo1);
+        when(mSubscriptionManager.getActiveSubscriptionInfo(1)).thenReturn(subInfo1);
 
         mFragment.onResume();
 
@@ -146,9 +147,10 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
         PreferenceCategory category0 = new PreferenceCategory(mContext);
 
-        doReturn(category0).when(mFragment).findPreference("category_first_sim_card_slot");
+        doReturn(category0).when(mFragment).findPreference("category_sim_card_slot_0");
 
-        when(mAutoManagedSimPinHelper.getActiveSlots()).thenReturn(new int[]{});
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(0))
+                .thenReturn(SubscriptionManager.INVALID_SUBSCRIPTION_ID);
 
         mFragment.onResume();
 

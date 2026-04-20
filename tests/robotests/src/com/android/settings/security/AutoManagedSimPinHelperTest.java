@@ -211,12 +211,75 @@ public class AutoManagedSimPinHelperTest {
     }
 
     @Test
+    public void getSubscriptionIdForSlot_negativeIndex_returnsInvalid() {
+        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
+        subscriptionInfoList.add(mPSimSubscriptionInfo);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(subscriptionInfoList);
+
+        assertThat(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(-1))
+                .isEqualTo(SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+    }
+
+    @Test
     public void getActiveSlots() {
         List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
         subscriptionInfoList.add(mESimSubscriptionInfo);
         subscriptionInfoList.add(mPSimSubscriptionInfo);
 
         when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(subscriptionInfoList);
+
+        // Custom sorting logic explicitly prioritizes pSIM (1) before eSIM (2)
+        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[]{1, 2});
+    }
+
+    @Test
+    public void getActiveSlots_twoPhysicalSims_sortsBySlotIndex() {
+        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
+
+        SubscriptionInfo pSimSlot1 = new SubscriptionInfo.Builder()
+                .setSimSlotIndex(1)
+                .setEmbedded(false)
+                .build();
+        SubscriptionInfo pSimSlot0 = new SubscriptionInfo.Builder()
+                .setSimSlotIndex(0)
+                .setEmbedded(false)
+                .build();
+
+        subscriptionInfoList.add(pSimSlot1);
+        subscriptionInfoList.add(pSimSlot0);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(subscriptionInfoList);
+
+        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[]{0, 1});
+    }
+
+    @Test
+    public void getActiveSlots_twoEmbeddedSims_sortsBySlotIndex() {
+        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
+
+        SubscriptionInfo eSimSlot2 = new SubscriptionInfo.Builder()
+                .setSimSlotIndex(2)
+                .setEmbedded(true)
+                .build();
+        SubscriptionInfo eSimSlot1 = new SubscriptionInfo.Builder()
+                .setSimSlotIndex(1)
+                .setEmbedded(true)
+                .build();
+
+        subscriptionInfoList.add(eSimSlot2);
+        subscriptionInfoList.add(eSimSlot1);
+
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(subscriptionInfoList);
+
         assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[]{1, 2});
     }
 }

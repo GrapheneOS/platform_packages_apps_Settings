@@ -62,7 +62,7 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     private void configureSlot() {
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX))).thenReturn(
                 SUBSCRIPTION_ID);
-        mController.setSlotIndex(SLOT_INDEX);
+        mController.init(SLOT_INDEX, null);
     }
 
     @Test
@@ -107,7 +107,7 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     public void getAvailabilityStatus_invalidSubscriptionId() {
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX))).thenReturn(
                 SubscriptionManager.INVALID_SUBSCRIPTION_ID);
-        mController.setSlotIndex(SLOT_INDEX);
+        mController.init(SLOT_INDEX, null);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 }

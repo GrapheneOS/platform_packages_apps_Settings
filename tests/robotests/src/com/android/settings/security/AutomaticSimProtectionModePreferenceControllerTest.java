@@ -19,7 +19,6 @@ package com.android.settings.security;
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
-import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.DISABLED_DEPENDENT_SETTING;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -72,7 +71,6 @@ public class AutomaticSimProtectionModePreferenceControllerTest extends
 
     private SelectorWithWidgetPreference mPreference;
 
-
     @Before
     public void setUp() {
         super.setUp();
@@ -84,12 +82,12 @@ public class AutomaticSimProtectionModePreferenceControllerTest extends
         FragmentController.setupFragment(
                 mParent, FragmentActivity.class, /* containerViewId= */ 0, /* bundle= */ null);
 
-        when(mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot()).thenReturn(
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(anyInt())).thenReturn(
                 SUBSCRIPTION_ID);
 
         mController = new AutomaticSimProtectionModePreferenceController(mContext,
                 PREFERENCE_KEY, mAutoManagedSimPinHelper);
-        mController.setFragment(mParent);
+        mController.init(0, mParent);
         mController.displayPreference(mScreen);
     }
 
@@ -113,7 +111,7 @@ public class AutomaticSimProtectionModePreferenceControllerTest extends
         builder.setEmbedded(true);
 
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(builder.build());
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_DEPENDENT_SETTING);
     }
 
     @Test
