@@ -162,7 +162,7 @@ public class FloatingMenuTransparencyPreferenceController extends SliderPreferen
     }
 
     private CharSequence formatStateDescription(float percentage) {
-        if (!mPreference.isEnabled() && Flags.floatingMenuTransparencySliderAnnouncesDisabled()) {
+        if (!mPreference.isEnabled()) {
             return mContext.getString(com.android.settingslib.R.string.disabled);
         }
 
