@@ -21,6 +21,7 @@ import android.content.pm.PackageManager
 import android.nfc.NfcAdapter
 import com.android.settings.R
 import com.android.settings.connecteddevice.NfcAndPaymentFragment
+import com.android.settings.connecteddevice.NfcAndPaymentScreen
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -37,6 +38,7 @@ class NfcAndPaymentApiScreen :
         topLevelSettingsCategory = Category.CONNECTED_DEVICES,
         fragment = NfcAndPaymentFragment::class,
         purpose = R.string.nfc_and_payment_screen_purpose,
+        alreadyPartiallyMigrated = NfcAndPaymentScreen::class,
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
@@ -115,7 +117,7 @@ class NfcAndPaymentApiScreen :
     }
 
     companion object {
-        const val KEY = "nfc_and_payment_screen"
+        const val KEY = "api_nfc_and_payment_screen"
         const val PREFERENCE_KEY_USE_NFC = "use_nfc"
         const val PREFERENCE_KEY_SECURE_NFC = "require_device_unlock_for_nfc"
         private const val TAG = "NfcAndPaymentApiScreen"
