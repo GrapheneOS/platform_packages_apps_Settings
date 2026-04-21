@@ -22,7 +22,7 @@ import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 import org.robolectric.annotation.Resetter;
 
-@Implements(value = AudioStreamScanHelper.class, callThroughByDefault = true)
+@Implements(value = AudioStreamScanHelper.class)
 public class ShadowAudioStreamScanHelper {
     private static AudioStreamScanHelper sMockHelper;
 
