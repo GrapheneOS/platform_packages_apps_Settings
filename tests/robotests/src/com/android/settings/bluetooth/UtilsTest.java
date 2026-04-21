@@ -185,6 +185,54 @@ public class UtilsTest {
     }
 
     @Test
+    public void shouldBlockPairingInAudioSharing_nullAssistant_returnFalse() {
+        // Verifies that pairing is not blocked if the broadcast assistant profile is unavailable
+        when(mBroadcast.isEnabled(null)).thenReturn(true);
+        when(mProfileManager.getLeAudioBroadcastAssistantProfile()).thenReturn(null);
+
+        assertThat(Utils.shouldBlockPairingInAudioSharing(mLocalBtManager)).isFalse();
+    }
+
+    @Test
+    public void shouldBlockPairingInAudioSharing_nullDeviceManager_returnFalse() {
+        // Verifies that pairing is not blocked if the cached device manager is unavailable
+        when(mBroadcast.isEnabled(null)).thenReturn(true);
+        when(mLocalBtManager.getCachedDeviceManager()).thenReturn(null);
+
+        assertThat(Utils.shouldBlockPairingInAudioSharing(mLocalBtManager)).isFalse();
+    }
+
+    @Test
+    public void shouldBlockPairingInAudioSharing_twoSinksInSameGroupInSharing_returnFalse() {
+        // Verifies that multiple connected devices in the same group count as a single active sink,
+        // and therefore do not block pairing (since activeSinksCount < 2)
+        when(mBroadcast.isEnabled(null)).thenReturn(true);
+        when(mBroadcast.getLatestBroadcastId()).thenReturn(1);
+        BluetoothDevice device1 = mock(BluetoothDevice.class);
+        BluetoothDevice device2 = mock(BluetoothDevice.class);
+        CachedBluetoothDevice cachedDevice1 = mock(CachedBluetoothDevice.class);
+        CachedBluetoothDevice cachedDevice2 = mock(CachedBluetoothDevice.class);
+
+        when(mDeviceManager.findDevice(device1)).thenReturn(cachedDevice1);
+        when(mDeviceManager.findDevice(device2)).thenReturn(cachedDevice2);
+        when(cachedDevice1.getGroupId()).thenReturn(1);
+        when(cachedDevice2.getGroupId()).thenReturn(1); // Both devices share the same group ID
+        when(cachedDevice1.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
+        when(cachedDevice1.getDevice()).thenReturn(device1);
+        when(cachedDevice2.getDevice()).thenReturn(device2);
+        when(cachedDevice2.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
+
+        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of(device1, device2));
+        when(mDeviceManager.getCachedDevicesCopy()).thenReturn(
+                ImmutableList.of(cachedDevice1, cachedDevice2));
+        BluetoothLeBroadcastReceiveState state = mock(BluetoothLeBroadcastReceiveState.class);
+        when(state.getBroadcastId()).thenReturn(1);
+        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(state));
+
+        assertThat(Utils.shouldBlockPairingInAudioSharing(mLocalBtManager)).isFalse();
+    }
+
+    @Test
     public void enableLeAudioProfile_multipleDeviceInGroup() {
         CachedBluetoothDevice cachedDevice1 = mock(CachedBluetoothDevice.class);
         CachedBluetoothDevice cachedDevice2 = mock(CachedBluetoothDevice.class);
