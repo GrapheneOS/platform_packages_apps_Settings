@@ -34,6 +34,8 @@ import com.android.settings.connecteddevice.display.ResolutionRefreshRatePrefere
 import com.android.settings.testutils.InstantTaskExecutorRule
 import com.google.common.truth.Truth.assertThat
 import java.time.Duration
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
@@ -65,6 +67,8 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
 
     private val externalDisplay by lazy { mDisplays.find { it.id == EXTERNAL_DISPLAY_ID }!! }
 
+    @OptIn(ExperimentalCoroutinesApi::class) private val testDispatcher = UnconfinedTestDispatcher()
+
     @Before
     override fun setUp() {
         super.setUp()
@@ -78,7 +82,12 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
 
     private fun setupViewModel(displayId: Int = EXTERNAL_DISPLAY_ID) {
         viewModel =
-            ResolutionRefreshRatePreferenceViewModel(application, displayId, mMockedInjector)
+            ResolutionRefreshRatePreferenceViewModel(
+                application,
+                displayId,
+                mMockedInjector,
+                testDispatcher,
+            )
         viewModel.uiState.observeForever(uiStateObserver)
     }
 
