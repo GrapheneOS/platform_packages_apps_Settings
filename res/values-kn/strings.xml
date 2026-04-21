@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"ನೇರವಾಗಿರುವಾಗ"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"ನೇರವಾಗಿರುವಾಗ ಮತ್ತು ಚಾರ್ಜ್ ಆಗುತ್ತಿರುವಾಗ"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"ಆನ್ / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"ಆನ್ / {dream_name} ಮತ್ತು {count,plural, =1{ಇನ್ನೂ 1}one{ಇನ್ನೂ # }other{ಇನ್ನೂ # }}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"ಆಫ್"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"ಯಾವಾಗ ತೋರಿಸಬೇಕು"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"ಕಡಿಮೆ ಬೆಳಕಿನ ಮೋಡ್"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ನಿಮ್ಮ SIM ಪಿನ್ ಅನ್ನು ಮರು-ನಮೂದಿಸಿ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ಪಿನ್‌ಗಳು ಹೊಂದಾಣಿಕೆಯಾಗುವುದಿಲ್ಲ. ಹೊಸ SIM ಪಿನ್‌ ಅನ್ನು ದೃಢೀಕರಿಸಿ."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ಪಿನ್ ತಪ್ಪಾಗಿದೆ. # ಪ್ರಯತ್ನ ಬಾಕಿ ಉಳಿದಿದೆ.}one{ಪಿನ್ ತಪ್ಪಾಗಿದೆ. # ಪ್ರಯತ್ನಗಳು ಬಾಕಿ ಉಳಿದಿವೆ.}other{ಪಿನ್ ತಪ್ಪಾಗಿದೆ. # ಪ್ರಯತ್ನಗಳು ಬಾಕಿ ಉಳಿದಿವೆ.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM ಪಿನ್ ಅನ್ನು ನಮೂದಿಸಿ"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ಮೊದಲ SIM ಕಾರ್ಡ್ ಸ್ಲಾಟ್"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ಎರಡನೇ SIM ಕಾರ್ಡ್ ಸ್ಲಾಟ್"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ಮೊಬೈಲ್ ಡೇಟಾಗಾಗಿ <xliff:g id="CARRIER">%1$s</xliff:g> ಬಳಸುವುದೇ?"</string>
@@ -2397,7 +2397,7 @@
     <string name="color_contrast_preview_sender_name" msgid="8641943417589238147">"ಹೆಲೆನ್, ಆಡಮ್"</string>
     <string name="color_contrast_preview_email_send_date" msgid="2108702726171600080">"2 ದಿನಗಳ ಹಿಂದೆ"</string>
     <string name="color_contrast_preview_email_badge" msgid="4845484039428505392">"ಫಾಲೋ ಅಪ್ ಮಾಡಬೇಕೆ?"</string>
-    <string name="color_contrast_preview_email_title" msgid="198712116139754823">"ವ್ಯಾಪಾರ ಪ್ರವಾಸದ ವರದಿ"</string>
+    <string name="color_contrast_preview_email_title" msgid="198712116139754823">"ವ್ಯಾಪಾರ ಟ್ರಿಪ್‌ನ ವರದಿ"</string>
     <string name="color_contrast_preview_email_body" msgid="2714343154965937945">"ಹೆಚ್ಚಿನ ಸಹಾಯಕ್ಕಾಗಿ, ದಯವಿಟ್ಟು ನನ್ನನ್ನು ಅಥವಾ ಹೆಲೆನ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ. ಈ ವರದಿ ಹೀಗೆ ಇರಲಿದೆ"</string>
     <string name="color_contrast_preview_email_attachment_name" msgid="852407311884814746">"ಕ್ಲೈಂಟ್ ವೆಚ್ಚಗಳು"</string>
     <string name="color_contrast_about_title" msgid="5939566801408667867">"ಕಲರ್ ಕಾಂಟ್ರಾಸ್ಟ್ ಬಗ್ಗೆ"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"ನಿಮ್ಮ ಸಾಧನ ಮತ್ತು ಡಾರ್ಕ್ ಥೀಮ್ ಅನ್ನು ಬೆಂಬಲಿಸುವ ಆ್ಯಪ್‌ಗಳಿಗೆ ಡಾರ್ಕ್ ಥೀಮ್ ಅನ್ನು ಆನ್ ಮಾಡುತ್ತದೆ"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"ವಿಸ್ತೃತಗೊಳಿಸಿರುವುದು"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"ವಿಸ್ತೃತಗೊಳಿಸಲಾದ ಡಾರ್ಕ್ ಥೀಮ್"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"ವೈಯಕ್ತಿಕ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿಯನ್ನು ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡುವುದಕ್ಕಾಗಿ, ಡಾರ್ಕ್ ಥೀಮ್ ಅನ್ನು ಬೆಂಬಲಿಸದ ಹೆಚ್ಚಿನ ಆ್ಯಪ್‌ಗಳಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಡಾರ್ಕ್ ಥೀಮ್ ಅನ್ನು ಅನ್ವಯಿಸುತ್ತದೆ"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"ವಿಸ್ತೃತ ಆಯ್ಕೆಯೊಂದಿಗೆ ನೀವು ಸಮಸ್ಯೆಗಳನ್ನು ಎದುರಿಸಿದರೆ, ಪ್ರಮಾಣಿತ ಆಯ್ಕೆಯನ್ನು ಬಳಸಿ."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"ಫೋರ್ಸ್ ಇನ್‌ವರ್ಟ್, ಬಣ್ಣದ ವಿಲೋಮ, ಕಾಂಟ್ರಾಸ್ಟ್"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"ಫೋರ್ಸ್ ಇನ್‌ವರ್ಟ್, ಬಣ್ಣದ ವಿಲೋಮ, ಕಾಂಟ್ರಾಸ್ಟ್, ಸ್ಮಾರ್ಟ್ ಇನ್‌ವರ್ಟ್"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"ಫೋರ್ಸ್ ಇನ್‌ವರ್ಟ್, ಬಣ್ಣದ ವಿಲೋಮ, ಕಾಂಟ್ರಾಸ್ಟ್, ಸ್ಮಾರ್ಟ್ ಇನ್‌ವರ್ಟ್, ಪ್ರತಿ-ಆ್ಯಪ್, ವಿನಾಯಿತಿಗಳು, ಪ್ರತ್ಯೇಕ ಆ್ಯಪ್‌ಗಳು, ಆ್ಯಪ್‌ಗಳ ಡಾರ್ಕ್ ಮೋಡ್"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ವಿಸ್ತೃತಗೊಳಿಸಲಾದ ಡಾರ್ಕ್ ಥೀಮ್"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ವಿಸ್ತೃತ ಡಾರ್ಕ್ ಥೀಮ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"ವಿಸ್ತೃತ ಡಾರ್ಕ್ ಥೀಮ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ಬ್ಲೂಟೂತ್, Android Auto, ಡ್ರೈವಿಂಗ್ ಮೋಡ್"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ಬ್ಲೂಟೂತ್, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ಬ್ಲೂಟೂತ್, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"ಸಾಧನ"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"ಸಾಧನ ಮತ್ತು ಆ್ಯಕ್ಸೆಸರಿಗಳು"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ಟಚ್‌ಪ್ಯಾಡ್, ಕೀಬೋರ್ಡ್, ಡಿಸ್‌ಪ್ಲೇ, ಸೌಂಡ್"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ಪ್ರಖರತೆ, ಬಣ್ಣ, ಡಾರ್ಕ್ ಥೀಮ್, ಲಾಕ್ ಸ್ಕ್ರೀನ್, ಪಠ್ಯ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ಬ್ರೈಟ್‌ನೆಸ್, ಬಣ್ಣ, ಡಾರ್ಕ್ ಥೀಮ್, ಲಾಕ್ ಸ್ಕ್ರೀನ್, ಪಠ್ಯ, ಟಚ್"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"ಈವೆಂಟ್‌ಗಳು"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"ಅಡಚಣೆ ಉಂಟುಮಾಡಬಹುದಾದ ಆ್ಯಪ್‌ಗಳು"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"ಆಯ್ಕೆ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"ಆದ್ಯತೆಯ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"ಯಾವುದೂ ಅಲ್ಲ"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳು ಅಡಚಣೆ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ}=1{{app_1} ಅಡಚಣೆ ಮಾಡಬಹುದು}=2{{app_1} ಮತ್ತು {app_2} ಅಡಚಣೆ ಮಾಡಬಹುದು}=3{{app_1}, {app_2} ಮತ್ತು {app_3} ಅಡಚಣೆ ಮಾಡಬಹುದು}one{{app_1}, {app_2} ಮತ್ತು # ಇನ್ನಷ್ಟು ಅಡಚಣೆ ಮಾಡಬಹುದು}other{{app_1}, {app_2} ಮತ್ತು # ಇನ್ನಷ್ಟು ಅಡಚಣೆ ಮಾಡಬಹುದು}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (ಕೆಲಸ)"</string>
@@ -4417,9 +4419,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"ಮರುಪ್ರಾರಂಭಿಸಿ"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ಸದ್ಯಕ್ಕೆ ಬೇಡ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ಸುಧಾರಿತ ಮೆಮೊರಿ ರಕ್ಷಣೆಯ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS ಡಯಾಗ್ನಾಸ್ಟಿಕ್ಸ್"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS ಬಿಲ್ಡ್‌ಗಳನ್ನು ಮೌಲ್ಯೀಕರಿಸಿ"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"ಡಯಾಗ್ನಾಸ್ಟಿಕ್ಸ್, ಪಾರದರ್ಶಕತೆ, ಬೈನರಿ"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS ದೃಢೀಕರಣ"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"ನಿಮ್ಮ ಸಾಧನದ ಬಿಲ್ಡ್‌ನ ಭದ್ರತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"ದೃಢೀಕರಣ, ಪಾರದರ್ಶಕತೆ, ಬೈನರಿ"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS ದೃಢೀಕರಣವು ನಿಮ್ಮ ಸಾಧನವು ಅಧಿಕೃತ ಮತ್ತು ಸುರಕ್ಷಿತ Android ಆವೃತ್ತಿಯನ್ನು ರನ್ ಮಾಡುತ್ತಿದೆಯೇ ಎಂಬುದನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.\n\nಹೆಚ್ಚುವರಿ ಭದ್ರತೆಗಾಗಿ, ಸ್ವತಂತ್ರ ದೃಢೀಕರಣವನ್ನು ನಿರ್ವಹಿಸಲು ನೀವು ವಿಶ್ವಾಸಾರ್ಹ ಎರಡನೇ ಸಾಧನವನ್ನು ಬಳಸಬಹುದು."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"ಯಾವುದೇ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect ಪ್ರಮಾಣಪತ್ರ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿದೆ"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿಲ್ಲ"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"ಪ್ರಮಾಣೀಕೃತ\n\nಈ ಸಾಧನವು Android ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿದೆ ಮತ್ತು Google ಮತ್ತು Play Store ನಿಂದ ಆ್ಯಪ್‌ಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ರನ್ ಮಾಡಬಹುದು."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ಈ ಸಾಧನವು Android ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿಲ್ಲ ಮತ್ತು ಅಸುರಕ್ಷಿತವಾಗಿರಬಹುದು."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ಪ್ರಾಬಲ್ಯತೆ ನಿರ್ಮಿಸಿ"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ವ್ಯಾಪಕವಾಗಿ ವಿತರಿಸಲಾಗಿದೆ"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"ಅಸಾಮಾನ್ಯ"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ಈ ಬಿಲ್ಡ್ ಅನ್ನು ಪ್ರಸ್ತುತ ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆಯ Android ಸಾಧನಗಳಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗಿದೆ. ವ್ಯಾಪಕವಾಗಿ ವಿತರಿಸಲಾದ ಬಿಲ್ಡ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಅವುಗಳನ್ನು ಟ್ಯಾಂಪರ್ ಮಾಡುವ ಸಾಧ್ಯತೆ ಕಡಿಮೆ ಇರುತ್ತದೆ."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"ಈ ಬಿಲ್ಡ್ ನಿಮ್ಮ ಸಾಧನದಂತೆಯೇ ಇರುವ ಕೆಲವೇ ಸಾಧನಗಳಲ್ಲಿ ಮಾತ್ರ ಕಂಡುಬರುತ್ತದೆ. ಅಸಾಮಾನ್ಯ ಬಿಲ್ಡ್‌ಗಳು ಅಸುರಕ್ಷಿತವಾಗಿರುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚಿರುತ್ತದೆ. ನಿಮ್ಮ ಸಾಧನವನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡುವುದರಿಂದ ಈ ಸಮಸ್ಯೆಯನ್ನು ಪರಿಹರಿಸಬಹುದು."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ಬೂಟ್‌ಲೋಡರ್"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ಲಾಕ್ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ಬೂಟ್‌ಲೋಡರ್ ಲಾಕ್ ಆಗಿರುವಾಗ, ಈ ಸಾಧನದಲ್ಲಿ ಅಧಿಕೃತ, ಪರಿಶೀಲಿಸಿದ Android ಬಿಲ್ಡ್‌ಗಳನ್ನು ಮಾತ್ರ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬಹುದು."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ಬೂಟ್‌ಲೋಡರ್ ಅನ್‌ಲಾಕ್ ಆಗಿರುವಾಗ, ಅನಧಿಕೃತ ಮತ್ತು ಸಂಭಾವ್ಯ ಅಪಾಯಕಾರಿ ಬಿಲ್ಡ್‌ಗಳನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬಹುದು. ಬೂಟ್‌ಲೋಡರ್ ಅನ್ನು ಲಾಕ್ ಮಾಡಲು, ಸಾಧನ ತಯಾರಕರ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ಅನಿಯಂತ್ರಿತ"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"ನಿರ್ಬಂಧಿತ ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್ ಮಾಲ್‌ವೇರ್ ಸಾಧನದಲ್ಲಿ ಉಂಟುಮಾಡಬಹುದಾದ ಸಂಭಾವ್ಯ ಹಾನಿಯನ್ನು ಮಿತಿಗೊಳಿಸುತ್ತದೆ."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ಅನಿಯಂತ್ರಿತ ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್ ನಿಮ್ಮ ಸಾಧನವನ್ನು ಗಂಭೀರ ಭದ್ರತಾ ದೋಷಗಳಿಗೆ ಒಡ್ಡಬಹುದು ಮತ್ತು ಹಾನಿಯನ್ನುಂಟುಮಾಡಬಹುದು. ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ನಿರ್ಬಂಧಿಸಲು, ಸಾಧನ ತಯಾರಕರ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ಇನ್ನೊಂದು ಸಾಧನದೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ಪರಿಶೀಲಿಸಿದ ಬೂಟ್ ಹ್ಯಾಶ್"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ಈ ಉದ್ಯೋಗ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಇವರು ನಿರ್ವಹಿಸುತ್ತಿದ್ದಾರೆ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ಮೂಲಕ ನಿರ್ವಹಿಸಲಾಗಿದೆ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ಡೀಫಾಲ್ಟ್ ಪ್ರಕಾರ ತೆರೆಯಿರಿ"</string>
@@ -6258,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ಮಾನವ ಇಂಟರ್‌ಫೇಸ್ ಸಾಧನಗಳನ್ನು (HID ಗಳು) ಅನ್ವೇಷಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ನೀವು ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ಅನುಮತಿಸಿದರೆ, ದುರುದ್ದೇಶಪ್ರೇರಿತ ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ ಸಿಸ್ಟಂ ಅನ್ನು ಅಪಾಯಕ್ಕೆ ಈಡುಮಾಡಲು ನಿಮ್ಮ HID ಗಳನ್ನು ಮರುಪ್ರೋಗ್ರಾಮ್ ಮಾಡಬಹುದು. ಉದಾಹರಣೆಗೆ, ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ತೆರೆದಿರದಿದ್ದಾಗ ಅದನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ಅಥವಾ ಮೌಸ್ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ಸಿಮ್ಯುಲೇಟ್ ಮಾಡಬಹುದು. ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ಅನುಮತಿಸುವಾಗ ನೀವು ಆ್ಯಪ್‌ಗಳನ್ನು ನಂಬುತ್ತೀರಿ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ಮಾನವ, ಆ್ಯಕ್ಸೆಸ್, ಸಾಧನ"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"ಪೆರಿಫೆರಲ್ ಕಸ್ಟಮೈಸೇಶನ್ ಅನ್ನು ನಿರ್ವಹಿಸಿ"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"ಪೆರಿಫೆರಲ್ ಅನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"ಈ ಅನುಮತಿಯು ಪೆರಿಫೆರಲ್‌ಗಳ ಕೀ ಮತ್ತು ಬಟನ್ ಫಂಕ್ಷನಾಲಿಟಿಗಳನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸುತ್ತದೆ."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ಕೀಬೋರ್ಡ್, ಮೌಸ್, ಪೆರಿಫೆರಲ್, ಕಸ್ಟಮೈಸೇಶನ್"</string>
 </resources>

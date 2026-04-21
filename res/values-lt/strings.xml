@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Kai laikoma vertikaliai"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Kai kraunama stačiai"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Įjungta / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Įjungta / „{dream_name}“ ir dar {count,plural, =1{1}one{#}few{#}many{#}other{#}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Išjungta"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Kada rodyti"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Prasto apšvietimo režimas"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Iš naujo įveskite SIM kortelės PIN kodą"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN kodai nesutampa. Patvirtinkite naują SIM kortelės PIN kodą."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Netinkamas PIN kodas. Liko # bandymas.}one{Netinkamas PIN kodas. Liko # bandymas.}few{Netinkamas PIN kodas. Liko # bandymai.}many{Netinkamas PIN kodas. Liko # bandymo.}other{Netinkamas PIN kodas. Liko # bandymų.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Įveskite SIM kortelės PIN kodą"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmas SIM kortelės lizdas"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Antras SIM kortelės lizdas"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Naudoti „<xliff:g id="CARRIER">%1$s</xliff:g>“ mob. ryšio duomen.?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Įjungia tamsiąją temą įrenginyje ir programose, kurios ją palaiko"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Išplėsta"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Išplėstinė tamsioji tema"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Atskiros programos"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Automatiškai taiko tamsiąją temą daugumai programų, kurios jos nepalaiko, padedant pagerinti pritaikomumą"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Jei kyla problemų dėl išplėstinės parinkties, naudokite standartinę parinktį."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"priverstinė inversija, spalvų inversija, kontrastas"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"priverstinė inversija, spalvų inversija, kontrastas, išmanioji inversija"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"priverstinė inversija, spalvų inversija, kontrastas, išmanioji inversija, kiekvienai programai, išimtys, atskiros programos, tamsus programų režimas"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Išplėstinė tamsioji tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Išplėstinės tamsiosios temos nustatymai"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Atidaryti išplėstinės tamsiosios temos nustatymus"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"„Bluetooth“, „Android Auto“, vairavimo režimas"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"„Bluetooth“, „Android Auto“, ALR"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"„Bluetooth“, „Android Auto“"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Įrenginys"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Įrenginys ir priedai"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Jutiklinė dalis, klaviatūra, ekranas, garsas"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ryškumas, spalva, tamsioji tema, užrakinimo ekranas, tekstas"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ryškumas, spalva, tamsioji tema, užrakinimo ekranas, tekstas, palietimas"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Įvykiai"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Programos"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Programos, kurios gali trikdyti"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Pasirinktos programos"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Prioritetinės programos"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Netaikoma"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Jokios programos negali trikdyti}=1{„{app_1}“ gali trikdyti}=2{„{app_1}“ ir „{app_2}“ gali trikdyti}=3{„{app_1}“, „{app_2}“ ir „{app_3}“ gali trikdyti}one{„{app_1}“, „{app_2}“ ir dar # programa gali trikdyti}few{„{app_1}“, „{app_2}“ ir dar # programos gali trikdyti}many{„{app_1}“, „{app_2}“ ir dar # programos gali trikdyti}other{„{app_1}“, „{app_2}“ ir dar # programų gali trikdyti}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"„<xliff:g id="APP_LABEL">%s</xliff:g>“ (darbas)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Paleisti iš naujo"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ne dabar"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Sužinokite daugiau apie išplėstinę atminties apsaugą."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"„Android“ OS diagnostika"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Patvirtinkite OS versijas"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostika, skaidrumas, dvejetainė programa"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"„Android“ OS patvirtinimas"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Patikrinkite įrenginio versijos saugą"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"patvirtinimas, skaidrumas, dvejetainė programa"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Atliekant „Android“ OS patvirtinimą patikrinama, ar įrenginyje veikia oficiali ir saugi „Android“ versija.\n\nJei norite užtikrinti papildomą saugą, galite naudoti patikimą antrą įrenginį, kad atliktumėte nepriklausomą patvirtinimą."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nėra jokios informacijos."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"„Play Protect“ sertifikatas"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikuota"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nesertifikuota"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Sertifikuotas\n\nŠis įrenginys išlaikė „Android“ suderinamumo testavimą ir jame galima saugiai vykdyti programas iš „Google“ ir „Google Play“ parduotuvės."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Šis įrenginys neatitiko „Android“ suderinamumo bandymo ir gali būti nesaugus."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Versijos paplitimas"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plačiai platinama"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Nedažna"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ši versija šiuo metu įdiegta daugelyje „Android“ įrenginių. Plačiai platinamos versijos yra patvirtintos ir mažiau tikėtina, kad jos bus sugadintos."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Šis versijos numeris randamas tik nedaug tokio paties tipo įrenginių kaip jūsų įrenginys. Neįprastos versijos dažniausiai būna nesaugios. Atnaujinus įrenginį ši problema gali būti išspręsta."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Paleidyklė"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Užrakinta"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Atrakinta"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Kai paleidyklė užrakinta, šiame įrenginyje galima įdiegti tik oficialias, patvirtintas „Android“ versijas."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Kai paleidyklė atrakinta, šiame įrenginyje galima įdiegti neoficialių ir potencialiai pavojingų versijų. Jei norite užrakinti paleidyklę, vadovaukitės įrenginio gamintojo instrukcijomis."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Šakninė prieiga"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Apribota"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neapribota"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ribota šakninė prieiga apriboja galimą žalą, kurią kenkėjiška programa gali padaryti įrenginyje."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neribota šakninė prieiga gali sukelti rimtų saugos pažeidimų ir netgi galimų pažeidimų įrenginyje. Jei norite apriboti šakninę , vadovaukitės įrenginio gamintojo instrukcijomis."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Patvirtinimas naudojant kitą įrenginį"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šį darbo profilį tvarko:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Tvarkoma naudojant „<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>“"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atidaryti pagal numatyt. nustatymus"</string>
@@ -6260,12 +6287,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Leisti programai aptikti žmogaus sąsajos įrenginius (angl. „Human Interface Devices“, HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Jei leisite prieigą, kenkėjiškos programos gali perprogramuoti HID, kad pažeistų jūsų sistemą. Pavyzdžiui, programos gali imituoti klaviatūros ar pelės įvestis, kad galėtų valdyti sistemą, kai ji nėra atidaryta. Suteikdami prieigą įsitikinkite, kad pasitikite programomis."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"slėpti, žmogus, prieiga, įrenginys"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Tvarkyti išorinių įrenginių tinkinimą"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Leisti programai tinkinti išorinį įrenginį"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Šis leidimas leidžia programai tinkinti išorinių įrenginių pagrindines ir mygtukų funkcijas."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klaviatūra, pelė, išorinis įrenginys, tinkinimas"</string>
 </resources>

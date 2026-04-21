@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"במצב אנכי"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"כשהמכשיר נטען במצב אנכי"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"פועל / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"מופעל / {dream_name} ועוד {count,plural, =1{1}one{#}two{#}other{#}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"כבוי"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"מתי להציג"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"מצב תאורה חלשה"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"‏צריך להקליד שוב את קוד האימות של כרטיס ה-SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"‏הקודים הסודיים לא תואמים. צריך לאשר את הקוד הסודי החדש של כרטיס ה-SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{הקוד הסודי שגוי. נותר ניסיון אחד (#).}one{הקוד הסודי שגוי. נותרו # ניסיונות}two{הקוד הסודי שגוי. נותרו # ניסיונות}other{הקוד הסודי שגוי. נותרו # ניסיונות}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"‏צריך להקליד את הקוד הסודי של כרטיס ה-SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"‏החריץ של כרטיס ה-SIM הראשון"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"‏החריץ של כרטיס ה-SIM השני"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"להשתמש ב-<xliff:g id="CARRIER">%1$s</xliff:g> בשביל חבילת גלישה?"</string>
@@ -1869,7 +1869,7 @@
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"צריך להזין את הסיסמה של פרופיל העבודה"</string>
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"צריך להזין את קו פתיחת הנעילה של המכשיר"</string>
     <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"צריך להזין את קו פתיחת הנעילה לעבודה"</string>
-    <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"צריך להזין את קוד האימות של המכשיר"</string>
+    <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"מה הקוד הסודי של המכשיר?"</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"צריך להזין שוב את קוד האימות"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"צריך להזין מחדש את קוד האימות לעבודה"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"צריך להזין את קוד האימות לפרופיל העבודה"</string>
@@ -1883,7 +1883,7 @@
     <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"הגדרת סיסמה לשימוש בזיהוי פנים או בטביעת אצבע"</string>
     <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"הגדרת קו ביטול נעילה לשימוש בזיהוי פנים או בטביעת אצבע"</string>
     <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"הגדרת קוד אימות לשימוש בזיהוי פנים או בטביעת אצבע"</string>
-    <string name="lockpassword_forgot_password" msgid="5730587692489737223">"שכחת סיסמה?"</string>
+    <string name="lockpassword_forgot_password" msgid="5730587692489737223">"שכחת את הסיסמה?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"שכחת את קו ביטול הנעילה?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"שכחת את קוד האימות?"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"קו פתיחת הנעילה משמש לאימות הזהות שלך"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"העיצוב הכהה יופעל במכשיר ובאפליקציות שתומכות בו."</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"מורחב"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"עיצוב כהה מורחב"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"אפליקציות ספציפיות"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"כדי לשפר את הנגישות, העיצוב הכהה יופעל אוטומטית ברוב האפליקציות שלא תומכות בו"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"אם נתקלת בבעיות באפשרות המורחבת, עליך להפעיל את האפשרות הרגילה."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"אילוץ היפוך, היפוך צבעים, ניגודיות"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"אילוץ היפוך, היפוך צבעים, ניגודיות, היפוך חכם"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"אילוץ היפוך, היפוך צבעים, ניגודיות, היפוך חכם, לפי אפליקציה, חריגים, אפליקציות בודדות, מצב כהה לאפליקציות"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"עיצוב כהה בכל האפליקציות במכשיר"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"הגדרות התכונה \"עיצוב כהה בכל האפליקציות במכשיר\""</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"פתיחת ההגדרות המורחבות של העיצוב הכהה"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"‏Bluetooth, ‏Android Auto, מצב נהיגה"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"‏Bluetooth, ‏Android Auto, ‏NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"‏Bluetooth, ‏Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"מכשיר"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"מכשירים ואביזרים"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"לוח מגע, מקלדת, מסך, צליל"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"בהירות, צבע, עיצוב כהה, מסך נעילה, טקסט"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"בהירות, צבע, עיצוב כהה, מסך נעילה, טקסט, מגע"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"אירועים"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"אפליקציות"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"אפליקציות שיכולות להפריע"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"אפליקציות שנבחרו"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"אפליקציות בעדיפות גבוהה"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"אף אפליקציה"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{אף אפליקציה לא יכולה להפריע}=1{האפליקציה {app_1} יכולה להפריע}=2{האפליקציות {app_1} וגם {app_2} יכולות להפריע}=3{האפליקציות {app_1}, {app_2} וגם {app_3} יכולות להפריע}one{האפליקציות {app_1}, {app_2} ועוד # יכולות להפריע}other{האפליקציות {app_1}, {app_2} ועוד # יכולות להפריע}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"‫<xliff:g id="APP_LABEL">%s</xliff:g> (עבודה)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"הפעלה מחדש"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"לא עכשיו"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"מידע נוסף על הגנת הזיכרון המתקדמת"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"‏מצב החומרה של Android OS"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"‏אימות ה-Build של מערכת ההפעלה"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"מצב החומרה, שקיפות, בינארי"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"‏בדיקת תקינות ה-Android OS"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"‏בדיקת האבטחה של גרסת ה-build במכשיר"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"אימות, שקיפות, בינארי"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"‏בדיקת תקינות ה-Android OS מוודאת שהמכשיר שלך מריץ גרסה רשמית ומאובטחת של Android.\n\nכדי לשפר עוד את האבטחה, אפשר לבצע אימות עצמאי באמצעות מכשיר שני מהימן."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"אין מידע זמין."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏אישור תאימות ל-Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"מאושר"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"לא אושר"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"‏מאושר\n\nהמכשיר הזה עבר את בדיקת התאימות של Android ויכול להריץ בצורה מאובטחת אפליקציות מ-Google ומחנות Play."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏המכשיר הזה לא עבר בדיקות תאימות של Android ויכול להיות שהוא לא בטוח."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"‏שכיחות גרסת ה-build"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"תפוצה נרחבת"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"לא נפוצה"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"‏הגרסה הזו מותקנת כרגע במספר גדול של מכשירי Android. גרסאות שמופצות באופן נרחב עוברות אימות, ויש סיכוי קטן יותר שמישהו יבצע בהן שינויים לא מורשים."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"‏הגרסה הזו נמצאת רק במספר קטן של מכשירים מאותו סוג כמו המכשיר שלך. גרסאות build לא נפוצות הן בדרך כלל פחות בטוחות. יכול להיות שהבעיה תיפתר אחרי עדכון המכשיר."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"תוכנת אתחול"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"נעולה"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"לא נעולה"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏כאשר תוכנת האתחול נעולה, אפשר להתקין במכשיר הזה רק גרסאות רשמיות ומאומתות של Android."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"כשתוכנת האתחול פתוחה, אפשר להתקין במכשיר הזה גרסאות לא רשמיות שעלולות להיות מסוכנות. כדי לנעול את תוכנת האתחול, צריך לפעול לפי ההוראות של יצרן המכשיר."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"גישת רוט"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"מוגבלת"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ללא הגבלה"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"‏גישת רוט (Root) מוגבלת מצמצמת את הנזק הפוטנציאלי שתוכנות זדוניות יכולות לגרום במכשיר."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"‏גישת רוט (Root) ללא הגבלה חושפת את המכשיר שלך לפרצות אבטחה חמורות ואפילו לנזק פוטנציאלי. כדי להגביל גישה כזו, עליך לפעול לפי ההוראות של יצרן המכשיר."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"אימות באמצעות מכשיר אחר"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"פרופיל העבודה הזה מנוהל על ידי:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"מנוהל על ידי <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"פתיחה כברירת מחדל"</string>
@@ -6258,12 +6285,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"‏האפליקציה תוכל לגלות מכשירי ממשק אנושי (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"‏אם הגישה תאושר, אפליקציות זדוניות עלולות לתכנת מחדש את מכשירי הממשק האנושי (HID) כדי לפגוע במערכת. לדוגמה, אפליקציות יכולות לדמות את קלט המקלדת או העכבר כדי לשלוט במערכת כשהיא לא פתוחה. לפני שנותנים גישה, חשוב לוודא שהאפליקציות מהימנות."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"‏hid, אנושי, גישה, מכשיר"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"ניהול התאמה אישית של ציוד היקפי"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"האפליקציה יכולה להתאים אישית את הציוד ההיקפי"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"ההרשאה הזו מאפשרת לאפליקציה להתאים אישית את הפונקציות של מקשים וכפתורים בציוד היקפי."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"מקלדת, עכבר, ציוד היקפי, התאמה אישית"</string>
 </resources>

@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"सरळ ठेवलेले असताना"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"सरळ ठेवलेले असताना आणि चार्ज करताना"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"सुरू आहे / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"सुरू आहे / {dream_name} आणि {count,plural, =1{आणखी १}other{आणखी# }}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"बंद"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"कधी दाखवायचे"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"कमी प्रकाश मोड"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"तुमचा सिम पिन पुन्हा एंटर करा"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"पिन जुळत नाहीत. नवीन सिम पिन कन्फर्म करा."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{पिन चुकीचा आहे. # प्रयत्न शिल्लक आहे.}other{पिन चुकीचा आहे. # प्रयत्न शिल्लक}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"सिम पिन एंटर करा"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"पहिला सिम कार्ड स्लॉट"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"दुसरे सिम कार्ड स्लॉट"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"मोबाइल डेटासाठी <xliff:g id="CARRIER">%1$s</xliff:g> वापरायचे?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"तुमच्या डिव्हाइसला आणि गडद थीमला सपोर्ट करणाऱ्या अ‍ॅप्ससाठी गडद थीम सुरू करते"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"विस्तारित"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"विस्तारित गडद थीम"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"वैयक्तिक ॲप्स"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"अ‍ॅक्सेसिबिलिटीमध्ये सुधारणा करण्यात मदत व्हावी, यासाठी गडद थीमला सपोर्ट करत नसलेल्या बहुतांश अ‍ॅप्सना ती आपोआप लागू केली जाते"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"तुम्हाला विस्तारित पर्यायाबाबत समस्या येत असल्यास, साधारण पर्याय वापरा."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"फोर्स इन्व्हर्ट, कलर इन्व्हर्जन, काँट्रास्ट"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"फोर्स इन्व्हर्ट, कलर इन्व्हर्जन, काँट्रास्ट, स्मार्ट इन्व्हर्ट"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"फोर्स इन्व्हर्ट, कलर इन्व्हर्जन, काँट्रास्ट, स्मार्ट इन्व्हर्ट, प्रत्येक ॲपसाठी वेगळे, अपवाद, वैयक्तिक अ‍ॅप्स, अ‍ॅप्ससाठी डार्क मोड"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"विस्तारित गडद थीम"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"विस्तार केलेली गडद थीम सेटिंग्ज"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"विस्तार केलेली गडद थीम सेटिंग्ज उघडा"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ब्लूटूथ, Android Auto, ड्रायव्हिंग मोड"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ब्लूटूथ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ब्लूटूथ, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"डिव्हाइस"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"डिव्हाइस आणि अ‍ॅक्सेसरी"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"टचपॅड, कीबोर्ड, डिस्प्ले, आवाज"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ब्राइटनेस, रंग, गडद थीम, लॉक स्क्रीन, मजकूर"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ब्राइटनेस, रंग, गडद थीम, लॉक स्क्रीन, मजकूर, स्पर्श"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"इव्हेंट"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"ॲप्स"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"व्यत्यय आणू शकणारी ॲप्स"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"निवडलेली अ‍ॅप्स"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"प्राधान्य दिलेली अ‍ॅप्स"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"कोणतेही नाही"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{कोणतीही ॲप्स व्यत्यय आणू शकत नाहीत}=1{{app_1} व्यत्यय आणू शकते}=2{{app_1} आणि {app_2} व्यत्यय आणू शकतात}=3{{app_1}, {app_2} आणि {app_3} व्यत्यय आणू शकतात}other{{app_1}, {app_2} आणि आणखी # व्यत्यय आणू शकतात}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (ऑफिस)"</string>
@@ -4360,7 +4362,7 @@
     <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"हा मोड बंद असताना कधीही सुरू होणार नाही"</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"बंद करा"</string>
     <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g> सुरू करायचा आहे का?"</string>
-    <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"हा मोड त्याच्या सेटिंग्जवर आधारित आपोआप सुरू होऊ शकतो"</string>
+    <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"हा मोड त्याच्या सेटिंग्जच्या आधारावर आपोआप सुरू होऊ शकतो"</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"सुरू करा"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"नियमित शेड्यूल फॉलो करणारा मोड सेट करा"</string>
     <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"कॅलेंडर इव्हेंट आणि आमंत्रणांच्या प्रतिसादांसह सिंक करणारा मोड सेट करा"</string>
@@ -4417,9 +4419,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"रीस्टार्ट करा"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"आताच नको"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"प्रगत मेमरी संरक्षणाबद्दल अधिक जाणून घ्या."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS निदान"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS बिल्डची पडताळणी करा"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"निदाने, पारदर्शकता, बायनरी"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS पडताळणी"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"तुमच्या डिव्हाइस बिल्डची सुरक्षा तपासा"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"पडताळणी, पारदर्शकता, बायनरी"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS पडताळणीद्वारे तुमच्या डिव्हाइसमध्ये अधिकृत आणि सुरक्षित Android आवृत्ती रन होत असल्याची तपासणी केली जाते.\n\nअतिरिक्त सुरक्षेसाठी स्वतंत्र पडताळणी करण्याकरिता, तुम्ही दुसरे विश्वसनीय डिव्हाइस वापरू शकता."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"कोणतीही माहिती उपलब्ध नाही."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect प्रमाणपत्र"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"प्रमाणित"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"प्रमाणित नाही"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"प्रमाणित\n\nया डिव्हाइसने Android कंपॅटिबिलिटी चाचणी पास केली आहे आणि ते Google व Play Store यांवरील अ‍ॅप्स सुरक्षितपणे रन करू शकते."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"या डिव्हाइसने Android कंपॅटिबिलिटी चाचणी पास केलेली नाही आणि ते असुरक्षित असू शकते."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"बिल्डची व्याप्ती"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"मोठ्या प्रमाणावर वितरित केलेली"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"असामान्य"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ही बिल्ड सध्या अनेक Android डिव्हाइसवर इंस्टॉल केलेली आहे. मोठ्या प्रमाणावर वितरित केलेल्या बिल्डची पडताळणी केली जाते आणि त्यांमध्ये छेडछाड होण्याची शक्यता कमी असते."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"फक्त तुमच्या डिव्हाइससारख्या प्रकारच्या मोजक्याच डिव्हाइसमध्ये ही बिल्ड आढळते. असामान्य बिल्ड असुरक्षित असण्याची शक्यता अधिक असते. तुमचे डिव्हाइस अपडेट केल्याने या समस्येचे निराकरण होऊ शकते."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बूटलोडर"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लॉक केलेला"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक केलेला"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"बूटलोडर लॉक केलेला असताना, या डिव्हाइसवर फक्त अधिकृत, पडताळणी केलेल्या Android बिल्ड इंस्टॉल केल्या जाऊ शकतात."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"बूटलोडर अनलॉक केलेला असताना, या डिव्हाइसवर अनधिकृत आणि संभाव्यपणे धोकादायक असलेल्या बिल्ड इंस्टॉल केल्या जाऊ शकतात. बूटलोडर लॉक करण्यासाठी, डिव्हाइस उत्पादकाने दिलेल्या सूचना फॉलो करा."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"रूट अ‍ॅक्सेस"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"प्रतिबंधित"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"प्रतिबंधित नाही"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"प्रतिबंधित रूट अ‍ॅक्सेसमुळे, मालवेअरमुळे डिव्हाइसवर होणारे संभाव्य नुकसान रोखले जाते."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"प्रतिबंधित नसलेल्या रूट अ‍ॅक्सेसमुळे तुमच्या डिव्हाइसला गंभीर सुरक्षा उल्लंघनांचा धोका असतो आणि त्याचे संभाव्य नुकसानदेखील होऊ शकते. रूट अ‍ॅक्सेस प्रतिबंधित करण्यासाठी, डिव्हाइस उत्पादकाच्या सूचना फॉलो करा."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"दुसरे डिव्हाइस वापरून पडताळणी करा"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"पडताळणी केलेला बूट हॅश"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ही कार्य प्रोफाइल याद्वारे व्यवस्थापित केली आहे:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> द्वारे व्यवस्थापित"</string>
     <string name="launch_by_default" msgid="892824422067985734">"बाय डीफॉल्ट उघडा"</string>
@@ -6257,12 +6283,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ह्यूमन इंटरफेस डिव्हाइस (HIDs) डिस्कव्हर करण्यासाठी ॲपला अनुमती द्या"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"तुम्ही अ‍ॅक्सेसला अनुमती दिल्यास, दुर्भावनापूर्ण अ‍ॅप्स तुमची सिस्टीम धोक्यात आणण्यासाठी तुमची HIDs पुन्हा प्रोग्राम करू शकतात. उदाहरणार्थ, तुमची सिस्टीम उघडी नसताना ती नियंत्रित करण्यासाठी ॲप्स तुमचा कीबोर्ड किंवा माउस इनपुट सिम्युलेट करू शकतात. अ‍ॅक्सेसला अनुमती देताना तुमचा अ‍ॅप्सवर विश्वास असल्याची खात्री करा."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ह्यूमन, अ‍ॅक्सेस, डिव्हाइस"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"पेरिफेरल कस्टमायझेशन व्यवस्थापित करा"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"ॲपला पेरिफेरल कस्टमाइझ करण्याची अनुमती द्या"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"या परवानगीमुळे ॲपला की आणि बटण यांसंबंधित कार्यक्षमता कस्टमाइझ करता येतात."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"कीबोर्ड, माउस, पेरिफेरल, कस्टमायझेशन"</string>
 </resources>

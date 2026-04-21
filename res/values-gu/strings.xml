@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"સીધું હોય ત્યારે"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"સીધું હોય અને ચાર્જ થતું હોય ત્યારે"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"ચાલુ / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"ચાલુ / {dream_name} અને {count,plural, =1{વધુ 1}one{વધુ #}other{}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"બંધ"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"ક્યારે બતાવવું"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"ઓછી લાઇટવાળો મોડ"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"તમારા સિમ કાર્ડનો પિન ફરીથી દાખલ કરો"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"પિન મેળ ખાતા નથી. નવો સિમ કાર્ડ પિન કન્ફર્મ કરો."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ખોટો પિન. # પ્રયાસ બાકી.}one{ખોટો પિન. # પ્રયાસ બાકી.}other{ખોટો પિન. # પ્રયાસ બાકી.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"સિમ કાર્ડનો પિન દાખલ કરો"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"પહેલા સિમ કાર્ડનો સ્લૉટ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"બીજા સિમ કાર્ડનો સ્લૉટ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"મોબાઇલ ડેટા માટે <xliff:g id="CARRIER">%1$s</xliff:g>નો ઉપયોગ કરીએ?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"આ સુવિધા, ડાર્ક થીમને સપોર્ટ કરતા તમારા ડિવાઇસ અને ઍપ માટે ડાર્ક થીમ ચાલુ કરે છે"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"વિસ્તૃત"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"મોટી કરેલી ડાર્ક થીમ"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"વ્યક્તિગત ઍપ"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"આ સુવિધા, ડાર્ક થીમને સપોર્ટ ન કરતી મોટાભાગની ઍપ પર ઑટોમૅટિક રીતે ડાર્ક થીમ લાગુ કરે છે, જેને કારણે ઍક્સેસિબિલિટી બહેતર બનાવવામાં મદદ મળે છે"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"જો તમને \'વિસ્તૃત\' વિકલ્પ સાથે સમસ્યાઓ જોવા મળે, તો \'સ્ટૅન્ડર્ડ\' વિકલ્પનો ઉપયોગ કરો."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"ઉલટાવવાની ફરજ પાડો, વિપરીત રંગમાં બદલવું, કૉન્ટ્રાસ્ટ"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"ઉલટાવવાની ફરજ પાડો, વિપરીત રંગમાં બદલવું, કૉન્ટ્રાસ્ટ, સ્માર્ટ ઇન્વર્ટ"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"ઉલટાવવાની ફરજ પાડો, વિપરીત રંગમાં બદલવું, કૉન્ટ્રાસ્ટ, સ્માર્ટ ઇન્વર્ટ, ઍપ દીઠ, અપવાદો, વ્યક્તિગત ઍપ, ઍપ માટે ડાર્ક મોડ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"વિસ્તૃત ડાર્ક થીમ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ડાર્ક થીમના મોટા કરેલા સેટિંગ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"ડાર્ક થીમના મોટા કરેલા સેટિંગ ખોલો"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"બ્લૂટૂથ, Android Auto, ડ્રાઇવિંગ મોડ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"બ્લૂટૂથ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"બ્લૂટૂથ, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"ડિવાઇસ"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"ડિવાઇસ અને ઍક્સેસરી"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ટચપૅડ, કીબોર્ડ, ડિસ્પ્લે, સાઉન્ડ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"બ્રાઇટનેસ, રંગ, ડાર્ક થીમ, લૉક સ્ક્રીન, ટેક્સ્ટ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"બ્રાઇટનેસ, રંગ, ડાર્ક થીમ, લૉક સ્ક્રીન, ટેક્સ્ટ, ટચ"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"ઇવેન્ટ"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"ઍપ"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"વિક્ષેપ ઊભો કરી શકે તેવી ઍપ"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"પસંદગીની ઍપ"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"પ્રાધાન્યતાવાળી ઍપ"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"એકપણ નહીં"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{કોઈપણ ઍપ વિક્ષેપ કરી શકશે નહીં}=1{{app_1} વિક્ષેપ કરી શકે છે}=2{{app_1} અને {app_2} વિક્ષેપ કરી શકે છે}=3{{app_1}, {app_2} અને {app_3} વિક્ષેપ કરી શકે છે}one{{app_1}, {app_2} અને વધુ # વિક્ષેપ કરી શકે છે}other{{app_1}, {app_2} અને વધુ # વિક્ષેપ કરી શકે છે}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (ઑફિસ)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"ફરી શરૂ કરો"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"હમણાં નહીં"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"વિગતવાર મેમરી સુરક્ષા વિશે વધુ જાણો."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS ડાયગ્નોસ્ટિક્સ"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS બિલ્ડને માન્યતા આપો"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"ડાયગ્નોસ્ટિક્સ, પારદર્શિતા, બાઇનરી"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OSની ચકાસણી"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"તમારા ડિવાઇસ બિલ્ડની સુરક્ષા ચેક કરો"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"ચકાસણી, પારદર્શિતા, બાઇનરી"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OSની ચકાસણી એ ચેક કરે છે કે તમારું ડિવાઇસ Androidનું અધિકૃત અને સુરક્ષિત વર્ઝન ચલાવી રહ્યું છે.\n\nવધારાની સુરક્ષા માટે, તમે સ્વતંત્ર રીતે ચકાસણી કરવા બીજા કોઈ વિશ્વસનીય ડિવાઇસનો ઉપયોગ કરી શકો છો."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"કોઈ માહિતી ઉપલબ્ધ નથી."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect પ્રમાણીકરણ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"પ્રમાણિત"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"પ્રમાણિત નથી"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"પ્રમાણિત\n\nઆ ડિવાઇસ Androidના સુસંગતતા સંબંધિત પરીક્ષણમાં પાસ થયું છે અને તે Google તથા Play Storeની ઍપ સુરક્ષિત રીતે ચલાવી શકે છે."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"આ ડિવાઇસ Androidના સુસંગતતા સંબંધિત પરીક્ષણમાં પાસ થયું નથી અને તે અસલામત હોઈ શકે છે."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"બિલ્ડની વ્યાપકતા"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"વ્યાપક રીતે વિતરિત"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"અસામાન્ય"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"આ બિલ્ડ હાલમાં મોટી સંખ્યામાં Android ડિવાઇસ પર ઇન્સ્ટૉલ કરેલું છે. વ્યાપક રીતે વિતરિત બિલ્ડની ચકાસણી કરવામાં આવી હોય છે અને તેમાં ચેડાં થવાની શક્યતા ઓછી હોય છે."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"આ બિલ્ડ તમારા ડિવાઇસ જેવા જ ડિવાઇસમાં ઘણી ઓછી સંખ્યામાં જોવા મળે છે. અસામાન્ય બિલ્ડ અસલામત હોવાની શક્યતા વધુ હોય છે. તમારું ડિવાઇસ અપડેટ કરવાથી આ સમસ્યાનું નિરાકરણ આવી શકે છે."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"બૂટલોડર"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"લૉક છે"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"અનલૉક છે"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"બૂટલોડર લૉક કરેલું હોય, ત્યારે આ ડિવાઇસ પર માત્ર અધિકૃત, ચકાસાયેલા Android બિલ્ડ ઇન્સ્ટૉલ કરી શકાય છે."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"બૂટલોડર અનલૉક કરેલું હોય ત્યારે આ ડિવાઇસ પર અનધિકૃત અને સંભવિત રીતે જોખમી બિલ્ડ ઇન્સ્ટૉલ કરી શકાય છે. બૂટલોડરને લૉક કરવા માટે, ડિવાઇસના નિર્માતાની સૂચનાઓ અનુસરો."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"રૂટ ઍક્સેસ"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"પ્રતિબંધિત"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"અમર્યાદિત"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"પ્રતિબંધિત રૂટ ઍક્સેસ, માલવેરને કારણે ડિવાઇસને થતા સંભવિત નુકસાનને મર્યાદિત કરે છે."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"કોઈપણ પ્રતિબંધ વિનાના રૂટ ઍક્સેસથી તમારા ડિવાઇસને સુરક્ષા ભંગની ગંભીર સમસ્યાનો સામનો કરવો પડી શકે છે અને તેને સંભવિત રીતે નુકસાન પણ થઈ શકે છે. રૂટ ઍક્સેસ પ્રતિબંધિત કરવા માટે, ડિવાઇસના નિર્માતાની સૂચનાઓ અનુસરો."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"અન્ય ડિવાઇસ વડે ચકાસણી કરો"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"આ ઑફિસની પ્રોફાઇલ આમના દ્વારા મેનેજ થાય છે:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> દ્વારા મેનેજ થયેલું"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ડિફૉલ્ટ તરીકે ખોલો"</string>
@@ -5650,7 +5677,7 @@
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"આગામી સ્ક્રીન શેરિંગ સત્રના સંવેદનશીલ ઍપ કન્ટેન્ટ માટે સિસ્ટમ સંરક્ષણો બંધ કરો"</string>
     <string name="media_controls_title" msgid="403271085636252597">"મીડિયા"</string>
     <string name="media_controls_resume_title" msgid="855076860336652370">"મીડિયા પ્લેયર પિન કરો"</string>
-    <string name="media_controls_resume_description" msgid="3163482266454802097">"પ્લેબૅક ઝડપથી ફરી શરૂ કરી શકવા માટે, મીડિયા પ્લેયર ઝડપી સેટિંગમાં ખુલ્લું રહે છે"</string>
+    <string name="media_controls_resume_description" msgid="3163482266454802097">"પ્લેબૅક ઝડપથી ફરી શરૂ કરવા માટે, મીડિયા પ્લેયર ઝડપી સેટિંગમાં ખુલ્લું રહે છે"</string>
     <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"લૉક સ્ક્રીન પર મીડિયા બતાવો"</string>
     <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"પ્લેબૅક ઝડપથી ફરી શરૂ કરવા માટે, મીડિયા પ્લેયર લૉક સ્ક્રીન પર ખુલ્લું રહે છે"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"પ્લેયર છુપાવો"</string>
@@ -6258,12 +6285,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ઍપને હ્યુમન ઇન્ટરફેસ ડિવાઇસ (HIDs) શોધવાની મંજૂરી આપો"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"જો તમે ઍક્સેસની મંજૂરી આપો, તો દુર્ભાવનાપૂર્ણ ઍપ તમારી સિસ્ટમ સાથે ચેડાં કરવા માટે તમારા HIDsને ફરીથી પ્રોગ્રામ કરી શકે છે. ઉદાહરણ તરીકે, જ્યારે તમારી સિસ્ટમ ખુલ્લી ન હોય, ત્યારે તેને નિયંત્રિત કરવા માટે ઍપ તમારા કીબોર્ડ અથવા માઉસ ઇનપુટનું સિમ્યુલેશન કરી શકે છે. ઍક્સેસની મંજૂરી આપતી વખતે ખાતરી કરો કે તમે ઍપ પર વિશ્વાસ કરો છો."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, હ્યુમન, ઍક્સેસ, ડિવાઇસ"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"બાહ્ય સહાયક ડિવાઇસના કસ્ટમાઇઝેશનને મેનેજ કરો"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"બાહ્ય સહાયક ડિવાઇસને કસ્ટમાઇઝ કરવાની મંજૂરી ઍપને આપો"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"આ પરવાનગી ઍપને બાહ્ય સહાયક ડિવાઇસની કી અને બટનની કાર્યક્ષમતાઓને કસ્ટમાઇઝ કરવાની મંજૂરી આપે છે."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"કીબોર્ડ, માઉસ, બાહ્ય સહાયક ડિવાઇસ, કસ્ટમાઇઝેશન"</string>
 </resources>

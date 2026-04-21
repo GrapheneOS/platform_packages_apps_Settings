@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Mentres está en vertical"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Mentres está en vertical e cargando"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Opción activada / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Activado / {dream_name} e {count,plural, =1{1 máis}other{# máis}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Desactivado"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Cando mostrar"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Modo de pouca luz"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Volver indicar o PIN da SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Os PIN non coinciden. Confirma o novo PIN da SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{O PIN é incorrecto. Queda # intento.}other{O PIN é incorrecto. Quedan # intentos.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Indica o PIN da SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Rañura da primeira tarxeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Rañura da segunda tarxeta SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Usar <xliff:g id="CARRIER">%1$s</xliff:g> para os datos móbiles?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Activarase o tema escuro no teu dispositivo e nas aplicacións que o admitan"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Despregado"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema escuro expandido"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Aplicacións individuais"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Usarase de xeito automático o tema escuro na maioría de aplicacións que non o admitan, o que axuda a mellorar a accesibilidade"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Se tes problemas coa opción ampliada, usa a estándar."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"forzar inversión, inversión da cor, contraste"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"forzar inversión, inversión da cor, contraste, inversión intelixente"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"forzar inversión, inversión da cor, contraste, inversión intelixente, por aplicación, excepcións, aplicacións individuais, modo escuro para aplicacións"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema escuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Configuración do tema escuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Abre a configuración do tema escuro expandido"</string>
@@ -3630,7 +3632,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto e modo de condución"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto e NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth e Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Dispositivo"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Dispositivo e accesorios"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Panel táctil, teclado, pantalla, son"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brillo, cor, tema escuro, pantalla de bloqueo, texto"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brillo, cor, tema escuro, pantalla de bloqueo, texto, toque"</string>
@@ -4301,7 +4303,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Eventos"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Aplicacións"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Aplicacións que poden interromper"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Aplicacións seleccionadas"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Aplicacións prioritarias"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Ningunha"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Ningunha aplicación pode interromper o modo}=1{{app_1} pode interromper o modo}=2{{app_1} e {app_2} poden interromper o modo}=3{{app_1}, {app_2} e {app_3} poden interromper o modo}other{{app_1}, {app_2} e # aplicacións máis poden interromper o modo}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (traballo)"</string>
@@ -4419,9 +4421,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Reiniciar"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Agora non"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Máis información sobre a protección de memoria avanzada."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnóstico de Android OS"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Validar compilacións do sistema operativo"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnóstico, transparencia, binario"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Verificación de Android OS"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Comproba a seguranza da compilación do teu dispositivo"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verificación, transparencia, binario"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"A verificación de Android OS comproba que o teu dispositivo estea executando unha versión oficial e segura de Android.\n\nSe queres contar con maior seguranza, podes usar un segundo dispositivo de confianza para realizar unha verificación independente."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Non hai información dispoñible."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificación de Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificado"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certificado"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificado\n\nEste dispositivo superou as probas de compatibilidade con Android e pode executar de forma segura as aplicacións de Google e de Play Store."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo non superou as probas de compatibilidade de Android e pode non ser seguro."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalencia da compilación"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuída"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Pouco habitual"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Esta compilación está instalada actualmente nun gran número de dispositivos Android. As compilacións moi distribuídas verifícanse, polo que é menos probable que se manipulen."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Esta compilación só se atopa nun número reducido de dispositivos do mesmo tipo que o teu. É máis probable que as versións pouco comúns non sexan seguras. Actualizar o dispositivo pode solucionar o problema."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Cargador de arranque"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloqueado"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Cando o cargador de arranque está bloqueado, só se poden instalar neste dispositivo versións de Android oficiais e verificadas."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Cando o cargador de arranque está desbloqueado, pódense instalar compilacións non oficiais e potencialmente perigosas neste dispositivo. Para bloquear o cargador, sigue as instrucións do fabricante do dispositivo."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Acceso raíz"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restrinxido"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sen restricións"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"O acceso raíz restrinxido limita os posibles danos que o software malicioso pode causar no dispositivo."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"O acceso raíz sen restricións expón o teu dispositivo a graves violacións de seguranza e mesmo a posibles danos. Para limitar este tipo de acceso, sigue as instrucións do fabricante do dispositivo."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificar con outro dispositivo"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Este perfil de traballo está xestionado por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Xestionado por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Abrir de forma predeterminada"</string>
@@ -6259,12 +6286,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que a aplicación detecte dispositivos de interface humana (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Se permites o acceso, as aplicacións maliciosas poderían reprogramar os teus dispositivos de interface humana para pór en perigo o teu sistema. Por exemplo, as aplicacións poderían simular as entradas do teclado ou do rato para controlar o teu sistema cando non estea aberto. Concédelles só o acceso ás aplicacións que consideres fiables."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"dispositivo de interface humana, humano, acceso, dispositivo"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Xestionar a personalización de periféricos"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Permitir que a aplicación personalice o periférico"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Este permiso permítelle á aplicación personalizar as funcións das teclas e dos botóns dos periféricos."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"teclado, rato, periférico, personalización"</string>
 </resources>

@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"I stående position"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Når den oplader i stående position"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Til / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Til / {dream_name} og {count,plural, =1{1 anden}one{# anden}other{# andre}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Fra"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Visningstidspunkt"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Tilstanden Svag belysning"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Angiv pinkoden til dit SIM-kort igen"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Pinkoderne stemmer ikke overens. Bekræft den nye pinkode til SIM-kortet."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Forkert pinkode. Der er # forsøg tilbage.}one{Forkert pinkode. Der er # forsøg tilbage.}other{Forkert pinkode. Der er # forsøg tilbage.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Angiv pinkoden til SIM-kortet"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Første SIM-kortbakke"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Anden SIM-kortbakke"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Vil du bruge <xliff:g id="CARRIER">%1$s</xliff:g> til mobildata?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Mørkt tema aktiveres på din enhed og i apps, der understøtter Mørkt tema"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Udvidet"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Udvidet Mørkt tema"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Individuelle apps"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Mørkt tema anvendes automatisk i de fleste apps, der ikke understøtter det, hvilket hjælper med at forbedre tilgængeligheden"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Hvis du oplever problemer med den udvidede mulighed, kan du bruge standardmuligheden."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"tving ombytning, ombytning af farver, kontrast"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"tving ombytning, ombytning af farver, kontrast, smart ombytning"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"tving ombytning, ombytning af farver, kontrast, smart ombytning, pr. app, undtagelser, individuelle apps, mørk tilstand for apps"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Udvidet Mørkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Udvidede indstillinger for Mørkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Åbn de udvidede indstillinger for Mørkt tema"</string>
@@ -3389,7 +3391,7 @@
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"Der er ikke tilføjet nogen VPN-netværk"</string>
     <string name="vpn_always_on_summary" msgid="2171252372476858166">"Vær forbundet til VPN hele tiden"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"Understøttes ikke af denne app"</string>
-    <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Altid slået til"</string>
+    <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Altid aktiveret"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"Ikke sikker"</string>
     <string name="vpn_require_connection" msgid="1027347404470060998">"Bloker forbindelser uden VPN"</string>
     <string name="vpn_require_connection_title" msgid="4186758487822779039">"Vil du kræve VPN-forbindelse?"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, køretilstand"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Enhed"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Enhed og tilbehør"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchplade, tastatur, skærm, lyd"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Lysstyrke, farve, Mørkt tema, låseskærm, tekst"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Lysstyrke, farve, Mørkt tema, låseskærm, tekst, tryk"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Begivenheder"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Apps"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Apps, der kan forstyrre"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Valgte apps"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Prioriterede apps"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Ingen"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Ingen apps kan forstyrre}=1{{app_1} kan forstyrre}=2{{app_1} og {app_2} kan forstyrre}=3{{app_1}, {app_2} og {app_3} kan forstyrre}one{{app_1}, {app_2} og # mere kan forstyrre}other{{app_1}, {app_2} og # andre kan forstyrre}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (arbejde)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Genstart"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ikke nu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Få flere oplysninger om avanceret beskyttelse af hukommelsen."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS-diagnostik"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Valider OS-builds"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostik, gennemsigtighed, binært program"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS-verificering"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Tjek sikkerheden for din enheds build"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verificering, gennemsigtighed, binært program"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS-verificering tjekker, at din enhed kører en officiel og sikker Android-version.\n\nDu kan få ekstra beskyttelse ved at bruge en anden enhed, du har tillid til, til at udføre en uafhængig verificering."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Der er ingen tilgængelige oplysninger."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-certificering"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificeret"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ikke certificeret"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificeret\n\nDenne enhed har bestået test af Android-kompatibilitet og kan køre apps fra Google og Play Butik på en sikker måde."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Denne enhed har ikke bestået test af Android-kompatibilitet og er muligvis ikke sikker."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Opbyg udbredelse"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Bredt distribueret"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Ualmindelig"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Dette build er i øjeblikket installeret på et stort antal Android-enheder. Builds, der er bredt distribueret, er verificeret og mindre tilbøjelige til at blive manipuleret med."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Dette build findes kun på et lille antal enheder af samme type som din enhed. Ualmindelige builds er mere tilbøjelige til at være usikre. Problemet kan muligvis løses ved at opdatere din enhed."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Låst"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Låst op"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Når bootloaderen er låst, kan der kun installeres officielle, verificerede Android-builds på denne enhed."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Når bootloaderen er låst op, kan der installeres uofficielle og potentielt farlige builds på denne enhed. Følg vejledningen fra enhedsproducenten for at låse bootloaderen."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Rodadgang"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Begrænset"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Ubegrænset"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ved begrænset rodadgang begrænses den potentielle skade, som malware kan forårsage på enheden."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Ubegrænset rodadgang gør din enhed sårbar over for alvorlige sikkerhedsbrud og endda potentiel skade. Følg vejledningen fra enhedsproducenten for at begrænse rodadgang."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificer med en anden enhed"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Denne arbejdsprofil administreres af:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administreret af <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Åbn som standard"</string>
@@ -6257,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Tillad, at appen kan finde HID-enheder (HID, Human Interface Device)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Hvis du giver adgang, kan skadelige apps omprogrammere dine HID\'er, så dit system kompromitteres. Apps kan f.eks. simulere dine tastatur- eller museinput for at styre dit system, når det ikke er åbent. Sørg for, at du har tillid til de apps, du giver adgang til."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, menneske, adgang, enhed"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Administrer tilpasning af eksterne enheder"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Tillad, at appen tilpasser den eksterne enhed"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Denne tilladelse giver appen mulighed for at tilpasse taster og knapper på eksterne enheder."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatur, mus, ekstern enhed, tilpasning"</string>
 </resources>

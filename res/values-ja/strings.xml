@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"縦置き中"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"縦置きで充電中"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"ON / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"ON / {dream_name}、{count,plural, =1{他 1 件}other{他 # 件}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"OFF"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"表示するタイミング"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"ローライト モード"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM の PIN を再入力してください"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN が一致しません。新しい SIM PIN を確認してください。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN が正しくありません。あと # 回試行できます。}other{PIN が正しくありません。あと # 回試行できます。}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PIN を入力してください"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"1 番目の SIM カードスロット"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"2 番目の SIM カードスロット"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"モバイルデータに <xliff:g id="CARRIER">%1$s</xliff:g> を使用？"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"お使いのデバイスとダークモードに対応しているアプリでダークモードをオンにします"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"拡張"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"拡張ダークモード"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"個々のアプリ"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ダークモード非対応のアプリにもこのモードを自動的に適用し、アクセシビリティを向上させます。"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"拡張オプションで問題が発生した場合は標準オプションを使用してください。"</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"強制反転, 色反転, コントラスト"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"強制反転, 色反転, コントラスト, スマート反転"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"強制反転, 色反転, コントラスト, スマート反転, アプリごと, 例外, 個々のアプリ, ダークモード アプリ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"拡張ダークモード"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"拡張ダークモードの設定"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"拡張ダークモードの設定を開く"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth、Android Auto、運転モード"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth、Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"デバイス"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"デバイスとアクセサリー"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"タッチパッド、キーボード、ディスプレイ、サウンド"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"明るさ、色、ダークモード、ロック画面、テキスト"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"明るさ、色、ダークモード、ロック画面、テキスト、タップ"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"イベント"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"アプリ"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"割り込み可能なアプリ"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"選択したアプリ"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"優先度の高いアプリ"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"なし"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{割り込み可能なアプリはありません}=1{{app_1} が割り込み可能}=2{{app_1} と {app_2} が割り込み可能}=3{{app_1}、{app_2}、{app_3} が割り込み可能}other{{app_1}、{app_2}、他 # 個が割り込み可能}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g>（仕事用）"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"再起動"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"後で"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"高度なメモリ保護の詳細"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS 診断"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS ビルドを検証する"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"診断, 透明性, バイナリ"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS の確認"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"デバイスのビルドのセキュリティを確認する"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"確認, 透明性, バイナリ"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS の確認は、デバイスに搭載されている Android バージョンが公式のもので安全であることを確認する機能です。\n\nセキュリティを強化するため、信頼できる 2 台目のデバイスを使用して独立した確認を行うことができます。"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"情報はありません。"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play プロテクト認定"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"認定済み"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未認定"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"認定済み\n\nこのデバイスは Android 互換性テストに合格しており、Google と Google Play ストアのアプリを安全に実行できます。"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"このデバイスは Android 互換性テストに合格していないため、安全でない可能性があります。"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ビルドの普及率"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"幅広く配信されている"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"あまり使われていない"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"このビルドは現在、数多くの Android デバイスにインストールされています。幅広く配信されているビルドは確認済みであり、改ざんの可能性が低くなります。"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"このビルドは、お使いのデバイスと同じタイプのデバイスのごく一部でのみ使用されています。あまり使われていないビルドは、安全でない可能性が高くなります。デバイスを更新すると、この問題が解決することがあります。"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ブートローダー"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ロック中"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ロック解除中"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ブートローダーがロックされている場合、このデバイスにインストールできるのは公式の確認済み Android ビルドのみです。"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ブートローダーのロックが解除されていると、危険な可能性がある非公式のビルドがこのデバイスにインストールされる恐れがあります。ブートローダーをロックするには、デバイス メーカーの手順に沿って操作してください。"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"root 権限"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"制限あり"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"無制限"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"root 権限を制限すると、デバイスが受ける可能性があるマルウェアの影響を抑えられます。"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"root 権限が無制限であると、デバイスが重大なセキュリティ侵害を受け、損傷する可能性もあります。root 権限を制限するには、デバイス メーカーの手順に沿って操作してください。"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"別のデバイスで確認"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"この仕事用プロファイルを管理するアプリ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>によって管理されています"</string>
     <string name="launch_by_default" msgid="892824422067985734">"デフォルトで開く"</string>
@@ -6258,12 +6285,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"アプリにヒューマン インターフェース デバイス（HID）の検出を許可する"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"アクセスを許可すると、悪意のあるアプリが HID を再プログラミングしてシステムを侵害する恐れがあります。たとえば、アプリが起動していないときにキーボード入力やマウス入力をシミュレーションしてシステムをコントロールする可能性があります。アクセスを許可する際は、アプリを信頼できることを確認してください。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ヒューマン, アクセス, デバイス"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"周辺機器のカスタマイズの管理"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"周辺機器のカスタマイズをアプリに許可する"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"これにより、周辺機器のキーやボタンの機能をアプリがカスタマイズできるようになります。"</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"キーボード, マウス, 周辺機器, カスタマイズ"</string>
 </resources>

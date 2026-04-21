@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"En vertical"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"En vertical i carregant-se"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Activat / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Activat / {dream_name} i {count,plural, =1{1 més}other{# més}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Desactivat"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Quan es mostra"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Mode de poca llum"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Torna a introduir el PIN de la SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Els PIN no coincideixen. Confirma el PIN de la SIM nou."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{El PIN no és correcte. Queda # intent.}other{El PIN no és correcte. Queden # intents.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Introdueix el PIN de la SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primera ranura de la targeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segona ranura de la targeta SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Utilitzar <xliff:g id="CARRIER">%1$s</xliff:g> per a dades mòbils?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Activa el tema fosc per al dispositiu i per a les aplicacions que admeten aquest tema."</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Ampliat"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema fosc ampliat"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Aplicacions individuals"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplica automàticament el tema fosc a la majoria d\'aplicacions que no l\'admeten, cosa que ajuda a millorar l\'accessibilitat"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Si tens problemes amb l\'opció ampliada, utilitza l\'estàndard."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"força la inversió, inversió de colors, contrast"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"força la inversió, inversió de colors, contrast, inversió intel·ligent"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"força la inversió, inversió de colors, contrast, inversió intel·ligent, per aplicació, excepcions, aplicacions individuals, mode fosc per a aplicacions"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema fosc ampliat"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Configuració del tema fosc ampliat"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Obre la configuració del tema fosc ampliat"</string>
@@ -3630,7 +3632,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto i mode de conducció"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto i NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth i Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Dispositiu"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Dispositius i accessoris"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Ratolí tàctil, teclat, pantalla, so"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brillantor, color, tema fosc, pantalla de bloqueig, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brillantor, color, tema fosc, pantalla de bloqueig, text, funció tàctil"</string>
@@ -4301,7 +4303,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Esdeveniments"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Aplicacions"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Aplicacions que poden interrompre"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Aplicacions seleccionades"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Aplicacions prioritàries"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Cap"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Cap aplicació no pot interrompre}=1{{app_1} pot interrompre}=2{{app_1} i {app_2} poden interrompre}=3{{app_1}, {app_2} i {app_3} poden interrompre}other{{app_1}, {app_2} i # més poden interrompre}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (treball)"</string>
@@ -4419,9 +4421,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Reinicia"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ara no"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Obtén més informació sobre la protecció avançada de la memòria."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnòstic de l\'SO Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Valida les compilacions de l\'SO"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnòstic, transparència, binari"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Verificació del SO Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Comprova la seguretat de la compilació del dispositiu"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verificació, transparència, binari"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"La verificació del SO Android comprova que el dispositiu tingui una versió oficial i segura d\'Android.\n\nPer a més seguretat, pots utilitzar un segon dispositiu de confiança per dur a terme una verificació independent."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"No hi ha informació disponible."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificació de Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"No certificada"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificada\n\nAquest dispositiu ha superat les proves de compatibilitat d\'Android i pot executar aplicacions de Google i de Play Store de manera segura."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Aquest dispositiu no ha superat les proves de compatibilitat d\'Android i és possible que no sigui segur."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalença de la compilació"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribució àmplia"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Poc comuna"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Aquesta compilació està instal·lada actualment en un gran nombre de dispositius Android. Les compilacions amb una distribució àmplia estan verificades i és menys probable que s\'hagin manipulat."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Aquesta compilació només es troba en un nombre reduït de dispositius del mateix tipus que el teu. Les compilacions poc comunes tenen més probabilitats de no ser segures. Si actualitzes el dispositiu, és possible que el problema es corregeixi."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloquejat"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloquejat"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Mentre el bootloader estigui bloquejat, només es podran instal·lar en aquest dispositiu compilacions d\'Android oficials i verificades."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Mentre el bootloader estigui desbloquejat, es podran instal·lar en aquest dispositiu compilacions no oficials i potencialment perilloses. Per bloquejar el bootloader, segueix les instruccions del fabricant del dispositiu."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Accés arrel"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restringit"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sense restriccions"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"L\'accés arrel restringit limita els danys possibles que el programari maliciós pot causar al dispositiu."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"L\'accés arrel sense restriccions exposa el dispositiu a violacions greus de la seguretat i, fins i tot, a possibles danys. Per restringir l\'accés arrel, segueix les instruccions del fabricant del dispositiu."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica amb un altre dispositiu"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"L\'administrador d\'aquest perfil de treball és:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gestionat per <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Obre de manera predeterminada"</string>
@@ -5896,7 +5923,7 @@
     <string name="screen_flash_color_violet" msgid="1279950780509029495">"Violeta"</string>
     <string name="color_selector_dialog_save" msgid="199628785429085344">"Desa"</string>
     <string name="color_selector_dialog_cancel" msgid="8667350644753900701">"Cancel·la"</string>
-    <string name="contrast_default" msgid="8918545965525226966">"Per defecte"</string>
+    <string name="contrast_default" msgid="8918545965525226966">"Predeterminat"</string>
     <string name="contrast_medium" msgid="384414510709285811">"Mitjà"</string>
     <string name="contrast_high" msgid="3988567609694797696">"Alt"</string>
     <string name="dock_multi_instances_not_supported_text" msgid="3513493664467667084">"Aquesta aplicació només pot obrir-se en 1 finestra"</string>
@@ -6259,12 +6286,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permet que l\'aplicació detecti dispositius d\'interfície humana (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Si permets l\'accés, és possible que les aplicacions malicioses reprogramin els teus HID per posar en perill el sistema. Per exemple, les aplicacions podrien simular entrades del teclat o del ratolí per controlar el teu sistema quan no està obert. Assegura\'t que confies en les aplicacions quan permetis l\'accés."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humà, accés, dispositiu"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Gestiona la personalització dels perifèrics"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Permet que l\'aplicació personalitzi el perifèric"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Aquest permís permet que l\'aplicació personalitzi les funcionalitats de les tecles i dels botons dels perifèrics."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"teclat, ratolí, perifèric, personalització"</string>
 </resources>

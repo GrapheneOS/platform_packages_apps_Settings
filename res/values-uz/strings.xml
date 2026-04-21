@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Tik holatda"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Tik holatda quvvat olayotganda"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Yoniq / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Yoniq / {dream_name} va {count,plural, =1{yana 1 ta}other{yana # ta}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Oʻchiq"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Qachon yoqiladi"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Past yoritilganlik rejimi"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM karta PIN kodini qayta kiriting"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN kodlar bir xil emas. Yangi SIM karta PIN kodini tasdiqlang."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN kod xato. # urinish qoldi.}other{PIN kod xato. # urinish qoldi.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM karta PIN kodini kiriting"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Birinchi SIM karta uyasi"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Ikkinchi SIM karta uyasi"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Mobil internet uchun <xliff:g id="CARRIER">%1$s</xliff:g> ishlatilsinmi?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Tungi mavzuni dastaklovchi qurilma va ilovalar uchun tungi mavzuni faollashtiradi."</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Kengaytirilgan"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Kengaytirilgan Tungi mavzu"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Alohida ilovalar"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Qulaylikni oshirish uchun uni dastaklamaydigan aksariyat ilovalarga tungi mavzuni avtomatik tatbiq etadi"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Kengaytirilgan mavzuda muammolar yuz bersa, Standart mavzudan foydalaning."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"majburiy akslantirish, rangni akslantirish, kontrast"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"majburiy akslantirish, rangni akslantirish, kontrast, intellektual akslantirish"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"majburiy akslantirish, rangni akslantirish, kontrast, smart akslantirish, har bir ilova uchun, istisnolar, alohida ilovalar, ilovalar uchun tungi rejim"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Kengaytirilgan Tungi mavzu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Kengaytirilgan tungi mavzu sozlamalari"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Kengaytirilgan tungi mavzu sozlamalarini ochish"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, avtomobilda rejimi"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Qurilma"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Qurilma va aksessuarlar"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Sensorli panel, klaviatura, ekran, tovush"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Yorqinlik, rang, tungi mavzu, ekran qulfi, matn"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Yorqinlik, rang, tungi mavzu, ekran qulfi, matn, sensor"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Tadbirlar"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Ilovalar"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Bezovta qilinmasin rejimi ishlamaydigan ilovalar"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Tanlangan ilovalar"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Ustuvor ilovalar"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Hech biri"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Bezovta qilinmasin rejimi barcha ilovalar uchun ishlaydi}=1{Bezovta qilinmasin rejimi {app_1} uchun ishlamaydi}=2{Bezovta qilinmasin rejimi {app_1} va {app_2} uchun ishlamaydi}=3{Bezovta qilinmasin rejimi {app_1}, {app_2} va {app_3} uchun ishlamaydi}other{Bezovta qilinmasin rejimi {app_1}, {app_2} va yana # ta tovushlar uchun ishlamaydi}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (ish)"</string>
@@ -4417,9 +4419,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Qayta yoqish"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Hozir emas"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Kuchaytirilgan xotira himoyasi haqida batafsil."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS diagnostikasi"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OT nashrlarini tekshirish"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostika, shaffoflik, binar"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS tekshiruvi"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Qurilmangiz tuzilmasi xavfsizligini tekshiring"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"tasdiqlash, shaffoflik, binar"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS tekshiruvi qurilmangiz rasmiy va xavfsiz Android versiyasida ishlayotganini tekshiradi.\n\nQoʻshimcha xavfsizlik uchun mustaqil tekshirishni amalga oshirish uchun ishonchli ikkinchi qurilmadan foydalanishingiz mumkin."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Hech qanday maʼlumot topilmadi."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect sertifikati"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikatlangan"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifikatlanmagan"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Sertifikatlangan\n\nBu qurilma Android muvofiqlik sinovidan oʻtgan va Google va Play Market ilovalarini xavfsiz ishga tushirishi mumkin."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Bu qurilma Android muvofiqlik sinovidan oʻtmagan va xavfli boʻlishi mumkin."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Tarqalishni oshirish"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Keng tarqalgan"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Kam uchraydigan"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Bu versiya hozirda koʻplab Android qurilmalarida oʻrnatilgan. Keng tarqalgan versiyalar tekshiriladi va ularga oʻzgartirish kiritish ehtimoli kamroq."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ushbu nashr faqat sizniki bilan bir xil turdagi sanoqli qurilmalardagina uchraydi. Noodatiy versiyalar xavfliroq boʻlishi mumkin. Qurilmangizni yangilash bu muammoni tuzatishi mumkin."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Qulflangan"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Qulfi ochilgan"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Bootloader qulflangan boʻlsa, bu qurilmaga faqat rasmiy, tasdiqlangan Android versiyalarini oʻrnatish mumkin."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Bootloader qulfi ochilgan boʻlsa, bu qurilmaga norasmiy va ehtimoliy xavfli versiyalar oʻrnatilishi mumkin. Bootloaderni qulflash uchun qurilma ishlab chiqaruvchisining koʻrsatmalariga amal qiling."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Root ruxsati"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Cheklangan"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Cheklanmagan"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Cheklangan root ruxsat zararli dasturlarning qurilmaga yetkazishi mumkin boʻlgan ehtimoliy zararni cheklaydi."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Cheklanmagan root ruxsat qurilmangizni jiddiy xavfsizlik buzilishlari va hatto ehtimoliy shikastlanishga duchor qiladi. Root ruxsatini cheklash uchun qurilma ishlab chiqaruvchisi koʻrsatmalariga amal qiling."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Boshqa qurilma bilan tasdiqlang"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Yuklanayotganda tekshirish heshi"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Bu ish profili quyidagi tomonidan boshqariladi:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> tomonidan boshqariladi"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Birlamchi sifatida ochish"</string>
@@ -5651,7 +5677,7 @@
     <string name="media_controls_title" msgid="403271085636252597">"Media"</string>
     <string name="media_controls_resume_title" msgid="855076860336652370">"Media pleyerni mahkamlash"</string>
     <string name="media_controls_resume_description" msgid="3163482266454802097">"Ijroga tez qaytish, media pleyer Tezkor sozlamalarda chiqadi"</string>
-    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"Multimedia ijrosini ekran qulfida chiqarish"</string>
+    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"Media ijrosini ekran qulfida chiqarish"</string>
     <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"Ijroni tezkor davom ettirish, multimedia pleyeri ekran qulfida chiqadi"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"Pleyerni berkitish"</string>
     <string name="media_controls_show_player" msgid="8504571042365814021">"Pleyerni chiqarish"</string>
@@ -6257,12 +6283,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Ilovaga inson interfeysi qurilmalarini (HID) topish ruxsatini berish"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ruxsat bersangiz, zararli ilovalar tizimingizni buzish maqsadida HID qurilmalaringizni qayta dasturlashi mumkin. Masalan, ilovalar tizimni boshqarish maqsadida klaviatura yoki sichqoncha orqali kiritishni simulyatsiya qilishi mumkin. Ruxsat berishda ilovalar ishonchli ekanini tekshiring."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"berkitish, inson, ruxsat, qurilma"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Tashqi qurilmalarni moslashni boshqarish"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Ilovaga tashqi qurilmani moslashga ruxsat berish"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Bu ruxsat ilovaga tashqi qurilmalarning tugma va boshqa funksiyalarini sozlash imkonini beradi."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klaviatura, sichqoncha, tashqi qurilma, moslash"</string>
 </resources>
