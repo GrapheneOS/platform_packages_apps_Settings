@@ -1056,6 +1056,8 @@
         <item name="contentPadding">@dimen/dream_item_content_padding</item>
     </style>
 
+    <style name="Theme.DreamCustomizeButton" parent="@style/Theme.Material3Expressive.DynamicColors.DayNight"/>
+
     <style name="BroadcastActionButton" parent="@android:style/Widget.Material.Button">
         <item name="android:background">@drawable/broadcast_button_outline</item>
         <item name="android:textColor">@color/materialColorOnSurface</item>
