@@ -54,8 +54,7 @@ public class TopLevelDisplayPreferenceController extends BasePreferenceControlle
         }
 
         PackageManager packageManager = mContext.getPackageManager();
-        boolean hasTouch = packageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN)
-                || packageManager.hasSystemFeature(PackageManager.FEATURE_FAKETOUCH);
+        boolean hasTouch = packageManager.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN);
         boolean hasExternal = hasConnectedDisplay();
 
         if (hasTouch && hasExternal) {
