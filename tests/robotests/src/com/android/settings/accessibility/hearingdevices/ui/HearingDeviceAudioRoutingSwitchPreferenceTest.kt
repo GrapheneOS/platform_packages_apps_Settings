@@ -22,6 +22,7 @@ import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.testutils.SettingsStoreRule
+import com.android.settings.testutils.shadow.ShadowAudioManager
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
@@ -32,7 +33,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
-@Config(shadows = [ShadowBluetoothUtils::class])
+@Config(shadows = [ShadowBluetoothUtils::class, ShadowAudioManager::class])
 class HearingDeviceAudioRoutingSwitchPreferenceTest {
 
     @get:Rule val settingsStoreRule = SettingsStoreRule()

@@ -29,6 +29,7 @@ import static org.robolectric.RuntimeEnvironment.application;
 
 import android.media.AudioDeviceCallback;
 import android.media.AudioManager;
+import android.media.audiopolicy.AudioProductStrategy;
 import android.os.Handler;
 
 import org.robolectric.annotation.Implementation;
@@ -45,6 +46,11 @@ public class ShadowAudioManager extends org.robolectric.shadows.ShadowAudioManag
     private int mDeviceCodes;
     private boolean mMusicActiveRemotely;
     private List<AudioDeviceCallback> mDeviceCallbacks = new ArrayList<>();
+
+    @Implementation
+    protected static List<AudioProductStrategy> getAudioProductStrategies() {
+        return new ArrayList<>();
+    }
 
     @Implementation
     protected int getRingerModeInternal() {
