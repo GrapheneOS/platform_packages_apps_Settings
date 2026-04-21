@@ -21,7 +21,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.Intent.ACTION_SHOW_BRIGHTNESS_DIALOG
 import android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH
-import android.hardware.display.BrightnessInfo
 import android.hardware.display.DisplayManager
 import android.hardware.display.DisplayManager.DisplayListener
 import android.os.UserHandle
@@ -41,9 +40,6 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.datastore.SettingsSystemStore
-import com.android.settingslib.display.BrightnessUtils.GAMMA_SPACE_MAX
-import com.android.settingslib.display.BrightnessUtils.GAMMA_SPACE_MIN
-import com.android.settingslib.display.BrightnessUtils.convertLinearToGammaFloat
 import com.android.settingslib.metadata.IntRangeValuePreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceChangeReason
@@ -86,7 +82,13 @@ class BrightnessLevelPreference :
     override fun tags(context: Context) = arrayOf(KEY_BRIGHTNESS_LEVEL)
 
     override fun getSummary(context: Context): CharSequence? =
-        NumberFormat.getPercentInstance().format(context.brightnessPercent)
+        NumberFormat.getPercentInstance()
+            .format(
+                context.displayManager.getBrightness(
+                    context.display?.displayId ?: android.view.Display.DEFAULT_DISPLAY,
+                    DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE,
+                ) / 100.0
+            )
 
     override fun getEnabledDescription(): String =
         "This setting must not be restricted by a device administrator."
@@ -155,10 +157,16 @@ class BrightnessLevelPreference :
 
         override fun contains(key: String) = key == KEY
 
-        // TODO (b/496853329): migrate to using brighntess unit percentage.
         @Suppress("UNCHECKED_CAST")
         override fun <T : Any> getValue(key: String, valueType: Class<T>) =
-            BigDecimal(context.brightnessPercent * 100)
+            BigDecimal(
+                    context.displayManager
+                        .getBrightness(
+                            context.display?.displayId ?: android.view.Display.DEFAULT_DISPLAY,
+                            DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE,
+                        )
+                        .toDouble()
+                )
                 .setScale(0, NumberFormat.getPercentInstance().roundingMode)
                 .toInt() as T
 
@@ -230,22 +238,6 @@ class BrightnessLevelPreference :
 
         private val Context.displayManager: DisplayManager
             get() = getSystemService(DisplayManager::class.java)!!
-
-        private val Context.brightnessPercent: Double
-            get() {
-                val info: BrightnessInfo = display.brightnessInfo ?: return 0.0
-                return info.brightnessInGammaSpace.toPercentage()
-            }
-
-        private val BrightnessInfo.brightnessInGammaSpace: Int
-            get() = convertLinearToGammaFloat(brightness, brightnessMinimum, brightnessMaximum)
-
-        private fun Int.toPercentage(): Double =
-            when {
-                this > GAMMA_SPACE_MAX -> 1.0
-                this < GAMMA_SPACE_MIN -> 0.0
-                else -> (this - GAMMA_SPACE_MIN).toDouble() / (GAMMA_SPACE_MAX - GAMMA_SPACE_MIN)
-            }
     }
 }
 // LINT.ThenChange(BrightnessLevelPreferenceController.java)
