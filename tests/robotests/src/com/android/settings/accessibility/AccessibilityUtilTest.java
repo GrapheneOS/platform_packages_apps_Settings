@@ -130,7 +130,6 @@ public final class AccessibilityUtilTest {
     @DisableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
     public void getShortcutSummaryList_keyGestureShortcut_flagDisabled_shouldReturnEmptyString() {
-        setHardwareKeyboard(true);
         final CharSequence result = AccessibilityUtil.getShortcutSummaryList(mContext,
                 UserShortcutType.KEY_GESTURE);
         assertThat(result.isEmpty()).isEqualTo(true);
@@ -138,17 +137,7 @@ public final class AccessibilityUtilTest {
 
     @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    public void getShortcutSummaryList_keyGestureShortcut_noKeyboard_shouldReturnEmptyString() {
-        setHardwareKeyboard(false);
-        final CharSequence result = AccessibilityUtil.getShortcutSummaryList(mContext,
-                UserShortcutType.KEY_GESTURE);
-        assertThat(result.isEmpty()).isEqualTo(true);
-    }
-
-    @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    public void getShortcutSummaryList_keyGestureShortcut_hasKeyboard_shouldReturnNonEmptyString() {
-        setHardwareKeyboard(true);
+    public void getShortcutSummaryList_keyGestureShortcut_shouldReturnNonEmptyString() {
         final CharSequence result = AccessibilityUtil.getShortcutSummaryList(mContext,
                 UserShortcutType.KEY_GESTURE);
 
@@ -160,10 +149,22 @@ public final class AccessibilityUtilTest {
         assertThat(result.toString()).isEqualTo(summary.toString());
     }
 
+    @Test
+    public void getShortcutSummaryList_topRowKeyShortcut_shouldReturnNonEmptyString() {
+        final CharSequence result = AccessibilityUtil.getShortcutSummaryList(mContext,
+                UserShortcutType.TOP_ROW_KEY);
+
+        assertThat(result.isEmpty()).isEqualTo(false);
+        final CharSequence summary = CaseMap.toTitle().wholeString().noLowercase().apply(
+                Locale.getDefault(),
+                /* iter= */ null,
+                mContext.getText(R.string.accessibility_shortcut_top_row_key_keyword));
+        assertThat(result.toString()).isEqualTo(summary.toString());
+    }
+
     @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    public void getShortcutSummaryList_softwareAndKeyGestureShortcut_hasKeyboard_shouldReturnConcatenatedString() {
-        setHardwareKeyboard(true);
+    public void getShortcutSummaryList_softwareAndKeyGestureShortcut_shouldReturnConcatenatedString() {
         final CharSequence result = AccessibilityUtil.getShortcutSummaryList(mContext,
                 UserShortcutType.SOFTWARE | UserShortcutType.KEY_GESTURE);
 
@@ -178,22 +179,6 @@ public final class AccessibilityUtilTest {
                 null, LocaleUtils.getConcatenatedString(list));
         assertThat(result.toString()).isEqualTo(summary.toString());
     }
-
-    @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    public void getShortcutSummaryList_softwareAndKeyGestureShortcut_noKeyboard_shouldReturnSoftwareString() {
-        setHardwareKeyboard(false);
-        final CharSequence result = AccessibilityUtil.getShortcutSummaryList(mContext,
-                UserShortcutType.SOFTWARE | UserShortcutType.KEY_GESTURE);
-
-        assertThat(result.isEmpty()).isEqualTo(false);
-        final CharSequence summary = CaseMap.toTitle().wholeString().noLowercase().apply(
-                Locale.getDefault(),
-                /* iter= */ null,
-                mContext.getText(R.string.accessibility_shortcut_edit_summary_software));
-        assertThat(result.toString()).isEqualTo(summary.toString());
-    }
-
     @Test
     public void getShortcutSummaryList_softwareShortcut_shouldReturnNonEmptyString() {
         final CharSequence result = AccessibilityUtil.getShortcutSummaryList(mContext,
@@ -238,34 +223,6 @@ public final class AccessibilityUtilTest {
 
         assertThat(AccessibilityUtil.getAccessibilityServiceFragmentType(info)).isEqualTo(
                 AccessibilityUtil.AccessibilityServiceFragmentType.TOGGLE);
-    }
-
-    @DisableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    public void isKeyboardShortcutSettingAvailable_noKeyboardFlagOff_returnsFalse() {
-        setHardwareKeyboard(false);
-        assertThat(AccessibilityUtil.isKeyboardShortcutSettingAvailable()).isFalse();
-    }
-
-    @DisableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    public void isKeyboardShortcutSettingAvailable_hasKeyboardFlagOff_returnsFalse() {
-        setHardwareKeyboard(true);
-        assertThat(AccessibilityUtil.isKeyboardShortcutSettingAvailable()).isFalse();
-    }
-
-    @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    public void isKeyboardShortcutSettingAvailable_noKeyboardFlagOn_returnsFalse() {
-        setHardwareKeyboard(false);
-        assertThat(AccessibilityUtil.isKeyboardShortcutSettingAvailable()).isFalse();
-    }
-
-    @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    public void isKeyboardShortcutSettingAvailable_hasKeyboardFlagOn_returnsTrue() {
-        setHardwareKeyboard(true);
-        assertThat(AccessibilityUtil.isKeyboardShortcutSettingAvailable()).isTrue();
     }
 
     @Test

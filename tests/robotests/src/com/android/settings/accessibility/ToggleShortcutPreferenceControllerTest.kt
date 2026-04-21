@@ -194,28 +194,7 @@ class ToggleShortcutPreferenceControllerTest {
 
     @DisableFlags(com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    fun displayPreferenceAndUpdateState_keyGestureShortcutNoKeyboardFlagOff_doNotUpdateCheckStateAndSummary() {
-        setHardwareKeyboard(false)
-        a11yManager.enableShortcutsForTargets(
-            /* enable= */ true,
-            KEY_GESTURE,
-            setOf(testComponentString),
-            context.userId,
-        )
-
-        fragmentScenario.moveToState(CREATED)
-        controller.displayPreference(shortcutPreference.preferenceManager.preferenceScreen)
-        controller.updateState(shortcutPreference)
-
-        assertThat(shortcutPreference.isChecked).isFalse()
-        assertThat(shortcutPreference.summary)
-            .isEqualTo(context.getText(R.string.accessibility_shortcut_state_off))
-    }
-
-    @DisableFlags(com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    fun displayPreferenceAndUpdateState_keyGestureShortcutHasKeyboardFlagOff_doNotUpdateCheckStateAndSummary() {
-        setHardwareKeyboard(true)
+    fun displayPreferenceAndUpdateState_keyGestureShortcutFlagOff_doNotUpdateCheckStateAndSummary() {
         a11yManager.enableShortcutsForTargets(
             /* enable= */ true,
             KEY_GESTURE,
@@ -234,28 +213,7 @@ class ToggleShortcutPreferenceControllerTest {
 
     @EnableFlags(com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    fun displayPreferenceAndUpdateState_keyGestureShortcutNoKeyboardFlagOn_doNotUpdateCheckStateAndSummary() {
-        setHardwareKeyboard(false)
-        a11yManager.enableShortcutsForTargets(
-            /* enable= */ true,
-            KEY_GESTURE,
-            setOf(testComponentString),
-            context.userId,
-        )
-
-        fragmentScenario.moveToState(CREATED)
-        controller.displayPreference(shortcutPreference.preferenceManager.preferenceScreen)
-        controller.updateState(shortcutPreference)
-
-        assertThat(shortcutPreference.isChecked).isFalse()
-        assertThat(shortcutPreference.summary)
-            .isEqualTo(context.getText(R.string.accessibility_shortcut_state_off))
-    }
-
-    @EnableFlags(com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    fun displayPreferenceAndUpdateState_keyGestureShortcut_updateCheckStateAndSummary() {
-        setHardwareKeyboard(true)
+    fun displayPreferenceAndUpdateState_keyGestureShortcutFlagOn_updateCheckStateAndSummary() {
         a11yManager.enableShortcutsForTargets(
             /* enable= */ true,
             KEY_GESTURE,

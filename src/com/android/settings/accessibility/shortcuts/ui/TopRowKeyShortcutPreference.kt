@@ -24,10 +24,11 @@ import androidx.preference.Preference
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
 import com.android.settings.R
 import com.android.settings.accessibility.shortcuts.ShortcutOptionPreference as ShortcutOptionWidget
+import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class TopRowKeyShortcutPreference(context: Context, targets: Set<String>) :
     ShortcutOptionPreference(context, UserShortcutType.TOP_ROW_KEY, targets),
@@ -58,13 +59,20 @@ class TopRowKeyShortcutPreference(context: Context, targets: Set<String>) :
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
-        // Should only be available if feature flag is available,
-        // and if there is an attached keyboard
-        val inputManager = context.getSystemService(InputManager::class.java)
-
+        // Should only be available if feature flag is available AND if there is an attached
+        // keyboard with an a11y key or the setting is enabled.
         return Flags.enableA11yTopRowShortcut() &&
             com.android.hardware.input.Flags.enableNew26q2Keycodes() &&
-            inputManager.deviceHasKeys(intArrayOf(KeyEvent.KEYCODE_ACCESSIBILITY))[0]
+            isTopRowKeyShortcutAvailable(context)
+    }
+
+    private fun isTopRowKeyShortcutAvailable(context: Context): Boolean {
+        val inputManager = context.getSystemService(InputManager::class.java)
+        val hasKeyboardWithA11yKey =
+            InputPeripheralsSettingsUtils.isHardKeyboard() &&
+                inputManager.deviceHasKeys(intArrayOf(KeyEvent.KEYCODE_ACCESSIBILITY))[0]
+        val shortcutEnabled = storage(context).getBoolean(key) ?: false
+        return hasKeyboardWithA11yKey || shortcutEnabled
     }
 
     companion object {

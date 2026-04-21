@@ -142,16 +142,14 @@ class AccessibilityShortcutDataStoreTest {
     @DisableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
     @TestParameters(
-        "{hasKeyboard: true, initialValue: false, newValue: true, shortcutExpectedValue: false}",
-        "{hasKeyboard: true, initialValue: true, newValue: false, shortcutExpectedValue: true}",
+        "{initialValue: false, newValue: true, shortcutExpectedValue: false}",
+        "{initialValue: true, newValue: false, shortcutExpectedValue: true}",
     )
     fun setValue_flagOff_isKeyGestureShortcutUpdated(
-        hasKeyboard: Boolean,
         initialValue: Boolean,
         newValue: Boolean,
         shortcutExpectedValue: Boolean,
     ) = runTest {
-        setHardwareKeyboard(hasKeyboard)
         assertThat(a11yManager.getAccessibilityShortcutTargets(KEY_GESTURE)).isEmpty()
 
         val dataStore = createDataStoreFromTestScope(this)
@@ -173,17 +171,14 @@ class AccessibilityShortcutDataStoreTest {
     @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
     @TestParameters(
-        "{hasKeyboard: true, initialValue: false, newValue: true, shortcutExpectedValue: true}",
-        "{hasKeyboard: true, initialValue: true, newValue: false, shortcutExpectedValue: false}",
-        "{hasKeyboard: false, initialValue: false, newValue: true, shortcutExpectedValue: false}",
+        "{initialValue: false, newValue: true, shortcutExpectedValue: true}",
+        "{initialValue: true, newValue: false, shortcutExpectedValue: false}",
     )
     fun setValue_flagOn_isKeyGestureShortcutUpdated(
-        hasKeyboard: Boolean,
         initialValue: Boolean,
         newValue: Boolean,
         shortcutExpectedValue: Boolean,
     ) = runTest {
-        setHardwareKeyboard(hasKeyboard)
         assertThat(a11yManager.getAccessibilityShortcutTargets(KEY_GESTURE)).isEmpty()
 
         val dataStore = createDataStoreFromTestScope(this)
@@ -220,38 +215,20 @@ class AccessibilityShortcutDataStoreTest {
 
     @DisableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    @TestParameters(
-        "{hasKeyboard: false, value: true, expectedValue: false}",
-        "{hasKeyboard: true, value: true, expectedValue: false}",
-    )
-    fun getValue_flagOff_enableKeyGestureShortcut_assertValueCorrect(
-        hasKeyboard: Boolean,
-        value: Boolean,
-        expectedValue: Boolean,
-    ) = runTest {
-        setHardwareKeyboard(hasKeyboard)
+    fun getValue_flagOff_enableKeyGestureShortcut_assertValueFalse() = runTest {
         val dataStore = createDataStoreFromTestScope(this)
 
-        enableShortcuts(value, KEY_GESTURE)
-        assertThat(dataStore.getBoolean(TEST_KEY)).isEqualTo(expectedValue)
+        enableShortcuts(true, KEY_GESTURE)
+        assertThat(dataStore.getBoolean(TEST_KEY)).isEqualTo(false)
     }
 
     @EnableFlags(Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    @TestParameters(
-        "{hasKeyboard: false, value: true, expectedValue: false}",
-        "{hasKeyboard: true, value: true, expectedValue: true}",
-    )
-    fun getValue_flagOn_enableKeyGestureShortcut_assertValueCorrect(
-        hasKeyboard: Boolean,
-        value: Boolean,
-        expectedValue: Boolean,
-    ) = runTest {
-        setHardwareKeyboard(hasKeyboard)
+    fun getValue_flagOn_enableKeyGestureShortcut_assertValueTrue() = runTest {
         val dataStore = createDataStoreFromTestScope(this)
 
-        enableShortcuts(value, KEY_GESTURE)
-        assertThat(dataStore.getBoolean(TEST_KEY)).isEqualTo(expectedValue)
+        enableShortcuts(true, KEY_GESTURE)
+        assertThat(dataStore.getBoolean(TEST_KEY)).isEqualTo(true)
     }
 
     @Test
