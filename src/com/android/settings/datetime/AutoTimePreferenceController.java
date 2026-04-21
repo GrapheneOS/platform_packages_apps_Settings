@@ -21,6 +21,8 @@ import static android.app.time.Capabilities.CAPABILITY_NOT_APPLICABLE;
 import static android.app.time.Capabilities.CAPABILITY_NOT_SUPPORTED;
 import static android.app.time.Capabilities.CAPABILITY_POSSESSED;
 
+import android.annotation.NonNull;
+import android.app.admin.PolicyIdentifier;
 import android.app.admin.flags.Flags;
 import android.app.time.TimeCapabilities;
 import android.app.time.TimeCapabilitiesAndConfig;
@@ -35,6 +37,7 @@ import androidx.preference.Preference;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
+import com.android.settingslib.RestrictedPreferenceHelper;
 
 public class AutoTimePreferenceController extends TogglePreferenceController {
 
@@ -91,6 +94,28 @@ public class AutoTimePreferenceController extends TogglePreferenceController {
         if (Flags.policyStreamliningAutoTime()) {
             DateTimePolicyHelper.checkAutoTimePolicyAndSetDisabledIfRequired(mContext, preference);
         }
+    }
+
+    /**
+     * Checks if the preference is enforced by an admin either by the {@link
+     * UserManager#DISALLOW_CONFIG_DATE_TIME} or by the {@link PolicyIdentifier#AUTO_TIME_POLICY}
+     * policy for the given user.
+     *
+     * @param userRestriction the user restriction to check.
+     * @param userId the user id to check.
+     * @return {@code true} if the preference is enforced by an admin by a user restriction or by a
+     * policy.
+     */
+    @Override
+    public boolean isPreferenceEnforcedByAdmin(@NonNull String userRestriction, int userId) {
+        if(RestrictedPreferenceHelper.checkAdminRestrictionEnforced(mContext, userRestriction,
+                userId) != null) {
+            return true;
+        }
+        if (Flags.policyStreamliningAutoTime()) {
+            return DateTimePolicyHelper.isAutoTimePolicyEnforcedByAdmin(mContext, userId);
+        }
+        return false;
     }
 
     @Override

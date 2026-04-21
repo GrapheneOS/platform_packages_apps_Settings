@@ -48,6 +48,7 @@ import com.android.settings.testutils.DevicePolicyUtils;
 
 import com.android.settingslib.RestrictedPreferenceHelper;
 
+import java.util.ArrayList;
 import java.util.List;
 import org.junit.Rule;
 import org.mockito.Mock;
@@ -136,6 +137,16 @@ abstract class PreferenceControllerTest {
 
     public EnforcingAdmin setupEnforcingAdminForAutoTimeZonePolicy() {
         return setupEnforcingAdminForPolicy(DevicePolicyIdentifiers.AUTO_TIMEZONE_POLICY);
+    }
+
+    public void setupEnforcingAdminForUserRestriction(String userRestriction,
+            boolean enforcedByAdmin) {
+        List<EnforcingAdmin> enforcingAdmins = enforcedByAdmin ?
+                List.of(DevicePolicyUtils.DPC_ADMIN) : new ArrayList<>();
+        when(mDpm.getEnforcingAdminsForPolicy(
+                DevicePolicyIdentifiers.getIdentifierForUserRestriction(userRestriction),
+                UserHandle.myUserId()))
+                .thenReturn(new PolicyEnforcementInfo(enforcingAdmins));
     }
 
     private EnforcingAdmin setupEnforcingAdminForPolicy(String policyIdentifier) {

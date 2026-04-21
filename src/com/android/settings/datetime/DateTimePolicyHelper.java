@@ -110,6 +110,33 @@ class DateTimePolicyHelper {
         }
     }
 
+
+    static boolean isAutoTimePolicyEnforcedByAdmin(Context context, int userId) {
+        final @Nullable DevicePolicyManager dpm =
+                context.getSystemService(DevicePolicyManager.class);
+        if (dpm == null) {
+            Log.w(TAG, "Unable to find DevicePolicyManager for the given context");
+            return false;
+        }
+        if (getEnforcingAdminForAutoTime(dpm, userId) != null) {
+            return true;
+        }
+        return false;
+    }
+
+    static boolean isAutoTimeZonePolicyEnforcedByAdmin(Context context, int userId) {
+        final @Nullable DevicePolicyManager dpm =
+                context.getSystemService(DevicePolicyManager.class);
+        if (dpm == null) {
+            Log.w(TAG, "Unable to find DevicePolicyManager for the given context");
+            return false;
+        }
+        if (getEnforcingAdminForAutoTimeZone(dpm, userId) != null) {
+            return true;
+        }
+        return false;
+    }
+
     private static @Nullable EnforcingAdmin getEnforcingAdminForAutoTime(
             DevicePolicyManager dpm, int userId) {
         final Integer autoTimePolicyValue =

@@ -336,6 +336,83 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
                 DISALLOW_CONFIG_DATE_TIME, UserHandle.myUserId());
     }
 
+    @Test
+    public void isPolicyEnforcedByAdmin_returnTrue_ifUserRestrictionSet() {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED +"}",
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void isPolicyEnforcedByAdmin_returnTrue_ifEnforcedByPolicyValues(
+        int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void isPolicyEnforcedByAdmin_returnFalse_ifUnEnforcedByPolicyValues(
+        int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isFalse();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void isPolicyEnforcedByAdmin_returnTrue_ifUnEnforcedByPolicyValues_userRestrictionSet(
+        int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
     private static TimeZoneCapabilitiesAndConfig createTimeZoneCapabilitiesAndConfig(
             boolean autoSupported, boolean autoEnabled, boolean telephonySupported) {
         return createTimeZoneCapabilitiesAndConfig(
