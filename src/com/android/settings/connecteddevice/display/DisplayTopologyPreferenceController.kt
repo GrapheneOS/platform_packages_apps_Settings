@@ -530,7 +530,7 @@ class DisplayTopologyPreferenceController(
                     offset,
                 )
 
-            onBlockTouchMove(moveEvent)
+            onBlockTouchMove(moveEvent, isA11yMove = true)
             moveEvent.recycle()
         }
 
@@ -612,7 +612,7 @@ class DisplayTopologyPreferenceController(
         return true
     }
 
-    private fun onBlockTouchMove(ev: MotionEvent): Boolean {
+    private fun onBlockTouchMove(ev: MotionEvent, isA11yMove: Boolean = false): Boolean {
         val drag = blockDrag ?: return false
         val topology = topologyInfo ?: return false
         val dispDragCoor =
@@ -627,7 +627,12 @@ class DisplayTopologyPreferenceController(
                 dispDragCoor.x + drag.displayWidth,
                 dispDragCoor.y + drag.displayHeight,
             )
-        val snapRect = clampPosition(drag.stationaryDisps.map { it.second }, dispDragRect)
+        // Ignore snapping on A11y move to ensure block will never get stuck when moved from a11y
+        // operations or blockArrow clicks
+        val snapThresholdPx = DisplayTopology.dpToPx(SNAP_THRESHOLD_DP, currentDisplayDensityDpi)
+        val snapThreshold = if (isA11yMove) 0f else snapThresholdPx / topology.scaling.blockRatio
+        val snapRect =
+            clampPosition(drag.stationaryDisps.map { it.second }, dispDragRect, snapThreshold)
 
         drag.display.positionInPane =
             topology.scaling.displayToPaneCoor(snapRect.left, snapRect.top)
@@ -752,7 +757,7 @@ class DisplayTopologyPreferenceController(
         return if (useDesktopModeLayout()) MAX_EDGE_LENGTH_DESKTOP_MODE_DP else MAX_EDGE_LENGTH_DP
     }
 
-    private companion object {
+    companion object {
 
         private fun DisplayTopology.getLogicalDensityForDisplay(displayId: Int): Int {
             val displayNode = DisplayTopology.findDisplay(displayId, this.root)
@@ -763,6 +768,7 @@ class DisplayTopologyPreferenceController(
         private const val MAX_EDGE_LENGTH_DP = 256f
         private const val MIN_EDGE_LENGTH_DESKTOP_MODE_DP = 32f
         private const val MAX_EDGE_LENGTH_DESKTOP_MODE_DP = 192f
+        const val SNAP_THRESHOLD_DP = 16f
         private const val MIRRORING_DIAGONAL_STACK_OFFSET_DP = 120f
         private const val TAG = "DisplayTopologyPref"
     }

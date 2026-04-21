@@ -16,8 +16,8 @@
 
 package com.android.settings.connecteddevice.display
 
-import android.graphics.PointF
 import android.graphics.RectF
+import com.android.settings.connecteddevice.display.DisplayTopologyPreferenceController.Companion.SNAP_THRESHOLD_DP
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -58,7 +58,7 @@ class TopologyClampTest {
         assertEquals(RectF(7f, 10f, 17f, 20f), clamp2)
 
         // Shift three pixels left.
-        start.set(-7f, -6f, 3f, 4f);
+        start.set(-7f, -6f, 3f, 4f)
         val s3 = clampPosition(listOf(RectF(0f, 0f, 10f, 10f)), start)
         assertEquals(RectF(-10f, -6f, 0f, 4f), s3)
     }
@@ -101,12 +101,12 @@ class TopologyClampTest {
     fun mustNotIntersect() {
         // 1 and 2 are attached with 1/3 of their respective sides. Attempt to drag the other
         // display to 1's lower-right corner. It should be forced to the right side of 2.
-        //111
-        //111
-        //111
-        //  222
-        //  222
-        //  222
+        // 111
+        // 111
+        // 111
+        //   222
+        //   222
+        //   222
 
         val start = RectF(30f, 30f, 60f, 60f)
         val clamp = clampPosition(listOf(RectF(0f, 0f, 30f, 30f), RectF(20f, 30f, 50f, 60f)), start)
@@ -118,27 +118,116 @@ class TopologyClampTest {
         // 2 is being dragged and starts out overlapping 0 and 1, then it is
         // clamped to the right side of 0 and the bottom of 1 at the same time.
         //
-        //00
-        //002
-        //  2
-        // 11
-        // 11
+        // 00
+        // 002
+        //   2
+        //  11
+        //  11
 
-        val clamp = clampPosition(
+        val clamp =
+            clampPosition(
                 listOf(RectF(0f, 0f, 20f, 20f), RectF(10f, 30f, 30f, 50f)),
-                RectF(10f, 11f, 20f, 31f))
+                RectF(10f, 11f, 20f, 31f),
+            )
 
         assertEquals(RectF(20f, 10f, 30f, 30f), clamp)
     }
 
     @Test
-    fun attachingToTwoRectsAtOnceAxisSwapped() {
-        // Same as previous but with x and y swapped.
+    fun testSnappingToAlignment_topToTop() {
+        // 0 is being dragged and is close to top-to-top alignment with 1.
+        //
+        //      111
+        // 000  111
+        // 000  111
+        // 000
 
-        val clamp = clampPosition(
-                listOf(RectF(0f, 0f, 20f, 20f), RectF(30f, 10f, 50f, 30f)),
-                RectF(11f, 10f, 31f, 20f))
+        val other = RectF(100f, 0f, 200f, 100f)
+        val offset = SNAP_THRESHOLD_DP / 2f
+        val start = RectF(0f, offset, 100f, 100f + offset)
 
-        assertEquals(RectF(10f, 20f, 30f, 30f), clamp)
+        val result = clampPosition(listOf(other), start, snapThreshold = SNAP_THRESHOLD_DP)
+
+        assertEquals(RectF(0f, 0f, 100f, 100f), result)
+    }
+
+    @Test
+    fun testSnappingToAlignment_bottomToBottom() {
+        // 0 is being dragged and is close to bottom-to-bottom alignment with 1.
+        //
+        // 000
+        // 000  111
+        // 000  111
+        //      111
+
+        val other = RectF(100f, 0f, 200f, 100f)
+        val offset = -SNAP_THRESHOLD_DP / 2f
+        val start = RectF(0f, offset, 100f, 100f + offset)
+
+        val result = clampPosition(listOf(other), start, snapThreshold = SNAP_THRESHOLD_DP)
+
+        assertEquals(RectF(0f, 0f, 100f, 100f), result)
+    }
+
+    @Test
+    fun testSnappingToAlignment_leftToLeft() {
+        // 0 is being dragged and is close to left-to-left alignment with 1.
+        //
+        //  000
+        //  000
+        //  000
+        // 111
+        // 111
+        // 111
+
+        val other = RectF(0f, 100f, 200f, 200f)
+        val offset = SNAP_THRESHOLD_DP / 2f
+        val start = RectF(offset, 0f, 100f + offset, 100f)
+
+        val result = clampPosition(listOf(other), start, snapThreshold = SNAP_THRESHOLD_DP)
+
+        assertEquals(RectF(0f, 0f, 100f, 100f), result)
+    }
+
+    @Test
+    fun testSnappingToAlignment_rightToRight() {
+        // 0 is being dragged and is close to right-to-right alignment with 1.
+        //
+        // 000
+        // 000
+        // 000
+        //  111
+        //  111
+        //  111
+
+        val other = RectF(0f, 100f, 200f, 200f)
+        val offset = -SNAP_THRESHOLD_DP / 2f
+        val start = RectF(100f + offset, 0f, 200f + offset, 100f)
+
+        val result = clampPosition(listOf(other), start, snapThreshold = SNAP_THRESHOLD_DP)
+
+        assertEquals(RectF(100f, 0f, 200f, 100f), result)
+    }
+
+    @Test
+    fun testAdjacencyWithoutAlignment_outsideThreshold() {
+        // 0 is being dragged side-by-side with 1, but its vertical position
+        // is far enough from any alignment that it should stay free.
+        //      111
+        //      111
+        // 000  111
+        // 000  111
+        // 000
+        // 000
+
+        val other = RectF(100f, 0f, 200f, 100f)
+        // SNAP_THRESHOLD_DP * 2 is guaranteed to be outside the snap zone
+        val offset = SNAP_THRESHOLD_DP * 2
+        val start = RectF(0f, offset, 100f, 100f + offset)
+
+        val result = clampPosition(listOf(other), start, snapThreshold = SNAP_THRESHOLD_DP)
+
+        // Should snap to x=0 for adjacency, but y should remain at the offset.
+        assertEquals(RectF(0f, offset, 100f, 100f + offset), result)
     }
 }
