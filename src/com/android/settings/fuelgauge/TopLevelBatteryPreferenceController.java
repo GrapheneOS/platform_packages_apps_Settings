@@ -190,7 +190,7 @@ public class TopLevelBatteryPreferenceController extends BasePreferenceControlle
             return mContext.getString(
                     com.android.settingslib.R.string.power_remaining_settings_home_page,
                     info.batteryPercentString,
-                    info.remainingLabel);
+                    BatteryUtils.getEnhancedRemainingLabel(mContext, info));
         }
     }
 

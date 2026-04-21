@@ -703,4 +703,28 @@ public class BatteryUtils {
                         /* collapseTimeUnit= */ false);
         return context.getString(normalResId, timeSequence);
     }
+
+    /**
+     * Gets enhanced remaining time label, which will append day of the week if remaining time
+     * extends into tomorrow or later, compared to the original format.
+     */
+    public static CharSequence getEnhancedRemainingLabel(Context context, BatteryInfo info) {
+        final long remainingTimeMs = info.remainingTimeUs / 1000;
+        if (remainingTimeMs <= 0) {
+            return info.remainingLabel;
+        }
+
+        final long targetTimeMs = System.currentTimeMillis() + remainingTimeMs;
+        if (DateUtils.isToday(targetTimeMs)) {
+            return info.remainingLabel;
+        }
+
+        final String dayOfWeek =
+                DateUtils.formatDateTime(
+                        context,
+                        targetTimeMs,
+                        DateUtils.FORMAT_SHOW_WEEKDAY | DateUtils.FORMAT_ABBREV_WEEKDAY);
+        return context.getString(
+                R.string.battery_remaining_with_day_of_week, info.remainingLabel, dayOfWeek);
+    }
 }
