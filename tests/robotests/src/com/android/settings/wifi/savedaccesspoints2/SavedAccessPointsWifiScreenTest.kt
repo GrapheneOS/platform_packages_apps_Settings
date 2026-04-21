@@ -16,12 +16,15 @@
 package com.android.settings.wifi.savedaccesspoints2
 
 import android.content.Context
+import android.os.UserManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.Settings.SavedAccessPointsSettingsActivity
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.Mockito.`when`
+import org.mockito.Mockito.mock
 
 @RunWith(AndroidJUnit4::class)
 class SavedAccessPointsWifiScreenTest {
@@ -40,5 +43,17 @@ class SavedAccessPointsWifiScreenTest {
     @Test
     fun key_isEqualToStatic() {
         assertThat(preferenceScreenCreator.key).isEqualTo(SavedAccessPointsWifiScreen.KEY)
+    }
+
+    @Test
+    fun isAvailable_guestUser_returnsFalse() {
+        val mockContext = mock(Context::class.java)
+        val userManager = mock(UserManager::class.java)
+        `when`(mockContext.getSystemService(UserManager::class.java)).thenReturn(userManager)
+        `when`(userManager.isGuestUser).thenReturn(true)
+
+        val isAvailable = preferenceScreenCreator.isAvailable(mockContext)
+
+        assertThat(isAvailable).isFalse()
     }
 }

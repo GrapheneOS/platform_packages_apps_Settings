@@ -27,6 +27,7 @@ import android.os.Looper;
 import android.os.Process;
 import android.os.SimpleClock;
 import android.os.SystemClock;
+import android.os.UserManager;
 import android.text.TextUtils;
 import android.util.Log;
 
@@ -84,6 +85,13 @@ public class SavedAccessPointsWifiSettings2 extends DashboardFragment
     @Override
     public void onAttach(Context context) {
         super.onAttach(context);
+
+        UserManager userManager = context.getSystemService(UserManager.class);
+
+        if (userManager != null && userManager.isGuestUser()) {
+            finish();
+            return;
+        }
 
         use(SavedAccessPointsPreferenceController2.class).setHost(this);
         use(SubscribedAccessPointsPreferenceController2.class).setHost(this);

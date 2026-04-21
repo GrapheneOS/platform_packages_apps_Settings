@@ -19,6 +19,7 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.net.wifi.WifiConfiguration
 import android.net.wifi.WifiManager
+import android.os.UserManager
 import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.SavedAccessPointsSettingsActivity
@@ -85,6 +86,10 @@ open class SavedAccessPointsWifiScreen :
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
+        val userManager = context.getSystemService(UserManager::class.java)
+        if (userManager != null && userManager.isGuestUser) {
+            return false
+        }
         val wifiManager = context.wifiManager ?: return false
 
         val numSavedNetworks = getSavedNetworksSize(getSavedNetworkConfigs(wifiManager)).size
