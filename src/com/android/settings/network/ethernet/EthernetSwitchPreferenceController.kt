@@ -29,6 +29,7 @@ import com.android.settingslib.RestrictedSwitchPreference
 import com.android.settingslib.core.AbstractPreferenceController
 import com.google.common.annotations.VisibleForTesting
 
+// LINT.IfChange
 class EthernetSwitchPreferenceController(context: Context, private val lifecycle: Lifecycle) :
     AbstractPreferenceController(context),
     LifecycleEventObserver,
@@ -94,3 +95,4 @@ class EthernetSwitchPreferenceController(context: Context, private val lifecycle
         private val KEY = "main_toggle_ethernet"
     }
 }
+// LINT.ThenChange(EthernetScreen.kt)
