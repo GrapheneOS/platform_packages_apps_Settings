@@ -37,9 +37,11 @@ interface PreferenceScreenMixin : PreferenceScreenCreator, Instrumentable {
     override fun fragmentClass(): Class<out Fragment>? = CatalystFragment::class.java
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?): Intent? {
-        return if (CatalystFlagProviderFactory.catalystUseKeyParameters() && keyParameters != null) {
+        return if (
+            CatalystFlagProviderFactory.catalystUseKeyParameters() && keyParameters != null
+        ) {
             makeLaunchpadIntent(context, key, keyParameters!!, metadata?.key).apply {
-                launchScreenExtra?.let { putExtra(EXTRA_LAUNCH_SCREEN, it) }
+                getLaunchScreenExtra(context)?.let { putExtra(EXTRA_LAUNCH_SCREEN, it) }
             }
         } else if (arguments != null) {
             makeLaunchpadIntent(context, key, arguments!!, metadata?.key)

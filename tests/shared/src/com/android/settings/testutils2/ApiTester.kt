@@ -386,7 +386,7 @@ class ApiTester(
     fun getPreferenceTags(key: String): Set<String> = getPreference<Any>(key).tags(context).toSet()
 
     /** Get the screen extras associated with this parameterized screen. */
-    fun getLaunchScreenExtras() = instance.launchScreenExtra
+    fun getLaunchScreenExtras() = instance.getLaunchScreenExtra(context)
 
     /** Get all the parameter options for a specific parameter name. */
     fun getParameterOptions(parameterName: String): List<String> =

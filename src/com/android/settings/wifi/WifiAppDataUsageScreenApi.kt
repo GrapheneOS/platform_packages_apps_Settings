@@ -54,8 +54,8 @@ class WifiAppDataUsageScreenApi :
                 type = InstalledPackageName,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
-                val packageName = keyParameters[KEY_APP_PACKAGE_NAME] ?: return@prepareScreenExtras
+            prepareScreenExtras { extras ->
+                val packageName = parameters[KEY_APP_PACKAGE_NAME] ?: return@prepareScreenExtras
                 extras.putString(KEY_APP_PACKAGE_NAME, packageName)
                 extras.putInt(AppInfoBase.ARG_PACKAGE_UID, appContext.getPackageUid(packageName))
                 val template = NetworkTemplate.Builder(NetworkTemplate.MATCH_WIFI).build()

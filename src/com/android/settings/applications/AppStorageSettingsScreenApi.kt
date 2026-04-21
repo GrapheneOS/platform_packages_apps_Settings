@@ -53,8 +53,8 @@ open class AppStorageSettingsScreenApi :
                 type = InstalledPackageName,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
-                val pkg = keyParameters[PARAM_PACKAGE]
+            prepareScreenExtras { extras ->
+                val pkg = parameters[PARAM_PACKAGE]
                 if (pkg != null) {
                     extras.putString("package", pkg)
                 }

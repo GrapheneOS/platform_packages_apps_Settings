@@ -127,7 +127,7 @@ class AppDataUsageScreenApiTest {
         val validated = schema.prepare(parameters.values)
         screen.initializeParameters(validated)
 
-        val extras = screen.launchScreenExtra
+        val extras = screen.getLaunchScreenExtra(context)
 
         assertThat(extras.getString(KEY_APP_PACKAGE_NAME)).isEqualTo(packageName)
         assertThat(extras.getInt(AppInfoBase.ARG_PACKAGE_UID)).isEqualTo(testUid)
@@ -140,7 +140,7 @@ class AppDataUsageScreenApiTest {
         val validated = schema.prepare(emptyMap())
         screen.initializeParameters(validated)
 
-        val resultExtras = screen.launchScreenExtra
+        val resultExtras = screen.getLaunchScreenExtra(context)
 
         assertThat(resultExtras.isEmpty).isTrue()
     }

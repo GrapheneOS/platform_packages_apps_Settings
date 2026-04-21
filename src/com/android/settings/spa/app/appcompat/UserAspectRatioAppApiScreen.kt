@@ -47,10 +47,10 @@ class UserAspectRatioAppApiScreen :
                 name = ARG_PACKAGE_NAME,
                 purpose = R.string.user_aspect_ratio_app_parameter_purpose,
                 required = true,
-                type = InstalledPackageName
+                type = InstalledPackageName,
             )
 
-            prepareScreenExtras { parameters, extras ->
+            prepareScreenExtras { extras ->
                 extras.putString(ARG_PACKAGE_NAME, parameters[ARG_PACKAGE_NAME])
             }
         }

@@ -16,7 +16,6 @@
 
 package com.android.settings.wifi.details
 
-import android.util.Log
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.wifi.details.WifiNetworkDetailsFragment.KEY_CHOSEN_WIFIENTRY_KEY
@@ -46,11 +45,13 @@ class WifiDetailsScreenApi :
             parameter(
                 name = PARAMETER_KEY,
                 purpose = R.string.wifi_details_parameter_purpose,
-                type = SavedNetwork
+                type = SavedNetwork,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
-                val savedNetwork = keyParameters.getTyped<SavedNetworkInfo>(PARAMETER_KEY) ?: return@prepareScreenExtras
+            prepareScreenExtras { extras ->
+                val savedNetwork =
+                    parameters.getTyped<SavedNetworkInfo>(PARAMETER_KEY)
+                        ?: return@prepareScreenExtras
                 extras.putString(KEY_CHOSEN_WIFIENTRY_KEY, savedNetwork.key)
             }
         }

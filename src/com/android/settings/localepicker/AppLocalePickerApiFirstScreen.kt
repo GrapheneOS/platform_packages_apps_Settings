@@ -30,13 +30,11 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import java.util.Locale
-import com.android.settingslib.metadata.preferencesapi.unsafe
-import com.android.settingslib.metadata.preferencesapi.safe
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(AppLocalePickerApiFirstScreen.KEY, parameterized = true)
@@ -55,10 +53,10 @@ class AppLocalePickerApiFirstScreen :
             parameter(
                 name = ARG_PACKAGE_NAME,
                 purpose = R.string.app_locale_picker_parameter_purpose,
-                type = InstalledPackageName
+                type = InstalledPackageName,
             )
 
-            prepareScreenExtras { parameters, extras ->
+            prepareScreenExtras { extras ->
                 extras.putString(ARG_PACKAGE_NAME, parameters[ARG_PACKAGE_NAME])
             }
         }
@@ -68,7 +66,10 @@ class AppLocalePickerApiFirstScreen :
             if (!TextUtils.isEmpty(packageName) && canDisplayLocaleUi(context, packageName)) {
                 Allowed
             } else {
-                Custom(R.string.app_locale_picker_screen_unavailable, stability = PreconditionStability.UNSTABLE)
+                Custom(
+                    R.string.app_locale_picker_screen_unavailable,
+                    stability = PreconditionStability.UNSTABLE,
+                )
             }
         }
 
@@ -102,7 +103,7 @@ class AppLocalePickerApiFirstScreen :
                     LocaleUtils.onLocaleSelected(
                         context,
                         localeInfo,
-                        keyParameters?.get(ARG_PACKAGE_NAME) ?: ""
+                        keyParameters?.get(ARG_PACKAGE_NAME) ?: "",
                     )
                 }
             }
@@ -124,13 +125,14 @@ class AppLocalePickerApiFirstScreen :
         appPackageName: String,
     ): List<LocaleStore.LocaleInfo> {
         val languageList = getSupportedLanguageList(context, appPackageName, null, false)
-        val localeInfoList = languageList.flatMap { language ->
-            if (language.isSuggested) {
-                listOf(language)
-            } else {
-                getSupportedLanguageList(context, appPackageName, language, true)
+        val localeInfoList =
+            languageList.flatMap { language ->
+                if (language.isSuggested) {
+                    listOf(language)
+                } else {
+                    getSupportedLanguageList(context, appPackageName, language, true)
+                }
             }
-        }
         return localeInfoList
     }
 

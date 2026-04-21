@@ -100,7 +100,7 @@ class PrintServiceApiScreenTest {
         val allParameters = screen.getAllPossibleParameters(context).first()
         screen.initializeParameters(allParameters)
 
-        val extras = screen.launchScreenExtra
+        val extras = screen.getLaunchScreenExtra(context)
         val infos = fakeInfos.value.first()
 
         assertThat(extras.getString(EXTRA_SERVICE_COMPONENT_NAME)).isEqualTo(infos.componentName)

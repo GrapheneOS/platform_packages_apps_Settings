@@ -47,8 +47,8 @@ class HearingDeviceControlApiScreen :
                 purpose = R.string.hearing_device_bluetooth_address_purpose,
                 type = ConnectedHearingDeviceAddress,
             )
-            prepareScreenExtras { keyParameters, extras ->
-                extras.putString(PARAM_BT_ADDRESS, keyParameters[PARAM_BT_ADDRESS])
+            prepareScreenExtras { extras ->
+                extras.putString(PARAM_BT_ADDRESS, parameters[PARAM_BT_ADDRESS])
             }
         }
     }

@@ -46,8 +46,8 @@ class ResolutionRefreshRateApiScreen :
                 type = DisplayId(allowInternal = false, allowExternal = true),
             )
 
-            prepareScreenExtras { params, extras ->
-                val paramIdString = params["display_id"]
+            prepareScreenExtras { extras ->
+                val paramIdString = parameters["display_id"]
                 val paramId =
                     requireNotNull(paramIdString?.toIntOrNull()) {
                         R.string.external_display_invalid_id
@@ -76,7 +76,10 @@ class ResolutionRefreshRateApiScreen :
             if (isValidTarget) {
                 Allowed
             } else {
-                Custom(R.string.external_display_connected_unavailable, stability = PreconditionStability.UNSTABLE)
+                Custom(
+                    R.string.external_display_connected_unavailable,
+                    stability = PreconditionStability.UNSTABLE,
+                )
             }
         }
     }

@@ -83,7 +83,7 @@ class WifiDetailsScreenApiTest {
         val allParameters = screen.getAllPossibleParameters(context).first()
         screen.initializeParameters(allParameters)
 
-        val extras = screen.launchScreenExtra
+        val extras = screen.getLaunchScreenExtra(context)
 
         assertThat(extras.getString(KEY_CHOSEN_WIFIENTRY_KEY)).isEqualTo(TEST_KEY)
     }

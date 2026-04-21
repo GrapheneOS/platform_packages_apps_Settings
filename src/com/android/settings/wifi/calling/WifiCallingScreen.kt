@@ -59,7 +59,6 @@ private constructor(
 ) : PreferenceScreenMixin, PreferenceAvailabilityProvider {
     override fun tags(context: Context) = arrayOf(APP_FUNCTION_MOBILE_DATA)
 
-
     private val subId: Int =
         if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
             keyParameters!![EXTRA_SUB_ID]?.toIntOrNull() ?: getDefaultSubscriptionId()
@@ -110,13 +109,12 @@ private constructor(
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) { +WifiCallingMainSwitchPreference(subId) }
 
-    override val launchScreenExtra: Bundle?
-        get() {
-            val bundle = super.launchScreenExtra ?: Bundle()
-            // WifiCallingSettingsForSub reads the subId from FRAGMENT_BUNDLE_SUBID as an int
-            bundle.putInt(WifiCallingSettingsForSub.FRAGMENT_BUNDLE_SUBID, subId)
-            return bundle
-        }
+    override fun getLaunchScreenExtra(context: Context): Bundle? {
+        val bundle = super.getLaunchScreenExtra(context) ?: Bundle()
+        // WifiCallingSettingsForSub reads the subId from FRAGMENT_BUNDLE_SUBID as an int
+        bundle.putInt(WifiCallingSettingsForSub.FRAGMENT_BUNDLE_SUBID, subId)
+        return bundle
+    }
 
     companion object : ParameterizedPreferenceScreenArgumentsFactory {
         const val KEY = "wifi_calling"
@@ -127,7 +125,7 @@ private constructor(
                 EXTRA_SUB_ID,
                 "The subscription ID. If it's not provided, the default system subscription will be used.",
                 required = false,
-                type = SubscriptionId(includeInactive = false)
+                type = SubscriptionId(includeInactive = false),
             )
         }
 
@@ -160,7 +158,7 @@ private constructor(
                     .filter {
                         val subId = it.subscriptionId
                         subId != defaultSubId &&
-                                WifiCallingRepository(context, subId).wifiCallingReadyFlow().first()
+                            WifiCallingRepository(context, subId).wifiCallingReadyFlow().first()
                     }
                     .map { it.subscriptionId.toArguments() }
             // Bundle.EMPTY is for backward compatibility

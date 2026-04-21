@@ -27,10 +27,10 @@ import com.android.settingslib.applications.AppUtils
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
@@ -45,7 +45,8 @@ class AppLaunchApiScreen :
     init {
         flag { Flags.catalystMigration26q2() }
 
-        // UI-only as this has no preferences and the OpenByDefaultStateSource provides this information.
+        // UI-only as this has no preferences and the OpenByDefaultStateSource provides this
+        // information.
         tags(APP_FUNCTION_APPS, UI_ONLY_PREFERENCE)
 
         parameters {
@@ -56,8 +57,8 @@ class AppLaunchApiScreen :
                 type = InstalledPackageName,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
-                extras.putString(ARG_PACKAGE_NAME, keyParameters[ARG_PACKAGE_NAME])
+            prepareScreenExtras { extras ->
+                extras.putString(ARG_PACKAGE_NAME, parameters[ARG_PACKAGE_NAME])
             }
         }
 

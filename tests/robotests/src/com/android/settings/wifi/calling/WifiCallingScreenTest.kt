@@ -59,9 +59,11 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
     }
 
     private fun setCatalystUseKeyParameters(value: Boolean) {
-        CatalystFlagProviderFactory.setProvider(object : CatalystFlagProvider {
-            override fun catalystUseKeyParameters() = value
-        })
+        CatalystFlagProviderFactory.setProvider(
+            object : CatalystFlagProvider {
+                override fun catalystUseKeyParameters() = value
+            }
+        )
     }
 
     @Test
@@ -75,9 +77,7 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
     }
 
     @Test
-    @DisableFlags(
-        Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun subId_whenFlagIsFalse_andSubIdIsString_getsTheSubIdFromString() {
         setCatalystUseKeyParameters(false)
         val bundle = Bundle().apply { putString(EXTRA_SUB_ID, testSubId.toString()) }
@@ -87,9 +87,7 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
     }
 
     @Test
-    @DisableFlags(
-        Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun subId_whenFlagIsFalse_isParsedFromInt() {
         setCatalystUseKeyParameters(false)
         val bundle = Bundle().apply { putInt(EXTRA_SUB_ID, testSubId) }
@@ -109,9 +107,7 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
     }
 
     @Test
-    @DisableFlags(
-        Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun subId_whenKeyIsMissing_fallsBackToDefault() {
         setCatalystUseKeyParameters(false)
         val bundle = Bundle() // No subId in bundle
@@ -121,9 +117,7 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
     }
 
     @Test
-    @EnableFlags(
-        Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @EnableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun subId_whenFlagAreTrue_whenKeyIsMissing_fallsBackToDefault() {
         setCatalystUseKeyParameters(true)
         val bundle = Bundle() // No subId in bundle
@@ -139,10 +133,9 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
         val bundle = Bundle().apply { putSubId(EXTRA_SUB_ID, testSubId) }
         val screen = createScreen(bundle)
 
-        val launchScreenExtra = screen.launchScreenExtra
+        val launchScreenExtra = screen.getLaunchScreenExtra(appContext)
 
-        assertThat(launchScreenExtra?.getInt(FRAGMENT_BUNDLE_SUBID))
-            .isEqualTo(testSubId)
+        assertThat(launchScreenExtra?.getInt(FRAGMENT_BUNDLE_SUBID)).isEqualTo(testSubId)
     }
 
     @Test
@@ -152,10 +145,9 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
         val bundle = Bundle().apply { putInt(EXTRA_SUB_ID, testSubId) }
         val screen = createScreen(bundle)
 
-        val launchScreenExtra = screen.launchScreenExtra
+        val launchScreenExtra = screen.getLaunchScreenExtra(appContext)
 
-        assertThat(launchScreenExtra?.getInt(FRAGMENT_BUNDLE_SUBID))
-            .isEqualTo(testSubId)
+        assertThat(launchScreenExtra?.getInt(FRAGMENT_BUNDLE_SUBID)).isEqualTo(testSubId)
     }
 
     @Test
@@ -168,8 +160,7 @@ class WifiCallingScreenTest : SettingsCatalystTestCase() {
         val intent = screen.getLaunchIntent(appContext, null)
 
         val extraBundle = intent?.getBundleExtra(EXTRA_LAUNCH_SCREEN)
-        assertThat(extraBundle?.getInt(FRAGMENT_BUNDLE_SUBID))
-            .isEqualTo(testSubId)
+        assertThat(extraBundle?.getInt(FRAGMENT_BUNDLE_SUBID)).isEqualTo(testSubId)
     }
 
     private fun createScreen(args: Bundle): WifiCallingScreen {

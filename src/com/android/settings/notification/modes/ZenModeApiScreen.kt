@@ -31,10 +31,10 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithString
 import com.android.settingslib.notification.modes.ZenModesBackend
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(ZenModeApiScreen.KEY, parameterized = true)
@@ -58,8 +58,8 @@ class ZenModeApiScreen :
                 type = ZenModes,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
-                val modeName = keyParameters[MODE_NAME]
+            prepareScreenExtras { extras ->
+                val modeName = parameters[MODE_NAME]
                 val modes = getModes()
                 modes
                     .find { it.name == modeName }
@@ -81,7 +81,8 @@ class ZenModeApiScreen :
                 } else {
                     Custom(
                         R.string.mode_manual_duration_not_dnd_mode,
-                        stability = PreconditionStability.UNSTABLE)
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 }
             }
             get {

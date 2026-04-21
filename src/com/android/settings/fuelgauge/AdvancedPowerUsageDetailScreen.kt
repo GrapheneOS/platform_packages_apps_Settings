@@ -48,7 +48,7 @@ open class AdvancedPowerUsageDetailScreen :
                 required = true,
                 type = InstalledPackageName(),
             )
-            prepareScreenExtras { parameters, extras ->
+            prepareScreenExtras { extras ->
                 val packageName = parameters[EXTRA_PACKAGE_NAME] ?: return@prepareScreenExtras
                 val userId = Process.myUserHandle().identifier
                 val uid =

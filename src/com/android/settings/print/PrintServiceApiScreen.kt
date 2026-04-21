@@ -29,9 +29,9 @@ import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
+import com.android.settingslib.metadata.preferencesapi.unsafe
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
-import com.android.settingslib.metadata.preferencesapi.unsafe
 
 // LINT.IfChange
 /**
@@ -59,15 +59,17 @@ class PrintServiceApiScreen :
                 type =
                     GeneratedParameterType(
                         R.string.print_service_parameter_description,
-                        key = "PrintServiceComponent"
+                        key = "PrintServiceComponent",
                     ) {
-                        fetchDisplayInfos().map { GeneratedValue(it.componentName.unsafe(), it.title.unsafe()) }
+                        fetchDisplayInfos().map {
+                            GeneratedValue(it.componentName.unsafe(), it.title.unsafe())
+                        }
                     },
             )
 
-            prepareScreenExtras { keyParameters, extras ->
+            prepareScreenExtras { extras ->
                 val componentName =
-                    keyParameters[EXTRA_SERVICE_COMPONENT_NAME] ?: return@prepareScreenExtras
+                    parameters[EXTRA_SERVICE_COMPONENT_NAME] ?: return@prepareScreenExtras
                 findDisplayInfo(componentName)?.let { info ->
                     extras.putString(EXTRA_SERVICE_COMPONENT_NAME, componentName)
                     extras.putString(EXTRA_TITLE, info.title)
