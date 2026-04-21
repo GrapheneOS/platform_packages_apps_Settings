@@ -192,7 +192,8 @@ open class SettingsLaunchpadActivity : Activity() {
                     return
                 }
             } catch (ex: Exception) {
-                // this can happen when a client wants to open a package that doesn't exist on device
+                // this can happen when a client wants to open a package that doesn't exist on
+                // device
                 Log.e(TAG, "Screen precondition check threw an exception for key: $screenKey", ex)
                 return
             }
@@ -214,7 +215,11 @@ open class SettingsLaunchpadActivity : Activity() {
             metadataIntent.action != PreferenceScreenMetadata.LAUNCH_SETTINGS_PAGES_ACTION
         ) {
             try {
-                startActivity(metadataIntent.addFlags(FLAG_ACTIVITY_NEW_TASK))
+                startScreen(
+                    menuKey,
+                    { metadataIntent },
+                    { startActivity(metadataIntent.addFlags(FLAG_ACTIVITY_NEW_TASK)) },
+                )
             } catch (e: Exception) {
                 Log.e(TAG, "Failed to launch custom intent for $screenKey", e)
             }
@@ -281,11 +286,7 @@ open class SettingsLaunchpadActivity : Activity() {
         )
     }
 
-    private fun startScreen(
-        menuKey: String?,
-        intent: () -> Intent,
-        launch: () -> Unit,
-    ) {
+    private fun startScreen(menuKey: String?, intent: () -> Intent, launch: () -> Unit) {
         if (shouldLaunchDeepLinkTrampoline()) {
             val deepLinkIntent =
                 getTrampolineIntent(intent(), menuKey).addFlags(FLAG_ACTIVITY_NEW_TASK)
@@ -325,7 +326,7 @@ open class SettingsLaunchpadActivity : Activity() {
 
     private fun shouldLaunchDeepLinkTrampoline(): Boolean {
         return ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this) &&
-                !ActivityEmbeddingUtils.isAlreadyEmbedded(this)
+            !ActivityEmbeddingUtils.isAlreadyEmbedded(this)
     }
 
     private fun createScreenCoordinate(
@@ -335,7 +336,7 @@ open class SettingsLaunchpadActivity : Activity() {
         val screenCoordinate =
             if (
                 CatalystFlagProviderFactory.catalystUseKeyParameters() &&
-                PreferenceScreenRegistry.isParameterized(this, screenKey)
+                    PreferenceScreenRegistry.isParameterized(this, screenKey)
             ) {
                 PreferenceScreenCoordinate(
                     screenKey,
@@ -356,7 +357,7 @@ open class SettingsLaunchpadActivity : Activity() {
             Log.w(
                 TAG,
                 "launchedFromPackage is null. " +
-                        "Callers must use ActivityOptions.setShareIdentityEnabled(true).",
+                    "Callers must use ActivityOptions.setShareIdentityEnabled(true).",
             )
             return false
         }
