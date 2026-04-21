@@ -17,18 +17,13 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.app.Application
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
-import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.settings.R
-import com.android.settings.accessibility.Flags.FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.testutils.AccessibilityTestUtils
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.google.common.truth.Truth.assertThat
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -39,7 +34,6 @@ import org.robolectric.annotation.Config
 @RunWith(RobolectricTestRunner::class)
 class EditVolumeKeysShortcutControllerTest {
 
-    @get:Rule val setFlagsRule = SetFlagsRule()
     private val appContext: Application = ApplicationProvider.getApplicationContext()
     private val item = IllustrationCheckBoxItem()
 
@@ -56,40 +50,7 @@ class EditVolumeKeysShortcutControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH)
-    fun bindData_defaultAndFlagOff_setsMobileImage() {
-        val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
-
-        controller.bindData(item)
-
-        assertThat(item.imageResId).isEqualTo(R.drawable.accessibility_shortcut_type_volume_keys)
-    }
-
-    @Test
-    @DisableFlags(FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH)
-    fun bindData_desktopSupportedAndFlagOff_setsMobileImage() {
-        AccessibilityTestUtils.setDesktopSupported(appContext, true)
-        val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
-
-        controller.bindData(item)
-
-        assertThat(item.imageResId).isEqualTo(R.drawable.accessibility_shortcut_type_volume_keys)
-    }
-
-    @Test
-    @DisableFlags(FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH)
-    fun bindData_desktopNotSupportedAndFlagOff_setsMobileImage() {
-        AccessibilityTestUtils.setDesktopSupported(appContext, false)
-        val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
-
-        controller.bindData(item)
-
-        assertThat(item.imageResId).isEqualTo(R.drawable.accessibility_shortcut_type_volume_keys)
-    }
-
-    @Test
-    @EnableFlags(FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH)
-    fun bindData_desktopSupportedAndFlagOn_setsDesktopImage() {
+    fun bindData_desktopSupported_setsDesktopImage() {
         AccessibilityTestUtils.setDesktopSupported(appContext, true)
         val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
 
@@ -100,8 +61,7 @@ class EditVolumeKeysShortcutControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH)
-    fun bindData_desktopNotSupportedAndFlagOn_setsMobileImage() {
+    fun bindData_desktopNotSupported_setsMobileImage() {
         AccessibilityTestUtils.setDesktopSupported(appContext, false)
         val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
 

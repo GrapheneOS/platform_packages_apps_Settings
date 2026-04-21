@@ -17,9 +17,6 @@
 package com.android.settings.accessibility.shortcuts.ui
 
 import android.content.Context
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
-import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.settings.R
@@ -40,7 +37,6 @@ import org.robolectric.util.ReflectionHelpers
 @Config(shadows = [ShadowInputDevice::class])
 @RunWith(RobolectricTestRunner::class)
 class VolumeKeysShortcutPreferenceTest {
-    @get:Rule val setFlagsRule = SetFlagsRule()
     @get:Rule val settingsStoreRule = SettingsStoreRule()
 
     private lateinit var appContext: Context
@@ -68,45 +64,7 @@ class VolumeKeysShortcutPreferenceTest {
     }
 
     @Test
-    @DisableFlags(
-        com.android.settings.accessibility.Flags.FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH
-    )
-    fun bind_setsCorrectImageResource_flagOff_default_mobileImage() {
-        val widget = preference.createAndBindWidget<ShortcutOptionWidget>(appContext)
-        val imageResId = ReflectionHelpers.getField<Int>(widget, "mIntroImageResId")
-
-        assertThat(imageResId).isEqualTo(R.drawable.accessibility_shortcut_type_volume_keys)
-    }
-
-    @Test
-    @DisableFlags(
-        com.android.settings.accessibility.Flags.FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH
-    )
-    fun bind_setsCorrectImageResource_flagOff_desktopSupported_mobileImage() {
-        AccessibilityTestUtils.setDesktopSupported(appContext, true)
-        val widget = preference.createAndBindWidget<ShortcutOptionWidget>(appContext)
-        val imageResId = ReflectionHelpers.getField<Int>(widget, "mIntroImageResId")
-
-        assertThat(imageResId).isEqualTo(R.drawable.accessibility_shortcut_type_volume_keys)
-    }
-
-    @Test
-    @DisableFlags(
-        com.android.settings.accessibility.Flags.FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH
-    )
-    fun bind_setsCorrectImageResource_flagOff_desktopNotSupported_mobileImage() {
-        AccessibilityTestUtils.setDesktopSupported(appContext, false)
-        val widget = preference.createAndBindWidget<ShortcutOptionWidget>(appContext)
-        val imageResId = ReflectionHelpers.getField<Int>(widget, "mIntroImageResId")
-
-        assertThat(imageResId).isEqualTo(R.drawable.accessibility_shortcut_type_volume_keys)
-    }
-
-    @Test
-    @EnableFlags(
-        com.android.settings.accessibility.Flags.FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH
-    )
-    fun bind_setsCorrectImageResource_flagOn_desktopSupported_desktopImage() {
+    fun bind_setsCorrectImageResource_desktopSupported_desktopImage() {
         AccessibilityTestUtils.setDesktopSupported(appContext, true)
         val widget = preference.createAndBindWidget<ShortcutOptionWidget>(appContext)
         val imageResId = ReflectionHelpers.getField<Int>(widget, "mIntroImageResId")
@@ -116,10 +74,7 @@ class VolumeKeysShortcutPreferenceTest {
     }
 
     @Test
-    @EnableFlags(
-        com.android.settings.accessibility.Flags.FLAG_DESKTOP_MAGNIFICATION_SETTINGS_POLISH
-    )
-    fun bind_setsCorrectImageResource_flagOn_desktopNotSupported_mobileImage() {
+    fun bind_setsCorrectImageResource_desktopNotSupported_mobileImage() {
         AccessibilityTestUtils.setDesktopSupported(appContext, false)
         val widget = preference.createAndBindWidget<ShortcutOptionWidget>(appContext)
         val imageResId = ReflectionHelpers.getField<Int>(widget, "mIntroImageResId")
