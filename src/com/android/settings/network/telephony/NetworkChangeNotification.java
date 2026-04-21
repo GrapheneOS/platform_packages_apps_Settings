@@ -26,17 +26,25 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.res.Resources;
+import android.os.Bundle;
 import android.os.UserManager;
 import android.provider.Settings;
+import android.service.notification.StatusBarNotification;
+import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.util.Log;
 
 import com.android.settings.R;
 
+import java.util.List;
+
 public class NetworkChangeNotification extends BroadcastReceiver {
     private static final String TAG = "NetworkChangeNotification";
     public static final int NETWORK_PROTECTION_2G_NOTIFICATION_ID = 987;
+    public static final int NETWORK_PROTECTION_2G_OFF = 1;
+    public static final int NETWORK_PROTECTION_2G_ON = 2;
+
     public static final String NETWORK_PROTECTION_2G_NOTIFICATION_ID_KEY =
             "network_protection_2g_notification_id_key";
     public static final String NETWORK_PROTECTION_2G_NOTIFICATION_CHANNEL =
@@ -49,6 +57,11 @@ public class NetworkChangeNotification extends BroadcastReceiver {
 
     @Override
     public void onReceive(Context context, Intent intent) {
+        if (Intent.ACTION_LOCALE_CHANGED.equals(intent.getAction())) {
+            notifyLanguageChange(context);
+            return;
+        }
+
         UserManager userManager = context.getSystemService(UserManager.class);
         if (userManager != null && !userManager.isMainUser()) {
             Log.d(TAG, "The userId is not the main user");
@@ -117,7 +130,7 @@ public class NetworkChangeNotification extends BroadcastReceiver {
         CharSequence notificationSummary = context.getResources().getString(
                 R.string.network_protection_2g_off_notification_summary);
         createNetworkProtection2gNotification(context, notificationTitle, notificationSummary,
-                subId);
+                subId, NETWORK_PROTECTION_2G_OFF);
     }
 
     private void on2gDisabledByCarrierRequest(Context context, int subId) {
@@ -126,13 +139,13 @@ public class NetworkChangeNotification extends BroadcastReceiver {
         CharSequence notificationSummary = context.getResources()
                 .getString(R.string.network_protection_2g_on_notification_summary);
         createNetworkProtection2gNotification(context, notificationTitle, notificationSummary,
-                subId);
+                subId, NETWORK_PROTECTION_2G_ON);
     }
 
     private void createNetworkProtection2gNotification(Context context,
                                                        CharSequence notificationTitle,
                                                        CharSequence notificationSummary,
-                                                       int subId) {
+                                                       int subId, int networkProtection2G) {
         final Resources resources = context.getResources();
         int notificationId = NETWORK_PROTECTION_2G_NOTIFICATION_ID + subId;
         NotificationChannel notificationChannel =
@@ -146,7 +159,8 @@ public class NetworkChangeNotification extends BroadcastReceiver {
         resultIntent.putExtra(NETWORK_PROTECTION_2G_NOTIFICATION_ID_KEY, notificationId);
         PendingIntent resultPendingIntent = PendingIntent.getActivity(context, 0, resultIntent,
                 PendingIntent.FLAG_CANCEL_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-
+        Bundle bundle = new Bundle();
+        bundle.putInt(NETWORK_PROTECTION_2G_NOTIFICATION_ID_KEY, networkProtection2G);
         Notification.Builder builder = new Notification.Builder(context,
                 NETWORK_PROTECTION_2G_NOTIFICATION_CHANNEL).setSmallIcon(R.drawable.ic_sim_card)
                 .setColor(context.getColor(R.color.sim_noitification))
@@ -155,6 +169,7 @@ public class NetworkChangeNotification extends BroadcastReceiver {
                         new Notification.Action.Builder(R.drawable.ic_sim_card, context.getString(
                                 R.string.network_protection_2g_notification_settings_btn),
                                 resultPendingIntent).setAuthenticationRequired(true).build())
+                .addExtras(bundle)
                 .setAutoCancel(true);
 
         builder.setContentIntent(resultPendingIntent);
@@ -166,5 +181,29 @@ public class NetworkChangeNotification extends BroadcastReceiver {
         notificationManager.notify(notificationId, builder.build());
         Log.i(TAG, "Notification sended sussusfully with subId: " + subId + "title: "
                 + notificationTitle + " description: " + notificationSummary);
+    }
+
+    private void notifyLanguageChange(Context context) {
+        SubscriptionManager subscriptionManager = context.getSystemService(
+                SubscriptionManager.class);
+        List<SubscriptionInfo> activeList = subscriptionManager.getActiveSubscriptionInfoList();
+        for (SubscriptionInfo info : activeList) {
+            int mSubscriptionId = info.getSubscriptionId();
+            NotificationManager mNotificationManager = context.getSystemService(
+                    NotificationManager.class);
+            StatusBarNotification[] notifications = mNotificationManager.getActiveNotifications();
+            for (StatusBarNotification notification : notifications) {
+                if (notification.getId()
+                        == NETWORK_PROTECTION_2G_NOTIFICATION_ID + mSubscriptionId) {
+                    Bundle bundle = notification.getNotification().extras;
+                    if (bundle.getInt(NETWORK_PROTECTION_2G_NOTIFICATION_ID_KEY)
+                            == NETWORK_PROTECTION_2G_ON) {
+                        on2gDisabledByCarrierRequest(context, mSubscriptionId);
+                    } else {
+                        onEmergencyCalling2gEnabledRequest(context, mSubscriptionId);
+                    }
+                }
+            }
+        }
     }
 }
