@@ -63,6 +63,7 @@ import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.utils.SubIdBundleUtils;
 import com.android.settings.wifi.WifiPickerTrackerHelper;
 import com.android.settingslib.core.AbstractPreferenceController;
+import com.android.settingslib.drawer.Tile;
 import com.android.settingslib.metadata.ValidatedKeyParameters;
 import com.android.settingslib.mobile.dataservice.MobileNetworkInfoEntity;
 import com.android.settingslib.mobile.dataservice.SubscriptionInfoEntity;
@@ -578,6 +579,17 @@ public class MobileNetworkSettings extends AbstractMobileNetworkSettings impleme
             }
         }
         onSubscriptionDetailChanged();
+    }
+
+    @Override
+    protected boolean displayTile(Tile tile) {
+        if (!super.displayTile(tile) || mSubId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            return false;
+        }
+
+        final Intent intent = tile.getIntent();
+        intent.putExtra(Settings.EXTRA_SUB_ID, mSubId);
+        return true;
     }
 
     @Override
