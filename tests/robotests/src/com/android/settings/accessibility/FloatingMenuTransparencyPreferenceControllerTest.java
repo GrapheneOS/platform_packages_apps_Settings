@@ -32,8 +32,6 @@ import static org.mockito.Mockito.when;
 
 import android.content.ContentResolver;
 import android.content.Context;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
 import androidx.preference.PreferenceScreen;
@@ -63,8 +61,6 @@ public class FloatingMenuTransparencyPreferenceControllerTest {
 
     @Rule
     public MockitoRule mocks = MockitoJUnit.rule();
-    @Rule
-    public SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Spy
     private final Context mContext = ApplicationProvider.getApplicationContext();
@@ -233,7 +229,6 @@ public class FloatingMenuTransparencyPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_FLOATING_MENU_TRANSPARENCY_SLIDER_ANNOUNCES_DISABLED)
     public void setSliderPosition_enabled_setsPercentageStateDescription() {
         Settings.Secure.putInt(mContentResolver, Settings.Secure.ACCESSIBILITY_BUTTON_MODE,
                 ACCESSIBILITY_BUTTON_MODE_FLOATING_MENU);
@@ -254,7 +249,6 @@ public class FloatingMenuTransparencyPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_FLOATING_MENU_TRANSPARENCY_SLIDER_ANNOUNCES_DISABLED)
     public void setSliderPosition_disabled_setsDisabledStateDescription() {
         Settings.Secure.putInt(mContentResolver, Settings.Secure.ACCESSIBILITY_BUTTON_MODE,
                 ACCESSIBILITY_BUTTON_MODE_FLOATING_MENU);
