@@ -132,6 +132,12 @@ public class SampleRateDialogPreferenceControllerTest {
 
         mController.writeConfigurationValues(4);
         verify(mA2dpConfigStore).setSampleRate(BluetoothCodecConfig.SAMPLE_RATE_96000);
+
+        mController.writeConfigurationValues(5);
+        verify(mA2dpConfigStore).setSampleRate(BluetoothCodecConfig.SAMPLE_RATE_176400);
+
+        mController.writeConfigurationValues(6);
+        verify(mA2dpConfigStore).setSampleRate(BluetoothCodecConfig.SAMPLE_RATE_192000);
     }
 
     @Test
