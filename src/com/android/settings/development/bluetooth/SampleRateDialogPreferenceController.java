@@ -75,6 +75,12 @@ public class SampleRateDialogPreferenceController
             case 4:
                 sampleRateValue = BluetoothCodecConfig.SAMPLE_RATE_96000;
                 break;
+            case 5:
+                sampleRateValue = BluetoothCodecConfig.SAMPLE_RATE_176400;
+                break;
+            case 6:
+                sampleRateValue = BluetoothCodecConfig.SAMPLE_RATE_192000;
+                break;
             default:
                 break;
         }
@@ -121,6 +127,12 @@ public class SampleRateDialogPreferenceController
                 break;
             case BluetoothCodecConfig.SAMPLE_RATE_96000:
                 index = 4;
+                break;
+            case BluetoothCodecConfig.SAMPLE_RATE_176400:
+                index = 5;
+                break;
+            case BluetoothCodecConfig.SAMPLE_RATE_192000:
+                index = 6;
                 break;
             default:
                 Log.e(TAG, "Unsupported config:" + config);
