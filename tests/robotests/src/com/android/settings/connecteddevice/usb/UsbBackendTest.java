@@ -23,10 +23,10 @@ import static android.hardware.usb.UsbPortStatus.POWER_ROLE_SOURCE;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.Answers.RETURNS_DEEP_STUBS;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -45,12 +45,14 @@ import android.os.UserManager;
 
 import com.android.settings.R;
 
+import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
 
 import java.util.Collections;
 import java.util.HashMap;
@@ -58,9 +60,6 @@ import java.util.Map;
 
 @RunWith(RobolectricTestRunner.class)
 public class UsbBackendTest {
-
-    @Mock(answer = RETURNS_DEEP_STUBS)
-    private Context mContext;
     @Mock
     private UsbManager mUsbManager;
     @Mock
@@ -72,17 +71,29 @@ public class UsbBackendTest {
     @Mock
     private UsbPortStatus mUsbPortStatus;
 
+    private AutoCloseable mOpenMocks;
+    private Context mContext;
+
     @Before
     public void setUp() {
-        MockitoAnnotations.initMocks(this);
-        when(mContext.getPackageManager().hasSystemFeature(PackageManager.FEATURE_MIDI))
-                .thenReturn(true);
+        mOpenMocks = MockitoAnnotations.openMocks(this);
+
+        mContext = spy(RuntimeEnvironment.getApplication());
+
+        final PackageManager packageManager = spy(mContext.getPackageManager());
+        when(packageManager.hasSystemFeature(PackageManager.FEATURE_MIDI)).thenReturn(true);
+
         when((Object) mContext.getSystemService(UsbManager.class)).thenReturn(mUsbManager);
         when((Object) mContext.getSystemService(
                 TetheringManager.class)).thenReturn(mTetheringManager);
         when(mUsbManager.getPorts()).thenReturn(Collections.singletonList(mUsbPort));
         when(mUsbPortStatus.isConnected()).thenReturn(true);
         when(mUsbPort.getStatus()).thenReturn(mUsbPortStatus);
+    }
+
+    @After
+    public void tearDown() throws Exception {
+        mOpenMocks.close();
     }
 
     @Test
@@ -316,8 +327,8 @@ public class UsbBackendTest {
         final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
         final UsbDevice usbDevice =
                 createUsbDevice(
-                        /* vendorId= */ 30,
-                        /* productId= */ 31,
+                        /* vendorId= */ 30, // 001E
+                        /* productId= */ 31, // 001F
                         /* manufactureName= */ null,
                         /* productName= */ null);
 
@@ -328,6 +339,7 @@ public class UsbBackendTest {
                         usbDevice.getProductId());
 
         assertThat(usbBackend.getDeviceName(usbDevice)).isEqualTo(expected);
+        assertThat(usbBackend.getDeviceName(usbDevice)).contains("[001E:001F]");
     }
 
     @Test
