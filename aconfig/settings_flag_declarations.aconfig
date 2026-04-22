@@ -58,6 +58,16 @@ flag {
 }
 
 flag {
+    name: "include_disabled_profiles_new_password_controller"
+    namespace: "android_settings"
+    description: "Includes disabled profiles in the check to determine which user is setting the new password in SetNewPasswordController."
+    bug: "234132141"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
+
+flag {
     name: "wifi_dialog_transparent"
     namespace: "android_settings"
     description: "Feature flag for making WifiDialogActivity transparent."

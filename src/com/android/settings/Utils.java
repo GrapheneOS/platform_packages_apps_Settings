@@ -145,6 +145,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Objects;
 import java.util.Set;
+import java.util.stream.Collectors;
 
 public final class Utils extends com.android.settingslib.Utils {
 
@@ -559,6 +560,55 @@ public final class Utils extends com.android.settingslib.Utils {
     /**
      * Returns the target user for a Settings activity.
      * <p>
+     * This is an overload of
+     * {@link #getSecureTargetUser(IBinder, UserManager, Bundle, Bundle)}
+     * which allows specifying whether to consider disabled profiles for the security check.
+     *
+     * @param activityToken The token of the activity.
+     * @param um The UserManager instance.
+     * @param arguments The arguments bundle.
+     * @param intentExtras The intent extras bundle.
+     * @param enabledProfilesOnly
+     *      If true, includes only enabled profiles in the security check.
+     *      See {@link #getSecureTargetUser(IBinder, UserManager, Bundle, Bundle)}
+     *      for more details on how the target user is determined.
+     */
+    public static UserHandle getSecureTargetUser(IBinder activityToken,
+            UserManager um, @Nullable Bundle arguments, @Nullable Bundle intentExtras,
+            boolean enabledProfilesOnly) {
+        final UserHandle currentUser = new UserHandle(UserHandle.myUserId());
+        final IActivityManager am = ActivityManager.getService();
+
+        try {
+            int launchedFromUid = am.getLaunchedFromUid(activityToken);
+            if (launchedFromUid != android.os.Process.INVALID_UID) {
+                UserHandle launchedFromUser = new UserHandle(UserHandle.getUserId(launchedFromUid));
+                if (isProfileOf(um, launchedFromUser, enabledProfilesOnly)) {
+                    return launchedFromUser;
+                }
+            }
+
+            if (isLaunchedFromSettingsApp(am, activityToken)) {
+                UserHandle extrasUser = getUserHandleFromBundle(intentExtras);
+                if (extrasUser != null && isProfileOf(um, extrasUser, enabledProfilesOnly)) {
+                    return extrasUser;
+                }
+
+                UserHandle argumentsUser = getUserHandleFromBundle(arguments);
+                if (argumentsUser != null && isProfileOf(um, argumentsUser, enabledProfilesOnly)) {
+                    return argumentsUser;
+                }
+            }
+        } catch (RemoteException e) {
+            Log.e(TAG, "Could not talk to activity manager.", e);
+        }
+
+        return currentUser;
+    }
+
+    /**
+     * Returns the target user for a Settings activity.
+     * <p>
      * User would be retrieved in this order:
      * <ul>
      * <li> If this activity is launched from other user, return that user id.
@@ -573,47 +623,26 @@ public final class Utils extends com.android.settingslib.Utils {
      */
     public static UserHandle getSecureTargetUser(IBinder activityToken,
             UserManager um, @Nullable Bundle arguments, @Nullable Bundle intentExtras) {
-        final UserHandle currentUser = new UserHandle(UserHandle.myUserId());
-        final IActivityManager am = ActivityManager.getService();
-        try {
-            final String launchedFromPackage = am.getLaunchedFromPackage(activityToken);
-            final boolean launchedFromSettingsApp =
-                    SETTINGS_PACKAGE_NAME.equals(launchedFromPackage);
-
-            final UserHandle launchedFromUser = new UserHandle(UserHandle.getUserId(
-                    am.getLaunchedFromUid(activityToken)));
-            if (launchedFromUser != null && !launchedFromUser.equals(currentUser)) {
-                // Check it's secure
-                if (isProfileOf(um, launchedFromUser)) {
-                    return launchedFromUser;
-                }
-            }
-            final UserHandle extrasUser = getUserHandleFromBundle(intentExtras);
-            if (extrasUser != null && !extrasUser.equals(currentUser)) {
-                // Check it's secure
-                if (launchedFromSettingsApp && isProfileOf(um, extrasUser)) {
-                    return extrasUser;
-                }
-            }
-            final UserHandle argumentsUser = getUserHandleFromBundle(arguments);
-            if (argumentsUser != null && !argumentsUser.equals(currentUser)) {
-                // Check it's secure
-                if (launchedFromSettingsApp && isProfileOf(um, argumentsUser)) {
-                    return argumentsUser;
-                }
-            }
-        } catch (RemoteException e) {
-            // Should not happen
-            Log.v(TAG, "Could not talk to activity manager.", e);
-        }
-        return currentUser;
+        return getSecureTargetUser(
+                activityToken, um, arguments, intentExtras, /* enabledProfilesOnly= */ true);
     }
+
+    /**
+     * Checks if the activity was launched from the Settings app.
+     */
+    private static boolean isLaunchedFromSettingsApp(IActivityManager am, IBinder activityToken)
+            throws RemoteException {
+        final String launchedFromPackage = am.getLaunchedFromPackage(activityToken);
+        return SETTINGS_PACKAGE_NAME.equals(launchedFromPackage);
+    }
+
+
 
     /**
      * Lookup both {@link Intent#EXTRA_USER} and {@link Intent#EXTRA_USER_ID} in the bundle
      * and return the {@link UserHandle} object. Return {@code null} if nothing is found.
      */
-    private static @Nullable UserHandle getUserHandleFromBundle(Bundle bundle) {
+    private static @Nullable UserHandle getUserHandleFromBundle(@Nullable Bundle bundle) {
         if (bundle == null) {
             return null;
         }
@@ -628,17 +657,41 @@ public final class Utils extends com.android.settingslib.Utils {
         return null;
     }
 
-    /** Returns true if the user provided is in the same profiles group as the current user. */
-    private static boolean isProfileOf(UserManager um, UserHandle otherUser) {
-        if (um == null || otherUser == null) return false;
+    /**
+     * Validates if the otherUser is a different, securely acceptable user
+     * in the same profile group as the current user.
+     *
+     * @param um The UserManager instance.
+     * @param otherUser The UserHandle to check.
+     * @param enabledProfilesOnly If true, only checks against enabled profiles.
+     *                            If false, includes disabled profiles.
+     */
+    private static boolean isProfileOf(
+            UserManager um, @Nullable UserHandle otherUser, boolean enabledProfilesOnly) {
+        if (um == null || otherUser == null || otherUser.getIdentifier() == UserHandle.myUserId()) {
+            return false;
+        }
+        boolean isProfile = false;
+        if (enabledProfilesOnly) {
+            isProfile = um.getUserProfiles().contains(otherUser);
+        } else {
+            for (int id : um.getProfileIdsWithDisabled(UserHandle.myUserId())) {
+                if (id == otherUser.getIdentifier()) {
+                    isProfile = true;
+                    break;
+                }
+            }
+        }
+
+        if (isProfile) {
+            return true;
+        }
+
         // The supervising profile is a parentless profile which is considered a valid profile
         // for all full users.
-        final boolean isSupervisingProfile =
-                um.getUserInfo(otherUser.getIdentifier())
-                        .userType.equals(UserManager.USER_TYPE_PROFILE_SUPERVISING);
-        return (UserHandle.myUserId() == otherUser.getIdentifier())
-                || um.getUserProfiles().contains(otherUser)
-                || isSupervisingProfile;
+        final UserInfo userInfo = um.getUserInfo(otherUser.getIdentifier());
+        return userInfo != null && UserManager.USER_TYPE_PROFILE_SUPERVISING.equals(
+                userInfo.userType);
     }
 
     /**
