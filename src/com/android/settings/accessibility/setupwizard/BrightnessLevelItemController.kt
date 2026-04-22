@@ -19,23 +19,23 @@ package com.android.settings.accessibility.setupwizard
 import android.app.ActivityOptions
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
+import com.android.settings.accessibility.setupwizard.items.RestrictedItem
 import com.android.settings.display.BrightnessLevelPreference
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
 
 /** Controller for managing the brightness level item in the Setup Wizard. */
 class BrightnessLevelItemController(
     private val context: Context,
-    item: Item,
+    item: RestrictedItem,
     private val brightnessLevelDataStore: KeyValueStore =
         BrightnessLevelPreference().storage(context),
-) : BaseItemController<Item>(item) {
+) : RestrictedItemController<RestrictedItem>(item) {
 
     private val brightnessLevelMetadata: BrightnessLevelPreference = BrightnessLevelPreference()
     private var brightnessObserver: KeyedObserver<String>? = null
 
-    override fun bindData(item: Item) {
+    override fun bindData(item: RestrictedItem) {
         item.summary = brightnessLevelMetadata.getSummary(context)
     }
 
@@ -49,6 +49,9 @@ class BrightnessLevelItemController(
             observer,
             context.mainExecutor,
         )
+
+        // Hide this option if restricted. Following the guidance in b/384620216.
+        targetItem.isVisible = !targetItem.isRestricted
     }
 
     override fun onStop() {
@@ -58,7 +61,7 @@ class BrightnessLevelItemController(
         }
     }
 
-    override fun onItemSelected(activity: FragmentActivity) {
+    override fun onAction(activity: FragmentActivity) {
         brightnessLevelMetadata.intent(context)?.let { intent ->
             val options =
                 ActivityOptions.makeCustomAnimation(
