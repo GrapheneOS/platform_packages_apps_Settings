@@ -1,0 +1,25 @@
+// This  library is mainly used for fakes which will be shared across are various types of tests
+// unit/robo/screenshot etc.
+//
+// This library shouldn't have many dependencies.
+package {
+    default_team: "trendy_team_android_settings_app",
+}
+
+android_library {
+    name: "FingerprintSettingsLib",
+
+    srcs: [
+        "settings/**/*.kt",
+        "enrollment/**/*.kt",
+    ],
+
+    libs: [
+        "Settings-core",
+    ],
+
+    static_libs: [
+        "FingerprintManagerInteractor",
+        "kotlinx-coroutines-android",
+    ],
+}

@@ -9,8 +9,11 @@ android_library {
     ],
     libs: [
         "BiometricsSharedLib",
-        "FingerprintManagerInteractor",
         "SettingsLibPreference-testutils",
         "flag-junit",
+    ],
+    static_libs: [
+        "FingerprintManagerInteractor",
+        "FingerprintSettingsLib",
     ],
 }
