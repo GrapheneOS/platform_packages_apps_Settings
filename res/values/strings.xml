@@ -11337,7 +11337,7 @@
     <!-- String that is used as UsbDevice name if it doesn't have product name
          and manufacturer name (vendor and product IDs are displayed in hexadecimal)
          [CHAR LIMIT=NONE] -->
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id">Unknown device [<xliff:g id="vendor_id" example="8087">%1$04x</xliff:g>:<xliff:g id="product_id" example="0033">%2$04x</xliff:g>]</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id">Unknown device [<xliff:g id="vendor_id" example="8087">%1$04X</xliff:g>:<xliff:g id="product_id" example="0033">%2$04X</xliff:g>]</string>
     <!-- Summary for the UsbDevice displaying the number of apps that have access to this device [CHAR LIMIT=NONE] -->
     <string name="usb_connected_device_summary">{count, plural,
         =1      {# app can access this device}
