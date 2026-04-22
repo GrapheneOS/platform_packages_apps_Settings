@@ -17,39 +17,21 @@
 package com.android.settings.accessibility.shortcuts;
 
 import static android.app.Activity.RESULT_CANCELED;
-import static android.provider.Settings.Secure.ACCESSIBILITY_BUTTON_MODE;
-import static android.provider.Settings.Secure.ACCESSIBILITY_BUTTON_TARGETS;
-import static android.provider.Settings.Secure.ACCESSIBILITY_DISPLAY_MAGNIFICATION_ENABLED;
-import static android.provider.Settings.Secure.ACCESSIBILITY_GESTURE_TARGETS;
-import static android.provider.Settings.Secure.ACCESSIBILITY_KEY_GESTURE_TARGETS;
-import static android.provider.Settings.Secure.ACCESSIBILITY_QS_TARGETS;
-import static android.provider.Settings.Secure.ACCESSIBILITY_SHORTCUT_TARGET_SERVICE;
 
 import static com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME;
 import static com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME;
 import static com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_TITLE;
 import static com.android.settingslib.metadata.PreferenceScreenBindingKeyProviderKt.EXTRA_BINDING_SCREEN_ARGS;
 
-import android.app.Activity;
 import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
-import android.content.res.Resources;
-import android.database.ContentObserver;
 import android.graphics.drawable.Drawable;
-import android.icu.text.ListFormatter;
-import android.net.Uri;
 import android.os.Bundle;
-import android.os.Handler;
-import android.provider.Settings;
-import android.text.TextUtils;
-import android.util.ArrayMap;
-import android.util.Pair;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.accessibility.AccessibilityManager;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -59,15 +41,10 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.android.internal.accessibility.common.ShortcutConstants;
-import com.android.internal.accessibility.dialog.AccessibilityTarget;
-import com.android.internal.accessibility.dialog.AccessibilityTargetHelper;
 import com.android.settings.R;
 import com.android.settings.SetupWizardUtils;
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils;
-import com.android.settings.accessibility.Flags;
 import com.android.settings.accessibility.PreferenceAdapterInSuw;
-import com.android.settings.accessibility.PreferredShortcuts;
 import com.android.settings.accessibility.extensions.ParameterStringArrayUtils;
 import com.android.settings.accessibility.shared.utils.SetupWizardUtilKt;
 import com.android.settings.accessibility.shortcuts.ui.AdvancedPreference;
@@ -75,7 +52,6 @@ import com.android.settings.accessibility.shortcuts.ui.EditShortcutsScreen;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.widget.FocusIndicatorDrawable;
-import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.metadata.ValidatedKeyParameters;
 import com.android.settingslib.widget.SettingsThemeHelper;
 
@@ -87,12 +63,8 @@ import com.google.android.setupdesign.template.IconMixin;
 
 import org.jetbrains.annotations.NotNull;
 
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.List;
 import java.util.Map;
 import java.util.Objects;
-import java.util.Set;
 
 /**
  * A screen show various accessibility shortcut options for the given a11y feature
@@ -103,45 +75,10 @@ public class EditShortcutsPreferenceFragment extends DashboardFragment {
     public static final String ARG_KEY_SHORTCUT_TARGETS = "targets";
     @VisibleForTesting
     static final String SAVED_STATE_IS_EXPANDED = "isExpanded";
-    private ContentObserver mSettingsObserver;
-
-    private static final Uri KEY_GESTURE_SHORTCUT_SETTING =
-            Settings.Secure.getUriFor(ACCESSIBILITY_KEY_GESTURE_TARGETS);
-    private static final Uri VOLUME_KEYS_SHORTCUT_SETTING =
-            Settings.Secure.getUriFor(ACCESSIBILITY_SHORTCUT_TARGET_SERVICE);
-    private static final Uri BUTTON_SHORTCUT_MODE_SETTING =
-            Settings.Secure.getUriFor(ACCESSIBILITY_BUTTON_MODE);
-    private static final Uri BUTTON_SHORTCUT_SETTING =
-            Settings.Secure.getUriFor(ACCESSIBILITY_BUTTON_TARGETS);
-    private static final Uri GESTURE_SHORTCUT_SETTING =
-            Settings.Secure.getUriFor(ACCESSIBILITY_GESTURE_TARGETS);
-    private static final Uri TRIPLE_TAP_SHORTCUT_SETTING =
-            Settings.Secure.getUriFor(ACCESSIBILITY_DISPLAY_MAGNIFICATION_ENABLED);
-
-    private static final Uri QUICK_SETTINGS_SHORTCUT_SETTING =
-            Settings.Secure.getUriFor(ACCESSIBILITY_QS_TARGETS);
 
     private static final int FOCUS_INDICATOR_HORIZONTAL_PADDING_ADJUSTMENT_DP = 45;
     private static final int FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP = -4;
     private static final int FOCUS_INDICATOR_CORNER_RADIUS_DP = 20;
-
-    @VisibleForTesting
-    static final Uri[] SHORTCUT_SETTINGS = {
-            VOLUME_KEYS_SHORTCUT_SETTING,
-            BUTTON_SHORTCUT_MODE_SETTING,
-            BUTTON_SHORTCUT_SETTING,
-            GESTURE_SHORTCUT_SETTING,
-            TRIPLE_TAP_SHORTCUT_SETTING,
-            QUICK_SETTINGS_SHORTCUT_SETTING,
-            KEY_GESTURE_SHORTCUT_SETTING,
-    };
-
-    private Set<String> mShortcutTargets;
-
-    @Nullable
-    private AccessibilityManager.TouchExplorationStateChangeListener
-            mTouchExplorationStateChangeListener;
-
 
     /**
      * Helper method to show the edit shortcut screen
@@ -174,106 +111,16 @@ public class EditShortcutsPreferenceFragment extends DashboardFragment {
     }
 
     @Override
-    public void onAttach(Context context) {
-        super.onAttach(context);
-        if (Flags.catalystEditShortcuts()) {
-            return;
-        }
-        initializeArguments();
-        initializePreferenceControllerArguments();
-    }
-
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        if (Flags.catalystEditShortcuts()) {
-            return;
-        }
-        if (savedInstanceState != null) {
-            boolean isExpanded = savedInstanceState.getBoolean(SAVED_STATE_IS_EXPANDED);
-            if (isExpanded) {
-                onExpanded();
-            }
-        }
-        mSettingsObserver = new ContentObserver(new Handler()) {
-            @Override
-            public void onChange(boolean selfChange, Uri uri) {
-                if (VOLUME_KEYS_SHORTCUT_SETTING.equals(uri)) {
-                    refreshPreferenceController(VolumeKeysShortcutOptionController.class);
-                } else if (BUTTON_SHORTCUT_MODE_SETTING.equals(uri)
-                        || BUTTON_SHORTCUT_SETTING.equals(uri)) {
-                    refreshSoftwareShortcutControllers();
-                } else if (GESTURE_SHORTCUT_SETTING.equals(uri)) {
-                    refreshPreferenceController(GestureShortcutOptionController.class);
-                } else if (TRIPLE_TAP_SHORTCUT_SETTING.equals(uri)) {
-                    refreshPreferenceController(TripleTapShortcutOptionController.class);
-                } else if (QUICK_SETTINGS_SHORTCUT_SETTING.equals(uri)) {
-                    refreshPreferenceController(QuickSettingsShortcutOptionController.class);
-                }
-
-                if (getContext() != null) {
-                    PreferredShortcuts.updatePreferredShortcutsFromSettings(
-                            getContext(), mShortcutTargets);
-                }
-            }
-        };
-
-        registerSettingsObserver();
-    }
-
-    @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         super.onCreatePreferences(savedInstanceState, rootKey);
-        if (Flags.catalystEditShortcuts()) {
-            Preference preference = findPreference(AdvancedPreference.KEY);
+        Preference preference = findPreference(AdvancedPreference.KEY);
             boolean isExpanded =
                     savedInstanceState != null
                             && savedInstanceState.getBoolean(SAVED_STATE_IS_EXPANDED);
             if (preference != null) {
                 preference.setVisible(!isExpanded);
             }
-            return;
         }
-
-
-        // Expand to show the Triple Tap shortcut if the user already has that shortcut enabled.
-        // This shortcut affects touch responsiveness so we want to ensure that the user sees that
-        // the shortcut is enabled without requiring them to manually expand it.
-        TripleTapShortcutOptionController tripleTapShortcutOptionController =
-                use(TripleTapShortcutOptionController.class);
-        if (tripleTapShortcutOptionController.isShortcutAvailable()
-                && tripleTapShortcutOptionController.isChecked()) {
-            onExpanded();
-        }
-
-        Activity activity = getActivity();
-        final Preference descriptionPref = findPreference(getString(
-                R.string.accessibility_shortcut_description_pref));
-
-        if (!activity.getIntent().getAction().equals(
-                Settings.ACTION_ACCESSIBILITY_SHORTCUT_SETTINGS)) {
-            descriptionPref.setVisible(false);
-            return;
-        }
-
-        // TODO(b/325664350): Implement shortcut type for "all shortcuts"
-        List<AccessibilityTarget> accessibilityTargets =
-                AccessibilityTargetHelper.getInstalledTargets(
-                        activity.getBaseContext(), ShortcutConstants.UserShortcutType.HARDWARE);
-
-        Pair<String, String> titles = getTitlesFromAccessibilityTargetList(
-                mShortcutTargets,
-                accessibilityTargets,
-                activity.getResources()
-        );
-
-        activity.setTitle(titles.first);
-        if (titles.second != null) {
-            descriptionPref.setTitle(titles.second);
-        } else {
-            descriptionPref.setVisible(false);
-        }
-    }
 
     @NonNull
     @Override
@@ -344,95 +191,13 @@ public class EditShortcutsPreferenceFragment extends DashboardFragment {
     }
 
     @Override
-    public void onResume() {
-        super.onResume();
-        if (Flags.catalystEditShortcuts()) {
-            return;
-        }
-
-        mTouchExplorationStateChangeListener = isTouchExplorationEnabled -> {
-            refreshPreferenceController(QuickSettingsShortcutOptionController.class);
-            refreshPreferenceController(GestureShortcutOptionController.class);
-        };
-
-        final AccessibilityManager am = getSystemService(
-                AccessibilityManager.class);
-        am.addTouchExplorationStateChangeListener(mTouchExplorationStateChangeListener);
-        PreferredShortcuts.updatePreferredShortcutsFromSettings(getContext(), mShortcutTargets);
-    }
-
-    @Override
-    public void onPause() {
-        super.onPause();
-        if (Flags.catalystEditShortcuts()) {
-            return;
-        }
-
-        if (mTouchExplorationStateChangeListener != null) {
-            final AccessibilityManager am = getSystemService(
-                    AccessibilityManager.class);
-            am.removeTouchExplorationStateChangeListener(mTouchExplorationStateChangeListener);
-        }
-    }
-
-    @Override
     public void onSaveInstanceState(Bundle outState) {
         super.onSaveInstanceState(outState);
-        if (Flags.catalystEditShortcuts()) {
-            Preference preference = findPreference(AdvancedPreference.KEY);
-            outState.putBoolean(
-                    SAVED_STATE_IS_EXPANDED,
-                    preference != null && !preference.isVisible()
-            );
-            return;
-        }
-
+        Preference preference = findPreference(AdvancedPreference.KEY);
         outState.putBoolean(
                 SAVED_STATE_IS_EXPANDED,
-                use(AdvancedShortcutsPreferenceController.class).isExpanded());
-    }
-
-    @Override
-    public void onDestroy() {
-        super.onDestroy();
-        if (Flags.catalystEditShortcuts()) {
-            return;
-        }
-
-        unregisterSettingsObserver();
-    }
-
-    private void registerSettingsObserver() {
-        if (mSettingsObserver != null) {
-            for (Uri uri : SHORTCUT_SETTINGS) {
-                getContentResolver().registerContentObserver(
-                        uri, /* notifyForDescendants= */ false, mSettingsObserver);
-            }
-        }
-    }
-
-    private void unregisterSettingsObserver() {
-        if (mSettingsObserver != null) {
-            getContentResolver().unregisterContentObserver(mSettingsObserver);
-        }
-    }
-
-    private void initializeArguments() {
-        Bundle args = getArguments();
-        if (args == null || args.isEmpty()) {
-            throw new IllegalArgumentException(
-                    EditShortcutsPreferenceFragment.class.getSimpleName()
-                            + " requires non-empty shortcut targets");
-        }
-
-        String[] targets = args.getStringArray(ARG_KEY_SHORTCUT_TARGETS);
-        if (targets == null) {
-            throw new IllegalArgumentException(
-                    EditShortcutsPreferenceFragment.class.getSimpleName()
-                            + " requires non-empty shortcut targets");
-        }
-
-        mShortcutTargets = Set.of(targets);
+                preference != null && !preference.isVisible()
+        );
     }
 
     @Override
@@ -442,128 +207,12 @@ public class EditShortcutsPreferenceFragment extends DashboardFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.accessibility_edit_shortcuts;
+        return 0;
     }
 
     @Override
     protected String getLogTag() {
         return TAG;
-    }
-
-    @Override
-    public boolean onPreferenceTreeClick(Preference preference) {
-        if (Flags.catalystEditShortcuts()) {
-            return super.onPreferenceTreeClick(preference);
-        }
-
-        if (getString(R.string.accessibility_shortcuts_advanced_collapsed)
-                .equals(preference.getKey())) {
-            onExpanded();
-            // log here since calling super.onPreferenceTreeClick will be skipped
-            writePreferenceClickMetric(preference);
-            return true;
-        }
-        return super.onPreferenceTreeClick(preference);
-    }
-
-    @VisibleForTesting
-    void initializePreferenceControllerArguments() {
-        boolean isInSuw = WizardManagerHelper.isAnySetupWizard(getIntent());
-
-        getPreferenceControllers()
-                .stream()
-                .flatMap(Collection::stream)
-                .filter(
-                        controller -> controller instanceof ShortcutOptionPreferenceController)
-                .forEach(controller -> {
-                    ShortcutOptionPreferenceController shortcutOptionPreferenceController =
-                            (ShortcutOptionPreferenceController) controller;
-                    shortcutOptionPreferenceController.setShortcutTargets(mShortcutTargets);
-                    shortcutOptionPreferenceController.setInSetupWizard(isInSuw);
-                });
-    }
-
-    private void onExpanded() {
-        AdvancedShortcutsPreferenceController advanced =
-                use(AdvancedShortcutsPreferenceController.class);
-        advanced.setExpanded(true);
-
-        TripleTapShortcutOptionController tripleTapShortcutOptionController =
-                use(TripleTapShortcutOptionController.class);
-        tripleTapShortcutOptionController.setExpanded(true);
-
-        refreshPreferenceController(AdvancedShortcutsPreferenceController.class);
-        refreshPreferenceController(TripleTapShortcutOptionController.class);
-    }
-
-    private void refreshPreferenceController(
-            Class<? extends AbstractPreferenceController> controllerClass) {
-        AbstractPreferenceController controller = use(controllerClass);
-        if (controller != null && getPreferenceScreen() != null) {
-            controller.displayPreference(getPreferenceScreen());
-            if (!TextUtils.isEmpty(controller.getPreferenceKey())) {
-                controller.updateState(findPreference(controller.getPreferenceKey()));
-            }
-        }
-    }
-
-    private void refreshSoftwareShortcutControllers() {
-        // Gesture
-        refreshPreferenceController(GestureShortcutOptionController.class);
-
-        // FAB
-        refreshPreferenceController(FloatingButtonShortcutOptionController.class);
-
-        // A11y Nav Button
-        refreshPreferenceController(NavButtonShortcutOptionController.class);
-    }
-
-    /**
-     * Generates a title & subtitle pair describing the features whose shortcuts are being edited.
-     *
-     * @param shortcutTargets string list of component names corresponding to
-     *                        the relevant shortcut targets.
-     * @param accessibilityTargets list of accessibility targets
-     *                             to try and find corresponding labels in.
-     * @return pair of strings to be used as page title and subtitle.
-     * If there is only one shortcut label, It is displayed in the title and the subtitle is null.
-     * Otherwise, the title is a generic prompt and the subtitle lists all shortcut labels.
-     */
-    @VisibleForTesting
-    static Pair<String, String> getTitlesFromAccessibilityTargetList(
-            Set<String> shortcutTargets,
-            List<AccessibilityTarget> accessibilityTargets,
-            Resources resources) {
-        ArrayList<CharSequence> featureLabels = new ArrayList<>();
-
-        Map<String, CharSequence> accessibilityTargetLabels = new ArrayMap<>();
-        accessibilityTargets.forEach((target) -> accessibilityTargetLabels.put(
-                target.getId(), target.getLabel()));
-
-        for (String target: shortcutTargets) {
-            if (accessibilityTargetLabels.containsKey(target)) {
-                featureLabels.add(accessibilityTargetLabels.get(target));
-            } else {
-                throw new IllegalStateException("Shortcut target does not have a label: " + target);
-            }
-        }
-
-        if (featureLabels.size() == 1) {
-            return new Pair<>(
-                    resources.getString(
-                            R.string.accessibility_shortcut_title, featureLabels.get(0)),
-                    null
-            );
-        } else if (featureLabels.size() == 0) {
-            throw new IllegalStateException("Found no labels for any shortcut targets.");
-        } else {
-            return new Pair<>(
-                    resources.getString(R.string.accessibility_shortcut_edit_screen_title),
-                    resources.getString(
-                            R.string.accessibility_shortcut_edit_screen_prompt,
-                            ListFormatter.getInstance().format(featureLabels))
-            );
-        }
     }
 
     @Nullable
