@@ -143,10 +143,11 @@ constructor(
         private var lastSeenMode: Mode? = null
 
         // Automatically start the "failure" timer upon creation
-        private val timeoutJob = scope.launch {
-            delay(RESOLVING_MODE_CHANGE_WAIT_TIMEOUT.inWholeMilliseconds)
-            onFailure(targetMode, previousMode, lastSeenMode)
-        }
+        private val timeoutJob =
+            scope.launch {
+                delay(RESOLVING_MODE_CHANGE_WAIT_TIMEOUT.inWholeMilliseconds)
+                onFailure(targetMode, previousMode, lastSeenMode)
+            }
 
         /** Checks if the current display mode matches target mode change */
         fun handleDisplayUpdate(display: DisplayDevice): Boolean {
@@ -383,6 +384,7 @@ constructor(
                         "Active modeId ${target.modeId} has matched the requested mode change, " +
                             "proceed with confirm dialog"
                     )
+                    updateState { it.copy(isApplying = false) }
                     _confirmationDialogEvent.value = ConfirmationDialogEvent(target, previous)
                 },
                 onFailure = { target, previous, lastSeen ->
@@ -405,6 +407,7 @@ constructor(
                             ConfirmationDialogEvent(convergedMode, previous)
                         updateState {
                             it.copy(
+                                isApplying = false,
                                 pendingMode = convergedMode,
                                 refreshRateItems = buildRefreshRateItems(convergedMode),
                             )
