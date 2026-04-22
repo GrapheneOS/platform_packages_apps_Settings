@@ -97,7 +97,7 @@ open class TetherScreen :
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             if (Flags.catalystTetherSettings()) +WifiHotspotScreen.KEY
-            if (Flags.catalystTetherSettings26q1()) +BluetoothTetherSwitchPreference(coroutineScope)
+            +BluetoothTetherSwitchPreference(coroutineScope)
         }
 
     companion object {

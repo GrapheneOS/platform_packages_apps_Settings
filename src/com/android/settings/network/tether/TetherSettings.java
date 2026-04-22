@@ -58,7 +58,6 @@ import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.dashboard.RestrictedDashboardFragment;
 import com.android.settings.datausage.DataSaverBackend;
-import com.android.settings.flags.Flags;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.wifi.WifiUtils;
 import com.android.settings.wifi.tether.WifiTetherPreferenceController;
@@ -766,7 +765,7 @@ public class TetherSettings extends RestrictedDashboardFragment
     }
 
     private boolean isBluetoothTetherSwitchMigrated() {
-        return isCatalystEnabled() && Flags.catalystTetherSettings26q1();
+        return isCatalystEnabled();
     }
 }
 // LINT.ThenChange(TetherScreen.kt, TetherApiScreen.kt)

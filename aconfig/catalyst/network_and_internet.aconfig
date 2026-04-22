@@ -30,13 +30,6 @@ flag {
 }
 
 flag {
-  name: "catalyst_tether_settings_26q1"
-  namespace: "android_settings"
-  description: "Flag for settings inside Hotspot & tethering for 26Q1 release"
-  bug: "441443762"
-}
-
-flag {
   name: "catalyst_adaptive_connectivity"
   namespace: "android_settings"
   description: "Flag for Adaptive connectivity"
