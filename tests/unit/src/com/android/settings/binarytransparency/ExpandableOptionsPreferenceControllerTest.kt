@@ -90,13 +90,6 @@ class ExpandableOptionsPreferenceControllerTest {
                 BinaryTransparencyFragment.ROOT_ACCESS_KEY to false,
             )
         controller.setExpandableInformation(infoMap)
-        try {
-            controller.displayPreference(preferenceScreen)
-        } catch (e: Exception) {
-            // The first time the preference screen is inflated, it will throw an exception.
-            // This is a known issue with the preference screen having footer preferences.
-            // println("Exception: ${e.message}")
-        }
         controller.displayPreference(preferenceScreen)
 
         assertThat(preferenceCategory.preferenceCount).isEqualTo(4)

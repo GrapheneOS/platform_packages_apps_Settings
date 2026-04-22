@@ -18,8 +18,6 @@ package com.android.settings.binarytransparency
 
 import android.content.Context
 import android.util.Log
-import androidx.appcompat.content.res.AppCompatResources
-import androidx.appcompat.view.ContextThemeWrapper
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceScreen
@@ -114,13 +112,12 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                         }
                     )
                 preferenceGroup.icon =
-                    AppCompatResources.getDrawable(
-                        ContextThemeWrapper(context, R.style.ThemeOverlay_SafetyCenterColors),
+                    context.getDrawable(
                         if (optionValue) {
                             R.drawable.ic_check_circle_green
                         } else {
-                            R.drawable.ic_safety_recommendation
-                        },
+                            R.drawable.ic_abt_recommendation
+                        }
                     )
                 preferenceGroup.addPreference(
                     Preference(context).apply {
@@ -142,11 +139,7 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                 expandablePreferences.addPreference(preferenceGroup)
                 preferenceGroup.summary =
                     context.getString(R.string.abt_device_no_information_available)
-                preferenceGroup.icon =
-                    AppCompatResources.getDrawable(
-                        ContextThemeWrapper(context, R.style.ThemeOverlay_SafetyCenterColors),
-                        R.drawable.ic_safety_null_state,
-                    )
+                preferenceGroup.icon = context.getDrawable(R.drawable.ic_abt_null_state)
             }
         }
     }
