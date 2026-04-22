@@ -47,8 +47,8 @@ class TabbedDisplayApiScreen :
                 type = DisplayId(allowInternal = true, allowExternal = true),
             )
 
-            prepareScreenExtras { params, extras ->
-                val paramIdString = params["display_id"]
+            prepareScreenExtras { extras ->
+                val paramIdString = parameters["display_id"]
                 val paramId =
                     requireNotNull(paramIdString?.toIntOrNull()) {
                         R.string.external_display_invalid_id

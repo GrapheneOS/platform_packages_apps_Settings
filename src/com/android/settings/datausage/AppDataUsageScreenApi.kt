@@ -62,9 +62,9 @@ class AppDataUsageScreenApi :
                 type = InstalledPackageName,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
+            prepareScreenExtras { extras ->
                 val packageName: String =
-                    keyParameters[KEY_APP_PACKAGE_NAME] ?: return@prepareScreenExtras
+                    parameters[KEY_APP_PACKAGE_NAME] ?: return@prepareScreenExtras
                 extras.putString(KEY_APP_PACKAGE_NAME, packageName)
 
                 val uid: Int = runBlocking(Dispatchers.IO) { repository.getPackageUid(packageName) }
@@ -77,7 +77,7 @@ class AppDataUsageScreenApi :
             purpose = R.string.app_background_data_switch_purpose,
             type = AnyBoolean,
         ) {
-            //not reviewed by security & privacy
+            // not reviewed by security & privacy
             get {
                 execute {
                     val packageName = getPackageName() ?: return@execute false
@@ -101,7 +101,10 @@ class AppDataUsageScreenApi :
             preconditions(R.string.app_unrestricted_mobile_data_usage_switch_preconditions) {
                 val packageName =
                     getPackageName()
-                        ?: return@preconditions Custom(R.string.app_package_name_unavailable, stability = PreconditionStability.UNSTABLE)
+                        ?: return@preconditions Custom(
+                            R.string.app_package_name_unavailable,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
 
                 runBlocking(Dispatchers.IO) {
                     if (repository.isPolicyAllowAvailable(packageName)) {

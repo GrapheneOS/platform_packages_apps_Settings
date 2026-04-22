@@ -56,8 +56,8 @@ class BillingCycleScreenApi :
             )
 
             // Maps the API parameter to the Intent Extra for the Fragment
-            prepareScreenExtras { parameters, extras ->
-                val subIdString = parameters.values[PARAM_KEY]
+            prepareScreenExtras { extras ->
+                val subIdString = parameters[PARAM_KEY]
                 if (subIdString != null) {
                     val subId = subIdString.toInt()
                     extras.putInt(PARAM_KEY, subId)

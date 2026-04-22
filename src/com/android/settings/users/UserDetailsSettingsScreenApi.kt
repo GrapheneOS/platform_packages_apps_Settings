@@ -35,13 +35,13 @@ import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
-import java.util.Collections.emptyList
-import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.unsafe
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import java.util.Collections.emptyList
 
 // LINT.IfChange
 @ProvidePreferenceScreen(UserDetailsSettingsScreenApi.KEY, parameterized = true)
@@ -77,7 +77,7 @@ class UserDetailsSettingsScreenApi :
                             } ?: emptyList() // Added elvis operator to return emptyList() if null
                     },
             )
-            prepareScreenExtras { parameters, extras ->
+            prepareScreenExtras { extras ->
                 val inputUserId = Integer.parseInt(parameters[PARAM_TARGET_USER_ID])
 
                 // This is not a newly created user, so do not apply default app restrictions.
@@ -115,11 +115,17 @@ class UserDetailsSettingsScreenApi :
                 if (!Utils.isVoiceCapable(context)) {
                     HardwareUnsupported(R.string.user_details_enable_calling_unsupported)
                 } else if (!userManager.isAdminUser()) {
-                    Custom(R.string.user_details_setting_unavailable_user_not_admin, stability = PreconditionStability.UNSTABLE)
+                    Custom(
+                        R.string.user_details_setting_unavailable_user_not_admin,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 } else if (
                     paramUserInfo.isMain() || paramUserInfo.isRestricted || paramUserInfo.isGuest()
                 ) {
-                    Custom(R.string.user_details_setting_unavailable_for_selected_user, stability = PreconditionStability.UNSTABLE)
+                    Custom(
+                        R.string.user_details_setting_unavailable_for_selected_user,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 } else {
                     Allowed
                 }
@@ -169,7 +175,10 @@ class UserDetailsSettingsScreenApi :
                 if (!UserManager.isMultipleAdminEnabled()) {
                     HardwareUnsupported(R.string.user_details_grant_admin_unsupported)
                 } else if (!userManager.isAdminUser()) {
-                    Custom(R.string.user_details_setting_unavailable_user_not_admin, stability = PreconditionStability.UNSTABLE)
+                    Custom(
+                        R.string.user_details_setting_unavailable_user_not_admin,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 } else if (
                     paramUserInfo.isMain() ||
                         paramUserInfo.isGuest() ||
@@ -178,7 +187,10 @@ class UserDetailsSettingsScreenApi :
                             paramUserInfo.getUserHandle(),
                         )
                 ) {
-                    Custom(R.string.user_details_setting_unavailable_for_selected_user, stability = PreconditionStability.UNSTABLE)
+                    Custom(
+                        R.string.user_details_setting_unavailable_for_selected_user,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 } else {
                     Allowed
                 }

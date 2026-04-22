@@ -80,7 +80,7 @@ class StylusUsiDetailsApiScreen :
                     },
             )
 
-            prepareScreenExtras { parameters, extras ->
+            prepareScreenExtras { extras ->
                 val deviceInputId = parameters[PARAM_KEY]
                 if (deviceInputId != null) {
                     extras.putInt(PARAM_KEY, deviceInputId.toInt())

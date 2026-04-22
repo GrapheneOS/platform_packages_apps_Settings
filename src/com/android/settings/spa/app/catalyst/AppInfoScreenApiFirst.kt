@@ -26,7 +26,6 @@ import android.provider.DeviceConfig
 import com.android.settings.R
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.applications.appinfo.AppInfoDashboardFragment
-import com.android.settings.applications.getApplicationInfo
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -65,7 +64,11 @@ class AppInfoScreenApiFirst :
     private var cachedAppInfo: ApplicationInfo? = null
     private var cachedEligibility: Boolean? = null
 
-    private fun getCachedAppInfo(context: Context, packageName: String, userId: Int): ApplicationInfo? {
+    private fun getCachedAppInfo(
+        context: Context,
+        packageName: String,
+        userId: Int,
+    ): ApplicationInfo? {
         if (cachedPackageName == packageName && cachedUserId == userId && cachedAppInfo != null) {
             return cachedAppInfo
         }
@@ -86,7 +89,9 @@ class AppInfoScreenApiFirst :
         context: Context,
         app: ApplicationInfo,
     ): Boolean {
-        cachedEligibility?.let { return it }
+        cachedEligibility?.let {
+            return it
+        }
         val isEligible = isHibernationEligibleSuspend(context, app)
         cachedEligibility = isEligible
         return isEligible
@@ -105,10 +110,10 @@ class AppInfoScreenApiFirst :
                 type = InstalledPackageName,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
+            prepareScreenExtras { extras ->
                 extras.putString(
                     AppInfoDashboardFragment.ARG_PACKAGE_NAME,
-                    keyParameters[PARAM_PACKAGE],
+                    parameters[PARAM_PACKAGE],
                 )
             }
         }
@@ -121,7 +126,9 @@ class AppInfoScreenApiFirst :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            preconditions("App hibernation must be available on the device and the app must not be archived.") {
+            preconditions(
+                "App hibernation must be available on the device and the app must not be archived."
+            ) {
                 val isFeatureEnabled =
                     DeviceConfig.getBoolean(
                         DeviceConfig.NAMESPACE_APP_HIBERNATION,

@@ -67,7 +67,7 @@ class MobileNetworkScreenApi :
                 type =
                     GeneratedParameterType(
                         R.string.mobile_network_pref_screen_parameter_sub_id_description,
-                        key = "MobileNetworkSubscriptionId"
+                        key = "MobileNetworkSubscriptionId",
                     ) {
                         subscriptionRepository.visibleActiveSubscriptionInfoList.map { info ->
                             GeneratedValue(
@@ -79,8 +79,8 @@ class MobileNetworkScreenApi :
             )
 
             // Maps the API parameter to the Intent Extra for the Fragment
-            prepareScreenExtras { parameters, extras ->
-                val subIdString = parameters.values[Settings.EXTRA_SUB_ID]
+            prepareScreenExtras { extras ->
+                val subIdString = parameters[Settings.EXTRA_SUB_ID]
                 Log.d(TAG, "subIdString: $subIdString")
                 if (subIdString != null) {
                     val subId = subIdString.toInt()

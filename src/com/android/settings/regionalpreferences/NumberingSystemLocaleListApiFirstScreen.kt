@@ -1,4 +1,4 @@
-/**
+/*
  * Copyright (C) 2026 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -13,7 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package com.android.settings.regionalpreferences
 
 import android.content.Context
@@ -32,12 +31,12 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import java.util.Locale
-import com.android.settingslib.metadata.preferencesapi.safe
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 @ProvidePreferenceScreen(NumberingSystemLocaleListApiFirstScreen.KEY, parameterized = true)
@@ -62,12 +61,15 @@ class NumberingSystemLocaleListApiFirstScreen :
                         key = "NumberingSystemLanguageCode",
                     ) {
                         getNumberingSystemLocales(context).map {
-                            GeneratedValue(it.toLanguageTag().safe(), getLocaleNameWithNumberingSystem(it).safe())
+                            GeneratedValue(
+                                it.toLanguageTag().safe(),
+                                getLocaleNameWithNumberingSystem(it).safe(),
+                            )
                         }
                     },
             )
 
-            prepareScreenExtras { parameters, extras ->
+            prepareScreenExtras { extras ->
                 extras.putString(KEY_SELECTED_LANGUAGE, parameters[KEY_SELECTED_LANGUAGE])
                 extras.putString(ARG_KEY_REGIONAL_PREFERENCE, ARG_VALUE_NUMBERING_SYSTEM_SELECT)
             }
@@ -77,7 +79,10 @@ class NumberingSystemLocaleListApiFirstScreen :
             if (getNumberingSystemLocales(context).isNotEmpty()) {
                 Allowed
             } else {
-                Custom(R.string.numbering_system_screen_unavailable, stability = PreconditionStability.UNSTABLE)
+                Custom(
+                    R.string.numbering_system_screen_unavailable,
+                    stability = PreconditionStability.UNSTABLE,
+                )
             }
         }
 

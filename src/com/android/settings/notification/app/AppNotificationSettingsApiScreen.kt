@@ -55,8 +55,8 @@ class AppNotificationSettingsApiScreen :
                 type = InstalledPackageName,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
-                extras.putString(ARG_PACKAGE_NAME, keyParameters[ARG_PACKAGE_NAME])
+            prepareScreenExtras { extras ->
+                extras.putString(ARG_PACKAGE_NAME, parameters[ARG_PACKAGE_NAME])
             }
         }
 

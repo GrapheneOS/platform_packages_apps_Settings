@@ -34,7 +34,6 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
-import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlin.time.measureTimedValue
 
@@ -59,8 +58,8 @@ class AccountDetailApiScreen :
                 type = Accounts,
             )
 
-            prepareScreenExtras { keyParameters, extras ->
-                val accountName = keyParameters[ACCOUNT_NAME]
+            prepareScreenExtras { extras ->
+                val accountName = parameters[ACCOUNT_NAME]
                 val accounts = getAccountsAsUser(Process.myUserHandle())
                 accounts
                     .find { it.name == accountName }
@@ -69,7 +68,11 @@ class AccountDetailApiScreen :
                         extras.putString(KEY_ACCOUNT_TYPE, it.type)
                         extras.putParcelable(KEY_USER_HANDLE, Process.myUserHandle())
                         extras.putParcelable(EXTRA_USER, Process.myUserHandle())
-                    } ?: Custom("Can't find account with name $accountName", stability = PreconditionStability.UNSTABLE)
+                    }
+                    ?: Custom(
+                        "Can't find account with name $accountName",
+                        stability = PreconditionStability.UNSTABLE,
+                    )
             }
         }
 

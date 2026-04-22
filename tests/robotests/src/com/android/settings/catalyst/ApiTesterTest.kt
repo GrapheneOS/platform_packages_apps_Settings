@@ -332,9 +332,7 @@ class ApiTesterTest {
                             )
                         },
                 )
-                prepareScreenExtras { parameters, extras ->
-                    extras.putString("pkg", parameters["package"])
-                }
+                prepareScreenExtras { extras -> extras.putString("pkg", parameters["package"]) }
             }
             preference(
                 key = "preference_with_parameter_precondition",
