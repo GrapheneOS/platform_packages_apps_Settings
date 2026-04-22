@@ -233,4 +233,11 @@
     <declare-styleable name="TextReadingPreviewItem">
         <attr name="android:enabled" />
     </declare-styleable>
+
+    <declare-styleable name="RestrictedItem">
+        <!-- The user restriction on which the item disabled by admin state will be based on. -->
+        <attr name="userRestriction" format="string" />
+        <!-- If true then we can use enabled/disabled by admin strings for summary. -->
+        <attr name="useAdminDisabledSummary" format="boolean" />
+    </declare-styleable>
 </resources>
