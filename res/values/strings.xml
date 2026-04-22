@@ -15413,12 +15413,32 @@
     <!-- Light theme customization for Face Education lottie illustration. Not translatable. -->
     <string-array name="face_education_illustration" translatable="false">
         <item>.surfaceContainer:@sud_system_surface_container_light</item>
+        <item>.onSurface:@sud_system_on_surface_light</item>
+        <item>.surface:@sud_system_surface_light</item>
+        <item>.surfaceDim:@sud_system_surface_dim_light</item>
+        <item>.surfaceBright:@sud_system_surface_bright_light</item>
         <item>.primary:@sud_system_primary_light</item>
+        <item>.primaryFixed:@sud_system_primary_fixed_light</item>
         <item>.primaryContainer:@sud_system_primary_container_light</item>
-        <item>.outline:@sud_system_outline_light</item>
+        <item>.onPrimary:@sud_system_on_primary_light</item>
+        <item>.sContainerLowest:@sud_system_surface_container_lowest_light</item>
+        <item>.sContainerHigh:@sud_system_surface_container_high_light</item>
+        <item>.sContainerHighest:@sud_system_surface_container_highest_light</item>
+        <item>.secondary:@sud_system_secondary_light</item>
+        <item>.secondaryContainer:@sud_system_secondary_container_light</item>
+        <item>.onSecondary:@sud_system_on_secondary_light</item>
         <item>.onSecondaryContainer:@sud_system_on_secondary_container_light</item>
+        <item>.secondaryFixed:@sud_system_secondary_fixed_light</item>
+        <item>.onTertiary:@sud_system_on_tertiary_light</item>
         <item>.tertiary:@sud_system_tertiary_light</item>
+        <item>.tertiaryContainer:@sud_system_tertiary_container_light</item>
+        <item>.tertiaryFixed:@sud_system_tertiary_fixed_light</item>
+        <item>.tertiaryFixedDim:@sud_system_tertiary_fixed_dim_light</item>
         <item>.inversePrimary:@sud_system_primary_inverse_light</item>
+        <item>.inverseSurface:@sud_system_surface_inverse_light</item>
+        <item>.inverseOnSurface:@sud_system_on_surface_inverse_light</item>
+        <item>.outline:@sud_system_outline_light</item>
+        <item>.outlineVariant:@sud_system_outline_variant_light</item>
     </string-array>
 
     <!-- Title on issue card for Identity Check in Safety Center [CHAR LIMIT=NONE] -->
