@@ -18,21 +18,21 @@ package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
+import com.android.settings.accessibility.setupwizard.items.RestrictedSwitchItem
 import com.android.settings.display.AutoBrightnessScreen
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.SwitchItem
 
 /** Controller for the Auto-Brightness switch item in the Accessibility Setup Wizard. */
 class AutoBrightnessSwitchItemController(
     private val context: Context,
-    item: SwitchItem,
+    item: RestrictedSwitchItem,
     private val autoBrightnessDataStore: KeyValueStore = AutoBrightnessScreen().storage(context),
-) : BaseItemController<SwitchItem>(item) {
+) : RestrictedItemController<RestrictedSwitchItem>(item) {
 
     private var autoBrightnessObserver: KeyedObserver<String>? = null
 
-    override fun bindData(item: SwitchItem) {
+    override fun bindData(item: RestrictedSwitchItem) {
         item.isChecked = autoBrightnessDataStore.getBoolean(AutoBrightnessScreen.KEY) ?: false
         item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
@@ -47,6 +47,9 @@ class AutoBrightnessSwitchItemController(
             observer,
             context.mainExecutor,
         )
+
+        // Hide this option if restricted. Following the guidance in b/384620216.
+        targetItem.isVisible = !targetItem.isRestricted
     }
 
     override fun onStop() {
@@ -56,7 +59,7 @@ class AutoBrightnessSwitchItemController(
         }
     }
 
-    override fun onItemSelected(activity: FragmentActivity) {
+    override fun onAction(activity: FragmentActivity) {
         updateDataStore(!targetItem.isChecked)
     }
 

@@ -33,10 +33,12 @@
         settings:useAdminDisabledSummary="true"
         settings:userRestriction="no_config_brightness"/>
 
-    <SwitchItem
+    <com.android.settings.accessibility.setupwizard.items.RestrictedSwitchItem
         android:id="@+id/auto_brightness_in_suw"
         android:icon="@drawable/ic_suw_brightness_auto"
-        android:title="@string/auto_brightness_title" />
+        android:title="@string/auto_brightness_title"
+        settings:useAdminDisabledSummary="true"
+        settings:userRestriction="no_config_brightness"/>
 
     <Item
         android:id="@+id/color_inversion_in_suw"

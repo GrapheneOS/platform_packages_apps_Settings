@@ -5,7 +5,7 @@
  * you may not use this file except in compliance with the License.
  * You may obtain a copy of the License at
  *
- * http://www.apache.org/licenses/LICENSE-2.0
+ *      http://www.apache.org/licenses/LICENSE-2.0
  *
  * Unless required by applicable law or agreed to in writing, software
  * distributed under the License is distributed on an "AS IS" BASIS,
@@ -20,16 +20,20 @@ import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
 import com.android.settings.EmptySetupWizardActivity
+import com.android.settings.accessibility.setupwizard.items.RestrictedSwitchItem
+import com.android.settings.accessibility.setupwizard.items.restricted.PolicyResult
+import com.android.settings.accessibility.setupwizard.items.restricted.RestrictionPolicy
 import com.android.settings.display.AutoBrightnessScreen
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.SwitchItem
+import com.google.common.truth.Truth.assertThat
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.argumentCaptor
-import org.mockito.kotlin.atLeastOnce
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
@@ -44,18 +48,22 @@ class AutoBrightnessSwitchItemControllerTest {
 
     @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
 
-    private val mockSwitchItem = mock<SwitchItem>()
-    private val mockDataStore = mock<KeyValueStore>()
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val controller: AutoBrightnessSwitchItemController =
-        AutoBrightnessSwitchItemController(context, mockSwitchItem, mockDataStore)
+    private val item = RestrictedSwitchItem(context, null)
+    private val mockDataStore = mock<KeyValueStore>()
+    private lateinit var controller: AutoBrightnessSwitchItemController
+
+    @Before
+    fun setUp() {
+        controller = AutoBrightnessSwitchItemController(context, item, mockDataStore)
+    }
 
     @Test
     fun onStart_registersObserverWithCorrectKey() {
         controller.onStart()
 
-        verify(mockDataStore)
-            .addObserver(eq(AutoBrightnessScreen.KEY), any<KeyedObserver<String>>(), any())
+        val captor = argumentCaptor<KeyedObserver<String>>()
+        verify(mockDataStore).addObserver(eq(AutoBrightnessScreen.KEY), captor.capture(), any())
     }
 
     @Test
@@ -77,46 +85,76 @@ class AutoBrightnessSwitchItemControllerTest {
     }
 
     @Test
-    fun bindData_setsInitialSwitchStateFromDataStore() {
-        mockDataStore.stub { on { getBoolean(eq(AutoBrightnessScreen.KEY)) } doReturn true }
+    fun onStart_itemIsVisible() {
+        controller.onStart()
 
-        controller.bindData(mockSwitchItem)
-
-        verify(mockSwitchItem).isChecked = true
+        assertThat(item.isVisible()).isTrue()
     }
 
     @Test
-    fun onItemSelected_togglesSwitchState() {
-        activityScenarioRule.scenario.onActivity { activity ->
-            mockSwitchItem.stub { on { isChecked } doReturn false }
+    fun onStart_restricted_hidesItem() {
+        item.restrictionPolicy = RestrictionPolicy { PolicyResult(enforcedAdmin = EnforcedAdmin()) }
+        item.syncState(context)
+        controller.onStart()
 
+        assertThat(item.isVisible()).isFalse()
+    }
+
+    @Test
+    fun dataStoreChange_updatesItemIsChecked() {
+        val captor = argumentCaptor<KeyedObserver<String>>()
+        controller.onStart()
+        verify(mockDataStore).addObserver(eq(AutoBrightnessScreen.KEY), captor.capture(), any())
+
+        mockDataStore.stub { on { getBoolean(AutoBrightnessScreen.KEY) } doReturn true }
+        captor.firstValue.onKeyChanged(AutoBrightnessScreen.KEY, 1)
+
+        assertThat(item.isChecked).isTrue()
+    }
+
+    @Test
+    fun onItemSelected_togglesDataStore() {
+        mockDataStore.stub { on { getBoolean(AutoBrightnessScreen.KEY) } doReturn false }
+        item.isChecked = false
+
+        activityScenarioRule.scenario.onActivity { activity ->
             controller.onItemSelected(activity)
 
-            verify(mockDataStore).setBoolean(eq(AutoBrightnessScreen.KEY), eq(true))
+            verify(mockDataStore).setBoolean(AutoBrightnessScreen.KEY, true)
         }
     }
 
     @Test
-    fun dataStoreChange_triggersRebind() {
-        val captor = argumentCaptor<KeyedObserver<String>>()
-        controller.onStart()
-        verify(mockDataStore).addObserver(any(), captor.capture(), any())
+    fun onItemSelected_restricted_doesNotToggleDataStore() {
+        // Mock a restriction
+        item.restrictionPolicy = RestrictionPolicy { PolicyResult(enforcedAdmin = EnforcedAdmin()) }
+        item.syncState(context)
 
-        captor.firstValue.onKeyChanged(AutoBrightnessScreen.KEY, 0)
+        mockDataStore.stub { on { getBoolean(AutoBrightnessScreen.KEY) } doReturn false }
+        item.isChecked = false
 
-        verify(mockDataStore, atLeastOnce()).getBoolean(eq(AutoBrightnessScreen.KEY))
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller.onItemSelected(activity)
+
+            verify(mockDataStore, never()).setBoolean(any(), any())
+        }
     }
 
     @Test
-    fun switchToggle_updatesDataStore() {
-        val listenerCaptor = argumentCaptor<SwitchItem.OnCheckedChangeListener>()
+    fun onItemSelected_restrictedByEcm_doesNotToggleDataStore() {
+        // Mock an ECM restriction
+        item.restrictionPolicy = RestrictionPolicy {
+            PolicyResult(ecmIntent = android.content.Intent())
+        }
+        item.syncState(context)
 
-        controller.bindData(mockSwitchItem)
-        verify(mockSwitchItem).setOnCheckedChangeListener(listenerCaptor.capture())
+        mockDataStore.stub { on { getBoolean(AutoBrightnessScreen.KEY) } doReturn false }
+        item.isChecked = false
 
-        val capturedListener = listenerCaptor.firstValue
-        capturedListener.onCheckedChange(mockSwitchItem, true)
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller.onItemSelected(activity)
 
-        verify(mockDataStore).setBoolean(eq(AutoBrightnessScreen.KEY), eq(true))
+            verify(mockDataStore, never()).setBoolean(any(), any())
+        }
     }
 }
