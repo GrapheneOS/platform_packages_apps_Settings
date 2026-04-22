@@ -21,6 +21,7 @@ import android.nfc.NfcAdapter;
 
 import androidx.preference.TwoStatePreference;
 
+
 /**
  * NfcEnabler is a helper to manage the Nfc on/off checkbox preference. It turns on/off Nfc
  * and ensures the summary of the preference reflects the current state.
@@ -35,14 +36,15 @@ public class NfcEnabler extends BaseNfcEnabler {
 
     @Override
     protected void handleNfcStateChanged(int newState) {
+        final boolean isNfcAvailable = NfcPreferenceController.isNfcAvailable(mContext);
         switch (newState) {
             case NfcAdapter.STATE_OFF:
                 mPreference.setChecked(false);
-                mPreference.setEnabled(true);
+                mPreference.setEnabled(isNfcAvailable);
                 break;
             case NfcAdapter.STATE_ON:
                 mPreference.setChecked(true);
-                mPreference.setEnabled(true);
+                mPreference.setEnabled(isNfcAvailable);
                 break;
             case NfcAdapter.STATE_TURNING_ON:
                 mPreference.setChecked(true);
