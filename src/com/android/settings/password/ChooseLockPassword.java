@@ -76,6 +76,7 @@ import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityManager;
 import android.view.inputmethod.EditorInfo;
+import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
 import android.widget.ImeAwareEditText;
@@ -628,6 +629,9 @@ public class ChooseLockPassword extends SettingsActivity {
             // with the sides of the parent visually.
             ViewGroup container = view.findViewById(R.id.password_container);
             container.setOpticalInsets(Insets.NONE);
+            if (Flags.chooseLockPasswordKeyboardNavigation()) {
+                container.setFocusable(false);
+            }
 
             final FooterBarMixin mixin = mLayout.getMixin(FooterBarMixin.class);
             mixin.setSecondaryButton(
@@ -670,6 +674,9 @@ public class ChooseLockPassword extends SettingsActivity {
 
             mPasswordRestrictionView.setLayoutManager(new LinearLayoutManager(getActivity()));
             mPasswordRestrictionView.setAccessibilityLiveRegion(ACCESSIBILITY_LIVE_REGION_POLITE);
+            if (Flags.chooseLockPasswordKeyboardNavigation()) {
+                mPasswordRestrictionView.setFocusable(false);
+            }
             final TextInputLayout passwordEntryLayout = view.findViewById(
                     R.id.password_entry_layout);
             if (mIsExpressiveStyle && passwordEntryLayout != null) {
@@ -1157,6 +1164,31 @@ public class ChooseLockPassword extends SettingsActivity {
             setNextText(mUiStage.buttonText);
             mPasswordEntryInputDisabler.setInputEnabled(canInput);
             password.zeroize();
+
+            if (Flags.chooseLockPasswordKeyboardNavigation()) {
+                // Update focus chain for keyboard navigation
+                final FooterBarMixin mixin = mLayout.getMixin(FooterBarMixin.class);
+                if (mixin != null) {
+                    final Button secondaryButtonView = mixin.getSecondaryButtonView();
+                    final Button primaryButtonView = mixin.getPrimaryButtonView();
+                    if (secondaryButtonView != null
+                            && secondaryButtonView.getVisibility() == View.VISIBLE) {
+                        mPasswordEntry.setNextFocusForwardId(secondaryButtonView.getId());
+                    } else if (primaryButtonView != null
+                            && primaryButtonView.getVisibility() == View.VISIBLE
+                            && primaryButtonView.isEnabled()) {
+                        mPasswordEntry.setNextFocusForwardId(primaryButtonView.getId());
+                    } else {
+                        mPasswordEntry.setNextFocusForwardId(View.NO_ID);
+                    }
+                }
+
+                final View backButton = mLayout.findViewById(
+                        com.google.android.setupdesign.R.id.sud_floating_back_button);
+                if (backButton != null) {
+                    backButton.setNextFocusForwardId(mPasswordEntry.getId());
+                }
+            }
         }
 
         protected int toVisibility(boolean visibleOrGone) {

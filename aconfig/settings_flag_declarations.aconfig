@@ -63,3 +63,13 @@ flag {
     description: "Show the selected user info in user details settings."
     bug: "425578028"
 }
+
+flag {
+    name: "choose_lock_password_keyboard_navigation"
+    namespace: "biometrics_framework"
+    description: "Feature flag for keyboard navigation improvements in ChooseLockPassword."
+    bug: "450897139"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
