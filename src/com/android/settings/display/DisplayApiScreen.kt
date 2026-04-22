@@ -45,8 +45,7 @@ class DisplayApiScreen :
     ) {
     init {
         flag {
-            Flags.catalystMigration26q2() &&
-                com.android.server.display.feature.flags.Flags.displaySettingsApiScreenSupport()
+            Flags.catalystMigration26q2()
         }
 
         // exclude this screen from api result since the adjust brightness preference (and more)

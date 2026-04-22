@@ -48,8 +48,7 @@ class ColorModeApiScreen :
 
     init {
         flag {
-            Flags.catalystMigration26q2() &&
-                com.android.server.display.feature.flags.Flags.displaySettingsApiScreenSupport()
+            Flags.catalystMigration26q2()
         }
 
         preconditions(R.string.color_mode_preconditions) {

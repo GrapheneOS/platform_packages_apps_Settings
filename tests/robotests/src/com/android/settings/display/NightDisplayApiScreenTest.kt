@@ -25,7 +25,6 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.server.display.feature.flags.Flags.FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT
 import com.android.settings.display.NightDisplayApiScreen.Companion.NIGHT_DISPLAY_ACTIVATED_KEY
 import com.android.settings.display.NightDisplayApiScreen.Companion.NIGHT_DISPLAY_AUTO_MODE_KEY
 import com.android.settings.display.NightDisplayApiScreen.Companion.NIGHT_DISPLAY_CUSTOM_END_TIME_KEY
@@ -77,25 +76,23 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
 
     @Test
-    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_isNotNull() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_nightDisplayNotAvailable_fails() {
         NightDisplayTestUtils.setNightDisplayAvailable(false)
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
@@ -103,7 +100,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_nightDisplaySettingsBlocked_fails() {
         NightDisplayTestUtils.setNightDisplaySettingsBlocked(true)
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
@@ -111,7 +107,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getNightDisplayActivated_returnsSettingsValue() {
         colorDisplayManager.setNightDisplayActivated(false)
         assertThat(tester.get<Boolean>(NIGHT_DISPLAY_ACTIVATED_KEY)).isFalse()
@@ -121,7 +116,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayActivated_updatesSettings() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         tester.set(NIGHT_DISPLAY_ACTIVATED_KEY, false)
@@ -132,7 +126,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayActivated_missingPermission_fails() {
         shadowApplication.denyPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayActivated(true)
@@ -143,7 +136,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getNightDisplayTemperature_returnsSettingsValue() {
         colorDisplayManager.setNightDisplayActivated(true)
 
@@ -175,7 +167,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getNightDisplayTemperature_nightDisplayDeactivated_fails() {
         colorDisplayManager.setNightDisplayActivated(false)
         val failure =
@@ -186,7 +177,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayTemperature_updatesSettings() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayActivated(true)
@@ -216,7 +206,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayTemperature_missingPermission_fails() {
         shadowApplication.denyPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayActivated(true)
@@ -228,7 +217,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayTemperature_nightDisplayDeactivated_fails() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayActivated(false)
@@ -240,7 +228,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getNightDisplayAutoMode_returnsSettingsValue() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_DISABLED)
@@ -257,7 +244,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getNightDisplayAutoMode_missingPermission_fails() {
         shadowApplication.denyPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         assertFailsWith<MissingPermissionException> {
@@ -266,7 +252,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayAutoMode_updatesSettings() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         locationManager.setLocationEnabledForUser(true, context.getUser())
@@ -284,7 +269,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayAutoMode_twilightModeWithLocationOff_fails() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         locationManager.setLocationEnabledForUser(false, context.getUser())
@@ -297,7 +281,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayAutoMode_missingPermission_fails() {
         shadowApplication.denyPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_DISABLED)
@@ -309,7 +292,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getNightDisplayCustomTimes_returns24HoursFormattedValue() {
         Locale.setDefault(Locale.US) // Context locale is ignored for time formatting.
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_CUSTOM_TIME)
@@ -320,7 +302,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getNightDisplayCustomTimes_autoModeNotCustomTime_fails() {
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_DISABLED)
         assertFailsWith<InvalidPreferenceException> {
@@ -332,7 +313,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayCustomTimes_updatesSettings() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_CUSTOM_TIME)
@@ -345,7 +325,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayCustomTimes_missingPermission_fails() {
         shadowApplication.denyPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_CUSTOM_TIME)
@@ -358,7 +337,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayCustomTimes_autoModeNotCustomTime_fails() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_DISABLED)
@@ -371,7 +349,6 @@ class NightDisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setNightDisplayCustomTimes_invalidTime_fails() {
         shadowApplication.grantPermissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
         colorDisplayManager.setNightDisplayAutoMode(ColorDisplayManager.AUTO_MODE_CUSTOM_TIME)

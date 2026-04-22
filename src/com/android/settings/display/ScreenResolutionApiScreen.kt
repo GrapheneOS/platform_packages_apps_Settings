@@ -46,8 +46,7 @@ class ScreenResolutionApiScreen :
     ) {
     init {
         flag {
-            Flags.catalystMigration26q2() &&
-                com.android.server.display.feature.flags.Flags.displaySettingsApiScreenSupport()
+            Flags.catalystMigration26q2()
         }
         preconditions(R.string.screen_resolution_preconditions) {
             if (context.checkSupportedResolutions()) {

@@ -26,7 +26,6 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.view.Display
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.server.display.feature.flags.Flags.FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT
 import com.android.settings.display.ScreenResolutionApiScreen.Companion.PREFERENCE_KEY
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
 import com.android.settings.testutils.shadow.ShadowDisplay
@@ -68,19 +67,18 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
 
     @Test
-    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_notEnoughModes_throwsException() {
         // This overrides the modes set in setUp()
         ShadowDisplayManager.setSupportedModes(Display.DEFAULT_DISPLAY, modeHigh)
@@ -89,13 +87,11 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_enoughModes_isNotNull() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getPreference_whenHighRes_returnsHigh() {
         defaultDisplay.setUserPreferredDisplayMode(modeHigh)
 
@@ -104,7 +100,6 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getPreference_whenFullRes_returnsFull() {
         defaultDisplay.setUserPreferredDisplayMode(modeFull)
 
@@ -113,7 +108,6 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setPreference_toFullRes_setsFullMode() {
         // Start with HIGH resolution
         defaultDisplay.setUserPreferredDisplayMode(modeHigh)
@@ -125,7 +119,6 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setPreference_toHighRes_setsHighMode() {
         // Start with FULL resolution
         defaultDisplay.setUserPreferredDisplayMode(modeFull)
@@ -137,7 +130,6 @@ class ScreenResolutionApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setPreference_noPermission_throwsException() {
         defaultDisplay.setUserPreferredDisplayMode(modeFull)
         shadowApplication.denyPermissions(MODIFY_USER_PREFERRED_DISPLAY_MODE)

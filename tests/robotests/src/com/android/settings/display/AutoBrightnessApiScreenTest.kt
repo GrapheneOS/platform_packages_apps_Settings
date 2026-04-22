@@ -26,7 +26,6 @@ import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.internal.R
-import com.android.server.display.feature.flags.Flags.FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowUserManager
@@ -62,19 +61,18 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
 
     @Test
-    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_preconditionNotMet_isNull() {
         SettingsShadowResources.overrideResource(
             R.bool.config_automatic_brightness_available,
@@ -85,14 +83,13 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_preconditionMet_isNotNull() {
 
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getSetting_manualMode() {
         Settings.System.putInt(
             context.contentResolver,
@@ -107,7 +104,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getSetting_automaticMode() {
 
         Settings.System.putInt(
@@ -120,7 +117,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun setSetting_manualMode() {
         val isAutomatic = false
 
@@ -138,7 +135,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun setSetting_automaticMode() {
         val isAutomatic = true
 
@@ -156,7 +153,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun autoBrightnessConfigDisabled_throwsException() {
         SettingsShadowResources.overrideResource(
             R.bool.config_automatic_brightness_available,
@@ -176,7 +173,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun userRestrictionDisallowConfigBrightness_set_throwsException() {
         shadowUserManager.addBaseUserRestriction(UserManager.DISALLOW_CONFIG_BRIGHTNESS)
 
@@ -187,7 +184,7 @@ class AutoBrightnessApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun setSetting_failPermission() {
         shadowApplication.denyPermissions(WRITE_SETTINGS)
         val isAutomatic = true

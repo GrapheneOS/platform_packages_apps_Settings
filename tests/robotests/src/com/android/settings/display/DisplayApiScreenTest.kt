@@ -25,7 +25,6 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.view.Display
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.server.display.feature.flags.Flags.FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT
 import com.android.settings.R
 import com.android.settings.display.DisplayApiScreen.Companion.BRIGHTNESS_LEVEL_KEY
 import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q2
@@ -64,25 +63,23 @@ class DisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
 
     @Test
-    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
+    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_flagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_isNotNull() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getLaunchIntent_topLevelDisplayNotAvailable_fails() {
         setShowTopLevelDisplaySettings(false)
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
@@ -90,7 +87,6 @@ class DisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun getBrightnessLevel_returnsSettingsValue() {
         setDefaultDisplayBrightnessPercentage(0.0f)
         assertThat(tester.get<Int>(BRIGHTNESS_LEVEL_KEY)).isEqualTo(0)
@@ -103,7 +99,6 @@ class DisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setBrightnessLevel_updatesSettings() {
         shadowApplication.grantPermissions(WRITE_SETTINGS)
         tester.set(BRIGHTNESS_LEVEL_KEY, 0)
@@ -117,7 +112,6 @@ class DisplayApiScreenTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISPLAY_SETTINGS_API_SCREEN_SUPPORT)
     fun setBrightnessLevel_missingPermission_fails() {
         shadowApplication.denyPermissions(WRITE_SETTINGS)
         setDefaultDisplayBrightnessPercentage(0.0f)

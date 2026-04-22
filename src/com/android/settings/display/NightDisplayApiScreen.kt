@@ -51,8 +51,7 @@ class NightDisplayApiScreen :
     ) {
     init {
         flag {
-            Flags.catalystMigration26q2() &&
-                com.android.server.display.feature.flags.Flags.displaySettingsApiScreenSupport()
+            Flags.catalystMigration26q2()
         }
 
         preconditions(R.string.night_display_preconditions) {
