@@ -14,3 +14,11 @@ flag {
   description: "Flag for core migrations in 26Q3"
   bug: "491062278"
 }
+
+
+flag {
+  name: "catalyst_migration_26q4"
+  namespace: "android_settings"
+  description: "Flag for core migrations in 26Q4"
+  bug: "483615178"
+}
