@@ -20,33 +20,30 @@ import android.accessibilityservice.AccessibilityServiceInfo
 import android.accessibilityservice.AccessibilityShortcutInfo
 import android.app.settings.SettingsEnums
 import android.content.ComponentName
+import android.content.Context
 import android.content.pm.ActivityInfo
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
 import android.view.accessibility.AccessibilityManager
-import androidx.fragment.app.testing.FragmentScenario
-import androidx.lifecycle.Lifecycle
-import androidx.preference.PreferenceFragmentCompat
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.extensions.getFeatureName
 import com.android.settings.accessibility.extensions.toParameterString
 import com.android.settings.accessibility.shortcuts.EditShortcutsPreferenceFragment
 import com.android.settings.accessibility.shortcuts.ui.EditShortcutsScreen.Companion.FEATURE_SHORTCUT_TITLE_MAP
 import com.android.settings.testutils.AccessibilityTestUtils
-import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settingslib.metadata.CatalystFlagProvider
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
-import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
@@ -54,13 +51,18 @@ import org.mockito.kotlin.whenever
 import org.robolectric.shadow.api.Shadow
 
 /** Tests for [EditShortcutsScreen]. */
-class EditShortcutsScreenTest : SettingsCatalystTestCase() {
-    @get:Rule val settingStoreRule = SettingsStoreRule()
+@RunWith(AndroidJUnit4::class)
+class EditShortcutsScreenTest {
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val preferenceScreenCreator: EditShortcutsScreen by lazy {
+        if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
+            EditShortcutsScreen(keyParameters)
+        } else {
+            EditShortcutsScreen(arguments)
+        }
+    }
     private val a11yManager: ShadowAccessibilityManager =
         Shadow.extract(appContext.getSystemService(AccessibilityManager::class.java))
-
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_EDIT_SHORTCUTS
 
     private val arguments =
         Bundle().apply {
@@ -85,31 +87,10 @@ class EditShortcutsScreenTest : SettingsCatalystTestCase() {
         originalProvider = CatalystFlagProviderFactory.getInstance()
     }
 
-    override val preferenceScreenCreator: EditShortcutsScreen by lazy {
-        if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
-            EditShortcutsScreen(keyParameters)
-        } else {
-            EditShortcutsScreen(arguments)
-        }
-    }
-
     @After
     fun cleanUp() {
         AccessibilityRepositoryProvider.resetInstanceForTesting()
         CatalystFlagProviderFactory.setProvider(originalProvider)
-    }
-
-    override fun migration() {
-        // Skip running this migration test, which compares the legacy screen and the migrated
-        // screen, because:
-        // Verified the test locally, the test failed for reasons below:
-        // 1. PreferenceScreen title is set for migrated screen; this won't be an actual issue.
-        // We've verified the title screen title is expected one in the test in this test class.
-        // 2. Items are marked as not persistent in xml, while it's persistent in catalyst. This is
-        // expected.
-        // 3. Summary text is not setup in the legacy PreferenceController is the Preference is not
-        // visible, while the summary text is always set up even if the preference is invisible.
-        // This is expected and not causing actual issue.
     }
 
     @Test
@@ -234,13 +215,6 @@ class EditShortcutsScreenTest : SettingsCatalystTestCase() {
         whenever(mockInfo.activityInfo).thenReturn(activityInfo)
         whenever(mockInfo.loadSummary(any())).thenReturn(DEFAULT_SUMMARY)
         return mockInfo
-    }
-
-    override fun launchFragmentScenario(
-        fragmentClass: Class<PreferenceFragmentCompat>
-    ): FragmentScenario<PreferenceFragmentCompat> {
-        return FragmentScenario.launch(fragmentClass, arguments)
-            .moveToState(Lifecycle.State.RESUMED)
     }
 
     companion object {
