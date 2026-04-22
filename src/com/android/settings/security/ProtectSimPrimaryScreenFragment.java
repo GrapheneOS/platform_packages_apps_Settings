@@ -22,8 +22,10 @@ import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.text.TextUtils;
 import android.util.Log;
+import android.view.View;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.PreferenceCategory;
 
@@ -33,10 +35,12 @@ import com.android.settings.network.telephony.ConvertToEsimPreferenceController;
 import java.util.List;
 
 /**
- * Fragment for showing the PrimarySwitchPreference toggle for toggling SIM protection
- * (in general) on/off.
+ * Fragment for showing the PrimarySwitchPreference toggle for toggling SIM protection (in general)
+ * on/off.
  */
 public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
+
+    private static final String TAG = "ProtectSimPrimaryFrag";
 
     // Must match the preference category IDs in res/xml/automatic_sim_lock_protection_settings.xml.
     private static final String SIM_PREFERENCE_CATEGORY_KEY = "category_sim_card_slot_";
@@ -81,6 +85,15 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
                 use(ConvertToEsimPreferenceController.class);
         if (convertToEsimController != null) {
             convertToEsimController.init(subId, this);
+        }
+    }
+
+    @Override
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+
+        for (ChangeSimPinPreferenceController controller : mChangePinControllers) {
+            controller.setupObservers(getViewLifecycleOwner());
         }
     }
 
@@ -167,7 +180,6 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
         }
 
         // 3. Fallback title if info is null, or both names are unavailable
-        return getContext().getResources().getString(R.string.sim_editor_title,
-                slotIndex + 1);
+        return getContext().getResources().getString(R.string.sim_editor_title, slotIndex + 1);
     }
 }
