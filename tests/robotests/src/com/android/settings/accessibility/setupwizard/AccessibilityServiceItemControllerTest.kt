@@ -25,8 +25,9 @@ import com.android.settings.EmptySetupWizardActivity
 import com.android.settings.R
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.data.ServiceData
+import com.android.settings.accessibility.setupwizard.items.RestrictedItem
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
-import com.google.android.setupdesign.items.Item
+import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.MutableStateFlow
 import org.junit.After
@@ -34,17 +35,19 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowLooper
 
 /** Tests for [AccessibilityServiceItemController]. */
 @RunWith(RobolectricTestRunner::class)
+@Config(shadows = [ShadowRestrictedLockUtilsInternal::class])
 class AccessibilityServiceItemControllerTest {
 
     @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
-    private val item = Item()
+    private val item = RestrictedItem(appContext, null)
     private val serviceDataFlow = MutableStateFlow<ServiceData?>(null)
     private val controller: AccessibilityServiceItemController =
         AccessibilityServiceItemController(appContext, item, TEST_COMPONENT_NAME, serviceDataFlow)
@@ -52,6 +55,7 @@ class AccessibilityServiceItemControllerTest {
     @After
     fun cleanUp() {
         AccessibilityRepositoryProvider.resetInstanceForTesting()
+        ShadowRestrictedLockUtilsInternal.reset()
     }
 
     @Test
@@ -71,6 +75,26 @@ class AccessibilityServiceItemControllerTest {
         ShadowLooper.idleMainLooper()
 
         assertThat(item.isVisible).isFalse()
+    }
+
+    @Test
+    fun onStart_restrictedByAdmin_itemIsDisabled() {
+        ShadowRestrictedLockUtilsInternal.setAccessibilityServiceRestricted(true)
+
+        controller.onStart()
+
+        assertThat(item.isRestricted).isTrue()
+        assertThat(item.isEnabled).isFalse()
+    }
+
+    @Test
+    fun onStart_restrictedByEcm_itemIsDisabled() {
+        ShadowRestrictedLockUtilsInternal.setEcmRestrictedPkgs("com.test")
+
+        controller.onStart()
+
+        assertThat(item.isRestricted).isTrue()
+        assertThat(item.isEnabled).isFalse()
     }
 
     @Test

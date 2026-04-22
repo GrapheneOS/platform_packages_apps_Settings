@@ -44,7 +44,7 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             val context = requireContext()
             val screenReaderCompString =
                 context.getString(com.android.internal.R.string.config_defaultAccessibilityService)
-            findItem<Item>(adapter, R.id.screen_reader_in_suw)?.let {
+            findItem<RestrictedItem>(adapter, R.id.screen_reader_in_suw)?.let {
                 put(
                     R.id.screen_reader_in_suw,
                     AccessibilityServiceItemController(
@@ -57,7 +57,7 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             }
             val selectToSpeakCompString =
                 context.getString(com.android.internal.R.string.config_defaultSelectToSpeakService)
-            findItem<Item>(adapter, R.id.select_to_speak_in_suw)?.let {
+            findItem<RestrictedItem>(adapter, R.id.select_to_speak_in_suw)?.let {
                 put(
                     R.id.select_to_speak_in_suw,
                     AccessibilityServiceItemController(

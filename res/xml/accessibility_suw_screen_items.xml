@@ -52,11 +52,13 @@
         android:title="@string/accessibility_screen_magnification_title"
         android:summary="@string/accessibility_preference_magnification_summary"/>
 
-    <Item
+    <com.android.settings.accessibility.setupwizard.items.RestrictedItem
         android:id="@+id/select_to_speak_in_suw"
+        settings:useAdminDisabledSummary="true"
         android:summary="@string/select_to_speak_summary"/>
 
-    <Item
+    <com.android.settings.accessibility.setupwizard.items.RestrictedItem
         android:id="@+id/screen_reader_in_suw"
+        settings:useAdminDisabledSummary="true"
         android:summary="@string/talkback_summary"/>
 </ItemGroup>
