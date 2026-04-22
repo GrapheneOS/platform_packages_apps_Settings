@@ -189,28 +189,6 @@ public class AutoManagedSimPinHelperTest {
     }
 
     @Test
-    public void getSubIdForFirstPhysicalSimSlot_defaultSimSlotIndex() {
-        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
-        subscriptionInfoList.add(mESimSubscriptionInfo);
-
-        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
-        assertThat(mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot()).isEqualTo(
-                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
-    }
-
-    @Test
-    public void getSubIdForFirstPhysicalSimSlot_validSlot() {
-        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
-        subscriptionInfoList.add(mPSimSubscriptionInfo);
-
-        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
-        when(mSubscriptionManager.getEnabledSubscriptionId(eq(PSIM_SLOT_INDEX))).thenReturn(
-                mPSimSubscriptionInfo.getSubscriptionId());
-        assertThat(mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot()).isEqualTo(
-                mPSimSubscriptionInfo.getSubscriptionId());
-    }
-
-    @Test
     public void getSubscriptionIdForSlot_negativeIndex_returnsInvalid() {
         List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
         subscriptionInfoList.add(mPSimSubscriptionInfo);

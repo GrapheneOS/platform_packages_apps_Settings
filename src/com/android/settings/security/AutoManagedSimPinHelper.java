@@ -139,15 +139,6 @@ class AutoManagedSimPinHelper {
         return SubscriptionManager.DEFAULT_SIM_SLOT_INDEX;
     }
 
-    public int getSubIdForFirstPhysicalSimSlot() {
-        int firstSimSlot = getFirstPhysicalSimSlot();
-        if (firstSimSlot == SubscriptionManager.DEFAULT_SIM_SLOT_INDEX) {
-            return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
-        }
-
-        return mSubscriptionManager.getEnabledSubscriptionId(firstSimSlot);
-    }
-
     /**
      * Returns an array of active slots, without duplicates, ordered by priority:
      * Physical SIMs (sorted by slot index), followed by eSIMs.

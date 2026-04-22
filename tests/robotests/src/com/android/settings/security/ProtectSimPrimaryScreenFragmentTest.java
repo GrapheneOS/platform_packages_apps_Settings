@@ -28,6 +28,7 @@ import static org.mockito.Mockito.when;
 import android.content.Context;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyManager;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
@@ -58,6 +59,8 @@ public class ProtectSimPrimaryScreenFragmentTest {
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
     @Mock
     private SubscriptionManager mSubscriptionManager;
+    @Mock
+    private TelephonyManager mTelephonyManager;
 
     @Before
     public void setUp() {
@@ -66,7 +69,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
         mFragment = spy(new TestFragment());
         doReturn(mContext).when(mFragment).getContext();
         when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
-        mFragment.setAutoManagedSimPinHelperForTesting(mAutoManagedSimPinHelper);
+        when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
+        when(mTelephonyManager.createForSubscriptionId(any(Integer.class)))
+                .thenReturn(mTelephonyManager);
         FakeFeatureFactory.setupForTest();
     }
 
@@ -92,16 +97,32 @@ public class ProtectSimPrimaryScreenFragmentTest {
         changeControllers.add(changeController0);
         changeControllers.add(changeController1);
 
+        List<ConvertToEsimPreferenceController> convertControllers = new ArrayList<>();
+        ConvertToEsimPreferenceController convertController0 =
+                mock(ConvertToEsimPreferenceController.class);
+        when(convertController0.getPreferenceKey()).thenReturn("esim_conversion_0");
+        ConvertToEsimPreferenceController convertController1 =
+                mock(ConvertToEsimPreferenceController.class);
+        when(convertController1.getPreferenceKey()).thenReturn("esim_conversion_1");
+        convertControllers.add(convertController0);
+        convertControllers.add(convertController1);
+
         doReturn(toggleControllers).when(mFragment).useAll(SimPinProtectionToggleController.class);
         doReturn(changeControllers).when(mFragment).useAll(ChangeSimPinPreferenceController.class);
-        doReturn(null).when(mFragment).use(ConvertToEsimPreferenceController.class);
+        doReturn(convertControllers).when(mFragment)
+                .useAll(ConvertToEsimPreferenceController.class);
 
-        mFragment.onAttach(mContext);
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(0)).thenReturn(10);
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(1)).thenReturn(11);
+
+        mFragment.onAttach(mContext, mAutoManagedSimPinHelper);
 
         verify(controller0).init(0, mFragment);
         verify(controller1).init(1, mFragment);
         verify(changeController0).init(0, mFragment);
         verify(changeController1).init(1, mFragment);
+        verify(convertController0).init(10, mFragment);
+        verify(convertController1).init(11, mFragment);
     }
 
     @Test
@@ -112,9 +133,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     public void onResume_shouldInitSlotHeadersWithCarrierName() {
-        doReturn(new ArrayList<>()).when(mFragment).useAll(any());
-        mFragment.onAttach(mContext);
-        mFragment.setAutoManagedSimPinHelperForTesting(mAutoManagedSimPinHelper);
+        mFragment.onAttach(mContext, mAutoManagedSimPinHelper);
 
         PreferenceCategory category0 = new PreferenceCategory(mContext);
         PreferenceCategory category1 = new PreferenceCategory(mContext);
@@ -141,9 +160,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     public void onResume_noActiveSlots_shouldHideHeaders() {
-        doReturn(new ArrayList<>()).when(mFragment).useAll(any());
-        mFragment.onAttach(mContext);
-        mFragment.setAutoManagedSimPinHelperForTesting(mAutoManagedSimPinHelper);
+        mFragment.onAttach(mContext, mAutoManagedSimPinHelper);
 
         PreferenceCategory category0 = new PreferenceCategory(mContext);
 
