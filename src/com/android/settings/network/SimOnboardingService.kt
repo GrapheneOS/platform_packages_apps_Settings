@@ -193,8 +193,11 @@ class SimOnboardingService {
     fun getSelectableSubscriptionInfoList(): List<SubscriptionInfo> {
         var list: MutableList<SubscriptionInfo> = mutableListOf()
         list.addAll(activeSubInfoList)
-        if (!list.contains(targetSubInfo)) {
-            targetSubInfo?.let { list.add(it) }
+        if (
+            targetSubInfo != null &&
+                list.none { it.subscriptionId == targetSubInfo?.subscriptionId }
+        ) {
+            list.add(targetSubInfo!!)
         }
 
         return list.toList()
@@ -242,7 +245,9 @@ class SimOnboardingService {
     fun addCurrentItemForSelectedSim() {
         if (userSelectedSubInfoList.size < getActiveModemCount) {
             userSelectedSubInfoList.addAll(
-                activeSubInfoList.filter { !userSelectedSubInfoList.contains(it) }
+                activeSubInfoList.filter { info ->
+                    userSelectedSubInfoList.none { it.subscriptionId == info.subscriptionId }
+                }
             )
             Log.d(
                 TAG,
@@ -252,15 +257,13 @@ class SimOnboardingService {
     }
 
     fun addItemForSelectedSim(selectedSubInfo: SubscriptionInfo) {
-        if (!userSelectedSubInfoList.contains(selectedSubInfo)) {
+        if (userSelectedSubInfoList.none { it.subscriptionId == selectedSubInfo.subscriptionId }) {
             userSelectedSubInfoList.add(selectedSubInfo)
         }
     }
 
     fun removeItemForSelectedSim(selectedSubInfo: SubscriptionInfo) {
-        if (userSelectedSubInfoList.contains(selectedSubInfo)) {
-            userSelectedSubInfoList.remove(selectedSubInfo)
-        }
+        userSelectedSubInfoList.removeIf { it.subscriptionId == selectedSubInfo.subscriptionId }
     }
 
     /**
@@ -268,7 +271,9 @@ class SimOnboardingService {
      * return Null, then no subscriptionInfo will be removed in the slot.
      */
     fun getRemovedSim(): SubscriptionInfo? {
-        return activeSubInfoList.find { !userSelectedSubInfoList.contains(it) }
+        return activeSubInfoList.find { info ->
+            userSelectedSubInfoList.none { it.subscriptionId == info.subscriptionId }
+        }
     }
 
     fun handleTogglePsimAction() {

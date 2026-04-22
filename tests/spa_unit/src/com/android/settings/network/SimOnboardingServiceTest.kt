@@ -193,6 +193,106 @@ class SimOnboardingServiceTest {
         assertThat(simOnboardingService.isDsdsConditionSatisfied()).isFalse()
     }
 
+    @Test
+    fun getSelectableSubscriptionInfoList_targetSubIsAlreadyInActiveListButDifferentObject_returnOneItem() {
+        val targetSubInfoWithSameId = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Different Name")
+        }.build()
+        simOnboardingService.activeSubInfoList = listOf(SUB_INFO_1)
+        simOnboardingService.targetSubInfo = targetSubInfoWithSameId
+
+        val result = simOnboardingService.getSelectableSubscriptionInfoList()
+
+        assertThat(result).hasSize(1)
+        assertThat(result[0].subscriptionId).isEqualTo(SUB_ID_1)
+    }
+
+    @Test
+    fun getRemovedSim_differentObjectInstancesWithSameId_returnsNull() {
+        val activeSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Active Sub")
+        }.build()
+        val selectedSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Selected Sub")
+        }.build()
+        simOnboardingService.activeSubInfoList = listOf(activeSubInfo)
+        simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
+
+        val result = simOnboardingService.getRemovedSim()
+
+        assertThat(result).isNull()
+    }
+
+    @Test
+    fun getRemovedSim_idNotPresentInSelectedList_returnsInfo() {
+        simOnboardingService.activeSubInfoList = listOf(SUB_INFO_1, SUB_INFO_2)
+        simOnboardingService.userSelectedSubInfoList = mutableListOf(SUB_INFO_1)
+
+        val result = simOnboardingService.getRemovedSim()
+
+        assertThat(result?.subscriptionId).isEqualTo(SUB_ID_2)
+    }
+
+    @Test
+    fun addItemForSelectedSim_differentObjectInstanceWithSameId_doesNotDuplicate() {
+        val selectedSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Original")
+        }.build()
+        val duplicateSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Duplicate")
+        }.build()
+        simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
+
+        simOnboardingService.addItemForSelectedSim(duplicateSubInfo)
+
+        assertThat(simOnboardingService.userSelectedSubInfoList).hasSize(1)
+        assertThat(simOnboardingService.userSelectedSubInfoList[0].subscriptionId).isEqualTo(SUB_ID_1)
+    }
+
+    @Test
+    fun removeItemForSelectedSim_differentObjectInstanceWithSameId_removesItem() {
+        val selectedSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Original")
+        }.build()
+        val removeSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Remove")
+        }.build()
+        simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
+
+        simOnboardingService.removeItemForSelectedSim(removeSubInfo)
+
+        assertThat(simOnboardingService.userSelectedSubInfoList).isEmpty()
+    }
+
+    @Test
+    fun addCurrentItemForSelectedSim_differentObjectInstanceWithSameId_doesNotDuplicate() {
+        val activeSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Active")
+        }.build()
+        val selectedSubInfo = SubscriptionInfo.Builder().apply {
+            setId(SUB_ID_1)
+            setDisplayName("Selected")
+        }.build()
+        simOnboardingService.activeSubInfoList = listOf(activeSubInfo)
+        simOnboardingService.userSelectedSubInfoList = mutableListOf(selectedSubInfo)
+        mockTelephonyManager.stub {
+            on { activeModemCount } doReturn 2
+        }
+
+        simOnboardingService.addCurrentItemForSelectedSim()
+
+        assertThat(simOnboardingService.userSelectedSubInfoList).hasSize(1)
+        assertThat(simOnboardingService.userSelectedSubInfoList[0].subscriptionId).isEqualTo(SUB_ID_1)
+    }
+
     private companion object {
         const val SUB_ID_1 = 1
         const val SUB_ID_2 = 2
