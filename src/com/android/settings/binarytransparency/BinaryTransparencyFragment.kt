@@ -30,6 +30,9 @@ import com.android.settings.R
 import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInformation
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settingslib.widget.FooterPreference
+import com.google.gson.Gson
+import java.net.HttpURLConnection
+import java.net.URL
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -91,18 +94,66 @@ class BinaryTransparencyFragment() : DashboardFragment() {
             return emptyMap<AttestedBuildInformation, String?>()
         }
 
-        return AttestationUtils.extractBuildInformation(certs)
+        val buildInformation = AttestationUtils.extractBuildInformation(certs)
+
+        val vbmetaDigest = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY]
+        val info = getBuildInformationFromNetwork(vbmetaDigest)
+        if (info.isNotEmpty()) {
+            val mutableMap = mutableMapOf<String, String>()
+            val mapping: Map<String, String> =
+                try {
+                    Gson().fromJson(info, mutableMap::class.java)
+                } catch (e: Exception) {
+                    Log.e(TAG, "Failed to parse server response", e)
+                    mutableMap
+                }
+            if (mapping.containsKey("distributionLevel")) {
+                expandableInformation[BUILD_PREVALENCE_KEY] =
+                    mapping["distributionLevel"] == "DISTRIBUTION_LEVEL_LARGE"
+            }
+            if (mapping.containsKey("certifiedBuild")) {
+                expandableInformation[CERTIFIED_BUILD_KEY] =
+                    mapping["certifiedBuild"] == "APPROVED_BUILD"
+            }
+        }
+
+        return buildInformation
+    }
+
+    private suspend fun getBuildInformationFromNetwork(vbmetaDigest: String?): String {
+        if (vbmetaDigest == null) {
+            Log.e(TAG, "vbmetaDigest is null")
+            return ""
+        }
+        val url =
+            Uri.parse(BINARY_TRANSPARENCY_API_URL)
+                .buildUpon()
+                .appendEncodedPath(BINARY_TRANSPARENCY_API_PATH)
+                .appendPath(vbmetaDigest)
+                .build()
+        Log.i(TAG, "url: $url")
+        return readFromNetwork(url.toString())
+    }
+
+    private suspend fun readFromNetwork(url: String): String {
+        val connection = URL(url).openConnection() as HttpURLConnection
+        connection.connectTimeout = 2000
+        connection.readTimeout = 2000
+        connection.requestMethod = "GET"
+        connection.connect()
+        return if (connection.responseCode == HttpURLConnection.HTTP_OK) {
+            connection.inputStream.bufferedReader().use { it.readText() }
+        } else {
+            Log.e(TAG, "Failed to read from network, response code: ${connection.responseCode}")
+            ""
+        }
     }
 
     private suspend fun displayBuildInformation(
         buildInformation: Map<AttestedBuildInformation, String?>
     ) {
         withStarted {
-            val vbmetaDigest = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY]
-
-            // TODO(b/498739337): fetchBuildInformation(vbmetaDigest) from the server.
             val bootloaderLocked = buildInformation[AttestedBuildInformation.BOOTLOADER_LOCKED_KEY]
-
             if (bootloaderLocked != null) {
                 expandableInformation[BOOTLOADER_LOCKED_KEY] = bootloaderLocked.toBoolean()
             }
@@ -158,8 +209,9 @@ class BinaryTransparencyFragment() : DashboardFragment() {
     companion object {
         private const val TAG = "BinaryTransparencyFragment"
         private const val VERIFIER_WEB_SERVICE_URL = ""
-        private const val BINARY_TRANSPARENCY_API_URL = ""
-        private const val BINARY_TRANSPARENCY_API_PATH = "/v1:fetchBuildInformation/vbmeta/"
+        private const val BINARY_TRANSPARENCY_API_URL =
+            "https://androidbinarytransparency.googleapis.com"
+        private const val BINARY_TRANSPARENCY_API_PATH = "v1:fetchBuildInformation/vbmeta"
         private const val DEVICE_INFO_PREFERENCE_KEY = "abt_device_information_preference"
         private const val FOOTER_PREFERENCE_KEY = "abt_footer_preference_key"
 

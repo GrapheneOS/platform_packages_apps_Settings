@@ -73,11 +73,6 @@ class BinaryTransparencyFragmentTest {
         screen =
             preferenceManager.inflateFromResource(context, R.xml.binary_transparency_screen, null)
 
-        for (i in 0 until screen.preferenceCount) {
-            val preference = screen.getPreference(i)
-            println("preference: ${preference.key}")
-        }
-
         assertThat(screen.preferenceCount).isGreaterThan(3)
 
         val expandableCategory =

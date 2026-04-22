@@ -60,8 +60,8 @@ class ExpandableOptionsPreferenceControllerTest {
         controller.setExpandableInformation(emptyMap())
         controller.displayPreference(preferenceScreen)
 
-        // With empty map, only BOOTLOADER_LOCKED and ROOT_ACCESS should be added with default info
-        assertThat(preferenceCategory.preferenceCount).isEqualTo(2)
+        // With empty map, we should have all options with default info except certified build
+        assertThat(preferenceCategory.preferenceCount).isEqualTo(3)
 
         val bootloaderPreference =
             preferenceCategory.findPreference<Preference>(
@@ -77,6 +77,14 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         assertThat(rootAccessPreference).isNotNull()
         assertThat(rootAccessPreference?.summary)
+            .isEqualTo(context.getString(R.string.abt_device_no_information_available))
+
+        val buildPrevalencePreference =
+            preferenceCategory.findPreference<Preference>(
+                BinaryTransparencyFragment.BUILD_PREVALENCE_KEY
+            )
+        assertThat(buildPrevalencePreference).isNotNull()
+        assertThat(buildPrevalencePreference?.summary)
             .isEqualTo(context.getString(R.string.abt_device_no_information_available))
     }
 
