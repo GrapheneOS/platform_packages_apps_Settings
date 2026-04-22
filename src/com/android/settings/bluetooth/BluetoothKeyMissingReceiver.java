@@ -34,7 +34,6 @@ import android.widget.Toast;
 import androidx.core.app.NotificationCompat;
 
 import com.android.settings.R;
-import com.android.settings.flags.Flags;
 import com.android.settingslib.bluetooth.BluetoothUtils;
 
 /**
@@ -50,9 +49,6 @@ public final class BluetoothKeyMissingReceiver extends BroadcastReceiver {
 
     @Override
     public void onReceive(Context context, Intent intent) {
-        if (!Flags.enableBluetoothKeyMissingDialog()) {
-            return;
-        }
         String action = intent.getAction();
         if (action == null) {
             return;
