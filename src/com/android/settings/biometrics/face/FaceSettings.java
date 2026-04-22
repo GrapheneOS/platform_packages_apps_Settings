@@ -50,8 +50,10 @@ import com.android.settings.SettingsActivity;
 import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.biometrics.BiometricUtils;
+import com.android.settings.biometrics.BiometricsOnboardingProto;
 import com.android.settings.biometrics.GatekeeperPasswordProvider;
 import com.android.settings.biometrics.IdentityCheckBiometricErrorDialog;
+import com.android.settings.biometrics.metrics.BiometricsLogger;
 import com.android.settings.core.SettingsBaseActivity;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.flags.Flags;
@@ -134,6 +136,15 @@ public class FaceSettings extends DashboardFragment {
 
         // Hide the "remove" button and show the "set up face authentication" button.
         updateFaceAddAndRemovePreference(false);
+
+        final BiometricsLogger logger = FeatureFactory.getFeatureFactory()
+                .getBiometricsFeatureProvider().getBiometricsLogger();
+        if (logger != null) {
+            logger.logUnenrollmentSuccess(
+                    BiometricsOnboardingProto.Modality.MODALITY_FACE_VALUE,
+                    mUserId,
+                    mFaceManager.getEnrolledFaces(mUserId).size());
+        }
     };
 
     private final FaceSettingsEnrollButtonPreferenceController.Listener mEnrollListener = intent ->

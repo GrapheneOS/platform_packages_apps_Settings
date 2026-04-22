@@ -60,4 +60,10 @@ public interface BiometricsLogger {
      * Convert list of BiometricOnboardingEvent to repeated message byte array.
      */
     byte[] eventListToRepeatedMessageByteArray(@NonNull List<OnboardingEvent> events);
+
+    /** Log BiometricsEnrollmentTimeline metrics for enrollment. */
+    void logEnrollmentSuccess(int modality, int userId, int remainingEnrollCount);
+
+    /** Log BiometricsEnrollmentTimeline metrics for unenrollment. */
+    void logUnenrollmentSuccess(int modality, int userId, int remainingEnrollCount);
 }

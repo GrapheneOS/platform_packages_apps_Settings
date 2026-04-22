@@ -90,11 +90,13 @@ import com.android.settings.SubSettings;
 import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.biometrics.BiometricUtils;
+import com.android.settings.biometrics.BiometricsOnboardingProto;
 import com.android.settings.biometrics.GatekeeperPasswordProvider;
 import com.android.settings.biometrics.IdentityCheckBiometricErrorDialog;
 import com.android.settings.biometrics.fingerprint.feature.ChallengeGeneratedInvoker;
 import com.android.settings.biometrics.fingerprint.feature.FingerprintExtPreferencesProvider;
 import com.android.settings.biometrics.fingerprint.feature.PrimarySwitchIntentPreference;
+import com.android.settings.biometrics.metrics.BiometricsLogger;
 import com.android.settings.core.SettingsBaseActivity;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.dashboard.DashboardFragment;
@@ -515,6 +517,12 @@ public class FingerprintSettings extends SubSettings {
                 @NonNull Context context) {
             return FeatureFactory.getFeatureFactory().getFingerprintFeatureProvider()
                     .getExtPreferenceProvider(context);
+        }
+
+        @Nullable
+        static BiometricsLogger getBiometricsLogger() {
+            return FeatureFactory.getFeatureFactory()
+                    .getBiometricsFeatureProvider().getBiometricsLogger();
         }
 
         /**
@@ -1732,6 +1740,14 @@ public class FingerprintSettings extends SubSettings {
                     FingerprintSettingsFragment parent
                             = (FingerprintSettingsFragment) getTargetFragment();
                     parent.deleteFingerPrint(mFp);
+                    if (getBiometricsLogger() != null) {
+                        final FingerprintManager fingerprintManager =
+                                Utils.getFingerprintManagerOrNull(getContext());
+                        getBiometricsLogger().logUnenrollmentSuccess(
+                                BiometricsOnboardingProto.Modality.MODALITY_FINGERPRINT_VALUE,
+                                parent.mUserId,
+                                fingerprintManager.getEnrolledFingerprints(parent.mUserId).size());
+                    }
                 }
             }
         }

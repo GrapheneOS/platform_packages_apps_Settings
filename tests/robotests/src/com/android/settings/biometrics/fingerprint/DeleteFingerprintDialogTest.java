@@ -16,69 +16,98 @@
 
 package com.android.settings.biometrics.fingerprint;
 
+import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 import android.app.Dialog;
 import android.hardware.fingerprint.Fingerprint;
+import android.hardware.fingerprint.FingerprintManager;
 
 import androidx.fragment.app.Fragment;
-import androidx.fragment.app.FragmentActivity;
 
+import com.android.settings.biometrics.BiometricsOnboardingProto;
 import com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment;
 import com.android.settings.biometrics.fingerprint.FingerprintSettings
         .FingerprintSettingsFragment.DeleteFingerprintDialog;
+import com.android.settings.biometrics.metrics.BiometricsLogger;
+import com.android.settings.testutils.FakeFeatureFactory;
+import com.android.settings.testutils.shadow.ShadowUtils;
 
+import org.junit.After;
 import org.junit.Before;
-import org.junit.Ignore;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
-import org.robolectric.shadows.androidx.fragment.FragmentController;
+
+import java.util.Collections;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = DeleteFingerprintDialogTest.ShadowFragment.class)
+@Config(shadows = {DeleteFingerprintDialogTest.ShadowFragment.class, ShadowUtils.class})
 public class DeleteFingerprintDialogTest {
 
     @Mock
     private Fingerprint mFingerprint;
     @Mock
     private FingerprintSettingsFragment mTarget;
+    @Mock
+    private BiometricsLogger mBiometricsLogger;
+    @Mock
+    private FingerprintManager mFingerprintManager;
 
     private DeleteFingerprintDialog mFragment;
+    private FakeFeatureFactory mFakeFeatureFactory;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
+        mFakeFeatureFactory = FakeFeatureFactory.setupForTest();
+        when(mFakeFeatureFactory.mBiometricsFeatureProvider.getBiometricsLogger())
+                .thenReturn(mBiometricsLogger);
+        ShadowUtils.setFingerprintManager(mFingerprintManager);
+
         mFragment = spy(DeleteFingerprintDialog.newInstance(mFingerprint, mTarget));
+        doReturn(RuntimeEnvironment.application).when(mFragment).getContext();
+        org.robolectric.util.ReflectionHelpers.setField(mTarget, "mUserId", 0);
+        org.robolectric.util.ReflectionHelpers.setField(mFragment, "mFp", mFingerprint);
+        org.robolectric.util.ReflectionHelpers.setField(mFragment, "mMetricsFeatureProvider",
+                mFakeFeatureFactory.getMetricsFeatureProvider());
+        when(mFingerprintManager.getEnrolledFingerprints(anyInt()))
+                .thenReturn(Collections.emptyList());
     }
 
-    @Ignore
-    @Test
-    public void launchDialog_clickPositive_shouldDeleteFingerprint() {
-        FragmentController.setupFragment(mFragment, FragmentActivity.class, 0 /* containerViewId */,
-                null /* bundle */);
+    @After
+    public void tearDown() {
+        ShadowUtils.reset();
+    }
 
-        mFragment.onClick(mFragment.getDialog(), Dialog.BUTTON_POSITIVE);
+    @Test
+    public void launchDialog_clickPositive_shouldDeleteFingerprintAndLog() {
+        mFragment.onClick(null, Dialog.BUTTON_POSITIVE);
 
         verify(mTarget).deleteFingerPrint(mFingerprint);
+        verify(mBiometricsLogger).logUnenrollmentSuccess(
+                eq(BiometricsOnboardingProto.Modality.MODALITY_FINGERPRINT_VALUE),
+                eq(0),
+                eq(0));
     }
 
-    @Ignore
     @Test
     public void launchDialog_clickNegative_shouldDoNothing() {
-        FragmentController.setupFragment(mFragment, FragmentActivity.class, 0 /* containerViewId */,
-                null /* bundle */);
-
-        mFragment.onClick(mFragment.getDialog(), Dialog.BUTTON_NEGATIVE);
+        mFragment.onClick(null, Dialog.BUTTON_NEGATIVE);
 
         verify(mTarget, never()).deleteFingerPrint(mFingerprint);
+        verify(mBiometricsLogger, never()).logUnenrollmentSuccess(anyInt(), anyInt(), anyInt());
     }
 
     @Implements(Fragment.class)
