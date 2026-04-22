@@ -75,11 +75,13 @@ import kotlinx.coroutines.flow.Flow
 
 internal const val PACKAGE_NAME = "rt_packageName"
 internal const val USER_ID = "rt_userId"
+internal const val TARGET_PACKAGE_NAME = "rt_targetPackageName"
 
 /** Represents an app record for computer control automation, holding its [ApplicationInfo]. */
 data class ComputerControlAgentRecord(
     override val app: ApplicationInfo,
     val isDefaultAssistant: Boolean = false,
+    val userConsent: Int = ComputerControlConsentManager.DEFAULT,
 ) : AppRecord
 
 /**
@@ -133,9 +135,16 @@ internal class ComputerControlConsentController(
      * consented to be automated.
      */
     fun getAllowedApps(consents: Map<String, Int>): List<ApplicationInfo> {
-        return consents
-            .filterValues { it == ComputerControlConsentManager.ALLOWED }
-            .keys
+        return getDisplayApps(
+            consents.filterValues { it == ComputerControlConsentManager.ALLOWED }.keys
+        )
+    }
+
+    /**
+     * Converts a set of package names into a sorted list of [ApplicationInfo] objects for display.
+     */
+    fun getDisplayApps(packageNames: Set<String>): List<ApplicationInfo> {
+        return packageNames
             .mapNotNull { pkgName ->
                 PackageManagers.getPackageInfoAsUser(pkgName, app.userId)?.applicationInfo
             }
@@ -152,20 +161,24 @@ fun <T> T.runIfComputerControlEnabled(block: T.() -> T): T {
     return this
 }
 
-internal fun getAgentsAllowedToAutomateTarget(
+internal fun getAgentsWithConsentForTarget(
     context: Context,
     targetApp: ApplicationInfo,
-): List<ApplicationInfo> {
+): Map<ApplicationInfo, Int> {
     val userContext = context.createContextAsUser(UserHandle.of(targetApp.userId), 0)
     val permission = android.Manifest.permission.ACCESS_COMPUTER_CONTROL
     val agents =
         userContext.packageManager.getInstalledApplications(0).filter {
             it.hasRequestPermission(permission)
         }
-    return agents.filter { agent ->
-        ComputerControlConsentController(userContext, agent)
-            .getUserConsents()[targetApp.packageName] == ComputerControlConsentManager.ALLOWED
-    }
+    return agents
+        .mapNotNull { agent ->
+            val userConsent =
+                ComputerControlConsentController(userContext, agent)
+                    .getUserConsents()[targetApp.packageName]
+            if (userConsent != null) agent to userConsent else null
+        }
+        .toMap()
 }
 
 @Composable
@@ -176,7 +189,7 @@ internal fun AssistantLinkedRequirementFooter() {
         stringResource(R.string.computer_control_automation_default_digital_assistant_settings)
     val annotatedString = buildAnnotatedString {
         append(requirementText)
-        append(" ")
+        append("\n")
         pushLink(
             LinkAnnotation.Clickable(
                 tag = "URL",

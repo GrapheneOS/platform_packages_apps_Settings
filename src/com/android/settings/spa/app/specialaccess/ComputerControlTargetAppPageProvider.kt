@@ -19,7 +19,6 @@ package com.android.settings.spa.app.specialaccess
 import android.app.role.RoleManager
 import android.companion.virtual.VirtualDeviceManager
 import android.companion.virtual.computercontrol.ComputerControlConsentManager
-import android.companion.virtual.computercontrol.ComputerControlConsentManager.ALLOWED
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
@@ -78,7 +77,6 @@ import com.android.settingslib.spaprivileged.model.app.userId
 import com.android.settingslib.spaprivileged.template.app.AppList
 import com.android.settingslib.spaprivileged.template.app.AppListConfig
 import com.android.settingslib.spaprivileged.template.app.AppListInput
-import com.android.settingslib.spaprivileged.template.app.AppListItem
 import com.android.settingslib.spaprivileged.template.app.AppListItemModel
 import com.android.settingslib.spaprivileged.template.app.AppListState
 import kotlinx.coroutines.flow.Flow
@@ -237,10 +235,24 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
         }
 
         val vdm = remember { context.getSystemService(VirtualDeviceManager::class.java) }
-        val agents = remember(app, reloadState) { getAgentsAllowedToAutomateTarget(context, app) }
-        val isAlwaysAllowedByAnyAgent = agents.isNotEmpty()
+        val perAppConsentV2Enabled = remember {
+            android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
+        }
+        val agentsWithConsentMap =
+            remember(app, reloadState) {
+                getAgentsWithConsentForTarget(context, app).mapKeys { it.key.packageName }
+            }
+        val agentsAllowedCount =
+            agentsWithConsentMap.values.count { it == ComputerControlConsentManager.ALLOWED }
+        val isAlwaysAllowedByAnyAgent = agentsAllowedCount > 0
+        val canNavigate =
+            if (perAppConsentV2Enabled) {
+                agentsWithConsentMap.isNotEmpty()
+            } else {
+                isAlwaysAllowedByAnyAgent
+            }
         val isTargetAllowed =
-            isAlwaysAllowedByAnyAgent ||
+            canNavigate ||
                 remember(app) {
                     vdm?.isPackageTargetableForComputerControlAutomation(
                         app.packageName,
@@ -250,22 +262,26 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
         if (!isTargetAllowed) {
             return
         }
-        val onNavigate = if (isAlwaysAllowedByAnyAgent) navigator(app) else null
+        val onNavigate = if (canNavigate) navigator(app) else null
         val summary =
             if (isAlwaysAllowedByAnyAgent) {
                 context.formatString(
                     R.string.computer_control_automation_agents_allowed,
-                    "count" to agents.size,
+                    "count" to agentsAllowedCount,
                 )
             } else {
-                stringResource(R.string.computer_control_automation_ask_every_time)
+                if (perAppConsentV2Enabled) {
+                    stringResource(R.string.computer_control_automation_no_agents_allowed)
+                } else {
+                    stringResource(R.string.computer_control_automation_ask_every_time)
+                }
             }
 
         Preference(
             object : PreferenceModel {
                 override val title = stringResource(R.string.computer_control_automation_page_title)
                 override val summary = { summary }
-                override val enabled = { isAlwaysAllowedByAnyAgent }
+                override val enabled = { canNavigate }
                 override val onClick = onNavigate
             }
         )
@@ -297,6 +313,8 @@ class ComputerControlTargetAppListModel(
     private val roleManager = context.getSystemService(RoleManager::class.java)!!
     val assistantRoleRequirement =
         android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
+    val perAppConsentV2Enabled =
+        android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
     val hasItemsFlow = MutableStateFlow(false)
     private val refreshFlow = MutableStateFlow(0)
 
@@ -309,6 +327,7 @@ class ComputerControlTargetAppListModel(
         appListFlow: Flow<List<ApplicationInfo>>,
     ): Flow<List<ComputerControlAgentRecord>> =
         combine(userIdFlow, appListFlow, refreshFlow) { userId, appList, _ ->
+                val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
                 val defaultAssistantPackage =
                     if (assistantRoleRequirement) {
                         roleManager.getRoleHoldersAsUser(
@@ -319,16 +338,21 @@ class ComputerControlTargetAppListModel(
                         emptyList()
                     }
                 appList
-                    .filter { agent ->
-                        agent.hasRequestPermission(permission) &&
-                                ComputerControlConsentController(context, agent)
-                                    .getUserConsents()[targetApp.packageName] == ALLOWED
-                    }
-                    .map {
+                    .filter { it.hasRequestPermission(permission) }
+                    .mapNotNull { agent ->
+                        val userConsent =
+                            ComputerControlConsentController(userContext, agent)
+                                .getUserConsents()[targetApp.packageName] ?: return@mapNotNull null
                         ComputerControlAgentRecord(
-                            app = it,
-                            isDefaultAssistant = defaultAssistantPackage.contains(it.packageName),
+                            app = agent,
+                            isDefaultAssistant =
+                                defaultAssistantPackage.contains(agent.packageName),
+                            userConsent = userConsent,
                         )
+                    }
+                    .filter { record ->
+                        perAppConsentV2Enabled ||
+                            record.userConsent == ComputerControlConsentManager.ALLOWED
                     }
             }
             .onEach { list -> hasItemsFlow.value = list.isNotEmpty() }
@@ -340,7 +364,15 @@ class ComputerControlTargetAppListModel(
     @Composable
     override fun getSummary(option: Int, record: ComputerControlAgentRecord): (() -> CharSequence) {
         val summary =
-            if (record.isDefaultAssistant) {
+            if (perAppConsentV2Enabled) {
+                when (record.userConsent) {
+                    ComputerControlConsentManager.ALLOWED ->
+                        stringResource(R.string.computer_control_automation_always_allowed)
+                    ComputerControlConsentManager.NOT_ALLOWED ->
+                        stringResource(R.string.computer_control_automation_never_allowed)
+                    else -> stringResource(R.string.computer_control_automation_ask_every_time)
+                }
+            } else if (record.isDefaultAssistant) {
                 stringResource(R.string.computer_control_automation_default_digital_assistant)
             } else {
                 ""
@@ -350,7 +382,26 @@ class ComputerControlTargetAppListModel(
 
     @Composable
     override fun AppListItemModel<ComputerControlAgentRecord>.AppItem() {
-        AppListItem(onClick = ComputerControlAutomationAppListProvider.navigator(app = record.app))
+        val onClick =
+            if (perAppConsentV2Enabled) {
+                navigator(
+                    route =
+                        "${ComputerControlTargetAppConsentPageProvider.COMPUTER_CONTROL_TARGET_APP_CONSENT_PAGE}/" +
+                            "${record.app.toRoute()}/${targetApp.packageName}"
+                )
+            } else {
+                ComputerControlAutomationAppListProvider.navigator(app = record.app)
+            }
+        Preference(
+            remember(record) {
+                object : PreferenceModel {
+                    override val title = label
+                    override val summary = this@AppItem.summary
+                    override val icon = @Composable { AppIcon(app = record.app) }
+                    override val onClick = onClick
+                }
+            }
+        )
     }
 }
 

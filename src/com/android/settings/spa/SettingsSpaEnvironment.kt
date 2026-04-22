@@ -33,6 +33,7 @@ import com.android.settings.spa.app.specialaccess.AlarmsAndRemindersAppListProvi
 import com.android.settings.spa.app.specialaccess.AllFilesAccessAppListProvider
 import com.android.settings.spa.app.specialaccess.ComputerControlAppInfoPageProvider
 import com.android.settings.spa.app.specialaccess.ComputerControlAutomationAppListProvider
+import com.android.settings.spa.app.specialaccess.ComputerControlTargetAppConsentPageProvider
 import com.android.settings.spa.app.specialaccess.ComputerControlTargetAppPageProvider
 import com.android.settings.spa.app.specialaccess.DisplayOverOtherAppsAppListProvider
 import com.android.settings.spa.app.specialaccess.HidAccessAppListProvider
@@ -146,6 +147,7 @@ open class SettingsSpaEnvironment(context: Context) : SpaEnvironment(context) {
                     arrayOf(
                         ComputerControlAutomationAppListProvider,
                         ComputerControlAppInfoPageProvider,
+                        ComputerControlTargetAppConsentPageProvider,
                         ComputerControlTargetAppPageProvider,
                     )
                 )
