@@ -36,7 +36,7 @@ import android.app.Application;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
-import android.hardware.display.BrightnessInfo;
+import android.hardware.display.DisplayManager;
 import android.hardware.display.DisplayManagerGlobal;
 import android.os.PowerManager;
 import android.provider.Settings.System;
@@ -49,6 +49,7 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.core.SettingsBaseActivity;
+import com.android.settings.testutils.shadow.ShadowDisplayManager;
 import com.android.settingslib.transition.SettingsTransitionHelper;
 
 import org.junit.Before;
@@ -59,6 +60,7 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowActivity;
 import org.robolectric.shadows.ShadowContentResolver;
@@ -68,6 +70,7 @@ import org.robolectric.shadows.ShadowContentResolver;
  */
 // LINT.IfChange
 @RunWith(RobolectricTestRunner.class)
+@Config(shadows = {ShadowDisplayManager.class})
 public class BrightnessLevelPreferenceControllerTest {
     @Mock
     private PowerManager mPowerManager;
@@ -75,6 +78,8 @@ public class BrightnessLevelPreferenceControllerTest {
     private PreferenceScreen mScreen;
     @Mock
     private Preference mPreference;
+
+    private DisplayManager mDisplayManager;
 
     private Context mContext;
 
@@ -102,6 +107,7 @@ public class BrightnessLevelPreferenceControllerTest {
                         mContext.getResources()));
         doReturn(mDisplay).when(mContext).getDisplay();
         mDisplayInfo.type = Display.TYPE_INTERNAL;
+        mDisplayManager = mContext.getSystemService(DisplayManager.class);
         mController = spy(new BrightnessLevelPreferenceController(mContext, /* lifecycle= */ null));
     }
 
@@ -152,9 +158,11 @@ public class BrightnessLevelPreferenceControllerTest {
         controller.displayPreference(mScreen);
 
         controller.onStop();
-        when(mDisplay.getBrightnessInfo()).thenReturn(
-                new BrightnessInfo(0.5f, 0.0f, 1.0f, BrightnessInfo.HIGH_BRIGHTNESS_MODE_OFF,
-                        0.5f, BrightnessInfo.BRIGHTNESS_MAX_REASON_NONE));
+        mDisplayManager.setBrightness(
+                Display.DEFAULT_DISPLAY,
+                87.0f,
+                DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE
+        );
         controller.onStart();
 
         verify(mPreference).setSummary("87%");
@@ -165,9 +173,11 @@ public class BrightnessLevelPreferenceControllerTest {
         System.putInt(mContentResolver, System.SCREEN_BRIGHTNESS_MODE,
                 System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC);
 
-        when(mDisplay.getBrightnessInfo()).thenReturn(
-                new BrightnessInfo(0.1f, 0.0f, 1.0f, BrightnessInfo.HIGH_BRIGHTNESS_MODE_OFF,
-                    0.5f, BrightnessInfo.BRIGHTNESS_MAX_REASON_NONE));
+        mDisplayManager.setBrightness(
+                Display.DEFAULT_DISPLAY,
+                54.0f,
+                DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE
+        );
 
         mController.updateState(mPreference);
 
@@ -179,9 +189,11 @@ public class BrightnessLevelPreferenceControllerTest {
         System.putInt(mContentResolver, System.SCREEN_BRIGHTNESS_MODE,
                 System.SCREEN_BRIGHTNESS_MODE_MANUAL);
 
-        when(mDisplay.getBrightnessInfo()).thenReturn(
-                new BrightnessInfo(0.5f, 0.0f, 1.0f, BrightnessInfo.HIGH_BRIGHTNESS_MODE_OFF,
-                    0.5f, BrightnessInfo.BRIGHTNESS_MAX_REASON_NONE));
+        mDisplayManager.setBrightness(
+                Display.DEFAULT_DISPLAY,
+                87.0f,
+                DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE
+        );
 
         mController.updateState(mPreference);
 

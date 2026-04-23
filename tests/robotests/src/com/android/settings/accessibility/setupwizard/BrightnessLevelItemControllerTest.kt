@@ -18,7 +18,6 @@ package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
 import android.content.Intent
-import android.hardware.display.BrightnessInfo
 import android.hardware.display.DisplayManager
 import android.view.Display
 import androidx.test.core.app.ApplicationProvider
@@ -112,22 +111,14 @@ class BrightnessLevelItemControllerTest {
         value =
             [
                 "{brightnessPercentage: 100, expected: '100%'}",
-                "{brightnessPercentage: 50, expected: '87%'}",
+                "{brightnessPercentage: 50, expected: '50%'}",
                 "{brightnessPercentage: 0, expected: '0%'}",
             ]
     )
     fun dataStoreChange_updatesItemSummary(brightnessPercentage: Int, expected: String) {
-        val brightnessValue = brightnessPercentage.toFloat() / 100f
-        mockDisplay.stub {
-            on { brightnessInfo } doReturn
-                BrightnessInfo(
-                    brightnessValue,
-                    /* brightnessMinimum= */ 0.0f,
-                    /* brightnessMaximum= */ 1.0f,
-                    BrightnessInfo.HIGH_BRIGHTNESS_MODE_OFF,
-                    /* highBrightnessTransitionPoint= */ 0.5f,
-                    BrightnessInfo.BRIGHTNESS_MAX_REASON_NONE,
-                )
+        mockDisplayManager.stub {
+            on { getBrightness(any(), eq(DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE)) } doReturn
+                brightnessPercentage.toFloat()
         }
         val captor = argumentCaptor<KeyedObserver<String>>()
         controller.onStart()
