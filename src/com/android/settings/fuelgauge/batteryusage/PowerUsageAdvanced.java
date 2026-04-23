@@ -17,8 +17,8 @@ package com.android.settings.fuelgauge.batteryusage;
 
 import static com.android.settings.fuelgauge.BatteryBroadcastReceiver.BatteryUpdateType;
 import static com.android.settings.fuelgauge.batteryusage.BatteryAdvanceInfoDialog.DEFAULT;
-import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.INITIAL_REFRESH;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.DATA_UPDATE_REFRESH;
+import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.INITIAL_REFRESH;
 
 import android.app.settings.SettingsEnums;
 import android.content.Context;
@@ -68,7 +68,7 @@ import java.util.function.Predicate;
 // LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class PowerUsageAdvanced extends PowerUsageBase {
-    private static final String TAG = "AdvancedBatteryUsage";
+    private static final String TAG = "PowerUsageAdvanced";
     private static final String KEY_REFRESH_TYPE = "refresh_type";
     private static final String KEY_BATTERY_CHART = "battery_chart";
 
@@ -81,7 +81,6 @@ public class PowerUsageAdvanced extends PowerUsageBase {
 
     private boolean mIsChartDataLoaded = false;
     private long mStartTimestamp;
-    private Map<Integer, Map<Integer, BatteryDiffData>> mBatteryUsageMap;
 
     private final ExecutorService mExecutor = Executors.newSingleThreadExecutor();
     private final Handler mHandler = new Handler(Looper.getMainLooper());
@@ -102,14 +101,17 @@ public class PowerUsageAdvanced extends PowerUsageBase {
                     BatteryDiffEntry.clearCacheForUid(uid);
                 }
             };
+    private final Object mCallbackLock = new Object();
 
     @VisibleForTesting BatteryTipsController mBatteryTipsController;
     @VisibleForTesting BatteryChartPreferenceController mBatteryChartPreferenceController;
     @VisibleForTesting ScreenOnTimeController mScreenOnTimeController;
     @VisibleForTesting BatteryUsageBreakdownController mBatteryUsageBreakdownController;
     @VisibleForTesting @Nullable BatteryAdvanceInfoController mBatteryAdvanceInfoController;
-    @VisibleForTesting Optional<BatteryLevelData> mBatteryLevelData;
-    @VisibleForTesting Optional<AnomalyEventWrapper> mHighlightEventWrapper;
+    @VisibleForTesting @Nullable Optional<BatteryLevelData> mBatteryLevelData;
+    @VisibleForTesting @Nullable Optional<AnomalyEventWrapper> mHighlightEventWrapper;
+    @VisibleForTesting @Nullable Optional<Map<Long, BatteryDiffData>> mBatteryDiffDataMapCache;
+    @VisibleForTesting @Nullable Map<Integer, Map<Integer, BatteryDiffData>> mBatteryUsageMap;
 
     @Override
     public void onCreate(Bundle icicle) {
@@ -228,10 +230,13 @@ public class PowerUsageAdvanced extends PowerUsageBase {
         final Bundle bundle = new Bundle();
         bundle.putInt(KEY_REFRESH_TYPE, refreshType);
         if (!mIsChartDataLoaded) {
-            mIsChartDataLoaded = true;
-            mBatteryLevelData = null;
-            mBatteryUsageMap = null;
-            mHighlightEventWrapper = null;
+            synchronized (mCallbackLock) {
+                mIsChartDataLoaded = true;
+                mBatteryLevelData = null;
+                mBatteryUsageMap = null;
+                mHighlightEventWrapper = null;
+                mBatteryDiffDataMapCache = null;
+            }
             restartLoader(
                     LoaderIndex.BATTERY_LEVEL_DATA_LOADER,
                     bundle,
@@ -239,12 +244,21 @@ public class PowerUsageAdvanced extends PowerUsageBase {
         }
     }
 
-    private void onBatteryLevelDataUpdate(BatteryLevelData batteryLevelData) {
-        if (!isVisible() && !isResumed()) {
-            Log.w(TAG, "onBatteryLevelDataUpdate: fragment not ready");
-            return;
+    @VisibleForTesting
+    void onBatteryLevelDataUpdate(BatteryLevelData batteryLevelData) {
+        Map<Long, BatteryDiffData> batteryDiffDataMap = null;
+        synchronized (mCallbackLock) {
+            if (!isFragmentReady()) {
+                Log.w(TAG, "onBatteryLevelDataUpdate: fragment not ready");
+                return;
+            }
+            mBatteryLevelData = Optional.ofNullable(batteryLevelData);
+            if (mBatteryDiffDataMapCache != null && mBatteryDiffDataMapCache.isPresent()) {
+                batteryDiffDataMap = mBatteryDiffDataMapCache.get();
+                mBatteryDiffDataMapCache = null;
+            }
         }
-        mBatteryLevelData = Optional.ofNullable(batteryLevelData);
+
         if (mBatteryChartPreferenceController != null) {
             mBatteryChartPreferenceController.onBatteryLevelDataUpdate(batteryLevelData);
             Log.d(
@@ -253,17 +267,28 @@ public class PowerUsageAdvanced extends PowerUsageBase {
                             "Battery chart shows in %d millis",
                             System.currentTimeMillis() - mStartTimestamp));
         }
+
+        if (batteryDiffDataMap != null) {
+            onBatteryDiffDataMapUpdate(batteryDiffDataMap);
+            Log.d(TAG, "Restart onBatteryDiffDataMapUpdate with cache");
+        }
     }
 
-    private void onBatteryDiffDataMapUpdate(Map<Long, BatteryDiffData> batteryDiffDataMap) {
-        if (!isVisible() && !isResumed()) {
-            Log.w(TAG, "onBatteryDiffDataMapUpdate: fragment not ready");
-            return;
+    @VisibleForTesting
+    void onBatteryDiffDataMapUpdate(Map<Long, BatteryDiffData> batteryDiffDataMap) {
+        synchronized (mCallbackLock) {
+            if (!isFragmentReady()) {
+                Log.w(TAG, "onBatteryDiffDataMapUpdate: fragment not ready");
+                return;
+            }
+            if (mBatteryLevelData == null) {
+                mBatteryDiffDataMapCache = Optional.of(batteryDiffDataMap);
+                Log.w(TAG, "onBatteryDiffDataMapUpdate: batteryLevelData is null, "
+                        + "will call this method again in onBatteryLevelDataUpdate().");
+                return;
+            }
         }
-        if (mBatteryLevelData == null) {
-            Log.w(TAG, "onBatteryDiffDataMapUpdate: batteryLevelData is null");
-            return;
-        }
+
         mHandler.post(() -> {
             mBatteryUsageMap =
                     DataProcessor.generateBatteryUsageMap(
@@ -280,6 +305,10 @@ public class PowerUsageAdvanced extends PowerUsageBase {
                 mBatteryChartPreferenceController.showEmptyChart();
             }
         });
+    }
+
+    @VisibleForTesting boolean isFragmentReady() {
+        return isVisible() || isResumed();
     }
 
     private void onSelectedSlotDataUpdated(int slotUpdateSource) {

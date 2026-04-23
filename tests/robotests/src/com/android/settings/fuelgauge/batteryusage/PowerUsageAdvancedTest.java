@@ -22,6 +22,7 @@ import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.ArgumentMatchers.isNull;
 import static org.mockito.ArgumentMatchers.notNull;
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.inOrder;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
@@ -31,19 +32,21 @@ import android.content.Context;
 import android.util.Pair;
 
 import com.android.settings.SettingsActivity;
-import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.BatteryTestUtils;
+import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowDashboardFragment;
 import com.android.settingslib.core.AbstractPreferenceController;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.InOrder;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
+import org.robolectric.shadows.ShadowLooper;
 
 import java.util.List;
 import java.util.Map;
@@ -69,6 +72,7 @@ public final class PowerUsageAdvancedTest {
     @Mock private BatteryAdvanceInfoController mBatteryAdvanceInfoController;
     @Mock private BatteryUsageBreakdownController mBatteryUsageBreakdownController;
     @Mock private SettingsActivity mSettingsActivity;
+    @Mock private BatteryDiffData mBatteryDiffData;
 
     @Before
     public void setUp() {
@@ -78,6 +82,7 @@ public final class PowerUsageAdvancedTest {
         mContext = spy(RuntimeEnvironment.application);
 
         mPowerUsageAdvanced = spy(new PowerUsageAdvanced());
+        mPowerUsageAdvanced.onAttach(mContext);
         mPowerUsageAdvanced.mBatteryTipsController = mBatteryTipsController;
         mBatteryChartPreferenceController =
                 spy(new BatteryChartPreferenceController(
@@ -107,6 +112,62 @@ public final class PowerUsageAdvancedTest {
                 mPowerUsageAdvanced.createPreferenceControllers(mContext);
 
         assertThat(controllers).contains(mBatteryAdvanceInfoController);
+    }
+
+    @Test
+    public void onBatteryDiffDataMapUpdate_callBackInOrder_executeWithExpectedOrder() {
+        BatteryLevelData levelCache = mPowerUsageAdvanced.mBatteryLevelData.get();
+        Map<Long, BatteryDiffData> mapCache = Map.of(1694354400000L, mBatteryDiffData);
+        mPowerUsageAdvanced.mBatteryLevelData = null;
+        mPowerUsageAdvanced.mBatteryDiffDataMapCache = null;
+        mPowerUsageAdvanced.mBatteryUsageMap = null;
+        doReturn(true).when(mPowerUsageAdvanced).isFragmentReady();
+
+        InOrder order = inOrder(mPowerUsageAdvanced);
+
+        mPowerUsageAdvanced.onBatteryLevelDataUpdate(levelCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryLevelData.get()).isEqualTo(levelCache);
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache).isNull();
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNull();
+        verify(mPowerUsageAdvanced, never()).onBatteryDiffDataMapUpdate(any());
+
+        mPowerUsageAdvanced.onBatteryDiffDataMapUpdate(mapCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache).isNull();
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNotNull();
+
+        order.verify(mPowerUsageAdvanced).onBatteryLevelDataUpdate(any());
+        order.verify(mPowerUsageAdvanced).onBatteryDiffDataMapUpdate(any());
+    }
+
+    @Test
+    public void onBatteryDiffDataMapUpdate_callBackInReverseOrder_executeWithExpectedOrder() {
+        BatteryLevelData levelCache = mPowerUsageAdvanced.mBatteryLevelData.get();
+        Map<Long, BatteryDiffData> mapCache = Map.of(1694354400000L, mBatteryDiffData);
+        mPowerUsageAdvanced.mBatteryLevelData = null;
+        mPowerUsageAdvanced.mBatteryDiffDataMapCache = null;
+        mPowerUsageAdvanced.mBatteryUsageMap = null;
+        doReturn(true).when(mPowerUsageAdvanced).isFragmentReady();
+
+        InOrder order = inOrder(mPowerUsageAdvanced);
+
+        // If onBatteryDiffDataMapUpdate without levelData, cache and skip
+        mPowerUsageAdvanced.onBatteryDiffDataMapUpdate(mapCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache.get()).isEqualTo(mapCache);
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNull();
+
+        // Restart onBatteryDiffDataMapUpdate while onBatteryLevelDataUpdate triggered
+        mPowerUsageAdvanced.onBatteryLevelDataUpdate(levelCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryLevelData.get()).isEqualTo(levelCache);
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache).isNull();
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNotNull();
+
+        order.verify(mPowerUsageAdvanced).onBatteryDiffDataMapUpdate(any());
+        order.verify(mPowerUsageAdvanced).onBatteryLevelDataUpdate(any());
+        order.verify(mPowerUsageAdvanced).onBatteryDiffDataMapUpdate(any());
     }
 
     @Test
