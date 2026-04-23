@@ -191,6 +191,7 @@ import com.android.settings.notification.SoundScreen
 import com.android.settings.notification.SpatialAudioApiScreen
 import com.android.settings.notification.app.AppNotificationSettingsApiScreen
 import com.android.settings.notification.app.ConversationListApiScreen
+import com.android.settings.notification.history.NotificationHistoryApiScreen
 import com.android.settings.notification.modes.ZenModeApiScreen
 import com.android.settings.notification.modes.ZenModeNewCustomApiScreen
 import com.android.settings.notification.modes.ZenModesListApiScreen
@@ -648,6 +649,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = ConfigureNotificationSettingsApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = NotificationHistoryApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
         if (android.app.Flags.nmContextualDisplayLaunch()) {
