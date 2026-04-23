@@ -141,8 +141,11 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
                             supportedApps = filterSupportedApps(context, supportedApps)
                             for ((index, supportedApp) in supportedApps.withIndex()) {
                                 +SupervisionSupportedAppPreference(
-                                    supportedApp,
+                                    supportedApp.title,
+                                    supportedApp.summary,
+                                    supportedApp.packageName!!,
                                     SupervisionSupportedAppPreference.KEY + index.toString(),
+                                    supportedApp.learnMoreLink,
                                 )
                             }
                             lifecycleContext?.notifyPreferenceChange(key)
@@ -180,7 +183,9 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
         context.findPreference<PreferenceGroup>(SUPPORTED_APPS_GROUP)?.apply {
             for ((index, supportedApp) in supportedApps.withIndex()) {
                 SupervisionSupportedAppPreference(
-                        supportedApp,
+                        supportedApp.title,
+                        supportedApp.summary,
+                        supportedApp.packageName!!,
                         SupervisionSupportedAppPreference.KEY + index.toString(),
                     )
                     .createWidget(context)
