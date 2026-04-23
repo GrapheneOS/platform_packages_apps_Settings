@@ -20,15 +20,16 @@ import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
-import com.android.settings.notification.modes.ZenModeApiScreen.Companion.MODE_NAME
+import com.android.settings.notification.modes.ZenModeApiScreen.Companion.PARAM_MODE_NAME
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
-import com.android.settingslib.notification.modes.ZenMode
+import com.android.settingslib.notification.modes.TestModeBuilder
 import com.android.settingslib.notification.modes.ZenModesBackend
 import com.android.settingslib.preference.PreferenceFragment
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.runBlocking
+import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -46,6 +47,12 @@ class ZenModesTest {
         ZenModesBackend.setInstance(zenModesBackend)
     }
 
+    @After
+    fun tearDown() {
+        // Leakage: List of ZenModes is cached by DirectFiniteOptionsType.
+        com.android.settingslib.metadata.preferencesapi.types.clearCache()
+    }
+
     @Test
     fun getAllPossibleParameters_withZenModes_returnParameters() {
         val screen =
@@ -59,7 +66,7 @@ class ZenModesTest {
                 init {
                     parameters {
                         parameter(
-                            name = MODE_NAME,
+                            name = PARAM_MODE_NAME,
                             purpose = R.string.parameter_purpose,
                             required = true,
                             type = ZenModes,
@@ -68,8 +75,8 @@ class ZenModesTest {
                 }
             }
 
-        val mode1 = mock<ZenMode> { on { name } doReturn "Do Not Disturb" }
-        val mode2 = mock<ZenMode> { on { name } doReturn "Bedtime" }
+        val mode1 = TestModeBuilder.MANUAL_DND
+        val mode2 = TestModeBuilder().setName("Bedtime").build()
         zenModesBackend.stub { on { modes } doReturn listOf(mode1, mode2) }
 
         val allPossibleParameters = runBlocking {
@@ -80,7 +87,7 @@ class ZenModesTest {
         val possibleParameterPairs =
             allPossibleParameters.flatMap { it.values.entries }.map { it.key to it.value }
         assertThat(possibleParameterPairs)
-            .containsExactly(MODE_NAME to "Do Not Disturb", MODE_NAME to "Bedtime")
+            .containsExactly(PARAM_MODE_NAME to "Do Not Disturb", PARAM_MODE_NAME to "Bedtime")
     }
 
     @Test
