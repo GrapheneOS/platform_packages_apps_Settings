@@ -56,7 +56,6 @@ import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutT
 import com.android.internal.accessibility.util.ShortcutUtils;
 import com.android.server.accessibility.Flags;
 import com.android.settings.R;
-import com.android.settings.inputmethod.InputPeripheralsSettingsUtils;
 import com.android.settings.utils.LocaleUtils;
 
 import java.lang.annotation.Retention;
@@ -245,7 +244,7 @@ public final class AccessibilityUtil {
         }
         int shortcutTypes = UserShortcutType.DEFAULT;
         for (int shortcutType : AccessibilityUtil.SHORTCUTS_ORDER_IN_UI) {
-            if (shortcutType == KEY_GESTURE && !isKeyboardShortcutSettingAvailable()) {
+            if (shortcutType == KEY_GESTURE && !Flags.enableKeyGestureShortcutSettings()) {
                 continue;
             }
             if (ShortcutUtils.isShortcutContained(
@@ -321,7 +320,7 @@ public final class AccessibilityUtil {
         final List<CharSequence> list = new ArrayList<>();
 
         for (int shortcutType : AccessibilityUtil.SHORTCUTS_ORDER_IN_UI) {
-            if (!isKeyboardShortcutSettingAvailable()) {
+            if (!Flags.enableKeyGestureShortcutSettings()) {
                 shortcutTypes = removeTypeFromShortcutTypes(shortcutTypes, KEY_GESTURE);
             }
 
@@ -339,6 +338,8 @@ public final class AccessibilityUtil {
                             R.string.accessibility_shortcut_triple_tap_keyword);
                     case KEY_GESTURE -> context.getText(
                             R.string.accessibility_shortcut_keyboard_keyword);
+                    case TOP_ROW_KEY -> context.getText(
+                            R.string.accessibility_shortcut_top_row_key_keyword);
                     default -> "";
                 });
             }
@@ -353,14 +354,6 @@ public final class AccessibilityUtil {
         list.sort(CharSequence::compare);
         return CaseMap.toTitle().wholeString().noLowercase().apply(Locale.getDefault(), /* iter= */
                 null, LocaleUtils.getConcatenatedString(list));
-    }
-
-    /**
-     * @return true if the keyboard shortcut setting is available for use, false otherwise.
-     */
-    public static boolean isKeyboardShortcutSettingAvailable() {
-        return Flags.enableKeyGestureShortcutSettings()
-                && InputPeripheralsSettingsUtils.isHardKeyboard();
     }
 
     /**

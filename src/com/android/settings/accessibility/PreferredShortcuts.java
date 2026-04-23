@@ -71,7 +71,7 @@ public final class PreferredShortcuts {
         final PreferredShortcut shortcut = PreferredShortcut.fromString(str);
         int type = shortcut.getType();
         if ((type & UserShortcutType.KEY_GESTURE) == UserShortcutType.KEY_GESTURE
-                && !AccessibilityUtil.isKeyboardShortcutSettingAvailable()) {
+                && !com.android.server.accessibility.Flags.enableKeyGestureShortcutSettings()) {
             type = AccessibilityUtil.removeTypeFromShortcutTypes(type,
                     UserShortcutType.KEY_GESTURE);
         }

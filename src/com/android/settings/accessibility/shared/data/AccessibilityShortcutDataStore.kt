@@ -23,6 +23,7 @@ import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIF
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.internal.accessibility.common.ShortcutConstants
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
+import com.android.server.accessibility.Flags
 import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.PreferredShortcut
 import com.android.settings.accessibility.PreferredShortcuts
@@ -76,10 +77,10 @@ open class AccessibilityShortcutDataStore(
         }
 
         // The feature is also considered disabled if the *only* active shortcut is the
-        // keyboard gesture, but no physical keyboard is attached.
+        // keyboard gesture, but the feature flag is not enabled.
         if (
             userShortcutTypes == UserShortcutType.KEY_GESTURE &&
-                !AccessibilityUtil.isKeyboardShortcutSettingAvailable()
+                !Flags.enableKeyGestureShortcutSettings()
         ) {
             return (false as? T?)
         }

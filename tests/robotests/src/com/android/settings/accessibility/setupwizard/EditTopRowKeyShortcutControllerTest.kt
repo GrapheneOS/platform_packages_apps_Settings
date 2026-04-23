@@ -29,6 +29,8 @@ import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIF
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.testutils.AccessibilityTestUtils
+import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -38,8 +40,10 @@ import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 /** Tests for [EditTopRowKeyShortcutController]. */
+@Config(shadows = [SettingsShadowResources::class, ShadowInputDevice::class])
 @RunWith(RobolectricTestRunner::class)
 class EditTopRowKeyShortcutControllerTest {
 
@@ -58,6 +62,7 @@ class EditTopRowKeyShortcutControllerTest {
             /* floatingButtonEnabled= */ false,
         )
         stubKeyCheck(exists = true)
+        setHardwareKeyboard(true)
     }
 
     @Test
@@ -103,6 +108,17 @@ class EditTopRowKeyShortcutControllerTest {
     }
 
     @Test
+    @EnableFlags(FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT, FLAG_ENABLE_NEW_26Q2_KEYCODES)
+    fun bindData_hasNoKeyboard_hidesItem() {
+        setHardwareKeyboard(false)
+        val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
+
+        controller.bindData(item)
+
+        assertThat(item.isVisible).isFalse()
+    }
+
+    @Test
     @DisableFlags(FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT, FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun bindData_flagOff_hidesItem() {
         val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
@@ -115,6 +131,15 @@ class EditTopRowKeyShortcutControllerTest {
     /** Creates the controller and its associated store. */
     private fun createController(targets: Set<String>) =
         EditTopRowKeyShortcutController.create(context, item, targets)
+
+    private fun setHardwareKeyboard(hasConnectedKeyboard: Boolean) =
+        if (hasConnectedKeyboard) {
+            ShadowInputDevice.makeFullKeyboardInputDevicebyId(1).run {
+                ShadowInputDevice.addDevice(id, this)
+            }
+        } else {
+            ShadowInputDevice.reset()
+        }
 
     private fun stubKeyCheck(exists: Boolean) {
         inputManager.stub {

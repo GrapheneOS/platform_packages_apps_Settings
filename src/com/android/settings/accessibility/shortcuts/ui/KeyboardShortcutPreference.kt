@@ -33,11 +33,11 @@ import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 class KeyboardShortcutPreference(context: Context, targets: Set<String>) :
     ShortcutOptionPreference(context, UserShortcutType.KEY_GESTURE, targets),
@@ -98,14 +98,14 @@ class KeyboardShortcutPreference(context: Context, targets: Set<String>) :
     override fun isAvailable(context: Context): Boolean {
         if (
             !Flags.enableKeyGestureShortcutSettings() ||
-                targets.size > 1 ||
-                !InputPeripheralsSettingsUtils.isHardKeyboard()
+                targets.size != 1 ||
+                !isKeyboardShortcutAvailable(context)
         ) {
             return false
         }
 
         // Keyboard shortcut is only currently available for Magnification, Voice Access, TalkBack,
-        // and Select to Speak.
+        // Select to Speak, and Color Inversion.
         return targetsContainsMagnification() ||
             targetsContainsVoiceAccess(context) ||
             targetsContainsScreenReader(context) ||
@@ -152,6 +152,14 @@ class KeyboardShortcutPreference(context: Context, targets: Set<String>) :
                 R.drawable.accessibility_shortcut_type_keyboard_voiceaccess
             else -> 0
         }
+
+    private fun isKeyboardShortcutAvailable(context: Context): Boolean {
+        // Keyboard shortcut should be available if either the keyboard is attached OR the keyboard
+        // shortcut setting is enabled for this target so that users can disable the setting if
+        // desired.
+        return InputPeripheralsSettingsUtils.isHardKeyboard() ||
+            storage(context).getBoolean(key) ?: false
+    }
 
     private fun targetsContainsColorInversion(): Boolean {
         return targets.contains(COLOR_INVERSION_COMPONENT_NAME.flattenToString())

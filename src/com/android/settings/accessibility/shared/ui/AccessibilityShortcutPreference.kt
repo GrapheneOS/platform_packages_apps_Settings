@@ -19,7 +19,6 @@ package com.android.settings.accessibility.shared.ui
 import android.app.Activity
 import android.content.ComponentName
 import android.content.Context
-import android.hardware.input.InputManager
 import androidx.annotation.StringRes
 import androidx.fragment.app.FragmentManager
 import androidx.preference.Preference
@@ -77,8 +76,6 @@ open class AccessibilityShortcutPreference(
     PreferenceSetWarningProvider,
     PreferenceLifecycleProvider {
 
-    private lateinit var lifecycleContext: PreferenceLifecycleContext
-
     protected open val dataStore: AccessibilityShortcutDataStore by lazy {
         AccessibilityShortcutDataStore(context, componentName)
     }
@@ -134,13 +131,14 @@ open class AccessibilityShortcutPreference(
                 continue
             }
 
-            val instruction = AccessibilityShortcutsTutorial.getShortcutInstruction(
-                context,
-                shortcutType,
-                buttonMode,
-                context.getString(featureName),
-                context.isInSetupWizard()
-            )
+            val instruction =
+                AccessibilityShortcutsTutorial.getShortcutInstruction(
+                    context,
+                    shortcutType,
+                    buttonMode,
+                    context.getString(featureName),
+                    context.isInSetupWizard(),
+                )
 
             // Filter out any blank instructions
             if (instruction.isNotBlank()) {
@@ -156,37 +154,15 @@ open class AccessibilityShortcutPreference(
         return null
     }
 
-    override val setWarning = getWarningMessageBasedOnShortcutsTutorial()?.let { warningMessage ->
-        WarningInfo(warningMessage = warningMessage)
-    }
+    override val setWarning =
+        getWarningMessageBasedOnShortcutsTutorial()?.let { warningMessage ->
+            WarningInfo(warningMessage = warningMessage)
+        }
 
     override val supportsWrite = true
-    private val inputDeviceListener by lazy {
-        object : InputManager.InputDeviceListener {
-            override fun onInputDeviceAdded(deviceId: Int) {
-                if (::lifecycleContext.isInitialized) {
-                    lifecycleContext.notifyPreferenceChange(key)
-                }
-            }
-
-            override fun onInputDeviceRemoved(deviceId: Int) {
-                if (::lifecycleContext.isInitialized) {
-                    lifecycleContext.notifyPreferenceChange(key)
-                }
-            }
-
-            override fun onInputDeviceChanged(deviceId: Int) {
-                // No-op
-            }
-        }
-    }
 
     override fun onCreate(context: PreferenceLifecycleContext) {
         super.onCreate(context)
-        lifecycleContext = context
-        context
-            .getSystemService(InputManager::class.java)
-            ?.registerInputDeviceListener(inputDeviceListener, null)
         val shortcutPreference = context.requirePreference<ShortcutPreference>(key)
         shortcutPreference.setOnClickCallback(
             object : ShortcutPreference.OnClickCallback {
@@ -202,13 +178,6 @@ open class AccessibilityShortcutPreference(
                 }
             }
         )
-    }
-
-    override fun onDestroy(context: PreferenceLifecycleContext) {
-        super.onDestroy(context)
-        context
-            .getSystemService(InputManager::class.java)
-            ?.unregisterInputDeviceListener(inputDeviceListener)
     }
 
     protected open fun onSettingsClicked(

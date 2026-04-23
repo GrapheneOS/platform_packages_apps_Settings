@@ -113,7 +113,7 @@ class MagnificationPreferenceControllerTest {
 
     @DisableFlags(com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    fun getSummary_keyGestureShortcut_returnShortcutOffWithSummary() {
+    fun getSummary_keyGestureShortcut_flagOff_returnShortcutOffWithSummary() {
         shadowAccessibilityManager.setAccessibilityShortcutTargets(
             KEY_GESTURE,
             listOf(MAGNIFICATION_CONTROLLER_NAME),
@@ -131,27 +131,7 @@ class MagnificationPreferenceControllerTest {
 
     @EnableFlags(com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     @Test
-    fun getSummary_keyGestureShortcut_noKeyboard_returnShortcutOffWithSummary() {
-        setHardwareKeyboard(false)
-        shadowAccessibilityManager.setAccessibilityShortcutTargets(
-            KEY_GESTURE,
-            listOf(MAGNIFICATION_CONTROLLER_NAME),
-        )
-
-        assertThat(controller.summary.toString())
-            .isEqualTo(
-                context.getString(
-                    SettingsLibR.string.preference_summary_default_combination,
-                    context.getText(R.string.generic_accessibility_feature_shortcut_off),
-                    context.getText(R.string.magnification_feature_summary),
-                )
-            )
-    }
-
-    @EnableFlags(com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
-    @Test
-    fun getSummary_keyGestureShortcut_hasKeyboard_returnShortcutOnWithSummary() {
-        setHardwareKeyboard(true)
+    fun getSummary_keyGestureShortcut_flagOn_returnShortcutOnWithSummary() {
         shadowAccessibilityManager.setAccessibilityShortcutTargets(
             KEY_GESTURE,
             listOf(MAGNIFICATION_CONTROLLER_NAME),
@@ -165,14 +145,5 @@ class MagnificationPreferenceControllerTest {
                     context.getText(R.string.magnification_feature_summary),
                 )
             )
-    }
-
-    private fun setHardwareKeyboard(hasConnectedKeyboard: Boolean) {
-        if (hasConnectedKeyboard) {
-            val device = ShadowInputDevice.makeFullKeyboardInputDevicebyId(/* id= */ 1)
-            ShadowInputDevice.addDevice(device.id, device)
-        } else {
-            ShadowInputDevice.reset()
-        }
     }
 }

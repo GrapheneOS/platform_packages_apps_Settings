@@ -5973,9 +5973,9 @@
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type">More options</string>
     <!-- Title for accessibility shortcut preference for accessibility apps. [CHAR LIMIT=40] -->
     <string name="accessibility_shortcut_title"><xliff:g id="service" example="Select to Speak">%1$s</xliff:g> shortcut</string>
-    <!-- Shown as one of the item in the chosen accessibility shortcut types list presented as a label next to the shortcut toggle. [CHAR LIMIT=NONE] -->
+    <!-- Part of a list that describes the user's current set of assigned accessibility shortcuts. This string is for the shortcut type defined by "accessibility_shortcut_edit_dialog_title_software". -->
     <string name="accessibility_shortcut_edit_summary_software">accessibility button</string>
-    <!-- Shown as one of the item in the chosen accessibility shortcut types list presented as a label next to the shortcut toggle. [CHAR LIMIT=NONE] -->
+    <!-- Part of a list that describes the user's current set of assigned accessibility shortcuts. This string is for the shortcut type defined by "accessibility_shortcut_edit_dialog_title_software_by_gesture". -->
     <string name="accessibility_shortcut_edit_summary_software_gesture">accessibility gesture</string>
     <!-- Title for software shortcut in gesture mode in accessibility edit shortcut dialog while using gesture navigation is enabled. [CHAR LIMIT=NONE] -->
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture">Swipe up with 2 fingers</string>
@@ -6014,11 +6014,13 @@
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key">Top Row Key</string>
     <!-- Summary for top row key shortcut option in accessibility edit shortcut dialog. [CHAR LIMIT=NONE] -->
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key">Press the accessibility key in the keyboard top row</string>
-    <!-- Shown as one of the item in the chosen accessibility shortcut types list presented as a label next to the shortcut toggle. [CHAR LIMIT=NONE] -->
+    <!-- Part of a list that describes the user's current set of assigned accessibility shortcuts. This string is for the shortcut type defined by "accessibility_shortcut_edit_dialog_title_top_row_key". -->
+    <string name="accessibility_shortcut_top_row_key_keyword">top row key</string>
+    <!-- Part of a list that describes the user's current set of assigned accessibility shortcuts. This string is for the shortcut type defined by "accessibility_shortcut_edit_dialog_title_quick_settings". -->
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings">Quick Settings</string>
     <!-- Title for hardware shortcut in accessibility edit shortcut dialog. [CHAR LIMIT=NONE] -->
     <string name="accessibility_shortcut_edit_dialog_title_hardware">Volume keys</string>
-    <!-- Part of list to compose user's accessibility shortcut list. [CHAR LIMIT=NONE] -->
+    <!-- Part of a list that describes the user's current set of assigned accessibility shortcuts. This string is for the shortcut type defined by "accessibility_shortcut_edit_dialog_title_hardware". -->
     <string name="accessibility_shortcut_hardware_keyword">volume keys</string>
     <!-- Summary for hardware shortcut in accessibility edit shortcut dialog. [CHAR LIMIT=NONE] -->
     <string name="accessibility_shortcut_edit_dialog_summary_hardware">Press &amp; hold both volume keys</string>
@@ -6026,13 +6028,13 @@
     <string name="accessibility_shortcut_edit_screen_title_triple_tap">Triple tap</string>
     <!-- Summary for triple tap shortcut in accessibility edit shortcut screen. [CHAR LIMIT=NONE] -->
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap">Quickly tap the screen 3 times. This may slow down your device.</string>
-    <!-- Part of list to compose user's accessibility shortcut list. [CHAR LIMIT=NONE] -->
+    <!-- Part of a list that describes the user's current set of assigned accessibility shortcuts. This string is for the shortcut type defined by "accessibility_shortcut_edit_screen_title_triple_tap". -->
     <string name="accessibility_shortcut_triple_tap_keyword">triple tap</string>
     <!-- Title for keyboard shortcut in accessibility edit shortcut screen. [CHAR LIMIT=NONE] -->
     <string name="accessibility_shortcut_edit_dialog_title_keyboard">Keyboard shortcut</string>
     <!-- Summary for keyboard shortcut in accessibility edit shortcut screen. [CHAR LIMIT=NONE] -->
     <string name="accessibility_shortcut_edit_dialog_summary_keyboard">Press <xliff:g name="meta_key" example="Action">%1$s</xliff:g> + <xliff:g name="secondary_key" example="Alt">%2$s</xliff:g> + <xliff:g name="key_code" example="M">%3$s</xliff:g> to use <xliff:g name="feature" example="Magnification">%4$s</xliff:g></string>
-    <!-- Part of list to compose user's accessibility shortcut list. [CHAR LIMIT=NONE] -->
+    <!-- Part of a list that describes the user's current set of assigned accessibility shortcuts. This string is for the shortcut type defined by "accessibility_shortcut_edit_dialog_title_keyboard". -->
     <string name="accessibility_shortcut_keyboard_keyword">keyboard shortcut</string>
     <!-- Title for the accessibility edit shortcut dialog to save the preference when user clicks it. [CHAR LIMIT=20] -->
     <string name="accessibility_shortcut_edit_dialog_title_advance">Advanced</string>
