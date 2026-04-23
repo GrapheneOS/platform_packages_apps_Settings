@@ -20,6 +20,7 @@ import androidx.annotation.VisibleForTesting
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.ViewModelProvider
 import com.android.settings.R
+import com.android.settings.accessibility.setupwizard.items.RestrictedItem
 import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
 import com.google.android.setupdesign.items.SwitchItem
@@ -79,7 +80,7 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             findItem<SwitchItem>(adapter, R.id.auto_brightness_in_suw)?.let {
                 put(R.id.auto_brightness_in_suw, AutoBrightnessSwitchItemController(context, it))
             }
-            findItem<Item>(adapter, R.id.brightness_level_in_suw)?.let {
+            findItem<RestrictedItem>(adapter, R.id.brightness_level_in_suw)?.let {
                 put(R.id.brightness_level_in_suw, BrightnessLevelItemController(context, it))
             }
         }

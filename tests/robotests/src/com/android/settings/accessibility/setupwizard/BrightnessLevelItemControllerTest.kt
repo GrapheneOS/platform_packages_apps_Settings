@@ -16,17 +16,22 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.content.Context
 import android.content.Intent
 import android.hardware.display.BrightnessInfo
 import android.hardware.display.DisplayManager
 import android.view.Display
+import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
 import com.android.settings.EmptySetupWizardActivity
+import com.android.settings.accessibility.setupwizard.items.RestrictedItem
+import com.android.settings.accessibility.setupwizard.items.restricted.PolicyResult
+import com.android.settings.accessibility.setupwizard.items.restricted.RestrictionPolicy
 import com.android.settings.display.BrightnessLevelPreference
 import com.android.settings.testutils.SystemProperty
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
-import com.google.android.setupdesign.items.Item
 import com.google.common.truth.Truth.assertThat
 import com.google.testing.junit.testparameterinjector.TestParameters
 import org.junit.AfterClass
@@ -53,7 +58,8 @@ class BrightnessLevelItemControllerTest {
 
     @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
 
-    private val item = Item()
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val item = RestrictedItem(appContext, null)
     private val mockDataStore = mock<KeyValueStore>()
     private val mockDisplay = mock<Display>()
     private val mockDisplayManager = mock<DisplayManager>()
@@ -141,6 +147,34 @@ class BrightnessLevelItemControllerTest {
             val nextIntent = shadowOf(activity).nextStartedActivity
 
             assertThat(nextIntent.action).isEqualTo(Intent.ACTION_SHOW_BRIGHTNESS_DIALOG)
+        }
+    }
+
+    @Test
+    fun onItemSelected_restricted_doesNotStartDialog() {
+        // Mock a restriction
+        item.restrictionPolicy = RestrictionPolicy { PolicyResult(enforcedAdmin = EnforcedAdmin()) }
+        item.syncState(appContext)
+
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller.onItemSelected(activity)
+
+            val nextIntent = shadowOf(activity).nextStartedActivity
+            assertThat(nextIntent).isNull()
+        }
+    }
+
+    @Test
+    fun onItemSelected_restrictedByEcm_doesNotStartDialog() {
+        // Mock an ECM restriction
+        item.restrictionPolicy = RestrictionPolicy { PolicyResult(ecmIntent = Intent()) }
+        item.syncState(appContext)
+
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller.onItemSelected(activity)
+
+            val nextIntent = shadowOf(activity).nextStartedActivity
+            assertThat(nextIntent).isNull()
         }
     }
 
