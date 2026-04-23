@@ -32,10 +32,14 @@ import android.widget.Toolbar;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.FragmentActivity;
+import androidx.window.embedding.ActivityEmbeddingController;
+import androidx.window.embedding.ActivityEmbeddingOptions;
+import androidx.window.embedding.ActivityStack;
 
 import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.activityembedding.ActivityEmbeddingRulesController;
+import com.android.settings.activityembedding.ActivityEmbeddingUtils;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.search.SearchIndexableResources;
 
@@ -123,13 +127,19 @@ public interface SearchFeatureProvider {
         // Set a component name since activity embedding requires a component name for
         // registering a rule.
         intent.setComponent(searchComponentName);
-        ActivityEmbeddingRulesController.registerTwoPanePairRuleForSettingsHome(
-                context,
-                searchComponentName,
-                intent.getAction(),
-                false /* finishPrimaryWithSecondary */,
-                true /* finishSecondaryWithPrimary */,
-                false /* clearTop */);
+        if (ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(context)) {
+            ActivityEmbeddingRulesController.registerTwoPanePairRuleForSearchInPrimaryPane(
+                    context,
+                    searchComponentName);
+        } else {
+            ActivityEmbeddingRulesController.registerTwoPanePairRuleForSettingsHome(
+                    context,
+                    searchComponentName,
+                    intent.getAction(),
+                    false /* finishPrimaryWithSecondary */,
+                    true /* finishSecondaryWithPrimary */,
+                    false /* clearTop */);
+        }
 
         toolbar.setOnClickListener(tb -> startSearchActivity(context, activity, pageId, intent));
 
@@ -147,8 +157,19 @@ public interface SearchFeatureProvider {
         FeatureFactory.getFeatureFactory().getMetricsFeatureProvider()
                 .logSettingsTileClick(KEY_HOMEPAGE_SEARCH_BAR, pageId);
 
-        final Bundle bundle = ActivityOptions.makeCustomAnimation(activity, 0, 0).toBundle();
-        activity.startActivity(intent, bundle);
+        if (ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(context)) {
+            final ActivityOptions options = ActivityOptions.makeCustomAnimation(activity, 0, 0);
+            ActivityStack stack = ActivityEmbeddingController.getInstance(activity)
+                    .getActivityStack(activity);
+            final Bundle bundle = options.toBundle();
+            if (stack != null) {
+                ActivityEmbeddingOptions.setLaunchingActivityStack(bundle, activity, stack);
+            }
+            activity.startActivity(intent, bundle);
+        } else {
+            final Bundle bundle = ActivityOptions.makeCustomAnimation(activity, 0, 0).toBundle();
+            activity.startActivity(intent, bundle);
+        }
     }
 
     Intent buildSearchIntent(Context context, int pageId);
