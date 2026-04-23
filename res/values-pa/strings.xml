@@ -1334,7 +1334,7 @@
     <string name="screen_resolution_option_high" msgid="2617496842852992853">"ਜ਼ਿਆਦਾ ਰੈਜ਼ੋਲਿਊਸ਼ਨ"</string>
     <string name="screen_resolution_option_full" msgid="4456839315039000517">"ਪੂਰਾ ਰੈਜ਼ੋਲਿਊਸ਼ਨ"</string>
     <string name="screen_resolution_footer" msgid="1230761249204935717">"ਪੂਰੇ ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਨਾਲ ਬੈਟਰੀ ਦੀ ਜ਼ਿਆਦਾ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ। ਰੈਜ਼ੋਲਿਊਸ਼ਨ ਨੂੰ ਸਵਿੱਚ ਕਰਨ \'ਤੇ ਕੁਝ ਐਪਾਂ ਮੁੜ-ਸ਼ੁਰੂ ਹੋ ਸਕਦੀਆਂ ਹਨ।"</string>
-    <string name="screen_resolution_refresh_rate_combined_displayed_text" msgid="6260746140407821373">"<xliff:g id="WIDTH">%1$s</xliff:g> x <xliff:g id="HEIGHT">%2$s</xliff:g> (<xliff:g id="REFRESH_RATE">%3$s</xliff:g> ਹਰਟਜ਼)"</string>
+    <string name="screen_resolution_refresh_rate_combined_displayed_text" msgid="6260746140407821373">"<xliff:g id="WIDTH">%1$s</xliff:g> x <xliff:g id="HEIGHT">%2$s</xliff:g> (<xliff:g id="REFRESH_RATE">%3$s</xliff:g> Hz)"</string>
     <string name="screen_resolution_refresh_rate_combined_a11y" msgid="235228307723517439">"ਉਚਾਈ <xliff:g id="HEIGHT">%2$s</xliff:g> ਅਤੇ ਚੌੜਾਈ <xliff:g id="WIDTH">%1$s</xliff:g> <xliff:g id="REFRESH_RATE">%3$s</xliff:g> ਹਰਟਜ਼"</string>
     <string name="screen_resolution_displayed_text" msgid="5162121376105888005">"<xliff:g id="WIDTH">%1$s</xliff:g> x <xliff:g id="HEIGHT">%2$s</xliff:g>"</string>
     <string name="screen_resolution_delimiter_a11y" msgid="5826162120538795842">"<xliff:g id="HEIGHT">%2$s</xliff:g> ਵੱਲੋਂ <xliff:g id="WIDTH">%1$s</xliff:g>"</string>
@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"ਸਿੱਧਾ ਰੱਖਣ ਵੇਲੇ"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"ਸਿੱਧਾ ਰੱਖਣ ਅਤੇ ਚਾਰਜ ਕਰਨ ਵੇਲੇ"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"ਚਾਲੂ / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"ਚਾਲੂ ਹੈ / {dream_name} ਅਤੇ {count,plural, =1{1 ਹੋਰ}one{# ਹੋਰ}other{# ਹੋਰ}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"ਬੰਦ"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"ਦਿਖਾਉਣ ਦਾ ਸਮਾਂ"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"ਘੱਟ ਰੋਸ਼ਨੀ ਮੋਡ"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ਆਪਣਾ ਸਿਮ ਪਿੰਨ ਮੁੜ-ਦਾਖਲ ਕਰੋ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ਪਿੰਨ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ। ਨਵੇਂ ਸਿਮ ਪਿੰਨ ਦੀ ਤਸਦੀਕ ਕਰੋ।"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ਗਲਤ ਪਿੰਨ। # ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ।}one{ਗਲਤ ਪਿੰਨ। # ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ।}other{ਗਲਤ ਪਿੰਨ। # ਕੋਸ਼ਿਸ਼ਾਂ ਬਾਕੀ ਹਨ।}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"ਸਿਮ ਪਿੰਨ ਦਾਖਲ ਕਰੋ"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ਪਹਿਲਾ ਸਿਮ ਕਾਰਡ ਸਲੌਟ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ਦੂਜਾ ਸਿਮ ਕਾਰਡ ਸਲੌਟ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"ਕੀ ਮੋਬਾਈਲ ਡਾਟੇ ਲਈ <xliff:g id="CARRIER">%1$s</xliff:g> ਵਰਤਣਾ ਹੈ?"</string>
@@ -2597,9 +2597,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਅਤੇ ਉਨ੍ਹਾਂ ਐਪਾਂ ਲਈ ਗੂੜ੍ਹਾ ਥੀਮ ਚਾਲੂ ਕਰਦਾ ਹੈ, ਜੋ ਗੂੜ੍ਹੇ ਥੀਮ ਦਾ ਸਮਰਥਨ ਕਰਦੀਆਂ ਹਨ"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"ਵਿਸਤ੍ਰਿਤ"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"ਵਿਸਤ੍ਰਿਤ ਗੂੜ੍ਹਾ ਥੀਮ"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ਉਨ੍ਹਾਂ ਜ਼ਿਆਦਾਤਰ ਐਪਾਂ \'ਤੇ ਗੂੜ੍ਹਾ ਥੀਮ ਆਪਣੇ ਆਪ ਲਾਗੂ ਹੋ ਜਾਂਦਾ ਹੈ ਜੋ ਇਸਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦੀਆਂ, ਜਿਸ ਨਾਲ ਪਹੁੰਚਯੋਗਤਾ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"ਜੇ ਤੁਹਾਨੂੰ ਵਿਸਤ੍ਰਿਤ ਵਿਕਲਪ ਨਾਲ ਸਮੱਸਿਆਵਾਂ ਆਉਂਦੀਆਂ ਹਨ, ਤਾਂ ਮਿਆਰੀ ਵਿਕਲਪ ਵਰਤੋ।"</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"ਜ਼ਬਰਦਸਤੀ ਪਲਟਾਓ, ਰੰਗ ਪਲਟਨਾ, ਕੰਟ੍ਰਾਸਟ"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ਵਿਸਤ੍ਰਿਤ ਗੂੜ੍ਹਾ ਥੀਮ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ਵਿਸਤ੍ਰਿਤ ਗੂੜ੍ਹੇ ਥੀਮ ਦੀਆਂ ਸੈਟਿੰਗਾਂ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"ਵਿਸਤ੍ਰਿਤ ਗੂੜ੍ਹੇ ਥੀਮ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ਬਲੂਟੁੱਥ, Android Auto, ਡਰਾਈਵਿੰਗ ਮੋਡ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ਬਲੂਟੁੱਥ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ਬਲੂਟੁੱਥ, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"ਡੀਵਾਈਸ"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"ਟੱਚਪੈਡ, ਕੀ-ਬੋਰਡ, ਡਿਸਪਲੇ, ਧੁਨੀ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ਚਮਕ, ਰੰਗ, ਗੂੜ੍ਹਾ ਥੀਮ, ਲਾਕ ਸਕ੍ਰੀਨ, ਲਿਖਤ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ਚਮਕ, ਰੰਗ, ਗੂੜ੍ਹਾ ਥੀਮ, ਲਾਕ ਸਕ੍ਰੀਨ, ਲਿਖਤ, ਟੱਚ"</string>
@@ -3826,7 +3832,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{ਕੋਈ ਨਹੀਂ}=1{1 ਸਮਾਂ-ਸੂਚੀ ਸੈੱਟ ਹੈ}other{# ਸਮਾਂ-ਸੂਚੀਆਂ ਸੈੱਟ ਹਨ}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"ਮੋਡ"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"ਧਿਆਨ ਭਟਕਾਉਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਘਟਾਓ ਅਤੇ ਸੌਣ, ਕੰਮ ਕਰਨ, ਡਰਾਈਵ ਕਰਨ ਅਤੇ ਇਨ੍ਹਾਂ ਦੌਰਾਨ ਕੁਝ ਵੀ ਕਰਨ ਸੰਬੰਧੀ ਮੋਡਾਂ ਦੀ ਮਦਦ ਨਾਲ ਆਪਣਾ ਧਿਆਨ ਫੋਕਸ ਕਰੋ"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"ਧਿਆਨ ਭਟਕਾਉਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਘਟਾਓ ਅਤੇ ਸੌਣ, ਕੰਮ ਕਰਨ, ਡਰਾਈਵ ਕਰਨ ਅਤੇ ਇਨ੍ਹਾਂ ਦੌਰਾਨ ਕੁਝ ਵੀ ਕਰਨ ਸੰਬੰਧੀ ਮੋਡਾਂ ਦੀ ਮਦਦ ਨਾਲ ਆਪਣਾ ਧਿਆਨ ਕੇਂਦਰਿਤ ਕਰੋ"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"ਆਪਣਾ ਖੁਦ ਦਾ ਮੋਡ ਬਣਾਓ"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"ਸਿਰਫ਼ ਮਹੱਤਵਪੂਰਨ ਲੋਕਾਂ ਅਤੇ ਐਪਾਂ ਵੱਲੋਂ ਸੂਚਨਾ ਪ੍ਰਾਪਤ ਕਰੋ"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"ਕੋਈ ਸਮਾਂ-ਸੂਚੀ ਸੈੱਟ ਕਰੋ"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"ਇਵੈਂਟ"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"ਐਪਾਂ"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"ਐਪਾਂ ਜੋ ਰੁਕਾਵਟ ਪੈਦਾ ਕਰ ਸਕਦੀਆਂ ਹਨ"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"ਚੁਣੀਆਂ ਗਈਆਂ ਐਪਾਂ"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"ਤਰਜੀਹੀ ਐਪਾਂ"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"ਕੋਈ ਨਹੀਂ"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{ਕੋਈ ਵੀ ਐਪ ਰੁਕਾਵਟ ਨਹੀਂ ਪਾ ਸਕਦੀ}=1{{app_1} ਕਰਕੇ ਰੁਕਾਵਟ ਪੈ ਸਕਦੀ ਹੈ}=2{{app_1} ਅਤੇ {app_2} ਕਰਕੇ ਰੁਕਾਵਟ ਪੈ ਸਕਦੀ ਹੈ}=3{{app_1}, {app_2} ਅਤੇ {app_3} ਕਰਕੇ ਰੁਕਾਵਟ ਪੈ ਸਕਦੀ ਹੈ}other{{app_1}, {app_2} ਅਤੇ # ਹੋਰ ਐਪਾਂ ਕਰਕੇ ਰੁਕਾਵਟ ਪੈ ਸਕਦੀ ਹੈ}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (ਕੰਮ ਦੇ ਲਈ)"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ਹੁਣੇ ਨਹੀਂ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ਅਡਵਾਂਸ ਮੈਮੋਰੀ ਸੁਰੱਖਿਆ ਬਾਰੇ ਹੋਰ ਜਾਣੋ।"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS ਤਸ਼ਖੀਸਾਂ"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS ਬਿਲਡਾਂ ਨੂੰ ਪ੍ਰਮਾਣਿਤ ਕਰੋ"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"ਤਸ਼ਖੀਸਾਂ, ਪਾਰਦਰਸ਼ਤਾ, ਬਾਈਨਰੀ"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ਇਸ ਕੰਮ ਸੰਬੰਧੀ ਪ੍ਰੋਫਾਈਲ ਦਾ ਇਨ੍ਹਾਂ ਵੱਲੋਂ ਪ੍ਰਬੰਧਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ਦੁਆਰਾ ਪ੍ਰਬੰਧਿਤ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਵਜੋਂ ਖੋਲ੍ਹੋ"</string>
@@ -4956,7 +5013,7 @@
     <string name="nav_tutorial_button_description" msgid="7195363082216233970">"ਇਸ਼ਾਰਾ ਨੈਵੀਗੇਸ਼ਨ ਦਾ ਟਿਊਟੋਰੀਅਲ ਸ਼ੁਰੂ ਕਰੋ।"</string>
     <string name="keywords_system_navigation" msgid="3131782378486554934">"ਸਿਸਟਮ ਨੈਵੀਗੇਸ਼ਨ, 2-ਬਟਨ ਨੈਵੀਗੇਸ਼ਨ, 3-ਬਟਨ ਨੈਵੀਗੇਸ਼ਨ, ਇਸ਼ਾਰਾ ਨੈਵੀਗੇਸ਼ਨ, ਸਵਾਈਪ"</string>
     <string name="assistant_gesture_category_title" msgid="2478251256585807920">"ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ"</string>
-    <string name="assistant_corner_gesture_title" msgid="1895061522687002106">"ਸਹਾਇਕ ਐਪ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਸਵਾਈਪ ਕਰੋ"</string>
+    <string name="assistant_corner_gesture_title" msgid="1895061522687002106">"ਅਸਿਸਟੈਂਟ ਐਪ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਸਵਾਈਪ ਕਰੋ"</string>
     <string name="assistant_corner_gesture_summary" msgid="5012534700233017955">"ਡਿਜੀਟਲ ਸਹਾਇਕ ਐਪ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਹੇਠਲੇ ਕੋਨੇ ਤੋਂ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ"</string>
     <string name="assistant_long_press_home_gesture_title" msgid="4865972278738178753">"Assistant ਲਈ ਹੋਮ ਬਟਨ ਨੂੰ ਦਬਾਈ ਰੱਖੋ"</string>
     <string name="assistant_long_press_home_gesture_summary" msgid="592882226105081447">"ਡਿਜੀਟਲ ਸਹਾਇਕ ਐਪ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਹੋਮ ਬਟਨ ਨੂੰ ਦਬਾਈ ਰੱਖੋ।"</string>
@@ -5499,8 +5556,8 @@
     <string name="bluetooth_left_name" msgid="7440064067910080502">"ਖੱਬਾ"</string>
     <string name="bluetooth_right_name" msgid="7588088072444124949">"ਸੱਜਾ"</string>
     <string name="bluetooth_middle_name" msgid="3909371955137442319">"ਕੇਸ"</string>
-    <string name="bluetooth_left_name_expressive" msgid="7849821379224902789">"ਖੱਬਾ ਬਲੂਟੁੱਥ ਡੀਵਾਈਸ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
-    <string name="bluetooth_right_name_expressive" msgid="4275494318479565567">"ਸੱਜਾ ਬਲੂਟੁੱਥ ਡੀਵਾਈਸ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="bluetooth_left_name_expressive" msgid="7849821379224902789">"ਖੱਬਾ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="bluetooth_right_name_expressive" msgid="4275494318479565567">"ਸੱਜਾ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="bluetooth_middle_name_expressive" msgid="1370173488986566538">"ਡੱਬੀ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="bluetooth_left_content_description_expressive" msgid="4559978737378527361">"ਬੈਟਰੀ, ਖੱਬਾ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="bluetooth_right_content_description_expressive" msgid="2731091623137447666">"ਬੈਟਰੀ, ਸੱਜਾ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
@@ -6257,12 +6314,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ਐਪ ਨੂੰ ਮਨੁੱਖੀ ਇੰਟਰਫ਼ੇਸ ਡੀਵਾਈਸ (HID) ਖੋਜਣ ਦਿਓ"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ਜੇ ਤੁਸੀਂ ਪਹੁੰਚ ਦੀ ਆਗਿਆ ਦਿੰਦੇ ਹੋ, ਤਾਂ ਨੁਕਸਾਨਦੇਹ ਐਪਾਂ ਤੁਹਾਡੇ ਸਿਸਟਮ ਨਾਲ ਛੇੜਛਾੜ ਕਰਨ ਲਈ ਤੁਹਾਡੇ HID ਨੂੰ ਮੁੜ-ਪ੍ਰੋਗਰਾਮ ਕਰ ਸਕਦੀਆਂ ਹਨ। ਉਦਾਹਰਨ ਲਈ, ਐਪਾਂ ਤੁਹਾਡੇ ਸਿਸਟਮ ਦੇ ਬੰਦ ਹੋਣ \'ਤੇ ਉਸਨੂੰ ਕੰਟਰੋਲ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਕੀ-ਬੋਰਡ ਜਾਂ ਮਾਊਸ ਇਨਪੁੱਟਾਂ ਨੂੰ ਸਿਮੂਲੇਟ ਕਰ ਸਕਦੀਆਂ ਹਨ। ਪਹੁੰਚ ਦੀ ਆਗਿਆ ਦਿੰਦੇ ਸਮੇਂ ਪੱਕਾ ਕਰੋ ਕਿ ਤੁਸੀਂ ਐਪਾਂ \'ਤੇ ਭਰੋਸਾ ਕਰਦੇ ਹੋ।"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"ਲੁਕਿਆ ਹੋਇਆ, ਮਨੁੱਖੀ, ਪਹੁੰਚ, ਡੀਵਾਈਸ"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"ਪੈਰੀਫੈਰਲ ਵਿਉਂਤਬੱਧਕਰਨ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"ਐਪ ਨੂੰ ਪੈਰੀਫੈਰਲ ਨੂੰ ਵਿਉਂਤਬੱਧ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿਓ"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"ਇਹ ਇਜਾਜ਼ਤ ਐਪ ਨੂੰ ਪੈਰੀਫੈਰਲਾਂ ਦੀਆਂ ਕੁੰਜੀ ਅਤੇ ਬਟਨ ਸੰਬੰਧੀ ਪ੍ਰਕਾਰਜਾਤਮਕਤਾਵਾਂ ਨੂੰ ਵਿਉਂਤਬੱਧ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦੀ ਹੈ।"</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ਕੀ-ਬੋਰਡ, ਮਾਊਸ, ਪੈਰੀਫੈਰਲ, ਵਿਉਂਤਬੱਧਕਰਨ"</string>
 </resources>

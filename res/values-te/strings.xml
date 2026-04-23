@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"నిలువుగా పైకి ఉన్నప్పుడు"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"నిటారుగా ఛార్జింగ్ చేస్తున్నప్పుడు"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"ఆన్‌లో ఉంది / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"ఆన్ / {dream_name} ఇంకా {count,plural, =1{మరో 1}other{# మరో}}లో"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"ఆఫ్‌లో ఉంది"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"ఎప్పుడు చూపాలి"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"తక్కువ కాంతి మోడ్"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"మీ SIM PINను మళ్లీ ఎంటర్ చేయండి"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINలు మ్యాచ్ కాలేదు. కొత్త SIM PINను నిర్ధారించండి."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{పిన్ తప్పుగా ఉంది. # ప్రయత్నం మిగిలి ఉంది.}other{PIN తప్పుగా ఉంది. # ప్రయత్నాలు మిగిలి ఉన్నాయి.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PINను ఎంటర్ చేయండి"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"మొదటి SIM కార్డ్ స్లాట్"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"రెండవ SIM కార్డ్ స్లాట్"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"మొబైల్ డేటా కోసం <xliff:g id="CARRIER">%1$s</xliff:g> ఉపయోగించాలా?"</string>
@@ -2398,7 +2398,7 @@
     <string name="color_contrast_preview_email_send_date" msgid="2108702726171600080">"2 రోజుల క్రితం"</string>
     <string name="color_contrast_preview_email_badge" msgid="4845484039428505392">"ఫాలోఅప్ చేయాలా?"</string>
     <string name="color_contrast_preview_email_title" msgid="198712116139754823">"బిజినెస్ ట్రిప్ రిపోర్ట్"</string>
-    <string name="color_contrast_preview_email_body" msgid="2714343154965937945">"తదుపరి సహాయం కోసం, దయచేసి నన్ను లేదా హెలెన్‌ను సంప్రదించండి. ఈ రిపోర్ట్"</string>
+    <string name="color_contrast_preview_email_body" msgid="2714343154965937945">"తదుపరి సహాయం కోసం, దయచేసి నన్ను లేదా హెలెన్‌ను సంప్రదించండి. ఈ రిపోర్ట్ చూడండి"</string>
     <string name="color_contrast_preview_email_attachment_name" msgid="852407311884814746">"క్లయింట్ ఖర్చులు"</string>
     <string name="color_contrast_about_title" msgid="5939566801408667867">"రంగు కాంట్రాస్ట్ గురించి"</string>
     <string name="accessibility_turn_screen_darker_title" msgid="5986223133285858349">"స్క్రీన్‌ను ముదురు రంగులో కనిపించేలా చేయండి"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"మీ డివైజ్‌కు డార్క్ థీమ్‌ను ఆన్ చేస్తుంది. డార్క్ థీమ్‌ను సపోర్ట్ చేసే యాప్‌లకూ ఇది వర్తిస్తుంది"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"ఎక్స్‌పాండెడ్ (విస్తారిత) ఆప్షన్"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"డార్క్ థీమ్ విస్తరించబడింది"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"విడివిడి యాప్‌లు"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"డార్క్ థీమ్‌ను సపోర్ట్ చేయని చాలా యాప్‌లకు ఆటోమేటిక్‌గా వర్తింపజేస్తుంది, యాక్సెసిబిలిటీని మెరుగుపరచడంలో సహాయపడుతుంది"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"ఎక్స్‌పాండెడ్ (విస్తారిత) ఆప్షన్‌తో ఏవైనా సమస్యలు ఉంటే, స్టాండర్డ్ ఆప్షన్‌ను వాడండి."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"ఫోర్స్ ఇన్వర్ట్, కలర్ మార్పిడి, కాంట్రాస్ట్"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"ఫోర్స్ ఇన్వర్ట్, కలర్ మార్పిడి, కాంట్రాస్ట్, స్మార్ట్ ఇన్వర్ట్"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"ఫోర్స్ ఇన్వర్ట్, కలర్ మార్పిడి, కాంట్రాస్ట్, స్మార్ట్ ఇన్వర్ట్, యాప్ వారీగా, మినహాయింపులు, విడివిడి యాప్‌లు, యాప్‌ల కోసం డార్క్ మోడ్"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"విస్తరించిన డార్క్ థీమ్"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"విస్తరించిన డార్క్ థీమ్ సెట్టింగ్‌లు"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"విస్తరించిన డార్క్ థీమ్ సెట్టింగ్‌లను తెరవండి"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"బ్లూటూత్, Android Auto, డ్రైవింగ్ మోడ్"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"బ్లూటూత్, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"బ్లూటూత్, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"డివైజ్"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"డివైజ్ &amp; యాక్సెసరీలు"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"టచ్‌ప్యాడ్, కీబోర్డ్, డిస్‌ప్లే, సౌండ్"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"బ్రైట్‌నెస్, రంగు, డార్క్ థీమ్, లాక్ స్క్రీన్, టెక్స్ట్"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"బ్రైట్‌నెస్, రంగు, డార్క్ థీమ్, లాక్ స్క్రీన్, టెక్స్ట్, టచ్"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"ఈవెంట్‌లు"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"యాప్‌లు"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"అంతరాయం కలిగించగల యాప్‌లు"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"ఎంచుకున్న యాప్‌లు"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"ముఖ్యమైన యాప్‌లు"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"ఏదీ లేదు"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{యాప్‌లు ఏవీ అంతరాయాన్ని కలిగించలేవు}=1{{app_1} అంతరాయాన్ని కలిగించవచ్చు}=2{{app_1}, {app_2} అంతరాయాన్ని కలిగించవచ్చు}=3{{app_1}, {app_2}, అలాగే {app_3} అంతరాయాన్ని కలిగించవచ్చు}other{{app_1}, {app_2}, మరో # అంతరాయాన్ని కలిగించవచ్చు}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (ఆఫీస్)"</string>
@@ -4417,9 +4419,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"రీస్టార్ట్"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ఇప్పుడు కాదు"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"అధునాతన మెమరీ రక్షణ గురించి మరింత తెలుసుకోండి."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS సమస్య విశ్లేషణలు"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS బిల్డ్‌లను వ్యాలిడేట్ చేయండి"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"సమస్య విశ్లేషణలు, పారదర్శకత, బైనరీ"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS వెరిఫికేషన్"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"మీ డివైజ్ బిల్డ్ సెక్యూరిటీని చెక్ చేయండి"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"వెరిఫికేషన్, పారదర్శకత, బైనరీ"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"మీ డివైజ్ అధికారిక, సురక్షితమైన Android వెర్షన్‌తో నడుస్తుందో లేదో Android OS వెరిఫికేషన్ నిర్ధారిస్తుంది.\n\nమరింత భద్రత కోసం, స్వతంత్రంగా వెరిఫై చేయడానికి మీరు నమ్మకమైన వేరొక డివైజ్‌ను ఉపయోగించవచ్చు."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"సమాచారం అందుబాటులో లేదు."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect సర్టిఫికేషన్"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"సర్టిఫై అయింది"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"సర్టిఫై చేయబడలేదు"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"సర్టిఫై అయింది\n\nఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ అయింది, కాబట్టి ఇది, Google, ఇంకా Play Store నుండి యాప్‌లను సురక్షితంగా రన్ చేయగలదు."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ కాలేదు, కాబట్టి ఇది సురక్షితం కాకపోవచ్చు."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"బిల్డ్ ప్రాచుర్యం"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"విస్తృతంగా డిస్ట్రిబ్యూట్ అయింది"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"అసాధారణం"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ఈ బిల్డ్ ప్రస్తుతం పెద్ద సంఖ్యలో Android డివైజ్‌లలో ఇన్‌స్టాల్ అయింది. విస్తృతంగా డిస్ట్రిబ్యూట్ అయిన బిల్డ్‌లు వెరిఫై చేయబడతాయి, వాటిని ట్యాంపర్ చేసే అవకాశం తక్కువ."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"ఈ బిల్డ్, మీ డివైజ్ వలె అదే రకమైన డివైజ్‌లలో మాత్రమే కనుగొనబడింది. అసాధారణ బిల్డ్‌లు సురక్షితం కాకపోవచ్చు. మీ డివైజ్‌ను అప్‌డేట్ చేయడం ద్వారా, ఈ సమస్య పరిష్కారం కావచ్చు."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"బూట్‌లోడర్"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"లాక్ అయింది"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"అన్‌లాక్ చేయబడింది"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"బూట్‌లోడర్ లాక్ చేసి ఉన్నప్పుడు, ఈ డివైజ్‌లో అధికారికమైన, వెరిఫై చేయబడిన Android బిల్డ్‌లు మాత్రమే ఇన్‌స్టాల్ చేయడానికి వీలవుతుంది."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"బూట్‌లోడర్ అన్‌లాక్ చేసి ఉన్నప్పుడు, ఈ డివైజ్‌లో అనధికారికమైన, ప్రమాదకరమైన బిల్డ్‌లు ఇన్‌స్టాల్ అయ్యే అవకాశం ఉంది. బూట్‌లోడర్‌ను లాక్ చేయడానికి, డివైజ్ తయారీదారు అందించిన సూచనలను పాటించండి."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"రూట్ యాక్సెస్"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"పరిమితం చేయబడింది"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"పరిమితం చేయబడలేదు"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"పరిమితం చేసిన రూట్ యాక్సెస్ వల్ల, మాల్‌వేర్ మీ డివైజ్‌కు కలిగించే నష్టాన్ని అరికట్టవచ్చు."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"అపరిమిత రూట్ యాక్సెస్ వల్ల మీ డివైజ్ తీవ్రమైన సెక్యూరిటీ ముప్పులకు గురయ్యే అవకాశం ఉంది, అంతేకాకుండా ఇది మీ డివైజ్‌ను శాశ్వతంగా పాడు చేయవచ్చు. రూట్ యాక్సెస్‌ను పరిమితం చేయడానికి, డివైజ్ తయారీదారు అందించిన సూచనలను పాటించండి."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"వేరొక డివైజ్‌తో వెరిఫై చేయండి"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"వెరిఫై చేయబడిన బూట్ హ్యాష్"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ఈ వర్క్ ప్రొఫైల్‌ను మేనేజ్ చేస్తున్నది:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"మేనేజ్ చేస్తున్నది: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ఆటోమేటిక్‌గా తెరవండి"</string>
@@ -6258,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"హ్యూమన్ ఇంటర్‌ఫేస్ డివైజ్‌లను (HIDలు) కనుగొనడానికి యాప్‌ను అనుమతించండి"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"మీరు యాక్సెస్‌ను అనుమతిస్తే, హానికరమైన యాప్‌లు మీ సిస్టమ్‌కు హాని కలిగించడానికి మీ HIDలను రీప్రోగ్రామ్ చేయవచ్చు. ఉదాహరణకు, మీ సిస్టమ్ తెరిచి లేనప్పుడు దాన్ని కంట్రోల్ చేయడానికి యాప్‌లు మీ కీబోర్డ్ లేదా మౌస్ ఇన్‌పుట్‌లను సిమ్యులేట్ చేయగలవు. యాక్సెస్‌ను అనుమతించేటప్పుడు మీరు యాప్‌లను విశ్వసిస్తున్నారని నిర్ధారించుకోండి."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, హ్యూమన్, యాక్సెస్, డివైజ్"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"పెరిఫెరల్ అనుకూలీకరణను మేనేజ్ చేయండి"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"పెరిఫెరల్‌ను అనుకూలంగా మార్చడానికి యాప్‌ను అనుమతించండి"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"ఈ అనుమతి పెరిఫెరల్స్‌కు సంబంధించిన కీ, బటన్ ఫంక్షనాలిటీలను అనుకూలంగా మార్చడానికి యాప్‌ను అనుమతిస్తుంది."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"కీబోర్డ్, మౌస్, పెరిఫెరల్, అనుకూలంగా మార్చడం"</string>
 </resources>

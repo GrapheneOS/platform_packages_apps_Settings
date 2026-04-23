@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Na vertical"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Durante o carregamento e na vertical"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Ativada/<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Ativado/{dream_name} e {count,plural, =1{mais 1}other{mais #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Desativada"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Quando apresentar"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Modo de baixa luminosidade"</string>
@@ -2584,11 +2585,11 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Melhore o contraste do texto"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"O texto de contorno substituiu o texto de alto contraste. Pode ativá-lo nas <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Aceder às <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Contornar texto"</string>
+    <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Texto com contorno"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Adicione um fundo preto ou branco à volta do texto para aumentar o contraste"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Atualiz. auto da ampliação do ecrã"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_summary" msgid="9034532513972547720">"Atualizar ampliação do ecrã em transições de aplic"</string>
-    <string name="accessibility_power_button_ends_call_prerefence_title" msgid="8187306131979612144">"Botão de ligar termina chamada"</string>
+    <string name="accessibility_power_button_ends_call_prerefence_title" msgid="8187306131979612144">"Botão ligar/desligar termina chamada"</string>
     <string name="dark_theme_version_category" msgid="3555549588764154187">"Opções"</string>
     <string name="dark_theme_timing_category" msgid="8115211396437085819">"Tempo"</string>
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"Padrão"</string>
@@ -2596,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Ativa o tema escuro para as apps compatíveis e o seu dispositivo"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Expandido"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema escuro expandido"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Apps individuais"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplica automaticamente o tema escuro à maioria das apps que não são compatíveis com este, ajudando a melhorar a acessibilidade"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Se tiver problemas com a opção Expandido, use a opção Padrão."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"inversão forçada, inversão de cores, contraste"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"inversão forçada, inversão de cores, contraste, inversão inteligente"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"inversão forçada, inversão de cores, contraste, inversão inteligente, por app, exceções, apps individuais, modo escuro para apps"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema escuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Definições do tema escuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Abrir definições do tema escuro expandido"</string>
@@ -3627,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, modo de condução"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Dispositivo"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Dispositivo e acessórios"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, teclado, ecrã e som"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brilho, cor, tema escuro, ecrã de bloqueio e texto"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brilho, cor, tema escuro, ecrã de bloqueio, texto, toque"</string>
@@ -4298,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Eventos"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Apps"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Apps que podem interromper"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Apps selecionadas"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Apps prioritárias"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Nenhuma"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Nenhuma app pode interromper}=1{A app {app_1} pode interromper}=2{As apps {app_1} e {app_2} podem interromper}=3{As apps {app_1}, {app_2} e {app_3} podem interromper}other{As apps {app_1}, {app_2} e mais # podem interromper}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (trabalho)"</string>
@@ -4416,9 +4419,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Reiniciar"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Agora não"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Saiba mais sobre a proteção de memória avançada."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnóstico do SO Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Validar compilações do SO"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnóstico, transparência, binário"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Validação do SO Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Verifique a segurança da compilação do seu dispositivo"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"validação, transparência, binário"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"A validação do SO Android confirma que o seu dispositivo está a executar uma versão oficial e segura do Android.\n\nPara ter mais segurança, pode usar um segundo dispositivo fidedigno para fazer uma validação independente."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Não existem informações disponíveis."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"certificação do Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Não certificada"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificado\n\nEste dispositivo passou nos testes de compatibilidade com o Android e pode executar apps da Google e da Play Store de forma segura."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo não passou nos testes de compatibilidade do Android e pode ser inseguro."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalência da compilação"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuída"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Invulgar"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Esta compilação está atualmente instalada num grande número de dispositivos Android. As compilações amplamente distribuídas são validadas e é menos provável que sejam adulteradas."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Esta compilação só é encontrada num pequeno número de dispositivos do mesmo tipo que o seu. As compilações incomuns têm maior probabilidade de serem inseguras. A atualização do dispositivo pode corrigir este problema."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Carregador de arranque"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloqueado"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Enquanto o carregador de arranque estiver bloqueado, só é possível instalar compilações oficiais e validadas do Android neste dispositivo."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Enquanto o carregador de arranque estiver desbloqueado, é possível instalar compilações não oficiais e potencialmente perigosas neste dispositivo. Para bloquear o carregador de arranque, siga as instruções do fabricante do dispositivo."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Acesso root"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restrito"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sem restrições"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"O acesso root restrito limita os potenciais danos que o software malicioso pode causar no dispositivo."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"O acesso root sem restrições expõe o seu dispositivo a violações de segurança graves e até a potenciais danos. Para restringir o acesso root, siga as instruções do fabricante do dispositivo."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Faça a validação com outro dispositivo"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash do arranque validado"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Este perfil de trabalho é gerido por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gerido por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Abrir por predefinição"</string>
@@ -4956,7 +4983,7 @@
     <string name="keywords_system_navigation" msgid="3131782378486554934">"navegação no sistema, navegação com 2 botões, navegação com 3 botões, navegação por gestos, deslizar rapidamente"</string>
     <string name="assistant_gesture_category_title" msgid="2478251256585807920">"Assistente digital"</string>
     <string name="assistant_corner_gesture_title" msgid="1895061522687002106">"Deslizar para invocar assistente"</string>
-    <string name="assistant_corner_gesture_summary" msgid="5012534700233017955">"Deslizar para cima a partir de um canto inferior para invocar a app de assistente digital"</string>
+    <string name="assistant_corner_gesture_summary" msgid="5012534700233017955">"Deslize para cima a partir de um canto inferior para invocar a app de assistente digital"</string>
     <string name="assistant_long_press_home_gesture_title" msgid="4865972278738178753">"Premir sem soltar Página inicial para chamar o Assistente"</string>
     <string name="assistant_long_press_home_gesture_summary" msgid="592882226105081447">"Prima sem soltar o botão do ecrã principal para chamar app de assistente digital."</string>
     <string name="low_label" msgid="6525629096999711220">"Baixa"</string>
@@ -4968,7 +4995,7 @@
     <string name="gesture_settings_activity_title" msgid="1882463161833981820">"Navegação por gestos"</string>
     <string name="gesture_settings_button_description" msgid="7916105652019436751">"Definições de navegação por gestos"</string>
     <string name="gesture_settings_extra_button_hint" msgid="5061056396437804198">"abrir definições de navegação por gestos"</string>
-    <string name="gesture_navigation_tutorial_title" msgid="1605955266131665429">"Experimente uma demonstração"</string>
+    <string name="gesture_navigation_tutorial_title" msgid="1605955266131665429">"Experimentar demonstração"</string>
     <string name="button_navigation_settings_activity_title" msgid="7335636045504461813">"Navegação com botões"</string>
     <string name="button_navigation_settings_button_description" msgid="1790810452341767848">"Definições de navegação com botões"</string>
     <string name="button_navigation_settings_extra_button_hint" msgid="6471481336598365780">"abrir definições de navegação com botões"</string>

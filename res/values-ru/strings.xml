@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"В вертикальном положении"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"В вертикальном положении на зарядке"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Включено/<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Включены {dream_name} и {count,plural, =1{ещё 1}one{ещё #}few{ещё #}many{ещё #}other{ещё #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Отключено"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Когда включать"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Режим низкой освещенности"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Введите PIN-код SIM-карты снова"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-коды не совпадают. Подтвердите новый PIN-код SIM-карты."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Неверный PIN-код. Осталась # попытка.}one{Неверный PIN-код. Осталась # попытка.}few{Неверный PIN-код. Осталось # попытки.}many{Неверный PIN-код. Осталось # попыток.}other{Неверный PIN-код. Осталось # попытки.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Введите PIN-код SIM-карты"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Первый слот для SIM-карты"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Второй слот для SIM-карты"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Переключиться на оператора \"<xliff:g id="CARRIER">%1$s</xliff:g>\"?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Включать тёмную тему на устройстве и в приложениях, которые ее поддерживают"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Расширенная"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Тёмная тема с расширенными параметрами"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Отдельные приложения"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Автоматически включать тёмную тему в большинстве приложений без ее поддержки, чтобы снижать нагрузку на глаза"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Если у вас возникли проблемы с расширенной темой, используйте стандартную."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"принудительная инверсия, инверсия цветов, контрастность"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"принудительная инверсия, инверсия цветов, контрастность, умная инверсия"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"принудительная инверсия, инверсия цветов, контрастность, умная инверсия, для каждого приложения, исключения, отдельные приложения, тёмная тема для приложений"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Расширенная тёмная тема"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Настройки расширенной тёмной темы"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Открыть настройки расширенной тёмной темы"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, режим вождения"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Устройство"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Устройство и аксессуары"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Сенсорная панель, клавиатура, экран и звук"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Яркость, цвет, тёмная тема, текст и заблокированный экран"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Яркость, цвет, тёмная тема, заблокированный экран, текст, сенсорное управление"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Мероприятия"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Приложения"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Приложения, для которых не действует режим \"Не беспокоить\""</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Выбранные приложения"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Приоритетные приложения"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Нет"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Приложения не могут прерывать этот режим}=1{Приложение \"{app_1}\" может прерывать этот режим}=2{ {app_1} и {app_2} могут прерывать этот режим}=3{ {app_1}, {app_2} и {app_3} могут прерывать этот режим}one{ {app_1}, {app_2} и ещё # могут прерывать этот режим}few{ {app_1}, {app_2} и ещё # могут прерывать этот режим}many{ {app_1}, {app_2} и ещё # могут прерывать этот режим}other{ {app_1}, {app_2} и ещё # могут прерывать этот режим}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (работа)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Перезапустить"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не сейчас"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Подробнее о расширенной защите памяти…"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Диагностика ОС Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Проверять сборки ОС"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"диагностика, прозрачность, исполняемый файл"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Проверка ОС Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Проверьте, насколько безопасна сборка вашего устройства"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"проверка, прозрачность, исполняемый файл"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Проверка ОС Android помогает убедиться, что на устройстве установлена официальная и безопасная версия Android.\n\nДля дополнительной защиты вы можете использовать второе устройство, чтобы выполнить независимую проверку."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Нет информации."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификация Play Защиты"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертифицировано"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не сертифицировано"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Сертифицировано\n\nЭто устройство прошло проверку на совместимость с Android. На нем можно безопасно запускать приложения от Google и из Google Play."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Это устройство не прошло проверку на совместимость с Android и может быть небезопасным."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Распространенность сборки"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко распространенные"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Редкие"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Эта сборка установлена на многих устройствах Android. Широко распространенные сборки проверены, и их сложнее подделать."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Эта сборка установлена только на небольшом количестве устройств того же типа, что и ваше. Нераспространенные сборки с большей вероятностью небезопасны. Возможно, проблема исчезнет после обновления устройства."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Загрузчик операционной системы"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заблокирован"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Разблокирован"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Когда загрузчик операционной системы заблокирован, на устройство можно устанавливать только официальные проверенные сборки Android."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Пока загрузчик операционной системы разблокирован, на устройство можно устанавливать неофициальные и потенциально опасные сборки. Чтобы заблокировать загрузчик, следуйте инструкциям от производителя устройства."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Root-доступ"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Доступ ограничен"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Без ограничений"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ограничение root-доступа помогает защитить устройство от серьезного ущерба в случае заражения вредоносным ПО."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Неограниченный root-доступ ставит под угрозу безопасность вашего устройства и даже может привести к его повреждению. Чтобы ограничить root-доступ, следуйте инструкциям от производителя устройства."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Подтверждение на другом устройстве"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Профилем управляет:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управляется приложением \"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>\""</string>
     <string name="launch_by_default" msgid="892824422067985734">"Открывать по умолчанию"</string>
@@ -5385,7 +5412,7 @@
     <string name="category_title_satellite_connectivity" msgid="7740500012311192133">"Спутник"</string>
     <string name="title_satellite_setting_connectivity" msgid="488626710934668313">"Обмен данными со спутником"</string>
     <string name="description_satellite_setting_connectivity" msgid="7337311015334186655">"Обмен данными со спутником"</string>
-    <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Использовать спутниковую связь"</string>
+    <string name="satellite_setting_main_switch_title" msgid="1808116906972594874">"Спутниковая связь"</string>
     <string name="title_have_satellite_constrained_data_plan" msgid="8275865334911177900">"В вашем аккаунте можно использовать поддерживаемые приложения"</string>
     <string name="title_have_satellite_unconstrained_data_plan" msgid="5437095773679990375">"В вашем аккаунте можно использовать интернет для работы любых приложений"</string>
     <string name="category_title_satellite_supported_apps" msgid="8445659428502119518">"Совместимые приложения на устройстве"</string>
@@ -6259,12 +6286,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Разрешить приложению обнаруживать HID-устройства"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Если вы предоставите доступ к HID-устройствам, вредоносные приложения смогут перепрограммировать их и поставить под угрозу безопасность вашей системы. Например, приложения могут имитировать ввод с клавиатуры или мыши, чтобы управлять системой, когда она закрыта. Предоставляйте доступ только тем приложениям, которым доверяете."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, человек, доступ, устройство"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Управление настройками периферии"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Разрешить приложению настраивать периферийное устройство"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Это разрешение позволяет приложению настраивать функции клавиш и кнопок периферийных устройств"</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"клавиатура, мышь, периферийное устройство, настройка"</string>
 </resources>

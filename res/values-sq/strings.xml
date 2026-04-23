@@ -1448,6 +1448,8 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Kur është vertikal"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Kur është vertikal dhe në karikim"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Aktiv / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <!-- no translation found for screensaver_settings_summary_multiple (7150087116390559168) -->
+    <skip />
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Çaktivizuar"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Kur të shfaqet"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Modaliteti i ndriçimit të ulët"</string>
@@ -1527,8 +1529,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Fut përsëri kodin PIN të kartës SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Kodet PIN nuk përputhen. Konfirmo kodin e ri PIN të kartës SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Kod PIN i gabuar. # përpjekje e mbetur.}other{Kod PIN i gabuar. # përpjekje të mbetura.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Fut kodin PIN të kartës SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Foleja e parë e kartës SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Foleja e dytë e kartës SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Do të përdorësh <xliff:g id="CARRIER">%1$s</xliff:g> për të dhënat celulare?"</string>
@@ -2597,9 +2598,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Aktivizon temën e errët për pajisjen tënde dhe për aplikacionet që mbështesin temën e errët"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"E zgjeruar"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema e errët e zgjeruar"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Zbaton automatikisht temën e errët në shumicën e aplikacioneve që nuk e mbështesin atë, çka ndihmon për të përmirësuar qasshmërinë"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Nëse ke probleme me opsionin e zgjeruar, përdor opsionin standard."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"detyro anasjelljen, anasjellja e ngjyrës, kontrasti"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema e errët e zgjeruar"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Cilësimet e temës së errët të zgjeruar"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Hap cilësimet e temës së errët të zgjeruar"</string>
@@ -3618,7 +3624,7 @@
     <string name="dashboard_title" msgid="5660733037244683387">"Cilësimet"</string>
     <string name="network_dashboard_title" msgid="788543070557731240">"Rrjeti dhe interneti"</string>
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, zona e qasjes për internet"</string>
-    <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Pajisje të lidhura"</string>
+    <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Pajisjet e lidhura"</string>
     <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth-i, çiftimi"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, modaliteti \"me makinë\", NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, modaliteti \"me makinë\""</string>
@@ -3628,7 +3634,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, modaliteti \"me makinë\""</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Pajisja"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"Blloku me prekje, tastiera, ekrani, tingulli"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti, prekja"</string>
@@ -4299,7 +4306,8 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Ngjarjet"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Aplikacionet"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Aplikacionet që mund ta ndërpresin"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Aplikacionet e zgjedhura"</string>
+    <!-- no translation found for zen_mode_apps_priority_apps (2779873241695685726) -->
+    <skip />
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Asnjë"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Asnjë aplikacion nuk mund ta ndërpresë}=1{{app_1} mund ta ndërpresë}=2{{app_1} dhe {app_2} mund ta ndërpresin}=3{{app_1}, {app_2} dhe {app_3} mund ta ndërpresin}other{{app_1}, {app_2} dhe # aplikacione të tjera mund ta ndërpresin}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (Puna)"</string>
@@ -4417,9 +4425,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Rinis"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Jo tani"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Mëso më shumë rreth \"Mbrojtjen së përparuar të memories\"."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnostikimi i sistemit operativ Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Verifiko ndërtimet e sistemit operativ"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostikimi, transparenca, binar"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ky profil pune menaxhohet nga:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"I menaxhuar nga <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Hap me parazgjedhje"</string>
@@ -6257,12 +6316,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Lejo që aplikacioni të zbulojë pajisjet për ndërveprim me përdoruesin (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Nëse lejon qasjen, aplikacionet keqdashëse mund t\'i riprogramojnë pajisjet HID për të komprometuar sistemin tënd. Për shembull, aplikacionet mund të simulojnë veprimet e tastierës ose të miut për të kontrolluar sistemin tënd kur ai nuk është i hapur. Sigurohu që u beson aplikacioneve kur lejon qasjen."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, njerëzore, qasje, pajisje"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Menaxho personalizimin e periferikeve"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Lejo që aplikacioni të personalizojë pajisjen periferike"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Kjo leje e lejon aplikacionin të personalizojë funksionalitetet e tasteve dhe butonave të pajisjeve periferike."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastierë, mi, pajisje periferike, personalizim"</string>
 </resources>

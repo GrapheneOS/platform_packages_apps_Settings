@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Când este vertical"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Când este vertical și se încarcă"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Activat/<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Activat / {dream_name} și {count,plural, =1{încă una}few{încă #}other{încă #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Dezactivat"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Când se afișează"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Modul Luminozitate redusă"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintrodu codul PIN al cardului SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Codurile PIN nu corespund. Confirmă noul PIN al cardului SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Codul PIN este greșit. # încercare rămasă.}few{Codul PIN este greșit. # încercări rămase.}other{Codul PIN este greșit. # de încercări rămase.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Introdu codul PIN al cardului SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primul slot pentru cardul SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Al doilea slot pentru cardul SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Folosești <xliff:g id="CARRIER">%1$s</xliff:g> pentru date mobile?"</string>
@@ -2597,9 +2597,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Activează tema întunecată pentru dispozitiv și aplicațiile care o acceptă"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Extinsă"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Temă întunecată extinsă"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplică automat tema întunecată pentru majoritatea aplicațiilor care nu o acceptă, contribuind la îmbunătățirea accesibilității"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Dacă întâmpini probleme cu opțiunea extinsă, folosește opțiunea standard."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"inversare forțată, inversarea culorilor, contrast"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema întunecată extinsă"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Setări pentru tema întunecată extinsă"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Deschide setările pentru tema întunecată extinsă"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, modul cu mașina"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Dispozitiv"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, tastatură, ecran, sunet"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Luminozitate, culoare, temă întunecată, ecran de blocare, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Luminozitate, culoare, temă întunecată, ecran de blocare, text, atingere"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Evenimente"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Aplicații"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Aplicații care îl pot întrerupe"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Aplicațiile selectate"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Aplicații prioritare"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Niciuna"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Nicio aplicație nu îl poate întrerupe}=1{{app_1} îl poate întrerupe}=2{{app_1} și {app_2} îl pot întrerupe}=3{{app_1}, {app_2} și {app_3} îl pot întrerupe}few{{app_1}, {app_2} și încă # îl pot întrerupe}other{{app_1}, {app_2} și încă # îl pot întrerupe}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (Serviciu)"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Repornește"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Nu acum"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Află mai multe despre Protecția avansată a memoriei."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnosticarea sistemului de operare Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Validează versiunile sistemului de operare"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnosticare, transparență, binar"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Acest profil de serviciu este gestionat de:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gestionat de <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Deschide în mod prestabilit"</string>
@@ -6258,12 +6315,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permite ca aplicația să găsească dispozitivele de interfață umană (HID-uri)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Dacă permiți accesul, aplicațiile rău intenționate îți pot reprograma dispozitivele de interfață umană pentru a-ți compromite sistemul. De exemplu, aplicațiile ar putea să simuleze intrările de la tastatură sau mouse pentru a-ți controla sistemul când nu sunt deschise. Asigură-te că ai încredere în aplicații înainte de a le permite accesul."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, uman, acces, dispozitiv"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Gestionează personalizarea dispozitivelor periferice"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Permite aplicației să personalizeze dispozitivul periferic"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Cu această permisiune, aplicația poate să personalizeze funcțiile tastelor și butoanelor dispozitivelor periferice."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatură, mouse, dispozitiv periferic, personalizare"</string>
 </resources>

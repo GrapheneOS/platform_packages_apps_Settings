@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"While upright"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"While upright and charging"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"On/<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"On / {dream_name} and {count,plural, =1{1 more}other{# more}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Off"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"When to show"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Low-light mode"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Re-enter your SIM PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINs do not match. Confirm the new SIM PIN."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Wrong PIN. # attempt left.}other{Wrong PIN. # attempts left.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Enter the SIM PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"First SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Second SIM card slot"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Use <xliff:g id="CARRIER">%1$s</xliff:g> for mobile data?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Turns on Dark theme for your device and apps that support Dark theme"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Expanded"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Expanded Dark theme"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Individual apps"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Automatically applies Dark theme to most apps that don\'t support it, helping to improve accessibility."</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"If you experience issues with the expanded option, use the standard option."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"force invert, colour inversion, contrast"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"force invert, colour inversion, contrast, smart invert"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"force invert, colour inversion, contrast, smart invert, per-app, exceptions, individual apps, dark mode for apps"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Expanded Dark theme"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Expanded Dark theme settings"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Open expanded Dark theme settings"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, Driving mode"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Device"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Device and accessories"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, keyboard, display, sound"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brightness, colour, dark theme, lock screen, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brightness, colour, dark theme, lock screen, text, touch"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Events"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Apps"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Apps that can interrupt"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Selected apps"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Priority apps"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"None"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{No apps can interrupt}=1{{app_1} can interrupt}=2{{app_1} and {app_2} can interrupt}=3{{app_1}, {app_2} and {app_3} can interrupt}other{{app_1}, {app_2} and # more can interrupt}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (work)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Restart"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Not now"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Learn more about advanced memory protection."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS diagnostics"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Validate OS builds"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostics, transparency, binary"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS verification"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Check the security of your device build"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verification, transparency, binary"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS verification checks that your device is running an official and secure Android version.\n\nFor extra security, you can use a trusted second device to perform an independent verification."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"No information available."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect certification"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Not certified"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certified\n\nThis device passed Android compatibility testing and can securely run apps from Google and the Play Store."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"This device has not passed Android compatibility testing and may be unsafe."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Build prevalence"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Widely distributed"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Uncommon"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"This build is currently installed on a large number of Android devices. Widely distributed builds are verified and less likely to be tampered with."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"This build is found only on a small number of devices of the same type as your device. Uncommon builds are more likely to be unsafe. Updating your device may fix this issue."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Locked"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Unlocked"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"While the bootloader is locked, only official, verified Android builds can be installed on this device."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"While the bootloader is unlocked, unofficial and potentially dangerous builds can be installed on this device. To lock the bootloader, follow the instructions from the device manufacturer."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Root access"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restricted"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Unrestricted"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Restricted root access limits potential damage that malware can do on the device."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Unrestricted root access exposes your device to serious security breaches and even potential damage. To restrict root access, follow the instructions from the device manufacturer."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verify with another device"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"This work profile is managed by:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Managed by <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Open by default"</string>
@@ -6257,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Allow app to discover human interface devices (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"If you allow access, malicious apps may reprogram your HIDs to compromise your system. For example, apps could simulate your keyboard or mouse inputs to control your system when it isn\'t open. Make sure that you trust apps when allowing access."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Manage peripheral customisation"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Allow app to customise the peripheral"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"This permission allows the app to customise key and button functionalities of peripherals."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"keyboard, mouse, peripheral, customisation"</string>
 </resources>

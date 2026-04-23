@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"直立期间"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"直立充电时"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"已开启 / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"已开启/{dream_name}和{count,plural, =1{另外 1 个}other{另外 # 个}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"已关闭"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"何时显示"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"弱光模式"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新输入 SIM 卡的 PIN 码"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"两次输入的 PIN 码不一致。确认新 SIM 卡的 PIN 码。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 码有误，还剩 # 次尝试机会。}other{PIN 码有误，还剩 # 次尝试机会。}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"请输入 SIM 卡 PIN 码"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一个 SIM 卡插槽"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"第二个 SIM 卡插槽"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"要使用<xliff:g id="CARRIER">%1$s</xliff:g>的移动数据吗？"</string>
@@ -2396,7 +2396,7 @@
     <string name="color_contrast_preview" msgid="6791430227535363883">"预览"</string>
     <string name="color_contrast_preview_sender_name" msgid="8641943417589238147">"Helen、Adam"</string>
     <string name="color_contrast_preview_email_send_date" msgid="2108702726171600080">"2 天前"</string>
-    <string name="color_contrast_preview_email_badge" msgid="4845484039428505392">"要后续跟进吗？"</string>
+    <string name="color_contrast_preview_email_badge" msgid="4845484039428505392">"要跟进吗？"</string>
     <string name="color_contrast_preview_email_title" msgid="198712116139754823">"出差报告"</string>
     <string name="color_contrast_preview_email_body" msgid="2714343154965937945">"如要获取进一步协助，请与我或 Helen 联系。报告如下："</string>
     <string name="color_contrast_preview_email_attachment_name" msgid="852407311884814746">"客户支出"</string>
@@ -2597,9 +2597,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"为设备和支持深色主题的应用开启深色主题"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"扩展"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"扩展深色主题"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"自动将深色主题应用于大多数不支持深色主题的应用，帮助提升无障碍体验"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"如果在使用扩展选项时遇到问题，请使用标准选项。"</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"强制反转、颜色反转、对比"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"扩展深色主题"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"扩展深色主题设置"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"打开扩展深色主题设置"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"蓝牙、Android Auto、驾车模式"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"蓝牙、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"蓝牙、Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"设备"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"触控板、键盘、显示、声音"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、颜色、深色主题、锁屏、文本"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"亮度、颜色、深色主题、锁屏、文本、触摸"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"活动"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"应用"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"例外的应用"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"所选应用"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"优先应用"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"无"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{任何应用均不例外}=1{“{app_1}”例外}=2{“{app_1}”和“{app_2}”例外}=3{“{app_1}”“{app_2}”和“{app_3}”例外}other{“{app_1}”“{app_2}”以及另外 # 款应用例外}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g>（工作）"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"重启"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"以后再说"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"详细了解高级内存保护功能。"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS 诊断"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"验证操作系统 build"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"诊断、透明度、二进制"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"此工作资料由以下应用管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由“<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>”管理"</string>
     <string name="launch_by_default" msgid="892824422067985734">"默认打开"</string>
@@ -5623,7 +5680,7 @@
     <string name="lockscreen_privacy_qr_code_scanner_summary" msgid="4577409244972250235">"允许在锁定屏幕的情况下使用二维码扫描器"</string>
     <string name="lockscreen_privacy_controls_setting_toggle" msgid="7445725343949588613">"显示设备控制器"</string>
     <string name="lockscreen_privacy_controls_summary" msgid="7522918441738915364">"从锁定的屏幕"</string>
-    <string name="lockscreen_trivial_controls_setting_toggle" msgid="2174300719855112358">"使用设备控制器"</string>
+    <string name="lockscreen_trivial_controls_setting_toggle" msgid="2174300719855112358">"启用设备控制器"</string>
     <string name="lockscreen_trivial_disabled_controls_summary" msgid="7593626010580689155">"需要先开启“显示设备控制器”才能使用"</string>
     <string name="lockscreen_double_line_clock_summary" msgid="4109235686687860393">"时钟大小会随锁屏界面上的内容而变化"</string>
     <string name="lockscreen_double_line_clock_setting_toggle" msgid="802271087416091548">"动态时钟"</string>
@@ -6257,12 +6314,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"允许应用发现人体学接口设备 (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"如果您允许访问，恶意应用可能会重新编写人体学接口设备的程序，从而危及您的系统。例如，应用可以在未运行的情况下，模拟键盘或鼠标输入来控制您的系统。请先确保信任应用，再授予访问权限。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"人机交互设备, HID, 访问权限, 设备"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"管理外围设备自定义设置"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"允许应用自定义外围设备"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"此权限允许应用自定义外围设备的按键和按钮功能。"</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"键盘, 鼠标, 外围设备, 自定义, keyboard, mouse, peripheral, customization"</string>
 </resources>

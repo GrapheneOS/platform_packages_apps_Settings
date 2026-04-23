@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Mientras está vertical"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Mientras está vertical y cargándose"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Activado / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Activado / {dream_name} y {count,plural, =1{1 más}other{# más}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Apagado"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Cuándo mostrar"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Modo de baja luminosidad"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Vuelve a ingresar el PIN de la SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Los PIN no coinciden. Confirma el nuevo PIN de la SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorrecto. Queda # intento.}other{PIN incorrecto. Quedan # intentos.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Ingresa el PIN de la SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primera ranura para tarjeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segunda ranura para tarjeta SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"¿Usar a <xliff:g id="CARRIER">%1$s</xliff:g> para datos móviles?"</string>
@@ -2597,17 +2597,22 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Activa el tema oscuro para tu dispositivo y las apps que lo admiten"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Expandido"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema oscuro expandido"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplica automáticamente el tema oscuro a la mayoría de las apps que no lo admiten, lo que mejora la accesibilidad"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Si tienes problemas con la opción Expandido, usa la opción Estándar."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"forzar inversión, inversión de colores, contraste"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema oscuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Configuración del tema oscuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Abrir la configuración del tema oscuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"El tema oscuro expandido oscurece automáticamente más apps para mejorar la legibilidad.\n\nMantén activado el botón en una app para usar el tema oscuro expandido. Si una app no se ve bien, desactiva su botón para usar el tema propio de la app."</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Quitar animaciones"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Reduce el movimiento de la pantalla"</string>
-    <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Intermitencia del cursor de texto"</string>
-    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Ajusta la velocidad de intermitencia o desactiva la función. Podría no ser compatible en otras apps o sitios web."</string>
+    <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Parpadeo del cursor de texto"</string>
+    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Ajusta la velocidad de parpadeo o desactiva la función. Podría no ser compatible con todas las apps o sitios web."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Reducir la velocidad de intermitencia"</string>
     <string name="accessibility_text_cursor_blink_rate_faster_desc" msgid="5236406089575390876">"Aumentar la velocidad de intermitencia"</string>
     <string name="accessibility_text_cursor_blink_rate_reset_button_label" msgid="393679766407314372">"Restablecer"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, modo Conducción"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Dispositivo"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"Panel táctil, teclado, pantalla y sonido"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brillo, color, tema oscuro, pantalla de bloqueo, texto"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brillo, color, tema oscuro, pantalla de bloqueo, texto, táctil"</string>
@@ -3773,7 +3779,7 @@
     <string name="remote_media_volume_option_title" msgid="7907330631195715350">"Volumen de Google Cast"</string>
     <string name="call_volume_option_title" msgid="1461105986437268924">"Volumen de llamada"</string>
     <string name="alarm_volume_option_title" msgid="6398641749273697140">"Volumen de alarma"</string>
-    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Volumen de Asistente"</string>
+    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Volumen del Asistente"</string>
     <string name="ring_volume_option_title" msgid="1520802026403038560">"Volumen de tono y notificaciones"</string>
     <string name="separate_ring_volume_option_title" msgid="2212910223857375951">"Volumen del tono"</string>
     <string name="notification_volume_option_title" msgid="4838818791683615978">"Volumen de notificación"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Eventos"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Apps"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Apps que pueden interrumpir"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Apps seleccionadas"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Apps prioritarias"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Ninguna"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Ninguna app puede interrumpir}=1{{app_1} puede interrumpir}=2{{app_1} y {app_2} pueden interrumpir}=3{{app_1}, {app_2} y {app_3} pueden interrumpir}other{{app_1}, {app_2} y otras # apps pueden interrumpir}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (trabajo)"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Reiniciar"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ahora no"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Obtén más información sobre la protección de memoria avanzada."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnóstico del SO Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Validar compilaciones de SO"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnóstico, transparencia, binario"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"La siguiente aplicación administra este perfil de trabajo:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administrado por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Abrir de forma predeterminada"</string>
@@ -4711,7 +4768,7 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"El administrador puede controlar y administrar las apps y los datos asociados con este usuario, incluida la configuración, los permisos, el acceso corporativo, la actividad de la red y la información de la ubicación del dispositivo."</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"El administrador puede controlar y administrar las apps y los datos asociados con este dispositivo, incluida la configuración, los permisos, el acceso corporativo, la actividad de red y la información de la ubicación del dispositivo."</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"Es posible que el administrador del dispositivo pueda acceder a los datos asociados, cambie la configuración y administre las apps."</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Restringido por la Protección avanzada"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Restricción aplicada por la Protección avanzada"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Por tu seguridad, la Protección avanzada requiere que este parámetro de configuración permanezca activado"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Por tu seguridad, la Protección avanzada requiere que este parámetro de configuración permanezca desactivado"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Por tu seguridad, la Protección avanzada impide esta acción"</string>
@@ -6257,12 +6314,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que la app descubra dispositivos de interfaz humana (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Si permites el acceso, las apps maliciosas podrían reprogramar tus HID para comprometer el sistema. Por ejemplo, las apps podrían simular las entradas del teclado o del mouse para controlar el sistema cuando no está abierto. Asegúrate de confiar en las apps cuando permitas el acceso."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humano, acceso, dispositivo"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Personalización de disp. periféricos"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Permitir que la app personalice el dispositivo periférico"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Este permiso hace que la app personalice las funciones de las teclas y los botones de los dispositivos periféricos."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"teclado, mouse, periférico, personalización"</string>
 </resources>

@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Lorsque l\'appareil est en position verticale"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Lorsque l\'appareil est en position verticale et en charge"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Activé – <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Activé/{dream_name} et {count,plural, =1{1 autre}one{# autre}other{# autres}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Désactivé"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Quand l\'afficher"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Mode faible luminosité"</string>
@@ -1461,7 +1462,7 @@
     <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Horloge à faible luminosité"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Activé - <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Désactivé"</string>
-    <string name="low_light_display_behavior_low_light_clock_dream_full_summary" msgid="1145914465090731721">"L\'horloge à faible luminosité s\'affichera lorsque votre environnement sera sombre."</string>
+    <string name="low_light_display_behavior_low_light_clock_dream_full_summary" msgid="1145914465090731721">"L\'horloge à faible luminosité s\'affiche lorsque votre environnement est sombre."</string>
     <string name="ambient_display_screen_title" msgid="8615947016991429325">"Affichage en mode Veille"</string>
     <string name="ambient_display_category_triggers" msgid="1216640141609270011">"Quand l\'afficher"</string>
     <string name="doze_title" msgid="1523090408230862316">"Activer l\'écran si notifications"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Saisir de nouveau le code PIN de votre carte SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Les codes PIN ne correspondent pas. Confirmez le nouveau code PIN de la carte SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Code PIN incorrect. # tentative restante.}one{Code PIN incorrect. # tentative restante.}other{Code PIN incorrect. # tentatives restantes.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Saisir le code PIN de la carte SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Emplacement de la première carte SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Emplacement de la deuxième carte SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Utiliser <xliff:g id="CARRIER">%1$s</xliff:g> pour les données mobiles ?"</string>
@@ -2399,7 +2399,7 @@
     <string name="color_contrast_preview_email_badge" msgid="4845484039428505392">"Suivi ?"</string>
     <string name="color_contrast_preview_email_title" msgid="198712116139754823">"Rapport du déplacement professionnel"</string>
     <string name="color_contrast_preview_email_body" msgid="2714343154965937945">"Si vous avez des questions, veuillez contacter Helen ou moi-même. Ce rapport sera"</string>
-    <string name="color_contrast_preview_email_attachment_name" msgid="852407311884814746">"Dépenses du client"</string>
+    <string name="color_contrast_preview_email_attachment_name" msgid="852407311884814746">"Dépenses client"</string>
     <string name="color_contrast_about_title" msgid="5939566801408667867">"À propos du contraste des couleurs"</string>
     <string name="accessibility_turn_screen_darker_title" msgid="5986223133285858349">"Assombrir l\'écran"</string>
     <string name="interaction_control_category_title" msgid="2696474616743882372">"Commandes d\'interaction"</string>
@@ -2597,9 +2597,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Active le thème sombre pour votre appareil et les applis compatibles"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Étendu"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Thème sombre étendu"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Applique automatiquement le thème sombre à la plupart des applis qui ne le proposent pas, afin d\'améliorer l\'accessibilité."</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"En cas de problème avec l\'option étendue, utilisez l\'option standard."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"forcer l\'inversion, inversion des couleurs, contraste"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Thème sombre étendu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Paramètres du thème sombre étendu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Ouvrir les paramètres du thème sombre étendu"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, mode Voiture"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Appareil"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"Pavé tactile, clavier, écran, son"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Luminosité, couleur, thème sombre, écran de verrouillage, texte"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Luminosité, couleur, thème sombre, écran de verrouillage, texte, tactile"</string>
@@ -3858,7 +3864,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Modifier"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Programmes"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Programme"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Activation automatique"</string>
+    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Quand activer automatiquement"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Programmation d\'événement"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Activer durant événements pour"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Si réponse à l\'invitation est"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Les événements"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Applis"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Applis qui peuvent interrompre le mode"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Applis sélectionnées"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Applis prioritaires"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Aucune"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Aucune application ne peut interrompre le mode}=1{{app_1} peut interrompre le mode}=2{{app_1} et {app_2} peuvent interrompre le mode}=3{{app_1}, {app_2} et {app_3} peuvent interrompre le mode}one{{app_1}, {app_2} et # autre appli peuvent interrompre le mode}other{{app_1}, {app_2} et # autres applis peuvent interrompre le mode}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (professionnel)"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Redémarrer"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Pas maintenant"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"En savoir plus sur la protection avancée de la mémoire"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnostics de l\'OS Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Valider les builds d\'OS"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostics, transparence, binaire"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ce profil professionnel est géré par :"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Géré par <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ouvrir par défaut"</string>
@@ -4680,7 +4737,7 @@
     <string name="camera_gesture_title" msgid="5559439253128696180">"Double rotation pour l\'appareil photo"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Ouvrez l\'application Appareil photo en faisant pivoter votre poignet deux fois."</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Taille d\'affichage"</string>
-    <string name="screen_zoom_short_summary" msgid="756254364808639194">"Agrandissez ou réduisez tout ce qui est affiché"</string>
+    <string name="screen_zoom_short_summary" msgid="756254364808639194">"Agrandir ou réduire tout ce qui est affiché"</string>
     <string name="screen_zoom_keywords" msgid="5964023524422386592">"densité d\'affichage, zoom sur l\'écran, échelle, mise à l\'échelle"</string>
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"Aperçu"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"Diminuer la taille d\'affichage"</string>
@@ -6257,12 +6314,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Autoriser l\'appli à détecter les périphériques d\'interface humaine (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Si vous autorisez l\'accès, des applis malveillantes pourront reprogrammer vos HID pour compromettre votre système. Par exemple, des applis pourraient simuler les entrées de votre clavier ou de la souris pour contrôler votre système lorsqu\'il n\'est pas ouvert. Assurez-vous de faire confiance aux applis avant d\'autoriser l\'accès."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humain, accès, appareil"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Gérer la personnalisation du périphérique"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Autoriser l\'appli à personnaliser le périphérique"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Cette autorisation permet à l\'appli de personnaliser les fonctionnalités des touches et boutons des périphériques."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"clavier, souris, périphérique, personnalisation"</string>
 </resources>

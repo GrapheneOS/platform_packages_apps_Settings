@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"I upprätt läge"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Vid laddning i upprätt läge"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"På/<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"På/{dream_name} och {count,plural, =1{1 till}other{# till}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Av"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"När den ska visas"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Läge för svagt ljus"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ange pinkoden för SIM-kortet igen"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Pinkoderna matchar inte. Bekräfta den nya pinkoden för SIM-kortet."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Fel pinkod. # försök kvar.}other{Fel pinkod. # försök kvar.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Ange pinkoden för SIM-kortet"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Första SIM-kortplatsen"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Andra SIM-kortplatsen"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Ska mobildata från <xliff:g id="CARRIER">%1$s</xliff:g> användas?"</string>
@@ -2597,9 +2597,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Aktiverar mörkt tema för enheten och appar som har stöd för mörkt tema"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Utökat"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Utökat mörkt tema"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Tillämpar automatiskt mörkt tema i de flesta appar utan stöd för det, vilket förbättrar tillgängligheten"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Byt till standardalternativet om det utökade inte fungerar."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"tvinga invertering, inverterade färger, kontrast"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Utökat mörkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Inställningar för utökat mörkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Öppna inställningarna för utökat mörkt tema"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, körläge"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Enhet"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"Styrplatta, tangentbord, skärm, ljud"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ljusstyrka, färg, mörkt tema, låsskärm, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ljusstyrka, färg, mörkt tema, låsskärm, text, tryck"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Händelser"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Appar"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Appar som får störa dig"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Valda appar"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Prioriterade appar"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Inga"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Inga appar får avbryta}=1{{app_1} får avbryta}=2{{app_1} och {app_2} får avbryta}=3{{app_1}, {app_2} och {app_3} får avbryta}other{{app_1}, {app_2} och # till får avbryta}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (jobbet)"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Starta om"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Inte nu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Läs mer om Avancerat minnesskydd."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnostik för Android OS"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Validera operativsystemversioner"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostik, insyn, binär"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Den här jobbprofilen hanteras av:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Hanteras av <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Öppna som standard"</string>
@@ -6257,12 +6314,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Tillåt att appen upptäcker styrdon"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Om du ger åtkomst kan skadliga appar omprogrammera dina styrdon och äventyra systemet. Appar kan till exempel simulera tangentbords- eller musindata för att styra systemet när det är stängt. Se till att bara ge betrodda appar åtkomst."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, styrdon"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Hantera anpassning av kringutrustning"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Tillåt att appen anpassar kringutrustningen"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Denna behörighet ger appen tillåtelse att anpassa tangent- och knappfunktioner för kringutrustning."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tangentbord, mus, kringutrustning, anpassning"</string>
 </resources>

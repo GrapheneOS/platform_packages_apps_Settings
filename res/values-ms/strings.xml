@@ -451,7 +451,7 @@
     <string name="security_settings_fingerprint_enroll_introduction_title" msgid="7931650601996313070">"Sediakan cap jari anda"</string>
     <string name="security_settings_fingerprint_enroll_consent_introduction_title" msgid="2278592030102282364">"Benarkan buka kunci cap jari"</string>
     <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled" msgid="1911710308293783998">"Gunakan cap jari anda"</string>
-    <string name="security_settings_fingerprint_settings_footer_learn_more" msgid="2508322993726483601">"Ketahui lebih lanjut tentang Buka Kunci Cap Jari"</string>
+    <string name="security_settings_fingerprint_settings_footer_learn_more" msgid="2508322993726483601">"Ketahui Buka Kunci Cap Jari dengan lebih lanjut"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_1" msgid="6808124116419325722">"Kawalan di tangan anda"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_consent_1" msgid="1122676690472680734">"Anda dan anak anda berada dalam kawalan"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_2" msgid="5663733424583416266">"Jangan lupa"</string>
@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Semasa dalam keadaan tegak"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Dalam keadaan tegak dan dicas"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Hidup / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Hidup/{dream_name} &amp;{count,plural, =1{1 more}other{# lagi}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Mati"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Waktu untuk tunjukkan"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Mod cahaya malap"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Masukkan semula PIN SIM anda"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN tidak sepadan. Sahkan PIN SIM baharu."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN salah. # percubaan lagi.}other{PIN salah. # percubaan lagi.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Masukkan PIN SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Slot kad SIM pertama"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Slot kad SIM kedua"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Gunakan <xliff:g id="CARRIER">%1$s</xliff:g> utk data mudah alih?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Menghidupkan tema gelap untuk peranti anda dan apl yang menyokong tema gelap"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Dikembangkan"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema gelap dikembangkan"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Aplikasi khusus"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Tema gelap digunakan secara automatik pada kebanyakan apl yang tidak menyokong ciri ini, sekali gus membantu untuk meningkatkan kebolehaksesan"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Jika ada masalah dengan pilihan diperluas, gunakan pilihan standard."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"paksa songsang, penyongsangan warna, kontras"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"paksa songsang, penyongsangan warna, kontras, songsang pintar"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"paksa songsang, penyongsangan warna, kontras, songsang pintar, setiap apl, pengecualian, apl berasingan, mod gelap untuk apl"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema gelap yang dikembangkan"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Tetapan tema gelap yang dikembangkan"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Buka tetapan tema gelap yang dikembangkan"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, mod memandu"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Peranti"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Peranti &amp; aksesori"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Pad sentuh, papan kekunci, paparan, bunyi"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Kecerahan, warna, tema gelap, skrin kunci, teks"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Kecerahan, warna, tema gelap, skrin kunci, teks, sentuh"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Acara"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Apl"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Apl yang boleh ganggu"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Apl yang dipilih"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Apl keutamaan"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Tiada"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Tiada apl yang boleh ganggu}=1{{app_1} boleh ganggu}=2{{app_1} dan {app_2} boleh ganggu}=3{{app_1}, {app_2} dan {app_3} boleh ganggu}other{{app_1}, {app_2} dan # lagi boleh ganggu}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (Kerja)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Mulakan semula"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Bukan sekarang"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Ketahui lebih lanjut tentang perlindungan memori Lanjutan."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnostik Android OS"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Sahkan binaan OS"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostik, ketelusan, perduaan"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Pengesahan Android OS"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Semak keselamatan binaan peranti anda"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"pengesahan, ketelusan, perduaan"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Pengesahan Android OS menyemak bahawa peranti anda menjalankan versi Android yang rasmi dan selamat.\n\nUntuk keselamatan tambahan, anda boleh menggunakan peranti kedua yang dipercayai untuk melakukan pengesahan bebas."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Tiada maklumat yang tersedia."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"pensijilan Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Diperakui"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Tidak diperakui"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Diperakui\n\nPeranti ini lulus ujian keserasian Android dan boleh menjalankan apl daripada Google dan Play Store dengan selamat."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Peranti ini tidak lulus ujian keserasian Android dan mungkin tidak selamat."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Bina kelaziman"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Diedarkan secara meluas"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Luar biasa"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Binaan ini dipasang pada sejumlah besar peranti Android pada masa ini. Binaan yang diedarkan secara meluas disahkan dan kurang berkemungkinan untuk diganggu."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Binaan ini hanya ditemukan pada sebilangan kecil peranti dengan jenis yang sama seperti peranti anda. Binaan yang luar biasa lebih berkemungkinan tidak selamat. Pengemaskinian peranti anda mungkin menyelesaikan masalah ini."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Pemuat but"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Dikunci"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Tidak berkunci"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Semasa pemuat but dikunci, hanya binaan Android rasmi yang disahkan boleh dipasang pada peranti ini."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Semasa pemuat but tidak berkunci, binaan tidak rasmi dan berkemungkinan berbahaya boleh dipasang pada peranti ini. Untuk mengunci pemuat but, ikut arahan daripada pengilang peranti."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Akses akar"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Terhad"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Tiada sekatan"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Akses akar yang dihadkan mengehadkan kemungkinan kerosakan yang boleh dilakukan oleh perisian hasad pada peranti."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Akses akar tanpa sekatan mendedahkan peranti anda kepada pelanggaran keselamatan yang serius dan juga kemungkinan kerosakan. Untuk mengehadkan akses akar, ikut arahan daripada pengilang peranti."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Sahkan dengan peranti yang lain"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Profil kerja ini diurus oleh:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Diurus oleh <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Buka secara lalai"</string>
@@ -6257,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Benarkan apl menemukan peranti antara muka manusia (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Jika anda membenarkan akses, apl hasad boleh mengatur cara semula HID anda untuk menjejaskan sistem anda. Sebagai contoh, apl boleh mensimulasikan input papan kekunci atau tetikus anda untuk mengawal sistem anda apabila sistem tidak dibuka. Pastikan anda mempercayai apl apabila membenarkan akses."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, manusia, akses, peranti"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Urus penyesuaian persisian"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Benarkan apl menyesuaikan persisian"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Kebenaran ini membolehkan apl menyesuaikan kefungsian kekunci dan butang persisian."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"papan kekunci, tetikus, persisian, penyesuaian"</string>
 </resources>

@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Keď je kolmo"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Keď je kolmo a nabíja sa"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Zapnuté / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Zapnuté / {dream_name} a {count,plural, =1{1 ďalší}few{# ďalšie}many{# more}other{# ďalších}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Vypnuté"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Kedy zobrazovať"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Režim slabého svetla"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Znova zadajte PIN SIM karty"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Čísla PIN sa nezhodujú. Potvrďte nový kód PIN SIM karty."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Nesprávny kód PIN. Zostáva # pokus.}few{Nesprávny kód PIN. Zostávajú # pokusy.}many{Wrong PIN. # attempts left.}other{Nesprávny kód PIN. Zostáva # pokusov.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Zadajte PIN SIM karty"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prvá priehradka na SIM kartu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Priehradka na druhú SIM kartu"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Používať <xliff:g id="CARRIER">%1$s</xliff:g> na mobilné dáta?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Zapne tmavý motív vo vašom zariadení a aplikáciách, ktoré ho podporujú."</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Rozšírený"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Rozšírený tmavý motív"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Jednotlivé aplikácie"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Automaticky sa začne používať tmavý motív vo väčšine aplikácií, ktoré ho nepodporujú, čím sa zlepší dostupnosť"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Ak máte problémy s možnosťou Rozšírený, použite možnosť Štandardný."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"vynútená inverzia, inverzia farieb, kontrast"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"vynútená inverzia, inverzia farieb, kontrast, inteligentná inverzia"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"vynútená inverzia, inverzia farieb, kontrast, inteligentná inverzia, pre jednotlivé aplikácie, výnimky, jednotlivé aplikácie, tmavý režim pre aplikácie"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Rozšírený tmavý motív"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Nastavenia rozšíreného tmavého motívu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Otvorte nastavenia rozšíreného tmavého motívu"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, režim v aute"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Zariadenie"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Zariadenie a príslušenstvo"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, klávesnica, obrazovka, zvuk"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Jas, farba, tmavý motív, uzamknutá obrazovka, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Jas, farba, tmavý motív, uzamknutá obrazovka, text, dotyk"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Udalosti"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Aplikácie"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Aplikácie, ktoré môžu vyrušiť"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Vybrané aplikácie"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Prioritné aplikácie"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Žiadne"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Žiadne aplikácie nemôžu vyrušiť}=1{{app_1} môže vyrušiť}=2{{app_1} a {app_2} môžu vyrušiť}=3{{app_1}, {app_2} a {app_3} môžu vyrušiť}few{{app_1}, {app_2} a # ďalšie aplikácie môžu vyrušiť}many{{app_1}, {app_2}, and # more can interrupt}other{{app_1}, {app_2} a # ďalších aplikácií môžu vyrušiť}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (práca)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Reštartovať"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Teraz nie"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Ďalšie informácie o rozšírenej ochrane pamäte"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnostika systému Android OS"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Overiť zostavy operačného systému"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostika, transparentnosť, binárne"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Overenie operačného systému Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Skontrolujte zabezpečenie zostavy zariadenia"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"overenie, transparentnosť, binárne"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Overenie operačného systému Android kontroluje, či vaše zariadenie používa oficiálnu a zabezpečenú verziu Androidu.\n\nAk chcete zvýšiť zabezpečenie, môžete to nezávisle overiť pomocou dôveryhodného druhého zariadenia."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"K dispozícii nie sú žiadne informácie."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certifikácia Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifikovaná"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Necertifikovaná"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certifikované\n\nToto zariadenie prešlo testom kompatibility s Androidom a môže bezpečne spúšťať aplikácie od Googlu a z Obchodu Play."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Toto zariadenie neprešlo testom kompatibility s Androidom a môže byť nebezpečné."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalencia zostavy"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko distribuovaná"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Nezvyčajná"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Táto zostava je momentálne nainštalovaná vo veľkom počte zariadení s Androidom. Široko distribuované zostavy sú overené a menej pravdepodobne sa s nimi bude neoprávnene manipulovať."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Táto zostava sa nachádza iba v malom počte zariadení rovnakého typu, ako je to vaše. Nezvyčajné zostavy sú s väčšou pravdepodobnosťou nebezpečné. Tento problém môžete vyriešiť aktualizáciou zariadenia."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Zavádzací program systému"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Uzamknutý"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odomknutý"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Keď je zavádzací program systému uzamknutý, v tomto zariadení sa dajú inštalovať iba oficiálne overené zostavy Androidu."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Keď je zavádzací program systému odomknutý, v tomto zariadení sa dajú inštalovať neoficiálne a potenciálne nebezpečné zostavy. Ak ho chcete uzamknúť, postupujte podľa pokynov výrobcu zariadenia."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Prístup k rootovaniu"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Obmedzený"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neobmedzený"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Obmedzený prístup k rootovaniu obmedzuje potenciálne poškodenie, ktoré môže malvér spôsobiť v zariadení."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neobmedzený prístup k rootovaniu vystavuje vaše zariadenie vážnym narušeniam zabezpečenia a dokonca potenciálnemu poškodeniu. Ak chcete obmedziť prístup k rootovaniu, postupujte podľa pokynov výrobcu zariadenia."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Overenie pomocou iného zariadenia"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Tento pracovný profil spravuje aplikácia:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Spravované aplikáciou <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Predvolené otváranie"</string>
@@ -5627,7 +5654,7 @@
     <string name="lockscreen_trivial_disabled_controls_summary" msgid="7593626010580689155">"Ak ho chcete použiť, najprv musíte zapnúť Zobraziť ovládanie zariadení"</string>
     <string name="lockscreen_double_line_clock_summary" msgid="4109235686687860393">"Meniť veľkosť hodín podľa obsahu na uzamknutej obrazovke"</string>
     <string name="lockscreen_double_line_clock_setting_toggle" msgid="802271087416091548">"Dynamické hodiny"</string>
-    <string name="lockscreen_quick_affordances_title" msgid="8615741551327565793">"Skratky"</string>
+    <string name="lockscreen_quick_affordances_title" msgid="8615741551327565793">"Odkazy"</string>
     <plurals name="lockscreen_quick_affordances_summary" formatted="false" msgid="4225396036524703997">
       <item quantity="few"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="many"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
@@ -5803,7 +5830,7 @@
     <string name="bluetooth_connect_access_dialog_negative" msgid="4944672755226375059">"Nepripojiť"</string>
     <string name="bluetooth_connect_access_dialog_positive" msgid="3630561675207269710">"Pripojiť"</string>
     <string name="dream_preview_button_title" msgid="6637456541851795952">"Zobraziť ukážku"</string>
-    <string name="dream_picker_category" msgid="7726447836872744867">"Vyberte šetrič obrazovky"</string>
+    <string name="dream_picker_category" msgid="7726447836872744867">"Vyberte si šetrič obrazovky"</string>
     <string name="dream_complications_toggle_title" msgid="4273232303027449163">"Zobrazovať ďalšie informácie"</string>
     <string name="dream_complications_toggle_summary" msgid="8088911054987524904">"Zobrazovať na šetriči obrazovky informácie ako čas, počasie a ďalšie"</string>
     <string name="dream_home_controls_toggle_title" msgid="706799741564479248">"Zobrazovať ovládanie domácnosti"</string>
@@ -6259,12 +6286,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Povoliť aplikácii rozpoznávať zariadenia s ľudským rozhraním (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ak povolíte prístup, škodlivé aplikácie môžu vaše zariadenia HID preprogramovať a ohroziť tak váš systém. Aplikácie by napríklad mohli simulovať vstupy klávesnice alebo myši a ovládať tak váš systém, keď nie je otvorený. Pri povoľovaní prístupu sa uistite, že aplikáciám dôverujete."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"skryté, človek, prístup, zariadenie"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Správa prispôsobenia periférií"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Povoliť aplikácii prispôsobiť perifériu"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Toto povolenie umožňuje aplikácii prispôsobovať funkcie klávesov a tlačidiel periférií."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klávesnica, myš, periféria, prispôsobenie"</string>
 </resources>

@@ -339,7 +339,7 @@
     <string name="time_format_24_hour" msgid="8284408904130498347">"24-часовни формат"</string>
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Временска зона"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"Матична временска зона"</string>
-    <string name="home_time_zone_select_title" msgid="9158012099148340770">"Изаберите временску зону."</string>
+    <string name="home_time_zone_select_title" msgid="9158012099148340770">"Изаберите временску зону"</string>
     <string name="home_time_zone_summary" msgid="1494773352044636274">"Подесите матичну временску зону за ситуације када путујете"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"Користи матичну временску зону"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Предлози"</string>
@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Док је усправан"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Док је усправан и пуни се"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Укључено / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Укључено/{dream_name} и {count,plural, =1{још 1}one{још# }few{још# }other{још# }}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Искључено"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Када да се приказује"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Режим слабог осветљења"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Поново унесите PIN за SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-ови се не подударају. Потврдите нови PIN за SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Погрешан PIN. Преостао је # покушај.}one{Погрешан PIN. Преостао је # покушај.}few{Погрешан PIN. Преостала су # покушаја.}other{Погрешан PIN. Преостало је # покушаја.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Унесите PIN за SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Први отвор за SIM картицу"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Други отвор за SIM картицу"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Користити <xliff:g id="CARRIER">%1$s</xliff:g> за моб. податке?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Укључује тамну тему за уређај и апликације које подржавају тамну тему"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Проширено"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Проширена тамна тема"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Појединачне апликације"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Аутоматски примењује тамну тему на већину апликација које је не подржавају, што побољшава приступачност"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Ако имате проблеме са проширеном опцијом, користите стандардну опцију."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"принудна инверзија, инверзија боја, контраст"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"принудна инверзија, инверзија боја, контраст, паметна инверзија"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"принудна инверзија, инверзија боја, контраст, паметна инверзија, за појединачне апликације, изузеци, појединачне апликације, тамни режим за апликације"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Проширена тамна тема"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Подешавања проширене тамне теме"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Отворите подешавања проширене тамне теме"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, режим вожње"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Уређај"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Уређај и додатна опрема"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Тачпед, тастатура, екран, звук"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Осветљеност, боја, тамна тема, закључани екран, текст"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Осветљеност, боја, тамна тема, закључани екран, текст, додир"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Догађаји"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Апликације"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Апликације које могу да прекину"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Изабране апликације"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Приоритетне апликације"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Ниједна"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Ниједна апликација не може да прекине}=1{{app_1} може да прекине}=2{{app_1} и {app_2} могу да прекину}=3{{app_1}, {app_2} и {app_3} могу да прекину}one{{app_1}, {app_2} и још # могу да прекину}few{{app_1}, {app_2} и још # могу да прекину}other{{app_1}, {app_2} и још # могу да прекину}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (посао)"</string>
@@ -4417,9 +4419,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Рестартуј"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не сада"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Сазнајте више о Напредној заштити меморије."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Дијагностика Android ОС-а"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Проверите верзије ОС-а"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"дијагностика, транспарентност, бинарни програм"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Верификација Android ОС-а"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Проверите безбедност верзије уређаја"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"верификација, транспарентност, бинарни програм"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Верификација Android ОС-а проверава да ли уређај користи званичну и безбедну верзију Android-а.\n\nЗа додатну безбедност можете да користите поуздани други уређај како бисте обавили независну верификацију."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Нема доступних информација."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификат Play заштите"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертификовано"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Није сертификовано"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Сертификовано\n\nОвај уређај је прошао тестирање компатибилности са Android-ом и може безбедно да покреће апликације са Google-а и из Play продавнице."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Овај уређај није прошао тест компатибилности за Android и можда није безбедан."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Заступљеност верзије"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко дистрибуирана"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Неуобичајена"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ова верзија је тренутно инсталирана на великом броју Android уређаја. Широко дистрибуиране верзије се верификују и мања је вероватноћа да су неовлашћено мењане."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ова верзија се налази само на малом броју уређаја истог типа као што је ваш. Већа је вероватноћа да су неуобичајене верзије небезбедне. Ажурирање уређаја може да реши овај проблем."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Покретачки програм"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Закључан"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Откључан"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Док је покретачки програм закључан, на овај уређај могу да се инсталирају само званичне и верификоване Android верзије."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Док је покретачки програм откључан, на овај уређај могу да се инсталирају незваничне и потенцијално опасне верзије. Да бисте закључали покретачки програм, пратите упутства произвођача уређаја."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Приступ рутовању"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Ограничен"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Неограничен"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ограничен приступ рутовању смањује потенцијалну штету коју малвер може да нанесе уређају."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Неограничен приступ рутовању излаже уређај озбиљним безбедносним пропустима, па чак и потенцијалном оштећењу. Да бисте ограничили приступ рутовању, пратите упутства произвођача уређаја."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Верификујте помоћу другог уређаја"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш верификованог покретања"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Овим пословним профилом управља:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управља <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Подразумевано отварај"</string>
@@ -4957,7 +4983,7 @@
     <string name="keywords_system_navigation" msgid="3131782378486554934">"навигација кроз систем, навигација помоћу 2 дугмета, навигација помоћу 3 дугмета, навигација помоћу покрета, превлачење"</string>
     <string name="assistant_gesture_category_title" msgid="2478251256585807920">"Дигитални помоћник"</string>
     <string name="assistant_corner_gesture_title" msgid="1895061522687002106">"Превуците да бисте покренули помоћник"</string>
-    <string name="assistant_corner_gesture_summary" msgid="5012534700233017955">"Превуците нагоре из неког од доњих улова да бисте покренули апликацију дигиталног помоћника"</string>
+    <string name="assistant_corner_gesture_summary" msgid="5012534700233017955">"Превуците нагоре из неког од доњих углова да бисте покренули апликацију дигиталног помоћника"</string>
     <string name="assistant_long_press_home_gesture_title" msgid="4865972278738178753">"За покретање Помоћника задржите дугме за почетни екран"</string>
     <string name="assistant_long_press_home_gesture_summary" msgid="592882226105081447">"Притисните и задржите дугме за почетни екран да бисте покренули апликацију дигиталног помоћника."</string>
     <string name="low_label" msgid="6525629096999711220">"Ниска"</string>
@@ -6258,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Дозволи апликацији да открива уређаје за људски интерфејс (HID-ове)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ако дозволите приступ, злонамерне апликације могу да репрограмирају уређаје за људски интерфејс и угрозе систем. На пример, апликације могу да симулирају уносе тастатуром или мишем да би контролисале систем када није отворен. Уверите се да имате поверења у апликације када дозвољавате приступ."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"уређај за људски интерфејс, људски, приступ, уређај"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Управљајте прилагођавањем периферних уређаја"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Дозволи апликацији да прилагођава периферни уређај"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Ова дозвола омогућава апликацији да прилагођава функционалности тастера и дугмади на периферним уређајима."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"тастатура, миш, периферни уређај, прилагођавање"</string>
 </resources>

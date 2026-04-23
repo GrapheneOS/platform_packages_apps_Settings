@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Turot ierīci taisni"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Kad ierīce ir taisni/notiek uzlāde"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Ieslēgts/<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Ieslēgts/{dream_name} un {count,plural, =1{vēl 1}zero{vēl #}one{vēl #}other{vēl #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Izslēgts"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Kad rādīt"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Vāja apgaismojuma režīms"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Atkārtoti ievadiet SIM kartes PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN vērtības neatbilst. Apstipriniet jauno SIM PIN."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Nepareizs PIN. Atlicis # mēģinājums.}zero{Nepareizs PIN. Atlikuši # mēģinājumi.}one{Nepareizs PIN. Atlicis # mēģinājums.}other{Nepareizs PIN. Atlikuši # mēģinājumi.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Ievadiet SIM kartes PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmās SIM kartes slots"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Otrās SIM kartes slots"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Vai lietot <xliff:g id="CARRIER">%1$s</xliff:g> mobilajiem datiem?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Tumšais motīvs tiek ieslēgts jūsu ierīcē un lietotnēs, kurās tas tiek atbalstīts."</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Izvērsts"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Izvērsts tumšais motīvs"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Atsevišķas lietotnes"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Tumšais motīvs tiek automātiski lietots lielākajai daļai lietotņu, kurās tas netiek atbalstīts, tādējādi uzlabojot pieejamību."</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Ja rodas problēmas ar izvērsto opciju, izmantojiet standarta opciju."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"veikt piespiedu invertēšanu, krāsu inversija, kontrasts"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"piespiedu invertēšana, krāsu inversija, kontrasts, viedā invertēšana"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"piespiedu invertēšana, krāsu inversija, kontrasts, viedā invertēšana, atsevišķi katrai lietotnei, izņēmumi, atsevišķas lietotnes, tumšais režīms lietotnēm"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Izvērsts tumšais motīvs"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Izvērstā tumšā motīva iestatījumi"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Atvērt izvērstā tumšā motīva iestatījumus"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, braukšanas režīms"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Ierīce"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Ierīce un piederumi"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Skārienpaliktnis, tastatūra, displejs, skaņa"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Spilgtums, krāsa, tumšais motīvs, bloķēšanas ekrāns, teksts"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Spilgtums, krāsa, tumšais motīvs, bloķēšanas ekrāns, teksts, skāriens"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Pasākumi"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Lietotnes"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Lietotnes, kas var pārtraukt"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Atlasītās lietotnes"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Prioritāras lietotnes"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Neviena"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Nevienai lietotnei nav atļauts pārtraukt}=1{Lietotnei {app_1} ir atļauts pārtraukt}=2{Lietotnēm {app_1} un {app_2} ir atļauts pārtraukt}=3{Lietotnēm {app_1}, {app_2} un {app_3} ir atļauts pārtraukt}zero{Lietotnēm {app_1} un {app_2}, kā arī vēl # lietotnēm ir atļauts pārtraukt}one{Lietotnēm {app_1} un {app_2}, kā arī vēl # lietotnei ir atļauts pārtraukt}other{Lietotnēm {app_1} un {app_2}, kā arī vēl # lietotnēm ir atļauts pārtraukt}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (darbam)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Restartēt"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Vēlāk"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Uzziniet vairāk par uzlaboto atmiņas aizsardzību."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS diagnostika"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS būvējumu validācija"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostika, pārredzamība, binārā programma"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS verifikācija"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Pārbaudīt ierīces būvējuma drošību"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verifikācija, pārredzamība, binārā programma"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS verifikācija pārbauda, vai jūsu ierīcē darbojas oficiāla un droša Android versija.\n\nPapildu drošībai varat izmantot uzticamu otro ierīci, lai veiktu neatkarīgu verifikāciju."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Informācija nav pieejama."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect sertifikācija"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertificēts"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nav sertificēts"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Sertificēta\n\nŠī ierīce ir izturējusi Android saderības testēšanu, un tajā var droši izmantot Google lietotnes un lietotnes no Play veikala."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Šī ierīce nav izturējusi Android saderības testēšanu un var būt nedroša."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Būvējuma izplatība"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plaši izplatīts"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Maz izplatīts"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Šis būvējums pašlaik ir instalēts lielā skaitā Android ierīču. Plaši izplatīti būvējumi tiek verificēti, un, visticamāk, nenotiks neatļauta iejaukšanās to darbībā."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Šis būvējums ir atrodams tikai nelielā skaitā ierīču, kas ir tāda paša veida ierīces kā jūsu ierīce. Maz izplatīti būvējumi visbiežāk nav droši. Iespējams, šo problēmu var novērst, atjauninot ierīci."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Operētājsistēmu ielādes rīks"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloķēts"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Atbloķēts"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Kamēr operētājsistēmu ielādes rīks ir bloķēts, šajā ierīcē var instalēt tikai oficiālus, verificētus Android būvējumus."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Kamēr operētājsistēmu ielādes rīks ir atbloķēts, šajā ierīcē var instalēt neoficiālus un potenciāli bīstamus būvējumus. Lai bloķētu operētājsistēmu ielādes rīku, izpildiet ierīces ražotāja sniegtos norādījumus."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Saknes piekļuve"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Ierobežota"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neierobežota"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ierobežota saknes piekļuve samazina risku, ka ļaunprogrammatūra var izraisīt bojājumus ierīcē."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neierobežota saknes piekļuve pakļauj jūsu ierīci nopietniem drošības pārkāpumiem un pat iespējamiem bojājumiem. Lai ierobežotu saknes piekļuvi, izpildiet ierīces ražotāja sniegtos norādījumus."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificēšana, izmantojot citu ierīci"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šis darba profils tiek pārvaldīts, izmantojot:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Pārvalda <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atvērt pēc noklusējuma"</string>
@@ -6258,12 +6285,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Atļaut lietotnei atrast cilvēka saskarnes ierīces (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ja atļausiet piekļuvi, ļaunprātīgas lietotnes var pārprogrammēt jūsu HID ierīces, lai apdraudētu jūsu sistēmu. Piemēram, lietotnes var simulēt jūsu tastatūras ievades vai ievades ar peli datus, lai kontrolētu jūsu sistēmu, kad lietotne nav atvērta. Pirms piekļuves atļaušanas pārliecinieties, ka uzticaties lietotnēm."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, cilvēks, piekļuve, ierīce"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Perifērijas ierīču pielāgošanas pārvaldība"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Atļaut lietotnei pielāgot perifērijas ierīces"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Ar šo atļauju lietotnei tiek ļauts pielāgot perifērijas ierīču taustiņu un pogu funkcijas."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatūra, pele, perifērijas ierīce, pielāgošana"</string>
 </resources>

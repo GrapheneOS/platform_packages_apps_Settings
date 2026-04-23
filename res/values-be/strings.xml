@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"У вертыкальным становішчы"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Падчас зарадкі вертыкальна"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Укл. / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Укл./{dream_name} і {count,plural, =1{яшчэ 1}one{яшчэ #}few{яшчэ #}many{яшчэ #}other{яшчэ #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Выключана"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Калі паказваць"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Рэжым слабага асвятлення"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Увядзіце PIN-код SIM-карты яшчэ раз"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-коды не супадаюць. Пацвердзіце новы PIN-код SIM-карты."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Няправільны PIN-код. Засталася # спроба.}one{Няправільны PIN-код. Засталася # спроба.}few{Няправільны PIN-код. Засталіся # спробы.}many{Няправільны PIN-код. Засталіся # спроб.}other{Няправільны PIN-код. Засталіся # спробы.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Увядзіце PIN-код SIM-карты"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Першы слот для SIM-карты"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Другі слот для SIM-карты"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Выкарыстоўваць <xliff:g id="CARRIER">%1$s</xliff:g> для трафіка?"</string>
@@ -2597,9 +2597,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Уключэнне цёмнай тэмы для прылады і праграм, якія падтрымліваюць цёмную тэму"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Пашыраны рэжым"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Пашыраная цёмная тэма"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Аўтаматычнае прымяненне цёмнай тэмы да большасці праграм, якія яе не падтрымліваюць, каб палепшыць даступнасць"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Калі ўзнікаюць праблемы з пашыраным варыянтам, выкарыстоўвайце стандартны."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"прымусовая інверсія, інверсія колераў, кантраст"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Пашыраная цёмная тэма"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Налады пашыранай цёмнай тэмы"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Адкрыць налады пашыранай цёмнай тэмы"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, рэжым \"За рулём\""</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Прылада"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"Сэнсарная панэль, клавіятура, дысплэй, гук"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Яркасць, колер, цёмная тэма, экран блакіроўкі, тэкст"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Яркасць, колер, цёмная тэма, экран блакіроўкі, тэкст, сэнсарны ўвод"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Падзеі"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Праграмы"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Гэты рэжым не распаўсюджваецца на наступныя праграмы"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Выбраныя праграмы"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Прыярытэтныя праграмы"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Ніякія"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Рэжым \"Не турбаваць\" распаўсюджваецца на ўсе праграмы}=1{Рэжым \"Не турбаваць\" не распаўсюджваецца на праграму \"{app_1}\"}=2{Рэжым \"Не турбаваць\" не распаўсюджваецца на праграмы \"{app_1}\" і \"{app_2}\"}=3{Рэжым \"Не турбаваць\" не распаўсюджваецца на праграмы \"{app_1}\", \"{app_2}\" і \"{app_3}\"}one{Рэжым \"Не турбаваць\" не распаўсюджваецца на праграмы \"{app_1}\", \"{app_2}\" і яшчэ на # праграму}few{Рэжым \"Не турбаваць\" не распаўсюджваецца на праграмы \"{app_1}\", \"{app_2}\" і яшчэ на # праграмы}many{Рэжым \"Не турбаваць\" не распаўсюджваецца на праграмы \"{app_1}\", \"{app_2}\" і яшчэ на # праграм}other{Рэжым \"Не турбаваць\" не распаўсюджваецца на праграмы \"{app_1}\", \"{app_2}\" і яшчэ на # праграмы}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (праца)"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Перазапусціць"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не цяпер"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Даведацца больш пра Пашыраную абарону памяці."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Дыягностыка АС Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Праверка зборак АС"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"дыягностыка, празрыстасць, бінарная праграма"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Гэты працоўны профіль знаходзіцца пад кіраваннем:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Пад кіраваннем <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Адкрываць стандартна"</string>
@@ -6259,12 +6316,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Дазволіць праграме выяўляць прылады з чалавека-машынным інтэрфейсам (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Калі вы дазволіце доступ, шкодныя праграмы могуць перапраграмаваць прылады HID і паставіць пад пагрозу сістэму. Напрыклад, праграма можа імітаваць увод з дапамогай мышы ці клавіятуры, каб кіраваць сістэмай, калі яна не адкрыта. Давайце доступ толькі тым праграмам, якім давяраеце."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, чалавек, доступ, прылада, чалавека-машынны, машынны, інтэрфейс"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Кіраванне наладамі перыферыйных прылад"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Дазволіць праграме наладжваць перыферыйную прыладу"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Гэты дазвол дае праграме магчымасць наладжваць функцыі клавіш і кнопак перыферыйных прылад."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"клавіятура, мыш, перыферыйныя прылады, наладжванне"</string>
 </resources>

@@ -451,7 +451,7 @@
     <string name="security_settings_fingerprint_enroll_introduction_title" msgid="7931650601996313070">"သင်၏လက်ဗွေကို စနစ်ထည့်သွင်းခြင်း"</string>
     <string name="security_settings_fingerprint_enroll_consent_introduction_title" msgid="2278592030102282364">"လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်းကို ခွင့်ပြုရန်"</string>
     <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled" msgid="1911710308293783998">"သင့်လက်ဗွေကို သုံးပါ"</string>
-    <string name="security_settings_fingerprint_settings_footer_learn_more" msgid="2508322993726483601">"‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ အကြောင်း ပိုမိုလေ့လာရန်"</string>
+    <string name="security_settings_fingerprint_settings_footer_learn_more" msgid="2508322993726483601">"‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ အကြောင်း ပိုလေ့လာရန်"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_1" msgid="6808124116419325722">"သင့်ထိန်းချုပ်မှုအောက်တွင် ရှိပါသည်"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_consent_1" msgid="1122676690472680734">"သင်နှင့် သင့်ကလေး၏ ထိန်းချုပ်မှုအောက်တွင် ရှိပါသည်"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_2" msgid="5663733424583416266">"သတိပြုရန်"</string>
@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"ထောင်ထားစဉ်"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"ထောင်ထားပြီး အားသွင်းနေစဉ်"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"ဖွင့် / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"ဖွင့် / {dream_name} နှင့် {count,plural, =1{နောက်ထပ် ၁ ခု}other{နောက်ထပ်# ခု}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"ပိတ်"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"ပြသရမည့်အချိန်"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"အလင်းဖျော့မုဒ်"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"သင့်ဆင်းမ်ကတ် ပင်နံပါတ်ကို ပြန်ထည့်ပါ"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ပင်နံပါတ်များ မကိုက်ညီပါ။ ဆင်းမ်ကတ် ပင်နံပါတ်အသစ်ကို အတည်ပြုပါ။"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ပင်နံပါတ် မှားနေသည်။ ကြိုးစားခွင့် # ကြိမ် ကျန်သည်။}other{ပင်နံပါတ် မှားနေသည်။ ကြိုးစားခွင့် # ကြိမ် ကျန်သည်။}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"ဆင်းမ်ကတ် ပင်နံပါတ် ထည့်ပါ"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ပထမဆင်းမ်ကတ်နေရာ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ဒုတိယဆင်းမ်ကတ်နေရာ"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"မိုဘိုင်းဒေတာအတွက် <xliff:g id="CARRIER">%1$s</xliff:g> သုံးမလား။"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"အမှောင်အပြင်အဆင်ပံ့ပိုးသော သင့်စက်နှင့် အက်ပ်များအတွက် အမှောင်အပြင်အဆင်ဖွင့်သည်"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"တိုးချဲ့"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"တိုးချဲ့ထားသော အမှောင်အပြင်အဆင်"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"အက်ပ်တစ်ခုချင်း"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"အမှောင်အပြင်အဆင် မပံ့ပိုးသောအက်ပ်အများစုတွင် အလိုအလျောက် ပြောင်းလဲပေးပြီး အသုံးပြုရ ပိုမိုလွယ်ကူစေပါသည်။"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"‘တိုးချဲ့’ သုံး၍မရလျှင် ‘ပုံမှန်’ သုံးပါ။"</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"မဖြစ်မနေ ပြောင်းပြန်လုပ်ခြင်း၊ အရောင်ပြောင်းပြန်ပြုလုပ်ခြင်း၊ အရောင်ခြားနားမှု"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"မဖြစ်မနေ ပြောင်းပြန်လုပ်ခြင်း၊ အရောင်ပြောင်းပြန်ပြုလုပ်ခြင်း၊ အရောင်ခြားနားမှု၊ စမတ်ပြောင်းပြန်"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"မဖြစ်မနေ ပြောင်းပြန်လုပ်ခြင်း၊ အရောင်ပြောင်းပြန်ပြုလုပ်ခြင်း၊ အရောင်ခြားနားမှု၊ စမတ်ပြောင်းပြန်၊ အက်ပ်အလိုက်၊ ခြွင်းချက်များ၊ အက်ပ်တစ်ခုချင်း၊ အက်ပ်များအတွက် အမှောင်မုဒ်"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"တိုးချဲ့ထားသော အမှောင်အပြင်အဆင်"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ချဲ့ထားသည့် အမှောင်အပြင်အဆင် ဆက်တင်များ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"ချဲ့ထားသည့် အမှောင်အပြင်အဆင် ဆက်တင်များကို ဖွင့်ရန်"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ဘလူးတုသ်၊ Android Auto၊ မောင်းနှင်မုဒ်"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ဘလူးတုသ်၊ Android Auto၊ NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ဘလူးတုသ်၊ Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"စက်ပစ္စည်း"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"စက်ပစ္စည်းနှင့် ဆက်စပ်ပစ္စည်းများ"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"တာ့ချ်ပက်၊ ကီးဘုတ်၊ ဖန်သားပြင်၊ အသံ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"တောက်ပမှု၊ အရောင်၊ အမှောင်အပြင်အဆင်၊ လော့ခ်စခရင်၊ စာသား"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"တောက်ပမှု၊ အရောင်၊ အမှောင်အပြင်အဆင်၊ လော့ခ်စခရင်၊ စာသား၊ တို့ထိမှု"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"အစီအစဉ်များ"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"အက်ပ်များ"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"ကြားဖြတ်နိုင်သည့် အက်ပ်များ"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"ရွေးချယ်ထားသော အက်ပ်များ"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"ဦးစားပေးအက်ပ်များ"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"မရှိ"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{မည်သည့်အက်ပ်မျှ ကြားမဖြတ်နိုင်ပါ}=1{{app_1} က ကြားဖြတ်နိုင်သည်}=2{{app_1} နှင့် {app_2} က ကြားဖြတ်နိုင်သည်}=3{{app_1}၊ {app_2} နှင့်{app_3} က ကြားဖြတ်နိုင်သည်}other{{app_1}၊ {app_2} နှင့် နောက်ထပ်အက်ပ် # ခုက ကြားဖြတ်နိုင်သည်}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (အလုပ်သုံး)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"ပြန်စရန်"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ယခုမလုပ်ပါ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"‘အဆင့်မြင့်မှတ်ဉာဏ် အကာအကွယ်’ အကြောင်း ပိုမိုလေ့လာရန်။"</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS အမှားရှာဖွေမှုများ"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS တည်ဆောက်ပုံများကို အတည်ပြုခြင်း"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"အမှားရှာဖွေမှုများ၊ ပွင့်လင်းမြင်သာမှု၊ ဘိုင်နရီ"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS အတည်ပြုခြင်း"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"သင့်စက်တည်ဆောက်မှု၏ လုံခြုံရေးကို စစ်ဆေးပါ"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"အတည်ပြုခြင်း၊ ပွင့်လင်းမြင်သာမှု၊ ဘိုင်နရီ"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS အတည်ပြုချက်သည် သင့်စက်တွင် တရားဝင်ပြီး လုံခြုံသော Android ဗားရှင်းကို သုံးနေကြောင်း စစ်ဆေးသည်။\n\nအပိုဆောင်းလုံခြုံရေးအတွက် သီးခြားအတည်ပြုချက် လုပ်ဆောင်ရန် စိတ်ချရသော ဒုတိယစက်ကို သုံးနိုင်သည်။"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"အချက်အလက် မရှိပါ။"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Google Play Protect အသိအမှတ်ပြုလက်မှတ်"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"အသိအမှတ်ပြုပြီးဖြစ်သည်"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"အသိအမှတ်ပြုမထားပါ"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"အသိအမှတ်ပြုထားသည်\n\nဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်ထားပြီး Google နှင့် Google Play Store မှ အက်ပ်များကို လုံခြုံစွာ လုပ်ဆောင်နိုင်သည်။"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်မထားသဖြင့် မလုံခြုံနိုင်ပါ။"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"တည်ဆောက်မှု ပျံ့နှံ့ခြင်း"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသည်"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"ထူးခြား"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ဤတည်ဆောက်မှုကို Android စက်ပစ္စည်း အများအပြားတွင် လောလောဆယ် ထည့်သွင်းထားသည်။ ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသော တည်ဆောက်မှုများကို အတည်ပြုထားပြီး အလွဲသုံးစားပြုခံရနိုင်ခြေ နည်းသည်။"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"ဤတည်ဆောက်မှုကို သင့်စက်အမျိုးအစားတူ စက်အနည်းငယ်တွင်သာ တွေ့ရသည်။ အသုံးနည်းသော တည်ဆောက်မှုများသည် မလုံခြုံနိုင်ခြေ ပိုများသည်။ သင့်စက်ကို အပ်ဒိတ်လုပ်ခြင်းဖြင့် ဤပြဿနာကို ဖြေရှင်းနိုင်သည်။"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"စနစ်စတင်မှု"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"လော့ခ်ချထားသည်"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"လော့ခ်ဖွင့်ထားသည်"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"စနစ်စတင်မှုကို လော့ခ်ချထားစဉ် ဤစက်တွင် တရားဝင်၊ အတည်ပြုထားသော Android တည်ဆောက်မှုများကိုသာ ထည့်သွင်းနိုင်သည်။"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"စနစ်စတင်မှုကို ဖွင့်ထားစဉ် ဤစက်တွင် တရားဝင်မဟုတ်သော၊ အန္တရာယ်ရှိနိုင်သော တည်ဆောက်မှုများကို ထည့်သွင်းနိုင်သည်။ စနစ်စတင်မှုကို လော့ခ်ချရန် စက်ထုတ်လုပ်သူ၏ ညွှန်ကြားချက်များအတိုင်း လုပ်ဆောင်ပါ။"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"စနစ်စီမံခန့်ခွဲသူသုံးခွင့်"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ကန့်သတ်ထားသည်"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"အကန့်အသတ်မဲ့"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"ကန့်သတ်ထားသော စနစ်စီမံခန့်ခွဲသူသုံးခွင့်သည် စက်တွင် မဲလ်ဝဲကြောင့် ဖြစ်နိုင်သော ပျက်စီးမှုကို ကန့်သတ်သည်။"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ကန့်သတ်မထားသော စနစ်စီမံခန့်ခွဲသူသုံးခွင့်သည် သင့်စက်ကို ပြင်းထန်သော လုံခြုံရေးချိုးဖောက်မှုများနှင့် ပျက်စီးနိုင်သည်အထိ ဖြစ်စေနိုင်သည်။ စနစ်စီမံခန့်ခွဲသူသုံးခွင့်ကို ကန့်သတ်ရန် စက်ထုတ်လုပ်သူ၏ ညွှန်ကြားချက်များကို လိုက်နာပါ။"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"အခြားစက်ဖြင့် အတည်ပြုပါ"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ဤအလုပ်ပရိုဖိုင်ကို စီမံခန့်ခွဲသူ-"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> မှ စီမံသည်။"</string>
     <string name="launch_by_default" msgid="892824422067985734">"အလိုအလျောက် ဖွင့်ရန်"</string>
@@ -4572,7 +4599,7 @@
     <string name="usb_device_details_preference" msgid="5185594829272058353">"စက်အသေးစိတ်"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ဤစက်ကို သုံးနိုင်သော အက်ပ်များ"</string>
     <string name="usb_device_details_no_apps_with_permission" msgid="9168289627657696488">"ဤစက်ကို သုံးနိုင်သည့်အက်ပ် မရှိပါ"</string>
-    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g> အား <xliff:g id="DEVICE_NAME">%2$s</xliff:g> သုံးခွင့်ကို ဖယ်ရှားရန်"</string>
+    <string name="usb_device_details_remove_device_access_permission_for_app" msgid="7262430525693606784">"<xliff:g id="APP_NAME">%1$s</xliff:g> အတွက် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> သုံးခွင့်ကို ဖယ်ရှားရန်"</string>
     <string name="background_check_pref" msgid="5304564658578987535">"နောက်ခံကို စစ်ကြည့်ပါ"</string>
     <string name="assist_access_context_title" msgid="5201495523514096201">"ဖန်သားပြင်မှ စာသားကိုသုံးရန်"</string>
     <string name="assist_access_context_summary" msgid="6951814413185646275">"ဖန်သားပြင်မှ အကြောင်းအရာများကို စာသားအဖြစ်ရယူရန် အကူအညီအက်ပ်ကို ခွင့်ပြုသည်"</string>
@@ -5651,8 +5678,8 @@
     <string name="media_controls_title" msgid="403271085636252597">"မီဒီယာ"</string>
     <string name="media_controls_resume_title" msgid="855076860336652370">"မီဒီယာ ပလေယာကို ပင်ထိုးရန်"</string>
     <string name="media_controls_resume_description" msgid="3163482266454802097">"အမြန်ပြန်ဖွင့်ရန်အတွက် အမြန် ဆက်တင်များတွင် မီဒီယာ ပလေယာကို ဆက်ဖွင့်ထားသည်"</string>
-    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"လော့ခ်မျက်နှာပြင်တွင် မီဒီယာပြရန်"</string>
-    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"အမြန်ပြန်ဖွင့်ရန်အတွက် လော့ခ်မျက်နှာပြင်တွင် မီဒီယာ ပလေယာကို ဆက်ဖွင့်ထားသည်"</string>
+    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"လော့ခ်စခရင်တွင် မီဒီယာပြရန်"</string>
+    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"အမြန်ပြန်ဖွင့်ရန်အတွက် လော့ခ်စခရင်တွင် မီဒီယာ ပလေယာကို ဆက်ဖွင့်ထားသည်"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"ပလေယာကို ဖျောက်ထားမည်"</string>
     <string name="media_controls_show_player" msgid="8504571042365814021">"ပလေယာကို ပြရန်"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"မီဒီယာ"</string>
@@ -6258,12 +6285,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"အက်ပ်အား လူများအတွက် ကြားခံစက် (HID) များ ရှာခွင့်ပြုရန်"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"သုံးခွင့်ပြုပါက အန္တရာယ်ရှိသော အက်ပ်များသည် သင့်စနစ် လုံခြုံရေးကျိုးပေါက်စေရန် သင်၏ ‘လူများအတွက် ကြားခံစက် (HID)’ များကို ပရိုဂရမ်ပြန်လုပ်နိုင်သည်။ ဥပမာ- သင့်စနစ်ကို ဖွင့်မထားသည့်အခါ ၎င်းကိုထိန်းချုပ်ရန် အက်ပ်များက သင်၏ကီးဘုတ် (သို့) မောက်စ်ဖြည့်သွင်းမှုများကို အတုယူနိုင်သည်။ သုံးခွင့်ပြုသည့်အခါ အက်ပ်များကို ယုံကြည်ရကြောင်း သေချာပါစေ။"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID၊ လူ၊ သုံးခွင့်၊ စက်"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"တွဲဖက်ပစ္စည်းစိတ်ကြိုက်ပြင်ခြင်း စီမံရန်"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"အက်ပ်အား တွဲဖက်ပစ္စည်း စိတ်ကြိုက်လုပ်ခွင့်ပြုရန်"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"ဤခွင့်ပြုချက်သည် အက်ပ်အား တွဲဖက်ပစ္စည်းများ၏ ကီးနှင့် ခလုတ် လုပ်ဆောင်ချက်များကို စိတ်ကြိုက်ပြင်ဆင်ခွင့်ပြုသည်။"</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ကီးဘုတ်၊ မောက်စ်၊ တွဲဖက်ပစ္စည်း၊ စိတ်ကြိုက်ပြင်ဆင်ခြင်း"</string>
 </resources>

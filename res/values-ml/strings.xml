@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"ഉയർത്തിവച്ചിരിക്കുമ്പോൾ"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"ഉയർത്തിവച്ച് ചാർജ് ചെയ്യുമ്പോൾ"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"ഓണാണ് / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"ഓണാണ് / {dream_name}, {count,plural, =1{ഒരെണ്ണം കൂടി}other{# എണ്ണം കൂടി}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"ഓഫ്"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"കാണിക്കേണ്ട സമയം"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"ലോ ലൈറ്റ് മോഡ്"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"നിങ്ങളുടെ സിം പിൻ വീണ്ടും നൽകുക"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"പിന്നുകൾ പൊരുത്തപ്പെടുന്നില്ല. പുതിയ സിം പിൻ സ്ഥിരീകരിക്കുക."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{പിൻ തെറ്റാണ്. # ശ്രമം ശേഷിക്കുന്നു.}other{പിൻ തെറ്റാണ്. # ശ്രമങ്ങൾ ശേഷിക്കുന്നു.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"സിം പിൻ നൽകുക"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ആദ്യത്തെ സിം കാർഡ് സ്ലോട്ട്"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"രണ്ടാമത്തെ സിം കാർഡ് സ്ലോട്ട്"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"മൊബൈൽ ഡാറ്റയ്ക്ക് <xliff:g id="CARRIER">%1$s</xliff:g> വേണോ?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"നിങ്ങളുടെ ഉപകരണത്തിനും ഡാർക്ക് തീം പിന്തുണയ്ക്കുന്ന ആപ്പുകൾക്കുമായി ഡാർക്ക് തീം ഓണാക്കുന്നു"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"വിപുലമായത്"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"വിപുലീകരിച്ച ഡാർക്ക് തീം"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"വ്യക്തിഗത ആപ്പുകൾ"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ഡാർക്ക് തീം പിന്തുണയ്ക്കാത്ത മിക്ക ആപ്പുകളിലും സ്വയമേവ ഡാർക്ക് തീം ബാധകമാക്കുന്നു, ഇത് ഉപയോഗസഹായി മെച്ചപ്പെടുത്താൻ സഹായിക്കുന്നു"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"വിപുലീകൃത ഓപ്ഷനിൽ പ്രശ്നമുണ്ടെങ്കിൽ, സ്റ്റാൻഡേർഡ് ഓപ്ഷൻ ഉപയോഗിക്കൂ."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"ഫോഴ്‌സ് ഇൻവേർട്ട്, നിറം വിപരീതമാക്കൽ, കോൺട്രാസ്റ്റ്"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"ഫോഴ്‌സ് ഇൻവേർട്ട്, നിറം വിപരീതമാക്കൽ, കോൺട്രാസ്റ്റ്, സ്‌മാർട് ഇൻവേർട്ട്"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"ഫോഴ്‌സ് ഇൻവേർട്ട്, നിറം വിപരീതമാക്കൽ, കോൺട്രാസ്റ്റ്, സ്‌മാർട് ഇൻവേർട്ട്, ആപ്പ് അനുസരിച്ചുള്ളത്, ഇളവുകൾ, വ്യക്തിഗത ആപ്പുകൾ, ആപ്പുകൾക്കുള്ള ഡാർക്ക് മോഡ്"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"വിപുലീകരിച്ച ഡാർക്ക് തീം"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"വിപുലീകരിച്ച ഡാർക്ക് തീം ക്രമീകരണം"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"വിപുലീകരിച്ച ഡാർക്ക് തീം ക്രമീകരണം തുറക്കുക"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, ഡ്രൈവിംഗ് മോഡ്"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"ഉപകരണം"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"ഉപകരണവും ആക്‌സസറികളും"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ടച്ച്‌പാഡ്, കീബോർഡ്, ഡിസ്‌പ്ലേ, ശബ്‌ദം"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"തെളിച്ചം, നിറം, ഡാർക്ക് തീം, ലോക്ക് സ്ക്രീൻ, ടെക്സ്റ്റ്"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"തെളിച്ചം, നിറം, ഡാർക്ക് തീം, ലോക്ക് സ്ക്രീൻ, ടെക്സ്റ്റ്, ടച്ച്"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"ഇവന്റുകൾ"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"ആപ്പുകൾ"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"തടസ്സപ്പെടുത്താൻ കഴിയുന്ന ആപ്പുകൾ"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"തിരഞ്ഞെടുത്ത ആപ്പുകൾ"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"മുൻഗണനയുള്ള ആപ്പുകൾ"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"ഒന്നുമില്ല"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{ഒരു ആപ്പിനും തടസ്സപ്പെടുത്താൻ കഴിയില്ല}=1{{app_1} എന്നതിന് തടസ്സപ്പെടുത്താൻ കഴിയും}=2{{app_1}, {app_2} എന്നിവയ്ക്ക് തടസ്സപ്പെടുത്താൻ കഴിയും}=3{{app_1}, {app_2}, {app_3} എന്നിവയ്ക്ക് തടസ്സപ്പെടുത്താൻ കഴിയും}other{{app_1}, {app_2} എന്നിവയ്ക്കും മറ്റ് # എണ്ണത്തിനും തടസ്സപ്പെടുത്താൻ കഴിയും}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (ഔദ്യോഗികം)"</string>
@@ -4417,9 +4419,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"റീസ്റ്റാർട്ട്"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ഇപ്പോൾ വേണ്ട"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"വിപുലമായ മെമ്മറി പരിരക്ഷയെ കുറിച്ച് കൂടുതലറിയുക."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Android OS ഡയഗ്‌നോസ്റ്റിക്‌സ്"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"OS ബിൽഡുകൾ സാധൂകരിക്കുക"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"ഡയഗ്‌നോസ്‌റ്റിക്‌സ്, സുതാര്യത, ബൈനറി"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS പരിശോധിച്ചുറപ്പിക്കൽ"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"നിങ്ങളുടെ ഉപകരണ ബിൽഡിന്റെ സുരക്ഷ പരിശോധിക്കുക"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"പരിശോധിച്ചുറപ്പിക്കൽ, സുതാര്യത, ബൈനറി"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"നിങ്ങളുടെ ഉപകരണം ഔദ്യോഗികവും സുരക്ഷിതവുമായ Android പതിപ്പാണ് റൺ ചെയ്യുന്നതെന്ന് Android OS പരിശോധിച്ചുറപ്പിക്കൽ പരിശോധിക്കുന്നു.\n\nഅധിക സുരക്ഷയ്ക്ക്, സ്വതന്ത്രമായ പരിശോധിച്ചുറപ്പിക്കൽ നടത്താൻ നിങ്ങൾക്ക് വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിക്കാം."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"വിവരങ്ങൾ ഒന്നും ലഭ്യമല്ല."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect സർട്ടിഫിക്കേഷൻ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"സാക്ഷ്യപ്പെടുത്തിയത്"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"അംഗീകൃതമല്ല"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"സാക്ഷ്യപ്പെടുത്തിയത്\n\nഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായി, Google-ൽ നിന്നും Play Store-ൽ നിന്നുമുള്ള ആപ്പുകൾ സുരക്ഷിതമായി റൺ ചെയ്യാനാകും."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായിട്ടില്ല, ഇത് സുരക്ഷിതമായിരിക്കില്ല."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"സ്വീകാര്യത വർദ്ധിപ്പിക്കുക"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"വ്യാപകമായി വിതരണം ചെയ്തത്"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"അസാധാരണ നേട്ടം"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ഈ ബിൽഡ് നിലവിൽ നിരവധി Android ഉപകരണങ്ങളിൽ ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്. വ്യാപകമായി വിതരണം ചെയ്യുന്ന ബിൽഡുകൾ പരിശോധിച്ചുറപ്പിച്ചതും കൃത്രിമം കാണിക്കാൻ സാധ്യത കുറഞ്ഞതുമാണ്."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"നിങ്ങളുടെ ഉപകരണത്തിന്റെ അതേ തരത്തിലുള്ള കുറച്ച് ഉപകരണങ്ങളിൽ മാത്രമേ ഈ ബിൽഡ് കണ്ടെത്താനാകൂ. അസാധാരണമായ ബിൽഡുകൾ സുരക്ഷിതമല്ലാത്തതാകാനുള്ള സാധ്യത കൂടുതലാണ്. നിങ്ങളുടെ ഉപകരണം അപ്‌ഡേറ്റ് ചെയ്യുന്നത് ഈ പ്രശ്നം പരിഹരിച്ചേക്കാം."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ബൂട്ട് ലോഡർ"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ലോക്ക് ചെയ്തു"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"അൺലോക്ക് ചെയ്തിരിക്കുന്നു"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ബൂട്ട് ലോഡർ ലോക്ക് ചെയ്തിരിക്കുമ്പോൾ, ഔദ്യോഗികവും പരിശോധിച്ചുറപ്പിച്ചതുമായ Android ബിൽഡുകൾ മാത്രമേ ഈ ഉപകരണത്തിൽ ഇൻസ്റ്റാൾ ചെയ്യാനാകൂ."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ബൂട്ട് ലോഡർ അൺലോക്ക് ചെയ്തിരിക്കുമ്പോൾ, അനൗദ്യോഗികവും അപകടകരമാകാൻ സാധ്യതയുള്ളതുമായ ബിൽഡുകൾ ഈ ഉപകരണത്തിൽ ഇൻസ്റ്റാൾ ചെയ്യാനാകും. ബൂട്ട് ലോഡർ ലോക്ക് ചെയ്യാൻ, ഉപകരണ നിർമ്മാതാവിൽ നിന്നുള്ള നിർദ്ദേശങ്ങൾ പാലിക്കുക."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"റൂട്ട് ആക്‌സസ്"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"നിയന്ത്രിതം"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"നിയന്ത്രണമില്ലാത്തത്"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"നിയന്ത്രിത റൂട്ട് ആക്‌സസ്, മാൽവെയറിന് ഉപകരണത്തിൽ വരുത്താൻ കഴിയുന്ന നാശനഷ്ടങ്ങൾ പരിമിതപ്പെടുത്തുന്നു."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"നിയന്ത്രണമില്ലാത്ത റൂട്ട് ആക്‌സസ് നിങ്ങളുടെ ഉപകരണത്തെ ഗുരുതരമായ സുരക്ഷാ ലംഘനങ്ങൾക്കും കേടുപാടുകൾക്കും വിധേയമാക്കുന്നു. റൂട്ട് ആക്‌സസ് നിയന്ത്രിക്കാൻ, ഉപകരണ നിർമ്മാതാവിൽ നിന്നുള്ള നിർദ്ദേശങ്ങൾ പാലിക്കുക."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"മറ്റൊരു ഉപകരണം ഉപയോഗിച്ച് പരിശോധിച്ചുറപ്പിക്കുക"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് ഹാഷ്"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ഈ ഔദ്യോഗിക പ്രൊഫൈൽ നിയന്ത്രിക്കുന്നത്:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> നിയന്ത്രിക്കുന്നു"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ഡിഫോൾട്ടായി തുറക്കുക"</string>
@@ -6257,12 +6283,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ഹ്യൂമൻ ഇന്റർഫേസ് ഉപകരണങ്ങൾ (HID-കൾ) കണ്ടെത്താൻ ആപ്പിനെ അനുവദിക്കുക"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"നിങ്ങൾ ആക്‌സസ് അനുവദിക്കുകയാണെങ്കിൽ, നിങ്ങളുടെ സിസ്റ്റം അപകടത്തിലാക്കാൻ ക്ഷുദ്രകരമായ ആപ്പുകൾ നിങ്ങളുടെ HID-കൾ റീപ്രോഗ്രാം ചെയ്തേക്കാം. ഉദാഹരണത്തിന്, നിങ്ങളുടെ സിസ്റ്റം തുറന്നിട്ടില്ലാത്തപ്പോൾ അത് നിയന്ത്രിക്കാൻ ആപ്പുകൾക്ക് നിങ്ങളുടെ കീബോർഡ് അല്ലെങ്കിൽ മൗസ് ഇൻപുട്ടുകൾ അനുകരിക്കാനാകും. ആക്‌സസ് അനുവദിക്കുമ്പോൾ, നിങ്ങൾ ആപ്പുകളെ വിശ്വസിക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കുക."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, ഹ്യൂമൻ, ആക്സസ്, ഉപകരണം"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"പെരിഫറൽ ഇഷ്ടാനുസൃതമാക്കൽ മാനേജ് ചെയ്യുക"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"പെരിഫറൽ ഇഷ്ടാനുസൃതമാക്കാൻ ആപ്പിനെ അനുവദിക്കുക"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"പെരിഫറലുകളുടെ കീ, ബട്ടൺ ഫംഗ്‌ഷനുകൾ ഇഷ്ടാനുസൃതമാക്കാൻ ഈ അനുമതി ആപ്പിനെ അനുവദിക്കുന്നു."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"കീബോർഡ്, മൗസ്, പെരിഫറൽ, ഇഷ്ടാനുസൃതമാക്കൽ"</string>
 </resources>

@@ -366,7 +366,7 @@
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> après la mise en veille"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Immédiatement après la mise en veille, sauf lorsque l\'appareil est maintenu déverrouillé par <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> après la mise en veille, sauf lorsque l\'appareil est maintenu déverrouillé par <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
-    <string name="owner_info_settings_title" msgid="3555626140700093017">"Texte sur écran de verrouillage"</string>
+    <string name="owner_info_settings_title" msgid="3555626140700093017">"Texte sur l\'écran de verrouillage"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Aucun"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Par exemple : Android de Jonathan."</string>
     <string name="location_settings_title" msgid="8375074508036087178">"Localisation"</string>
@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"En position verticale"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Pendant la recharge en position verticale"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Activé : <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Act./{dream_name}, {count,plural, =1{1 autre}one{# autre}other{# autres}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Désactivé"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Quand afficher"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Mode Luminosité faible"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Entrez à nouveau le NIP de votre carte SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Les NIP ne correspondent pas. Confirmez le nouveau NIP de la carte SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{NIP incorrect. Il vous reste # tentative.}one{NIP incorrect. Il vous reste # tentative.}other{NIP incorrect. Il vous reste # tentatives.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Entrez le NIP de la carte SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Première fente pour carte SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Deuxième fente pour carte SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Utiliser <xliff:g id="CARRIER">%1$s</xliff:g> pour les donn. cell.?"</string>
@@ -2396,7 +2396,7 @@
     <string name="color_contrast_preview" msgid="6791430227535363883">"Aperçu"</string>
     <string name="color_contrast_preview_sender_name" msgid="8641943417589238147">"Hélène, Adam"</string>
     <string name="color_contrast_preview_email_send_date" msgid="2108702726171600080">"Il y a 2 jours"</string>
-    <string name="color_contrast_preview_email_badge" msgid="4845484039428505392">"Faire un suivi?"</string>
+    <string name="color_contrast_preview_email_badge" msgid="4845484039428505392">"Faire suivi?"</string>
     <string name="color_contrast_preview_email_title" msgid="198712116139754823">"Rapport sur le voyage d\'affaires"</string>
     <string name="color_contrast_preview_email_body" msgid="2714343154965937945">"Pour obtenir de l\'assistance supplémentaire, veuillez communiquer avec moi ou avec Hélène. Ce rapport sera"</string>
     <string name="color_contrast_preview_email_attachment_name" msgid="852407311884814746">"Dépenses du client"</string>
@@ -2445,7 +2445,7 @@
     <string name="accessibility_magnification_cursor_following_unavailable_summary" msgid="1683880243856242269">"Non disponible lorsque vous agrandissez seulement une partie de l\'écran"</string>
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"L\'écran se déplace en continu pour suivre le mouvement du curseur de la souris"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"L\'écran se déplace pour laisser le curseur de la souris au centre de l\'écran"</string>
-    <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"L\'écran se déplace lorsque le curseur de la souris touche les rebords de l\'écran"</string>
+    <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"L\'écran se déplace lorsque le curseur de la souris touche les bords de l\'écran"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Suivre la saisie"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"La loupe suit le texte lorsque vous tapez"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Suivre la cible du clavier"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Active le thème Sombre pour votre appareil et les applis qui le prennent en charge"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Étendu"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Thème Sombre étendu"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Applis individuelles"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Applique automatiquement le thème Sombre à la plupart des applis qui ne le prennent pas en charge, ce qui contribue à en améliorer l\'accessibilité"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Si vous rencontrez des problèmes avec l\'option Étendu, utilisez l\'option Standard."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"forcer l\'inversion, inversion des couleurs, contraste"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"forcer l\'inversion, inversion des couleurs, contraste, inversion intelligente"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"forcer l\'inversion, inversion des couleurs, contraste, inversion intelligente, par appli, exceptions, applis individuelles, mode Sombre pour les applis"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Thème Sombre étendu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Paramètres du thème Sombre étendu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Ouvrir les paramètres du thème Sombre étendu"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, mode Voiture"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, CCP"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Appareil"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Appareil et accessoires"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Pavé tactile, clavier, écran, son"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Luminosité, couleur, thème Sombre, écran de verrouillage, texte"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Luminosité, couleur, thème Sombre, écran de verrouillage, texte, toucher"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Événements"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Applis"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Applis qui peuvent provoquer des interruptions"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Applis sélectionnées"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Applis prioritaires"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Aucune"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Aucune appli ne peut provoquer d\'interruption}=1{{app_1} peut provoquer des interruptions}=2{{app_1} et {app_2} peuvent provoquer des interruptions}=3{{app_1}, {app_2} et {app_3} peuvent provoquer des interruptions}one{{app_1}, {app_2} et # autre appli peuvent provoquer des interruptions}other{{app_1}, {app_2} et # autres applis peuvent provoquer des interruptions}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (professionnel)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Redémarrer"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Plus tard"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Apprenez-en plus sur la protection avancée de la mémoire."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Diagnostics du système d\'exploitation Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Validez les versions du système d\'exploitation"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"diagnostics, transparence, binaire"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Vérification du système d\'exploitation Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Vérifier la sécurité de la version de votre appareil"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"vérification, transparence, binaire"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"La vérification du système d\'exploitation Android permet de s\'assurer que votre appareil exécute une version officielle et sécurisée d\'Android.\n\nPour plus de sécurité, vous pouvez utiliser un deuxième appareil de confiance pour effectuer une vérification indépendante."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Aucun renseignement disponible."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certification Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifiée"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certifiée"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certifiée\n\nCet appareil a réussi les tests de compatibilité Android et peut exécuter en toute sécurité des applis de Google et de la boutique Play Store."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Cet appareil n\'a pas passé les tests de compatibilité d\'Android et peut être dangereux."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prévalence de la version"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Largement distribuée"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Inhabituelle"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Cette version est actuellement installée sur un grand nombre d\'appareils Android. Les versions largement distribuées sont vérifiées et moins susceptibles d\'être falsifiées."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Cette version est uniquement proposée sur un petit nombre d\'appareils du même type que le vôtre. Les versions non courantes sont plus susceptibles d\'être dangereuses. La mise à jour de votre appareil peut résoudre ce problème."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Programme d\'amorçage"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Verrouillé"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Déverrouillé"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Lorsque le programme d\'amorçage est verrouillé, seules les versions Android officielles et vérifiées peuvent être installées sur cet appareil."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Tant que le programme d\'amorçage est déverrouillé, des versions non officielles et potentiellement dangereuses peuvent être installées sur cet appareil. Pour verrouiller le programme d\'amorçage, suivez les instructions du fabricant de l\'appareil."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Accès racine"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restreint"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sans restriction"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"L\'accès racine restreint limite les dommages potentiels que les logiciels malveillants peuvent causer sur l\'appareil."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Un accès racine sans restriction expose votre appareil à de graves violations de sécurité et même à des dommages potentiels. Pour restreindre l\'accès racine, suivez les instructions du fabricant de l\'appareil."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Effectuer la vérification avec un autre appareil"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Le profil professionnel est géré par :"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Géré par <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ouvrir par défaut"</string>
@@ -4964,7 +4991,7 @@
     <string name="high_label" msgid="357503396626018487">"Élevée"</string>
     <string name="left_edge" msgid="1513576842959071849">"Bord gauche"</string>
     <string name="right_edge" msgid="1505309103265829121">"Bord droit"</string>
-    <string name="back_sensitivity_dialog_message" msgid="6638367716784103306">"Une sensibilité élevée pourrait interférer avec les gestes dans l\'appli le long des rebords de l\'écran."</string>
+    <string name="back_sensitivity_dialog_message" msgid="6638367716784103306">"Une sensibilité élevée pourrait interférer avec les gestes dans l\'appli le long des bords de l\'écran."</string>
     <string name="back_sensitivity_dialog_title" msgid="6153608904168908264">"Sensibilité du geste de retour"</string>
     <string name="gesture_settings_activity_title" msgid="1882463161833981820">"Navigation par gestes"</string>
     <string name="gesture_settings_button_description" msgid="7916105652019436751">"Paramètres de navigation par gestes"</string>
@@ -6257,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Autoriser l\'appli à découvrir les appareils d\'interface humaine (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Si vous autorisez l\'accès, des applis malveillantes peuvent reprogrammer vos HID pour compromettre votre système. Par exemple, les applis peuvent simuler les entrées au clavier ou à la souris pour contrôler votre système lorsqu\'il n\'est pas ouvert. Assurez-vous de faire confiance aux applis lorsque vous autorisez l\'accès."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, humain, accès, appareil"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Gérer personnalisation des périphériques"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Autoriser l\'appli à personnaliser le périphérique"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Cette autorisation permet à l\'appli de personnaliser les fonctionnalités des touches et des boutons des périphériques."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"clavier, souris, périphérique, personnalisation"</string>
 </resources>

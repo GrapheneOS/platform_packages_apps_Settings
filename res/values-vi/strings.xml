@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Khi đứng thẳng"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Khi đứng thẳng và đang sạc"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Đang bật/<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Bật / {dream_name} và {count,plural, =1{1 mục khác}other{# mục khác}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Đang tắt"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Thời điểm hiển thị"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Chế độ ánh sáng yếu"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Nhập lại mã PIN của SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Mã PIN không khớp. Xác nhận mã PIN mới của SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Mã PIN không đúng. Bạn còn # lần thử.}other{Mã PIN không đúng. Bạn còn # lần thử.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Nhập mã PIN của SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Khe cắm thẻ SIM thứ nhất"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Khe cắm thẻ SIM thứ hai"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Sử dụng <xliff:g id="CARRIER">%1$s</xliff:g> cho dữ liệu di động?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Bật giao diện tối cho thiết bị và các ứng dụng hỗ trợ giao diện tối"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Mở rộng"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Giao diện tối mở rộng"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Ứng dụng cá nhân"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Tự động áp dụng giao diện tối cho hầu hết các ứng dụng không hỗ trợ giao diện này, giúp cải thiện khả năng hỗ trợ tiếp cận"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Nếu bạn gặp vấn đề với chế độ Mở rộng, hãy dùng chế độ Tiêu chuẩn."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"buộc đảo ngược, đảo màu, độ tương phản"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"buộc đảo ngược, đảo màu, độ tương phản, đảo ngược thông minh"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"buộc đảo ngược, đảo màu, độ tương phản, đảo ngược thông minh, theo ứng dụng, ngoại lệ, ứng dụng riêng lẻ, chế độ tối cho ứng dụng"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Giao diện tối mở rộng"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Chế độ cài đặt giao diện tối mở rộng"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Mở chế độ cài đặt giao diện tối mở rộng"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, chế độ lái xe"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Thiết bị"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Thiết bị và phụ kiện"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Bàn di chuột, bàn phím, màn hình, âm thanh"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Độ sáng, màu sắc, giao diện tối, màn hình khoá, văn bản"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Độ sáng, màu sắc, giao diện tối, màn hình khoá, văn bản, cảm ứng"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Sự kiện"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Ứng dụng"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Các ứng dụng có thể làm gián đoạn"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Các ứng dụng được chọn"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Ứng dụng ưu tiên"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Không có"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Không ứng dụng nào có thể gây gián đoạn}=1{{app_1} có thể gây gián đoạn}=2{{app_1} và {app_2} có thể gây gián đoạn}=3{{app_1}, {app_2} và {app_3} có thể gây gián đoạn}other{{app_1}, {app_2} và # ứng dụng khác có thể gây gián đoạn}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (Công việc)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Khởi động lại"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Để sau"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Tìm hiểu thêm về chế độ Bảo vệ bộ nhớ nâng cao."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Thông tin chẩn đoán về hệ điều hành Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Xác thực bản dựng hệ điều hành"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"chẩn đoán, tính minh bạch, nhị phân"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Xác minh hệ điều hành Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Kiểm tra mức độ bảo mật của bản dựng thiết bị"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"xác minh, tính minh bạch, nhị phân"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Tính năng xác minh hệ điều hành Android sẽ kiểm tra để đảm bảo rằng thiết bị của bạn đang chạy một phiên bản Android chính thức và an toàn.\n\nĐể tăng cường bảo mật, bạn có thể dùng thiết bị thứ hai đáng tin cậy để thực hiện quy trình xác minh độc lập."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Không có thông tin."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Chứng nhận Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Đã được chứng nhận"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Chưa được chứng nhận"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Đã chứng nhận\n\nThiết bị này đã vượt qua bài kiểm tra khả năng tương thích với Android, đồng thời có thể chạy các ứng dụng của Google và Cửa hàng Play một cách an toàn."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Thiết bị này chưa vượt qua quy trình kiểm tra khả năng tương thích với Android và có thể không an toàn."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Mức độ phổ biến của bản dựng"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Được phân phối rộng rãi"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Không phổ biến"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Bản dựng này hiện được cài đặt trên một số lượng lớn thiết bị Android. Các bản dựng được phân phối rộng rãi sẽ được xác minh và ít có khả năng bị giả mạo hơn."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Bản dựng này chỉ có trên một số ít thiết bị cùng loại với thiết bị của bạn. Các bản dựng không phổ biến có nhiều khả năng không an toàn. Việc cập nhật thiết bị có thể khắc phục vấn đề này."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Trình tải khởi động"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Đã khoá"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Đã mở khoá"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Khi trình tải khởi động bị khoá, chỉ những bản dựng Android chính thức đã được xác minh mới có thể được cài đặt trên thiết bị này."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Khi trình tải khởi động được mở khoá, các bản dựng không chính thức và có khả năng gây nguy hiểm có thể được cài đặt trên thiết bị này. Để khoá trình tải khởi động, hãy làm theo hướng dẫn của nhà sản xuất thiết bị."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Quyền truy cập thư mục gốc"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Bị hạn chế"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Không hạn chế"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Quyền truy cập thư mục gốc bị hạn chế giúp giảm thiểu thiệt hại tiềm ẩn mà phần mềm độc hại có thể gây ra trên thiết bị."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Quyền truy cập thư mục gốc không bị hạn chế khiến thiết bị của bạn có nguy cơ bị vi phạm bảo mật nghiêm trọng và thậm chí có thể bị hư hỏng. Để hạn chế quyền truy cập thư mục gốc, hãy làm theo hướng dẫn của nhà sản xuất thiết bị."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Xác minh bằng một thiết bị khác"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Hồ sơ công việc này được quản lý bằng:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Quản lý bởi <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Mở theo mặc định"</string>
@@ -6257,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Cho phép ứng dụng khám phá các thiết bị có giao diện người dùng (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Nếu bạn cho phép truy cập, các ứng dụng độc hại có thể lập trình lại thiết bị có giao diện người dùng (HID) để xâm phạm hệ thống của bạn. Ví dụ: các ứng dụng có thể mô phỏng thao tác nhập bằng bàn phím hoặc chuột để điều khiển hệ thống khi hệ thống không mở. Hãy đảm bảo bạn tin tưởng các ứng dụng khi cấp quyền truy cập."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, người dùng, truy cập, thiết bị"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Quản lý chế độ tuỳ chỉnh thiết bị ngoại vi"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Cho phép ứng dụng tuỳ chỉnh thiết bị ngoại vi"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Quyền này cho phép ứng dụng tuỳ chỉnh chức năng của phím và nút trên thiết bị ngoại vi."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"bàn phím, chuột, thiết bị ngoại vi, tuỳ chỉnh"</string>
 </resources>

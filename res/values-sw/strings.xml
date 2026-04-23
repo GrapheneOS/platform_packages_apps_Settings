@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Wakati kiko wima"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Wakati kiko wima na kinachaji"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Imewashwa / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Kwenye / {dream_name} na {count,plural, =1{nyingine 1}other{nyingine #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Imezimwa"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Wakati wa kuonyesha"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Hali ya mwangaza hafifu"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Weka PIN ya SIM yako tena"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN hazilingani. Thibitisha PIN mpya ya SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN si sahihi. Umebakisha mara # ya kujaribu.}other{PIN si sahihi. Umebakisha mara # za kujaribu.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Weka PIN ya SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Nafasi ya SIM kadi ya kwanza"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Nafasi ya SIM kadi ya pili"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Ungependa kutumia <xliff:g id="CARRIER">%1$s</xliff:g> kwa ajili ya data ya mtandao wa simu?"</string>
@@ -2597,9 +2597,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Huwasha mandhari meusi katika programu na vifaa vyako vinavyotumia mandhari meusi"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Yaliyopanuliwa"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Mandhari meusi yaliyopanuliwa"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Programu mahususi"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Huweka mandhari meusi kiotomatiki kwenye programu nyingi zisizoyatumia, hali inayosaidia kuboresha ufikivu"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Iwapo utakumbana na matatizo kwenye chaguo lililopanuliwa, tumia chaguo la kawaida."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"ugeuzaji wa lazima, ugeuzaji rangi, utofautishaji"</string>
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"ugeuzaji wa lazima, ugeuzaji rangi, utofautishaji, ugeuzaji mahiri"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"ugeuzaji wa lazima, ugeuzaji rangi, utofautishaji, ugeuzaji mahiri, kwa kila programu, hali zisizofuata kanuni, programu mahususi, hali nyeusi kwenye programu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Mandhari meusi yaliyopanuliwa"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Mipangilio ya mandhari meusi yaliyopanuliwa"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Fungua mipangilio ya mandhari meusi yaliyopanuliwa"</string>
@@ -3628,7 +3630,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, hali ya kuendesha gari"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Kifaa"</string>
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Vifaa na vifuasi"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Padi ya kugusa, kibodi, skrini, sauti"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ung\'aavu, rangi, mandhari meusi, skrini iliyofungwa, maandishi"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ung\'aavu, rangi, mandhari meusi, skrini iliyofungwa, maandishi, mguso"</string>
@@ -4299,7 +4301,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Matukio"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Programu"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Programu zinazoweza kukatiza"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Programu zilizochaguliwa"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Programu za kipaumbele"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Hamna"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Hakuna programu zinazoweza kukatiza}=1{{app_1} inaweza kukatiza}=2{{app_1} na {app_2} zinaweza kukatiza}=3{{app_1}, {app_2} na {app_3} zinaweza kukatiza}other{{app_1}, {app_2} na nyingine # zinaweza kukatiza}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (Kazini)"</string>
@@ -4417,9 +4419,34 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Zima kisha uwashe"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Si sasa"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Pata maelezo zaidi kuhusu Ulinzi wa kumbukumbu wa hali ya juu."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Uchunguzi wa Mfumo wa Uendeshaji wa Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Kuthibitisha matoleo ya OS"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"uchunguzi, uwazi, mfumo wa jozi"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Uthibitishaji wa Mfumo wa Uendeshaji wa Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Kuangalia usalama wa toleo la kifaa chako"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"uthibitishaji, uwazi, mfumo wa jozi"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Uthibitishaji wa Mfumo wa Uendeshaji wa Android hukagua ili kuhakikisha kifaa chako kinatumia toleo rasmi na salama la Android.\n\nUnaweza kutumia kifaa cha pili unachokiamini kufanya uthibitishaji wa kujitegemea ili upate usalama wa ziada."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Hakuna maelezo yanayopatikana."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Cheti cha Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Umethibitishwa"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Haujathibitishwa"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Kimethibitishwa\n\nKifaa hiki kilifaulu jaribio la uoanifu wa Android na kinaweza kutekeleza programu kutoka Google na Duka la Google Play kwa usalama."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Kifaa hiki hakijafaulu jaribio la uoanifu wa Android na huenda si salama."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Ueneaji wa muundo"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Imesambazwa kote"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Si ya kawaida"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Kwa sasa toleo hili limewekwa kwenye vifaa vingi vya Android. Matoleo yaliyosambazwa sana yamethibitishwa na hayana uwezekano wa kuhitilafiana nayo."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Toleo hili linapatikana tu kwenye vifaa vichache vya aina sawa na kifaa chako. Miundo isiyo ya kawaida ina uwezekano mkubwa wa kuwa si salama. Unaweza kurekebisha tatizo hili kwa kusasisha kifaa chako."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Programu ya kuwasha mfumo wa uendeshaji"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Imefungwa"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Inaweza kutumia mitandao yote"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Wakati programu ya kuwasha mfumo wa uendeshaji imefungwa, matoleo rasmi na yaliyothibitishwa ya Android pekee ndiyo yanaweza kuwekwa kwenye kifaa hiki."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Wakati programu ya kuwasha mfumo wa uendeshaji unaweza kutumia mitandao yote, matoleo yasiyo rasmi na yanayoweza kuwa hatari yanaweza kuwekwa kwenye kifaa hiki. Fuata maagizo kutoka kwa mtengenezaji wa kifaa ili ufunge programu ya kuwasha mfumo wa uendeshaji."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Ufikiaji wenye idhini maalum ya kudhibitiwa"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Umedhibitiwa"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Haudhibitiwi"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ufikiaji wa kina unaodhibitiwa hupunguza uharibifu unaoweza kusababishwa na programu hasidi kwenye kifaa."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Ufikiaji wa kina usiodhibitiwa unaweza kuweka kifaa chako katika hatari ya matukio mabaya ya ukiukaji wa usalama na hata uharibifu unaoweza kutokea. Ili udhibiti ufikiaji wa mfumo wa uendeshaji, fuata maagizo kutoka kwa mtengenezaji wa kifaa."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Thibitisha ukitumia kifaa kingine"</string>
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Wasifu huu wa kazini unasimamiwa na:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Inasimamiwa na <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Fungua moja kwa moja"</string>
@@ -6257,12 +6284,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Ruhusu programu igundue vifaa vya kiolesura cha binadamu (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ukiruhusu ufikiaji, programu hasidi zinaweza kuratibu upya HID zako ili kuathiri mfumo wako. Kwa mfano, programu zinaweza kuiga uwekaji wa kibodi au kipanya chako ili kudhibiti mfumo wako wakati haujafunguliwa. Hakikisha kuwa unaziamini programu unaporuhusu ufikiaji."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, binadamu, ufikiaji, kifaa"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Dhibiti mapendeleo ya vifaa vya pembeni"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Ruhusu programu iweke mapendeleo ya kifaa cha pembeni"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Ruhusa hii inawezesha programu iwekee mapendeleo vipengele vya vitufe na vifaa vya pembeni."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"kibodi, kipanya, kifaa cha pembeni, kuweka mapendeleo"</string>
 </resources>

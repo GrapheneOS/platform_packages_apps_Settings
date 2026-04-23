@@ -1448,6 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"При изправено положение"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"При изправено положение и зареждане"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Вкл./<xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Вкл./{dream_name} и {count,plural, =1{още 1}other{още #}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Изкл."</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Кога да се показва"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Режим „Слаба светлина“"</string>
@@ -1527,8 +1528,7 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Въведете отново ПИН кода за SIM картата си"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"ПИН кодовете не съвпадат. Потвърдете новия ПИН код за SIM картата."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Грешен ПИН код. Остават # опит.}other{Грешен ПИН код. Остават # опита.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (919089742109201083) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Въведете ПИН кода за SIM картата"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Първи слот за SIM карта"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Втори слот за SIM карта"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Да се използва ли <xliff:g id="CARRIER">%1$s</xliff:g> за моб. данни?"</string>
@@ -2597,9 +2597,14 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Включва тъмната тема за устройството ви и приложенията, които я поддържат"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Разширена"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Разширена тъмна тема"</string>
+    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Автоматично прилага тъмната тема към повечето приложения, които не я поддържат, с цел подобряване на достъпността"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Ако имате проблеми с разширената опция, използвайте стандартната."</string>
-    <string name="keywords_expanded_dark_theme" msgid="8366925785183600306">"принудително инвертиране, инвертиране на цветовете, контраст"</string>
+    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
+    <skip />
+    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
+    <skip />
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Разширена тъмна тема"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Настройки за разширената тъмна тема"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Отваряне на настройките за разширената тъмна тема"</string>
@@ -3176,7 +3181,7 @@
     <string name="credential_using_for_wifi" msgid="6134471366188592845">"Използвате за <xliff:g id="SSID">%s</xliff:g>"</string>
     <string name="credential_for_wifi_in_use" msgid="7276290656840986618">"Инсталирано за Wi‑Fi (използва се)"</string>
     <string name="credentials_reset_hint" msgid="4054601857203464867">"Да се премахне ли цялото съдържание?"</string>
-    <string name="credentials_erased" msgid="9121052044566053345">"Хранилище с данни: изтрито."</string>
+    <string name="credentials_erased" msgid="9121052044566053345">"Хранилището с данни е изтрито."</string>
     <string name="credentials_not_erased" msgid="3611058412683184031">"Хран. за идент. данни не можа да бъде изтрито."</string>
     <string name="usage_access_title" msgid="8784394396356369568">"Прилож. с достъп до данните за употр. на прил."</string>
     <string name="ca_certificate" msgid="3076484307693855611">"Сертификат от сертифиц. орган"</string>
@@ -3628,7 +3633,8 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, режим за шофиране"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <string name="device_dashboard_title" msgid="1176311605407079643">"Устройство"</string>
+    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
+    <skip />
     <string name="device_dashboard_summary" msgid="534835339280267939">"Сензорен панел, клавиатура, екран, звук"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Яркост, цвят, тъмна тема, заключен екран, текст"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Яркост, цвят, тъмна тема, заключен екран, текст, докосване"</string>
@@ -4299,7 +4305,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Събития"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Приложения"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Приложения, които могат да прекъсват режима"</string>
-    <string name="zen_mode_apps_priority_apps" msgid="7386196048313716076">"Избрани приложения"</string>
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Приложения с приоритет"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Никои"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Нито едно приложение не може да прекъсва режима}=1{{app_1} може да прекъсва режима}=2{{app_1} и {app_2} могат да прекъсват режима}=3{{app_1}, {app_2} и {app_3} могат да прекъсват режима}other{{app_1}, {app_2} и още # могат да прекъсват режима}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (служ.)"</string>
@@ -4417,9 +4423,60 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Рестартиране"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не сега"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Научете повече за разширената защита на паметта."</string>
-    <string name="binary_transparency_title" msgid="8669346926803868809">"Диагностика на операционната система Android"</string>
-    <string name="binary_transparency_summary" msgid="6556263563122917101">"Потвърждаване на компилациите на операционната система"</string>
-    <string name="keywords_binary_transparency" msgid="4628341524132968893">"диагностика, прозрачност, двоичен код"</string>
+    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
+    <skip />
+    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
+    <skip />
+    <!-- no translation found for abt_about_app (3992467552225931416) -->
+    <skip />
+    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
+    <skip />
+    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
+    <skip />
+    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
+    <skip />
+    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Този служебен потребителски профил се управлява от:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управлява се от <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Отваряне по подразбиране"</string>
@@ -6257,12 +6314,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Разрешаване на приложението да открива периферни въвеждащи устройства (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ако разрешите достъп, злонамерените приложения може да препрограмират вашите HID, за да компрометират системата ви. Например приложенията биха могли да симулират въведените от вас данни с клавиатурата или мишката, за да контролират системата ви, когато не е отворена. Предоставяйте достъп само на приложения, на които имате доверие."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, човек, периферно, устройство"</string>
-    <!-- no translation found for peripheral_customization_page_title (1529010382394832026) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (3558582520906359512) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4600202541444047126) -->
-    <skip />
-    <!-- no translation found for keywords_peripheral_customization (5413413142933738281) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Управл. на персонал. на периферните у-ва"</string>
+    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Разрешаване на приложението да персонализира периферното устройство"</string>
+    <string name="peripheral_customization_description" msgid="4600202541444047126">"Това разрешение позволява на приложението да персонализира функционалностите на клавишите и бутоните на периферните устройства."</string>
+    <string name="keywords_peripheral_customization" msgid="5413413142933738281">"клавиатура, мишка, периферно устройство, персонализиране"</string>
 </resources>
