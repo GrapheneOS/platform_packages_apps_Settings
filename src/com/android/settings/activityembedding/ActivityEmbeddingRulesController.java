@@ -21,17 +21,14 @@ import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
-import android.graphics.Rect;
 import android.util.FeatureFlagUtils;
 import android.util.Log;
 
-import androidx.annotation.VisibleForTesting;
 import androidx.window.embedding.ActivityFilter;
 import androidx.window.embedding.ActivityRule;
 import androidx.window.embedding.EmbeddingAspectRatio;
 import androidx.window.embedding.RuleController;
 import androidx.window.embedding.SplitAttributes;
-import androidx.window.embedding.SplitController;
 import androidx.window.embedding.SplitPairFilter;
 import androidx.window.embedding.SplitPairRule;
 import androidx.window.embedding.SplitPlaceholderRule;
@@ -90,10 +87,6 @@ public class ActivityEmbeddingRulesController {
         registerHomepagePlaceholderRule();
 
         registerAlwaysExpandRule();
-
-        if (ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(mContext)) {
-            registerSplitAttributesCalculator();
-        }
     }
 
     /** Register a SplitPairRule for 2-pane. */
@@ -291,53 +284,6 @@ public class ActivityEmbeddingRulesController {
         ActivityRule activityRule = new ActivityRule.Builder(activityFilters).setAlwaysExpand(true)
                 .build();
         mRuleController.addRule(activityRule);
-    }
-
-    private void registerSplitAttributesCalculator() {
-        SplitController.getInstance(mContext).setSplitAttributesCalculator(params -> {
-            Rect bounds = params.getParentWindowMetrics().getBounds();
-            float density = mContext.getResources().getDisplayMetrics().density;
-            float windowWidthDp = bounds.width() / density;
-            float defaultRatio = ActivityEmbeddingUtils.getSplitRatio(mContext);
-            int maxPrimaryPaneWidthDp = ActivityEmbeddingUtils.getPrimaryPaneMaxWidthDp(mContext);
-
-            return calculateSplitAttributes(
-                    params.getDefaultSplitAttributes(),
-                    params.areDefaultConstraintsSatisfied(),
-                    windowWidthDp,
-                    defaultRatio,
-                    maxPrimaryPaneWidthDp);
-        });
-    }
-
-    @VisibleForTesting
-    SplitAttributes calculateSplitAttributes(
-            SplitAttributes defaultAttributes,
-            boolean areDefaultConstraintsSatisfied,
-            float windowWidthDp,
-            float defaultRatio,
-            int maxPrimaryPaneWidthDp) {
-
-        if (!areDefaultConstraintsSatisfied) {
-            return new SplitAttributes.Builder(defaultAttributes)
-                    .setSplitType(SplitAttributes.SplitType.SPLIT_TYPE_EXPAND)
-                    .build();
-        }
-
-        float expectedRatio = defaultRatio;
-        float primaryPaneWidthDp = windowWidthDp * defaultRatio;
-
-        if (primaryPaneWidthDp > maxPrimaryPaneWidthDp) {
-            expectedRatio = maxPrimaryPaneWidthDp / windowWidthDp;
-        }
-
-        if (expectedRatio == defaultRatio) {
-            return defaultAttributes;
-        }
-
-        return new SplitAttributes.Builder(defaultAttributes)
-                .setSplitType(SplitAttributes.SplitType.ratio(expectedRatio))
-                .build();
     }
 
     private static void addActivityFilter(Set<ActivityFilter> activityFilters, Intent intent) {
