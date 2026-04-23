@@ -24,10 +24,10 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothProfile;
 import android.content.Context;
 import android.content.DialogInterface;
-import android.content.pm.ActivityInfo;
-import android.content.pm.PackageInfo;
+import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManager.NameNotFoundException;
+import android.content.pm.ResolveInfo;
 import android.os.SystemProperties;
 import android.os.UserHandle;
 import android.provider.Settings;
@@ -215,44 +215,45 @@ public final class Utils {
                 == 1;
     }
 
-    /** Returns the Bluetooth Package name */
+    /**
+     * Returns the Bluetooth Package name.
+     *
+     * <p>This method queries the system user (User 0) to ensure it finds the Bluetooth package,
+     * which is guaranteed to be installed there, even on devices with Headless System User Mode. To
+     * avoid crashes where the calling package (e.g., Settings) might not be available for the
+     * system user, it creates a context for the "android" package instead.
+     *
+     * <p>It uses intent resolution for {@code android.bluetooth.IAdapter} to find the package,
+     * which is more efficient and robust than iterating over activities.
+     *
+     * @param context The context of the calling application.
+     * @return The package name of the Bluetooth application.
+     * @throws NameNotFoundException If the Bluetooth package cannot be found.
+     */
     public static String findBluetoothPackageName(Context context) throws NameNotFoundException {
-        // this activity will always be in the package where the rest of Bluetooth lives
-        final String sentinelActivity = "com.android.bluetooth.opp.BluetoothOppLauncherActivity";
-        PackageManager packageManager =
-                context.createContextAsUser(UserHandle.SYSTEM, 0).getPackageManager();
+        // Create a context for the "android" package on User 0.
+        // This avoids looking for com.android.settings on User 0, preventing the crash,
+        // while still allowing us to query User 0 where Bluetooth is guaranteed to be.
+        Context systemUserContext =
+                context.createPackageContextAsUser("android", 0, UserHandle.SYSTEM);
+        PackageManager packageManager = systemUserContext.getPackageManager();
+
+        Intent intent = new Intent("android.bluetooth.IAdapter");
+
+        // The Bluetooth UID is shared by a very limited number of packages.
+        // We can optimize the resolveService lookup by only considering those packages.
         String[] allPackages = packageManager.getPackagesForUid(BLUETOOTH_UID);
-        String matchedPackage = null;
-        for (String candidatePackage : allPackages) {
-            PackageInfo packageInfo;
-            try {
-                packageInfo =
-                        packageManager.getPackageInfo(
-                                candidatePackage,
-                                PackageManager.GET_ACTIVITIES
-                                        | PackageManager.MATCH_ANY_USER
-                                        | PackageManager.MATCH_UNINSTALLED_PACKAGES
-                                        | PackageManager.MATCH_DISABLED_COMPONENTS);
-            } catch (NameNotFoundException e) {
-                // rethrow
-                throw e;
-            }
-            if (packageInfo.activities == null) {
-                continue;
-            }
-            for (ActivityInfo activity : packageInfo.activities) {
-                if (sentinelActivity.equals(activity.name)) {
-                    if (matchedPackage == null) {
-                        matchedPackage = candidatePackage;
-                    } else {
-                        throw new NameNotFoundException("multiple main bluetooth packages found");
-                    }
-                }
-            }
+        if (allPackages != null && allPackages.length == 1) {
+            intent.setPackage(allPackages[0]);
         }
-        if (matchedPackage != null) {
-            return matchedPackage;
+
+        ResolveInfo resolveInfo =
+                packageManager.resolveService(intent, PackageManager.MATCH_SYSTEM_ONLY);
+
+        if (resolveInfo != null && resolveInfo.serviceInfo != null) {
+            return resolveInfo.serviceInfo.packageName;
         }
+
         throw new NameNotFoundException("Could not find main bluetooth package");
     }
 
