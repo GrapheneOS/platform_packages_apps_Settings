@@ -26,6 +26,7 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.extractSafety
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.ApiPreconditions
+import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledForUser
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
@@ -41,50 +42,50 @@ import kotlinx.coroutines.runBlocking
  * Generic exception thrown if the preconditions of a get/set operation made through the ApiTester
  * failed.
  */
-open class FailedPreconditionException : Exception()
+open class FailedPreconditionException(reason: String) : Exception(reason)
 
 /**
  * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
  * failed due to a missing permission restriction, or if the context the ApiTester instance is
  * running in lacks the required permissions to execute the get/set operation.
  */
-class MissingPermissionException(val reason: String) : FailedPreconditionException()
+class MissingPermissionException(reason: String) : FailedPreconditionException(reason)
 
 /**
  * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
  * failed due to an enterprise restriction.
  */
-class EnterpriseRestrictionException(val reason: String) : FailedPreconditionException()
+class EnterpriseRestrictionException(reason: String) : FailedPreconditionException(reason)
 
 /**
  * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
  * failed due to a hardware unsupported restriction.
  */
-class HardwareUnsupportedException(val reason: String) : FailedPreconditionException()
+class HardwareUnsupportedException(reason: String) : FailedPreconditionException(reason)
 
 /**
  * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
  * failed due to an invalid state of another preference.
  */
-class InvalidPreferenceException(val reason: String) : FailedPreconditionException()
+class InvalidPreferenceException(reason: String) : FailedPreconditionException(reason)
 
 /**
  * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
  * failed due to a regional restriction.
  */
-class RegionalRestrictionException(val reason: String) : FailedPreconditionException()
+class RegionalRestrictionException(reason: String) : FailedPreconditionException(reason)
 
 /**
  * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
  * failed due to being disabled by device configuration.
  */
-class DisabledByDeviceConfigurationException(val reason: String) : FailedPreconditionException()
+class DisabledByDeviceConfigurationException(reason: String) : FailedPreconditionException(reason)
 
 /**
  * This exception is thrown if the preconditions for a get/set operation made through the ApiTester
  * failed due to being disabled for the user.
  */
-class DisabledForUserException(val reason: String) : FailedPreconditionException()
+class DisabledForUserException(reason: String) : FailedPreconditionException(reason)
 
 /**
  * This exception is thrown if there is a set operation about to be performed on a preference with
@@ -96,7 +97,7 @@ class CannotSetException : Exception()
  * This exception is thrown if there is a value in the get/set operation that does not respect the
  * type of the associated preference.
  */
-class InvalidValueException(val reason: String) : Exception()
+class InvalidValueException(reason: String) : Exception(reason)
 
 /**
  * Exception thrown when a get/set operation is called on a preference that is not available due to
@@ -223,22 +224,18 @@ class ApiTester(
     }
 
     private fun dealWithPreconditionResult(result: ApiPreconditions) {
-        if (result is Allowed) {
-            return
-        } else if (result is DisabledByDeviceConfiguration) {
-            throw DisabledByDeviceConfigurationException(result.getReason(context))
-        } else if (result is DisabledForUser) {
-            throw DisabledForUserException(result.getReason(context))
-        } else if (result is EnterpriseRestriction) {
-            throw EnterpriseRestrictionException(result.getReason(context))
-        } else if (result is HardwareUnsupported) {
-            throw HardwareUnsupportedException(result.getReason(context))
-        } else if (result is InvalidPreference) {
-            throw InvalidPreferenceException(result.getReason(context))
-        } else if (result is RegionalRestriction) {
-            throw RegionalRestrictionException(result.getReason(context))
+        when (result) {
+            is Allowed -> return
+            is DisabledByDeviceConfiguration ->
+                throw DisabledByDeviceConfigurationException(result.getReason(context))
+            is DisabledForUser -> throw DisabledForUserException(result.getReason(context))
+            is EnterpriseRestriction ->
+                throw EnterpriseRestrictionException(result.getReason(context))
+            is HardwareUnsupported -> throw HardwareUnsupportedException(result.getReason(context))
+            is InvalidPreference -> throw InvalidPreferenceException(result.getReason(context))
+            is RegionalRestriction -> throw RegionalRestrictionException(result.getReason(context))
+            is Custom -> throw FailedPreconditionException(result.getReason(context))
         }
-        throw FailedPreconditionException()
     }
 
     private suspend fun <V : Any> checkPotentialFiniteValue(

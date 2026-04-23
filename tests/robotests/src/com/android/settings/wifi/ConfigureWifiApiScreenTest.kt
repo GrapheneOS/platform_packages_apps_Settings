@@ -230,7 +230,8 @@ class ConfigureWifiApiScreenTest {
             assertFailsWith<HardwareUnsupportedException> {
                 tester.set("wifi_allow_wep_networks", true)
             }
-        assertThat(e.reason)
+        assertThat(e)
+            .hasMessageThat()
             .contains(context.getString(R.string.wifi_allow_wep_networks_precondition))
     }
 
@@ -303,7 +304,8 @@ class ConfigureWifiApiScreenTest {
             assertFailsWith<InvalidPreferenceException> {
                 tester.set("wifi_allow_wep_networks", false)
             }
-        assertThat(e.reason)
+        assertThat(e)
+            .hasMessageThat()
             .contains(context.getString(R.string.wifi_allow_wep_networks_set_invalid_preference))
     }
 }

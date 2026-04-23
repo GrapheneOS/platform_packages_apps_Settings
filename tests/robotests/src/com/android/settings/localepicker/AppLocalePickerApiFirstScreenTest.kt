@@ -81,8 +81,8 @@ import org.robolectric.shadows.ShadowLocaleManager
 class AppLocalePickerApiFirstScreenTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
     private lateinit var tester: ApiTester
-    private val resources =
-        mock<Resources> {
+    private val resources: Resources =
+        spy(ApplicationProvider.getApplicationContext<Context>().resources) {
             on { getStringArray(R.array.config_hideWhenDisabled_packageNames) } doReturn
                 emptyArray()
         }
@@ -159,12 +159,8 @@ class AppLocalePickerApiFirstScreenTest {
     fun getAppLanguage_returnsCurrentLocale() {
         setDisplayLocaleUi(true)
         packageManager.stub {
-            on {
-                getInstalledApplicationsAsUser(
-                    any<ApplicationInfoFlags>(),
-                    anyInt()
-                )
-            } doReturn listOf(CHROME_APP, CLOCK_APP)
+            on { getInstalledApplicationsAsUser(any<ApplicationInfoFlags>(), anyInt()) } doReturn
+                listOf(CHROME_APP, CLOCK_APP)
         }
 
         val currentLocaleInfo = mock<LocaleStore.LocaleInfo>()
@@ -187,12 +183,8 @@ class AppLocalePickerApiFirstScreenTest {
     fun setAppLanguage_setOtherLocale_isSet() {
         setDisplayLocaleUi(true)
         packageManager.stub {
-            on {
-                getInstalledApplicationsAsUser(
-                    any<ApplicationInfoFlags>(),
-                    anyInt()
-                )
-            } doReturn listOf(CHROME_APP, CLOCK_APP)
+            on { getInstalledApplicationsAsUser(any<ApplicationInfoFlags>(), anyInt()) } doReturn
+                listOf(CHROME_APP, CLOCK_APP)
         }
 
         val currentLocaleInfo = mock<LocaleStore.LocaleInfo>()

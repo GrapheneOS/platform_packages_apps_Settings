@@ -28,17 +28,16 @@ import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q3
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.HardwareUnsupportedException
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import kotlin.test.assertFailsWith
 
 @RunWith(AndroidJUnit4::class)
 class EthernetScreenTest {
-    @get:Rule
-    val setFlagsRule = SetFlagsRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private lateinit var context: Context
     private lateinit var tester: ApiTester
@@ -84,22 +83,18 @@ class EthernetScreenTest {
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3, FLAG_ETHERNET_SETTINGS)
     fun getLaunchIntent_noEthernetInterface_throwsHardwareUnsupportedException() {
-        EthernetTrackerImpl.getInstance(context).onInterfaceStateChanged(
-            "eth0", EthernetManager.STATE_ABSENT, 0, null
-        )
+        EthernetTrackerImpl.getInstance(context)
+            .onInterfaceStateChanged("eth0", EthernetManager.STATE_ABSENT, 0, null)
 
-        val exception = assertFailsWith<HardwareUnsupportedException> {
-            tester.getLaunchIntent()
-        }
-        assertThat(exception.reason).isEqualTo("No Ethernet interface detected")
+        val exception = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
+        assertThat(exception).hasMessageThat().isEqualTo("No Ethernet interface detected")
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3, FLAG_ETHERNET_SETTINGS)
     fun getLaunchIntent_hasEthernetInterface_returnsIntent() {
-        EthernetTrackerImpl.getInstance(context).onInterfaceStateChanged(
-            "eth0", EthernetManager.STATE_LINK_UP, 0, null
-        )
+        EthernetTrackerImpl.getInstance(context)
+            .onInterfaceStateChanged("eth0", EthernetManager.STATE_LINK_UP, 0, null)
 
         val intent = tester.getLaunchIntent()
 

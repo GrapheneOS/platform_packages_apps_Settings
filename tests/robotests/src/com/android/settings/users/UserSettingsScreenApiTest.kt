@@ -91,7 +91,9 @@ class UserSettingsScreenApiTest {
         shadowUserManager.setSupportsMultipleUsers(false)
 
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
-        assertThat(failure.reason).isEqualTo("This device does not support multiuser feature.")
+        assertThat(failure)
+            .hasMessageThat()
+            .isEqualTo("This device does not support multiuser feature.")
     }
 
     @Test
