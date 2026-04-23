@@ -7067,6 +7067,8 @@
     <string name="battery_full_charge_last">Full charge lasts about</string>
     <!-- Description for text in battery footer. [CHAR LIMIT=NONE] -->
     <string name="battery_footer_summary">Remaining battery life is approximate and can change based on usage</string>
+    <!-- Battery remaining with day of week [CHAR LIMIT=NONE] -->
+    <string name="battery_remaining_with_day_of_week"><xliff:g id="remaining_time" example="Until 6:00 AM">%1$s</xliff:g> <xliff:g id="day_of_week" example="Tue">%2$s</xliff:g></string>
     <!-- Title for battery usage amount by this app. [CHAR LIMIT=80] -->
     <string name="battery_detail_power_usage">Battery usage</string>
 
