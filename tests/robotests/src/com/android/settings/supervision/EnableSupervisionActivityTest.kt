@@ -115,7 +115,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_callerAcquiredSupervisionRole_EnablesSupervision() = runBlocking {
+    fun onCreate_callerAcquiredSupervisionRole_enablesSupervision() = runBlocking {
         whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
 
         mActivityController.setup()
@@ -133,7 +133,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_callerDoesNotAcquireSupervisionRole_DoesNotEnableSupervision() = runBlocking {
+    fun onCreate_callerDoesNotAcquireSupervisionRole_doesNotEnableSupervision() = runBlocking {
         whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
 
         mActivityController.setup()
@@ -150,7 +150,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun canSkipUserConfirmation_NotSystemSupervisionHolderAndIsProfileOwner_flagOn_DoesNotSkipUserConfirmation() =
+    fun canSkipUserConfirmation_notSystemSupervisionHolderAndIsProfileOwner_flagOn_doesNotSkipUserConfirmation() =
         runBlocking {
             whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
             whenever(mockRoleManager.getRoleHolders(RoleManager.ROLE_SYSTEM_SUPERVISION))
@@ -164,7 +164,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun canSkipUserConfirmation_SystemSupervisionHolderAndIsProfileOwner_flagOn_SkipsUserConfirmation() =
+    fun canSkipUserConfirmation_systemSupervisionHolderAndIsProfileOwner_flagOn_skipsUserConfirmation() =
         runBlocking {
             whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
             whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
@@ -177,7 +177,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun canSkipUserConfirmation_SystemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_flagOn_DoesNotSkipUserConfirmation() =
+    fun canSkipUserConfirmation_systemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_flagOn_doesNotSkipUserConfirmation() =
         runBlocking {
             whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
             whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
@@ -191,7 +191,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_SystemSupervisionHolderAndIsProfileOwnerAndUserSetupComplete_SkipsUserConfirmation() =
+    fun onCreate_systemSupervisionHolderAndIsProfileOwnerAndUserSetupComplete_skipsUserConfirmation() =
         runBlocking {
             whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
             whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
@@ -216,7 +216,7 @@ class EnableSupervisionActivityTest {
 
     @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
-    fun onCreate_SystemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_SkipsUserConfirmation() =
+    fun onCreate_systemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_skipsUserConfirmation() =
         runBlocking {
             whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
             whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
