@@ -86,7 +86,11 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
 
     private val externalApprovalResultLauncher =
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-            onResultCode(result.resultCode)
+            if (Flags.forwardAlternativeApprovalActivitiesResultData()) {
+                onResultCode(result.resultCode, result.data)
+            } else {
+                onResultCode(result.resultCode)
+            }
         }
 
     private val userStateChangeReceiver =
@@ -156,7 +160,16 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                         ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_CODE,
                         RESULT_CANCELED,
                     )
-                onResultCode(resultCode)
+                if (Flags.forwardAlternativeApprovalActivitiesResultData()) {
+                    val resultData =
+                        bundle.getParcelable(
+                            ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_DATA,
+                            Intent::class.java,
+                        )
+                    onResultCode(resultCode, resultData)
+                } else {
+                    onResultCode(resultCode)
+                }
             }
         }
     }
@@ -402,7 +415,7 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
         getResultLauncher.launch(intent)
     }
 
-    private fun setSuccessfulAuthenticationResultAndFinish() {
+    private fun setSuccessfulAuthenticationResultAndFinish(resultData: Intent? = null) {
         if (Flags.enableSupervisionSettingsSessionUpdates()) {
             val sessionsRepository =
                 SupervisionSessionController.getInstance(this@ConfirmSupervisionCredentialsActivity)
@@ -412,15 +425,23 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                 SupervisionAuthController.getInstance(this@ConfirmSupervisionCredentialsActivity)
             authController.startSession(taskId)
         }
-        setResult(RESULT_OK)
+        if (Flags.forwardAlternativeApprovalActivitiesResultData() && resultData != null) {
+            setResult(RESULT_OK, resultData)
+        } else {
+            setResult(RESULT_OK)
+        }
         finish()
     }
 
-    private fun onResultCode(resultCode: Int) {
+    private fun onResultCode(resultCode: Int, resultData: Intent? = null) {
         if (resultCode == RESULT_OK) {
-            setSuccessfulAuthenticationResultAndFinish()
+            setSuccessfulAuthenticationResultAndFinish(resultData)
         } else {
-            setResult(RESULT_CANCELED)
+            if (Flags.forwardAlternativeApprovalActivitiesResultData() && resultData != null) {
+                setResult(RESULT_CANCELED, resultData)
+            } else {
+                setResult(RESULT_CANCELED)
+            }
             finish()
         }
     }

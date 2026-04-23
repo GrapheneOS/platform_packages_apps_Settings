@@ -308,7 +308,8 @@ class ConfirmSupervisionCredentialsActivityTest {
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
     )
-    fun onCreate_noSupervisingCredential_oneApprovalMethod_launchesMethodAndHandlesResult() {
+    @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
+    fun onCreate_noSupervisingCredential_oneApprovalMethod_launchesMethodAndHandlesResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
         val resolveInfo = createApprovalResolveInfo("com.example.approval", "ApprovalActivity")
         whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
@@ -322,10 +323,50 @@ class ConfirmSupervisionCredentialsActivityTest {
             .isEqualTo(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL)
         assertThat(nextActivity.component?.className).isEqualTo("ApprovalActivity")
 
-        shadowActivity.receiveResult(nextActivity, Activity.RESULT_OK, null)
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        shadowActivity.receiveResult(nextActivity, Activity.RESULT_OK, resultData)
 
         assertThat(mActivity.isFinishing).isTrue()
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNull()
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
+    )
+    fun onCreate_noSupervisingCredential_oneApprovalMethod_launchesMethodAndHandlesResultCodeAndData() {
+        setupDefaultMocks(isDeviceSecure = false)
+        val resolveInfo = createApprovalResolveInfo("com.example.approval", "ApprovalActivity")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(resolveInfo))
+
+        mActivityController.setup()
+
+        assertThat(mActivity.isFinishing).isFalse()
+        val nextActivity = shadowActivity.nextStartedActivity
+        assertThat(nextActivity.action)
+            .isEqualTo(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL)
+        assertThat(nextActivity.component?.className).isEqualTo("ApprovalActivity")
+
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        shadowActivity.receiveResult(nextActivity, Activity.RESULT_OK, resultData)
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNotNull()
+        assertThat(shadowActivity.resultIntent.getStringExtra(extraKey)).isEqualTo(extraValue)
         assertThat(
                 SupervisionSessionController.getInstance(context)
                     .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
@@ -359,8 +400,9 @@ class ConfirmSupervisionCredentialsActivityTest {
     @EnableFlags(
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
     )
-    fun onCreate_noSupervisingCredential_oneApprovalMethod_handlingFailureResult() {
+    fun onCreate_noSupervisingCredential_oneApprovalMethod_handlingFailureResultCodeAndData() {
         setupDefaultMocks(isDeviceSecure = false)
         val resolveInfo = createApprovalResolveInfo("com.example.approval", "ApprovalActivity")
         whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
@@ -371,10 +413,47 @@ class ConfirmSupervisionCredentialsActivityTest {
         val nextActivity = shadowActivity.nextStartedActivity
         assertThat(nextActivity).isNotNull()
 
-        shadowActivity.receiveResult(nextActivity, Activity.RESULT_CANCELED, null)
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        shadowActivity.receiveResult(nextActivity, Activity.RESULT_CANCELED, resultData)
 
         assertThat(mActivity.isFinishing).isTrue()
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+        assertThat(shadowActivity.resultIntent).isNotNull()
+        assertThat(shadowActivity.resultIntent.getStringExtra(extraKey)).isEqualTo(extraValue)
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
+            .isFalse()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
+    fun onCreate_noSupervisingCredential_oneApprovalMethod_handlingFailureResultCode() {
+        setupDefaultMocks(isDeviceSecure = false)
+        val resolveInfo = createApprovalResolveInfo("com.example.approval", "ApprovalActivity")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(resolveInfo))
+
+        mActivityController.setup()
+
+        val nextActivity = shadowActivity.nextStartedActivity
+        assertThat(nextActivity).isNotNull()
+
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        shadowActivity.receiveResult(nextActivity, Activity.RESULT_CANCELED, resultData)
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+        assertThat(shadowActivity.resultIntent).isNull()
         assertThat(
                 SupervisionSessionController.getInstance(context)
                     .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
@@ -384,7 +463,8 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResult() {
+    @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
+    fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
         val resolveInfo1 =
             createApprovalResolveInfo("com.example.approval", "ApprovalActivity1", "method 1")
@@ -400,11 +480,18 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(dialog).isInstanceOf(ApprovalMethodChooserDialogFragment::class.java)
         assertThat(dialog?.isAdded).isTrue()
 
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
         val resultBundle =
             Bundle().apply {
                 putInt(
                     ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_CODE,
                     Activity.RESULT_OK,
+                )
+                putParcelable(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_DATA,
+                    resultData,
                 )
             }
         setupDashboardAsRunningTask()
@@ -415,6 +502,56 @@ class ConfirmSupervisionCredentialsActivityTest {
 
         assertThat(mActivity.isFinishing).isTrue()
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNull()
+        assertThat(SupervisionAuthController.getInstance(context).isSessionActive(mActivity.taskId))
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
+    )
+    fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResultCodeAndData() {
+        setupDefaultMocks(isDeviceSecure = false)
+        val resolveInfo1 =
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity1", "method 1")
+        val resolveInfo2 =
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity2", "method 2")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(resolveInfo1, resolveInfo2))
+
+        mActivityController.setup()
+
+        assertThat(mActivity.isFinishing).isFalse()
+        val dialog = mActivity.supportFragmentManager.findFragmentByTag("ApprovalMethodChooser")
+        assertThat(dialog).isInstanceOf(ApprovalMethodChooserDialogFragment::class.java)
+        assertThat(dialog?.isAdded).isTrue()
+
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        val resultBundle =
+            Bundle().apply {
+                putInt(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_CODE,
+                    Activity.RESULT_OK,
+                )
+                putParcelable(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_DATA,
+                    resultData,
+                )
+            }
+        setupDashboardAsRunningTask()
+        mActivity.supportFragmentManager.setFragmentResult(
+            ApprovalMethodChooserDialogFragment.REQUEST_KEY_APPROVAL_RESULT,
+            resultBundle,
+        )
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNotNull()
+        assertThat(shadowActivity.resultIntent.getStringExtra(extraKey)).isEqualTo(extraValue)
         assertThat(SupervisionAuthController.getInstance(context).isSessionActive(mActivity.taskId))
             .isTrue()
     }
@@ -454,7 +591,8 @@ class ConfirmSupervisionCredentialsActivityTest {
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
     )
-    fun onCreate_noSupervisingCredential_multipleApprovalMethods_handlingFailureResult() {
+    @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
+    fun onCreate_noSupervisingCredential_multipleApprovalMethods_handlingFailureResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
         val resolveInfo1 = createApprovalResolveInfo("com.example.approval", "ApprovalActivity1")
         val resolveInfo2 = createApprovalResolveInfo("com.example.approval", "ApprovalActivity2")
@@ -463,11 +601,18 @@ class ConfirmSupervisionCredentialsActivityTest {
 
         mActivityController.setup()
 
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
         val resultBundle =
             Bundle().apply {
                 putInt(
                     ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_CODE,
                     Activity.RESULT_CANCELED,
+                )
+                putParcelable(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_DATA,
+                    resultData,
                 )
             }
         mActivity.supportFragmentManager.setFragmentResult(
@@ -477,6 +622,52 @@ class ConfirmSupervisionCredentialsActivityTest {
 
         assertThat(mActivity.isFinishing).isTrue()
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+        assertThat(shadowActivity.resultIntent).isNull()
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
+            .isFalse()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
+    )
+    fun onCreate_noSupervisingCredential_multipleApprovalMethods_handlingFailureResultCodeAndData() {
+        setupDefaultMocks(isDeviceSecure = false)
+        val resolveInfo1 = createApprovalResolveInfo("com.example.approval", "ApprovalActivity1")
+        val resolveInfo2 = createApprovalResolveInfo("com.example.approval", "ApprovalActivity2")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(resolveInfo1, resolveInfo2))
+
+        mActivityController.setup()
+
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        val resultBundle =
+            Bundle().apply {
+                putInt(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_CODE,
+                    Activity.RESULT_CANCELED,
+                )
+                putParcelable(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_DATA,
+                    resultData,
+                )
+            }
+        mActivity.supportFragmentManager.setFragmentResult(
+            ApprovalMethodChooserDialogFragment.REQUEST_KEY_APPROVAL_RESULT,
+            resultBundle,
+        )
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+        assertThat(shadowActivity.resultIntent).isNotNull()
+        assertThat(shadowActivity.resultIntent.getStringExtra(extraKey)).isEqualTo(extraValue)
         assertThat(
                 SupervisionSessionController.getInstance(context)
                     .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
@@ -690,6 +881,7 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
+    @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
     fun getBiometricPrompt_withApprovalMethods_showsFallbackOptions() {
         setupDefaultMocks()
         val activityInfo1 =
@@ -738,6 +930,78 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(startedActivity.action)
             .isEqualTo(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL)
         assertThat(startedActivity.extras?.getBoolean("key_boolean")).isTrue()
+
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        shadowActivity.receiveResult(startedActivity, Activity.RESULT_OK, resultData)
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNull()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
+    )
+    fun getBiometricPrompt_withApprovalMethods_showsFallbackOptionsAndForwardResultData() {
+        setupDefaultMocks()
+        val activityInfo1 =
+            ActivityInfo().apply {
+                packageName = "pkg"
+                name = "Activity1"
+            }
+        val resolveInfo1 =
+            ResolveInfo().apply {
+                activityInfo = activityInfo1
+                nonLocalizedLabel = "Method 1"
+            }
+        val activityInfo2 =
+            ActivityInfo().apply {
+                packageName = "pkg"
+                name = "Activity2"
+            }
+        val resolveInfo2 =
+            ResolveInfo().apply {
+                activityInfo = activityInfo2
+                nonLocalizedLabel = "Method 2"
+            }
+        val approvalMethods = listOf(resolveInfo1, resolveInfo2)
+        val componentName = ComponentName("pkg", "test")
+        val extras = Bundle().apply { putBoolean("key_boolean", true) }
+        val intentWithExtras = Intent().putExtras(extras)
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(approvalMethods)
+        setUpActivity(forceConfirm = false, intent = intentWithExtras)
+        mActivityController.setup()
+
+        val biometricPrompt = mActivity.getBiometricPrompt()
+
+        val fallbackOptions = biometricPrompt.getFallbackOptions()
+        assertThat(fallbackOptions).isNotNull()
+        assertThat(fallbackOptions).hasSize(2)
+        assertThat(fallbackOptions[0].getIconType())
+            .isEqualTo(BiometricManager.ICON_TYPE_SUPERVISED)
+        assertThat(fallbackOptions.map { it.getText().toString() })
+            .containsExactly("Method 1", "Method 2")
+
+        mActivity.onApprovalMethodsClicked(componentName)
+
+        val startedActivity = shadowActivity.nextStartedActivity
+        assertThat(startedActivity).isNotNull()
+        assertThat(startedActivity.action)
+            .isEqualTo(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL)
+        assertThat(startedActivity.extras?.getBoolean("key_boolean")).isTrue()
+
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        shadowActivity.receiveResult(startedActivity, Activity.RESULT_OK, resultData)
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNotNull()
+        assertThat(shadowActivity.resultIntent.getStringExtra(extraKey)).isEqualTo(extraValue)
     }
 
     @Test
