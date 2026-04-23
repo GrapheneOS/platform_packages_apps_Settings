@@ -35,7 +35,6 @@ import android.safetycenter.SafetySourceIssue
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
-import com.android.settings.flags.Flags.FLAG_SCHEDULE_WATCH_RANGING_AVAILABILITY_WITH_JOB_SCHEDULER
 import com.android.settings.safetycenter.IdentityCheckSafetySource.Companion.ACTION_ISSUE_CARD_SHOW_DETAILS
 import com.android.settings.safetycenter.IdentityCheckSafetySource.Companion.ACTION_ISSUE_CARD_WATCH_SHOW_DETAILS
 import com.android.settings.safetycenter.IdentityCheckSafetySource.Companion.ACTION_ISSUE_NOTIFICATION_CLICKED
@@ -97,7 +96,6 @@ class IdentityCheckSafetySourceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(FLAG_SCHEDULE_WATCH_RANGING_AVAILABILITY_WITH_JOB_SCHEDULER)
     fun onReceive_whenBootComplete_schedulesWatchRangingJobService() {
         identityCheckSafetySource.onReceive(
             applicationContext,
@@ -505,30 +503,6 @@ class IdentityCheckSafetySourceTest {
         assertThat(safetySourceIssue.customNotification).isNull()
         assertThat(actionPendingIntent.intent.action)
             .isEqualTo(ACTION_ISSUE_CARD_WATCH_SHOW_DETAILS)
-    }
-
-    @Test
-    @RequiresFlagsEnabled(Flags.FLAG_IDENTITY_CHECK_WATCH)
-    @RequiresFlagsDisabled(FLAG_SCHEDULE_WATCH_RANGING_AVAILABILITY_WITH_JOB_SCHEDULER)
-    fun watchContentObserver_onChange_setsSafetySourceData() {
-        whenever(safetyCenterManagerWrapper.isEnabled(applicationContext)).thenReturn(true)
-
-        setWatchRangingSupportedValue(true)
-        setIdentityCheckPromoCardShown(false)
-
-        val observer = IdentityCheckSafetySource.WatchContentObserver(applicationContext)
-        val uri =
-            Settings.Global.getUriFor(Settings.Global.WATCH_RANGING_SUPPORTED_BY_PRIMARY_DEVICE)
-
-        observer.onChange(false, uri)
-
-        verify(safetyCenterManagerWrapper, atLeastOnce())
-            .setSafetySourceData(
-                eq(applicationContext),
-                eq(IdentityCheckSafetySource.SAFETY_SOURCE_ID),
-                any(),
-                eq(sourceChangeSafetyEvent),
-            )
     }
 
     private fun setIdentityCheckWatchNotificationClicked(clicked: Boolean) {

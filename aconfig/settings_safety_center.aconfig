@@ -23,16 +23,6 @@ flag {
 }
 
 flag {
-  name: "schedule_watch_ranging_availability_with_job_scheduler"
-  namespace: "safety_center"
-  description: "Moves watch ranging availability work to job scheduler"
-  bug: "468398472"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
-}
-
-flag {
   name: "background_refresh_without_pending_result"
   namespace: "safety_center"
   description: "Schedules background intent processing without awaiting a result"

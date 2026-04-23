@@ -23,31 +23,21 @@ import android.content.BroadcastReceiver
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
-import android.database.ContentObserver
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricManager.Authenticators.BIOMETRIC_STRONG
 import android.hardware.biometrics.Flags
-import android.net.Uri
-import android.os.Handler
-import android.os.Looper
 import android.os.SystemProperties
 import android.os.UserManager
 import android.provider.Settings
-import android.proximity.IProximityResultCallback
-import android.proximity.ProximityResultCode
 import android.safetycenter.SafetyEvent
 import android.safetycenter.SafetyEvent.SAFETY_EVENT_TYPE_SOURCE_STATE_CHANGED
 import android.safetycenter.SafetySourceData
 import android.safetycenter.SafetySourceIssue
-import android.security.authenticationpolicy.AuthenticationPolicyManager
 import android.util.Log
 import com.android.internal.annotations.VisibleForTesting
 import com.android.settings.R
 import com.android.settings.biometrics.IdentityCheckNotificationPromoCardActivity
 import com.android.settings.biometrics.IdentityCheckPromoCardActivity
-import com.google.common.util.concurrent.ListenableFuture
-import com.google.common.util.concurrent.SettableFuture
-import java.util.concurrent.Executors
 
 /**
  * This class sets Safety Center Issue for [IdentityCheckSafetySource.SAFETY_SOURCE_ID]. It also
@@ -56,38 +46,16 @@ import java.util.concurrent.Executors
  */
 class IdentityCheckSafetySource : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        if (com.android.settings.flags.Flags.scheduleWatchRangingAvailabilityWithJobScheduler()) {
-            if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
-                val jobScheduler = context.getSystemService(JobScheduler::class.java)
-                val componentName =
-                    ComponentName(context.applicationContext, WatchRangingJobService::class.java)
+        if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
+            val jobScheduler = context.getSystemService(JobScheduler::class.java)
+            val componentName =
+                ComponentName(context.applicationContext, WatchRangingJobService::class.java)
 
-                val jobInfo = JobInfo.Builder(WATCH_RANGING_JOB_ID, componentName).build()
+            val jobInfo = JobInfo.Builder(WATCH_RANGING_JOB_ID, componentName).build()
 
-                val result = jobScheduler.schedule(jobInfo)
-                if (result != JobScheduler.RESULT_SUCCESS) {
-                    Log.w(TAG, "Watch Ranging Job could not be scheduled.")
-                }
-            }
-        } else {
-            WatchContentObserver(context).registerContentObserver()
-
-            if (intent.action?.equals(Intent.ACTION_BOOT_COMPLETED) == true) {
-                val pendingResult = goAsync()
-                val watchRangingFuture = context.getWatchRangingAvailabilityFuture()
-                watchRangingFuture.addListener(
-                    {
-                        try {
-                            val watchRangingSupported = watchRangingFuture.get()
-                            context.setWatchRangingSupported(watchRangingSupported)
-                        } catch (e: Exception) {
-                            Log.e(TAG, "Error getting watch ranging support: ${e.message}", e)
-                        } finally {
-                            pendingResult?.finish()
-                        }
-                    },
-                    Executors.newSingleThreadExecutor(),
-                )
+            val result = jobScheduler.schedule(jobInfo)
+            if (result != JobScheduler.RESULT_SUCCESS) {
+                Log.w(TAG, "Watch Ranging Job could not be scheduled.")
             }
         }
     }
@@ -384,43 +352,6 @@ class IdentityCheckSafetySource : BroadcastReceiver() {
         }
     }
 
-    private fun Context.getWatchRangingAvailabilityFuture(): ListenableFuture<Boolean> {
-        val future = SettableFuture.create<Boolean>()
-        val authenticationPolicyManager = getSystemService(AuthenticationPolicyManager::class.java)
-
-        if (!hasWatchPromoCardBeenShown(this) && Flags.identityCheckWatch()) {
-            if (authenticationPolicyManager == null) {
-                Log.e(TAG, "Authentication policy manager is null. Setting future to false.")
-                future.set(false)
-            } else {
-                authenticationPolicyManager.isWatchRangingAvailable(
-                    object : IProximityResultCallback.Stub() {
-                        override fun onError(errorCode: Int) {
-                            val supported =
-                                errorCode !=
-                                    ProximityResultCode.PRIMARY_DEVICE_RANGING_NOT_SUPPORTED
-                            future.set(supported)
-                        }
-
-                        override fun onSuccess(p0: Int) {
-                            future.set(true)
-                        }
-                    }
-                )
-            }
-        } else {
-            future.set(false)
-        }
-        return future
-    }
-
-    private fun Context.setWatchRangingSupported(boolean: Boolean) =
-        Settings.Global.putInt(
-            contentResolver,
-            Settings.Global.WATCH_RANGING_SUPPORTED_BY_PRIMARY_DEVICE,
-            if (boolean) 1 else 0,
-        )
-
     // Data class to encapsulate issue card details
     data class IssueCardDetails(var title: String, var summary: String, var intentAction: String)
 
@@ -431,27 +362,4 @@ class IdentityCheckSafetySource : BroadcastReceiver() {
         val buttonText: String,
         val action: String,
     )
-
-    class WatchContentObserver(private val context: Context) :
-        ContentObserver(Handler(Looper.getMainLooper())) {
-        private val WATCH_RANGING_SUPPORTED_BY_PRIMARY_DEVICE =
-            Settings.Global.getUriFor(Settings.Global.WATCH_RANGING_SUPPORTED_BY_PRIMARY_DEVICE)
-
-        fun registerContentObserver() {
-            context.contentResolver.registerContentObserver(
-                WATCH_RANGING_SUPPORTED_BY_PRIMARY_DEVICE,
-                false, /* notifyForDescendants */
-                this,
-            )
-        }
-
-        override fun onChange(selfChange: Boolean, uri: Uri?) {
-            if (WATCH_RANGING_SUPPORTED_BY_PRIMARY_DEVICE.equals(uri)) {
-                setSafetySourceData(
-                    context,
-                    SafetyEvent.Builder(SAFETY_EVENT_TYPE_SOURCE_STATE_CHANGED).build(),
-                )
-            }
-        }
-    }
 }
