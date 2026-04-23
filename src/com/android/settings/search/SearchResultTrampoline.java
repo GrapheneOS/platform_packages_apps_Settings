@@ -108,9 +108,7 @@ public class SearchResultTrampoline extends Activity {
         intent.addFlags(Intent.FLAG_ACTIVITY_FORWARD_RESULT);
 
         if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
-                || ActivityEmbeddingUtils.isAlreadyEmbedded(this)
-                || (ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(this)
-                        && isSettingsIntelligence(callerPackage))) {
+                || ActivityEmbeddingUtils.isAlreadyEmbedded(this)) {
             startActivity(intent);
         } else if (isSettingsIntelligence(callerPackage)) {
             if (FeatureFlagUtils.isEnabled(this, FeatureFlags.SETTINGS_SEARCH_ALWAYS_EXPAND)) {

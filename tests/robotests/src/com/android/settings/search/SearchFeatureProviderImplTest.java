@@ -31,11 +31,8 @@ import androidx.fragment.app.FragmentActivity;
 
 import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
-import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils;
-import com.android.settings.testutils.shadow.ShadowRuleController;
 import com.android.settings.testutils.shadow.ShadowUtils;
 
-import org.junit.After;
 import org.junit.Before;
 import org.junit.Ignore;
 import org.junit.Test;
@@ -63,94 +60,24 @@ public class SearchFeatureProviderImplTest {
                 Settings.Global.DEVICE_PROVISIONED, 1);
     }
 
-    @After
-    public void tearDown() {
-        ShadowRuleController.reset();
-    }
-
-    /**
-     * Sets up the ShadowPackageManager to successfully resolve the Settings Search intent.
-     * This is required so that early checks pass and the SearchComponentName can be extracted
-     * to register Activity Embedding split rules.
-     */
-    private void setupSearchIntentResolveInfo() {
-        final String settingsIntelligencePackageName = mActivity.getString(
-                R.string.config_settingsintelligence_package_name);
-        final Intent searchIntent = new Intent(Settings.ACTION_APP_SEARCH_SETTINGS)
-                .setPackage(settingsIntelligencePackageName);
-        final ResolveInfo info = new ResolveInfo();
-        final ActivityInfo activityInfo = new ActivityInfo();
-        activityInfo.packageName = settingsIntelligencePackageName;
-        activityInfo.name = "SearchActivity";
-        info.activityInfo = activityInfo;
-        mPackageManager.addResolveInfoForIntent(searchIntent, info);
-    }
-
-    private Toolbar createSearchToolbar() {
-        final Toolbar toolbar = new Toolbar(mActivity);
-        // This ensures navigationView is created.
-        toolbar.setNavigationContentDescription("test");
-        return toolbar;
-    }
-
-    private void clickToolbarAndVerifySearchLaunch(Toolbar toolbar) {
-        // Perform a click to start the search activity and verify the launch intent.
-        toolbar.performClick();
-
-        // Verify the launch intent and that the activity is started with the activity controller.
-        final Intent launchIntent = Shadows.shadowOf(mActivity).getNextStartedActivity();
-        assertThat(launchIntent.getAction()).isEqualTo(Settings.ACTION_APP_SEARCH_SETTINGS);
-        assertThat(launchIntent.getComponent().getClassName()).isEqualTo("SearchActivity");
-    }
-
-    @Test
-    @Config(
-            shadows = {
-                ShadowUtils.class,
-                ShadowActivityEmbeddingUtils.class,
-                ShadowRuleController.class
-            })
-    public void initSearchToolbar_searchInPrimaryPane_startActivityWithController() {
-        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
-        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
-        setupSearchIntentResolveInfo();
-        final Toolbar toolbar = createSearchToolbar();
-
-        mProvider.initSearchToolbar(mActivity, toolbar, SettingsEnums.TESTING);
-
-        assertThat(ShadowRuleController.getAddedRules()).hasSize(1);
-        clickToolbarAndVerifySearchLaunch(toolbar);
-    }
-
-    @Test
-    @Config(
-            shadows = {
-                ShadowUtils.class,
-                ShadowActivityEmbeddingUtils.class,
-                ShadowRuleController.class
-            })
-    public void initSearchToolbar_searchInPrimaryPaneDisabled_registersRuleForSettingsHome() {
-        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
-        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(false);
-        setupSearchIntentResolveInfo();
-        final Toolbar toolbar = createSearchToolbar();
-
-        mProvider.initSearchToolbar(mActivity, toolbar, SettingsEnums.TESTING);
-
-        assertThat(ShadowRuleController.getAddedRules()).hasSize(4);
-        clickToolbarAndVerifySearchLaunch(toolbar);
-    }
-
     @Test
     @Ignore
     @Config(shadows = ShadowUtils.class)
     public void initSearchToolbar_hasResolvedInfo_shouldStartCorrectIntent() {
-        setupSearchIntentResolveInfo();
+        final Intent searchIntent = new Intent(Settings.ACTION_APP_SEARCH_SETTINGS)
+                .setPackage(mActivity.getString(R.string.config_settingsintelligence_package_name));
+        final ResolveInfo info = new ResolveInfo();
+        final ActivityInfo activityInfo = new ActivityInfo();
+        activityInfo.packageName = "com.android.example";
+        info.activityInfo = activityInfo;
+        mPackageManager.addResolveInfoForIntent(searchIntent, info);
 
         // Should not crash.
         mProvider.initSearchToolbar(mActivity, null, SettingsEnums.TESTING);
 
-        final Toolbar toolbar = createSearchToolbar();
+        final Toolbar toolbar = new Toolbar(mActivity);
+        // This ensures navigationView is created.
+        toolbar.setNavigationContentDescription("test");
         mProvider.initSearchToolbar(mActivity, toolbar, SettingsEnums.TESTING);
 
         toolbar.performClick();
@@ -163,7 +90,9 @@ public class SearchFeatureProviderImplTest {
     @Test
     @Config(shadows = ShadowUtils.class)
     public void initSearchToolbar_noResolvedInfo_shouldNotStartActivity() {
-        final Toolbar toolbar = createSearchToolbar();
+        final Toolbar toolbar = new Toolbar(mActivity);
+        // This ensures navigationView is created.
+        toolbar.setNavigationContentDescription("test");
         mProvider.initSearchToolbar(mActivity, toolbar, SettingsEnums.TESTING);
 
         toolbar.performClick();
@@ -173,7 +102,9 @@ public class SearchFeatureProviderImplTest {
 
     @Test
     public void initSearchToolbar_deviceNotProvisioned_shouldNotCreateSearchBar() {
-        final Toolbar toolbar = createSearchToolbar();
+        final Toolbar toolbar = new Toolbar(mActivity);
+        // This ensures navigationView is created.
+        toolbar.setNavigationContentDescription("test");
 
         Settings.Global.putInt(mActivity.getContentResolver(),
                 Settings.Global.DEVICE_PROVISIONED, 0);
