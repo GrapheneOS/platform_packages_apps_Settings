@@ -52,7 +52,8 @@ class AdvancedConnectedDeviceApiScreen :
             type = AnyBoolean,
             purpose = R.string.connection_preferences_uwb_purpose,
         ) {
-            preconditions(R.string.uwb_settings_general_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.uwb_settings_general_precondition) {
                 if (isUwbUserRestricted(context)) {
                     EnterpriseRestriction(R.string.uwb_settings_unavailable_user_restriction)
                 } else {
@@ -69,7 +70,7 @@ class AdvancedConnectedDeviceApiScreen :
             get { execute { getUwbController(context).isChecked } }
             set {
                 permissions(permission.UWB_PRIVILEGED)
-                preconditions(R.string.uwb_settings_set_precondition) {
+                precondition(R.string.uwb_settings_set_precondition) {
                     val uwbController = getUwbController(context)
                     when (uwbController.availabilityStatus) {
                         UwbPreferenceController.DISABLED_DEPENDENT_SETTING ->

@@ -38,7 +38,8 @@ class TrustAgentApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions("The device must support managing trust agents from settings, and the user must have a lock screen set.") {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition("The device must support managing trust agents from settings, and the user must have a lock screen set.") {
             if (
                 context.resources.getBoolean(R.bool.config_show_manage_trust_agents) &&
                     FeatureFactory.featureFactory.securityFeatureProvider

@@ -46,7 +46,7 @@ open class WifiScanningApiScreen :
             purpose = R.string.wifi_scanning_purpose,
             type = AnyBoolean,
         ) {
-            preconditions(R.string.wifi_scanning_hardware_unsupported) {
+            precondition(R.string.wifi_scanning_hardware_unsupported) {
                 if (context.getResources().getBoolean(R.bool.config_show_location_scanning)) {
                     Allowed
                 } else {
@@ -64,7 +64,7 @@ open class WifiScanningApiScreen :
             }
             set {
                 permissions(NETWORK_SETTINGS)
-                preconditions(R.string.wifi_scanning_user_restricted) {
+                precondition(R.string.wifi_scanning_user_restricted) {
                     val userManager =
                         context.getSystemService(UserManager::class.java)
                             ?: error("UserManager service not found")

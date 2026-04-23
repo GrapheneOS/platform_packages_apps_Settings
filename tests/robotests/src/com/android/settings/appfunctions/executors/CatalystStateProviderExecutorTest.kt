@@ -719,7 +719,7 @@ class CatalystStateProviderExecutorTest {
         purpose = R.string.preference_screen_purpose,
     ) {
         init {
-            preconditions("Screen precondition") { Allowed }
+            precondition("Screen precondition") { Allowed }
 
             preference(
                 key = "writable_pref",

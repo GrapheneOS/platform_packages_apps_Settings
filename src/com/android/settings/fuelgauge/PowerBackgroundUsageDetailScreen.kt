@@ -63,7 +63,7 @@ open class PowerBackgroundUsageDetailScreen :
             }
         }
 
-        preconditions(R.string.power_background_usage_detail_screen_preconditions) {
+        precondition(R.string.power_background_usage_detail_screen_preconditions) {
             requireBatteryOptimizationModeMutable()
         }
 

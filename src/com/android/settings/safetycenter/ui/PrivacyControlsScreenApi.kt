@@ -52,7 +52,7 @@ class PrivacyControlsScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            preconditions("The device must support the camera sensor toggle.") {
+            precondition("The device must support the camera sensor toggle.") {
                 val helper = SensorPrivacyManagerHelper.getInstance(context)!!
                 if (helper.supportsSensorToggle(SensorPrivacyManager.Sensors.CAMERA)) {
                     Allowed
@@ -82,7 +82,7 @@ class PrivacyControlsScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            preconditions("The device must support the microphone sensor toggle.") {
+            precondition("The device must support the microphone sensor toggle.") {
                 val helper = SensorPrivacyManagerHelper.getInstance(context)!!
                 if (helper.supportsSensorToggle(SensorPrivacyManager.Sensors.MICROPHONE)) {
                     Allowed

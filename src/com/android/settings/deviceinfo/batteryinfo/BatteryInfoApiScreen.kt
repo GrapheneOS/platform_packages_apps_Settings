@@ -48,7 +48,7 @@ class BatteryInfoApiScreen :
         flag { Flags.catalystMigration26q2() }
         tags(APP_FUNCTION_BATTERY)
 
-        preconditions(R.string.battery_info_screen_preconditions) {
+        precondition(R.string.battery_info_screen_preconditions) {
             if (context.isBatteryInfoEnabled()) {
                 Allowed
             } else {

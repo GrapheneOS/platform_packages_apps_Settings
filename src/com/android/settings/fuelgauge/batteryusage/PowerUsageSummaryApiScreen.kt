@@ -58,7 +58,7 @@ class PowerUsageSummaryApiScreen :
 
         tags(APP_FUNCTION_BATTERY)
 
-        preconditions(R.string.battery_settings_screen_preconditions) {
+        precondition(R.string.battery_settings_screen_preconditions) {
             if (context.resources.getBoolean(R.bool.config_show_top_level_battery)) {
                 Allowed
             } else {
@@ -106,7 +106,7 @@ class PowerUsageSummaryApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
-                preconditions(R.string.plugged_status_preconditions) {
+                precondition(R.string.plugged_status_preconditions) {
                     ensureBatteryInfoInitialized()
                     if (batteryInfo.pluggedStatus == 0) {
                         Custom(
@@ -133,7 +133,8 @@ class PowerUsageSummaryApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
-                preconditions(R.string.charging_status_preconditions) {
+                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+                precondition(R.string.charging_status_preconditions) {
                     ensureBatteryInfoInitialized()
                     if (batteryInfo.discharging) {
                         Custom(
@@ -178,7 +179,8 @@ class PowerUsageSummaryApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
-                preconditions(R.string.discharging_status_preconditions) {
+                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+                precondition(R.string.discharging_status_preconditions) {
                     ensureBatteryInfoInitialized()
                     if (!batteryInfo.discharging) {
                         Custom(

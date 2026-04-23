@@ -139,7 +139,7 @@ class SettingsLaunchpadActivityTest {
         ) {
         init {
             flag { screenEnabled }
-            preconditions("Test preconditions") {
+            precondition("Test preconditions") {
                 if (preconditionsAreMet) {
                     Allowed
                 } else {
@@ -181,7 +181,7 @@ class SettingsLaunchpadActivityTest {
                 )
                 prepareSpaRoute { params -> "$SPA_ROUTE_PREFIX/${params["package"]}" }
             }
-            preconditions("Test preconditions") {
+            precondition("Test preconditions") {
                 if (preconditionsAreMet) {
                     Allowed
                 } else {
@@ -199,7 +199,7 @@ class SettingsLaunchpadActivityTest {
             purpose = 0,
         ) {
         init {
-            preconditions("Test preconditions") {
+            precondition("Test preconditions") {
                 if (preconditionsAreMet) Allowed
                 else
                     Custom("Test preconditions not met", stability = PreconditionStability.UNSTABLE)
@@ -216,7 +216,7 @@ class SettingsLaunchpadActivityTest {
         init {
             intent { context -> Intent(context, FragmentActivity::class.java) }
 
-            preconditions("Test preconditions") {
+            precondition("Test preconditions") {
                 if (preconditionsAreMet) Allowed
                 else
                     Custom("Test preconditions not met", stability = PreconditionStability.UNSTABLE)

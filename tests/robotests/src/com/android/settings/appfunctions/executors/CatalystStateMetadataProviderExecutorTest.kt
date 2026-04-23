@@ -594,7 +594,7 @@ class CatalystStateMetadataProviderExecutorTest {
         purpose = R.string.preference_screen_purpose,
     ) {
         init {
-            preconditions("Screen precondition") { Allowed }
+            precondition("Screen precondition") { Allowed }
 
             preference(
                 key = "pref_with_preconditions",
@@ -603,13 +603,13 @@ class CatalystStateMetadataProviderExecutorTest {
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-                preconditions("Preference precondition") { Allowed }
+                precondition("Preference precondition") { Allowed }
                 get {
-                    preconditions("Get precondition") { Allowed }
+                    precondition("Get precondition") { Allowed }
                     execute { "value" }
                 }
                 set {
-                    preconditions("Set precondition") { Allowed }
+                    precondition("Set precondition") { Allowed }
                     execute { }
                 }
             }
@@ -672,7 +672,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 }
                 set {
                     warning {
-                        preconditions("Set preconditions") {
+                        precondition("Set preconditions") {
                             Allowed
                         }
                         warn("Set warning 2")
@@ -692,7 +692,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 }
                 set {
                     warning {
-                        valuePreconditions("Set value preconditions") { _ ->
+                        valuePrecondition("Set value preconditions") { _ ->
                             Allowed
                         }
                         warn("Set warning 3")

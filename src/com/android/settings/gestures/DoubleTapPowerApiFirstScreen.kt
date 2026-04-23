@@ -46,7 +46,8 @@ class DoubleTapPowerApiFirstScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.api_double_tap_power_screen_preconditions) {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition(R.string.api_double_tap_power_screen_preconditions) {
             if (!launchWalletOptionOnPowerDoubleTap()) {
                 HardwareUnsupported(R.string.api_double_tap_power_screen_wallet_feature_unsupported)
             } else {
@@ -91,7 +92,8 @@ class DoubleTapPowerApiFirstScreen :
             }
             set {
                 permissions(WRITE_SECURE_SETTINGS)
-                preconditions(R.string.gesture_double_power_tap_app_set_preconditions) {
+                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+                precondition(R.string.gesture_double_power_tap_app_set_preconditions) {
                     val isDoubleTapPowerButtonGestureEnabled =
                         DoubleTapPowerSettingsUtils.isDoubleTapPowerButtonGestureEnabled(context)
                     val isWalletServiceAvailable =

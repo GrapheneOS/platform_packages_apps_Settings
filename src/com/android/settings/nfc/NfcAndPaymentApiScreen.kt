@@ -48,7 +48,7 @@ class NfcAndPaymentApiScreen :
             purpose = R.string.use_nfc_purpose,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
-            preconditions(R.string.use_nfc_preconditions) {
+            precondition(R.string.use_nfc_preconditions) {
                 if (context.packageManager.hasSystemFeature(PackageManager.FEATURE_NFC_ANY)) {
                     Allowed
                 } else {
@@ -82,7 +82,8 @@ class NfcAndPaymentApiScreen :
             purpose = R.string.require_device_unlock_for_nfc_purpose,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
-            preconditions(R.string.require_device_unlock_for_nfc_preconditions) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.require_device_unlock_for_nfc_preconditions) {
                 if (
                     !context.packageManager.hasSystemFeature(
                         PackageManager.FEATURE_NFC_HOST_CARD_EMULATION

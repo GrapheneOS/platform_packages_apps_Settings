@@ -41,7 +41,7 @@ class TermsOfAddressApiFirstScreen :
     init {
         flag { Flags.catalystMigration26q2() && Flags.termsOfAddressEnabled() }
 
-        preconditions(R.string.terms_of_address_screen_preconditions) {
+        precondition(R.string.terms_of_address_screen_preconditions) {
             if (isTermsOfAddressAvailable(context)) {
                 Allowed
             } else {

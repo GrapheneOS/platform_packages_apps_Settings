@@ -48,7 +48,7 @@ class SoundApiScreen : PreferencesApiScreen(
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            preconditions(R.string.sound_vibration_precondition) {
+            precondition(R.string.sound_vibration_precondition) {
                 if (context.isVibrationAvailable()) {
                     Allowed
                 } else {

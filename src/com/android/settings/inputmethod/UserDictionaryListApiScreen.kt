@@ -38,7 +38,7 @@ class UserDictionaryListApiScreen :
     init {
         flag { Flags.catalystMigration26q2() }
 
-        preconditions(R.string.user_dict_list_preconditions) {
+        precondition(R.string.user_dict_list_preconditions) {
             val localeSet: TreeSet<String> =
                 UserDictionaryListPreferenceController.getUserDictionaryLocalesSet(context)
             if (localeSet.size > 1) {

@@ -57,7 +57,7 @@ class UsbDetailsApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            preconditions(R.string.usb_transcode_files_preconditions) {
+            precondition(R.string.usb_transcode_files_preconditions) {
                 val currentFunctions = usbDetailsRepository.getCurrentFunction()
                 val isMtpEnabled = (currentFunctions and UsbManager.FUNCTION_MTP) != 0L
                 val isPtpEnabled = (currentFunctions and UsbManager.FUNCTION_PTP) != 0L
@@ -80,7 +80,8 @@ class UsbDetailsApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            preconditions(R.string.usb_charge_connected_device_preconditions) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.usb_charge_connected_device_preconditions) {
                 if (
                     usbDetailsRepository.powerRole != POWER_ROLE_NONE &&
                         usbDetailsRepository.isSupportAllRoles

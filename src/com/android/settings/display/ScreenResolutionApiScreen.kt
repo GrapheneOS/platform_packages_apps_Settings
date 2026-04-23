@@ -48,7 +48,7 @@ class ScreenResolutionApiScreen :
         flag {
             Flags.catalystMigration26q2()
         }
-        preconditions(R.string.screen_resolution_preconditions) {
+        precondition(R.string.screen_resolution_preconditions) {
             if (context.checkSupportedResolutions()) {
                 Allowed
             } else {

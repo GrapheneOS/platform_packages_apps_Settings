@@ -55,7 +55,8 @@ class UserAspectRatioAppApiScreen :
             }
         }
 
-        preconditions(R.string.user_aspect_ratio_app_screen_preconditions) {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition(R.string.user_aspect_ratio_app_screen_preconditions) {
             val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
             val app = context.getApplicationInfo(packageName)
             val manager = UserAspectRatioManager(context)

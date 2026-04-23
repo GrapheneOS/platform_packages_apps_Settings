@@ -23,6 +23,8 @@ import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.ApiPreference
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreconditionConfig
+import com.android.settingslib.metadata.preferencesapi.ValuePreconditionConfig
 import com.android.settingslib.metadata.preferencesapi.extractSafety
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.ApiPreconditions
@@ -186,18 +188,28 @@ class ApiTester(
         preference: ApiPreference<*, *>,
         operationContext: ApiOperationContext,
     ) {
-        val screenPrecondition = runBlocking {
-            preference.screenPreconditions?.check(operationContext) ?: Allowed
-        }
+        val screenPrecondition = evaluateList(preference.screenPreconditions, operationContext)
         dealWithPreconditionResult(screenPrecondition)
-        val commonPrecondition = runBlocking {
-            preference.preconditions?.check(operationContext) ?: Allowed
-        }
+        val commonPrecondition = evaluateList(preference.preconditions, operationContext)
         dealWithPreconditionResult(commonPrecondition)
-        val prefPrecondition = runBlocking {
-            preference.get.preconditions?.check(operationContext) ?: Allowed
-        }
+        val prefPrecondition = evaluateList(preference.get.preconditions, operationContext)
         dealWithPreconditionResult(prefPrecondition)
+    }
+
+    private fun evaluateList(list: List<PreconditionConfig>, operationContext: ApiOperationContext): ApiPreconditions {
+        for (precondition in list) {
+            val result = runBlocking { precondition.check(operationContext) }
+            if (result != Allowed) return result
+        }
+        return Allowed
+    }
+
+    private fun <V : Any> evaluateValueList(list: List<ValuePreconditionConfig<V>>, operationContext: ApiOperationContext, value: V): ApiPreconditions {
+        for (precondition in list) {
+            val result = runBlocking { precondition.check(operationContext, value) }
+            if (result != Allowed) return result
+        }
+        return Allowed
     }
 
     private fun <V : Any> checkSetPreconditions(
@@ -205,21 +217,13 @@ class ApiTester(
         value: V,
         operationContext: ApiOperationContext,
     ) {
-        val screenPrecondition = runBlocking {
-            preference.screenPreconditions?.check(operationContext) ?: Allowed
-        }
+        val screenPrecondition = evaluateList(preference.screenPreconditions, operationContext)
         dealWithPreconditionResult(screenPrecondition)
-        val commonPrecondition = runBlocking {
-            preference.preconditions?.check(operationContext) ?: Allowed
-        }
+        val commonPrecondition = evaluateList(preference.preconditions, operationContext)
         dealWithPreconditionResult(commonPrecondition)
-        val prefPrecondition = runBlocking {
-            preference.set?.preconditions?.check(operationContext) ?: Allowed
-        }
+        val prefPrecondition = evaluateList(preference.set?.preconditions ?: emptyList(), operationContext)
         dealWithPreconditionResult(prefPrecondition)
-        val valuePrecondition = runBlocking {
-            preference.set?.valuePreconditions?.check(operationContext, value) ?: Allowed
-        }
+        val valuePrecondition = evaluateValueList(preference.set?.valuePreconditions ?: emptyList(), operationContext, value)
         dealWithPreconditionResult(valuePrecondition)
     }
 
@@ -289,7 +293,7 @@ class ApiTester(
     fun <V : Any> get(key: String, parameters: Parameters? = null): V {
         val preference = getPreference<V>(key)
         if (parameters != null) initializeScreenParameters(parameters)
-        val keyParameters = preference.getScreenParameters.invoke() ?: ValidatedKeyParameters.EMPTY
+        val keyParameters = preference.getScreenParameters() ?: ValidatedKeyParameters.EMPTY
         val operationContext = ApiOperationContext(context = context, parameters = keyParameters)
 
         checkFlags(preference)
@@ -317,7 +321,7 @@ class ApiTester(
         val preference = getPreference<V>(key)
         val setConfig = preference.set ?: throw CannotSetException()
         if (parameters != null) initializeScreenParameters(parameters)
-        val keyParameters = preference.getScreenParameters.invoke() ?: ValidatedKeyParameters.EMPTY
+        val keyParameters = preference.getScreenParameters() ?: ValidatedKeyParameters.EMPTY
         val operationContext = ApiOperationContext(context = context, parameters = keyParameters)
 
         checkFlags(preference)
@@ -326,7 +330,7 @@ class ApiTester(
         runBlocking {
             // TODO(b/470285824) add this functionality in the setter
             checkPotentialFiniteValue(preference, value)
-            setConfig.execute.invoke(operationContext, value)
+            setConfig.execute(operationContext, value)
         }
     }
 
@@ -348,9 +352,7 @@ class ApiTester(
                 throw MissingPermissionException(screenPermissions.toString())
             }
         }
-        val screenPrecondition = runBlocking {
-            instance.screenPreconditions?.check(operationContext) ?: Allowed
-        }
+        val screenPrecondition = evaluateList(instance.screenPreconditions, operationContext)
         dealWithPreconditionResult(screenPrecondition)
         return instance.getLaunchIntent(context, null)
             ?: throw Exception("Intent should not be null.")

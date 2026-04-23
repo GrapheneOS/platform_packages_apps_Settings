@@ -41,7 +41,7 @@ class PickupGestureApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.pickup_gesture_screen_preconditions) {
+        precondition(R.string.pickup_gesture_screen_preconditions) {
             if (AmbientDisplayConfiguration(context).dozePickupSensorAvailable()) {
                 Allowed
             } else {

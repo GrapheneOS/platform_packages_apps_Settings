@@ -53,7 +53,7 @@ class ColorCorrectionApiFirstScreen :
                 ),
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.daltonizer_mode_selector_preconditions) {
+            precondition(R.string.daltonizer_mode_selector_preconditions) {
                 val isEnabled =
                     Settings.Secure.getInt(
                         context.contentResolver,

@@ -54,7 +54,7 @@ class NightDisplayApiScreen :
             Flags.catalystMigration26q2()
         }
 
-        preconditions(R.string.night_display_preconditions) {
+        precondition(R.string.night_display_preconditions) {
             if (context.isNightDisplaySettingsAvailable) {
                 Allowed
             } else {
@@ -84,7 +84,7 @@ class NightDisplayApiScreen :
             type = PercentageInt,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.night_display_temperature_preconditions) {
+            precondition(R.string.night_display_temperature_preconditions) {
                 if (context.colorDisplayManager.isNightDisplayActivated) {
                     Allowed
                 } else {
@@ -121,7 +121,7 @@ class NightDisplayApiScreen :
 
             set {
                 permissions(CONTROL_DISPLAY_COLOR_TRANSFORMS)
-                valuePreconditions(R.string.night_display_auto_mode_preconditions) { value ->
+                valuePrecondition(R.string.night_display_auto_mode_preconditions) { value ->
                     if (
                         value == ColorDisplayManager.AUTO_MODE_TWILIGHT &&
                             !context.isLocationEnabled
@@ -146,7 +146,7 @@ class NightDisplayApiScreen :
             type = TimeOfDay,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.night_display_custom_start_end_times_preconditions) {
+            precondition(R.string.night_display_custom_start_end_times_preconditions) {
                 if (context.getNightDisplayAutoMode() == NightDisplayAutoMode.CUSTOM_TIME) {
                     Allowed
                 } else {
@@ -174,7 +174,7 @@ class NightDisplayApiScreen :
             type = TimeOfDay,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.night_display_custom_start_end_times_preconditions) {
+            precondition(R.string.night_display_custom_start_end_times_preconditions) {
                 if (context.getNightDisplayAutoMode() == NightDisplayAutoMode.CUSTOM_TIME) {
                     Allowed
                 } else {

@@ -52,7 +52,7 @@ class ContentProtectionScreenApi :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.content_protection_preconditions) {
+        precondition(R.string.content_protection_preconditions) {
             if (ContentProtectionPreferenceUtils.isAvailable(context)) {
                 Allowed
             } else {
@@ -68,7 +68,7 @@ class ContentProtectionScreenApi :
             appliesTo = PreferenceTarget.DEVICE,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
-            preconditions(R.string.content_protection_switch_preconditions) {
+            precondition(R.string.content_protection_switch_preconditions) {
                 if (preferenceAvailableToUser(context, userId)) {
                     Allowed
                 } else {
@@ -98,7 +98,7 @@ class ContentProtectionScreenApi :
             }
             set {
                 permissions(WRITE_SECURE_SETTINGS)
-                preconditions(R.string.content_protection_switch_set_preconditions) {
+                precondition(R.string.content_protection_switch_set_preconditions) {
                     if (
                         hasAdmin(context) &&
                             contentProtectionControlledByPolicy(

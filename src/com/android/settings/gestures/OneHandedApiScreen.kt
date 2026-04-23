@@ -47,7 +47,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
             Flags.catalystMigration26q3()
         }
 
-        preconditions(R.string.one_handed_mode_preconditions) {
+        precondition(R.string.one_handed_mode_preconditions) {
             if (OneHandedSettingsUtils.isSupportOneHandedMode()) {
                 Allowed
             } else {
@@ -77,7 +77,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
             type = AnyBoolean,
             purpose = R.string.one_handed_pref_screen_shortcut_purpose,
         ) {
-            preconditions(R.string.one_handed_mode_preconditions) {
+            precondition(R.string.one_handed_mode_preconditions) {
                 if (OneHandedSettingsUtils.isOneHandedModeEnabled(context)) {
                     Allowed
                 } else {
@@ -106,7 +106,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
             type = CustomEnum(SwipeDownState::class, "Swipe down behavior"),
             purpose = R.string.one_handed_pref_screen_swipe_down_purpose,
         ) {
-            preconditions(R.string.one_handed_mode_preconditions) {
+            precondition(R.string.one_handed_mode_preconditions) {
                 if (OneHandedSettingsUtils.canEnableController(context)) {
                     Allowed
                 } else {

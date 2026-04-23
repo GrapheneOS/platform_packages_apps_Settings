@@ -124,7 +124,7 @@ class DateTimeSettingsApiScreen :
                 }
             }
             set {
-                preconditions(R.string.manual_date_precondition) {
+                precondition(R.string.manual_date_precondition) {
                     val timeManager = getTimeManager(context)
                     if (
                         timeManager.timeCapabilitiesAndConfig.configuration.isAutoDetectionEnabled
@@ -186,7 +186,7 @@ class DateTimeSettingsApiScreen :
                 }
             }
             set {
-                preconditions(R.string.manual_time_precondition) {
+                precondition(R.string.manual_time_precondition) {
                     val timeManager = getTimeManager(context)
                     if (
                         timeManager.timeCapabilitiesAndConfig.configuration.isAutoDetectionEnabled
@@ -294,7 +294,7 @@ class DateTimeSettingsApiScreen :
                 }
             }
             set {
-                preconditions(R.string.use_location_time_zone_precondition) {
+                precondition(R.string.use_location_time_zone_precondition) {
                     val timeManager = getTimeManager(context)
 
                     val capability =
@@ -357,7 +357,7 @@ class DateTimeSettingsApiScreen :
                 }
             }
             set {
-                preconditions(R.string.manual_time_zone_precondition) {
+                precondition(R.string.manual_time_zone_precondition) {
                     val timeManager = getTimeManager(context)
                     if (
                         timeManager.timeZoneCapabilitiesAndConfig.configuration
@@ -372,7 +372,7 @@ class DateTimeSettingsApiScreen :
                         Allowed
                     }
                 }
-                valuePreconditions(R.string.time_zone_id_precondition) { value ->
+                valuePrecondition(R.string.time_zone_id_precondition) { value ->
                     if (value in cachedAvailableTimeZoneIds) {
                         Allowed
                     } else {
@@ -426,7 +426,7 @@ class DateTimeSettingsApiScreen :
             }
             set {
                 permissions(WRITE_SETTINGS)
-                valuePreconditions(R.string.time_format_value_precondition) { value ->
+                valuePrecondition(R.string.time_format_value_precondition) { value ->
                     if (
                         value == TIME_FORMAT_AUTOMATIC ||
                             value == TIME_FORMAT_12_HOUR ||

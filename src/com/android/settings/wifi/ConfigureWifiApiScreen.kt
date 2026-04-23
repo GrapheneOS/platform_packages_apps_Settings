@@ -107,7 +107,7 @@ class ConfigureWifiApiScreen :
             purpose = R.string.wifi_allow_wep_networks_purpose,
             type = AnyBoolean,
         ) {
-            preconditions(R.string.wifi_allow_wep_networks_precondition) {
+            precondition(R.string.wifi_allow_wep_networks_precondition) {
                 val wifiManager = context.getSystemService(WifiManager::class.java)!!
                 if (wifiManager.isWepSupported) {
                     Allowed
@@ -133,7 +133,7 @@ class ConfigureWifiApiScreen :
 
             set {
                 permissions(anyOf(NETWORK_SETTINGS, NETWORK_SETUP_WIZARD))
-                valuePreconditions(R.string.wifi_allow_wep_networks_set_value_precondition) {
+                valuePrecondition(R.string.wifi_allow_wep_networks_set_value_precondition) {
                     newValue ->
                     val connectivityManager =
                         context.getSystemService(ConnectivityManager::class.java)

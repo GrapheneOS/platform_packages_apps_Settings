@@ -43,7 +43,7 @@ class DoubleTwistGestureApiFirstScreen :
     init {
         flag { Flags.catalystMigration26q2() }
         // This preconditions detect whether this screen will be available or not.
-        preconditions(R.string.double_twist_gesture_screen_preconditions) {
+        precondition(R.string.double_twist_gesture_screen_preconditions) {
             if (DoubleTwistPreferenceController.isGestureAvailable(context)) {
                 Allowed
             } else {
@@ -69,7 +69,7 @@ class DoubleTwistGestureApiFirstScreen :
             }
             set {
                 permissions(WRITE_SECURE_SETTINGS)
-                preconditions(R.string.double_twist_gesture_screen_set_preconditions) {
+                precondition(R.string.double_twist_gesture_screen_set_preconditions) {
                     val userManager: UserManager? =
                         context.getSystemService(UserManager::class.java)
                     if (userManager != null) {
