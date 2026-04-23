@@ -23,6 +23,9 @@ import android.content.DialogInterface
 import android.os.Build
 import android.os.Bundle
 import android.os.UserHandle
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.view.accessibility.AccessibilityManager
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.FragmentFactory
@@ -62,6 +65,7 @@ import org.robolectric.shadows.ShadowLooper
 @RunWith(RobolectricTestParameterInjector::class)
 class UseServicePreferenceTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val a11yManager: ShadowAccessibilityManager =
         Shadow.extract(context.getSystemService(AccessibilityManager::class.java))
@@ -144,6 +148,28 @@ class UseServicePreferenceTest {
                 sourceMetricsCategory = 0,
             )
         assertThat(preference.isAvailable(context)).isFalse()
+    }
+
+    @EnableFlags(android.view.accessibility.Flags.FLAG_NEW_SHORTCUT_LIFECYCLE)
+    @Test
+    fun isAvailable_requireShortcut_returnFalse() {
+        val a11yServiceInfo = createA11yServiceInfo()
+        a11yServiceInfo.flags =
+            a11yServiceInfo.flags or AccessibilityServiceInfo.FLAG_REQUIRE_SHORTCUT
+        val preference = UseServicePreference(context, a11yServiceInfo, sourceMetricsCategory = 0)
+
+        assertThat(preference.isAvailable(context)).isFalse()
+    }
+
+    @DisableFlags(android.view.accessibility.Flags.FLAG_NEW_SHORTCUT_LIFECYCLE)
+    @Test
+    fun isAvailable_requireShortcut_flagDisabled_returnTrue() {
+        val a11yServiceInfo = createA11yServiceInfo()
+        a11yServiceInfo.flags =
+            a11yServiceInfo.flags or AccessibilityServiceInfo.FLAG_REQUIRE_SHORTCUT
+        val preference = UseServicePreference(context, a11yServiceInfo, sourceMetricsCategory = 0)
+
+        assertThat(preference.isAvailable(context)).isTrue()
     }
 
     @Test
