@@ -121,14 +121,25 @@ object AttestationUtils {
         challenge: ByteArray,
     ): Boolean =
         withContext(Dispatchers.IO) {
-            if (certList.isEmpty()) {
-                Log.e(TAG, "Attestation certificate is null")
-                return@withContext false
-            }
+            try {
+                if (certList.isEmpty()) {
+                    Log.e(TAG, "Attestation certificate is null")
+                    return@withContext false
+                }
 
-            val verifier = Verifier({ prodAnchors }, { emptySet() }, Instant::now)
-            val result = verifier.verify(certList, ChallengeMatcher(ByteString.copyFrom(challenge)))
-            result is VerificationResult.Success
+                if (prodAnchors.isEmpty()) {
+                    Log.e(TAG, "Prod anchors are empty, skipping certificate chain validation")
+                    return@withContext false
+                }
+
+                val verifier = Verifier({ prodAnchors }, { emptySet() }, Instant::now)
+                val result =
+                    verifier.verify(certList, ChallengeMatcher(ByteString.copyFrom(challenge)))
+                result is VerificationResult.Success
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to validate certificate chain", e)
+                false
+            }
         }
 
     /**

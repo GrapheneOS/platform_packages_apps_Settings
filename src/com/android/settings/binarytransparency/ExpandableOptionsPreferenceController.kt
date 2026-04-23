@@ -132,10 +132,7 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                             )
                     }
                 )
-            } else if (
-                expandableOption == ExpandableOptions.BOOTLOADER_LOCKED ||
-                    expandableOption == ExpandableOptions.ROOT_ACCESS
-            ) {
+            } else if (expandableOption != ExpandableOptions.CERTIFIED_ANDROID_BUILD) {
                 expandablePreferences.addPreference(preferenceGroup)
                 preferenceGroup.summary =
                     context.getString(R.string.abt_device_no_information_available)
