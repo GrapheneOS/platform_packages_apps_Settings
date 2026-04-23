@@ -32,7 +32,6 @@ import org.robolectric.annotation.Resetter;
 public class ShadowActivityEmbeddingUtils {
     private static boolean sIsEmbeddingActivityEnabled;
     private static boolean sIsAlreadyEmbedded;
-    private static boolean sIsSearchInPrimaryPaneEnabled;
 
     @Implementation
     public static boolean isEmbeddingActivityEnabled(Context context) {
@@ -47,21 +46,12 @@ public class ShadowActivityEmbeddingUtils {
         return sIsAlreadyEmbedded;
     }
 
-    @Implementation
-    public static boolean isSearchInPrimaryPaneEnabled(Context context) {
-        return sIsSearchInPrimaryPaneEnabled;
-    }
-
     public static void setIsEmbeddingActivityEnabled(boolean isEmbeddingActivityEnabled) {
         sIsEmbeddingActivityEnabled = isEmbeddingActivityEnabled;
     }
 
     public static void setIsAlreadyEmbedded(boolean isAlreadyEmbedded) {
         sIsAlreadyEmbedded = isAlreadyEmbedded;
-    }
-
-    public static void setIsSearchInPrimaryPaneEnabled(boolean isSearchInPrimaryPaneEnabled) {
-        sIsSearchInPrimaryPaneEnabled = isSearchInPrimaryPaneEnabled;
     }
 
     /**
@@ -71,6 +61,5 @@ public class ShadowActivityEmbeddingUtils {
     public static void reset() {
         sIsEmbeddingActivityEnabled = false;
         sIsAlreadyEmbedded = false;
-        sIsSearchInPrimaryPaneEnabled = false;
     }
 }
