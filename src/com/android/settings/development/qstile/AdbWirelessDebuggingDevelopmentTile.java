@@ -16,8 +16,8 @@
 
 package com.android.settings.development.qstile;
 
+import static com.android.settings.development.AdbWirelessDebuggingEnabler.setAdbWifi;
 import static com.android.settingslib.development.AbstractEnableAdbPreferenceController.ADB_SETTING_OFF;
-import static com.android.settingslib.development.AbstractEnableAdbPreferenceController.ADB_SETTING_ON;
 
 import android.app.KeyguardManager;
 import android.content.Context;
@@ -27,12 +27,16 @@ import android.net.Uri;
 import android.os.Handler;
 import android.os.Looper;
 import android.provider.Settings;
+import android.view.ContextThemeWrapper;
 import android.widget.Toast;
 
+import androidx.appcompat.app.AlertDialog;
+
+import com.android.settings.R;
 import com.android.settings.development.AdbWirelessDebuggingPreferenceController;
 
 /**
- * Tile to control the "Wireless debugging" developer setting
+ * This controls the quick settings tile for the "Wireless debugging" developer setting.
  */
 public class AdbWirelessDebuggingDevelopmentTile extends DevelopmentTiles {
     private Context mContext;
@@ -81,24 +85,32 @@ public class AdbWirelessDebuggingDevelopmentTile extends DevelopmentTiles {
         if (isEnabled && mKeyguardManager.isKeyguardLocked()) {
             return;
         }
-
-        // Show error toast if not connected to Wi-Fi
-        if (isEnabled && !AdbWirelessDebuggingPreferenceController.isWifiConnected(mContext)) {
-            // Close quick shade
-            sendBroadcast(new Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS));
-            mToast.show();
+        if (!isEnabled) {
+            setAdbWifi(mContext, false);
+            return;
         }
 
-        writeAdbWifiSetting(isEnabled);
+        final Context themeContext = new ContextThemeWrapper(mContext, R.style.Theme_Settings);
+        final AlertDialog dialog = new AlertDialog.Builder(themeContext,
+                R.style.Theme_AlertDialog)
+                .setTitle(com.android.settingslib.R.string.adbwifi_warning_title)
+                .setMessage(com.android.settingslib.R.string.adbwifi_warning_message)
+                .setPositiveButton(android.R.string.ok, (dialogInterface, which) -> {
+                    // Show error toast if not connected to Wi-Fi
+                    if (!AdbWirelessDebuggingPreferenceController.isWifiConnected(mContext)) {
+                        // Close quick shade
+                        sendBroadcast(new Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS));
+                        mToast.show();
+                    }
+                    setAdbWifi(mContext, true);
+                })
+                .setNegativeButton(android.R.string.cancel, null)
+                .create();
+        showDialog(dialog);
     }
 
     private boolean isAdbWifiEnabled() {
         return Settings.Global.getInt(getContentResolver(), Settings.Global.ADB_WIFI_ENABLED,
                 ADB_SETTING_OFF) != ADB_SETTING_OFF;
-    }
-
-    protected void writeAdbWifiSetting(boolean enabled) {
-        Settings.Global.putInt(getContentResolver(), Settings.Global.ADB_WIFI_ENABLED,
-                enabled ? ADB_SETTING_ON : ADB_SETTING_OFF);
     }
 }

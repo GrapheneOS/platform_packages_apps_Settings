@@ -15,6 +15,8 @@
  */
 package com.android.settings.development;
 
+import static com.android.settings.development.AdbWirelessDebuggingEnabler.setAdbWifi;
+
 import android.content.ContentResolver;
 import android.content.Context;
 import android.database.ContentObserver;
@@ -31,6 +33,7 @@ import android.provider.Settings;
 import android.util.Log;
 import android.widget.Toast;
 
+import androidx.annotation.Nullable;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
@@ -54,12 +57,17 @@ public class AdbWirelessDebuggingPreferenceController extends DeveloperOptionsPr
     private final ContentResolver mContentResolver;
     private final ContentObserver mSettingsObserver;
     private final Handler mHandler = new Handler(Looper.getMainLooper());
+    @Nullable
+    private final DevelopmentSettingsDashboardFragment mDevelopmentSettingsDashboardFragment;
 
     public static final String KEY_TOGGLE_ADB_WIRELESS = "toggle_adb_wireless";
 
-    public AdbWirelessDebuggingPreferenceController(Context context, Lifecycle lifecycle) {
+    public AdbWirelessDebuggingPreferenceController(Context context,
+            @Nullable DevelopmentSettingsDashboardFragment developmentSettingsDashboardFragment,
+            @Nullable Lifecycle lifecycle) {
         super(context);
 
+        mDevelopmentSettingsDashboardFragment = developmentSettingsDashboardFragment;
         if (lifecycle != null) {
             lifecycle.addObserver(this);
         }
@@ -168,17 +176,31 @@ public class AdbWirelessDebuggingPreferenceController extends DeveloperOptionsPr
     @Override
     public boolean onPreferenceChange(Preference preference, Object newValue) {
         final boolean enabled = (Boolean) newValue;
-        if (enabled && !isWifiConnected(mContext)) {
+        if (enabled) {
+            AdbWirelessEnableWarningDialog.show(mDevelopmentSettingsDashboardFragment);
+        } else {
+            setAdbWifi(mContext, false);
+        }
+        return true;
+    }
+
+    /**
+     * Called when the user confirms the wireless debugging warning dialog.
+     */
+    public void onAdbWirelessDialogConfirmed() {
+        if (!isWifiConnected(mContext)) {
             Toast.makeText(
                     mContext, com.android.settingslib.R.string.adb_wireless_no_network_msg,
                             Toast.LENGTH_LONG)
                     .show();
         }
+        setAdbWifi(mContext, true);
+    }
 
-        Settings.Global.putInt(mContext.getContentResolver(),
-                Settings.Global.ADB_WIFI_ENABLED,
-                enabled ? AdbPreferenceController.ADB_SETTING_ON
-                : AdbPreferenceController.ADB_SETTING_OFF);
-        return true;
+    /**
+     * Called when the user dismisses the wireless debugging warning dialog.
+     */
+    public void onAdbWirelessDialogDismissed() {
+        updateState(mPreference);
     }
 }

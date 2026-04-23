@@ -18,9 +18,13 @@ package com.android.settings.development.qstile;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.doNothing;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
 
+import android.app.Dialog;
 import android.app.KeyguardManager;
 import android.content.Context;
 import android.provider.Settings.Global;
@@ -56,6 +60,7 @@ public class AdbWirelessDebuggingDevelopmentTileTest {
         mContext = RuntimeEnvironment.application;
         mWirelessDebugging = spy(new AdbWirelessDebuggingDevelopmentTile());
         doReturn(mContext.getContentResolver()).when(mWirelessDebugging).getContentResolver();
+        ReflectionHelpers.setField(mWirelessDebugging, "mContext", mContext);
         ReflectionHelpers.setField(mWirelessDebugging, "mKeyguardManager", mKeyguardManager);
         ReflectionHelpers.setField(mWirelessDebugging, "mToast", mToast);
     }
@@ -158,7 +163,7 @@ public class AdbWirelessDebuggingDevelopmentTileTest {
     }
 
     @Test
-    public void setIsEnabled_true_keyguardUnlocked_shouldEnableAdbWifi() {
+    public void setIsEnabled_true_keyguardUnlocked_shouldShowDialog() {
         // Precondition: set the tile to disabled
         Global.putInt(mContext.getContentResolver(),
                 Global.ADB_WIFI_ENABLED, 0 /* setting enabled */);
@@ -166,10 +171,12 @@ public class AdbWirelessDebuggingDevelopmentTileTest {
         doReturn(false).when(mKeyguardManager).isKeyguardLocked();
         // Wifi connected
         ShadowWirelessDebuggingPreferenceController.setIsWifiConnected(true);
+        doNothing().when(mWirelessDebugging).showDialog(any(Dialog.class));
 
         mWirelessDebugging.setIsEnabled(true);
 
-        assertThat(mWirelessDebugging.isEnabled()).isTrue();
+        verify(mWirelessDebugging).showDialog(any(Dialog.class));
+        assertThat(mWirelessDebugging.isEnabled()).isFalse();
     }
 
     @Test
