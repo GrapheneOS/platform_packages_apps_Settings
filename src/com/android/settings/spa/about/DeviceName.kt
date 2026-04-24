@@ -49,6 +49,7 @@ object DeviceNamePreference {
                 stringResource(R.string.my_device_info_device_name_preference_title)
             override val summary = { deviceNamePresenter.deviceName }
             override val onClick = dialogPresenter::open
+            override val enabled = { deviceNamePresenter.isEnabled }
         })
 
     }
@@ -63,4 +64,6 @@ class DeviceNamePresenter(val context: Context) {
         DeviceNamePreferenceController(context, "unused_key")
 
     val deviceName: String get() = deviceNamePreferenceController.summary.toString()
+
+    val isEnabled: Boolean get() = deviceNamePreferenceController.isAvailable
 }

@@ -16,6 +16,8 @@
 
 package com.android.settings.bluetooth;
 
+import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.DISABLED_FOR_USER;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
@@ -27,6 +29,7 @@ import static org.mockito.Mockito.when;
 
 import android.bluetooth.BluetoothAdapter;
 import android.content.Context;
+import android.os.UserManager;
 
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
@@ -67,12 +70,15 @@ public class BluetoothDeviceRenamePreferenceControllerTest {
     private BluetoothDeviceRenamePreferenceController mController;
     private BluetoothAdapter mBluetoothAdapter;
     private ShadowBluetoothAdapter mShadowBluetoothAdapter;
+    private UserManager mUserManager;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
 
         mContext = spy(RuntimeEnvironment.application);
+        mUserManager = spy(mContext.getSystemService(UserManager.class));
+        when(mContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
         mPreference = new Preference(mContext);
         mPreference.setKey(PREF_KEY);
         mBluetoothAdapter = BluetoothAdapter.getDefaultAdapter();
@@ -125,5 +131,21 @@ public class BluetoothDeviceRenamePreferenceControllerTest {
         mController.updatePreferenceState(mPreference);
 
         assertThat(mPreference.isVisible()).isFalse();
+    }
+
+    @Test
+    public void getAvailabilityStatus_guestUser_returnsDisabledForUser() {
+        mShadowBluetoothAdapter.setEnabled(true);
+        when(mUserManager.isGuestUser()).thenReturn(true);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_FOR_USER);
+    }
+
+    @Test
+    public void getAvailabilityStatus_regularUser_returnsAvailable() {
+        mShadowBluetoothAdapter.setEnabled(true);
+        when(mUserManager.isGuestUser()).thenReturn(false);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
 }

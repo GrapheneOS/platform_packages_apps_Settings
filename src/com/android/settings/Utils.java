@@ -204,6 +204,14 @@ public final class Utils extends com.android.settingslib.Utils {
     }
 
     /**
+     * Returns true if the current user is a guest user.
+     */
+    public static boolean isGuestUser(Context context) {
+        UserManager userManager = context.getSystemService(UserManager.class);
+        return userManager != null && userManager.isGuestUser();
+    }
+
+    /**
      * Enum for returning biometric status.
      * {@link OK} no error detected when requesting mandatory biometrics authentication
      * {@link NOT_ACTIVE} mandatory biometrics is not active
