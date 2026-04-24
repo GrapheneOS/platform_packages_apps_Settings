@@ -430,7 +430,7 @@ public class FingerprintSettings extends SubSettings {
                         retryFingerprint();
                         break;
                     case MSG_FINGER_AUTH_FAIL:
-                        // No action required... fingerprint will allow up to 5 of these
+                        MSDLPlayerWrapper.INSTANCE.playToken(MSDLToken.FAILURE);
                         break;
                     case MSG_FINGER_AUTH_ERROR:
                         handleError(msg.arg1 /* errMsgId */, (CharSequence) msg.obj /* errStr */);
