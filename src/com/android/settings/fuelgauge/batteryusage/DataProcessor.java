@@ -114,8 +114,6 @@ public final class DataProcessor {
 
     @VisibleForTesting static boolean sDebug = false;
 
-    @VisibleForTesting static long sTestCurrentTimeMillis = 0;
-
     @VisibleForTesting static Set<String> sTestSystemAppsPackageNames;
 
     @VisibleForTesting
@@ -443,7 +441,7 @@ public final class DataProcessor {
             return resultMap;
         }
         Collections.sort(rawTimestampList);
-        final long currentTime = getCurrentTimeMillis();
+        final long currentTime = TimestampUtils.getCurrentTimeMillis();
         final List<Long> expectedTimestampList = getTimestampSlots(rawTimestampList, currentTime);
         interpolateHistory(
                 context, rawTimestampList, expectedTimestampList, batteryHistoryMap, resultMap);
@@ -652,7 +650,7 @@ public final class DataProcessor {
             return new BatteryDiffData(
                     context,
                     startTimestamp,
-                    getCurrentTimeMillis(),
+                    TimestampUtils.getCurrentTimeMillis(),
                     /* startBatteryLevel= */ 100,
                     getCurrentLevel(context),
                     /* screenOnTime= */ 0L,
@@ -699,7 +697,7 @@ public final class DataProcessor {
         return new BatteryDiffData(
                 context,
                 startTimestamp,
-                getCurrentTimeMillis(),
+                TimestampUtils.getCurrentTimeMillis(),
                 /* startBatteryLevel= */ 100,
                 getCurrentLevel(context),
                 /* screenOnTime= */ 0L,
@@ -1105,7 +1103,7 @@ public final class DataProcessor {
 
     private static List<AppUsageEvent> getCurrentAppOnTopEvents(final Context context) {
         final long startTime = System.currentTimeMillis();
-        final long currentTimeMs = getCurrentTimeMillis();
+        final long currentTimeMs = TimestampUtils.getCurrentTimeMillis();
         final ActivityManager activityManager = context.getSystemService(ActivityManager.class);
         final List<ActivityManager.RunningAppProcessInfo> runningAppProcesses =
                 activityManager.getRunningAppProcesses();
@@ -2117,10 +2115,6 @@ public final class DataProcessor {
             return 0.0;
         }
         return delta;
-    }
-
-    private static long getCurrentTimeMillis() {
-        return sTestCurrentTimeMillis > 0 ? sTestCurrentTimeMillis : System.currentTimeMillis();
     }
 
     private static void log(

@@ -23,6 +23,7 @@ import android.os.UserManager;
 import androidx.annotation.Nullable;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 class UserIdsSeries {
@@ -33,7 +34,14 @@ class UserIdsSeries {
     @Nullable private UserInfo mPrivateUser = null;
     @Nullable private UserInfo mManagedProfileUser = null;
 
-    UserIdsSeries(final Context context, final boolean isNonUIRequest, final boolean excludeProfiles) {
+    public static final int FLAG_MAIN_USER        = 1 << 0;         // 1
+    public static final int FLAG_PRIVATE_PROFILE  = 1 << 1;         // 2
+    public static final int FLAG_PRIVATE_PROFILE_LOCKED = 1 << 2;   // 4
+    public static final int FLAG_MANAGED_PROFILE  = 1 << 3;         // 8
+    public static final int FLAG_MANAGED_PROFILE_LOCKED = 1 << 4;   // 16
+
+    UserIdsSeries(final Context context, final boolean isNonUIRequest,
+            final boolean excludeProfiles) {
         mUserManager = context.getSystemService(UserManager.class);
         mCurrentUserId = context.getUserId();
 
@@ -64,6 +72,7 @@ class UserIdsSeries {
                 mVisibleUserIds.add(userInfo.id);
             }
         }
+        Collections.sort(mVisibleUserIds);
     }
 
     UserIdsSeries(final Context context, final boolean isNonUIRequest) {
@@ -90,10 +99,50 @@ class UserIdsSeries {
         return !mVisibleUserIds.contains((int) userId);
     }
 
-    boolean isMainUserProfileOnly() {
+    /** Returns whether periodic job can obtain the historical data from BatteryUsageSlot database
+     *  based on the current users and profile status:
+     *  1. For multi-users, only the data from MainUser is persisted and available.
+     *  2. For multi-profiles of main user, slots contains app usage data from private space
+     *  (the sensitive data) is excluded from the database.
+     */
+    boolean canLoadFromUsageSlotDatabase() {
         return mUserManager != null
                 && mUserManager.isMainUser()
-                && mPrivateUser == null
-                && mManagedProfileUser == null;
+                && (mPrivateUser == null || mPrivateUser.isQuietModeEnabled());
+    }
+
+    /** Checks whether periodic job can store the calculated slot data to BatteryUsageSlot database
+     *  based on the current users and profile status:
+     *  1. Consists with {@link #canStoreInUsageSlotDatabase()}, data from non-main user and from
+     *  private space should not store in the database.
+     *  2. For work-profile of main user, the screen usage data is available only when the work apps
+     *  are not paused.
+     */
+    boolean canStoreInUsageSlotDatabase() {
+        return canLoadFromUsageSlotDatabase()
+                && (mManagedProfileUser == null || !mManagedProfileUser.isQuietModeEnabled());
+    }
+
+    int getUserProfileStatus() {
+        if (mUserManager == null) {
+            return -1;
+        }
+        int encodedStatus = 0;
+        if (mUserManager.isMainUser()) {
+            encodedStatus |= FLAG_MAIN_USER;
+        }
+        if (mManagedProfileUser != null) {
+            encodedStatus |= FLAG_MANAGED_PROFILE;
+            if (mManagedProfileUser.isQuietModeEnabled()) {
+                encodedStatus |= FLAG_MANAGED_PROFILE_LOCKED;
+            }
+        }
+        if (mPrivateUser != null) {
+            encodedStatus |= FLAG_PRIVATE_PROFILE;
+            if (mPrivateUser.isQuietModeEnabled()) {
+                encodedStatus |= FLAG_PRIVATE_PROFILE_LOCKED;
+            }
+        }
+        return encodedStatus;
     }
 }
