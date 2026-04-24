@@ -24,52 +24,51 @@ import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin
 class RestrictedDelegate(override var restrictionPolicy: RestrictionPolicy? = null) :
     RestrictedComponent {
 
+    private var state = RestrictionState()
+
     override var onRestrictionStateChanged: (() -> Unit)? = null
 
-    override var enforcedAdmin: EnforcedAdmin? = null
-        private set(value) {
-            if (field != value) {
-                field = value
-                onRestrictionStateChanged?.invoke()
-            }
-        }
+    override var useAdminDisabledSummary: Boolean = false
 
-    override var ecmIntent: Intent? = null
-        private set(value) {
-            if (field != value) {
-                field = value
-                onRestrictionStateChanged?.invoke()
-            }
-        }
+    override val enforcedAdmin: EnforcedAdmin?
+        get() = state.enforcedAdmin
 
-    override var hasBaseRestriction: Boolean = false
-        private set(value) {
-            if (field != value) {
-                field = value
-                onRestrictionStateChanged?.invoke()
-            }
-        }
+    override val ecmIntent: Intent?
+        get() = state.ecmIntent
 
-    override var isAdvancedProtection: Boolean = false
-        private set(value) {
-            if (field != value) {
-                field = value
-                onRestrictionStateChanged?.invoke()
-            }
-        }
+    override val hasBaseRestriction: Boolean
+        get() = state.hasBaseRestriction
+
+    override val isAdvancedProtection: Boolean
+        get() = state.isAdvancedProtection
 
     override val isRestricted: Boolean
-        get() = enforcedAdmin != null || hasBaseRestriction || ecmIntent != null
-
-    override var useAdminDisabledSummary: Boolean = false
+        get() = state.isRestricted
 
     override fun syncState(context: Context) {
         val result = restrictionPolicy?.evaluate(context) ?: PolicyResult()
 
-        // Update internal state which will trigger onRestrictionStateChanged if needed
-        hasBaseRestriction = result.hasBaseRestriction
-        enforcedAdmin = result.enforcedAdmin
-        ecmIntent = result.ecmIntent
-        isAdvancedProtection = result.isAdvancedProtection
+        val newState =
+            RestrictionState(
+                enforcedAdmin = result.enforcedAdmin,
+                ecmIntent = result.ecmIntent,
+                hasBaseRestriction = result.hasBaseRestriction,
+                isAdvancedProtection = result.isAdvancedProtection,
+            )
+
+        if (state != newState) {
+            state = newState
+            onRestrictionStateChanged?.invoke()
+        }
     }
+}
+
+private data class RestrictionState(
+    val enforcedAdmin: EnforcedAdmin? = null,
+    val ecmIntent: Intent? = null,
+    val hasBaseRestriction: Boolean = false,
+    val isAdvancedProtection: Boolean = false,
+) {
+    val isRestricted: Boolean
+        get() = enforcedAdmin != null || hasBaseRestriction || ecmIntent != null
 }
