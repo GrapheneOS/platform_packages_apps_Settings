@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Envoyer vos commentaires"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Quel est votre degré de satisfaction à l\'égard de l\'agrandissement?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Répondre au sondage"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Applis téléchargées"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Fonctions expérimentales"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Commutateurs de fonctionnalité"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Balayez l\'écran du haut vers le bas. Ce raccourci sera accessible quand vous aurez terminé de configurer l\'appareil.}one{Balayez l\'écran du haut vers le bas avec # doigt. Ce raccourci sera accessible quand vous aurez terminé de configurer l\'appareil.}other{Balayez l\'écran du haut vers le bas avec # doigts. Ce raccourci sera accessible quand vous aurez terminé de configurer l\'appareil.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Touche de la rangée supérieure"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Appuyer sur la touche d\'accessibilité dans la rangée supérieure du clavier"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Paramètres rapides"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Touches de volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"touches de volume"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Dernière charge complète"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"La charge complète dure environ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"L\'autonomie restante de la pile est approximative et peut changer en fonction de l\'utilisation"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Utilisation de la pile"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Aucune utilisation depuis la dernière recharge complète"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Aucune utilisation au cours des dernières 24 heures"</string>
@@ -3775,7 +3781,7 @@
     <string name="remote_media_volume_option_title" msgid="7907330631195715350">"Volume de Google Cast"</string>
     <string name="call_volume_option_title" msgid="1461105986437268924">"Volume des appels"</string>
     <string name="alarm_volume_option_title" msgid="6398641749273697140">"Volume des alarmes"</string>
-    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Volume de l\'Assistant"</string>
+    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Volume de l\'assistant"</string>
     <string name="ring_volume_option_title" msgid="1520802026403038560">"Volume sonnerie et notifications"</string>
     <string name="separate_ring_volume_option_title" msgid="2212910223857375951">"Volume de la sonnerie"</string>
     <string name="notification_volume_option_title" msgid="4838818791683615978">"Volume des notifications"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"L\'accès racine restreint limite les dommages potentiels que les logiciels malveillants peuvent causer sur l\'appareil."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Un accès racine sans restriction expose votre appareil à de graves violations de sécurité et même à des dommages potentiels. Pour restreindre l\'accès racine, suivez les instructions du fabricant de l\'appareil."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Effectuer la vérification avec un autre appareil"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hachage du Démarrage vérifié"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Le profil professionnel est géré par :"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Géré par <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ouvrir par défaut"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI et alimentation"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Caméra Web et alimentation"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Appareil inconnu de <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Appareil inconnu [<xliff:g id="VENDOR_ID">%1$04x</xliff:g> :<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Appareil inconnu [<xliff:g id="VENDOR_ID">%1$04X</xliff:g> :<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# appli peut accéder à cet appareil}one{# appli peut accéder à cet appareil}other{# applis peuvent accéder à cet appareil}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Détails de l\'appareil"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Applis qui peuvent accéder à cet appareil"</string>
@@ -4738,7 +4743,7 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"Votre administrateur peut surveiller et gérer les applis et les données associées à cet utilisateur, y compris les paramètres, les autorisations, l\'accès aux contenus de l\'entreprise, l\'activité réseau et les données de localisation de l\'appareil."</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"Votre administrateur peut surveiller et gérer les applis et les données associées à cet appareil, y compris les paramètres, les autorisations, l\'accès aux contenus de l\'entreprise, l\'activité réseau et les données de localisation de l\'appareil."</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"Votre administrateur d\'appareil pourrait être en mesure d\'accéder aux données associées à cet appareil, de modifier ses paramètres et de gérer des applis."</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Restreint par la protection avancée"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Action restreinte par la protection avancée"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Pour votre sécurité, la protection avancée exige que ce paramètre reste activé"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Pour votre sécurité, la protection avancée exige que ce paramètre reste désactivé"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Pour votre sécurité, la protection avancée empêche cette action"</string>
@@ -5928,7 +5933,7 @@
     <string name="generic_accessibility_service_on" msgid="4466229372357726824">"Activé"</string>
     <string name="generic_accessibility_service_off" msgid="4759859497651675724">"Fonctionnalité désactivée"</string>
     <string name="generic_accessibility_feature_shortcut_off" msgid="4022872394514077907">"Désactivé"</string>
-    <string name="accessibility_shortcut_state_off" msgid="8158137799007601475">"Désactivé"</string>
+    <string name="accessibility_shortcut_state_off" msgid="8158137799007601475">"Désactivés"</string>
     <string name="daltonizer_state_on" msgid="131013270022603983">"Activée"</string>
     <string name="daltonizer_state_off" msgid="1162285688069856179">"Désactivée"</string>
     <string name="color_inversion_state_on" msgid="1160969033636440368">"Activée"</string>
@@ -6084,7 +6089,7 @@
     <string name="audio_streams_main_page_name_dialog_format_alert" msgid="6797839340871206774">"Le nom de votre flux audio doit contenir de 4 à 32 caractères et doit n\'utiliser que des lettres, des chiffres et des symboles"</string>
     <string name="audio_streams_qr_code_scanner_label" msgid="8799703301071378034">"Lecteur de code QR"</string>
     <string name="audio_streams_qr_code_help_with_link" msgid="5542328067190486479"><annotation id="link">"Besoin d\'aide?"</annotation></string>
-    <string name="homepage_search" msgid="6759334912284663559">"Rechercher dans les paramètres"</string>
+    <string name="homepage_search" msgid="6759334912284663559">"Recherchez dans les paramètres"</string>
     <string name="keywords_contacts_storage" msgid="9061213057165337893">"contacts, stockage, compte"</string>
     <string name="contacts_storage_settings_title" msgid="1574030546525203810">"Stockage des contacts"</string>
     <string name="contacts_storage_device_only_preference_label" msgid="970250816918108264">"Appareil uniquement"</string>

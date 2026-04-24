@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Rəy bildirin"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Böyütmədən nə dərəcədə razısınız?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Sorğuda iştirak edin"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Endirilmiş tətbiqlər"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimental"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Eksperimental funksiyalar"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Ekranın yuxarısından aşağı çəkin. Bu qısayol cihaz quraşdırmasından sonra əlçatan olacaq.}other{Ekranın yuxarısından # barmaqla aşağı çəkin. Bu qısayol cihaz quraşdırmasından sonra əlçatan olacaq.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Yuxarı sətir düyməsi"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Klaviaturanın yuxarı sətrində əlçatanlıq düyməsini basın"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Sürətli Ayarlar"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Səs düymələri"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"səs düymələri"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Cihazınız və tünd temanı dəstəkləyən tətbiqlər üçün tünd temanı aktivləşdirir"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Genişləndirildi"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Genişləndirilmiş tünd tema"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"İndividual tətbiqlər"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Tünd temanı dəstəkləməyən əksər tətbiqlərə tünd temanı avtomatik tətbiq edərək əlçatanlığı yaxşılaşdırır"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Genişləndirilmiş seçimdə problemlərlə qarşılaşırsınızsa, standart seçimdən istifadə edin."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"məcburi inversiya, rəng inversiyası, kontrast, ağıllı inversiya"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"məcburi inversiya, rəng inversiyası, kontrast, ağıllı inversiya, tətbiq üzrə, istisnalar, individual tətbiqlər, tətbiqlər üçün qaranlıq rejim"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Genişləndirilmiş tünd tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Genişləndirilmiş tünd tema ayarları"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Genişləndirilmiş tünd tema ayarlarını açın"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Sonuncu tam doldurma"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Tam doldurulmuş batareya təxminən bu qədər davam edir"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Qalan batareya vaxtı təxminidir və istifadəyə əsasən dəyişə bilər"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Enerji istifadəsi"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Son tam şarjdan sonra istifadə olunmayıb"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Son 24 saat ərzində istifadə edilməyib"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, sürücülük rejimi"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Cihaz və aksesuarlar"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Taçped, klaviatura, displey, səs"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Parlaqlıq, rəng, tünd tema, kilid ekranı, mətn"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Parlaqlıq, rəng, tünd tema, kilid ekranı, mətn, toxunuş"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Yenidən başladın"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"İndi yox"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Qabaqcıl yaddaş qorunması haqqında ətraflı məlumat əldə edin."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS doğrulaması"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Cihaz versiyasının təhlükəsizliyini yoxlayın"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"doğrulama, şəffaflıq, binar"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS doğrulaması cihazın rəsmi və təhlükəsiz Android versiyası ilə işlədiyini doğrulayır.\n\nƏlavə təhlükəsizlik üçün müstəqil doğrulama həyata keçirmək məqsədilə etibarlı ikinci cihazdan istifadə edə bilərsiniz."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Məlumat yoxdur."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect sertifikatı"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikatlıdır"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifikatlı deyil"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Sertifikatlıdır\n\nBu cihaz Android uyğunluq testindən keçib və Google və Play Market tətbiqlərini təhlükəsiz işlədə bilər."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Bu cihaz Android uyğunluq testindən keçməyib və təhlükəli ola bilər."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Versiyanın yayılma dərəcəsi"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Geniş yayılıb"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Geniş yayılmayıb"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Bu versiya hazırda çox sayda Android cihazında quraşdırılıb. Geniş yayılan versiyalar doğrulanır və müdaxilə edilmə ehtimalı azdır."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Bu versiya yalnız cihazınızla eyni növdə olan az sayda cihazda mövcuddur. Geniş yayılmayan versiyaların təhlükəli olmaq ehtimalı çoxdur. Cihazın güncəllənməsi bu problemi həll edə bilər."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Yükləyici"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Kilidli"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Kiliddən çıxarılıb"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Yükləyici kilidli olduqda bu cihaza yalnız rəsmi, doğrulanmış Android versiyaları quraşdırıla bilər."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Yükləyici kiliddən çıxarıldıqda bu cihaza qeyri-rəsmi və potensial təhlükəli versiyalar quraşdırıla bilər. Yükləyicini kilidləmək üçün cihaz istehsalçısının təlimatlarına əməl edin."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Birləşdirmə girişi"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Məhdud"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Məhdudiyyətsiz"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Məhdud birləşdirmə girişi zərərli proqramın cihaza potensial zərərini məhdudlaşdırır."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Məhdudiyyətsiz birləşdirmə girişi cihazı ciddi təhlükəsizlik pozuntularına və hətta potensial zərərə məruz qoyur. Birləşdirmə girişini məhdudlaşdırmaq üçün cihaz istehsalçısının təlimatlarına əməl edin."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Başqa cihazla doğrulayın"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Doğrulanmış yükləmə heşi"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Bu iş profilini idarə edir:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> tərəfindən idarə olunur"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Defolt olaraq açılsın"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI və enerji tədarükü"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Veb-kamera və təchiz edilən enerji"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> adlı istehsalçıdan naməlum cihaz"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Naməlum cihaz [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Naməlum cihaz [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# tətbiq bu cihaza daxil ola bilər}other{# tətbiq bu cihaza daxil ola bilər}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Cihazın təfərrüatları"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Bu cihaza daxil ola bilən tətbiqlər"</string>

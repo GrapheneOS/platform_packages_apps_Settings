@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Bendrinkite atsiliepimą"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Kiek esate patenkinti didinimu?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Dalyvauti apklausoje"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Atsisiųstos programos"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimentinė versija"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Funkcijų žymos"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Perbraukite žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}one{Perbraukite # pirštu žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}few{Perbraukite # pirštais žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}many{Perbraukite # piršto žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}other{Perbraukite # pirštų žemyn nuo ekrano viršaus. Šis spartusis veiksmas bus galimas baigus įrenginio sąranką.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Viršutinės eilutės klavišas"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Paspauskite pritaikomumo klavišą viršutinėje klaviatūros eilutėje"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Spartieji nustatymai"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Garsumo klavišai"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"garsumo klavišai"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Paskutinis visiškas įkrovimas"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Visiškai įkrauti trunka apie"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Likęs akumuliatoriaus veikimo laikas yra apytikslis ir gali pasikeisti atsižvelgiant į naudojimą"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Akumuliatoriaus energijos vartojimas"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nenaudota nuo paskutinio visiško įkrovimo"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nenaudota per pastarąsias 24 val."</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ribota šakninė prieiga apriboja galimą žalą, kurią kenkėjiška programa gali padaryti įrenginyje."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neribota šakninė prieiga gali sukelti rimtų saugos pažeidimų ir netgi galimų pažeidimų įrenginyje. Jei norite apriboti šakninę , vadovaukitės įrenginio gamintojo instrukcijomis."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Patvirtinimas naudojant kitą įrenginį"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Patvirtinto operacinės sistemos paleidimo maiša"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šį darbo profilį tvarko:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Tvarkoma naudojant „<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>“"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atidaryti pagal numatyt. nustatymus"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI ir maitinimo tiekimas"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Žiniatinklio kamera ir maitinimo tiekimas"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Nežinomas įrenginys iš „<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>“"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nežinomas įrenginys [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nežinomas įrenginys [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# programa gali pasiekti šį įrenginį}one{# programą gali pasiekti šį įrenginį}few{# programos gali pasiekti šį įrenginį}many{# programos gali pasiekti šį įrenginį}other{# programų gali pasiekti šį įrenginį}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Išsami įrenginio informacija"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Programos, kurios gali pasiekti šį įrenginį"</string>

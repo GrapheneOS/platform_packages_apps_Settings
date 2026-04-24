@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"分享反馈"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"您对放大功能的满意度如何？"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"填写调查问卷"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"已下载的应用"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"实验性功能"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"功能标志"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{从屏幕顶部向下滑动。您完成设备设置后将可使用此快捷方式。}other{用 # 根手指从屏幕顶部向下滑动。您完成设备设置后将可使用此快捷方式。}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"顶行键"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"按键盘顶行中的无障碍功能键"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"快捷设置"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"音量键"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"音量键"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"为设备和支持深色主题的应用开启深色主题"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"扩展"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"扩展深色主题"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"个别应用"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"自动将深色主题应用于大多数不支持深色主题的应用，帮助提升无障碍体验"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"如果在使用扩展选项时遇到问题，请使用标准选项。"</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"强制反转, 颜色反转, 对比度, 智能反转, force invert, color inversion, contrast, smart invert"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"强制反转, 颜色反转, 对比度, 智能反转, 针对每个应用, 例外情况, 个别应用, 应用深色模式, force invert, color inversion, contrast, smart invert, per-app, exceptions, individual apps, dark mode for apps"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"扩展深色主题"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"扩展深色主题设置"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"打开扩展深色主题设置"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"上次充满电"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"电池充满电后的大致使用时长"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"剩余电池续航时间为大致数据，可能会因使用情况而变化"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"电池用量"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"自上次充满电后，未曾使用"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"过去 24 小时内未使用过"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"蓝牙、Android Auto、驾车模式"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"蓝牙、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"蓝牙、Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"设备和配件"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"触控板、键盘、显示、声音"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、颜色、深色主题、锁屏、文本"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"亮度、颜色、深色主题、锁屏、文本、触摸"</string>
@@ -3881,8 +3883,8 @@
     <string name="mode_grayscale_title" msgid="6027553257331235461">"灰度模式"</string>
     <string name="mode_grayscale_title_secondary_list" msgid="2662593380253642581">"灰度模式"</string>
     <string name="mode_grayscale_summary" msgid="6682099523626777038">"将屏幕调成黑白色"</string>
-    <string name="mode_aod_title" msgid="5903435070341237325">"让屏幕保持关闭状态"</string>
-    <string name="mode_aod_title_secondary_list" msgid="8268180392811027557">"让屏幕保持关闭状态"</string>
+    <string name="mode_aod_title" msgid="5903435070341237325">"不唤醒屏幕"</string>
+    <string name="mode_aod_title_secondary_list" msgid="8268180392811027557">"不唤醒屏幕"</string>
     <string name="mode_aod_summary" msgid="7516159044827627065">"停用屏幕常亮"</string>
     <string name="mode_wallpaper_title" msgid="5549693923133928374">"调暗壁纸"</string>
     <string name="mode_wallpaper_title_secondary_list" msgid="5034602021811580157">"调暗壁纸"</string>
@@ -4351,7 +4353,7 @@
     <string name="zen_mode_summary_always" msgid="722093064250082317">"更改为一律允许打扰"</string>
     <string name="zen_mode_rename_title" msgid="8146882272966214558">"修改模式"</string>
     <string name="zen_mode_new_custom_title" msgid="7513785385574267851">"创建模式"</string>
-    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"自定义模式"</string>
+    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"自定义"</string>
     <string name="zen_mode_edit_name_hint" msgid="4584652062167540536">"模式名称"</string>
     <string name="zen_mode_edit_name_empty_error" msgid="5788063278827188275">"模式名称不能为空"</string>
     <string name="zen_mode_edit_choose_icon_title" msgid="6452801577128788362">"选择一个图标"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"重启"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"以后再说"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"详细了解高级内存保护功能。"</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android 操作系统验证"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"检查设备版本的安全性"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"验证, 透明度, 二进制, verification, transparency, binary"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android 操作系统验证会检查您的设备运行的是否为官方且安全的 Android 版本。\n\n为进一步提高安全性，您可以使用可信的第二部设备执行独立验证。"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"没有任何信息。"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 保护机制认证"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已认证"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未经认证"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"已认证\n\n此设备已通过 Android 兼容性测试，可以安全地运行 Google 和 Play 商店的应用。"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"此设备未通过 Android 兼容性测试，可能不安全。"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"版本普及程度"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"广泛分发"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"不常见"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"此版本目前已在大量 Android 设备上广泛安装。广泛分发的版本经过验证，被篡改的可能性较低。"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"只有少数与您同类型的设备使用此版本。不常见的版本可能存在更高的安全风险。更新设备或许能解决此问题。"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"引导加载程序"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"已锁定"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解锁"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"引导加载程序处于锁定状态时，此设备只能安装经过验证的官方 Android 版本。"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"引导加载程序处于解锁状态时，此设备可能会被安装具有潜在危险的非官方版本。若要锁定引导加载程序，请按照设备制造商的说明操作。"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Root 访问权限"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"受限"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"不受限"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"受限的 root 访问权限可减少恶意软件对设备造成的潜在损害。"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"不受限的 root 访问权限会使您的设备面临严重的安全事故，甚至可能造成损坏。如需限制 root 访问权限，请按照设备制造商的说明操作。"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"使用其他设备验证"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"启动时验证哈希值"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"此工作资料由以下应用管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由“<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>”管理"</string>
     <string name="launch_by_default" msgid="892824422067985734">"默认打开"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"开启 MIDI 模式并为其他设备充电"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"摄像头和为其他设备充电"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"由“<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>”提供的未知设备"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"未知设备 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"未知设备 [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# 个应用可以访问此设备}other{# 个应用可以访问此设备}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"设备详细信息"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"可以访问此设备的应用"</string>
@@ -4768,10 +4743,10 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"您的管理员可以监控和管理与此用户相关的应用和数据（其中包括设置、权限、企业权限、网络活动和设备的位置信息）。"</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"您的管理员可以监控和管理与此设备相关的应用和数据（其中包括设置、权限、企业权限、网络活动和设备的位置信息）。"</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"您设备的管理员或许能够访问与此设备相关的数据、管理应用以及更改此设备的设置。"</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"已被“高级保护”功能限制"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"受高级保护功能限制"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"为保障您的安全，“高级保护”功能要求此设置保持启用状态"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"为保障您的安全，“高级保护”功能要求此设置保持关闭状态"</string>
-    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"为保障您的安全，“高级保护”功能会阻止此操作"</string>
+    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"为保障您的安全，高级保护功能会阻止此操作"</string>
     <string name="disabled_by_advanced_protection_help_button_title" msgid="6539346613660731777">"设置"</string>
     <string name="wifi_autojoin_disabled_title" msgid="2367026291219253993">"不建议自动连接"</string>
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"为确保设备安全，“高级保护”功能建议不要自动连接到此类不安全的网络。"</string>
@@ -5206,7 +5181,7 @@
     <string name="account_dashboard_title_with_passkeys" msgid="648242372086733541">"密码、通行密钥和账号"</string>
     <string name="dashboard_title_passwords_passkeys" msgid="1811104856434785799">"密码和通行密钥"</string>
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"账号和备份"</string>
-    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"备份数据或从另一台设备复制数据"</string>
+    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"备份数据、从另一部设备复制数据"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"管理账号"</string>
     <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"备份或复制数据"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;要关闭所有服务吗？&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;关闭后，系统将无法在您登录时自动填充密码、通行密钥和其他已保存的信息"</string>

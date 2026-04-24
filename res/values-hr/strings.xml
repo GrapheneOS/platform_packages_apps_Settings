@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Podijelite povratne informacije"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Koliko ste zadovoljni povećanjem?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Ispunite anketu"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Preuzete aplikacije"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimentalno"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Oznake značajki"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Prijeđite prstom od vrha zaslona prema dolje. Taj će prečac biti dostupan nakon što dovršite postavljanje uređaja.}one{Prijeđite # prstom od vrha zaslona prema dolje. Taj će prečac biti dostupan nakon što dovršite postavljanje uređaja.}few{Prijeđite # prstima od vrha zaslona prema dolje. Taj će prečac biti dostupan nakon što dovršite postavljanje uređaja.}other{Prijeđite od vrha zaslona prema dolje s # prstiju Taj će prečac biti dostupan nakon što dovršite postavljanje uređaja.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tipka u gornjem redu"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Pritisnite tipku za pristupačnost u gornjem redu tipkovnice"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Brze postavke"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tipke za glasnoću"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tipke za glasnoću"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Uključuje tamnu temu za vaš uređaj i aplikacije koje podržavaju tamnu temu"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Prošireno"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Proširena tamna tema"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Pojedinačne aplikacije"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Automatski primjenjuje tamnu temu na većinu aplikacija koje je ne podržavaju, čime se poboljšava pristupačnost"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Ako imate poteškoća s proširenom opcijom, upotrijebite standardnu opciju."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"prisilna inverzija, inverzija boja, kontrast, pametna inverzija"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"prisilna inverzija, inverzija boja, kontrast, pametna inverzija, po aplikaciji, iznimke, pojedinačne aplikacije, tamni način za aplikacije"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Proširena tamna tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Postavke proširene tamne teme"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Otvorite postavke proširene tamne teme"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Posljednje potpuno punjenje"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Potpuna napunjenost traje oko"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Preostalo vrijeme trajanja baterije približno je i može se mijenjati ovisno o upotrebi"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Potrošnja baterije"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nema upotrebe od zadnjeg potpunog punjenja"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nema potrošnje u posljednja 24 h"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, način za vožnju"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Uređaj i dodaci"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Dodirna podloga, tipkovnica, zaslon, zvuk"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Svjetlina, boja, tamna tema, zaključani zaslon, tekst"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Svjetlina, boja, tamna tema, zaključani zaslon, tekst, dodir"</string>
@@ -3779,7 +3781,7 @@
     <string name="remote_media_volume_option_title" msgid="7907330631195715350">"Glasnoća Google Casta"</string>
     <string name="call_volume_option_title" msgid="1461105986437268924">"Glasnoća poziva"</string>
     <string name="alarm_volume_option_title" msgid="6398641749273697140">"Glasnoća alarma"</string>
-    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Glasnoća Asistenta"</string>
+    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Glasnoća asistenta"</string>
     <string name="ring_volume_option_title" msgid="1520802026403038560">"Glasnoća zvona i obavijesti"</string>
     <string name="separate_ring_volume_option_title" msgid="2212910223857375951">"Glasnoća zvona"</string>
     <string name="notification_volume_option_title" msgid="4838818791683615978">"Glasnoća obavijesti"</string>
@@ -4362,11 +4364,11 @@
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Postavke aplikacija"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Podaci i postavke u aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Upravlja <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
-    <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"Onemogućiti način <xliff:g id="MODE_NAME">%1$s</xliff:g>?"</string>
+    <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"Želite li onemogućiti način <xliff:g id="MODE_NAME">%1$s</xliff:g>?"</string>
     <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"Ovaj se način nikad neće uključiti ako je onemogućen"</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"Onemogući"</string>
     <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"Omogućiti način <xliff:g id="MODE_NAME">%1$s</xliff:g>?"</string>
-    <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"Ovaj se način može automatski uključiti na temelju svojih postavki"</string>
+    <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"Ovaj se način može automatski uključiti ovisno o njegovim postavkama"</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"Omogući"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"Postavite način koji prati uobičajeni raspored"</string>
     <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"Postavite način za sinkronizaciju s događajima iz kalendara i odgovorima na pozivnice"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Pokreni ponovo"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ne sad"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Saznajte više o naprednoj zaštiti memorije."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Potvrda Android OS-a"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Provjerite sigurnost verzije uređaja"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"potvrda, transparentnost, binarna datoteka"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Provjera Android OS-a provjerava je li na vašem uređaju pokrenuta službena i sigurna verzija Androida.\n\nRadi dodatne sigurnosti možete upotrijebiti drugi pouzdani uređaj za neovisnu potvrdu."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Informacije nisu dostupne."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certifikat Play Protecta"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificirano"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nije certificirano"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificirano\n\nOvaj je uređaj prošao testiranje kompatibilnosti s Androidom i može sigurno pokretati aplikacije s Googlea i iz Trgovine Google Play."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Ovaj uređaj nije prošao testiranje kompatibilnosti s Androidom i možda nije siguran."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Rasprostranjenost verzije"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko distribuirano"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Neuobičajeno"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ova je verzija trenutačno instalirana na velikom broju Android uređaja. Široko distribuirane verzije su potvrđene i manje je vjerojatno da će se s njima manipulirati."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ova je verzija pronađena samo na malom broju uređaja iste vrste kao vaš uređaj. Veća je vjerojatnost da će neuobičajene verzije biti nesigurne. Problem se možda može riješiti ažuriranjem uređaja."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Pokretač operativnog sustava"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zaključano"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Otključano"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Kad je pokretač operativnog sustava zaključan, na ovaj se uređaj mogu instalirati samo službene, potvrđene verzije Androida."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Dok je pokretač operativnog sustava otključan, na ovaj se uređaj mogu instalirati neslužbene i potencijalno opasne verzije. Da biste zaključali pokretač operativnog sustava, slijedite upute proizvođača uređaja."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Korijenski pristup"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Ograničeno"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neograničeno"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ograničeni korijenski pristup ograničava potencijalnu štetu koju zlonamjerni softver može nanijeti na uređaju."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neograničen korijenski pristup izlaže vaš uređaj ozbiljnim povredama sigurnosti, pa čak i potencijalnom oštećenju. Da biste ograničili korijenski pristup, slijedite upute proizvođača uređaja."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Potvrdite na drugom uređaju"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash potvrđenog pokretanja"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ovim poslovnim profilom upravlja:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Upravlja: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Otvaranje prema zadanim postavkama"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI i napajanje"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Web-kamera i napajanje"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Nepoznati uređaj proizvođača <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nepoznati uređaj [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nepoznati uređaj [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplikacija može pristupiti ovom uređaju}one{# aplikacija može pristupiti ovom uređaju}few{# aplikacije mogu pristupiti ovom uređaju}other{# aplikacija može pristupiti ovom uređaju}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Pojedinosti o uređaju"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplikacije koje mogu pristupiti ovom uređaju"</string>
@@ -4768,7 +4743,7 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"Vaš administrator može nadzirati aplikacije i podatke povezane s tim korisnikom, uključujući postavke, dopuštenja, korporacijski pristup, aktivnost na mreži i podatke o lokaciji uređaja, te njima upravljati."</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"Vaš administrator može nadzirati aplikacije i podatke povezane s ovim uređajem, uključujući postavke, dopuštenja, korporacijski pristup, aktivnost na mreži i podatke o lokaciji uređaja, te njima upravljati."</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"Administrator uređaja možda može pristupiti podacima povezanim s ovim uređajem, upravljati aplikacijama i promijeniti postavke uređaja."</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Ograničeno na temelju napredne zaštite"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Ograničeno naprednom zaštitom"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Napredna zaštita zahtijeva da ta postavka ostane uključena iz sigurnosnih razloga"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Napredna zaštita zahtijeva da ta postavka ostane isključena iz sigurnosnih razloga"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Napredna zaštita sprječava tu radnju iz sigurnosnih razloga"</string>

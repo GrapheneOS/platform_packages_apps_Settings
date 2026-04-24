@@ -933,20 +933,20 @@
     <string name="external_display_settings_title" msgid="3865786552022665355">"Tashqi displeylar"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Ichki displey"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal kursor"</string>
-    <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Kursorni displeylar orasida suring"</string>
+    <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Kursorni displeylar orasida harakatlantirish"</string>
     <string name="external_display_use_title" msgid="8198257340836261386">"Tashqi displeydan foydalanish"</string>
     <string name="external_display_resolution_settings_title" msgid="2446784716488289268">"Ekran aniqlik darajasi"</string>
     <string name="external_display_resolution_refresh_rate_settings_title" msgid="4331709890849304277">"Aniqlik darajasi va yangilash chastotasi"</string>
     <string name="external_display_refresh_rate_title" msgid="6326813722241312213">"Yangilash chastotasi"</string>
     <string name="external_display_resolution_title" msgid="124681567143280861">"Aniqlik darajasi"</string>
-    <string name="external_display_connection_preference" msgid="3337612335495542718">"Birlamchi aloqa tartibi"</string>
+    <string name="external_display_connection_preference" msgid="3337612335495542718">"Birlamchi ulanish usuli"</string>
     <string name="external_display_connection_preference_desktop" msgid="1132935527002697518">"Alohida ekran sifatida ishlatish"</string>
-    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"Ichki ekranni akslantirish"</string>
+    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"Ichki ekranni aks ettirish"</string>
     <string name="external_display_connection_preference_show_dialog" msgid="6797743658612540027">"Aloqa oynasini chiqarish"</string>
     <string name="hdr_preference_title" msgid="1297374795868644828">"HDR ishlatish"</string>
     <string name="hdr_preference_summary" msgid="2557507660147446325">"Kengroq ranglar diapazoni va yorqinroq ajratib belgilash imkonini beradi"</string>
     <string name="external_display_not_found" msgid="1912355133386555798">"Tashqi displey uzildi"</string>
-    <string name="external_display_rotation" msgid="7160062306817490204">"Burish"</string>
+    <string name="external_display_rotation" msgid="7160062306817490204">"Burilish"</string>
     <string name="external_display_standard_rotation" msgid="545969032327487219">"Standart"</string>
     <string name="external_display_rotation_90" msgid="7371530414227542947">"90°"</string>
     <string name="external_display_rotation_180" msgid="6469137724447819841">"180°"</string>
@@ -960,7 +960,7 @@
     <string name="external_display_topology_hint" msgid="885396727047321347">"Displeylarni qayta tartiblash uchun ushlab torting"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Yoʻnalish strelkalarini chiqarish uchun bosing"</string>
     <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"Displeylarni qayta tartiblash uchun strelka tugmalarini bosing"</string>
-    <string name="external_display_mirroring_title" msgid="2688288527687724603">"Ichki ekranni akslantirish"</string>
+    <string name="external_display_mirroring_title" msgid="2688288527687724603">"Ichki ekranni aks ettirish"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Yangi sozlamalardan foydalanilsinmi?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Agar displey siz istagandek ishlamasa, avvalgi sozlamalarga qaytishingiz mumkin"</string>
     <string name="external_display_resolution_change_dialog_confirm" msgid="8451683005995976984">"Sozlamalardan foydalanish"</string>
@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Fikr-mulohaza bildiring"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Lupa ishlashidan qanchalik qoniqdingiz?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Ishtirok etish"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Yuklab olingan ilovalar"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Tajribaviy"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Tajribaviy funksiyalar"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Ekranning yuqori qismidan pastga torting. Bu yorliq qurilmani sozlashni tugatgandan keyin chiqadi.}other{Ekran tepasidan # ta barmoq bilan pastga suring. Bu yorliq qurilmani sozlashni tugatgandan keyin chiqadi.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Yuqori qator tugmasi"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Klaviaturaning yuqori qatoridagi qulaylik tugmasini bosing"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Tezkor sozlamalar"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tovush tugmalari"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tovush tugmalari"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Oxirgi toʻliq quvvatlanish"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Toʻliq quvvat qancha vaqtga yetishi"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Batareyaning qolgan quvvati taxminiy va u foydalanish intensivligiga qarab farq qilishi mumkin"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Batareya sarfi"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Oxirgi toʻliq quvvatdan keyin ishlatilmagan"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"24 soat ichida orqa fon rejimi ishlatilmagan"</string>
@@ -4593,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI va quvvat uzatish"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Veb-kamera va quvvat uzatish"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Notanish qurilma (<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>)"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Notanish qurilma [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Notanish qurilma [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ta ilova bu qurilmadan foydalanishi mumkin}other{# ta ilova bu qurilmadan foydalanishi mumkin}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Qurilma tafsilotlari"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Bu qurilmadan foydalanishi mumkin ilovalar"</string>
@@ -4737,7 +4743,7 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"Administratoringiz bu foydalanuvchi bilan bog‘liq ilova va ma’lumotlarni, jumladan, sozlamalar, ruxsatnomalar, korporativ kirish huquqi, tarmoqdagi faollik va qurilmaning joylashuvi haqidagi ma’lumotlarni kuzatishi va boshqarishi mumkin."</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"Administratoringiz bu qurilma bilan bog‘liq ilova va ma’lumotlarni, jumladan, sozlamalar, ruxsatnomalar, korporativ kirish huquqi, tarmoqdagi faollik va qurilmaning joylashuvi haqidagi ma’lumotlarni kuzatishi va boshqarishi mumkin."</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"Qurilma administratori bu qurilmaga aloqador maʼlumotlarga kirishi, ilovalarni boshqarishi hamda bu qurilma sozlamalarini oʻzgartirishi mumkin."</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Kengaytirilgan himoya tomonidan cheklangan"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Kuchaytirilgan himoya tomonidan cheklangan"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Xavfsizligingiz uchun Kengaytirilgan himoya bu sozlamaning yoniq turishini talab qiladi"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Xavfsizligingiz uchun Kengaytirilgan himoya bu sozlamani faolsizlantirishni talab qiladi"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Xavfsizligingiz uchun Kengaytirilgan himoya bu harakatning oldini oladi"</string>

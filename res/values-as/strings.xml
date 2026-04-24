@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"আপোনাৰ মতামত শ্বেয়াৰ কৰক"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"আপুনি বিবৰ্ধনৰ সুবিধাটোলৈ কিমান সন্তুষ্ট?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"সমীক্ষাত ভাগ লওক"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ডাউনল’ড কৰা এপ্"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"পৰীক্ষামূলক"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"বৈশিষ্ট সম্পৰ্কীয় পতাকাবোৰ"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{আপোনাৰ স্ক্ৰীনৰ একেবাৰে ওপৰৰ পৰা তললৈ ছোৱাইপ কৰক। আপুনি ডিভাইচৰ ছেটআপ সম্পূৰ্ণ কৰাৰ পাছত এই শ্বৰ্টকাটটো উপলব্ধ হ\'ব।}one{আপোনাৰ স্ক্ৰীনৰ একেবাৰে ওপৰৰ পৰা তললৈ # টা আঙুলিৰে ছোৱাইপ কৰক। আপুনি ডিভাইচৰ ছেটআপ সম্পূৰ্ণ কৰাৰ পাছত এই শ্বৰ্টকাটটো উপলব্ধ হ\'ব।}other{আপোনাৰ স্ক্ৰীনৰ একেবাৰে ওপৰৰ পৰা তললৈ # টা আঙুলিৰে ছোৱাইপ কৰক। আপুনি ডিভাইচৰ ছেটআপ সম্পূৰ্ণ কৰাৰ পাছত এই শ্বৰ্টকাটটো উপলব্ধ হ\'ব।}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"একেবাৰে ওপৰৰ শাৰীত থকা কী"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"কীব’ৰ্ডৰ একেবাৰে ওপৰৰ শাৰীত থকা সাধ্য সুবিধাৰ কীত টিপক"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ক্ষিপ্ৰ ছেটিং"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ভলিউম কী"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ভলিউম কী"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"অন্তিমটো সম্পূৰ্ণ চাৰ্জ"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"সম্পূৰ্ণ ৰূপে চাৰ্জ কৰাৰ পাছত প্ৰায় ইমান সময় চলে"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"বাকী থকা বেটাৰীৰ জীৱনকাল অনুমান কৰা হয় আৰু ব্যৱহাৰ অনুসৰি সলনি হ’ব পাৰে"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"বেটাৰীৰ ব্যৱহাৰ"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"অন্তিমবাৰ সম্পূৰ্ণৰূপে চাৰ্জ হোৱাৰ পাছত ব্যৱহাৰ হোৱা নাই"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"যোৱা ২৪ ঘণ্টাত ব্যৱহাৰ কৰা নাই"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"সীমিত ৰুট এক্সেছে ডিভাইচটোত মালৱেৰে কৰিব পৰা সম্ভাব্য ক্ষতি সীমিত কৰে।"</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"অসীমিত ৰুট এক্সেছে আপোনাৰ ডিভাইচক গুৰুতৰ সুৰক্ষা উলংঘন আৰু আনকি সম্ভাব্য ক্ষতিৰ সন্মুখীন কৰে। ৰুট এক্সেছ সীমিত কৰিবলৈ, ডিভাইচ নিৰ্মাতাৰ নিৰ্দেশাৱলী অনুসৰণ কৰক।"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"অন্য এটা ডিভাইচৰ জৰিয়তে সত্যাপন কৰক"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"নিৰাপদ বুটৰ হেশ্ব"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"এই কৰ্মস্থানৰ প্ৰ’ফাইলটো পৰিচালনা কৰিছে:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> দ্ৱাৰা পৰিচালিত"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ডিফ’ল্ট অনুযায়ী খোলক"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"এমআইডিআই আৰু শক্তি যোগান ধৰিবৰ বাবে"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ৱেবকেম আৰু শক্তি যোগান ধৰা"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>ৰ অজ্ঞাত ডিভাইচ"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"অজ্ঞাত ডিভাইচ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"অজ্ঞাত ডিভাইচ [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# টা এপে এই ডিভাইচটো এক্সেছ কৰিব পাৰে}one{# টা এপে এই ডিভাইচটো এক্সেছ কৰিব পাৰে}other{# টা এপে এই ডিভাইচটো এক্সেছ কৰিব পাৰে}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ডিভাইচৰ সবিশেষ"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"এই ডিভাইচটো এক্সেছ কৰিব পৰা এপ্‌সমূহ"</string>

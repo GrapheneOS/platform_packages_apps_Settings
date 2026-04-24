@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"သင့်အကြံပြုချက်ကို မျှဝေပါ"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ချဲ့ခြင်းကို မည်မျှစိတ်တိုင်းကျသလဲ။"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"စစ်တမ်းစတင်ရန်"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ဒေါင်းလုဒ်လုပ်ထားသော အက်ပ်များ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"စမ်းသပ်ဆဲ"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"အထူး အလံပြသမှုများ"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{သင့်ဖန်သားပြင်ထိပ်မှ အောက်သို့ ပွတ်ဆွဲပါ။ စက်ပစ္စည်းစနစ်ထည့်သွင်းမှု အပြီးသတ်ပြီးနောက် ဤဖြတ်လမ်းလင့်ခ်ကို ရနိုင်မည်။}other{သင့်ဖန်သားပြင်ထိပ်မှ အောက်သို့ လက် # ချောင်းဖြင့် ပွတ်ဆွဲပါ။ စက်ပစ္စည်းစနစ်ထည့်သွင်းမှု အပြီးသတ်ပြီးနောက် ဤဖြတ်လမ်းလင့်ခ်ကို ရနိုင်မည်။}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ထိပ်ဆုံးအတန်း ကီး"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"ကီးဘုတ်ထိပ်ဆုံးအတန်းရှိ အများသုံးနိုင်မှုကီးကို နှိပ်ပါ"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"အမြန်ဆက်တင်များ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"အသံထိန်းခလုတ်"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"အသံထိန်းခလုတ်"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"နောက်ဆုံးအကြိမ် အားအပြည့် သွင်းခဲ့ချိန်"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"အားအပြည့်သွင်းထားပြီး သုံးနိုင်ချိန်"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ကျန်ရှိသော ဘက်ထရီ သက်တမ်းက ခန့်မှန်းခြေဖြစ်ပြီး အသုံးပြုမှုအပေါ် အခြေခံ၍ ပြောင်းနိုင်သည်"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ဘက်ထရီ အသုံးပြုမှု"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"နောက်ဆုံးအားအပြည့်သွင်းပြီး အသုံးပြုမှုမရှိပါ"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ပြီးခဲ့သော ၂၄ နာရီအတွင်း အသုံးပြုမှု မရှိပါ"</string>
@@ -3828,7 +3834,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{မရှိ}=1{အချိန်ဇယား ၁ ခု သတ်မှတ်ထားသည်}other{အချိန်ဇယား # ခု သတ်မှတ်ထားသည်}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"မနှောင့်ယှက်ရ"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"မုဒ်များ"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"အိပ်ချိန်၊ အလုပ်ချိန်၊ ကားမောင်းချိန်များတွင် အာရုံမပြန့်လွင့်ဘဲ သင့်စိတ်ကို အပြည့်အဝ ထိန်းချုပ်နိုင်ရန်အတွက် မတူညီသည့်မုဒ်များကို အသုံးပြုလိုက်ပါ"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"အိပ်စက်ခြင်း၊ အလုပ်လုပ်ခြင်းနှင့် ကားမောင်းခြင်း စသည့် မုဒ်များဖြင့် အနှောင့်အယှက်များကို လျှော့ချပြီး သင်၏အာရုံစူးစိုက်မှုကို စိတ်ကြိုက်စီမံပါ"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"ကိုယ်ပိုင်မုဒ် ပြုလုပ်ရန်"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"အရေးကြီးပုဂ္ဂိုလ်များနှင့် အက်ပ်များထံမှသာ အကြောင်းကြားချက် ရယူပါ"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"အချိန်ဇယား သတ်မှတ်ရန်"</string>
@@ -3856,7 +3862,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ဖျက်ရန်"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"အမည်ပြောင်းရန်"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ဖျက်ရန်"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"“<xliff:g id="MODE">%1$s</xliff:g>” ကို ဖျက်မလား။"</string>
+    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"“<xliff:g id="MODE">%1$s</xliff:g>” မုဒ်ကို ဖျက်မလား"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"တည်းဖြတ်ရန်"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"အချိန်ဇယားများ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"အချိန်ဇယား"</string>
@@ -3882,7 +3888,7 @@
     <string name="mode_aod_summary" msgid="7516159044827627065">"အမြဲပြထားခြင်းကို ပိတ်သည်"</string>
     <string name="mode_wallpaper_title" msgid="5549693923133928374">"နောက်ခံကို မှိန်ရန်"</string>
     <string name="mode_wallpaper_title_secondary_list" msgid="5034602021811580157">"နောက်ခံကို မှိန်ရန်"</string>
-    <string name="mode_wallpaper_summary" msgid="665480011615603784">"နောက်ခံ၏ တောက်ပမှုကို စစ်ထုတ်ရန်"</string>
+    <string name="mode_wallpaper_summary" msgid="665480011615603784">"နောက်ခံ၏ တောက်ပမှုကို စစ်ထုတ်သည်"</string>
     <string name="mode_dark_theme_title" msgid="8099007897943513209">"အမှောင်နောက်ခံ သုံးရန်"</string>
     <string name="mode_dark_theme_title_secondary_list" msgid="4761262694149772845">"အမှောင်နောက်ခံ သုံးရန်"</string>
     <string name="mode_dark_theme_summary" msgid="2808149708986602464">"မျက်လုံးအားစိုက်ရမှု ပိုမိုသက်သာစေသည့် အမှောင်နောက်ခံကို သုံးရန် စက်သတ်မှတ်ချက် အပြင်အဆင်သို့ ပြောင်းနိုင်သည်"</string>
@@ -4358,10 +4364,10 @@
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"အက်ပ်ဆက်တင်များ"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> ရှိ အချက်အလက်နှင့် ဆက်တင်များ"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> က စီမံခန့်ခွဲခြင်း"</string>
-    <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"<xliff:g id="MODE_NAME">%1$s</xliff:g> ကို ပိတ်မလား။"</string>
+    <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"<xliff:g id="MODE_NAME">%1$s</xliff:g> ကို ပိတ်မလား"</string>
     <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"ပိတ်ထားပါက ဤမုဒ်ကို မည်သည့်အခါမှ အလိုအလျောက်ဖွင့်မည် မဟုတ်ပါ"</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"ပိတ်ရန်"</string>
-    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g> ကို ဖွင့်မလား။"</string>
+    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g> ကို ဖွင့်မလား"</string>
     <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"ဤမုဒ်သည် ၎င်း၏ဆက်တင်များပေါ် အခြေခံ၍ အလိုအလျောက်ပွင့်နိုင်သည်"</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"ဖွင့်ရန်"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"ပုံမှန်အချိန်ဇယားအတိုင်း လုပ်ဆောင်သည့်မုဒ် သတ်မှတ်ပါ"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"ကန့်သတ်ထားသော စနစ်စီမံခန့်ခွဲသူသုံးခွင့်သည် စက်တွင် မဲလ်ဝဲကြောင့် ဖြစ်နိုင်သော ပျက်စီးမှုကို ကန့်သတ်သည်။"</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ကန့်သတ်မထားသော စနစ်စီမံခန့်ခွဲသူသုံးခွင့်သည် သင့်စက်ကို ပြင်းထန်သော လုံခြုံရေးချိုးဖောက်မှုများနှင့် ပျက်စီးနိုင်သည်အထိ ဖြစ်စေနိုင်သည်။ စနစ်စီမံခန့်ခွဲသူသုံးခွင့်ကို ကန့်သတ်ရန် စက်ထုတ်လုပ်သူ၏ ညွှန်ကြားချက်များကို လိုက်နာပါ။"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"အခြားစက်ဖြင့် အတည်ပြုပါ"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"အတည်ပြုထားသော စနစ်စတင်မှု ဟက်ရှ်ကုဒ်"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ဤအလုပ်ပရိုဖိုင်ကို စီမံခန့်ခွဲသူ-"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> မှ စီမံသည်။"</string>
     <string name="launch_by_default" msgid="892824422067985734">"အလိုအလျောက် ဖွင့်ရန်"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI နှင့် ပါဝါပေးခြင်း"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ဝဘ်ကမ်နှင့် ပါဝါပေးခြင်း"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> ထံမှ အမျိုးအမည်မသိ စက်"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"အမျိုးအမည်မသိ စက် [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"အမျိုးအမည်မသိ စက် [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{အက်ပ် # ခုသည် ဤစက်ကို သုံးနိုင်သည်}other{အက်ပ် # ခုသည် ဤစက်ကို သုံးနိုင်သည်}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"စက်အသေးစိတ်"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ဤစက်ကို သုံးနိုင်သော အက်ပ်များ"</string>

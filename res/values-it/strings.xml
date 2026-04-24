@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Condividi il tuo feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Qual è il tuo livello di soddisfazione in merito all\'ingrandimento?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Partecipa al sondaggio"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"App scaricate"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Sperimentali"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Flag funzionalità"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Scorri verso il basso dalla parte superiore dello schermo. Questa scorciatoia sarà disponibile al termine della configurazione del dispositivo.}other{Scorri verso il basso con # dita dalla parte superiore dello schermo. Questa scorciatoia sarà disponibile al termine della configurazione del dispositivo.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Chiave di riga superiore"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Premi il tasto di accessibilità nella riga superiore della tastiera"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Impostazioni rapide"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tasti del volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tasti del volume"</string>
@@ -2609,7 +2613,7 @@
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Rimuovi le animazioni"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Riduci il movimento sullo schermo"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Lampeggiamento del cursore di testo"</string>
-    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Regola velocità di lampeggiamento del cursore di testo o spegnilo. Non supportata su tutti i siti e le app."</string>
+    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Regola la velocità di lampeggiamento del cursore di testo o spegnilo. Questa funzionalità non è supportata su tutti i siti e le app."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Diminuisci la velocità di lampeggiamento"</string>
     <string name="accessibility_text_cursor_blink_rate_faster_desc" msgid="5236406089575390876">"Aumenta la velocità di lampeggiamento"</string>
     <string name="accessibility_text_cursor_blink_rate_reset_button_label" msgid="393679766407314372">"Reimposta"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Ultima ricarica completa"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Durata approssimativa della carica completa"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"La durata rimanente della batteria è approssimativa e può variare in base all\'utilizzo"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Utilizzo della batteria"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nessun utilizzo dall\'ultima ricarica completa"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nessun utilizzo nelle ultime 24 ore"</string>
@@ -3775,7 +3781,7 @@
     <string name="remote_media_volume_option_title" msgid="7907330631195715350">"Volume di Google Cast"</string>
     <string name="call_volume_option_title" msgid="1461105986437268924">"Volume chiamate"</string>
     <string name="alarm_volume_option_title" msgid="6398641749273697140">"Volume sveglia"</string>
-    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Volume dell\'assistente"</string>
+    <string name="assistant_volume_option_title" msgid="7206008753384831048">"Volume assistente"</string>
     <string name="ring_volume_option_title" msgid="1520802026403038560">"Volume suoneria e notifiche"</string>
     <string name="separate_ring_volume_option_title" msgid="2212910223857375951">"Volume suoneria"</string>
     <string name="notification_volume_option_title" msgid="4838818791683615978">"Volume notifiche"</string>
@@ -3796,7 +3802,7 @@
     <string name="dial_pad_tones_title" msgid="3536945335367914892">"Toni tastierino"</string>
     <string name="screen_locking_sounds_title" msgid="5695030983872787321">"Suono blocco schermo"</string>
     <string name="charging_sounds_title" msgid="5261683808537783668">"Suoni e vibrazione ricarica"</string>
-    <string name="docking_sounds_title" msgid="5341616179210436159">"Suoni della base"</string>
+    <string name="docking_sounds_title" msgid="5341616179210436159">"Suoni base"</string>
     <string name="touch_sounds_title" msgid="826964355109667449">"Suoni tocco e clic"</string>
     <string name="vibrate_icon_title" msgid="1281100105045362530">"Mostra sempre l\'icona in modalità vibrazione"</string>
     <string name="dock_audio_media_title" msgid="6474579339356398330">"Riproduzioni con altoparlanti dock"</string>
@@ -3856,7 +3862,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Elimina"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Rinomina"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Elimina"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Vuoi eliminare la modalità \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
+    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Eliminare la modalità \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Modifica"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Pianificazioni"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Pianificazione"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"L\'accesso root limitato riduce i potenziali danni che il malware può causare sul dispositivo."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"L\'accesso root senza limitazioni espone il tuo dispositivo a gravi violazioni della sicurezza e a potenziali danni. Per limitare l\'accesso root, segui le istruzioni del produttore del dispositivo."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica con un altro dispositivo"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash di Avvio verificato"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Questo profilo di lavoro è gestito da:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gestito da <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Apri per impostazione predefinita"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI e alimentazione"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam e alimentazione"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Dispositivo sconosciuto di <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositivo sconosciuto [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositivo sconosciuto [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# app può accedere a questo dispositivo}other{# app possono accedere a questo dispositivo}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Dettagli dispositivo"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"App che possono accedere a questo dispositivo"</string>

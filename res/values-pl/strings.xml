@@ -472,7 +472,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more" msgid="5856010507790137793"></string>
     <string name="fingerprint_check_enroll_touch_sensor" msgid="5010063281557456236">"Dotknij czytnika linii papilarnych"</string>
     <string name="fingerprint_check_enroll_not_recognized" msgid="2779520550437394431">"Nie rozpoznano odcisku palca"</string>
-    <string name="security_settings_activeunlock_preference_title" msgid="4257580421087062228">"Odblokowywanie za pomocą zegarka"</string>
+    <string name="security_settings_activeunlock_preference_title" msgid="4257580421087062228">"Odblokowywanie zegarkiem"</string>
     <string name="security_settings_activeunlock" msgid="8922823742770802651">"Zegarek"</string>
     <string name="biometric_settings_use_fingerprint_or_watch_for" msgid="1160830065613858095">"Używaj zegarka lub odcisku palca do:"</string>
     <string name="biometric_settings_use_face_or_watch_for" msgid="1507077107150278532">"Użyj zegarka lub rozpoznawania twarzy do:"</string>
@@ -521,8 +521,8 @@
     <string name="security_settings_remoteauth_enroll_enrolling_agree" msgid="7048336252635730908">"Potwierdź"</string>
     <string name="security_settings_remoteauth_enroll_finish_title" msgid="3807372930755413112">"Wszystko gotowe"</string>
     <string name="security_settings_remoteauth_enroll_finish_btn_next" msgid="8072138423143889592">"Gotowe"</string>
-    <string name="security_settings_remoteauth_settings_title" msgid="1564912618737165129">"odblokowywanie za pomocą zegarka"</string>
-    <string name="security_settings_remoteauth_settings_learn_more" msgid="5653556124819260050">"Więcej informacji o odblokowywaniu za pomocą zegarka"</string>
+    <string name="security_settings_remoteauth_settings_title" msgid="1564912618737165129">"Odblokowywanie zegarkiem"</string>
+    <string name="security_settings_remoteauth_settings_learn_more" msgid="5653556124819260050">"Więcej informacji o odblokowywaniu zegarkiem"</string>
     <string name="security_settings_remoteauth_settings_register_new_authenticator" msgid="9191331738306527887">"Dodaj zegarek"</string>
     <string name="security_settings_remoteauth_settings_remove_device" msgid="2436226120578851282">"Usuń zegarek"</string>
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Wymagana konfiguracja"</string>
@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Prześlij opinię"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Jak oceniasz powiększenie?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Wypełnij ankietę"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Pobrane aplikacje"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperymentalne"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Flagi funkcji"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Przesuń palcem z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}few{Przesuń # palcami z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}many{Przesuń # palcami z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}other{Przesuń # palca z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Klawisz w górnym rzędzie"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Naciśnij klawisz ułatwień dostępu w górnym rzędzie klawiatury"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Szybkie ustawienia"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Przyciski głośności"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"przyciski głośności"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Włącza ciemny motyw na urządzeniu i w aplikacjach, które go obsługują"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Rozszerzony"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Rozszerzony ciemny motyw"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Poszczególne aplikacje"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Automatycznie stosuje ciemny motyw w większości aplikacji, które go nie obsługują, co ułatwia korzystanie z nich"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Jeśli masz problemy z opcją Rozszerzony ciemny motyw, wybierz Standardowy ciemny motyw."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"wymuś odwrócenie, odwrócenie kolorów, kontrast, inteligentne odwrócenie"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"wymuś odwrócenie, odwrócenie kolorów, kontrast, inteligentne odwrócenie, dla poszczególnych aplikacji, wyjątki, poszczególne aplikacje, tryb ciemny dla aplikacji"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Rozszerzony ciemny motyw"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Ustawienia rozszerzonego ciemnego motywu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Otwórz ustawienia rozszerzonego ciemnego motywu"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Ostatnie naładowanie"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Pełne naładowanie wystarczy na około"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Pozostały czas pracy na baterii jest przybliżony i może się zmienić w zależności od sposobu korzystania."</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Wykorzystanie baterii"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Brak wykorzystania od ostatniego pełnego naładowania"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Brak wykorzystania w ciągu ostatnich 24 godzin"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, tryb samochodowy"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Urządzenie i akcesoria"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, klawiatura, wyświetlacz, dźwięk"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Jasność, kolor, ciemny motyw, ekran blokady, tekst"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Jasność, kolor, ciemny motyw, ekran blokady, tekst, dotyk"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Uruchom ponownie"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Nie teraz"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Dowiedz się więcej o zaawansowanej ochronie pamięci."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Weryfikacja systemu operacyjnego Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Sprawdź zabezpieczenia kompilacji urządzenia"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"weryfikacja, przejrzystość, plik binarny"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Weryfikacja systemu operacyjnego Android sprawdza, czy na urządzeniu działa oficjalna i bezpieczna wersja Androida.\n\nAby zwiększyć bezpieczeństwo, możesz użyć zaufanego drugiego urządzenia do przeprowadzenia niezależnej weryfikacji."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Brak informacji."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certyfikat Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certyfikowane"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Niecertyfikowane"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certyfikowane\n\nTo urządzenie przeszło test zgodności z Androidem i może bezpiecznie uruchamiać aplikacje od Google i ze Sklepu Play."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"To urządzenie nie przeszło testów zgodności z Androidem i może być niebezpieczne."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Częstość występowania kompilacji"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Szeroko rozpowszechniona"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Nietypowa"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ta kompilacja jest obecnie zainstalowana na dużej liczbie urządzeń z Androidem. Szeroko rozpowszechnione kompilacje są weryfikowane i rzadziej podlegają modyfikacjom."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ta kompilacja jest dostępna tylko na niewielkiej liczbie urządzeń tego samego typu co Twoje. Nietypowe kompilacje są bardziej narażone na niebezpieczeństwo. Aktualizacja urządzenia może rozwiązać ten problem."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Program rozruchowy"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zablokowany"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odblokowany"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Gdy program rozruchowy jest zablokowany, na tym urządzeniu można instalować tylko oficjalne, zweryfikowane kompilacje Androida."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Gdy program rozruchowy jest odblokowany, na urządzeniu można instalować nieoficjalne i potencjalnie niebezpieczne kompilacje. Aby zablokować program rozruchowy, postępuj zgodnie z instrukcjami producenta urządzenia."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Dostęp na poziomie roota"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Z ograniczonym dostępem"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Bez ograniczeń"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ograniczony dostęp na poziomie roota ogranicza potencjalne szkody, jakie może wyrządzić złośliwe oprogramowanie na urządzeniu."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Nieograniczony dostęp na poziomie roota naraża urządzenie na poważne naruszenia zabezpieczeń, a nawet na potencjalne uszkodzenie. Aby ograniczyć dostęp na poziomie roota, postępuj zgodnie z instrukcjami producenta urządzenia."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Zweryfikuj na innym urządzeniu"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Wartość skrótu weryfikacji podczas uruchamiania"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Tym profilem służbowym zarządza:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Zarządzane przez: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Otwieranie domyślne"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI i zasilanie innego urządzenia"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Kamera internetowa i zasilanie innego urządzenia"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Nieokreślone urządzenie od firmy <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nieznane urządzenie [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Nieznane urządzenie [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplikacja ma dostęp do tego urządzenia}few{# aplikacje mają dostęp do tego urządzenia}many{# aplikacji ma dostęp do tego urządzenia}other{# aplikacji ma dostęp do tego urządzenia}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Szczegóły urządzenia"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplikacje, które mają dostęp do tego urządzenia"</string>
@@ -6246,7 +6221,7 @@
     <string name="safety_center_android_lock_screen_search_terms" msgid="4741569259158180141">"Blokowanie urządzenia, ekran blokady, blokada ekranu, blokowanie ekranu, hasło, PIN, wzór, zablokowanie, odblokowanie"</string>
     <string name="safety_center_fingerprint_unlock_search_terms" msgid="954519907845160433">"Odcisk palca, palec, dodaj odcisk palca"</string>
     <string name="safety_center_face_unlock_search_terms" msgid="2994457346086700870">"Rozpoznawanie twarzy, twarz"</string>
-    <string name="safety_center_wear_unlock_search_terms" msgid="6289459571308806285">"Zegarek, odblokowywanie za pomocą zegarka"</string>
+    <string name="safety_center_wear_unlock_search_terms" msgid="6289459571308806285">"Zegarek, odblokowywanie zegarkiem"</string>
     <string name="safety_center_backup_search_terms" msgid="5652327131910333830">"Kopia zapasowa"</string>
     <string name="safety_center_permission_manager_search_terms" msgid="1303866079616216426">"Uprawnienia, menedżer uprawnień"</string>
     <string name="safety_center_health_connect_search_terms" msgid="1323524144779175830">"Zdrowie, Health Connect"</string>

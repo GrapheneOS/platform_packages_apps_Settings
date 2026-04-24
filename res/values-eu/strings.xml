@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Partekatu iritzia"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Zeinen gustura zaude luparekin?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Erantzun inkestari"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Deskargatutako aplikazioak"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Esperimentalak"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Eginbideen markak"</string>
@@ -2481,7 +2483,7 @@
     <string name="accessibility_magnification_one_finger_panning_summary_off" msgid="8979146350396559805">"Mugitu luparen eremua bi hatz arrastatuta."</string>
     <string name="accessibility_magnification_one_finger_panning_summary_unavailable" msgid="4302567514781245318">"Ez dago erabilgarri pantailaren zati bat soilik handitzean"</string>
     <string name="accessibility_screen_magnification_navbar_title" msgid="480853328665484528">"Handitu pantaila lasterbidearekin"</string>
-    <string name="accessibility_screen_magnification_state_navbar_gesture" msgid="8067042663897802231">"Handitu pantaila lasterbide eta hiru ukitutxorekin"</string>
+    <string name="accessibility_screen_magnification_state_navbar_gesture" msgid="8067042663897802231">"Handitu pant. lasterbidearekin eta 3 aldiz sakatuta"</string>
     <string name="accessibility_introduction_title" msgid="8834950581512452348">"<xliff:g id="SERVICE">%1$s</xliff:g> aplikazioari buruz"</string>
     <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"Bistaratzeko tamaina eta testua"</string>
     <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"Letra-tamaina, bistaratzeko tamaina, testu lodia, testu ingeradaduna"</string>
@@ -2515,7 +2517,7 @@
     <string name="accessibility_tutorial_dialog_message_button" msgid="8977286776192770246">"Eginbide hau erabiltzeko, sakatu pantailaren behealdeko <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> Erabilerraztasuna botoia.\n\nEginbide batetik bestera aldatzeko, eduki sakatuta Erabilerraztasuna botoia."</string>
     <string name="accessibility_tutorial_dialog_message_floating_button" msgid="6631371483819355514">"Eginbide hau erabiltzeko, sakatu pantailako Erabilerraztasuna botoia"</string>
     <string name="accessibility_tutorial_dialog_message_volume" msgid="3785791536286606664">"Eginbide hau erabiltzeko, eduki sakatuta 2 bolumen-botoiak"</string>
-    <string name="accessibility_tutorial_dialog_message_triple" msgid="5219991116201165146">"Luparen eginbidea abiarazteko eta gelditzeko, sakatu hirutan pantailako edozein puntu."</string>
+    <string name="accessibility_tutorial_dialog_message_triple" msgid="5219991116201165146">"Luparen eginbidea abiarazteko eta gelditzeko, sakatu 3 aldiz pantailako edozein puntu."</string>
     <string name="accessibility_tutorial_dialog_tripletap_instruction" msgid="7549293553589934">"Lupa abiarazteko eta gelditzeko, sakatu pantaila bizkor %1$d aldiz"</string>
     <string name="accessibility_tutorial_dialog_twofinger_doubletap_instruction" msgid="1007756360115974649">"Lupa abiarazteko eta gelditzeko, sakatu pantaila bizkor 2 aldiz %1$d hatzekin"</string>
     <string name="accessibility_tutorial_dialog_message_quick_setting" msgid="3715446725334547432">"{count,plural, =1{Eginbide hau erabiltzeko, pasatu hatza pantailaren goialdetik beherantz. Ondoren, bilatu {featureName} lauza.}other{Eginbide hau erabiltzeko, pasatu # hatz pantailaren goialdetik beherantz. Ondoren, bilatu {featureName} lauza.}}"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Pasatu hatza pantailaren goialdetik beherantz. Gailuaren konfigurazio-prozesua amaitzean egongo da erabilgarri lasterbidea.}other{Pasatu # hatz pantailaren goialdetik beherantz. Gailuaren konfigurazio-prozesua amaitzean egongo da erabilgarri lasterbidea.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Goiko errenkadako tekla"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Sakatu teklatuaren goiko errenkadako erabilerraztasun-tekla"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Ezarpen bizkorrak"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Bolumen-botoiak"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"bolumen-botoiak"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Gai iluna aktibatzen du hura onartzen duten gailu eta aplikazioetan"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Hedatua"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Gai ilun hedatua"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Banako aplikazioak"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Gai iluna onartzen ez duten aplikazio gehienetan hura aplikatzen du automatikoki , erabilerraztasuna hobetzeko"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Aukera hedatuarekin arazoak badituzu, erabili aukera arrunta."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"behartu alderantzikatzera, koloreen alderantzikatzea, kontrastea, alderantzikatze adimenduna"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"behartu alderantzikatzera, koloreen alderantzikatzea, kontrastea, alderantzikatze adimenduna, aplikazioaren arabera, salbuespenak, banako aplikazioak, aplikazioetarako modu iluna"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Gai ilun hedatua"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Gai ilun hedatuaren ezarpenak"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Ireki gai ilun hedatuaren ezarpenak"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Guztiz kargatu zen azken aldia"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Bateria osoaren iraupena, gutxi gorabehera"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Gelditzen den bateriari buruzko informazioa gutxi gorabeherakoa da, eta baliteke erabileraren arabera aldatzea"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Bateria-erabilera"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Erabilerarik ez bateria guztiz kargatu zenetik"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Erabilerarik ez azken 24 orduetan"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetootha, Android Auto, gidatze modua"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetootha, Android Auto, NFCa"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetootha, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Gailua eta osagarriak"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Ukipen-panela, teklatua, pantaila, soinua"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Argitasuna, kolorea, gai iluna, pantaila blokeatua, testua"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Argitasuna, kolorea, gai iluna, pantaila blokeatua, testua, ukipena"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Berrabiarazi"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Orain ez"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Lortu Memoriaren babes aurreratua eginbideari buruzko informazio gehiago."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android sistema eragilearen egiaztapena"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Egiaztatu gailuaren konpilazioaren segurtasuna"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"egiaztapena, gardentasuna, programa bitarra"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android sistema eragilearen egiaztapenak gailuak Android-en bertsio ofizial eta seguru bat darabilela egiaztatzen du.\n\nSegurtasun handiagoa izateko, bigarren gailu fidagarri bat erabil dezakezu egiaztapen independente bat egiteko."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Ez dago informaziorik."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Google Play Protect-en bateragarritasun-ziurtagiria"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Ziurtatuta"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ziurtatu gabe"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Ziurtatua\n\nGailu honek Android-ekin bateragarria dela ziurtatzeko proba gainditu du, eta Google-ren eta Google Play Store-ko aplikazioak modu seguruan exekuta ditzake."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Gailuak ez du gainditu Android-ekin bateragarria dela egiaztatzeko proba, eta baliteke segurua ez izatea."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Konpilazioaren hedapena"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Oso hedatuta"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Ezohikoa"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Android-eko gailu askotan dago instalatuta konpilazio hori. Oso hedatuta dauden konpilazioak egiaztatuta daude eta manipulatuta egoteko arrisku txikiagoa dute."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Zure gailuaren mota bereko gailu gutxi batzuetan soilik dago konpilazio hau. Ohikoak ez diren konpilazioek seguruak ez izateko arrisku handiagoa dute. Gailua eguneratuz gero, baliteke arazoa konpontzea."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Sistema eragilearen abiarazlea"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Blokeatuta"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desblokeatuta"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Sistema eragilearen abiarazlea blokeatuta dagoen bitartean, Android-en konpilazio ofizial eta egiaztatuak soilik instala daitezke gailuan."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Sistema eragilearen abiarazlea desblokeatuta dagoen bitartean, konpilazio ez-ofizialak eta arriskutsuak instala daitezke gailuan. Sistema eragilearen abiarazlea blokeatzeko, jarraitu gailuaren fabrikatzailearen argibideei."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Administrazio-sarbidea"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Murriztua"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Mugagabea"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Administrazio-sarbide murriztuak malwareak gailuan eragin ditzakeen kalteak mugatzen ditu."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Administrazio-sarbide mugagabea izanez gero, baliteke gailuak segurtasun-urratze larriak jasatea eta kalteak izatea. Administrazio-sarbidea mugatzeko, jarraitu gailuaren fabrikatzailearen argibideei."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Egiaztatu beste gailu batekin"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Abioko egiaztapenaren hash-a"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Honek kudeatzen du laneko profil hau:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Kudeatzailea: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ireki modu lehenetsian"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI modua eta energia hornitzea"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcama eta energia hornitzea"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> saltzailearen identifikatu ezin den gailua"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Identifikatu ezin den gailua [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Identifikatu ezin den gailua [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplikaziok gailurako sarbidea du}other{# aplikaziok gailurako sarbidea dute}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Gailuaren xehetasunak"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Gailurako sarbidea duten aplikazioak"</string>

@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Адпраўце водгук"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Наколькі вам падабаецца функцыя павелічэння?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Прыняць удзел у апытанні"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Спампаваныя праграмы"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Эксперыментальныя"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Эксперыментальныя функцыі"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Правядзіце пальцам уніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}one{Правядзіце # пальцам уніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}few{Правядзіце # пальцамі ўніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}many{Правядзіце # пальцамі ўніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}other{Правядзіце # пальца ўніз ад верхняга краю экрана. Гэты жэст будзе даступны пасля таго, як вы завершыце наладжванне прылады.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Клавіша ў верхнім радку"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Націсніце клавішу спецыяльных магчымасцей у верхнім радку клавіятуры"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Хуткія налады"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Клавішы гучнасці"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"клавішы гучнасці"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Уключэнне цёмнай тэмы для прылады і праграм, якія падтрымліваюць цёмную тэму"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Пашыраны рэжым"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Пашыраная цёмная тэма"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Асобныя праграмы"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Аўтаматычнае прымяненне цёмнай тэмы да большасці праграм, якія яе не падтрымліваюць, каб палепшыць даступнасць"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Калі ўзнікаюць праблемы з пашыраным варыянтам, выкарыстоўвайце стандартны."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"прымусовая інверсія, інверсія колераў, кантраст, разумная інверсія"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"прымусовая інверсія, інверсія колераў, кантраст, разумная інверсія, для кожнай праграмы, выключэнні, асобныя праграмы, цёмны рэжым для праграм"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Пашыраная цёмная тэма"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Налады пашыранай цёмнай тэмы"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Адкрыць налады пашыранай цёмнай тэмы"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Апошняя поўная зарадка"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Прыблізны час працы пры поўным зарадзе акумулятара"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Час працы да поўнай разрадкі акумулятара прыводзіцца прыблізна і можа мяняцца ў залежнасці ад умоў выкарыстання"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Выкарыстанне зараду"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Не выкарыстоўвалася з моманту апошняй поўнай зарадкі"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Не выкарыстоўваўся ў апошнія 24 гадз"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, рэжым \"За рулём\""</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Прылада і аксесуары"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Сэнсарная панэль, клавіятура, дысплэй, гук"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Яркасць, колер, цёмная тэма, экран блакіроўкі, тэкст"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Яркасць, колер, цёмная тэма, экран блакіроўкі, тэкст, сэнсарны ўвод"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Перазапусціць"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не цяпер"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Даведацца больш пра Пашыраную абарону памяці."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Спраўджанне АС Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Праверыць бяспеку зборкі прылады"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"спраўджанне, празрыстасць, бінарная праграма"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Пры спраўджанні АС Android вызначаецца, ці з’яўляецца версія Android, усталяваная на вашай прыладзе, афіцыйнай і бяспечнай.\n\nДля дадатковай бяспекі вы можаце выканаць незалежнае спраўджанне з дапамогай іншай даверанай прылады."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Інфармацыі няма."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертыфікацыя Play Абароны"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертыфікавана"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не сертыфікавана"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Сертыфікавана\n\nГэта прылада прайшла тэсціраванне на сумяшчальнасць з Android. На ёй можна бяспечна запускаць праграмы ад Google і з Крамы Play."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Гэта прылада не праходзіла тэсціраванне на сумяшчальнасць з Android і можа быць небяспечнай."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Распаўсюджанасць зборкі"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Шырока распаўсюджаная"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Рэдкая"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Гэта зборка ўсталявана на вялікай колькасці прылад Android. Шырока распаўсюджаныя зборкі спраўджваюцца, таму іх радзей падрабляюць."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Гэта зборка знойдзена толькі на невялікай колькасці прылад таго ж тыпу, што і ваша. Нестандартныя зборкі часцей бываюць небяспечнымі. Гэту праблему можна вырашыць праз абнаўленне прылады."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Загрузчык"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заблакіраваны"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Разблакіраваны"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Калі загрузчык заблакіраваны, на прыладу можна ўсталёўваць толькі афіцыйныя, спраўджаныя зборкі Android."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Калі загрузчык разблакіраваны, на прыладу можна ўсталёўваць неафіцыйныя, патэнцыйна небяспечныя зборкі. Каб заблакіраваць загрузчык, выканайце інструкцыі вытворцы прылады."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Каранёвы доступ"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Абмежаваны"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Неабмежаваны"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Абмежаванне каранёвага доступу зніжае патэнцыйныя праблемы з прыладай, якія могуць узнікнуць з прычыны шкоднага ПЗ."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Неабмежаваны каранёвы доступ можа прывесці да сур’ёзных парушэнняў бяспекі і нават пашкоджання прылады. Каб абмежаваць каранёвы доступ, выканайце інструкцыі вытворцы прылады."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Спраўджанне з дапамогай іншай прылады"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хэш спраўджанай загрузкі"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Гэты працоўны профіль знаходзіцца пад кіраваннем:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Пад кіраваннем <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Адкрываць стандартна"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"Рэжым MIDI і сілкаванне"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Вэб-камера і сілкаванне"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Невядомая прылада (вытворца: <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>)"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Невядомая прылада [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Невядомая прылада [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# праграма мае доступ да гэтай прылады}one{# праграма мае доступ да гэтай прылады}few{# праграмы маюць доступ да гэтай прылады}many{# праграм маюць доступ да гэтай прылады}other{# праграмы маюць доступ да гэтай прылады}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Падрабязнасці пра прыладу"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Праграмы, якія маюць доступ да гэтай прылады"</string>

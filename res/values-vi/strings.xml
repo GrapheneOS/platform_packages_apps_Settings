@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Chia sẻ ý kiến phản hồi của bạn"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Bạn có hài lòng với tính năng phóng to không?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Tham gia khảo sát"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Ứng dụng đã tải xuống"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Thử nghiệm"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Cờ tính năng"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Vuốt xuống từ đầu màn hình. Bạn sẽ dùng được phím tắt này sau khi hoàn tất việc thiết lập thiết bị.}other{Dùng # ngón tay vuốt xuống từ đầu màn hình. Bạn sẽ dùng được phím tắt này sau khi hoàn tất việc thiết lập thiết bị.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Phím hàng trên cùng"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Nhấn phím hỗ trợ tiếp cận ở hàng trên cùng của bàn phím"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Cài đặt nhanh"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Phím âm lượng"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"phím âm lượng"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Lần sạc đầy gần đây nhất"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Thời lượng dùng pin sạc đầy"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Thời lượng pin còn lại chỉ mang tính tương đối và có thể thay đổi tuỳ theo mức sử dụng"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Mức sử dụng pin"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Không sử dụng kể từ lần sạc đầy gần nhất"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Không sử dụng pin trong 24 giờ qua"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Quyền truy cập thư mục gốc bị hạn chế giúp giảm thiểu thiệt hại tiềm ẩn mà phần mềm độc hại có thể gây ra trên thiết bị."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Quyền truy cập thư mục gốc không bị hạn chế khiến thiết bị của bạn có nguy cơ bị vi phạm bảo mật nghiêm trọng và thậm chí có thể bị hư hỏng. Để hạn chế quyền truy cập thư mục gốc, hãy làm theo hướng dẫn của nhà sản xuất thiết bị."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Xác minh bằng một thiết bị khác"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hàm băm của tính năng Xác minh quy trình khởi động"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Hồ sơ công việc này được quản lý bằng:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Quản lý bởi <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Mở theo mặc định"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI và cấp điện"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam và nguồn cấp điện"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Thiết bị không xác định của <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Thiết bị không xác định [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Thiết bị không xác định [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ứng dụng có thể truy cập vào thiết bị này}other{# ứng dụng có thể truy cập vào thiết bị này}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Chi tiết về thiết bị"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Những ứng dụng có thể truy cập vào thiết bị này"</string>

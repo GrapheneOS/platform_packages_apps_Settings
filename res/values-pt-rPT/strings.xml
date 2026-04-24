@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Partilhe o seu feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Qual é o seu nível de satisfação com a ampliação?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Preencher inquérito"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Apps transferidas"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimental"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Sinalizadores de funcionalidades"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Deslize rapidamente para baixo a partir da parte superior do ecrã. Este atalho está disponível depois de concluir a configuração do dispositivo.}other{Deslize rapidamente para baixo com # dedos a partir da parte superior do ecrã. Este atalho está disponível depois de concluir a configuração do dispositivo.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tecla da linha superior"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Prima a tecla de acessibilidade na linha superior do teclado"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Definições rápidas"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Teclas de volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"teclas de volume"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Último carregamento completo"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Um carregamento completo dura aproximadamente"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"A autonomia da bateria restante é um valor aproximado e pode variar em função da utilização"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Utilização da bateria"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Sem uso desde o último carregamento"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nenhuma utilização nas últimas 24 h"</string>
@@ -3828,8 +3834,8 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Nenhum}=1{1 horário definido}other{# horários definidos}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Não incomodar"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Modos"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimize distrações e mantenha a atenção com modos para dormir, trabalhar, conduzir e muito mais"</string>
-    <string name="zen_modes_add_mode" msgid="5926457160307593664">"Criar modo próprio"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimize distrações e mantenha a atenção com modos de utilização para dormir, trabalhar, conduzir e muito mais"</string>
+    <string name="zen_modes_add_mode" msgid="5926457160307593664">"Criar o seu modo"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Receba notificações só de pessoas e apps importantes"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Definir horário"</string>
     <string name="zen_mode_select_schedule_title" msgid="4260344424438327309">"Horário com base em"</string>
@@ -4593,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI e fornecimento de energia"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Câmara Web e fornecimento de energia"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Dispositivo desconhecido de <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositivo desconhecido [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Dispositivo desconhecido [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# app pode aceder a este dispositivo}other{# apps podem aceder a este dispositivo}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detalhes do dispositivo"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Apps que podem aceder a este dispositivo"</string>
