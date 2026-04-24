@@ -47,6 +47,7 @@ import com.android.settings.R;
 import com.android.settings.SetupWizardUtils;
 import com.android.settings.Utils;
 import com.android.settings.accessibility.shared.utils.SetupWizardUtilKt;
+import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.wifi.WifiUtils;
 import com.android.settings.wifi.dpp.WifiDppUtils;
@@ -129,10 +130,14 @@ public class WifiDialogActivity extends ObservableActivity implements WifiDialog
         mIntent = getIntent();
         if (WizardManagerHelper.isAnySetupWizard(mIntent)) {
             setTheme(SetupWizardUtils.getTransparentTheme(this, mIntent));
+        } else if (SettingsThemeHelper.isExpressiveTheme(this)) {
+            if (Flags.wifiDialogTransparent()) {
+                setTheme(R.style.Theme_SubSettings_Expressive_Transparent);
+            } else {
+                setTheme(R.style.Theme_SubSettings_Expressive);
+            }
         } else {
-            int themeId = SettingsThemeHelper.isExpressiveTheme(this)
-                    ? R.style.Theme_SubSettings_Expressive : R.style.Theme_SubSettings;
-            setTheme(themeId);
+            setTheme(R.style.Theme_SubSettings);
         }
 
         super.onCreate(savedInstanceState);

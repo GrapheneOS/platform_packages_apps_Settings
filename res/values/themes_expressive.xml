@@ -89,6 +89,12 @@
         <item name="android:statusBarColor">@android:color/transparent</item>
     </style>
 
+    <style name="Theme.SubSettings.Expressive.Transparent" parent="Theme.SubSettings.Expressive">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
     <style name="Theme.Settings.Home.Expressive" parent="Theme.Settings.Expressive.NoActionBar">
         <item name="android:colorBackground">@color/settingslib_materialColorSurfaceContainer</item>
     </style>
