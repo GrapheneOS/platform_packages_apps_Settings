@@ -87,19 +87,24 @@ class ApprovalMethodChooserDialogFragment : BottomSheetDialogFragment() {
         val container = view.findViewById<LinearLayout>(R.id.supervision_approval_methods_container)
         val packageManager = requireContext().packageManager
 
-        approvalMethods?.forEachIndexed { index, resolveInfo ->
+        val approvalMethodsSortedWithLabels =
+            approvalMethods
+                ?.map { it to it.loadLabel(packageManager).toString() }
+                ?.sortedBy { it.second }
+
+        approvalMethodsSortedWithLabels?.forEachIndexed { index, (resolveInfo, labelText) ->
             val itemView =
                 layoutInflater.inflate(R.layout.supervision_approval_method_item, container, false)
             val icon = itemView.findViewById<ImageView>(R.id.supervision_approval_method_icon)
             val label = itemView.findViewById<TextView>(R.id.supervision_approval_method_label)
 
             icon.setImageDrawable(resolveInfo.loadIcon(packageManager))
-            label.text = resolveInfo.loadLabel(packageManager)
+            label.text = labelText
 
             val backgroundRes =
                 when {
                     index == 0 -> R.drawable.supervision_approval_method_item_background_top
-                    index == approvalMethods!!.size - 1 ->
+                    index == approvalMethodsSortedWithLabels.size - 1 ->
                         R.drawable.supervision_approval_method_item_background_bottom
                     else -> R.drawable.supervision_approval_method_item_background_middle
                 }

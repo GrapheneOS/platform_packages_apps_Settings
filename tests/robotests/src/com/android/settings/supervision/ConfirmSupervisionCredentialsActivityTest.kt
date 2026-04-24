@@ -40,6 +40,8 @@ import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.widget.LinearLayout
+import android.widget.TextView
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
@@ -467,9 +469,9 @@ class ConfirmSupervisionCredentialsActivityTest {
     fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
         val resolveInfo1 =
-            createApprovalResolveInfo("com.example.approval", "ApprovalActivity1", "method 1")
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity1", "method B")
         val resolveInfo2 =
-            createApprovalResolveInfo("com.example.approval", "ApprovalActivity2", "method 2")
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity2", "method A")
         whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
             .thenReturn(listOf(resolveInfo1, resolveInfo2))
 
@@ -480,6 +482,20 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(dialog).isInstanceOf(ApprovalMethodChooserDialogFragment::class.java)
         assertThat(dialog?.isAdded).isTrue()
 
+        // Verify the options are sorted alphabetically by label.
+        val container =
+            dialog?.view?.findViewById<LinearLayout>(R.id.supervision_approval_methods_container)
+        assertThat(container?.childCount).isEqualTo(2)
+
+        val firstItemLabel =
+            container?.getChildAt(0)?.findViewById<TextView>(R.id.supervision_approval_method_label)
+        val secondItemLabel =
+            container?.getChildAt(1)?.findViewById<TextView>(R.id.supervision_approval_method_label)
+
+        assertThat(firstItemLabel?.text).isEqualTo("method A")
+        assertThat(secondItemLabel?.text).isEqualTo("method B")
+
+        // Verify that a successful result is forwarded correctly.
         val extraKey = "result_extra_key"
         val extraValue = "result_extra_value"
         val resultData = Intent().apply { putExtra(extraKey, extraValue) }
@@ -791,11 +807,10 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(fallbackOptions).isNotNull()
         assertThat(fallbackOptions).hasSize(1)
 
-        val forgotPinOption =
-            fallbackOptions.find {
-                it.getText().toString() ==
-                    mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
-            }
+        val forgotPinOption = fallbackOptions.find {
+            it.getText().toString() ==
+                mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
+        }
         assertThat(forgotPinOption).isNotNull()
         assertThat(forgotPinOption!!.getIconType()).isEqualTo(BiometricManager.ICON_TYPE_ACCOUNT)
 
@@ -826,11 +841,10 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(fallbackOptions).isNotNull()
         assertThat(fallbackOptions).hasSize(1)
 
-        val forgotPinOption =
-            fallbackOptions.find {
-                it.getText().toString() ==
-                    mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
-            }
+        val forgotPinOption = fallbackOptions.find {
+            it.getText().toString() ==
+                mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
+        }
         assertThat(forgotPinOption).isNotNull()
         assertThat(forgotPinOption!!.getIconType()).isEqualTo(BiometricManager.ICON_TYPE_RESET)
 
