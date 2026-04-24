@@ -38,6 +38,7 @@ import com.android.settings.accessibility.TextReadingPreferenceFragment
 import com.android.settings.connecteddevice.display.ExternalDisplaySettingsConfiguration.EXTERNAL_DISPLAY_HELP_URL
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.core.instrumentation.SettingsStatsLog
+import com.android.settingslib.RestrictedSwitchPreference
 import java.util.Locale
 
 /**
@@ -112,7 +113,6 @@ open class SelectedDisplayPreferenceFragment(
     }
 
     override fun onCreateCallback(icicle: Bundle?) {
-        addPreferencesFromResource(R.xml.external_display_settings)
         if (parentViewModel != null) {
             viewModel = parentViewModel
         } else {
@@ -138,7 +138,8 @@ open class SelectedDisplayPreferenceFragment(
     }
 
     private fun setup() {
-        selectedDisplayPreference = PreferenceCategory(requireContext())
+        val context = requireContext()
+        selectedDisplayPreference = PreferenceCategory(context)
         preferenceScreen.addPreference(selectedDisplayPreference)
 
         // Built-in display preferences
@@ -220,7 +221,7 @@ open class SelectedDisplayPreferenceFragment(
                 .findPreference<SwitchPreferenceCompat>(PrefInfo.INCLUDE_DEFAULT_DISPLAY.key)
                 ?.let { updateIncludeDefaultDisplayInTopologyPreference(it, state) }
             selectedDisplayPreference
-                .findPreference<MirrorPreference>(PrefInfo.DISPLAY_MIRRORING.key)
+                .findPreference<RestrictedSwitchPreference>(PrefInfo.DISPLAY_MIRRORING.key)
                 ?.let { updateMirroringPreference(it, isMirroring, state.lockTaskPolicyInfo) }
         } else {
             selectedDisplayPreference
@@ -249,16 +250,18 @@ open class SelectedDisplayPreferenceFragment(
         }
     }
 
-    private fun mirroringPreference(): MirrorPreference {
-        return MirrorPreference(requireContext())
-            .apply {
-                setTitle(PrefInfo.DISPLAY_MIRRORING.titleResource)
-                key = PrefInfo.DISPLAY_MIRRORING.key
-            }
+    private fun mirroringPreference(): RestrictedSwitchPreference {
+        val context = requireContext()
+        return RestrictedSwitchPreference(context).apply {
+            setTitle(PrefInfo.DISPLAY_MIRRORING.titleResource)
+            key = PrefInfo.DISPLAY_MIRRORING.key
+            onPreferenceChangeListener =
+                MirroringPreferenceController(context, key, viewModel.injector)
+        }
     }
 
     private fun updateMirroringPreference(
-        preference: MirrorPreference,
+        preference: RestrictedSwitchPreference,
         isMirroring: Boolean,
         lockTaskPolicyInfo: DisplayPreferenceViewModel.LockTaskPolicyInfo,
     ) {
@@ -565,7 +568,6 @@ open class SelectedDisplayPreferenceFragment(
         EXTERNAL_DISPLAY,
     }
 
-    @VisibleForTesting
     internal enum class PrefInfo(
         val titleResource: Int,
         val key: String,

@@ -18,7 +18,13 @@ package com.android.settings.connecteddevice.display
 
 import android.content.Context
 import android.provider.Settings
+import com.android.internal.annotations.VisibleForTesting
+
+@VisibleForTesting const val MIRROR_SETTING = Settings.Secure.MIRROR_BUILT_IN_DISPLAY
 
 fun isDisplayInMirroringMode(context: Context) =
-    0 != Settings.Secure.getInt(context.contentResolver,
-        Settings.Secure.MIRROR_BUILT_IN_DISPLAY, 0)
+    0 != Settings.Secure.getInt(context.contentResolver, MIRROR_SETTING, 0)
+
+fun setDisplayMirroringMode(context: Context, isChecked: Boolean) {
+    Settings.Secure.putInt(context.contentResolver, MIRROR_SETTING, if (isChecked) 1 else 0)
+}
