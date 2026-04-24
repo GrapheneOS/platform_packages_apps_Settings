@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"ଆପଣଙ୍କ ମତାମତ ସେୟାର କରନ୍ତୁ"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ମେଗ୍ନିଫିକେସନ ସହ ଆପଣ କେତେ ସନ୍ତୁଷ୍ଟ ଅଟନ୍ତି?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"ସର୍ଭେରେ ଭାଗ ନିଅନ୍ତୁ"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ଡାଉନଲୋଡ ହୋଇଥିବା ଆପ୍ସ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ପରୀକ୍ଷାମୂଳକ"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ଫିଚର୍ ଫ୍ଲାଗ୍"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ଆପଣଙ୍କ ସ୍କ୍ରିନର ଶୀର୍ଷରୁ ତଳକୁ ସ୍ୱାଇପ କରନ୍ତୁ। ଆପଣ ଡିଭାଇସ ସେଟଅପ ସମ୍ପୂର୍ଣ୍ଣ କରିବା ପରେ ଏହି ସର୍ଟକଟ ଉପଲବ୍ଧ ହେବ।}other{# ଆଙ୍ଗୁଠିରେ ଆପଣଙ୍କ ସ୍କ୍ରିନର ଶୀର୍ଷରୁ ତଳକୁ ସ୍ୱାଇପ କରନ୍ତୁ। ଆପଣ ଡିଭାଇସ ସେଟଅପ ସମ୍ପୂର୍ଣ୍ଣ କରିବା ପରେ ଏହି ସର୍ଟକଟ ଉପଲବ୍ଧ ହେବ।}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ଶୀର୍ଷ ଧାଡ଼ିର କୀ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"କୀବୋର୍ଡର ଶୀର୍ଷ ଧାଡ଼ିରେ ଥିବା ଆକ୍ସେସିବିଲିଟୀ କୀ\'କୁ ଦବାନ୍ତୁ"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"କୁଇକ ସେଟିଂସ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ଭଲ୍ୟୁମ କୀ"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ଭଲ୍ୟୁମ କୀ"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"ଆପଣଙ୍କ ଡିଭାଇସ ଏବଂ ଡାର୍କ ଥିମକୁ ସପୋର୍ଟ କରୁଥିବା ଆପ୍ସ ପାଇଁ ଡାର୍କ ଥିମ ଚାଲୁ କରେ"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"ବିସ୍ତାରିତ"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"ବିସ୍ତାରିତ ଡାର୍କ ଥିମ"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"ବ୍ୟକ୍ତିଗତ ଆପ୍ସ"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ଏହା ଡାର୍କ ଥିମକୁ ସପୋର୍ଟ କରୁନଥିବା ଅଧିକାଂଶ ଆପ୍ସରେ ଡାର୍କ ଥିମକୁ ସ୍ୱତଃ ଲାଗୁ କରେ, ଯାହା ଆକ୍ସେସିବିଲିଟୀକୁ ଉନ୍ନତ କରିବାରେ ସହାୟତା କରେ"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"ବିସ୍ତାରିତ ବିକଳ୍ପ ସହ ସମସ୍ୟାର ସମ୍ମୁଖୀନ ହେଲେ ଷ୍ଟାଣ୍ଡାର୍ଡ ବିକଳ୍ପକୁ ବ୍ୟବହାର କରନ୍ତୁ।"</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"ଫୋର୍ସ ଇନଭର୍ଟ, କଲର ଇନଭର୍ସନ, କଣ୍ଟ୍ରାଷ୍ଟ, ସ୍ମାର୍ଟ ଇନଭର୍ଟ"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"ଫୋର୍ସ ଇନଭର୍ଟ, କଲର ଇନଭର୍ସନ, କଣ୍ଟ୍ରାଷ୍ଟ, ସ୍ମାର୍ଟ ଇନଭର୍ଟ, ପ୍ରତି-ଆପ, ବ୍ୟତିକ୍ରମ, ବ୍ୟକ୍ତିଗତ ଆପ୍ସ, ଆପ୍ସ ପାଇଁ ଡାର୍କ ମୋଡ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ବିସ୍ତାରିତ ଡାର୍କ ଥିମ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ବିସ୍ତାରିତ ଡାର୍କ ଥିମ ସେଟିଂସ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"ବିସ୍ତାରିତ ଡାର୍କ ଥିମ ସେଟିଂସ ଖୋଲନ୍ତୁ"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ଗତଥର ହୋଇଥିବା ସମ୍ପୂର୍ଣ୍ଣ ଚାର୍ଜ"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"ବ୍ୟାଟେରୀ ପୂରା ଚାର୍ଜ ହେବା ପରେ ପାଖାପାଖି ଏତିକି ସମୟ ଚାଲିଥାଏ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ବଳକା ବେଟେରୀ ଲାଇଫ ଆନୁମାନିକ ଅଟେ ଏବଂ ବ୍ୟବହାର ଅନୁସାରେ ବଦଳିପାରେ"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ବେଟେରୀର ବ୍ୟବହାର"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ସମ୍ପୂର୍ଣ୍ଣ ଚାର୍ଜ ହେବା ପରଠାରୁ ବ୍ୟବହାର କରାଯାଇ ନାହିଁ"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ଗତ 24 ଘଣ୍ଟାରେ ବ୍ୟବହାର କରାଯାଇନାହିଁ"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ବ୍ଲୁଟୁଥ୍, Android Auto, ଡ୍ରାଇଭିଂ ମୋଡ୍"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ବ୍ଲୁଟୁଥ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ବ୍ଲୁଟୁଥ୍, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"ଡିଭାଇସ ଓ ଆକସେସୋରୀ"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ଟଚପେଡ, କୀବୋର୍ଡ, ଡିସପ୍ଲେ, ସାଉଣ୍ଡ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ଉଜ୍ଜ୍ୱଳତା, ରଙ୍ଗ, ଡାର୍କ ଥିମ, ଲକ ସ୍କ୍ରିନ, ଟେକ୍ସଟ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ଉଜ୍ଜ୍ୱଳତା, ରଙ୍ଗ, ଡାର୍କ ଥିମ, ଲକ ସ୍କ୍ରିନ, ଟେକ୍ସଟ, ସ୍ପର୍ଶ"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ବର୍ତ୍ତମାନ ନୁହେଁ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ଉନ୍ନତ ମେମୋରୀ ସୁରକ୍ଷା ବିଷୟରେ ଅଧିକ ଜାଣନ୍ତୁ।"</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS ଯାଞ୍ଚକରଣ"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"ଆପଣଙ୍କ ଡିଭାଇସ ବିଲ୍ଡର ସିକ୍ୟୁରିଟି ଯାଞ୍ଚ କରନ୍ତୁ"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"ଯାଞ୍ଚକରଣ, ଟ୍ରାନ୍ସପରେନ୍ସି, ବାଇନେରୀ"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS ଯାଞ୍ଚକରଣ ଆପଣଙ୍କ ଡିଭାଇସରେ ଏକ ଅଫିସିଆଲ ଏବଂ ସୁରକ୍ଷିତ Android ଭର୍ସନ ଚାଲୁଥିବା ଯାଞ୍ଚ କରେ।\n\nଅତିରିକ୍ତ ସିକ୍ୟୁରିଟି ପାଇଁ ଆପଣ ଏକ ପୃଥକ ଯାଞ୍ଚକରଣ କରିବାକୁ ଗୋଟିଏ ବିଶ୍ୱସ୍ତ ଦ୍ୱିତୀୟ ଡିଭାଇସ ବ୍ୟବହାର କରିପାରିବେ।"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"କୌଣସି ସୂଚନା ଉପଲବ୍ଧ ନାହିଁ।"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect ସାର୍ଟିଫିକେସନ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ସାର୍ଟିଫାଏ କରାଯାଇଛି"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ସାର୍ଟିଫାଏ କରାଯାଇନାହିଁ"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"ସାର୍ଟିଫାଏ କରାଯାଇଛି\n\nଏହି ଡିଭାଇସ Android କମ୍ପାଟିବିଲିଟୀ ଟେଷ୍ଟିଂରେ ପାସ କରିଛି ଏବଂ Google ଓ Google Play Storeରୁ ଆପ୍ସକୁ ସୁରକ୍ଷିତ ଭାବେ ଚଲାଇପାରିବ।"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ଏହି ଡିଭାଇସ Android କମ୍ପାଟିବିଲିଟୀ ଟେଷ୍ଟିଂ ପାସ କରିନାହିଁ ଏବଂ ଏହା ଅସୁରକ୍ଷିତ ହୋଇପାରେ।"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ପ୍ରାଧାନ୍ୟ ତିଆରି କରନ୍ତୁ"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ବ୍ୟାପକ ଭାବେ ଡିଷ୍ଟ୍ରିବ୍ୟୁଟ କରାଯାଇଛି"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"ଅସାଧାରଣ"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ଏହି ବିଲ୍ଡ ବର୍ତ୍ତମାନ ଅଧିକ ସଂଖ୍ୟକ Android ଡିଭାଇସରେ ଇନଷ୍ଟଲ ହୋଇଛି। ବ୍ୟାପକ ଭାବେ ଡିଷ୍ଟ୍ରିବ୍ୟୁଟ କରାଯାଇଥିବା ବିଲ୍ଡଗୁଡ଼ିକୁ ଯାଞ୍ଚ କରାଯାଇଛି ଏବଂ ସେଗୁଡ଼ିକ ସହ ଟେମ୍ପର କରାଯାଇଥିବାର ସମ୍ଭାବନା କମ ଅଟେ।"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"ଏହି ବିଲ୍ଡ କେବଳ ଆପଣଙ୍କ ଡିଭାଇସ ପରି ସମାନ ପ୍ରକାରର କମ ସଂଖ୍ୟକ ଡିଭାଇସରେ ମିଳିଥାଏ। ଅସାଧାରଣ ବିଲ୍ଡଗୁଡ଼ିକ ଅସୁରକ୍ଷିତ ହେବାର ସମ୍ଭାବନା ଅଧିକ ଅଟେ। ଆପଣଙ୍କ ଡିଭାଇସକୁ ଅପଡେଟ କରିବା ଫଳରେ ଏହି ସମସ୍ୟାର ସମାଧାନ ହୋଇପାରେ।"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ବୁଟଲୋଡର"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ଲକ କରାଯାଇଛି"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ଅନଲକ କରାଯାଇଛି"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ବୁଟଲୋଡର ଲକ ଥିବା ସମୟରେ, କେବଳ ଅଫିସିଆଲ, ଯାଞ୍ଚ କରାଯାଇଥିବା Android ବିଲ୍ଡଗୁଡ଼ିକୁ ଏହି ଡିଭାଇସରେ ଇନଷ୍ଟଲ କରାଯାଇପାରିବ।"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ବୁଟଲୋଡର ଅନଲକ ଥିବା ସମୟରେ, ଏହି ଡିଭାଇସରେ ଅଣଅଫିସିଆଲ ଏବଂ ସମ୍ଭାବ୍ୟ ବିପଦଜନକ ବିଲ୍ଡଗୁଡ଼ିକୁ ଇନଷ୍ଟଲ କରାଯାଇପାରିବ। ବୁଟଲୋଡରକୁ ଲକ କରିବା ପାଇଁ ଡିଭାଇସ ନିର୍ମାତାଙ୍କ ନିର୍ଦ୍ଦେଶାବଳୀକୁ ଫଲୋ କରନ୍ତୁ।"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"ରୁଟ ଆକ୍ସେସ"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ପ୍ରତିବନ୍ଧିତ"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ଅପ୍ରତିବନ୍ଧିତ"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"ପ୍ରତିବନ୍ଧିତ ରୁଟ ଆକ୍ସେସ ମାଲୱେର ଡିଭାଇସରେ କରିପାରୁଥିବା ସମ୍ଭାବ୍ୟ କ୍ଷତିକୁ ସୀମିତ କରେ।"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ଅପ୍ରତିବନ୍ଧିତ ରୁଟ ଆକ୍ସେସ ଆପଣଙ୍କ ଡିଭାଇସକୁ ଗୁରୁତର ସିକ୍ୟୁରିଟି ଉଲ୍ଲଙ୍ଘନ ଏବଂ ସମ୍ଭାବ୍ୟ କ୍ଷତିର ସମ୍ମୁଖୀନ କରେ। ରୁଟ ଆକ୍ସେସକୁ ପ୍ରତିବନ୍ଧିତ କରିବା ପାଇଁ ଡିଭାଇସ ନିର୍ମାତାଙ୍କ ନିର୍ଦ୍ଦେଶାବଳୀକୁ ଫଲୋ କରନ୍ତୁ।"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ଅନ୍ୟ ଏକ ଡିଭାଇସ ସହ ଯାଞ୍ଚ କରନ୍ତୁ"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ଯାଞ୍ଚ ହୋଇଥିବା ବୁଟ ହେସ"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ଏହି ୱାର୍କ ପ୍ରୋଫାଇଲ ଏହାଙ୍କ ଦ୍ୱାରା ପରିଚାଳିତ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ଦ୍ୱାରା ପରିଚାଳିତ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ଡିଫଲ୍ଟ ଭାବେ ଖୋଲନ୍ତୁ"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI ଓ ଯୋଗାଉଥିବା ପାୱର୍"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ୱେବକେମ ଏବଂ ସପ୍ଲାଇଂ ପାୱାର"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>ଠାରୁ ଅଜଣା ଡିଭାଇସ"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ଅଜଣା ଡିଭାଇସ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ଅଜଣା ଡିଭାଇସ [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ଆପ ଏହି ଡିଭାଇସକୁ ଆକ୍ସେସ କରିପାରିବ}other{# ଆପ୍ସ ଏହି ଡିଭାଇସକୁ ଆକ୍ସେସ କରିପାରିବ}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ଡିଭାଇସର ବିବରଣୀ"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ଏହି ଡିଭାଇସକୁ ଆକ୍ସେସ କରିପାରୁଥିବା ଆପ୍ସ"</string>

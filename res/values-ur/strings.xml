@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"اپنے تاثرات کا اشتراک کریں"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"آپ میگنیفکیشن سے کتنے مطمئن ہیں؟"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"سروے مکمل کریں"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ڈاؤن لوڈ کردہ ایپس"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"تجرباتی"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"خصوصیت کے پرچم"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{اپنی اسکرین کے اوپر سے نیچے کی طرف سوائپ کریں۔ یہ شارٹ کٹ آپ کے آلہ کا سیٹ اپ مکمل کرنے کے بعد دستیاب ہوگا۔}other{اپنی اسکرین کے اوپر سے # انگلیوں سے نیچے کی طرف سوائپ کریں۔ یہ شارٹ کٹ آپ کے آلہ کا سیٹ اپ مکمل کرنے کے بعد دستیاب ہوگا۔}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"اوپری قطار کی کلید"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"کی بورڈ کی اوپری قطار میں ایکسیسبیلٹی کلید کو دبائیں"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"فوری ترتیبات"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"والیوم کلیدیں"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"والیوم کلیدیں"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"یہ آپ کے آلے اور ان ایپس کے لیے گہری تھیم آن کرتا ہے جو گہری تھیم کو سپورٹ کرتی ہیں۔"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"وسیع"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"پھیلائی ہوئی گہری تھیم"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"انفرادی ایپس"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"خودکار طور پر گہری تھیم ان زیادہ تر ایپس پر لاگو کرتا ہے جو اسے سپورٹ نہیں کرتیں، جس سے ایکسیسبیلٹی کو بہتر بنانے میں مدد ملتی ہے"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"اگر آپ کو وسیع کردہ اختیار کے ساتھ مسائل کا سامنا ہے تو معیاری اختیار استعمال کریں۔"</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"فورس انوَرٹ، رنگوں کی تقلیب، کنٹراسٹ، اسمارٹ انوَرٹ"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"فورس انوَرٹ، رنگوں کی تقلیب، کنٹراسٹ، اسمارٹ انوَرٹ، فی ایپ، مستثنیات، انفرادی ایپس، ایپس کے لیے ڈارک موڈ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"پھیلائی ہوئی گہری تھیم"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"پھیلائی ہوئی گہری تھیم کی ترتیبات"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"پھیلائی ہوئی گہری تھیم کی ترتیبات کھولیں"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"پچھلا مکمل چارج"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"پورا چارج ہونے پر تقریباً اتنی دیر تک بیٹری چلتی ہے"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"باقی بیٹری لائف تخمینی ہے اور استعمال کی بنیاد پر تبدیل ہو سکتی ہے"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"بیٹری کا استعمال"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"پچھلے مکمل چارج کے بعد سے کوئی استعمال نہیں"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"گزشتہ 24 گھنٹے میں بیٹری کا کوئی استعمال نہیں"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"‏بلوٹوتھ، Android Auto، ڈرائیونگ موڈ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"‏بلوٹوتھ، Android Auto، ‏NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"‏بلوٹوتھ، Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"آلہ اور لوازمات"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ٹچ پیڈ، کی بورڈ، ڈسپلے، آواز"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"چمک، رنگ، تاریک تھیم، مقفل اسکرین، ٹیکسٹ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"چمک، رنگ، تاریک تھیم، مقفل اسکرین، ٹیکسٹ، ٹچ"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"ری اسٹارٹ کریں"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ابھی نہیں"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"اعلی میموری پروٹیکشن کے بارے میں مزید جانیں۔"</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"‏‫Android OS کی توثیق"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"اپنے آلہ کی بلڈ کی سیکیورٹی چیک کریں"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"توثیق، شفافیت، بائنری"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"‏‫Android OS کی توثیق چیک کرتی ہے کہ آپ کا آلہ Android کا آفیشل اور محفوظ ورژن چلا رہا ہے۔\n\nاضافی سیکیورٹی کے لیے، آپ آزادانہ توثیق کرنے کے لیے ایک قابل اعتماد دوسرا آلہ استعمال کر سکتے ہیں۔"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"کوئی معلومات دستیاب نہیں ہے۔"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏‫Play Protect سرٹیفیکیشن"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"مستند"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"غیر تصدیق شدہ"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"‏مصدقہ\n\nاس آلہ نے Android موافقت کی جانچ پاس کر لی ہے اور یہ Google اور Play اسٹور سے ایپس کو محفوظ طریقے سے چلا سکتا ہے۔"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏اس آلہ نے Android موافقت کی جانچ پاس نہیں کی ہے اور یہ غیر محفوظ ہو سکتا ہے۔"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"غلبہ بنائیں"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"وسیع پیمانے پر تقسیم کیا گیا"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"غیرعمومی"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"‏یہ بلڈ فی الحال بڑی تعداد میں Android آلات پر انسٹال ہے۔ وسیع پیمانے پر ڈسٹری بیوٹ کردہ بلڈز کی تصدیق ہو جاتی ہے اور ان کے ساتھ چھیڑ چھاڑ کیے جانے کا امکان کم ہوتا ہے۔"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"یہ بلڈ صرف آپ کے آلے کی طرح کے آلات کی تھوڑی تعداد پر پایا جاتا ہے۔ غیر معمولی بلڈز کے غیر محفوظ ہونے کا زیادہ امکان ہوتا ہے۔ اپنے آلے کو اپ ڈیٹ کرنے سے یہ مسئلہ حل ہو سکتا ہے۔"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"بوٹ لوڈر"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"مقفل ہے"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"غیر مقفل"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏بوٹ لوڈر مقفل ہونے کے دوران، اس آلہ پر صرف آفیشل، تصدیق شدہ Android بلڈز انسٹال کیے جا سکتے ہیں۔"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"بوٹ لوڈر غیر مقفل ہونے کے دوران، غیر سرکاری اور ممکنہ طور پر خطرناک بلڈز کو اس آلہ پر انسٹال کیا جا سکتا ہے۔ بوٹ لوڈر کو مقفل کرنے کے لیے، آلہ کے مینوفیکچرر کی ہدایات پر عمل کریں۔"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"روٹ تک رسائی"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ممنوع"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"پابندی کے بغیر"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"محدود کردہ روٹ رسائی اس ممکنہ نقصان کو محدود کرتی ہے جو میلوئیر آلہ پر کر سکتا ہے۔"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"غیر پابندی شدہ روٹ تک رسائی آپ کے آلے کو سنگین سیکیورٹی کی خلاف ورزیوں اور یہاں تک کہ ممکنہ نقصان سے بھی دوچار کرتی ہے۔ روٹ تک رسائی کو محدود کرنے کے لیے، آلہ کے مینوفیکچرر کی ہدایات پر عمل کریں۔"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"کسی دوسرے آلے سے تصدیق کریں"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"تصدیق شدہ بوٹ ہیش"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"یہ دفتری پروفائل اس کے زیر انتظام ہے:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"‫<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> کے زیر انتظام ہے"</string>
     <string name="launch_by_default" msgid="892824422067985734">"بطور ڈیفالٹ کھولیں"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"‏MIDI اور بجلی کی فراہمی"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ویب کیم اور سپلائی پاور"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"‫<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> کا نامعلوم آلہ"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"نامعلوم آلہ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"نامعلوم آلہ [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{‫# ایپ اس آلہ تک رسائی حاصل کر سکتی ہے}other{‫# ایپس اس آلہ تک رسائی حاصل کر سکتی ہیں}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"آلے کی تفصیلات"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"وہ ایپس جو اس آلہ تک رسائی حاصل کر سکتی ہیں"</string>

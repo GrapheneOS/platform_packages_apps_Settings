@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"ግብረመልስዎን ያጋሩ"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"በማጉላት ምን ያህል ረክተዋል?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"የዳሰሳ ጥናት ላይ ይሳተፉ"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"እንዲወረዱ የተደረጉ መተግበሪያዎች"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"የሙከራ"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"የባህሪ ጥቆማዎች"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ከማያ ገጽዎ የላይኛው ክፍል ሆነው ወደ ታች ያንሸራትቱ። ይህ አቋራጭ የመሣሪያውን ውቅረት ከጨረሱ በኋላ ይገኛል።}one{ከማያ ገጽዎ የላይኛው ክፍል ሆነው በ# ጣት ወደ ታች ያንሸራትቱ። ይህ አቋራጭ የመሣሪያውን ውቅረት ከጨረሱ በኋላ ይገኛል።}other{ከማያ ገጽዎ የላይኛው ክፍል ሆነው በ# ጣቶች ወደ ታች ያንሸራትቱ። ይህ አቋራጭ የመሣሪያውን ውቅረት ከጨረሱ በኋላ ይገኛል።}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"የላይኛው ረድፍ ቁልፍ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"በቁልፍ ሰሌዳው የላይኛው ረድፍ ውስጥ ያለውን የተደራሽነት ቁልፍ ይጫኑ"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ፈጣን ቅንብሮች"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"የድምፅ መጠን ቁልፎች"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"የድምፅ መጠን ቁልፍ"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"ለመሣሪያዎ እና ጠቆር ያለ ገጽታን ለሚደግፋ መተግበሪያዎች ጠቆር ያለ ገጽታን ያበራል"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"ተዘርግቷል"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"የተዘረጋ ጠቆር ያለ ገጽታ"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"ነጠላ መተግበሪያዎች"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ጠቆር ያለ ገጽታን ለማይደግፉት አብዛኛዎቹ መተግበሪያዎች በራስ-ሰር ይተገብራል፣ ይህም ተደራሽነትን ለማሻሻል ያግዛል"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"በተዘረጋው አማራጭ ላይ ችግሮች ካጋጠሙዎት፣ መደበኛውን አማራጭ ይጠቀሙ።"</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"መገልበጥን ማስገደድ፣ ተቃራኒ ቀለም፣ ንጽጽር፣ ዘመናዊ መገልበጥ"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"መገልበጥን ማስገደድ፣ ተቃራኒ ቀለም፣ ንጽጽር፣ ዘመናዊ መገልበጥ፣ በመተግበሪያ፣ ለየት ያሉ፣ የግለሰብ መተግበሪያዎች፣ ለመተግበሪያዎች የጨለማ ሁነታ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"የተዘረጋ ጠቆር ያለ ገጽታ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"የተዘረጉ ጠቆር ያለ ገጽታ ቅንብሮች"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"የተዘረጉ ጠቆር ያለ ገጽታ ቅንብሮችን ክፈት"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ሙሉ ኃይል የነበረበት መጨረሻ ጊዜ"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"ሙሉ ኃይል ይህን ያህል ጊዜ ይቆያል፦"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ቀሪ የባትሪ ዕድሜ ግምታዊ ነው እና በአጠቃቀም መሠረት ሊቀየር ይችላል"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"የባትሪ አጠቃቀም"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ከመጨረሻው ሙሉ የኃይል ሙሌት በኋላ ምንም አጠቃቀም የለም"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ላለፉት 24 ሰዓታት ጥቅም ላይ አልዋለም"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"ብሉቱዝ፣ Android Auto፣ የመንዳት ሁነታ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ብሉቱዝ፣ Android Auto፣ NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ብሉቱዝ፣ Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"መሣሪያ እና መለዋወጫዎች"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"የመዳሰሻ ሰሌዳ፣ የቁልፍ ሰሌዳ፣ ማሳያ፣ ድምፅ"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ብሩህነት፣ ቀለም፣ ጠቆር ያለ ገጽታ፣ ማያ ገጽ ቁልፍ፣ ጽሑፍ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ብሩህነት፣ ቀለም፣ ጠቆር ያለ ገጽታ፣ ማያ ገጽ ቁልፍ፣ ጽሑፍ፣ ንክኪ"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"እንደገና ያስጀምሩ"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"አሁን አይደለም"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ስለ የላቀ ማህደረ ትውስታ ጥበቃ የበለጠ ይወቁ።"</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"የAndroid ሥርዓተ ክወና ማረጋገጫ"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"የመሣሪያዎን ግንባታ ደህንነት ይፈትሹ"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"ማረጋገጫ፣ ግልፅነት፣ ሁለትዮሽ"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"የAndroid ሥርዓተ ክወና ማረጋገጫ መሣሪያዎ ይፋዊ እና ደህንነቱ የተጠበቀ የAndroid ሥሪት እያሄደ መሆኑን ይፈትሻል።\n\nለተጨማሪ ደህንነት ገለልተኛ ማረጋገጫ ለማከናወን የታመነ ሁለተኛ መሣሪያ መጠቀም ይችላሉ።"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"ምንም መረጃ የለም።"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play ጥቃት መከላከያ ማረጋገጫ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"የዕውቅና ማረጋገጫ የተሰጠው"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"የዕውቅና ማረጋገጫ የለውም"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"የዕውቅና ማረጋገጫ የተሰጠው\n\nይህ መሣሪያ የAndroid ተኳዃኝነት ሙከራን አልፏል እና መተግበሪያዎችን ከGoogle እና ከPlay መደብር ደህንነቱ በተጠበቀ ሁኔታ ማሄድ ይችላል።"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ይህ መሣሪያ የAndroid ተኳዃኝነት ሙከራን አላለፈም እና ደህንነቱ ያልተጠበቀ ሊሆን ይችላል።"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"የግንባታ ሥርጭት"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"በስፋት የተሰራጨ"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"ያልተለመደ"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ይህ ግንባታ በአሁኑ ጊዜ በብዙ የAndroid መሣሪያዎች ላይ ተጭኗል። በስፋት የተሰራጩ ግንባታዎች የተረጋገጡ እና የመነካካት ዕድላቸው አነስተኛ ነው።"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"ይህ ግንባታ የሚገኘው እንደ መሣሪያዎ ዓይነት በሆኑ አነስተኛ ቁጥር ያላቸው መሣሪያዎች ላይ ብቻ ነው። ያልተለመዱ ግንባታዎች ደህንነታቸው ያልተጠበቀ የመሆን ዕድላቸው ከፍተኛ ነው። መሣሪያዎን ማዘመን ይህን ችግር ሊያስተካክለው ይችላል።"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ተቆልፏል"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ተከፍቷል"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"bootloader ተቆልፎ ሳለ በዚህ መሣሪያ ላይ መጫን የሚችሉት ይፋዊ፣ የተረጋገጡ የAndroid ግንባታዎች ብቻ ናቸው።"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"bootloaderው ተከፍቶ ሳለ ይፋዊ ያልሆኑ እና አደገኛ ሊሆኑ የሚችሉ ግንባታዎች በዚህ መሣሪያ ላይ ሊጫኑ ይችላሉ። bootloaderን ለመቆለፍ ከመሣሪያ አምራቹ መመሪያዎችን ይከተሉ።"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"የስር መዳረሻ"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ተገድቧል"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ያልተገደበ"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"የተገደበ የስር መዳረሻ ተንኮል አዘል ዌር በመሣሪያው ላይ ሊያደርስ የሚችለውን ጉዳት ይገድባል።"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ያልተገደበ የስር መዳረሻ መሣሪያዎን ለከባድ የደኅንነት ጥሰቶች እና ሊከሰት ለሚችል ጉዳት ያጋልጣል። የስር መዳረሻን ለመገደብ ከመሣሪያ አምራቹ መመሪያዎችን ይከተሉ።"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"በሌላ መሣሪያ ያረጋግጡ"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"የተረጋገጠ ማስነሳት ሃሽ"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ይህ የሥራ መገለጫ የሚቀናበረው በ፦"</string>
     <string name="managing_admin" msgid="2633920317425356619">"በ<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> የሚቀናበር"</string>
     <string name="launch_by_default" msgid="892824422067985734">"በነባሪ ክፈት"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI እና ኃይልን ማቅረብ"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"የድር ካሜራ እና ኃይልን ማቅረብ"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"ከ<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> ያልታወቀ መሣሪያ"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ያልታወቀ መሣሪያ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>፦<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ያልታወቀ መሣሪያ [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>፦<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# መተግበሪያ ይህን መሣሪያ መድረስ ይችላል}one{# መተግበሪያ ይህን መሣሪያ መድረስ ይችላል}other{# መተግበሪያዎች ይህን መሣሪያ መድረስ ይችላሉ}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"የመሣሪያ ዝርዝሮች"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ይህን መሣሪያ መድረስ የሚችሉ መተግበሪያዎች"</string>

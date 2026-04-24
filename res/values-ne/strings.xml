@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"प्रतिक्रिया दिनुहोस्"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"तपाईं \"जुम इन\" सुविधासँग कत्तिको सन्तुष्ट हुनुहुन्छ?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"सर्वेक्षणमा भाग लिनुहोस्"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"डाउनलोड गरिएका एपहरू"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"प्रयोगात्मक"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"विशेष फ्ल्यागहरू"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{स्क्रिनको सिरानबाट तलतिर स्वाइप गर्नुहोस्। तपाईंले डिभाइस सेटअप गर्ने प्रक्रिया पूरा गरेपछि यो सर्टकट उपलब्ध हुने छ।}other{स्क्रिनको सिरानबाट # औँलाले तलतिर स्वाइप गर्नुहोस्। तपाईंले डिभाइस सेटअप गर्ने प्रक्रिया पूरा गरेपछि यो सर्टकट उपलब्ध हुने छ।}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"सिरानको रोमा भएको की"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"किबोर्डको सिरानको रोमा भएको एक्सेसिबिलिटी की थिच्नुहोस्"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"द्रुत सेटिङ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"भोल्युम बटन"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"भोल्युम बटन"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"पछिल्लो पटक पूर्ण चार्ज भएको समय"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"पूरा चार्ज हुँदा लगभग यति समय टिक्छ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"डिभाइसमा बाँकी रहेको ब्याट्रीको स्तर अनुमानित हुन्छ र यो मान प्रयोगका आधारमा बदलिन सक्छ"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ब्याट्रीको खपत"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"पछिल्लो पटक पूरा चार्ज भएपछि कत्ति पनि प्रयोग भएको छैन"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"पछिल्लो २४ घन्टामा ब्याट्री प्रयोग गरिएन"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"रुट एक्सेसमा लगाइएको प्रतिबन्धले मालवेयरले डिभाइसमा पुर्‍याउन सक्ने सम्भावित क्षति सीमित गर्छ।"</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"तपाईंको डिभाइसमा रुट एक्सेसमा कुनै प्रतिबन्ध लगाइएको छैन भने तपाईंको डिभाइसको सुरक्षामा गम्भीर रूपमा खलल पुग्न सक्छ र तपाईंको डिभाइस बिग्रिन पनि सक्छ। रुट एक्सेसमा प्रतिबन्ध लगाउन डिभाइसको उत्पादकले दिएका निर्देशनहरूको पालना गर्नुहोस्।"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"अर्को डिभाइसमार्फत पुष्टि गर्नुहोस्"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"पुष्टि गरिएको बुट ह्यास"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"यो वर्क प्रोफाइल निम्नद्वारा व्यवस्थित गरिन्छ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> द्वारा व्यवस्थापन गरिएको"</string>
     <string name="launch_by_default" msgid="892824422067985734">"स्वत: खोल्नुहोस्"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI र विद्युत् आपूर्ति"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"वेबक्याम र विद्युत आपूर्ति"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> को अज्ञात डिभाइस"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"अज्ञात डिभाइस [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"अज्ञात डिभाइस [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# एपले यो डिभाइस एक्सेस गर्न सक्छ}other{# वटा एपले यो डिभाइस एक्सेस गर्न सक्छन्}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"डिभाइससम्बन्धी विवरणहरू"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"यो डिभाइस एक्सेस गर्न सक्ने एपहरू"</string>

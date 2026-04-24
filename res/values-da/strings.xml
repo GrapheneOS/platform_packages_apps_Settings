@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Giv os feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Hvor tilfreds er du med Forstørrelse?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Deltag i undersøgelsen"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Apps, du har downloadet"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimentel"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Aktivering og deaktivering af demofunktioner"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Stryg nedad fra toppen af skærmen. Denne genvej er tilgængelig, når du har gennemført konfigurationen af enheden.}one{Stryg nedad fra toppen af skærmen med # finger. Denne genvej er tilgængelig, når du har gennemført konfigurationen af enheden.}other{Stryg nedad fra toppen af skærmen med # fingre. Denne genvej er tilgængelig, når du har gennemført konfigurationen af enheden.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tast på øverste række"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Tryk på tasten til hjælpefunktioner på tastaturets øverste række"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Kvikmenu"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Lydstyrkeknapper"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"lydstyrkeknapper"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Sidste fulde opladning"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"En fuld opladning holder omkring"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Den resterende batteritid er omtrentlig og kan ændre sig afhængigt af brug"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Batteriforbrug"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Intet forbrug siden sidste fulde opladning"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Ikke brugt i løbet af de seneste 24 timer"</string>
@@ -3359,7 +3365,7 @@
     <string name="vpn_not_used" msgid="7229312881336083354">"(bruges ikke)"</string>
     <string name="vpn_no_ca_cert" msgid="3687379414088677735">"(ingen verificering af serveren)"</string>
     <string name="vpn_no_server_cert" msgid="8106540968643125407">"(modtaget fra serveren)"</string>
-    <string name="vpn_always_on_invalid_reason_other" msgid="4571905303713233321">"De indtastede oplysninger understøtter ikke konstant VPN"</string>
+    <string name="vpn_always_on_invalid_reason_other" msgid="4571905303713233321">"De indtastede oplysninger understøtter ikke Altid aktiv VPN"</string>
     <string name="vpn_field_required" msgid="582849543970781302">"*skal angives"</string>
     <string name="vpn_cancel" msgid="5929410618112404383">"Annuller"</string>
     <string name="vpn_done" msgid="5137858784289564985">"Luk"</string>
@@ -3375,23 +3381,23 @@
     <string name="vpn_version_info" msgid="5717671228402924155">"Version <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="vpn_forget_long" msgid="729132269203870205">"Glem VPN"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"Erstat det eksisterende VPN-netværk?"</string>
-    <string name="vpn_set_vpn_title" msgid="1667539483005810682">"Vil du konfigurere konstant VPN?"</string>
+    <string name="vpn_set_vpn_title" msgid="1667539483005810682">"Vil du konfigurere Altid aktiv VPN?"</string>
     <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Når denne indstilling er slået til, vil du ikke have internetforbindelse, før VPN-netværket etablerer forbindelse"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"Dit eksisterende VPN-netværk erstattes, og du vil ikke have internetforbindelse, før VPN-netværket etablerer forbindelse"</string>
-    <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Du har allerede forbindelse til et konstant VPN-netværk. Hvis du opretter forbindelse til et andet netværk, erstattes dit eksisterende VPN, og Altid aktiveret-tilstanden deaktiveres."</string>
+    <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Du har allerede forbindelse til et Altid aktiv VPN-netværk. Hvis du opretter forbindelse til et andet netværk, erstattes dit eksisterende VPN, og Altid aktiveret-tilstanden deaktiveres."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Du har allerede forbindelse til et VPN-netværk. Hvis du opretter forbindelse til et andet, erstattes dit eksisterende VPN."</string>
     <string name="vpn_turn_on" msgid="3568307071295211187">"Aktivér"</string>
     <string name="vpn_cant_connect_title" msgid="5670787575925519386">"<xliff:g id="VPN_NAME">%1$s</xliff:g> kan ikke oprette forbindelse"</string>
-    <string name="vpn_cant_connect_message" msgid="2139148820719163694">"Denne app understøtter ikke konstant VPN"</string>
+    <string name="vpn_cant_connect_message" msgid="2139148820719163694">"Denne app understøtter ikke Altid aktiv VPN"</string>
     <string name="vpn_title" msgid="3068868814145870274">"VPN"</string>
     <string name="vpn_create" msgid="7546073242936894638">"Tilføj VPN-profil"</string>
     <string name="vpn_menu_edit" msgid="5100387853773792379">"Rediger profil"</string>
     <string name="vpn_menu_delete" msgid="4455966182219039928">"Slet profil"</string>
-    <string name="vpn_menu_lockdown" msgid="5284041663859541007">"Konstant VPN"</string>
+    <string name="vpn_menu_lockdown" msgid="5284041663859541007">"Altid aktiv VPN"</string>
     <string name="vpn_no_vpns_added" msgid="7387080769821533728">"Der er ikke tilføjet nogen VPN-netværk"</string>
     <string name="vpn_always_on_summary" msgid="2171252372476858166">"Vær forbundet til VPN hele tiden"</string>
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"Understøttes ikke af denne app"</string>
-    <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Altid aktiveret"</string>
+    <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Altid aktiv"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"Ikke sikker"</string>
     <string name="vpn_require_connection" msgid="1027347404470060998">"Bloker forbindelser uden VPN"</string>
     <string name="vpn_require_connection_title" msgid="4186758487822779039">"Vil du kræve VPN-forbindelse?"</string>
@@ -3399,7 +3405,7 @@
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"Den ikke-understøttede VPN kunne ikke startes."</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"Vælg en VPN-profil, der altid skal være forbindelse til. Netværkstrafik tillades kun, når der er forbindelse til dette VPN-netværk."</string>
     <string name="vpn_lockdown_none" msgid="455915403560910517">"Ingen"</string>
-    <string name="vpn_lockdown_config_error" msgid="1992071316416371316">"Et konstant VPN kræver en IP-adresse til både server og DNS."</string>
+    <string name="vpn_lockdown_config_error" msgid="1992071316416371316">"Et Altid aktiv VPN kræver en IP-adresse til både server og DNS."</string>
     <string name="vpn_no_network" msgid="7187593680049843763">"Der er ingen netværksforbindelse. Prøv igen senere."</string>
     <string name="vpn_disconnected" msgid="7694522069957717501">"Frakoblet VPN"</string>
     <string name="vpn_disconnected_summary" msgid="721699709491697712">"Ingen"</string>
@@ -3765,7 +3771,7 @@
     <string name="keywords_nr_advanced_calling" msgid="4157823099610141014">"vo5g, vonr, avancerede opkald, 5g-opkald"</string>
     <string name="keywords_add_language" msgid="1882751300359939436">"tilføj sprog, tilføj et sprog"</string>
     <string name="keywords_font_size" msgid="1643198841815006447">"tekststørrelse, stor skrifttype, store bogstaver, stor skrifttype, stor tekst, nedsat syn, gør teksten større, større skrifttype, forstørrelse af skrifttype"</string>
-    <string name="keywords_always_show_time_info" msgid="1066752498285497595">"altid tændt aktiv låseskærm, AOD (always on ambient display)"</string>
+    <string name="keywords_always_show_time_info" msgid="1066752498285497595">"altid aktiv låseskærm, AOD (always on ambient display)"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, læser"</string>
     <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"tastatur, haptisk teknologi, vibrer, indtastning"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ekstern skærm, forbundet skærm, udvidet skærm, anden skærm, indbygget skærm, organiser skærme, spejl, skærmstørrelse, rotation, opløsning, opdateringshastighed"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ved begrænset rodadgang begrænses den potentielle skade, som malware kan forårsage på enheden."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Ubegrænset rodadgang gør din enhed sårbar over for alvorlige sikkerhedsbrud og endda potentiel skade. Følg vejledningen fra enhedsproducenten for at begrænse rodadgang."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificer med en anden enhed"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-værdi for verificeret opstart"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Denne arbejdsprofil administreres af:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administreret af <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Åbn som standard"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI og strømforsyning"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam og strømforsyning"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Ukendt enhed fra <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Ukendt enhed [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Ukendt enhed [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# app kan tilgå denne enhed}one{# app kan tilgå denne enhed}other{# apps kan tilgå denne enhed}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Enhedsoplysninger"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Apps, der kan tilgå denne enhed"</string>
@@ -5079,9 +5084,9 @@
     <string name="enterprise_privacy_number_packages" msgid="5294444005035188274">"{count,plural, =1{# app}one{# app}other{# apps}}"</string>
     <string name="enterprise_privacy_input_method" msgid="3278314982700662246">"Standardtastatur"</string>
     <string name="enterprise_privacy_input_method_name" msgid="2974859490559054584">"Indstillet til <xliff:g id="APP_LABEL">%s</xliff:g>"</string>
-    <string name="enterprise_privacy_always_on_vpn_device" msgid="1735829327405126695">"\"Konstant VPN\" er aktiveret"</string>
-    <string name="enterprise_privacy_always_on_vpn_personal" msgid="8395903360175064841">"\"Konstant VPN\" er aktiveret på din personlige profil"</string>
-    <string name="enterprise_privacy_always_on_vpn_work" msgid="2496961514592522377">"\"Konstant VPN\" er aktiveret på din arbejdsprofil"</string>
+    <string name="enterprise_privacy_always_on_vpn_device" msgid="1735829327405126695">"\"Altid aktiv VPN\" er slået til"</string>
+    <string name="enterprise_privacy_always_on_vpn_personal" msgid="8395903360175064841">"\"Altid aktiv VPN\" er slået til på din personlige profil"</string>
+    <string name="enterprise_privacy_always_on_vpn_work" msgid="2496961514592522377">"\"Altid aktiv VPN\" er slået til på din arbejdsprofil"</string>
     <string name="enterprise_privacy_global_http_proxy" msgid="4350347418068037051">"Global HTTP-proxy er konfigureret"</string>
     <string name="enterprise_privacy_ca_certs_device" msgid="1816495877258727663">"Pålidelige loginoplysninger"</string>
     <string name="enterprise_privacy_ca_certs_personal" msgid="1516422660828485795">"Pålidelige loginoplysninger på din personlige profil"</string>

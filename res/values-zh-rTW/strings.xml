@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"提供意見"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"你對放大功能的滿意度為何？"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"參加問卷調查"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"下載的應用程式"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"實驗性"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"功能標記"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{從螢幕頂端向下滑動。完成裝置設定後即可使用這個捷徑。}other{用 # 指從螢幕頂端向下滑動。完成裝置設定後即可使用這個捷徑。}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"頂端資料列索引鍵"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"按下鍵盤最上排的無障礙鍵"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"快速設定"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"音量鍵"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"音量鍵"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"在裝置和支援的應用程式中啟用深色主題"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"擴展"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"擴展深色主題"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"個別應用程式"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"自動將深色主題套用在大多數不支援的應用程式中，提升無障礙體驗"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"使用擴展選項時如遇到問題，請改用標準選項。"</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"強制反轉, 色彩反轉, 對比, 智慧反轉"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"強制反轉, 色彩反轉, 對比, 智慧反轉, 依應用程式, 例外狀況, 個別應用程式, 應用程式深色模式"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"擴展深色主題"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"擴展深色主題設定"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"開啟擴展深色主題設定"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"上次完全充飽電"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"電池在充飽後的預估使用時間"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"電池的剩餘使用時間為概略值，而且會隨使用情形變化"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"電池用量"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"自上次充飽電後未曾使用"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"過去 24 小時未曾使用"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"藍牙、Android Auto、行車模式"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"藍牙、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"藍牙、Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"裝置與配件"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"觸控板、鍵盤、螢幕、音效"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、顏色、深色主題、螢幕鎖定、文字"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"亮度、顏色、深色主題、螢幕鎖定、文字、觸控"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"重新啟動"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"暫時不要"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"進一步瞭解進階記憶體保護功能。"</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android 作業系統驗證"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"檢查裝置版本的安全性"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"驗證, 資訊公開, 二進位檔"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android 作業系統驗證功能會檢查裝置是否搭載安全的官方 Android 版本。\n\n如要進一步確保安全，可以使用信任的第二部裝置執行獨立驗證。"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"沒有相關資訊。"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 安全防護認證"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已認證"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未通過認證"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"已認證\n\n這部裝置通過 Android 相容性測試，可安全執行 Google 和 Play 商店的應用程式。"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"這部裝置未通過 Android 相容性測試，可能不安全。"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"版本普及程度"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"常見"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"罕見"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"目前有大量的 Android 裝置安裝這個版本。常見的版本經過驗證，較不可能遭到竄改。"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"目前只有極少數的同型號裝置安裝這個版本，罕見版本可能比較不安全。更新裝置或許可以修正這個問題。"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"系統啟動載入程式"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"已鎖定"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解鎖"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"系統啟動載入程式鎖定時，這部裝置只能安裝官方驗證的 Android 版本。"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"系統啟動載入程式解鎖時，這部裝置可安裝非官方且可能有安全風險的版本。如要鎖定系統啟動載入程式，請按照裝置製造商的指示操作。"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Root 存取權"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"受限制"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"未限制"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"限制 Root 存取權可降低惡意軟體對裝置造成的潛在危害。"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"若未限制 Root 存取權，裝置會有嚴重的安全性漏洞，甚至可能受損。如要限制 Root 存取權，請按照裝置製造商的指示操作。"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"透過其他裝置驗證"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"驗證開機程序雜湊"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"這個工作資料夾是由下列應用程式管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由 <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> 管理"</string>
     <string name="launch_by_default" msgid="892824422067985734">"預設開啟"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI 模式和供電"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"網路攝影機和供電"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"來自「<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>」的不明裝置"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"不明裝置 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"不明裝置 [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# 個應用程式可存取這部裝置}other{# 個應用程式可存取這部裝置}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"裝置詳細資料"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"可存取這部裝置的應用程式"</string>

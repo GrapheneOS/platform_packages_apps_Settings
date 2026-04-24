@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Dela din feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Hur nöjd är du med förstoring?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Svara på enkäten"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Nedladdade appar"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimentella"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Funktionsflaggor"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Svep nedåt från skärmens överkant. Detta kortkommando blir tillgängligt när du har slutfört konfigureringen av enheten.}other{Svep nedåt med # fingrar från skärmens överkant. Detta kortkommando blir tillgängligt när du har slutfört konfigureringen av enheten.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tangent på översta raden"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Tryck på tillgänglighetstangenten på tangentbordets översta rad"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Snabbinställningar"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Volymknappar"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"volymknappar"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Aktiverar mörkt tema för enheten och appar som har stöd för mörkt tema"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Utökat"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Utökat mörkt tema"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Enskilda appar"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Tillämpar automatiskt mörkt tema i de flesta appar utan stöd för det, vilket förbättrar tillgängligheten"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Byt till standardalternativet om det utökade inte fungerar."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"tvinga invertering, inverterade färger, kontrast, smart invertering"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"tvinga invertering, inverterade färger, kontrast, smart invertering, per app, undantag, enskilda appar, mörkt läge för appar"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Utökat mörkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Inställningar för utökat mörkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Öppna inställningarna för utökat mörkt tema"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Senaste fulladdning"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Fulladdat batteri räcker i ungefär"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Den återstående batteritiden är ungefärlig och kan ändras beroende på användning"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Batteriförbrukning"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Ingen användning sedan senaste fulladdningen"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Har inte använts under de senaste 24 timmarna"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, körläge"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Enhet och tillbehör"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Styrplatta, tangentbord, skärm, ljud"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ljusstyrka, färg, mörkt tema, låsskärm, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ljusstyrka, färg, mörkt tema, låsskärm, text, tryck"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Starta om"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Inte nu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Läs mer om Avancerat minnesskydd."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Verifiering av Android OS"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Kontrollera säkerheten för enhetens version"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verifiering, insyn, binärfil"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Med verifiering av Android OS kontrolleras att enheten kör en officiell och säker Android-version.\n\nFör att öka säkerheten kan du använda en betrodd andra enhet för att utföra en oberoende verifiering."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Det finns ingen tillgänglig information."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certifiering för Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifierad"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Inte certifierad"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certifierad\n\nDen här enheten klarade Androids kompatibilitetstest och kan köra appar från Google och Play Butik på ett säkert sätt."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Den här enheten klarade inte Androids kompatibilitetstest och kan vara osäker."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Versionens distributionsutsträckning"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Brett distribuerad"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Ovanlig"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Den här versionen är för närvarande installerad på ett stort antal Android-enheter. Versioner som är brett distribuerade har verifierats och det är mindre sannolikt att de har manipulerats."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Den här versionen finns bara på ett fåtal enheter av samma typ som din enhet. Det är mer sannolikt att ovanliga versioner är osäkra. Du kanske kan lösa problemet genom att uppdatera enheten."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Starthanterare"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Låst"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Olåst"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"När starthanteraren är låst kan endast officiella, verifierade Android-versioner installeras på den här enheten."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"När starthanteraren är olåst kan inofficiella och potentiellt farliga versioner installeras på den här enheten. Följ anvisningarna från enhetstillverkaren för att låsa starthanteraren."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Rotåtkomst"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Begränsad"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Obegränsad"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Begränsad rotåtkomst begränsar potentiell skada som skadlig kod kan orsaka på enheten."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Obegränsad rotåtkomst utsätter enheten för allvarliga säkerhetsintrång och potentiella skador. Följ anvisningarna från enhetstillverkaren för att begränsa rotåtkomsten."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiera med en annan enhet"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hashvärde för verifierad uppstart"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Den här jobbprofilen hanteras av:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Hanteras av <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Öppna som standard"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI och strömförsörjning"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webbkamera och strömförsörjning"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Okänd enhet från <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Okänd enhet [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Okänd enhet [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# app kan komma åt den här enheten}other{# appar kan komma åt den här enheten}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Enhetsinformation"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Appar som kan komma åt den här enheten"</string>

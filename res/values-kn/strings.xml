@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"ನಿಮ್ಮ ಫೀಡ್‌ಬ್ಯಾಕ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ಹಿಗ್ಗಿಸುವಿಕೆ ಕುರಿತು ನಿಮಗೆಷ್ಟು ತೃಪ್ತಿಯಿದೆ?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"ಸಮೀಕ್ಷೆಯನ್ನು ಕೈಗೊಳ್ಳಿ"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾದ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ಪ್ರಾಯೋಗಿಕ"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ಫೀಚರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳು"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಮೇಲಿನಿಂದ ಕೆಳಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ನೀವು ಸಾಧನದ ಸೆಟಪ್ ಅನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದ ನಂತರ ಈ ಶಾರ್ಟ್‌ಕಟ್ ಲಭ್ಯವಾಗುತ್ತದೆ.}one{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಮೇಲಿನಿಂದ # ಬೆರಳುಗಳಿಂದ ಕೆಳಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ನೀವು ಸಾಧನದ ಸೆಟಪ್ ಅನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದ ನಂತರ ಈ ಶಾರ್ಟ್‌ಕಟ್ ಲಭ್ಯವಾಗುತ್ತದೆ.}other{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಮೇಲಿನಿಂದ # ಬೆರಳುಗಳಿಂದ ಕೆಳಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ನೀವು ಸಾಧನದ ಸೆಟಪ್ ಅನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದ ನಂತರ ಈ ಶಾರ್ಟ್‌ಕಟ್ ಲಭ್ಯವಾಗುತ್ತದೆ.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ಮೇಲಿನ ಸಾಲಿನ ಕೀ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"ಕೀಬೋರ್ಡ್‌ನ ಮೇಲಿನ ಸಾಲಿನಲ್ಲಿರುವ ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಕೀಯನ್ನು ಒತ್ತಿರಿ"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‍ಗಳು"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ವಾಲ್ಯೂಮ್ ಕೀಗಳು"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ವಾಲ್ಯೂಮ್ ಕೀಗಳು"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ಕೊನೆಯ ಬಾರಿ ಸಂಪೂರ್ಣ ಚಾರ್ಜ್ ಮಾಡಿದ್ದು"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"ಪೂರ್ಣ ಚಾರ್ಜ್‌ ಅಂದಾಜು ಬಳಕೆ ಸಮಯ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ಉಳಿದಿರುವ ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಯನ್ನು ಅಂದಾಜು ಮಾಡಲಾಗಿರುತ್ತದೆ ಮತ್ತು ಬಳಕೆಯ ಆಧಾರದ ಮೇಲೆ ಅದು ಬದಲಾಗಬಹುದು"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ಬ್ಯಾಟರಿ ಬಳಕೆ"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ಕೊನೆಯ ಪೂರ್ಣ ಚಾರ್ಜ್‌ನಿಂದ ಯಾವುದೇ ಬಳಕೆ ಇಲ್ಲ"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ಕಳೆದ 24 ಗಂಟೆಗಳಲ್ಲಿ ಯಾವುದೇ ಬಳಕೆಯಾಗಿಲ್ಲ"</string>
@@ -3877,8 +3883,8 @@
     <string name="mode_grayscale_title" msgid="6027553257331235461">"ಗ್ರೇಸ್ಕೇಲ್"</string>
     <string name="mode_grayscale_title_secondary_list" msgid="2662593380253642581">"ಗ್ರೇಸ್ಕೇಲ್"</string>
     <string name="mode_grayscale_summary" msgid="6682099523626777038">"ಸ್ಕ್ರೀನ್ ಅನ್ನು ಕಪ್ಪು ಮತ್ತು ಬಿಳಿ ಮೋಡ್‌ಗೆ ಬದಲಾಯಿಸಿ"</string>
-    <string name="mode_aod_title" msgid="5903435070341237325">"ಸ್ಕ್ರೀನ್ ಅನ್ನು ಕತ್ತಲೆಯಾಗಿ ಇರಿಸಿ"</string>
-    <string name="mode_aod_title_secondary_list" msgid="8268180392811027557">"ಸ್ಕ್ರೀನ್ ಅನ್ನು ಕತ್ತಲೆಯಾಗಿ ಇರಿಸಿ"</string>
+    <string name="mode_aod_title" msgid="5903435070341237325">"ಸ್ಕ್ರೀನ್ ಅನ್ನು ಡಾರ್ಕ್ ಆಗಿರಿಸಿ"</string>
+    <string name="mode_aod_title_secondary_list" msgid="8268180392811027557">"ಸ್ಕ್ರೀನ್ ಅನ್ನು ಡಾರ್ಕ್ ಆಗಿರಿಸಿ"</string>
     <string name="mode_aod_summary" msgid="7516159044827627065">"ಯಾವಾಗಲೂ ಡಿಸ್‌ಪ್ಲೇ ಆನ್‌ ಆಗಿರಲಿ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"</string>
     <string name="mode_wallpaper_title" msgid="5549693923133928374">"ವಾಲ್‌ಪೇಪರ್ ಅನ್ನು ಮಂದಗೊಳಿಸಿ"</string>
     <string name="mode_wallpaper_title_secondary_list" msgid="5034602021811580157">"ವಾಲ್‌ಪೇಪರ್ ಡಿಮ್ ಮಾಡಿ"</string>
@@ -4593,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI ಮತ್ತು ಪವರ್ ವಿತರಣೆ"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ವೆಬ್‌ಕ್ಯಾಮ್ ಮತ್ತು ವಿದ್ಯುತ್ ಸರಬರಾಜು"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> ನಿಂದ ಅಪರಿಚಿತ ಸಾಧನ"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ಅಪರಿಚಿತ ಸಾಧನ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ಅಪರಿಚಿತ ಸಾಧನ [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ಆ್ಯಪ್ ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು}one{# ಆ್ಯಪ್‌ಗಳು ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು}other{# ಆ್ಯಪ್‌ಗಳು ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ಸಾಧನದ ವಿವರಗಳು"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ಈ ಸಾಧನವನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದಾದ ಆ್ಯಪ್‌ಗಳು"</string>

@@ -931,7 +931,7 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"விரிவான NFC பதிவானது மேம்பாட்டு நோக்கங்களுக்காக மட்டுமே உருவாக்கப்பட்டது. பிழை அறிக்கைகளில் கூடுதல் NFC தரவு சேர்க்கப்பட்டுள்ளது. இவற்றில் தனிப்பட்ட தகவல்கள் இருக்கக்கூடும். இந்த அமைப்பை மாற்ற உங்கள் சாதனத்தை மீண்டும் தொடங்கவும்."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"மீண்டும் தொடங்கு"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"வெளிப்புற டிஸ்ப்ளேக்கள்"</string>
-    <string name="builtin_display_settings_category" msgid="3441388849060771885">"உள்ளமைந்த டிஸ்ப்ளே"</string>
+    <string name="builtin_display_settings_category" msgid="3441388849060771885">"சாதன டிஸ்ப்ளே"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"யூனிவர்சல் கர்சர்"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"டிஸ்பிளேக்களுக்கு இடையே உங்கள் மவுஸை நகர்த்தலாம்"</string>
     <string name="external_display_use_title" msgid="8198257340836261386">"வெளிப்புற டிஸ்ப்ளேவைப் பயன்படுத்துதல்"</string>
@@ -941,7 +941,7 @@
     <string name="external_display_resolution_title" msgid="124681567143280861">"தெளிவுத்திறன்"</string>
     <string name="external_display_connection_preference" msgid="3337612335495542718">"இயல்பான இணைப்புச் செயல்பாடு"</string>
     <string name="external_display_connection_preference_desktop" msgid="1132935527002697518">"தனிப்பட்ட டிஸ்ப்ளேவாகப் பயன்படுத்துதல்"</string>
-    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"உள்ளமைந்த டிஸ்ப்ளேவை மிரர் செய்தல்"</string>
+    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"சாதன டிஸ்பிளேவை நகல் எடுத்தல்"</string>
     <string name="external_display_connection_preference_show_dialog" msgid="6797743658612540027">"இணைப்புத் தகவல் பெட்டியைக் காட்டும்"</string>
     <string name="hdr_preference_title" msgid="1297374795868644828">"HDR பயன்படுத்துதல்"</string>
     <string name="hdr_preference_summary" msgid="2557507660147446325">"அதிக அளவிலான வண்ணங்களையும் பிரகாசமான ஹைலைட்டுகளையும் வழங்குகிறது"</string>
@@ -960,7 +960,7 @@
     <string name="external_display_topology_hint" msgid="885396727047321347">"காட்சிகளை மறுவரிசைப்படுத்த பிடித்து இழுங்கள்"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"வழிசெலுத்தல் அம்புக்குறிகளைப் பார்க்க தட்டவும்"</string>
     <string name="external_display_tap_arrows_to_rearrange" msgid="8603187508788001297">"டிஸ்ப்ளேக்களின் வரிசையை மாற்ற அம்புக்குறிகளைத் தட்டவும்"</string>
-    <string name="external_display_mirroring_title" msgid="2688288527687724603">"உள்ளமைந்த டிஸ்பிளேவை மிரர் செய்தல்"</string>
+    <string name="external_display_mirroring_title" msgid="2688288527687724603">"சாதன டிஸ்பிளேவை நகல் எடுத்தல்"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"புதிய அமைப்புகளைப் பயன்படுத்தவா?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"உங்கள் டிஸ்ப்ளே நீங்கள் விரும்பியபடி வேலை செய்யவில்லை என்றால், முந்தைய அமைப்புகளுக்கு மாற்றியமைக்கலாம்"</string>
     <string name="external_display_resolution_change_dialog_confirm" msgid="8451683005995976984">"அமைப்புகளைப் பயன்படுத்து"</string>
@@ -1569,8 +1569,8 @@
     <string name="status_msid_number" msgid="3871958248824595774">"MSID"</string>
     <string name="status_prl_version" msgid="9002131357502714281">"PRL பதிப்பு"</string>
     <string name="meid_multi_sim" msgid="3124054561186721453">"MEID <xliff:g id="MEID_ID">%1$d</xliff:g>"</string>
-    <string name="scanning_status_text_on" msgid="3846571210578042940">"இயக்கப்பட்டுள்ளது"</string>
-    <string name="scanning_status_text_off" msgid="4002352668313705132">"முடக்கப்பட்டுள்ளது"</string>
+    <string name="scanning_status_text_on" msgid="3846571210578042940">"ஆன்"</string>
+    <string name="scanning_status_text_off" msgid="4002352668313705132">"ஆஃப்"</string>
     <string name="status_meid_number" msgid="6040380838489162650">"MEID"</string>
     <string name="status_icc_id" msgid="7995690631650006970">"ICCID"</string>
     <string name="status_gid1" msgid="2412033683972134982">"GID1"</string>
@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"உங்கள் கருத்தைப் பகிருங்கள்"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"பெரிதாக்கல் அம்சம் உங்களுக்கு எவ்வளவு திருப்திகரமாக உள்ளது?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"கருத்துக்கணிப்பைத் தொடங்கு"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"பதிவிறக்கிய ஆப்ஸ்"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"பரிசோதனை முயற்சி"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"அம்சங்களை மாற்றுதல்"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{திரையின் மேலிருந்து கீழ்நோக்கி ஸ்வைப் செய்யுங்கள். சாதன அமைவை நிறைவுசெய்ததும் இந்த ஷார்ட்கட் கிடைக்கும்.}other{# விரல்களால் திரையின் மேலிருந்து கீழ்நோக்கி ஸ்வைப் செய்யுங்கள். சாதன அமைவை நிறைவுசெய்ததும் இந்த ஷார்ட்கட் கிடைக்கும்.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"மேல் வரிசைப் பட்டன்"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"கீபோர்டின் மேல் வரிசையில் உள்ள மாற்றுத்திறன் வசதி பட்டனை அழுத்தவும்"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"விரைவு அமைப்புகள்"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ஒலியளவு பட்டன்கள்"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ஒலியளவு பட்டன்கள்"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"உங்கள் சாதனத்திலும் டார்க் தீமை ஆதரிக்கும் ஆப்ஸிலும் டார்க் தீமை ஆன் செய்யும்"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"விரிவாக்கப்பட்டது"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"விரிவாக்கப்பட்ட டார்க் தீம்"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"தனித்தனி ஆப்ஸ்"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"டார்க் தீமை ஆதரிக்காத பெரும்பாலான ஆப்ஸில் அந்தத் தீம் தானாகப் பயன்படுத்தப்படும், இது மாற்றுத்திறன் வசதியை மேம்படுத்த உதவுகிறது"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"\'விவரிவாக்கப்பட்டது\' அம்சத்தில் சிக்கல் எனில் இயல்புநிலையைப் பயன்படுத்துக"</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"கட்டாய நிறமாற்றம், கலர் இன்வெர்ஷன், நிற மாறுபாடு, ஸ்மார்ட் நிறமாற்றம்"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"கட்டாய நிறமாற்றம், கலர் இன்வெர்ஷன், நிற மாறுபாடு, ஸ்மார்ட் நிறமாற்றம், ஆப்ஸ் வாரியாக, விதிவிலக்குகள், தனித்தனி ஆப்ஸ், ஆப்ஸுக்கான டார்க் மோட்"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"விரிவாக்கப்பட்ட டார்க் தீம்"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"விரிவாக்கப்பட்ட டார்க் தீம் அமைப்புகள்"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"விரிவாக்கப்பட்ட டார்க் தீம் அமைப்புகளைத் திறக்கும்"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"கடைசியாக முழு சார்ஜ் செய்தது:"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"முழுச் சார்ஜ் பேட்டரியை உபயோகித்த கால அளவு"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"மீதமிருக்கும் பேட்டரி ஆயுள் தோராயமானதாகும், உபயோகத்தின் அடிப்படையில் மாறலாம்"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"பேட்டரி உபயோகம்"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"கடைசியாக முழு சார்ஜ் செய்யப்பட்டதிலிருந்து உபயோகிக்கப்படவில்லை"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"கடந்த 24 மணிநேரத்தில் எந்த உபயோகமும் இல்லை"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"புளூடூத், Android Auto, வாகனம் ஓட்டும் பயன்முறை"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"புளூடூத், Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"புளூடூத், Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"சாதனம் &amp; துணைக்கருவிகள்"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"டச்பேட், கீபோர்டு, டிஸ்ப்ளே, ஒலி"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ஒளிர்வு, வண்ணம், டார்க் தீம், பூட்டுத் திரை, வார்த்தைகள்"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ஒளிர்வு, வண்ணம், டார்க் தீம், பூட்டுத் திரை, வார்த்தைகள், தொடுதல்"</string>
@@ -3860,7 +3862,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"நீக்கு"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"பெயர் மாற்று"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"நீக்கு"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" பயன்முறையை நீக்கவா?"</string>
+    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" மோடை நீக்கவா?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"மாற்று"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"திட்டமிடல்"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"திட்ட அட்டவணை"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"மீண்டும் தொடங்கு"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"இப்போது வேண்டாம்"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"மேம்பட்ட சாதனப் பாதுகாப்பு குறித்து மேலும் அறிக."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS சரிபார்ப்பு"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"உங்கள் சாதனப் பதிப்பின் பாதுகாப்பைச் சரிபார்க்கலாம்"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"சரிபார்ப்பு, வெளிப்படைத்தன்மை, பைனரி"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"உங்கள் சாதனம் பாதுகாப்பான, அதிகாரப்பூர்வ Android பதிப்பில் இயங்குவதை Android OS சரிபார்ப்பு உறுதிசெய்யும்.\n\nகூடுதல் பாதுகாப்பிற்கு, நம்பகமான இரண்டாவது சாதனத்தைப் பயன்படுத்தி நீங்கள் தனியாகச் சரிபார்க்கலாம்."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"தகவல்கள் எதுவுமில்லை."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect சான்றிதழ்"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"சான்றளிக்கப்பட்டது"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"சான்றளிக்கப்படவில்லை"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"சான்றளிக்கப்பட்டது\n\nஇந்தச் சாதனம் Android இணக்கத்தன்மைப் பரிசோதனையில் தேர்ச்சிபெற்றுள்ளது, இதனால் Google மற்றும் Play Storeரில் இருந்து ஆப்ஸைப் பாதுகாப்பாக இயக்க முடியும்."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"இந்தச் சாதனம் Android இணக்கத்தன்மைப் பரிசோதனையில் தேர்ச்சிபெறவில்லை, இது பாதுகாப்பற்றதாக இருக்கக்கூடும்."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"பதிப்பின் பயன்பாட்டு நிலை"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"அதிகம் விநியோகிக்கப்பட்டது"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"அசாதாரணமானது"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"இந்தப் பதிப்பு தற்போது ஏராளமான Android சாதனங்களில் நிறுவப்பட்டுள்ளது. அதிகம் விநியோகிக்கப்படும் பதிப்புகள் சரிபார்க்கப்பட்டவை என்பதால் அவற்றைச் சேதப்படுத்துவதற்கான வாய்ப்பு குறைவு."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"இந்தப் பதிப்பு உங்கள் சாதன வகையைச் சேர்ந்த குறைவான சாதனங்களில் மட்டுமே கண்டறியப்பட்டுள்ளது. அசாதாரண பதிப்புகள் பாதுகாப்பற்றவையாக இருக்க அதிக வாய்ப்புள்ளது. உங்கள் சாதனத்தைப் புதுப்பிப்பது இந்தச் சிக்கலைச் சரிசெய்யக்கூடும்."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"பூட்லோடர்"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"லாக் செய்யப்பட்டுள்ளது"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"அன்லாக் செய்யப்பட்டுள்ளது"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"பூட்லோடர் லாக் செய்யப்பட்டிருக்கும்போது, அதிகாரப்பூர்வ, சரிபார்க்கப்பட்ட Android பதிப்புகளை மட்டுமே இந்தச் சாதனத்தில் நிறுவ முடியும்."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"பூட்லோடர் அன்லாக் செய்யப்பட்டிருக்கும்போது, அதிகாரப்பூர்வமற்ற, ஆபத்தை ஏற்படுத்தக்கூடிய பதிப்புகள் இந்தச் சாதனத்தில் நிறுவப்படலாம். பூட்லோடரை லாக் செய்ய, சாதன உற்பத்தியாளர் வழங்கிய வழிமுறைகளைப் பின்பற்றுங்கள்."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"ரூட் அணுகல்"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"கட்டுப்படுத்தப்பட்டது"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"கட்டுப்பாடற்றது"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"சாதனத்தில் மால்வேரால் ஏற்படக்கூடிய பாதிப்பைக் கட்டுப்படுத்தப்பட்ட ரூட் அணுகல் குறைக்கிறது."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"கட்டுப்பாடற்ற ரூட் அணுகலால் உங்கள் சாதனத்தில் மோசமான பாதுகாப்பு மீறல்களும் சேதமும் ஏற்படலாம். ரூட் அணுகலைக் கட்டுப்படுத்த, சாதன உற்பத்தியாளர் வழங்கிய வழிமுறைகளைப் பின்பற்றுங்கள்."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"வேறொரு சாதனம் மூலம் சரிபாருங்கள்"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"சரிபார்க்கப்பட்ட தொடக்கத்தின் ஹேஷ்"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"இந்தப் பணிக் கணக்கை நிர்வகிப்பது:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"நிர்வகிப்பது: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"இயல்பாகத் திறத்தல்"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI பயன்முறை மற்றும் சார்ஜ் செய்தல்"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"வெப்கேம் மற்றும் சார்ஜ் செய்தல்"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> இடமிருந்து ஏதோ ஒரு சாதனம்"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ஏதோ ஒரு சாதனம் [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"ஏதோ ஒரு சாதனம் [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ஆப்ஸ் இந்தச் சாதனத்தை அணுகலாம்}other{# ஆப்ஸ் இந்தச் சாதனத்தை அணுகலாம்}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"சாதன விவரங்கள்"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"இந்தச் சாதனத்தை அணுகக்கூடிய ஆப்ஸ்"</string>
@@ -5032,7 +5007,7 @@
     <string name="button_navigation_settings_extra_button_hint" msgid="6471481336598365780">"பட்டன் வழிசெலுத்தல் அமைப்புகளைத் திறக்கும்"</string>
     <string name="button_navigation_settings_order_title" msgid="4256756895101424865">"பட்டன் வரிசை"</string>
     <string name="keywords_button_navigation_settings_order" msgid="2256307328114139152">"பட்டன் வரிசை, பட்டன்களை நகர்த்துதல், இடது கை மோட், வலது கை மோட்"</string>
-    <string name="navbar_back_button" msgid="6386920156044420082">"பின்செல்லும்"</string>
+    <string name="navbar_back_button" msgid="6386920156044420082">"பின்செல்லுதல்"</string>
     <string name="navbar_home_button" msgid="951459586446869883">"முகப்பு"</string>
     <string name="navbar_recent_button" msgid="6005580570601162420">"சமீபத்தியவை"</string>
     <string name="keywords_gesture_navigation_settings" msgid="667561222717238931">"சைகை வழிசெலுத்தல், பின்புற உணர்திறன், பின்புற சைகை"</string>
@@ -5865,7 +5840,7 @@
     <string name="dream_home_controls_toggle_summary" msgid="4102519907917430579">"ஸ்கிரீன் சேவரிலேயே வீட்டுச் சாதனக் கட்டுப்பாடுகள் பட்டனைக் காட்டும்"</string>
     <string name="dream_more_settings_category" msgid="3119192146760773748">"கூடுதல் அமைப்புகள்"</string>
     <string name="dream_setup_title" msgid="2458303874255396142">"உங்கள் ஸ்கிரீன் சேவரைத் தேர்வுசெய்யுங்கள்"</string>
-    <string name="customize_button_title" msgid="1110284655990203359">"தனிப்பயனாக்கு"</string>
+    <string name="customize_button_title" msgid="1110284655990203359">"பிரத்தியேகமாக்கு"</string>
     <string name="customize_button_description" msgid="7440248477266126231">"<xliff:g id="SCREENSAVER_NAME">%1$s</xliff:g> ஐப் பிரத்தியேகமாக்கும்"</string>
     <string name="dream_preview_button_description" msgid="1752727543834253129">"<xliff:g id="SCREENSAVER_NAME">%1$s</xliff:g> இன் மாதிரிக்காட்சியைக் காட்டும்"</string>
     <string name="reboot_dialog_enable_freeform_support" msgid="3697462756493543645">"அளவு மாற்றத்தக்க சாளரத்திற்கான ஆதரவை இயக்க சாதனத்தை மறுபடி தொடங்க வேண்டும்."</string>

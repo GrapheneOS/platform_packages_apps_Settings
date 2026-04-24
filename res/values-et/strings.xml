@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Andke tagasisidet"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Kui rahul te suurendusega olete?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Osalege küsitluses"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Allalaaditud rakendused"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Katseline"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Funktsiooni märgistamised"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Tõmmake sõrmega ekraani ülaservast alla. See otsetee on saadaval pärast seadme seadistuse lõpetamist.}other{Tõmmake # sõrmega ekraani ülaservast alla. See otsetee on saadaval pärast seadme seadistuse lõpetamist.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Ülemise rea klahv"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Vajutage klaviatuuri ülemisel real juurdepääsetavuse klahvi."</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Kiirseaded"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Helitugevuse klahvid"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"helitugevuse klahvid"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Lülitab sisse tumeda teema teie seadmes ja rakendustes, mis tumedat teemat toetavad."</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Laiendatud"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Laiendatud tume teema"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Individuaalsed rakendused"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Rakendab automaatselt tumeda teema enamikule rakendustele, mis seda ei toeta, aidates parandada juurdepääsetavust."</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Kui teil on laiendatud valikuga probleeme, kasutage tavavalikut."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"negatiiv, värvide ümberpööramine, kontrast, nutikas negatiiv"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"negatiiv, värvide ümberpööramine, kontrast, nutikas negatiiv, rakendusepõhine, erandid, üksikud rakendused, rakenduste tume režiim"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Laiendatud tume teema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Laiendatud tumeda teema seaded"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Ava laiendatud tumeda teema seaded"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Viimane täislaadimine"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Täislaaditud seade kestab umbes"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Aku järelejäänud tööaeg on ligikaudne ja võib sõltuvalt kasutusest muutuda."</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Akukasutus"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Pole pärast viimast täislaadimist kasutatud"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Pole viimase 24 tunni jooksul kasutatud"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, sõidurežiim"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Seade ja tarvikud"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Puuteplaat, klaviatuur, ekraan, heli"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Heledus, värv, tume teema, lukustuskuva, tekst"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Heledus, värv, tume teema, lukustuskuva, tekst, puudutus"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Taaskäivita"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Mitte praegu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Vaadake Täiustatud mälukaitse kohta lisateavet."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Androidi operatsioonisüsteemi kinnitamine"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Seadme järgu turvalisuse kontrollimine"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"kinnitamine, läbipaistvus, kahendfail"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Androidi operatsioonisüsteemi kinnitamine kontrollib, kas teie seadmes töötab Androidi ametlik ja turvaline versioon.\n\nLisaturvalisuse tagamiseks võite kasutada usaldusväärset teist seadet, et teha sõltumatu kinnitamine."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Teavet pole saadaval."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protecti sertifikaat"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifitseeritud"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifitseerimata"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Sertifitseeritud\n\nSee seade läbis Androidi ühilduvustesti ja saab turvaliselt käitada Google\'i ja Play poe rakendusi."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"See seade ei ole läbinud Androidi ühilduvustesti ja võib olla ebaturvaline."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Järgu levik"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Laialdaselt levitatud"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Harv"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"See järk on praegu installitud paljudesse Androidi seadmetesse. Laialdaselt levitatud järgud on kinnitatud ja neid on väiksema tõenäosusega muudetud."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Seda järku leiti ainult vähestes teie seadmega sama tüüpi seadmetes. Ebatavalised järgud on suurema tõenäosusega ebaturvalised. Seadme värskendamine võib selle probleemi lahendada."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Käivituslaadur:"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Lukus"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Avatud"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Kui käivituslaadur on lukustatud, saab sellesse seadmesse installida ainult ametlikke kinnitatud Androidi versioone."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Kui käivituslaadur on avatud, saab sellesse seadmesse installida mitteametlikke ja potentsiaalselt ohtlikke järke. Käivituslaaduri lukustamiseks järgige seadme tootja juhiseid."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Juurjuurdepääs"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Piiratud"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Piiranguteta"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Piiratud juurjuurdepääs piirab potentsiaalset kahju, mida pahavara võib seadmes teha."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Piiramatu juurjuurdepääs seab teie seadme tõsiste turvarikkumiste ja isegi võimalike kahjustuste ohtu. Juurjuurdepääsu piiramiseks järgige seadme tootja juhiseid."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Teise seadmega kinnitamine"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Süsteemikontrolliga alglaadimise räsi"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Seda tööprofiili hallatakse rakendusega"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Haldab <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Vaikimisi avamine"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI ja toide"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Veebikaamera ja toide"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Tundmatu seade tootjalt <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Tundmatu seade [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Tundmatu seade [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# rakendusel on sellele seadmele juurdepääs}other{# rakendusel on sellele seadmele juurdepääs}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Seadme üksikasjad"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Rakendused, millel on juurdepääs sellele seadmele"</string>

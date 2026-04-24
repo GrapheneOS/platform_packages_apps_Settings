@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"നിങ്ങളുടെ ഫീഡ്ബാക്ക് പങ്കിടുക"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"മാഗ്നിഫിക്കേഷനിൽ നിങ്ങൾക്ക് എത്രത്തോളം തൃപ്തിയുണ്ട്?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"സർവേയിൽ പങ്കെടുക്കുക"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ഡൗൺലോഡ് ചെയ്‌ത ആപ്പുകൾ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"പരീക്ഷണാത്മകം!"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ഫീച്ചർ ഫ്ലാഗുകൾ"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{നിങ്ങളുടെ സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. നിങ്ങൾ ഉപകരണ സജ്ജീകരണം പൂർത്തിയാക്കിയ ശേഷം, ഈ കുറുക്കുവഴി ലഭ്യമാകും.}other{നിങ്ങളുടെ സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് # വിരലുകൾ ഉപയോഗിച്ച് സ്വൈപ്പ് ചെയ്യുക. നിങ്ങൾ ഉപകരണ സജ്ജീകരണം പൂർത്തിയാക്കിയ ശേഷം, ഈ കുറുക്കുവഴി ലഭ്യമാകും.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"മുകളിലെ വരിയിലെ കീ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"കീബോർഡിന്റെ മുകളിലെ വരിയിലെ ഉപയോഗസഹായി കീ അമർത്തുക"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ദ്രുത ക്രമീകരണം"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"വോളിയം കീകൾ"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"വോളിയം കീകൾ"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ഒടുവിൽ ഫുൾ ചാർജ് ചെയ്‌തത്"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"ഏകദേശം ഇനിപ്പറയുന്ന സമയം പൂർണ്ണമായ ചാർജ് നീണ്ടുനിൽക്കും:"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ശേഷിക്കുന്ന ബാറ്ററി ലൈഫ് ഏകദേശ കണക്കാണ്, ഉപയോഗത്തിനനുസരിച്ച് അത് മാറാം"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ബാറ്ററി ഉപയോഗം"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"അവസാനം പൂർണ്ണമായി ചാർജ് ചെയ്‌ത ശേഷം ഉപയോഗിച്ചിട്ടില്ല"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"കഴിഞ്ഞ 24 മണിക്കൂറിനിടെ ഉപയോഗിച്ചിട്ടില്ല"</string>
@@ -4593,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI-യും പവർ വിതരണവും"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"വെബ്ക്യാമും പവർ വിതരണവും"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> എന്നതിൽ നിന്നുള്ള അജ്ഞാത ഉപകരണം"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"അജ്ഞാത ഉപകരണം [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"അജ്ഞാത ഉപകരണം [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ആപ്പിന് ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാനാകും}other{# ആപ്പുകൾക്ക് ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാനാകും}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ഉപകരണ വിശദാംശങ്ങൾ"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"ഈ ഉപകരണം ആക്‌സസ് ചെയ്യാൻ കഴിയുന്ന ആപ്പുകൾ"</string>

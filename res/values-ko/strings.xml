@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"의견 공유"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"확대에 얼마나 만족하시나요?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"설문조사 참여"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"다운로드한 앱"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"실험"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"기능 플래그"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{화면 상단에서 아래로 스와이프합니다. 기기 설정을 완료하면 이 바로가기를 사용할 수 있습니다.}other{화면 상단에서 손가락 #개를 사용하여 아래로 스와이프합니다. 기기 설정을 완료하면 이 바로가기를 사용할 수 있습니다.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"상단 행 키"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"키보드 상단 행에서 접근성 키를 누르세요."</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"빠른 설정"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"볼륨 키"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"볼륨 키"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"어두운 테마를 지원하는 기기 및 앱에 어두운 테마를 사용 설정합니다."</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"확장형"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"확장형 어두운 테마"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"개별 앱"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"어두운 테마를 지원하지 않는 대부분의 앱에 어두운 테마를 자동으로 적용하여 접근성을 개선합니다."</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"확장형 옵션에 문제가 발생하면 표준 옵션을 사용하세요."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"강제 반전, 색상 반전, 대비, 스마트 반전"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"강제 반전, 색상 반전, 대비, 스마트 반전, 앱별, 예외, 개별 앱, 앱의 어두운 모드"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"확장형 어두운 테마"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"확장형 어두운 테마 설정"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"확장형 어두운 테마 설정 열기"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"충전 완료 시간"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"충전 완료 후 사용 가능 시간"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"남은 배터리 수명은 대략적인 수치이며, 사용량에 따라 바뀔 수 있습니다."</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"배터리 사용량"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"마지막으로 완전히 충전한 이후 사용 안함"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"지난 24시간 동안 사용 안 함"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"블루투스, Android Auto, 운전 모드"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"블루투스, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"블루투스, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"기기 및 액세서리"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"터치패드, 키보드, 디스플레이, 사운드"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"밝기, 색상, 어두운 테마, 잠금 화면, 텍스트"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"밝기, 색상, 어두운 테마, 잠금 화면, 텍스트, 터치"</string>
@@ -4328,7 +4330,7 @@
     <string name="zen_mode_other_sounds_summary" msgid="8784400697494837032">"{count,plural,offset:2 =0{예외 소리 없음}=1{{sound_category_1}만 예외}=2{{sound_category_1} 및 {sound_category_2}만 예외}=3{{sound_category_1}, {sound_category_2}, {sound_category_3}만 예외}other{{sound_category_1}, {sound_category_2} 외 #가지만 예외}}"</string>
     <string name="zen_mode_sounds_none" msgid="6557474361948269420">"예외 소리 없음"</string>
     <string name="zen_mode_people_none" msgid="4613147461974255046">"예외가 적용되는 사람 없음"</string>
-    <string name="zen_mode_people_some" msgid="9101872681298810281">"일부 사람의 알림 허용"</string>
+    <string name="zen_mode_people_some" msgid="9101872681298810281">"일부 사람만 예외"</string>
     <string name="zen_mode_people_repeat_callers" msgid="4499084111069828761">"반복 발신자의 방해 허용"</string>
     <string name="zen_mode_people_all" msgid="311036110283015205">"모든 사람 예외"</string>
     <string name="zen_mode_repeat_callers" msgid="2270356100287792138">"반복 발신자"</string>
@@ -4363,10 +4365,10 @@
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g>의 정보 및 설정"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"관리자: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"<xliff:g id="MODE_NAME">%1$s</xliff:g> 모드를 사용 중지하시겠습니까?"</string>
-    <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"사용 중지하는 경우 취침 모드가 시작되지 않습니다."</string>
+    <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"사용 중지하는 경우 이 모드가 시작되지 않습니다."</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"사용 중지"</string>
     <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g> 모드를 사용 설정하시겠습니까?"</string>
-    <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"해당 설정에 따라 모드가 자동으로 시작될 수 있습니다."</string>
+    <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"해당 설정에 따라 이 모드가 자동으로 시작될 수 있습니다."</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"사용"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"규칙적인 일정을 따르는 모드를 설정합니다."</string>
     <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"캘린더 일정 및 초대 응답을 동기화하는 모드를 설정합니다."</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"다시 시작"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"나중에"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"고급 메모리 보호에 대해 자세히 알아봅니다."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS 확인"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"기기 빌드의 보안 확인"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"확인, 투명성, 바이너리"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS 확인은 기기가 공식적이고 안전한 Android 버전을 실행 중인지 확인합니다.\n\n보안을 강화하려면 신뢰할 수 있는 보조 기기를 사용하여 독립적인 확인을 수행할 수 있습니다."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"사용할 수 있는 정보가 없습니다."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 프로텍트 인증"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"인증됨"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"인증되지 않음"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"인증됨\n\n이 기기는 Android 호환성 테스트를 통과했으며 Google 및 Play 스토어의 앱을 안전하게 실행할 수 있습니다."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"이 기기는 Android 호환성 테스트를 통과하지 않았으며 안전하지 않을 수 있습니다."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"빌드 보급 현황"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"널리 배포됨"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"흔치 않음"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"이 빌드는 현재 다수의 Android 기기에 설치되어 있습니다. 널리 배포된 빌드는 인증되었으며 조작될 수 있는 가능성이 적습니다."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"이 빌드는 현재 사용 중인 기기와 종류가 같은 소수의 기기에서만 발견되었습니다. 일반적이지 않은 빌드는 안전하지 않을 가능성이 높습니다. 기기를 업데이트하면 이 문제가 해결될 수 있습니다."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"부트로더"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"잠김"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"잠금 해제됨"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"부트로더가 잠겨 있는 동안에는 인증된 공식 Android 빌드만 이 기기에 설치될 수 있습니다."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"부트로더가 잠금 해제된 상태에서는 잠재적으로 위험한 비공식 빌드가 이 기기에 설치될 수 있습니다. 부트로더를 잠그려면 기기 제조업체의 안내를 따르세요."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"루트 액세스"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"제한됨"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"제한되지 않음"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"제한된 루트 액세스는 멀웨어가 기기에 가할 수 있는 잠재적 피해를 제한합니다."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"제한되지 않은 루트 액세스는 기기를 심각한 보안 침해 및 잠재적 피해에 노출시킵니다. 루트 액세스를 제한하려면 기기 제조업체의 안내를 따르세요."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"다른 기기로 확인"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"자체 검사 부팅 해시"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"다음에서 이 직장 프로필을 관리합니다."</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>에서 관리"</string>
     <string name="launch_by_default" msgid="892824422067985734">"기본적으로 열기"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI 및 전원 공급"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"웹캠 및 전원 공급"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>의 알 수 없는 기기"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"알 수 없는 기기 [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"알 수 없는 기기 [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{앱 #개가 이 기기에 액세스할 수 있습니다}other{앱 #개가 이 기기에 액세스할 수 있습니다}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"기기 세부정보"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"이 기기에 액세스할 수 있는 앱"</string>
@@ -4771,7 +4746,7 @@
     <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"고급 보호 기능으로 제한됨"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"보안을 위해 고급 보호를 사용하려면 이 설정을 계속 사용 설정해야 합니다."</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"보안을 위해 고급 보호를 사용하려면 이 설정을 계속 사용 중지해야 합니다."</string>
-    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"보안을 위해 고급 보호 기능이 이 작업을 차단합니다"</string>
+    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"보안을 위해 고급 보호 기능에서 차단한 작업입니다."</string>
     <string name="disabled_by_advanced_protection_help_button_title" msgid="6539346613660731777">"설정"</string>
     <string name="wifi_autojoin_disabled_title" msgid="2367026291219253993">"자동 연결은 권장되지 않습니다"</string>
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"기기를 안전하게 보호하기 위해 고급 보호에서는 안전하지 않은 네트워크에 자동으로 연결하지 않을 것을 권장합니다."</string>

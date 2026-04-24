@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"แชร์ความคิดเห็น"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"คุณพอใจกับการขยายมากน้อยเพียงใด"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"ตอบแบบสำรวจ"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"แอปที่ดาวน์โหลด"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ทดสอบ"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"แฟล็กฟีเจอร์"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ปัดลงจากด้านบนของหน้าจอ ทางลัดนี้จะพร้อมใช้งานหลังจากที่คุณตั้งค่าอุปกรณ์เสร็จ}other{ใช้ # นิ้วปัดลงจากด้านบนของหน้าจอ ทางลัดนี้จะพร้อมใช้งานหลังจากที่คุณตั้งค่าอุปกรณ์เสร็จ}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ปุ่มแถวบนสุด"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"กดปุ่มการช่วยเหลือพิเศษในแถวบนสุดของแป้นพิมพ์"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"การตั้งค่าด่วน"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ปุ่มปรับระดับเสียง"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ปุ่มปรับระดับเสียง"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"เปิดธีมมืดสำหรับอุปกรณ์และแอปที่รองรับธีมมืด"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"แบบขยาย"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"ธีมมืดแบบขยาย"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"แอปแต่ละรายการ"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ใช้ธีมมืดกับแอปส่วนใหญ่ที่ไม่รองรับโดยอัตโนมัติ ซึ่งจะช่วยปรับปรุงการช่วยเหลือพิเศษให้ดียิ่งขึ้น"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"ใช้ตัวเลือกมาตรฐานหากตัวเลือกแบบขยายมีปัญหา"</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"บังคับให้กลับสี, การกลับสี, คอนทราสต์, การกลับสีอัจฉริยะ"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"บังคับให้กลับสี, การกลับสี, คอนทราสต์, การกลับสีอัจฉริยะ, สำหรับแต่ละแอป, ข้อยกเว้น, แอปแต่ละรายการ, โหมดมืดสำหรับแอป"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ธีมมืดแบบขยาย"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"การตั้งค่าธีมมืดแบบขยาย"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"เปิดการตั้งค่าธีมมืดแบบขยาย"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ชาร์จจนเต็มครั้งล่าสุด"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"การชาร์จเต็มใช้งานได้นานประมาณ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ระยะเวลาการใช้งานแบตเตอรี่ที่เหลืออยู่เป็นเพียงค่าประมาณและอาจเปลี่ยนไปตามการใช้งาน"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"การใช้งานแบตเตอรี่"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ไม่มีการใช้งานตั้งแต่ชาร์จจนเต็มครั้งล่าสุด"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ไม่มีการใช้งานในช่วง 24 ชม. ที่ผ่านมา"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"บลูทูธ, Android Auto, โหมดขับรถ"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"บลูทูธ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"บลูทูธ, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"อุปกรณ์และอุปกรณ์เสริม"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"ทัชแพด แป้นพิมพ์ จอแสดงผล เสียง"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ การแตะ"</string>
@@ -4362,10 +4364,10 @@
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"การตั้งค่าแอป"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"ข้อมูลและการตั้งค่าใน <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"จัดการโดย <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
-    <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"ปิดใช้ \"<xliff:g id="MODE_NAME">%1$s</xliff:g>\" ใช่ไหม"</string>
+    <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"ปิดใช้ \"<xliff:g id="MODE_NAME">%1$s</xliff:g>\" ไหม"</string>
     <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"ระบบจะไม่เปิดโหมดนี้เมื่อปิดใช้งานอยู่"</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"ปิดใช้"</string>
-    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"เปิดใช้ \"<xliff:g id="MODE_NAME">%1$s</xliff:g>\" ใช่ไหม"</string>
+    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"เปิดใช้ \"<xliff:g id="MODE_NAME">%1$s</xliff:g>\" ไหม"</string>
     <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"โหมดนี้อาจเปิดโดยอัตโนมัติตามการตั้งค่า"</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"เปิดใช้"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"ตั้งค่าโหมดที่จะทำตามกำหนดการประจำ"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"รีสตาร์ท"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ไว้ทีหลัง"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ดูข้อมูลเพิ่มเติมเกี่ยวกับการป้องกันหน่วยความจำขั้นสูง"</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"การยืนยันระบบปฏิบัติการ Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"ตรวจสอบความปลอดภัยของบิลด์บนอุปกรณ์"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"การยืนยัน, ความโปร่งใส, ไบนารี"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"การยืนยันระบบปฏิบัติการ Android จะช่วยตรวจสอบว่าอุปกรณ์ของคุณใช้ Android เวอร์ชันที่เป็นทางการและปลอดภัย\n\nคุณสามารถใช้อุปกรณ์ที่เชื่อถือได้อีกเครื่องหนึ่งเพื่อทำการยืนยันอย่างอิสระเพื่อเพิ่มความปลอดภัย"</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"ไม่มีข้อมูล"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"ใบรับรอง Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ผ่านการรับรอง"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ไม่ผ่านการรับรอง"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"ผ่านการรับรอง\n\nอุปกรณ์นี้ผ่านการทดสอบความเข้ากันได้กับ Android และสามารถเรียกใช้แอปจาก Google และ Play Store ได้อย่างปลอดภัย"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"อุปกรณ์นี้ไม่ผ่านการทดสอบความเข้ากันได้กับ Android และอาจไม่ปลอดภัย"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ความแพร่หลายของบิลด์"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"มีการใช้งานอย่างแพร่หลาย"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"ไม่ได้ใช้โดยทั่วไป"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ปัจจุบัน บิลด์นี้ติดตั้งอยู่ในอุปกรณ์ Android จำนวนมาก โดยบิลด์ที่มีการใช้งานอย่างแพร่หลายจะได้รับการตรวจสอบแล้วและมีโอกาสน้อยที่จะถูกดัดแปลง"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"บิลด์นี้มีการใช้งานเฉพาะในอุปกรณ์จำนวนน้อยที่เป็นประเภทเดียวกันกับอุปกรณ์ของคุณเท่านั้น บิลด์ที่ไม่ได้ใช้โดยทั่วไปอาจมีความเสี่ยงด้านความปลอดภัย การอัปเดตอุปกรณ์อาจช่วยแก้ปัญหานี้ได้"</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ล็อกอยู่"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ปลดล็อกอยู่"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ในขณะที่ Bootloader ล็อกอยู่ อุปกรณ์นี้จะติดตั้งได้เฉพาะบิลด์ Android อย่างเป็นทางการที่ได้รับการยืนยันแล้วเท่านั้น"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ในขณะที่ Bootloader ปลดล็อกอยู่ อุปกรณ์นี้สามารถติดตั้งบิลด์ที่ไม่เป็นทางการและอาจเป็นอันตรายได้ หากต้องการล็อก Bootloader ให้ทำตามวิธีการจากผู้ผลิตอุปกรณ์"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"การเข้าถึงรูท"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"จำกัด"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ไม่จำกัด"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"การเข้าถึงรูทแบบจำกัดจะช่วยจำกัดความเสียหายที่อาจเกิดขึ้นจากมัลแวร์บนอุปกรณ์"</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"การเข้าถึงรูทแบบไม่จำกัดจะทำให้อุปกรณ์ของคุณมีความเสี่ยงต่อการละเมิดด้านความปลอดภัยอย่างร้ายแรงและอาจทำให้เกิดความเสียหายได้ หากต้องการจำกัดการเข้าถึงรูท ให้ทำตามวิธีการจากผู้ผลิตอุปกรณ์"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ยืนยันด้วยอุปกรณ์อื่น"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"แฮชการเปิดเครื่องที่ได้รับการยืนยัน"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"โปรไฟล์งานนี้ได้รับการจัดการโดย"</string>
     <string name="managing_admin" msgid="2633920317425356619">"จัดการโดย <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"เปิดโดยค่าเริ่มต้น"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI และจ่ายไฟ"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"เว็บแคมและจ่ายไฟ"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"อุปกรณ์ที่ไม่รู้จักจาก <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"อุปกรณ์ที่ไม่รู้จัก [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"อุปกรณ์ที่ไม่รู้จัก [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# แอปสามารถเข้าถึงอุปกรณ์นี้ได้}other{# แอปที่เข้าถึงอุปกรณ์นี้ได้}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"รายละเอียดอุปกรณ์"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"แอปที่เข้าถึงอุปกรณ์นี้ได้"</string>

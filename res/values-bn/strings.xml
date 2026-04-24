@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"আপনার মতামত জানান"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"\'বড় করে দেখা\' ফিচার ব্যবহার করে আপনি কতটা সন্তুষ্ট?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"সমীক্ষায় অংশগ্রহণ করুন"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ডাউনলোড করা অ্যাপ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"পরীক্ষামূলক"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ফিচারের ফ্ল্যাগ"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{আপনার স্ক্রিনের একেবারে উপর থেকে নিচের দিকে সোয়াইপ করুন। আপনি ডিভাইস সেট-আপ সম্পূর্ণ করার পরে এই শর্টকার্ট উপলভ্য হবে।}one{#টি আঙুল দিয়ে আপনার স্ক্রিনের একেবারে উপর থেকে নিচের দিকে সোয়াইপ করুন। আপনি ডিভাইস সেট-আপ সম্পূর্ণ করার পরে এই শর্টকার্ট উপলভ্য হবে।}other{#টি আঙুল দিয়ে আপনার স্ক্রিনের একেবারে উপর থেকে নিচের দিকে সোয়াইপ করুন। আপনি ডিভাইস সেট-আপ সম্পূর্ণ করার পরে এই শর্টকার্ট উপলভ্য হবে।}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"উপরের সারির \'কী\'"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"কীবোর্ডের উপরের সারিতে অ্যাক্সেসিবিলিটি কী প্রেস করুন"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"দ্রুত সেটিংস"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ভলিউম কী"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ভলিউম কী"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"শেষবার সম্পূর্ণ চার্জ দেওয়ার সময়"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"সম্পূর্ণ চার্জ দিলে এতক্ষণ চলে:"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"বাকি থাকা ব্যাটারির আয়ু হল আনুমানিক এবং ব্যবহারের উপর ভিত্তি করে সেটি বদলে যেতে পারে"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ব্যাটারির ব্যবহার"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"শেষবার ফুল চার্জ হওয়ার পরে ব্যাটারি ব্যবহার করা হয়নি"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"গত ২৪ ঘন্টায় ব্যাটারি আর ব্যবহার করা হয়নি"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"রুট অ্যাক্সেস সীমিত করলে ম্যালওয়্যারের মাধ্যমে ডিভাইসের ক্ষতি হওয়ার সম্ভাবনা কমে যায়।"</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"আপনার ডিভাইসে কোনও বিধিনিষেধ ছাড়াই রুট অ্যাক্সেস থাকলে সেটির নিরাপত্তা গুরুতরভাবে লঙ্ঘনের পাশাপাশি সম্ভাব্য ক্ষতির আশঙ্কা থাকতে পারে। রুট অ্যাক্সেসে বিধিনিষেধ প্রয়োগ করতে, ডিভাইস প্রস্তুতকারকের দেওয়া নির্দেশাবলী অনুসরণ করুন।"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"অন্য একটি ডিভাইস ব্যবহার করে যাচাই করান"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"যাচাই করা বুট হ্যাশ"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"এর দ্বারা এই অফিস প্রোফাইলটি পরিচালিত হয়:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> এর দ্বারা পরিচালিত"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ডিফল্ট হিসেবে খোলে"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI মোডে অন্যান্য ডিভাইসে চার্জ দেওয়া"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ওয়েবক্যাম ও চার্জ দেওয়া"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g> থেকে অজানা ডিভাইস"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"অজানা ডিভাইস [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"অজানা ডিভাইস [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{#টি অ্যাপ এই ডিভাইস অ্যাক্সেস করতে পারবে}one{#টি অ্যাপ এই ডিভাইস অ্যাক্সেস করতে পারবে}other{#টি অ্যাপ এই ডিভাইস অ্যাক্সেস করতে পারবে}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ডিভাইসের বিবরণ"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"যেসব অ্যাপ এই ডিভাইস অ্যাক্সেস করতে পারে"</string>

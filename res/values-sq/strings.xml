@@ -1448,8 +1448,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Kur është vertikal"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Kur është vertikal dhe në karikim"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Aktiv / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
-    <!-- no translation found for screensaver_settings_summary_multiple (7150087116390559168) -->
-    <skip />
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Aktivizuar / {dream_name} e {count,plural, =1{1 tjetër}other{# të tjerë}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Çaktivizuar"</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Kur të shfaqet"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Modaliteti i ndriçimit të ulët"</string>
@@ -2419,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Ndaj komentet e tua"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Sa i kënaqur je me zmadhimin?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Plotëso anketën"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Aplikacionet e shkarkuara"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimentale"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Raportimet e veçorive"</string>
@@ -2544,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Rrëshqit shpejt poshtë nga kreu i ekranit. Kjo shkurtore do të ofrohet pasi të përfundosh konfigurimin e pajisjes.}other{Rrëshqit shpejt poshtë me # gishta nga kreu i ekranit. Kjo shkurtore do të ofrohet pasi të përfundosh konfigurimin e pajisjes.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tasti i rreshtit të sipërm"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Shtyp tastin e qasshmërisë në rreshtin e sipërm të tastierës"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Cilësimet e shpejta"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tastet e volumit"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tastet e volumit"</string>
@@ -2598,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Aktivizon temën e errët për pajisjen tënde dhe për aplikacionet që mbështesin temën e errët"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"E zgjeruar"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema e errët e zgjeruar"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Aplikacionet individuale"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Zbaton automatikisht temën e errët në shumicën e aplikacioneve që nuk e mbështesin atë, çka ndihmon për të përmirësuar qasshmërinë"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Nëse ke probleme me opsionin e zgjeruar, përdor opsionin standard."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"detyro anasjelljen, anasjellja e ngjyrës, kontrasti, anasjellja inteligjente"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"detyro anasjelljen, anasjellja e ngjyrës, kontrasti, anasjellja inteligjente, për aplikacion, përjashtimet, aplikacionet individuale, modaliteti i errët për aplikacionet"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema e errët e zgjeruar"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Cilësimet e temës së errët të zgjeruar"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Hap cilësimet e temës së errët të zgjeruar"</string>
@@ -3008,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Karikimi i fundit i plotë"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Ngarkimi i plotë zgjat rreth"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Kohëzgjatja e mbetur e baterisë është e përafërt dhe mund të ndryshojë sipas përdorimit"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Përdorimi i baterisë"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Pa përdorim që nga karikimi i fundit i plotë"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nuk është përdorur për 24 orët e fundit"</string>
@@ -3634,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, modaliteti \"me makinë\""</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Pajisja dhe aksesorët"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Blloku me prekje, tastiera, ekrani, tingulli"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ndriçimi, ngjyra, tema e errët, ekrani i kyçjes, teksti, prekja"</string>
@@ -4306,8 +4307,7 @@
     <string name="zen_mode_events_list_first" msgid="7425369082835214361">"Ngjarjet"</string>
     <string name="zen_mode_apps_title" msgid="1691010857014041183">"Aplikacionet"</string>
     <string name="zen_mode_apps_category" msgid="4082380323683889391">"Aplikacionet që mund ta ndërpresin"</string>
-    <!-- no translation found for zen_mode_apps_priority_apps (2779873241695685726) -->
-    <skip />
+    <string name="zen_mode_apps_priority_apps" msgid="2779873241695685726">"Aplikacionet me përparësi"</string>
     <string name="zen_mode_apps_none_apps" msgid="2493642312793604327">"Asnjë"</string>
     <string name="zen_mode_apps_subtext" msgid="1764211974662012877">"{count,plural,offset:2 =0{Asnjë aplikacion nuk mund ta ndërpresë}=1{{app_1} mund ta ndërpresë}=2{{app_1} dhe {app_2} mund ta ndërpresin}=3{{app_1}, {app_2} dhe {app_3} mund ta ndërpresin}other{{app_1}, {app_2} dhe # aplikacione të tjera mund ta ndërpresin}}"</string>
     <string name="zen_mode_apps_work_app" msgid="8528767938316361588">"<xliff:g id="APP_LABEL">%s</xliff:g> (Puna)"</string>
@@ -4425,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Rinis"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Jo tani"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Mëso më shumë rreth \"Mbrojtjen së përparuar të memories\"."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Verifikimi i sistemit operativ Android"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Kontrollo sigurinë e ndërtimit të pajisjes sate"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verifikimi, transparenca, binar"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Verifikimi i sistemit operativ Android kontrollon që pajisja jote ekzekuton një version zyrtar dhe të sigurt të Android.\n\nPër siguri shtesë, mund të përdorësh një pajisje të dytë të besuar për të kryer një verifikim të pavarur."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nuk ofrohen informacione."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certifikimi i Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifikuar"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nuk është certifikuar"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certifikuar\n\nKjo pajisje e ka kaluar testimin e përputhshmërisë me Android dhe mund të ekzekutojë në mënyrë të sigurt aplikacione nga Google dhe \"Dyqani i Play\"."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Kjo pajisje nuk e ka kaluar testimin e përputhshmërisë me Android dhe mund të jetë e pasigurt."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Përhapja e ndërtimit"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"I shpërndarë gjerësisht"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"I pazakontë"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Kjo ndërtim është instaluar aktualisht në një numër të madh pajisjesh Android. Ndërtimet e shpërndara gjerësisht janë të verifikuara dhe ka më pak gjasa që të manipulohen."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ky ndërtim gjendet vetëm në një numër të vogël pajisjesh të të njëjtit lloj si pajisja jote. Ndërtimet e pazakonta kanë më shumë gjasa të jenë të pasigurta. Përditësimi i pajisjes sate mund ta rregullojë këtë problem."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Ngarkuesi i fillimit"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"I kyçur"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"I shkyçur"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Kur ngarkuesi i fillimit është i kyçur, në këtë pajisje mund të instalohen vetëm ndërtimet zyrtare dhe të verifikuara të Android."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Kur ngarkuesi i fillimit është i shkyçur, në këtë pajisje mund të instalohen ndërtime jozyrtare dhe potencialisht të rrezikshme. Për të kyçur ngarkuesin e fillimit, ndiq udhëzimet nga prodhuesi i pajisjes."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Qasja në rrënjë"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"E kufizuar"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"E pakufizuar"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Qasja e kufizuar në rrënjë kufizon dëmtimin e mundshëm që mund të shkaktojnë softuerët keqdashës në pajisje."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Qasja e pakufizuar në rrënjë e ekspozon pajisjen tënde ndaj shkeljeve serioze të sigurisë dhe madje edhe ndaj dëmtimit të mundshëm. Për të kufizuar qasjen në rrënjë, ndiq udhëzimet nga prodhuesi i pajisjes."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiko me një pajisje tjetër"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-i i ndezjes së verifikuar"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ky profil pune menaxhohet nga:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"I menaxhuar nga <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Hap me parazgjedhje"</string>
@@ -4626,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI dhe furnizimi me energji"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Uebkamera dhe furnizimi me energji"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Pajisje e panjohur nga <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Pajisje e panjohur [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Pajisje e panjohur [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# aplikacion mund të qaset në këtë pajisje}other{# aplikacione mund të qasen në këtë pajisje}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Detajet e pajisjes"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Aplikacionet që mund të qasen në këtë pajisje"</string>

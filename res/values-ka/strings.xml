@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"გაგვიზიარეთ გამოხმაურება"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"რამდენად კმაყოფილი ხართ გადიდებით?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"გამოკითხვაში მონაწილეობის მიღება"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ჩამოტვირთული აპები"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ექსპერიმენტული"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ფუნქციების ალმები"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{გადაფურცლეთ ეკრანის ზემოდან ქვემოთ ეს მალსახმობი ხელმისაწვდომი იქნება მოწყობილობის დაყენების დასრულების შემდეგ.}other{გადაფურცლეთ # თითით ეკრანის ზემოდან ქვემოთ. ეს მალსახმობი ხელმისაწვდომი იქნება მოწყობილობის დაყენების დასრულების შემდეგ.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ზედა მწკრივის კლავიში"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"დააჭირეთ მარტივი წვდომის კლავიშს კლავიატურის ზედა მწკრივში"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"სწრაფი პარამეტრები"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ხმის ღილაკები"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ხმის ღილაკები"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ბოლო სრული დატენვა"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"სრული დატენვიდან მუშაობის ხანგრძლივობაა"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ბატარეის მუშაობის დარჩენილი ხანგრძლივობა მიახლოებითია და შეიძლება შეიცვალოს მოხმარების მიხედვით"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ბატარეის მოხმარება"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"სრული დამუხტვის შემდეგ არ გამოყენებულა"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ბოლო 24 საათში გამოყენება არ მომხდარა"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"შეზღუდული „root წვდომა“ ზღუდავს პოტენციურ ზიანს, რომელიც მავნე პროგრამას შეუძლია მიაყენოს მოწყობილობას."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"შეუზღუდავი „root წვდომა“ თქვენს მოწყობილობას უსაფრთხოების სერიოზული დარღვევების და პოტენციური დაზიანების საფრთხის წინაშე აყენებს. „root წვდომის“ შესაზღუდად მიჰყევით მოწყობილობის მწარმოებლის ინსტრუქციას."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"დადასტურება სხვა მოწყობილობის საშუალებით"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"დადასტურებული ჩატვირთვის ჰეში"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ამ სამუშაო პროფილს მართავს:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"მმართველი: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"გახსნა ნაგულისხმევად"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI და ელკვების მიწოდება"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"ვებკამერა და ელკვება"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"უცნობი მოწყობილობა <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>-ისგან"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"უცნობი მოწყობილობა [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"უცნობი მოწყობილობა [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{ამ მოწყობილობაზე წვდომა აქვს # აპს}other{ამ მოწყობილობაზე წვდომა აქვს # აპს}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"მოწყობილობის დეტალები"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"აპები, რომლებსაც აქვთ ამ მოწყობილობაზე წვდომა"</string>

@@ -940,7 +940,7 @@
     <string name="external_display_refresh_rate_title" msgid="6326813722241312213">"Vernieuwingssnelheid"</string>
     <string name="external_display_resolution_title" msgid="124681567143280861">"Resolutie"</string>
     <string name="external_display_connection_preference" msgid="3337612335495542718">"Standaard verbindingsgedrag"</string>
-    <string name="external_display_connection_preference_desktop" msgid="1132935527002697518">"Gebruiken als afzonderlijk scherm"</string>
+    <string name="external_display_connection_preference_desktop" msgid="1132935527002697518">"Gebruik als afzonderlijk scherm"</string>
     <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"Ingebouwd scherm mirroren"</string>
     <string name="external_display_connection_preference_show_dialog" msgid="6797743658612540027">"Toon dialoogvenster Verbinding"</string>
     <string name="hdr_preference_title" msgid="1297374795868644828">"HDR gebruiken"</string>
@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Je feedback delen"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Hoe tevreden ben je over de vergroting?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Enquête invullen"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Gedownloade apps"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimenteel"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Functievlaggen"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Swipe omlaag vanaf de bovenkant van het scherm. Dit snelle gebaar is beschikbaar nadat je het apparaat hebt ingesteld.}other{Swipe met # vingers omlaag vanaf de bovenkant van het scherm. Dit snelle gebaar is beschikbaar nadat je het apparaat hebt ingesteld.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Toets op bovenste rij"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Druk op de toegankelijkheidstoets op de bovenste rij van het toetsenbord"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Snelle instellingen"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Volumeknoppen"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"volumeknoppen"</string>
@@ -2597,14 +2601,11 @@
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Zet het donkere thema aan voor je apparaat en apps die het donkere thema ondersteunen"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Uitgebreid"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Uitgebreid donker thema"</string>
-    <!-- no translation found for accessibility_expanded_dark_theme_exceptions_title_in_search (8550943565595277196) -->
-    <skip />
+    <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Afzonderlijke apps"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Past automatisch het donkere thema toe op de meeste apps die dit niet ondersteunen, waardoor de toegankelijkheid wordt verbeterd"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Als je problemen hebt met de uitgebreide optie, gebruik je de standaardoptie."</string>
-    <!-- no translation found for keywords_expanded_dark_theme (8419778660848232172) -->
-    <skip />
-    <!-- no translation found for keywords_expanded_dark_theme_exceptions (8254362368701860666) -->
-    <skip />
+    <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"inversie afdwingen, kleurinversie, contrast, slimme inversie"</string>
+    <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"inversie afdwingen, kleurinversie, contrast, slimme inversie, per app, uitzonderingen, afzonderlijke apps, donkere modus voor apps"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Uitgebreid donker thema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Instellingen voor uitgebreid donker thema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Instellingen voor uitgebreid donker thema openen"</string>
@@ -3007,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Laatste volledige lading"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Geschatte gebruikstijd na volledige lading"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Resterende batterijduur is een schatting en hangt af van het gebruik"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Batterijgebruik"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Geen gebruik sinds laatste volledige lading"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Geen gebruik in de afgelopen 24 u"</string>
@@ -3633,8 +3636,7 @@
     <string name="connected_devices_dashboard_android_auto_no_nfc_summary" msgid="2532811870469405527">"Bluetooth, Android Auto, rijstand"</string>
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
-    <!-- no translation found for device_dashboard_title (1632344734979021025) -->
-    <skip />
+    <string name="device_dashboard_title" msgid="1632344734979021025">"Apparaat en accessoires"</string>
     <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, toetsenbord, scherm, geluid"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Helderheid, kleur, donker thema, vergrendelscherm, tekst"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Helderheid, kleur, donker thema, vergrendelscherm, tekst, aanraking"</string>
@@ -4357,7 +4359,7 @@
     <string name="zen_mode_edit_choose_icon_title" msgid="6452801577128788362">"Kies een icoon"</string>
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Agenda-afspraken"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Bedtijdroutine"</string>
-    <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Tijdens het autorijden"</string>
+    <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Tijdens het rijden"</string>
     <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Tijdens de reis"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"App-instellingen"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informatie en instellingen in <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4423,60 +4425,33 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Opnieuw opstarten"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Niet nu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Bekijk meer informatie over Geavanceerde geheugenbescherming."</string>
-    <!-- no translation found for binary_transparency_title (3431998402074002481) -->
-    <skip />
-    <!-- no translation found for binary_transparency_summary (4450501576319304114) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (1169074731039245552) -->
-    <skip />
-    <!-- no translation found for abt_about_app (3992467552225931416) -->
-    <skip />
-    <!-- no translation found for abt_device_no_information_available (5375777991381545858) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_title (5827010316508799430) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (4607957072788960159) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (5422486427257752260) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2169594511233090723) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (2317399243090883708) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_title (5588403555484234540) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_positive (8938557846872025292) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_negative (8130717215531731460) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (1808521387497974736) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (6359167058703203686) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_title (3511810660599584512) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_positive (3722605281232998595) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_negative (330003486181114027) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (4792273512680922776) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2572543071410933872) -->
-    <skip />
-    <!-- no translation found for abt_root_access_title (5289174575393438219) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_positive (4080676913725258617) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_negative (7089713295401981237) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_positive (8784825189840392668) -->
-    <skip />
-    <!-- no translation found for abt_root_access_summary_explanation_negative (2644856499897496953) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_title (2665713999023719408) -->
-    <skip />
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Verificatie van Android-besturingssysteem"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"De beveiliging van je apparaatbuild checken"</string>
+    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verificatie, transparantie, binair"</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Met verificatie van het Android-besturingssysteem wordt gecheckt of je apparaat een officiële en beveiligde Android-versie gebruikt.\n\nVoor extra beveiliging kun je een vertrouwd tweede apparaat gebruiken om een onafhankelijke verificatie uit te voeren."</string>
+    <string name="abt_device_no_information_available" msgid="5375777991381545858">"Geen informatie beschikbaar."</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-certificering"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Gecertificeerd"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Niet gecertificeerd"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Gecertificeerd\n\nDit apparaat heeft de Android-compatibiliteitstest doorstaan en kan apps van Google en de Play Store beveiligd uitvoeren."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Dit apparaat heeft de Android-compatibiliteitstest niet doorstaan en is misschien niet beveiligd."</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Build-verspreiding"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Op grote schaal gedistribueerd"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Ongewoon"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Deze build is op dit moment geïnstalleerd op een groot aantal Android-apparaten. Op grote schaal gedistribueerde builds worden geverifieerd en de kans is kleiner dat ze zijn gemanipuleerd."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Deze build is alleen te vinden op een klein aantal apparaten van hetzelfde type als jouw apparaat. Ongewone builds zijn vaker onveilig. Je kunt dit probleem misschien oplossen door je apparaat te updaten."</string>
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
+    <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Vergrendeld"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ontgrendeld"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Als de bootloader is vergrendeld, kunnen alleen officiële, geverifieerde Android-builds op dit apparaat worden geïnstalleerd."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Terwijl de bootloader is ontgrendeld, kunnen er niet-officiële en potentieel gevaarlijke builds op dit apparaat worden geïnstalleerd. Volg de instructies van de fabrikant van het apparaat om de bootloader te vergrendelen."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Roottoegang"</string>
+    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Beperkt"</string>
+    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Onbeperkt"</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Beperkte roottoegang beperkt de mogelijke schade die malware kan aanrichten op het apparaat."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Onbeperkte roottoegang stelt je apparaat bloot aan ernstige beveiligingslekken en zelfs aan mogelijke schade. Volg de instructies van de apparaatfabrikant om de roottoegang te beperken."</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiëren met een ander apparaat"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified Boot-hash"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Dit werkprofiel wordt beheerd door:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Beheerd door <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Standaard openen"</string>
@@ -4624,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI en stroomtoevoer"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"Webcam en stroomvoorziening"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"Onbekend apparaat van <xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Onbekend apparaat [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"Onbekend apparaat [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# app heeft toegang tot dit apparaat}other{# apps hebben toegang tot dit apparaat}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"Apparaatgegevens"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"Apps die toegang hebben tot dit apparaat"</string>

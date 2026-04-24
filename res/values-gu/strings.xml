@@ -2418,6 +2418,8 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"તમારો પ્રતિસાદ શેર કરો"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"મોટું કરવાની સુવિધાથી તમે કેટલા સંતુષ્ટ છો?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"સર્વેક્ષણમાં ભાગ લો"</string>
+    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
+    <skip />
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ડાઉનલોડ કરેલી ઍપ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"પ્રાયોગિક"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"સુવિધાની માહિતી દર્શાવતા ફ્લેગ"</string>
@@ -2543,6 +2545,8 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{સ્ક્રીનની સૌથી ઉપરથી નીચેની તરફ સ્વાઇપ કરો. તમે ડિવાઇસના સેટઅપની પ્રક્રિયા પૂર્ણ કરી લો, ત્યાર બાદ આ શૉર્ટકટ ઉપલબ્ધ થશે.}one{તમારી સ્ક્રીનની સૌથી ઉપરથી નીચેની તરફ # આંગળી વડે સ્વાઇપ કરો. તમે ડિવાઇસના સેટઅપની પ્રક્રિયા પૂર્ણ કરી લો, ત્યાર બાદ આ શૉર્ટકટ ઉપલબ્ધ થશે.}other{તમારી સ્ક્રીનની સૌથી ઉપરથી નીચેની તરફ # આંગળી વડે સ્વાઇપ કરો. તમે ડિવાઇસના સેટઅપની પ્રક્રિયા પૂર્ણ કરી લો, ત્યાર બાદ આ શૉર્ટકટ ઉપલબ્ધ થશે.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"સૌથી ઉપરની પંક્તિની કી"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"કીબોર્ડની સૌથી ઉપરની પંક્તિમાં ઍક્સેસિબિલિટી કી દબાવો"</string>
+    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
+    <skip />
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ઝડપી સેટિંગ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"વૉલ્યૂમ કી"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"વૉલ્યૂમ કી"</string>
@@ -3004,6 +3008,8 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"છેલ્લા સંપૂર્ણ ચાર્જનો સમય"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"સંપૂર્ણ ચાર્જ લગભગ આટલો સમય ચાલે છે"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"બાકી રહેલી બૅટરી આવરદા અંદાજિત છે અને વપરાશના આધારે બદલાઈ શકે છે"</string>
+    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
+    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"બૅટરી વપરાશ"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"છેલ્લે પૂર્ણ ચાર્જ કર્યા પછી, કોઈ વપરાશ થયો નથી"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"છેલ્લા 24 કલાકમાં બિલકુલ વપરાશ થયો નથી"</string>
@@ -3876,7 +3882,7 @@
     <string name="mode_display_options_section" msgid="5151597748243866532">"ડિસ્પ્લેના વિકલ્પો"</string>
     <string name="mode_grayscale_title" msgid="6027553257331235461">"ગ્રેસ્કેલ"</string>
     <string name="mode_grayscale_title_secondary_list" msgid="2662593380253642581">"ગ્રેસ્કેલ"</string>
-    <string name="mode_grayscale_summary" msgid="6682099523626777038">"સ્ક્રીનને બ્લૅક ઍન્ડ વ્હાઇટમાં બદલો"</string>
+    <string name="mode_grayscale_summary" msgid="6682099523626777038">"સ્ક્રીનને બ્લેક ઍન્ડ વ્હાઇટમાં બદલો"</string>
     <string name="mode_aod_title" msgid="5903435070341237325">"સ્ક્રીનને ઘેરી રાખો"</string>
     <string name="mode_aod_title_secondary_list" msgid="8268180392811027557">"સ્ક્રીનને ઘેરી રાખો"</string>
     <string name="mode_aod_summary" msgid="7516159044827627065">"\'ડિસ્પ્લે હંમેશાં-ચાલુ\'ની સુવિધા બંધ કરો"</string>
@@ -3889,7 +3895,7 @@
     <string name="mode_display_settings_summary" msgid="5929234706883482380">"{count,plural,offset:2 =0{ડિસ્પ્લેમાં કોઈ ફેરફાર નથી}=1{{effect_1}}=2{{effect_1} અને {effect_2}}=3{{effect_1}, {effect_2} અને {effect_3}}one{{effect_1}, {effect_2} અને વધુ #}other{{effect_1}, {effect_2} અને વધુ #}}"</string>
     <string name="zen_mode_allow_all_notifications" msgid="7300894425550960390">"બધા નોટિફિકેશનની મંજૂરી આપો"</string>
     <string name="zen_mode_all_notifications_allowed" msgid="7612213309293552413">"લોકો, ઍપ અને સાઉન્ડ વિક્ષેપ કરી શકે છે"</string>
-    <string name="zen_mode_restrict_notifications_title" msgid="4926944083757096458">"ફિલ્ટર કરેલા નોટિફિકેશન માટેના વિકલ્પો ડિસ્પ્લે કરો"</string>
+    <string name="zen_mode_restrict_notifications_title" msgid="4926944083757096458">"ફિલ્ટર કરેલા નોટિફિકેશન માટે ડિસ્પ્લેના વિકલ્પો"</string>
     <string name="zen_mode_restrict_notifications_summary_muted" msgid="2826459087306271381">"બતાવેલા નોટિફિકેશન"</string>
     <string name="zen_mode_restrict_notifications_summary_custom" msgid="6455811408721183198">"આંશિક રીતે છુપાવેલા નોટિફિકેશન"</string>
     <string name="zen_mode_restrict_notifications_summary_hidden" msgid="2157279412167366119">"છુપાવેલા નોટિફિકેશન"</string>
@@ -4347,7 +4353,7 @@
     <string name="zen_mode_summary_always" msgid="722093064250082317">"હંમેશાં ખલેલ પાડો પર બદલો"</string>
     <string name="zen_mode_rename_title" msgid="8146882272966214558">"ફેરફાર કરવાનો મોડ"</string>
     <string name="zen_mode_new_custom_title" msgid="7513785385574267851">"કોઈ મોડ બનાવો"</string>
-    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"કસ્ટમ મોડ"</string>
+    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"કસ્ટમ"</string>
     <string name="zen_mode_edit_name_hint" msgid="4584652062167540536">"મોડનું નામ"</string>
     <string name="zen_mode_edit_name_empty_error" msgid="5788063278827188275">"મોડનું નામ ખાલી હોઈ શકતું નથી"</string>
     <string name="zen_mode_edit_choose_icon_title" msgid="6452801577128788362">"કોઈ આઇકન પસંદ કરો"</string>
@@ -4445,8 +4451,7 @@
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"પ્રતિબંધિત રૂટ ઍક્સેસ, માલવેરને કારણે ડિવાઇસને થતા સંભવિત નુકસાનને મર્યાદિત કરે છે."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"કોઈપણ પ્રતિબંધ વિનાના રૂટ ઍક્સેસથી તમારા ડિવાઇસને સુરક્ષા ભંગની ગંભીર સમસ્યાનો સામનો કરવો પડી શકે છે અને તેને સંભવિત રીતે નુકસાન પણ થઈ શકે છે. રૂટ ઍક્સેસ પ્રતિબંધિત કરવા માટે, ડિવાઇસના નિર્માતાની સૂચનાઓ અનુસરો."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"અન્ય ડિવાઇસ વડે ચકાસણી કરો"</string>
-    <!-- no translation found for abt_device_information_verified_boot_hash (8254047516747318501) -->
-    <skip />
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ચકાસાયેલા બૂટઅપ હૅશ"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"આ ઑફિસની પ્રોફાઇલ આમના દ્વારા મેનેજ થાય છે:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> દ્વારા મેનેજ થયેલું"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ડિફૉલ્ટ તરીકે ખોલો"</string>
@@ -4594,7 +4599,7 @@
     <string name="usb_summary_MIDI_power" msgid="1184681982025435815">"MIDI અને વીજ પુરવઠો"</string>
     <string name="usb_summary_UVC_power" msgid="226810354412154061">"વેબકૅમ અને વીજ પુરવઠો"</string>
     <string name="usb_device_name_unknown_with_manufacturer_name" msgid="9075986054227881069">"<xliff:g id="MANUFACTURER_NAME">%1$s</xliff:g>નું અજાણ્યું ડિવાઇસ"</string>
-    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"અજાણ્યું ડિવાઇસ [<xliff:g id="VENDOR_ID">%1$04x</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04x</xliff:g>]"</string>
+    <string name="usb_device_name_unknown_with_vendor_id_and_product_id" msgid="8750941211592531562">"અજાણ્યું ડિવાઇસ [<xliff:g id="VENDOR_ID">%1$04X</xliff:g>:<xliff:g id="PRODUCT_ID">%2$04X</xliff:g>]"</string>
     <string name="usb_connected_device_summary" msgid="4769267723494296135">"{count,plural, =1{# ઍપ આ ડિવાઇસ ઍક્સેસ કરી શકે છે}one{# ઍપ આ ડિવાઇસ ઍક્સેસ કરી શકે છે}other{# ઍપ આ ડિવાઇસ ઍક્સેસ કરી શકે છે}}"</string>
     <string name="usb_device_details_preference" msgid="5185594829272058353">"ડિવાઇસની વિગતો"</string>
     <string name="usb_device_details_apps_with_permission" msgid="4627380152387548593">"આ ડિવાઇસ ઍક્સેસ કરી શકતી ઍપ"</string>
@@ -4982,7 +4987,7 @@
     <string name="legacy_navigation_summary" msgid="5905301067778326433">"તમારી સ્ક્રીનના નીચેના ભાગે આવેલા બટન વડે પરત ફરો, હોમ પર જાઓ અને ઍપ સ્વિચ કરો."</string>
     <string name="nav_tutorial_button_description" msgid="7195363082216233970">"સંકેતથી નૅવિગેશનનું ટ્યૂટૉરિઅલ શરૂ કરો."</string>
     <string name="keywords_system_navigation" msgid="3131782378486554934">"સિસ્ટમ નૅવિગેશન, 2-બટનથી નૅવિગેશન, 3-બટનથી નૅવિગેશન, સંકેત દ્વારા નૅવિગેશન, સ્વાઇપ કરો"</string>
-    <string name="assistant_gesture_category_title" msgid="2478251256585807920">"ડિજિટલ આસિસ્ટંટ"</string>
+    <string name="assistant_gesture_category_title" msgid="2478251256585807920">"ડિજિટલ આસિસ્ટન્ટ"</string>
     <string name="assistant_corner_gesture_title" msgid="1895061522687002106">"આસિસ્ટન્ટ શરૂ કરવા માટે સ્વાઇપ કરો"</string>
     <string name="assistant_corner_gesture_summary" msgid="5012534700233017955">"ડિજિટલ આસિસ્ટન્ટ ઍપ શરૂ કરવા માટે, સૌથી નીચેના ખૂણેથી ઉપરની તરફ સ્વાઇપ કરો"</string>
     <string name="assistant_long_press_home_gesture_title" msgid="4865972278738178753">"Assistant માટે હોમ બટન દબાવી રાખો"</string>
