@@ -223,6 +223,30 @@ public class ActivityEmbeddingRulesController {
         );
     }
 
+    /**
+     * Registers a {@link SplitPairRule} for SearchActivity.
+     *
+     * <p>SearchActivity is registered as the primary container, so it will appear on the primary
+     * pane. The secondary container is a wildcard, allowing any activity to appear on the secondary
+     * pane.
+     */
+    public static void registerTwoPanePairRuleForSearchInPrimaryPane(Context context,
+            ComponentName searchComponent, String secondaryIntentAction) {
+        if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(context)
+                || !ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(context)) {
+            return;
+        }
+
+        registerTwoPanePairRule(
+                context,
+                searchComponent,
+                COMPONENT_NAME_WILDCARD,
+                secondaryIntentAction,
+                SplitRule.FinishBehavior.NEVER,
+                SplitRule.FinishBehavior.NEVER,
+                false /* clearTop */);
+    }
+
     private void registerHomepagePlaceholderRule() {
         final Set<ActivityFilter> activityFilters = new HashSet<>();
         addActivityFilter(activityFilters, SettingsHomepageActivity.class);
@@ -251,7 +275,9 @@ public class ActivityEmbeddingRulesController {
 
     private void registerAlwaysExpandRule() {
         final Set<ActivityFilter> activityFilters = new HashSet<>();
-        if (FeatureFlagUtils.isEnabled(mContext, FeatureFlags.SETTINGS_SEARCH_ALWAYS_EXPAND)) {
+        if (!ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(mContext)
+                && FeatureFlagUtils.isEnabled(
+                        mContext, FeatureFlags.SETTINGS_SEARCH_ALWAYS_EXPAND)) {
             final Intent searchIntent = FeatureFactory.getFeatureFactory()
                     .getSearchFeatureProvider()
                     .buildSearchIntent(mContext, SettingsEnums.SETTINGS_HOMEPAGE);

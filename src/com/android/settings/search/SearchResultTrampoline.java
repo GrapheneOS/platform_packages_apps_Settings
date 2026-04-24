@@ -107,7 +107,12 @@ public class SearchResultTrampoline extends Activity {
 
         intent.addFlags(Intent.FLAG_ACTIVITY_FORWARD_RESULT);
 
-        if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
+        if (ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
+                && ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(this)
+                && isSettingsIntelligence(callerPackage)) {
+            // TODO(b/39521951): Hide the back button in the secondary pane.
+            startActivity(intent);
+        } else if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
                 || ActivityEmbeddingUtils.isAlreadyEmbedded(this)) {
             startActivity(intent);
         } else if (isSettingsIntelligence(callerPackage)) {
