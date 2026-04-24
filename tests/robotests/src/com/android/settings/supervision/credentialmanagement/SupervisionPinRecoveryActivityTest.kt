@@ -30,7 +30,10 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.content.pm.ActivityInfo
+import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.content.pm.ResolveInfo
 import android.content.pm.UserInfo
 import android.os.PersistableBundle
 import android.os.UserHandle
@@ -39,9 +42,12 @@ import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.widget.LinearLayout
+import android.widget.TextView
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.R
 import com.android.settings.overlay.FeatureFactory
 import com.android.settings.password.ChooseLockGeneric
 import com.android.settings.password.ChooseLockPassword
@@ -308,16 +314,8 @@ class SupervisionPinRecoveryActivityTest {
         shadowPackageManager.removeActivity(
             ComponentName(CALLING_PACKAGE, "SupervisionRecoveryActivity")
         )
-        val resolveInfo1 =
-            context.packageManager.resolveActivity(
-                Intent(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL),
-                PackageManager.ResolveInfoFlags.of(0),
-            )
-        val resolveInfo2 =
-            context.packageManager.resolveActivity(
-                Intent(SupervisionManager.ACTION_CONFIRM_SUPERVISION_APPROVAL),
-                PackageManager.ResolveInfoFlags.of(0),
-            )
+        val resolveInfo1 = createApprovalResolveInfo(label = "method B")
+        val resolveInfo2 = createApprovalResolveInfo(label = "method A")
         mockISupervisionManager.stub {
             on { querySupervisionApprovalActivities(any()) } doReturn
                 listOf(resolveInfo1, resolveInfo2)
@@ -331,6 +329,25 @@ class SupervisionPinRecoveryActivityTest {
                 val dialog =
                     activity.supportFragmentManager.findFragmentByTag("ApprovalMethodChooser")
                 assertThat(dialog).isNotNull()
+
+                // Verify the options are sorted alphabetically by label.
+                val container =
+                    dialog
+                        ?.view
+                        ?.findViewById<LinearLayout>(R.id.supervision_approval_methods_container)
+                assertThat(container?.childCount).isEqualTo(2)
+
+                val firstItemLabel =
+                    container
+                        ?.getChildAt(0)
+                        ?.findViewById<TextView>(R.id.supervision_approval_method_label)
+                val secondItemLabel =
+                    container
+                        ?.getChildAt(1)
+                        ?.findViewById<TextView>(R.id.supervision_approval_method_label)
+
+                assertThat(firstItemLabel?.text).isEqualTo("method A")
+                assertThat(secondItemLabel?.text).isEqualTo("method B")
             }
         }
     }
@@ -1086,6 +1103,30 @@ class SupervisionPinRecoveryActivityTest {
                 info.accountType == expectedInfo.accountType &&
                 info.state == expectedInfo.state &&
                 info.accountData.getString("id") == expectedInfo.accountData.getString("id")
+        }
+    }
+
+    /**
+     * Helper function to create a ResolveInfo object for testing approval methods.
+     *
+     * @param packageName The package name of the approval method activity.
+     * @param className The class name of the approval activity.
+     * @param label The non-localized label of the activity, used for sorting.
+     */
+    private fun createApprovalResolveInfo(
+        packageName: String? = null,
+        className: String? = null,
+        label: String? = null,
+    ): ResolveInfo {
+        val applicationInfo = ApplicationInfo().apply { this.packageName = packageName }
+        return ResolveInfo().apply {
+            activityInfo =
+                ActivityInfo().apply {
+                    this.packageName = packageName
+                    this.name = className
+                    this.nonLocalizedLabel = label
+                    this.applicationInfo = applicationInfo
+                }
         }
     }
 

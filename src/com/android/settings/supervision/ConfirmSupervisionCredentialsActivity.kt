@@ -347,19 +347,22 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
         // Add fallback for each other available approval method
         if (Flags.enableSupervisionSettingsUiUpdates()) {
             val packageManager = applicationContext.packageManager
-            for (resolveInfo in mApprovalMethods) {
+            val approvalMethodsSortedWithLabels =
+                mApprovalMethods
+                    .map { it to it.loadLabel(packageManager).toString() }
+                    .sortedBy { it.second }
+
+            for ((resolveInfo, label) in approvalMethodsSortedWithLabels) {
                 val activityInfo = resolveInfo.activityInfo
-                val label = resolveInfo.loadLabel(packageManager)
                 val componentName = ComponentName(activityInfo.packageName, activityInfo.name)
 
-                val listener =
-                    DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
-                        onApprovalMethodsClicked(componentName)
-                    }
+                val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
+                    onApprovalMethodsClicked(componentName)
+                }
                 // TODO(b/454404010): Use icon from resolveInfo once the arbitrary icon is
                 // supported.
                 builder.addFallbackOption(
-                    label.toString(),
+                    label,
                     BiometricManager.ICON_TYPE_SUPERVISED,
                     ContextCompat.getMainExecutor(this),
                     listener,
@@ -376,10 +379,9 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             }
 
         if (supportSupervisionRecovery) {
-            val listener =
-                DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
-                    onForgotPinFallbackClicked()
-                }
+            val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
+                onForgotPinFallbackClicked()
+            }
 
             builder.addFallbackOption(
                 getString(R.string.supervision_auth_prompt_forgot_pin_button_label),
