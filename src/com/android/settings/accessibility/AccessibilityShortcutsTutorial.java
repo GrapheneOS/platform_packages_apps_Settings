@@ -20,10 +20,13 @@ import static android.provider.Settings.Secure.ACCESSIBILITY_BUTTON_MODE_FLOATIN
 import static android.view.View.GONE;
 import static android.view.View.VISIBLE;
 
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.DEFAULT;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.GESTURE;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.HARDWARE;
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.KEY_GESTURE;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.QUICK_SETTINGS;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.SOFTWARE;
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.TOP_ROW_KEY;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.TRIPLETAP;
 
 import android.annotation.SuppressLint;
@@ -84,6 +87,7 @@ import java.util.Map;
  */
 public final class AccessibilityShortcutsTutorial {
     private static final String TAG = "AccessibilityGestureNavigationTutorial";
+    private static final int UNSUPPORTED_SHORTCUT_TYPES = KEY_GESTURE | TOP_ROW_KEY;
 
     private AccessibilityShortcutsTutorial() {}
 
@@ -596,8 +600,20 @@ public final class AccessibilityShortcutsTutorial {
         public static void showDialog(@NonNull FragmentManager fragmentManager,
                 @UserShortcutType int shortcutTypes, @NonNull CharSequence featureName,
                 boolean isInSetupWizard) {
+            int supportedShortcutTypes = shortcutTypes;
+            if (Flags.excludeUnsupportedShortcutsFromTutorial()) {
+                // Filter shortcutTypes without tutorials.
+                // If no tutorials present, don't show dialog.
+                supportedShortcutTypes = AccessibilityUtil.removeTypeFromShortcutTypes(
+                        shortcutTypes,
+                        UNSUPPORTED_SHORTCUT_TYPES
+                );
+                if (supportedShortcutTypes == DEFAULT) {
+                    return;
+                }
+            }
             Bundle bundle = new Bundle();
-            bundle.putInt(ARG_SHORTCUT_TYPES, shortcutTypes);
+            bundle.putInt(ARG_SHORTCUT_TYPES, supportedShortcutTypes);
             bundle.putCharSequence(ARG_FEATURE_NAME, featureName);
             bundle.putBoolean(ARG_IN_SETUP_WIZARD, isInSetupWizard);
             DialogFragment dialogFragment = new DialogFragment();

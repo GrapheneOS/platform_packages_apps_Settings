@@ -126,6 +126,16 @@ flag {
 }
 
 flag {
+    name: "exclude_unsupported_shortcuts_from_tutorial"
+    namespace: "accessibility"
+    description: "Excludes unsupported shortcut types. If all types are unsupported, tutorial is not shown."
+    bug: "505830577"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
+
+flag {
   name: "preferred_shortcut_filters_navigation_mode"
   namespace: "accessibility"
   description: "Retrieving a user's preferred shortcuts filters out types that aren't available in the current navigation mode."
