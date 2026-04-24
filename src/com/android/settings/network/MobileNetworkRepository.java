@@ -35,6 +35,7 @@ import android.util.Log;
 
 import androidx.annotation.GuardedBy;
 import androidx.annotation.NonNull;
+import androidx.annotation.VisibleForTesting;
 import androidx.lifecycle.LifecycleOwner;
 
 import com.android.settings.overlay.FeatureFactory;
@@ -95,6 +96,14 @@ public class MobileNetworkRepository extends SubscriptionManager.OnSubscriptions
             }
             sInstance = new MobileNetworkRepository(context);
             return sInstance;
+        }
+    }
+
+    /** Sets the test instance of mobile network repository. */
+    @VisibleForTesting
+    public static void setTestInstance(MobileNetworkRepository testInstance) {
+        synchronized (sInstanceLock) {
+            sInstance = testInstance;
         }
     }
 

@@ -354,7 +354,7 @@ public class MobileNetworkSettings extends AbstractMobileNetworkSettings impleme
         final ConvertToEsimPreferenceController convertToEsimPreferenceController =
                 use(ConvertToEsimPreferenceController.class);
         if (convertToEsimPreferenceController != null) {
-            convertToEsimPreferenceController.init(mSubId, mSubscriptionInfoEntity);
+            convertToEsimPreferenceController.init(mSubId);
         }
 
         List<AbstractPreferenceController> subscriptionPreferenceControllers =
