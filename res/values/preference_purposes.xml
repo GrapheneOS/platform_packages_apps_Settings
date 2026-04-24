@@ -848,4 +848,6 @@
     <string name="hearing_device_bluetooth_address_purpose" translatable="false">The MAC address of the connected Bluetooth hearing device.</string>
     <!-- Hearing device control screen end -->
     <string name="ethernet_screen_purpose" translatable="false">Allows the user to view the connectivity status, network configuration details (such as IP address and DNS), and data usage for a wired Ethernet connection.</string>
+    <string name="manage_storage_screen_purpose" translatable="false">Allows the user to enable and configure the Storage manager to automatically free up device space by removing photos and videos that have already been backed up to the cloud.</string>
+    <string name="files_browse_purpose" translatable="false">Allows the user to browse, search, and manage files stored on the device across different categories like images, videos, and downloads to help identify and remove content to free up storage space.</string>
 </resources>

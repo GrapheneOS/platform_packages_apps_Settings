@@ -112,6 +112,8 @@ import com.android.settings.deviceinfo.hardwareinfo.HardwareInfoApiScreen
 import com.android.settings.deviceinfo.hardwareinfo.HardwareInfoScreen
 import com.android.settings.deviceinfo.legal.LegalSettingsScreen
 import com.android.settings.deviceinfo.legal.ModuleLicensesScreen
+import com.android.settings.deviceinfo.storage.FilesStorageManagerScreen
+import com.android.settings.deviceinfo.storage.StorageManagerScreen
 import com.android.settings.deviceinfo.storage.StoragePreferenceScreen
 import com.android.settings.display.AmbientDisplayAlwaysOnPreferenceScreen
 import com.android.settings.display.AutoBrightnessApiScreen
@@ -812,4 +814,14 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = LocationServicesScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = TextToSpeechApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = EthernetScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = StorageManagerScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_STORAGE),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = FilesStorageManagerScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_STORAGE),
+        ),
     )
