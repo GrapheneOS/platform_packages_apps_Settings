@@ -27,7 +27,6 @@ import androidx.preference.Preference.OnPreferenceClickListener
 import com.android.settings.R
 import com.android.settings.Settings
 import com.android.settings.core.PreferenceScreenMixin
-import com.android.settings.flags.Flags
 import com.android.settings.network.SatelliteRepository.Companion.isSatelliteOn
 import com.android.settings.network.SubscriptionUtil.getUniqueSubscriptionDisplayName
 import com.android.settings.network.telephony.MobileNetworkScreen
@@ -179,8 +178,6 @@ open class MobileNetworkListScreen(context: Context) :
             }
         }
     }
-
-    override fun isFlagEnabled(context: Context) = Flags.catalystMobileNetworkList()
 
     override fun hasCompleteHierarchy() = false
 
