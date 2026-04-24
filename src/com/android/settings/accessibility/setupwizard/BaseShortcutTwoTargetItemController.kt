@@ -82,7 +82,6 @@ abstract class BaseShortcutTwoTargetItemController(
             fragmentManager = activity.supportFragmentManager,
             containerId = R.id.fragment_container,
             metricsCategory = metadata.metricsCategory,
-            screenTitle = metadata.getPreferenceTitle(context) ?: "",
             target = metadata.componentName,
         )
     }

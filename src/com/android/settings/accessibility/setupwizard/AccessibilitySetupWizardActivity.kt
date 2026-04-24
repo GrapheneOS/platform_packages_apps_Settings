@@ -16,9 +16,13 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.os.Bundle
+import android.provider.Settings
+import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
+import com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS
 import com.google.android.setupdesign.util.ThemeHelper
 
 /**
@@ -34,9 +38,25 @@ class AccessibilitySetupWizardActivity : FragmentActivity() {
         if (savedInstanceState == null) {
             supportFragmentManager
                 .beginTransaction()
-                .replace(R.id.fragment_container, AccessibilitySetupWizardFragment())
+                .replace(R.id.fragment_container, setupFragment())
                 .commit()
         }
+    }
+
+    private fun setupFragment(): Fragment {
+        if (intent.action == Settings.ACTION_ACCESSIBILITY_SHORTCUT_SETTINGS) {
+            val args = intent.getBundleExtra(EXTRA_SHOW_FRAGMENT_ARGUMENTS)
+            val targets =
+                args
+                    ?.getStringArray(EditShortcutSetupWizardFragment.ARG_KEY_SHORTCUT_TARGETS)
+                    ?.filterNotNull()
+            require(!targets.isNullOrEmpty()) { "Shortcut targets cannot be null or empty." }
+            return EditShortcutSetupWizardFragment.newInstance(
+                SettingsEnums.DIALOG_ACCESSIBILITY_SERVICE_EDIT_SHORTCUT,
+                targets.toTypedArray(),
+            )
+        }
+        return AccessibilitySetupWizardFragment()
     }
 
     private fun applySuwTheme() {

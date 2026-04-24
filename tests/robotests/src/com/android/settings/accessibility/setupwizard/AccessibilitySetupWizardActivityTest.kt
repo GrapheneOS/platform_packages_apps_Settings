@@ -16,11 +16,18 @@
 
 package com.android.settings.accessibility.setupwizard
 
-import android.platform.test.annotations.RequiresFlagsEnabled
-import android.platform.test.flag.junit.CheckFlagsRule
-import android.platform.test.flag.junit.DeviceFlagsValueProvider
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
+import android.provider.Settings.Secure.ACCESSIBILITY_SHORTCUT_TARGET_MAGNIFICATION_CONTROLLER
+import androidx.test.core.app.ActivityScenario
+import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
 import com.android.settings.R
+import com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS
 import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.SystemProperty
 import com.google.common.truth.Truth.assertThat
@@ -33,19 +40,41 @@ import org.robolectric.RobolectricTestRunner
 
 /** Tests for [AccessibilitySetupWizardActivity]. */
 @RunWith(RobolectricTestRunner::class)
-@RequiresFlagsEnabled(Flags.FLAG_ENABLE_SETUPLIB_IN_A11Y_SETUP_PAGE)
+@EnableFlags(Flags.FLAG_ENABLE_SETUPLIB_IN_A11Y_SETUP_PAGE)
 class AccessibilitySetupWizardActivityTest {
 
-    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
-
+    @get:Rule val setFlagsRule: SetFlagsRule = SetFlagsRule()
     @get:Rule
     val activityScenarioRule = ActivityScenarioRule(AccessibilitySetupWizardActivity::class.java)
 
     @Test
-    fun onCreate_loadsFragment() {
+    fun onCreate_loadsDefaultFragment() {
         activityScenarioRule.scenario.onActivity { activity ->
             val fragment = activity.supportFragmentManager.findFragmentById(R.id.fragment_container)
             assertThat(fragment).isInstanceOf(AccessibilitySetupWizardFragment::class.java)
+        }
+    }
+
+    @Test
+    fun onCreate_withEditShortcutAction_loadsEditFragment() {
+        val targets = arrayOf(ACCESSIBILITY_SHORTCUT_TARGET_MAGNIFICATION_CONTROLLER)
+        val args =
+            Bundle().apply {
+                putStringArray(EditShortcutSetupWizardFragment.ARG_KEY_SHORTCUT_TARGETS, targets)
+            }
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val intent =
+            Intent(Settings.ACTION_ACCESSIBILITY_SHORTCUT_SETTINGS).apply {
+                setClass(context, AccessibilitySetupWizardActivity::class.java)
+                putExtra(EXTRA_SHOW_FRAGMENT_ARGUMENTS, args)
+            }
+
+        ActivityScenario.launch<AccessibilitySetupWizardActivity>(intent).use { scenario ->
+            scenario.onActivity { activity ->
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(R.id.fragment_container)
+                assertThat(fragment).isInstanceOf(EditShortcutSetupWizardFragment::class.java)
+            }
         }
     }
 
