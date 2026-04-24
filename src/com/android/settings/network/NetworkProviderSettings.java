@@ -45,6 +45,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.PowerManager;
 import android.os.ResultReceiver;
+import android.os.Trace;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.provider.Settings;
@@ -718,6 +719,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
 
         if (com.android.settings.flags.Flags.receiveTroubleshootingMessage()
                 && mTroubleshootingServiceConnection.isTroubleshootingServiceExists(getContext())) {
+            Trace.beginSection("TAG" + ".troubleshooting bind service.");
             mTroubleshootingServiceConnection.bindService(getContext());
         }
     }
@@ -727,6 +729,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         super.onPause();
         if (com.android.settings.flags.Flags.receiveTroubleshootingMessage()) {
             mTroubleshootingServiceConnection.unbindService(getContext());
+            Trace.endSection();
         }
     }
 
