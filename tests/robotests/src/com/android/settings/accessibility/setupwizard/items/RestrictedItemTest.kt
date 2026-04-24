@@ -21,7 +21,9 @@ import android.view.LayoutInflater
 import android.view.View
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.setupwizard.items.restricted.RestrictedItemTestHelper
 import com.android.settings.accessibility.setupwizard.items.restricted.UserManagerPolicy
+import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
 import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal
 import com.google.android.setupdesign.view.RichTextView
 import com.google.common.truth.Truth.assertThat
@@ -33,7 +35,7 @@ import org.robolectric.annotation.Config
 
 /** Tests for [RestrictedItem]. */
 @RunWith(RobolectricTestRunner::class)
-@Config(shadows = [ShadowRestrictedLockUtilsInternal::class])
+@Config(shadows = [ShadowRestrictedLockUtilsInternal::class, ShadowDevicePolicyManager::class])
 class RestrictedItemTest {
 
     private val context: Context =
@@ -47,6 +49,8 @@ class RestrictedItemTest {
     @Before
     fun setUp() {
         ShadowRestrictedLockUtilsInternal.reset()
+        RestrictedItemTestHelper.setRestrictedByAdmin("no_config_brightness", false)
+        RestrictedItemTestHelper.setHasBaseRestriction("no_config_brightness", false)
     }
 
     @Test
@@ -64,7 +68,7 @@ class RestrictedItemTest {
 
     @Test
     fun setDisabledByAdmin_itemIsDisabled() {
-        ShadowRestrictedLockUtilsInternal.setRestrictedByAdmin(true)
+        RestrictedItemTestHelper.setRestrictedByAdmin("no_config_brightness", true)
 
         restrictedItem.restrictionPolicy = UserManagerPolicy("no_config_brightness")
         restrictedItem.syncState(context)
@@ -75,7 +79,7 @@ class RestrictedItemTest {
 
     @Test
     fun setHasBaseRestriction_itemIsDisabled() {
-        ShadowRestrictedLockUtilsInternal.setHasBaseRestriction(true)
+        RestrictedItemTestHelper.setHasBaseRestriction("no_config_brightness", true)
 
         restrictedItem.restrictionPolicy = UserManagerPolicy("no_config_brightness")
         restrictedItem.syncState(context)
@@ -106,12 +110,12 @@ class RestrictedItemTest {
 
     @Test
     fun removeRestriction_itemBecomesEnabled() {
-        ShadowRestrictedLockUtilsInternal.setRestrictedByAdmin(true)
+        RestrictedItemTestHelper.setRestrictedByAdmin("no_config_brightness", true)
         restrictedItem.restrictionPolicy = UserManagerPolicy("no_config_brightness")
         restrictedItem.syncState(context)
         assertThat(restrictedItem.isEnabled).isFalse()
 
-        ShadowRestrictedLockUtilsInternal.setRestrictedByAdmin(false)
+        RestrictedItemTestHelper.setRestrictedByAdmin("no_config_brightness", false)
         restrictedItem.syncState(context)
 
         assertThat(restrictedItem.isRestricted).isFalse()
@@ -120,7 +124,7 @@ class RestrictedItemTest {
 
     @Test
     fun onBindView_restricted_updatesAlphaAndSummary() {
-        ShadowRestrictedLockUtilsInternal.setRestrictedByAdmin(true)
+        RestrictedItemTestHelper.setRestrictedByAdmin("no_config_brightness", true)
         restrictedItem.restrictionPolicy = UserManagerPolicy("no_config_brightness")
         restrictedItem.syncState(context)
         restrictedItem.useAdminDisabledSummary = true
