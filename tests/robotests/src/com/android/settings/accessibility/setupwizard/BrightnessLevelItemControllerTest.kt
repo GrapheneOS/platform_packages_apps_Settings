@@ -131,6 +131,22 @@ class BrightnessLevelItemControllerTest {
     }
 
     @Test
+    fun onStart_itemIsVisible() {
+        controller.onStart()
+
+        assertThat(item.isVisible()).isTrue()
+    }
+
+    @Test
+    fun onStart_restricted_hidesItem() {
+        item.restrictionPolicy = RestrictionPolicy { PolicyResult(enforcedAdmin = EnforcedAdmin()) }
+        item.syncState(appContext)
+        controller.onStart()
+
+        assertThat(item.isVisible()).isFalse()
+    }
+
+    @Test
     fun onItemSelected_startsBrightnessDialog() {
         activityScenarioRule.scenario.onActivity { activity ->
             controller.onItemSelected(activity)

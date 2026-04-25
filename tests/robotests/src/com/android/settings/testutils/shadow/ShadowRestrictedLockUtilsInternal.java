@@ -37,6 +37,9 @@ import org.robolectric.annotation.Resetter;
 
 import java.util.List;
 
+/**
+ * Shadow of {@link RestrictedLockUtilsInternal} to allow testing restricted states.
+ */
 @Implements(RestrictedLockUtilsInternal.class)
 public class ShadowRestrictedLockUtilsInternal {
 
@@ -52,6 +55,9 @@ public class ShadowRestrictedLockUtilsInternal {
     private static String[] sEcmRestrictedPkgs;
     private static boolean sAccessibilityServiceRestricted;
 
+    /**
+     * Resets the shadow state.
+     */
     @Resetter
     public static void reset() {
         sHasBaseRestriction = false;
@@ -132,11 +138,18 @@ public class ShadowRestrictedLockUtilsInternal {
         return sMteOverridden ? new EnforcedAdmin() : null;
     }
 
+    /**
+     * Shadow of {@link RestrictedLockUtilsInternal#checkIfAccessibilityServiceDisallowed}.
+     */
+    @Implementation
     public static EnforcedAdmin checkIfAccessibilityServiceDisallowed(Context context,
             String packageName, int userId) {
         return sAccessibilityServiceRestricted ? new EnforcedAdmin() : null;
     }
 
+    /**
+     * Shadow of {@link RestrictedLockUtilsInternal#checkIfRequiresEnhancedConfirmation}.
+     */
     @Implementation
     public static Intent checkIfRequiresEnhancedConfirmation(@NonNull Context context,
             @NonNull String settingIdentifier, @NonNull String packageName) {
@@ -147,6 +160,9 @@ public class ShadowRestrictedLockUtilsInternal {
         return null;
     }
 
+    /**
+     * Shadow of {@link RestrictedLockUtilsInternal#isEnhancedConfirmationRestricted}.
+     */
     @Implementation
     public static boolean isEnhancedConfirmationRestricted(@NonNull Context context,
             @NonNull String settingIdentifier, @NonNull String packageName) {
@@ -156,46 +172,86 @@ public class ShadowRestrictedLockUtilsInternal {
         return false;
     }
 
+    /**
+     * Sets whether accessibility services are restricted.
+     */
+    public static void setAccessibilityServiceRestricted(boolean restricted) {
+        sAccessibilityServiceRestricted = restricted;
+    }
+
+    /**
+     * Sets whether the device is restricted by an admin.
+     */
     public static void setRestrictedByAdmin(boolean restricted) {
         sIsRestrictedByAdmin = restricted;
     }
 
+    /**
+     * Sets whether the user has a base restriction.
+     */
     public static void setHasBaseRestriction(boolean hasBaseRestriction) {
         sHasBaseRestriction = hasBaseRestriction;
     }
 
+    /**
+     * Sets the list of packages restricted by ECM.
+     */
     public static void setEcmRestrictedPkgs(String... pkgs) {
         sEcmRestrictedPkgs = pkgs;
     }
 
+    /**
+     * Sets the list of restricted packages.
+     */
     public static void setRestrictedPkgs(String... pkgs) {
         sRestrictedPkgs = pkgs;
     }
 
+    /**
+     * Sets whether the device has a specific system feature.
+     */
     public static void setHasSystemFeature(boolean hasSystemFeature) {
         sHasSystemFeature = hasSystemFeature;
     }
 
+    /**
+     * Sets the DevicePolicyManager instance.
+     */
     public static void setDevicePolicyManager(DevicePolicyManager dpm) {
         sDevicePolicyManager = dpm;
     }
 
+    /**
+     * Sets the list of disabled account types.
+     */
     public static void setDisabledTypes(String[] disabledTypes) {
         sDisabledTypes = disabledTypes;
     }
 
+    /**
+     * Clears the list of disabled account types.
+     */
     public static void clearDisabledTypes() {
         sDisabledTypes = new String[0];
     }
 
+    /**
+     * Sets the keyguard disabled features.
+     */
     public static void setKeyguardDisabledFeatures(int features) {
         sKeyguardDisabledFeatures = features;
     }
 
+    /**
+     * Sets whether the maximum time to lock is set.
+     */
     public static void setMaximumTimeToLockIsSet(boolean isSet) {
         sMaximumTimeToLockIsSet = isSet;
     }
 
+    /**
+     * Sets whether MTE is disabled.
+     */
     public static void setMteIsDisabled(boolean isSet) {
         sMteOverridden = isSet;
     }

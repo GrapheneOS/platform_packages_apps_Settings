@@ -20,8 +20,6 @@ import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.Application
 import android.content.ComponentName
 import android.content.Context
-import android.content.pm.PackageManager
-import android.graphics.drawable.ColorDrawable
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragmentInContainer
 import androidx.lifecycle.ViewModel
@@ -31,9 +29,9 @@ import com.android.settings.R
 import com.android.settings.accessibility.data.AccessibilityRepository
 import com.android.settings.accessibility.setupwizard.data.ServiceData
 import com.android.settings.accessibility.setupwizard.data.ServiceDataBuilder
-import com.android.settings.testutils.AccessibilityTestUtils
 import com.android.settings.testutils.SystemProperty
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal
 import com.google.android.setupdesign.GlifRecyclerLayout
 import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
@@ -47,15 +45,13 @@ import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
-import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
-import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
 /** Tests for [AccessibilitySetupWizardFragment]. */
 @RunWith(RobolectricTestRunner::class)
-@Config(shadows = [SettingsShadowResources::class])
+@Config(shadows = [SettingsShadowResources::class, ShadowRestrictedLockUtilsInternal::class])
 class AccessibilitySetupWizardFragmentTest {
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
@@ -150,30 +146,6 @@ class AccessibilitySetupWizardFragmentTest {
 
     private fun launchFragment(): FragmentScenario<AccessibilitySetupWizardFragment> =
         launchFragmentInContainer<AccessibilitySetupWizardFragment>(themeResId = R.style.GlifTheme)
-
-    private fun createA11yServiceInfo(
-        isAlwaysOnService: Boolean = false,
-        serviceComponent: ComponentName,
-        label: String,
-    ): AccessibilityServiceInfo {
-        val info =
-            AccessibilityTestUtils.createAccessibilityServiceInfo(
-                appContext,
-                serviceComponent,
-                isAlwaysOnService,
-            )
-        info.isAccessibilityTool = true
-
-        val originalResolveInfo = info.resolveInfo
-        if (originalResolveInfo != null) {
-            val spyResolveInfo = spy(originalResolveInfo)
-            doReturn(label).whenever(spyResolveInfo).loadLabel(any<PackageManager>())
-            doReturn(ColorDrawable(0)).whenever(spyResolveInfo).loadIcon(any<PackageManager>())
-            info.resolveInfo = spyResolveInfo
-        }
-
-        return info
-    }
 
     private fun findItem(fragment: AccessibilitySetupWizardFragment, targetId: Int): Item? {
         val layout =

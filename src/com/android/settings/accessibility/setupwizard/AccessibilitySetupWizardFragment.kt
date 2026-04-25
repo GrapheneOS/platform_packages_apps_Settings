@@ -21,9 +21,9 @@ import androidx.fragment.app.viewModels
 import androidx.lifecycle.ViewModelProvider
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.RestrictedItem
+import com.android.settings.accessibility.setupwizard.items.RestrictedSwitchItem
 import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
-import com.google.android.setupdesign.items.SwitchItem
 
 /** Accessibility Vision Settings for Setup Wizard. */
 class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
@@ -44,7 +44,7 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             val context = requireContext()
             val screenReaderCompString =
                 context.getString(com.android.internal.R.string.config_defaultAccessibilityService)
-            findItem<Item>(adapter, R.id.screen_reader_in_suw)?.let {
+            findItem<RestrictedItem>(adapter, R.id.screen_reader_in_suw)?.let {
                 put(
                     R.id.screen_reader_in_suw,
                     AccessibilityServiceItemController(
@@ -57,7 +57,7 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             }
             val selectToSpeakCompString =
                 context.getString(com.android.internal.R.string.config_defaultSelectToSpeakService)
-            findItem<Item>(adapter, R.id.select_to_speak_in_suw)?.let {
+            findItem<RestrictedItem>(adapter, R.id.select_to_speak_in_suw)?.let {
                 put(
                     R.id.select_to_speak_in_suw,
                     AccessibilityServiceItemController(
@@ -77,7 +77,7 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
             findItem<Item>(adapter, R.id.screen_magnification_in_suw)?.let {
                 put(R.id.screen_magnification_in_suw, MagnificationItemController(it))
             }
-            findItem<SwitchItem>(adapter, R.id.auto_brightness_in_suw)?.let {
+            findItem<RestrictedSwitchItem>(adapter, R.id.auto_brightness_in_suw)?.let {
                 put(R.id.auto_brightness_in_suw, AutoBrightnessSwitchItemController(context, it))
             }
             findItem<RestrictedItem>(adapter, R.id.brightness_level_in_suw)?.let {
