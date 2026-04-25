@@ -1120,4 +1120,13 @@
 
     <!-- Whether to show search in the primary pane of the two-pane layout. -->
     <bool name="config_enable_search_in_primary_pane">false</bool>
+
+    <!-- Fragment to be displayed for running services preference -->
+    <string name="config_running_services_fragment" translatable="false">com.android.settings.applications.RunningServices</string>
+
+    <!-- Package to be launched for running services preference. Only effective when config_running_services_fragment is unset. -->
+    <string name="config_running_services_package" translatable="false">@null</string>
+
+    <!-- Activity to be launched for running services preference. Only effective when config_running_services_fragment is unset. -->
+    <string name="config_running_services_activity" translatable="false">@null</string>
 </resources>
