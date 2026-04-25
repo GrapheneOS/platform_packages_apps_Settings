@@ -289,8 +289,8 @@
     <dimen name="accessibility_illustration_view_radius">28dp</dimen>
 
     <!-- Accessibility icon -->
-    <dimen name="accessibility_icon_size">32dp</dimen>
-    <dimen name="accessibility_icon_foreground_size">18dp</dimen>
+    <dimen name="accessibility_icon_size">@dimen/dashboard_tile_image_size</dimen>
+    <dimen name="accessibility_icon_foreground_size">@dimen/dashboard_tile_foreground_image_size</dimen>
 
     <!-- Accessibility quick settings tooltip -->
     <dimen name="accessibility_qs_tooltip_margin">20dp</dimen>

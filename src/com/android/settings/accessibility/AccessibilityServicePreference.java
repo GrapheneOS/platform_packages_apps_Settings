@@ -59,7 +59,6 @@ public class AccessibilityServicePreference extends RestrictedPreference {
         setSummary(AccessibilitySettings.getServiceSummary(
                 getContext(), mA11yServiceInfo, mServiceEnabled));
         setFragment(A11yServicePreferenceFragment.class.getName());
-        setIconSize(ICON_SIZE_MEDIUM);
         setIconSpaceReserved(true);
         setPersistent(false); // Disable SharedPreferences.
         setOrder(FIRST_PREFERENCE_IN_CATEGORY_INDEX);
