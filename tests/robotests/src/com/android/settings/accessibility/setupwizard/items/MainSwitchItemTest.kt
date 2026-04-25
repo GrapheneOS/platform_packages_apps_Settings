@@ -48,6 +48,18 @@ class MainSwitchItemTest {
     }
 
     @Test
+    fun onBindView_disablesSwitchInteraction() {
+        val switchView = rootView.findViewById<View>(R.id.sud_items_switch)
+        switchView.isClickable = true
+        switchView.isFocusable = true
+
+        mainSwitchItemItem.onBindView(rootView)
+
+        assertThat(switchView.isClickable).isFalse()
+        assertThat(switchView.isFocusable).isFalse()
+    }
+
+    @Test
     fun isGroupDivider_returnsTrue() {
         assertThat(mainSwitchItemItem.isGroupDivider).isTrue()
     }

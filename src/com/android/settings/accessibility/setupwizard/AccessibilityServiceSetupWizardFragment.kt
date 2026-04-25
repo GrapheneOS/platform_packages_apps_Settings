@@ -73,7 +73,13 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
                 item ->
                 put(
                     R.id.accessibility_service_main_switch_in_suw,
-                    AccessibilityServiceMainSwitchItemController(context, serviceInfo, item),
+                    AccessibilityServiceMainSwitchItemController(
+                        context,
+                        serviceInfo,
+                        item,
+                        childFragmentManager,
+                        viewLifecycleOwner,
+                    ),
                 )
             }
             findItem<TwoTargetItem>(adapter, R.id.accessibility_service_shortcut_in_suw)?.let {

@@ -19,15 +19,23 @@ package com.android.settings.accessibility.setupwizard
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
+import androidx.fragment.app.FragmentManager
+import androidx.lifecycle.LifecycleOwner
+import com.android.settings.accessibility.AccessibilityDialogUtils.DialogEnums.ENABLE_WARNING_FROM_TOGGLE
 import com.android.settings.accessibility.a11yservice.ui.UseServicePreference
+import com.android.settings.accessibility.extensions.isServiceWarningRequired
 import com.android.settings.accessibility.setupwizard.items.MainSwitchItem
+import com.android.settings.accessibility.shared.dialogs.AccessibilityServiceWarningDialogFragment
+import com.android.settings.accessibility.shared.dialogs.DisableAccessibilityServiceDialogFragment
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 
 class AccessibilityServiceMainSwitchItemController(
     private val context: Context,
-    serviceInfo: AccessibilityServiceInfo,
+    private val serviceInfo: AccessibilityServiceInfo,
     item: MainSwitchItem,
+    private val fragmentManager: FragmentManager,
+    private val lifecycleOwner: LifecycleOwner,
     private val useServiceMetadata: UseServicePreference =
         UseServicePreference(context, serviceInfo, sourceMetricsCategory = 0),
     private val useServiceMetadataDataStore: KeyValueStore = useServiceMetadata.storage(context),
@@ -35,13 +43,28 @@ class AccessibilityServiceMainSwitchItemController(
 
     private var useServiceObserver: KeyedObserver<String>? = null
 
+    override fun initialize() {
+        fragmentManager.setFragmentResultListener(
+            SERVICE_WARNING_DIALOG_REQUEST_CODE,
+            lifecycleOwner,
+        ) { requestKey, result ->
+            if (requestKey == SERVICE_WARNING_DIALOG_REQUEST_CODE) {
+                val allow: Boolean =
+                    AccessibilityServiceWarningDialogFragment.getResultStatus(result) ==
+                        AccessibilityServiceWarningDialogFragment.RESULT_STATUS_ALLOW
+                if (allow) {
+                    updateDataStore(true)
+                }
+            }
+        }
+    }
+
     override fun bindData(item: MainSwitchItem) {
         with(useServiceMetadata) {
             item.isVisible = isAvailable(context)
             item.title = getTitle(context)
             item.isChecked =
                 useServiceMetadataDataStore.getBoolean(UseServicePreference.KEY) ?: false
-            item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
         }
     }
 
@@ -69,10 +92,34 @@ class AccessibilityServiceMainSwitchItemController(
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
-        updateDataStore(!targetItem.isChecked)
+        val newValue = !targetItem.isChecked
+        if (newValue) {
+            if (serviceInfo.isServiceWarningRequired(context)) {
+                AccessibilityServiceWarningDialogFragment.showDialog(
+                    fragmentManager = fragmentManager,
+                    componentName = serviceInfo.componentName,
+                    source = ENABLE_WARNING_FROM_TOGGLE,
+                    requestKey = SERVICE_WARNING_DIALOG_REQUEST_CODE,
+                )
+            } else {
+                updateDataStore(true)
+            }
+        } else {
+            DisableAccessibilityServiceDialogFragment.showDialog(
+                fragmentManager = fragmentManager,
+                componentName = serviceInfo.componentName,
+            )
+        }
     }
 
     private fun updateDataStore(value: Boolean) {
-        useServiceMetadataDataStore.setBoolean(UseServicePreference.KEY, value)
+        if (useServiceMetadataDataStore.getBoolean(UseServicePreference.KEY) != value) {
+            useServiceMetadataDataStore.setBoolean(UseServicePreference.KEY, value)
+        }
+    }
+
+    companion object {
+        private const val SERVICE_WARNING_DIALOG_REQUEST_CODE =
+            "serviceWarningRequestFromUseServiceToggle"
     }
 }
