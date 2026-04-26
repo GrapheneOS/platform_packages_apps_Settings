@@ -116,46 +116,34 @@ class EnableSupervisionActivityTest {
     @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_callerAcquiredSupervisionRole_enablesSupervision() = runBlocking {
-        whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
+        setupSupervisingUser()
 
         mActivityController.setup()
 
-        val captor = argumentCaptor<Consumer<Boolean>>()
-        verify(mockRoleManager)
-            .addRoleHolderAsUser(any(), any(), any(), any(), any(), captor.capture())
-        captor.firstValue.accept(true)
-
-        verify(mockSupervisionManager).setSupervisionEnabled(true)
-
-        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
-        assertThat(mActivity.isFinishing).isTrue()
+        grantSupervisionRole(isSuccessful = true)
+        verifySupervisionEnabled()
+        verifyActivityFinishingWithResult(Activity.RESULT_OK)
     }
 
     @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_callerDoesNotAcquireSupervisionRole_doesNotEnableSupervision() = runBlocking {
-        whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
+        setupSupervisingUser()
 
         mActivityController.setup()
 
-        val captor = argumentCaptor<Consumer<Boolean>>()
-        verify(mockRoleManager)
-            .addRoleHolderAsUser(any(), any(), any(), any(), any(), captor.capture())
-        captor.firstValue.accept(false)
-        verify(mockSupervisionManager, never()).setSupervisionEnabled(any())
-
-        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
-        assertThat(mActivity.isFinishing).isTrue()
+        grantSupervisionRole(isSuccessful = false)
+        verifySupervisionNotEnabled()
+        verifyActivityFinishingWithResult(Activity.RESULT_CANCELED)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun canSkipUserConfirmation_notSystemSupervisionHolderAndIsProfileOwner_flagOn_doesNotSkipUserConfirmation() =
         runBlocking {
-            whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
-            whenever(mockRoleManager.getRoleHolders(RoleManager.ROLE_SYSTEM_SUPERVISION))
-                .thenReturn(listOf("some.other.package"))
-            whenever(mockDevicePolicyManager.isProfileOwnerApp(any())).thenReturn(true)
+            setupSupervisingUser()
+            setupSystemSupervision("some.other.package")
+            setupProfileOwner(callingPackage, isProfileOwner = true)
 
             mActivityController.setup()
 
@@ -166,9 +154,9 @@ class EnableSupervisionActivityTest {
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun canSkipUserConfirmation_systemSupervisionHolderAndIsProfileOwner_flagOn_skipsUserConfirmation() =
         runBlocking {
-            whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
-            whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
-            whenever(mockDevicePolicyManager.isProfileOwnerApp(any())).thenReturn(true)
+            setupSupervisingUser()
+            setupSystemSupervision(callingPackage)
+            setupProfileOwner(callingPackage, isProfileOwner = true)
 
             mActivityController.setup()
 
@@ -179,9 +167,9 @@ class EnableSupervisionActivityTest {
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun canSkipUserConfirmation_systemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_flagOn_doesNotSkipUserConfirmation() =
         runBlocking {
-            whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
-            whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
-            whenever(mockDevicePolicyManager.isProfileOwnerApp(any())).thenReturn(false)
+            setupSupervisingUser()
+            setupSystemSupervision(callingPackage)
+            setupProfileOwner(callingPackage, isProfileOwner = false)
             putInt(mActivity.contentResolver, USER_SETUP_COMPLETE, 0)
 
             mActivityController.setup()
@@ -193,50 +181,63 @@ class EnableSupervisionActivityTest {
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_systemSupervisionHolderAndIsProfileOwnerAndUserSetupComplete_skipsUserConfirmation() =
         runBlocking {
-            whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
-            whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
-            whenever(mockDevicePolicyManager.isProfileOwnerApp(any())).thenReturn(true)
+            setupSupervisingUser()
+            setupSystemSupervision(callingPackage)
+            setupProfileOwner(callingPackage, isProfileOwner = true)
             putInt(mActivity.contentResolver, USER_SETUP_COMPLETE, 1)
 
             mActivityController.setup()
 
-            val captor = argumentCaptor<Consumer<Boolean>>()
-            verify(mockRoleManager)
-                .addRoleHolderAsUser(any(), any(), any(), any(), any(), captor.capture())
-            captor.firstValue.accept(true)
+            grantSupervisionRole(isSuccessful = true)
 
             assertThat(mActivity.canSkipUserConfirmation(callingPackage)).isTrue()
             assertThat(ShadowDialog.getLatestDialog()).isNull()
 
-            verify(mockSupervisionManager).setSupervisionEnabled(true)
-
-            assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
-            assertThat(mActivity.isFinishing).isTrue()
+            verifySupervisionEnabled()
+            verifyActivityFinishingWithResult(Activity.RESULT_OK)
         }
 
     @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_ROLE_CONSENT_IN_USER_SETUP)
     fun onCreate_systemSupervisionHolderAndNotProfileOwnerAndUserSetupNotCompleted_skipsUserConfirmation() =
         runBlocking {
-            whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
-            whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
-            whenever(mockDevicePolicyManager.isProfileOwnerApp(any())).thenReturn(false)
+            setupSupervisingUser()
+            setupSystemSupervision(callingPackage)
+            setupProfileOwner(callingPackage, isProfileOwner = false)
             putInt(mActivity.contentResolver, USER_SETUP_COMPLETE, 0)
 
             mActivityController.setup()
 
-            val captor = argumentCaptor<Consumer<Boolean>>()
-            verify(mockRoleManager)
-                .addRoleHolderAsUser(any(), any(), any(), any(), any(), captor.capture())
-            captor.firstValue.accept(true)
+            grantSupervisionRole(isSuccessful = true)
 
             assertThat(mActivity.canSkipUserConfirmation(callingPackage)).isTrue()
             assertThat(ShadowDialog.getLatestDialog()).isNull()
 
-            verify(mockSupervisionManager).setSupervisionEnabled(true)
+            verifySupervisionEnabled()
+            verifyActivityFinishingWithResult(Activity.RESULT_OK)
+        }
 
-            assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
-            assertThat(mActivity.isFinishing).isTrue()
+    @Test
+    fun onCreate_systemSupervisionHolderAndNotProfileOwnerAndUserSetupCompletedBypassFlagDisabled_cannotSkipUserConfirmation() =
+        runBlocking {
+            setupSupervisingUser()
+            setupSystemSupervision(callingPackage)
+            setupProfileOwner(callingPackage, isProfileOwner = false)
+            putInt(mActivity.contentResolver, USER_SETUP_COMPLETE, 1)
+            val resourceId =
+                mActivity.resources.getIdentifier(
+                    "config_allowedSupervisionRolePackages",
+                    "string",
+                    "android",
+                )
+            SettingsShadowResources.overrideResource(resourceId, "some.other.package")
+
+            mActivityController.setup()
+
+            assertThat(mActivity.canSkipUserConfirmation(callingPackage)).isFalse()
+
+            assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+            assertThat(mActivity.isFinishing).isFalse()
         }
 
     @Test
@@ -319,6 +320,39 @@ class EnableSupervisionActivityTest {
 
     // TODO: b/393418334 - Add show dialog tests when full versions are supported and
     //  setDeviceUpgrading faking is possible.
+
+    private fun setupSupervisingUser() {
+        whenever(mockUserManager.users).thenReturn(listOf(SUPERVISING_USER_INFO))
+    }
+
+    private fun setupSystemSupervision(packageName: String) {
+        whenever(mockRoleManager.getRoleHolders(RoleManager.ROLE_SYSTEM_SUPERVISION))
+            .thenReturn(listOf(packageName))
+    }
+
+    private fun setupProfileOwner(packageName: String, isProfileOwner: Boolean) {
+        whenever(mockDevicePolicyManager.isProfileOwnerApp(packageName)).thenReturn(isProfileOwner)
+    }
+
+    private fun grantSupervisionRole(isSuccessful: Boolean) {
+        val captor = argumentCaptor<Consumer<Boolean>>()
+        verify(mockRoleManager)
+            .addRoleHolderAsUser(any(), any(), any(), any(), any(), captor.capture())
+        captor.firstValue.accept(isSuccessful)
+    }
+
+    private fun verifySupervisionEnabled() {
+        verify(mockSupervisionManager).setSupervisionEnabled(true)
+    }
+
+    private fun verifySupervisionNotEnabled() {
+        verify(mockSupervisionManager, never()).setSupervisionEnabled(any())
+    }
+
+    private fun verifyActivityFinishingWithResult(expectedResult: Int) {
+        assertThat(shadowActivity.resultCode).isEqualTo(expectedResult)
+        assertThat(mActivity.isFinishing).isTrue()
+    }
 
     private companion object {
         const val SUPERVISING_USER_ID = 5
