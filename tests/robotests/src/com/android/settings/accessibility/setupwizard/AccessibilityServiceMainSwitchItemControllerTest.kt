@@ -19,15 +19,18 @@ package com.android.settings.accessibility.setupwizard
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.ComponentName
 import android.content.Context
+import android.provider.Settings
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
+import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.HARDWARE
 import com.android.settings.EmptySetupWizardActivity
 import com.android.settings.accessibility.a11yservice.ui.UseServicePreference
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.items.MainSwitchItem
 import com.android.settings.accessibility.shared.dialogs.AccessibilityServiceWarningDialogFragment
 import com.android.settings.accessibility.shared.dialogs.DisableAccessibilityServiceDialogFragment
+import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
@@ -47,6 +50,7 @@ import org.mockito.kotlin.never
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowLooper
 
@@ -188,6 +192,25 @@ class AccessibilityServiceMainSwitchItemControllerTest {
         captor.firstValue.onKeyChanged(UseServicePreference.KEY, 0)
 
         verify(mockDataStore, atLeastOnce()).getBoolean(eq(UseServicePreference.KEY))
+    }
+
+    @Test
+    @Config(shadows = [SettingsShadowResources::class])
+    fun initialize_writesDefaultService() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.string.config_defaultAccessibilityService,
+            TEST_COMPONENT_NAME.flattenToString(),
+        )
+        Settings.Secure.putString(
+            context.contentResolver,
+            Settings.Secure.ACCESSIBILITY_SHORTCUT_TARGET_SERVICE,
+            null,
+        )
+
+        controller.initialize()
+
+        assertThat(a11yManager.getAccessibilityShortcutTargets(HARDWARE))
+            .containsExactly(TEST_COMPONENT_NAME.flattenToString())
     }
 
     companion object {
