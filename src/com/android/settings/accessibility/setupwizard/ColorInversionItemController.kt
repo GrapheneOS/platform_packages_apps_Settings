@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.server.accessibility.Flags
@@ -26,11 +27,14 @@ import com.google.android.setupdesign.items.Item
 class ColorInversionItemController(private val context: Context, item: Item) :
     BaseItemController<Item>(item) {
 
+    override val metricsCategory: Int = SettingsEnums.ACCESSIBILITY_COLOR_INVERSION_SETTINGS
+
     override fun bindData(item: Item) {
         item.isVisible = isAvailable()
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
+        logItemClick(activity)
         activity.supportFragmentManager
             .beginTransaction()
             .replace(R.id.fragment_container, ColorInversionSetupWizardFragment())

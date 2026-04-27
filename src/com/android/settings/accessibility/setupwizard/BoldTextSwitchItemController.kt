@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoint
@@ -28,14 +29,18 @@ import com.google.android.setupdesign.items.SwitchItem
 class BoldTextSwitchItemController(
     private val context: Context,
     item: SwitchItem,
-    private val boldTextDataStore: KeyValueStore =
-        BoldTextPreference(context, EntryPoint.SUW_VISION_SETTINGS, true).storage(context),
+    private val metadata: BoldTextPreference =
+        BoldTextPreference(context, EntryPoint.SUW_VISION_SETTINGS, true),
+    private val boldTextDataStore: KeyValueStore = metadata.storage(context),
 ) : BaseItemController<SwitchItem>(item) {
 
+    private val key = metadata.key
     private var boldTextObserver: KeyedObserver<String>? = null
 
+    override val metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY_TEXT_READING_OPTIONS
+
     override fun bindData(item: SwitchItem) {
-        item.isChecked = boldTextDataStore.getBoolean(BoldTextPreference.KEY) ?: false
+        item.isChecked = boldTextDataStore.getBoolean(key) ?: false
         item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
@@ -44,12 +49,12 @@ class BoldTextSwitchItemController(
         val observer = KeyedObserver<String> { _, _ -> bindData(targetItem) }
         boldTextObserver = observer
 
-        boldTextDataStore.addObserver(BoldTextPreference.KEY, observer, context.mainExecutor)
+        boldTextDataStore.addObserver(key, observer, context.mainExecutor)
     }
 
     override fun onStop() {
         boldTextObserver?.let {
-            boldTextDataStore.removeObserver(BoldTextPreference.KEY, it)
+            boldTextDataStore.removeObserver(key, it)
             boldTextObserver = null
         }
     }
@@ -59,6 +64,10 @@ class BoldTextSwitchItemController(
     }
 
     private fun updateDataStore(value: Boolean) {
-        boldTextDataStore.setBoolean(BoldTextPreference.KEY, value)
+        if (boldTextDataStore.getBoolean(key) == value) {
+            return
+        }
+        logItemValueChanged(key = key, value = if (value) 1 else 0)
+        boldTextDataStore.setBoolean(key, value)
     }
 }

@@ -17,6 +17,7 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.accessibilityservice.AccessibilityServiceInfo
+import android.app.settings.SettingsEnums
 import android.content.ComponentName
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -40,6 +41,7 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
 
     private lateinit var serviceInfo: AccessibilityServiceInfo
     private lateinit var descriptionText: CharSequence
+    private var metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -57,6 +59,9 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
 
         serviceInfo = info
         descriptionText = arguments?.getString(ARG_DESCRIPTION) ?: ""
+        metricsCategory =
+            arguments?.getInt(ARG_METRICS_CATEGORY, SettingsEnums.SUW_ACCESSIBILITY)
+                ?: SettingsEnums.SUW_ACCESSIBILITY
     }
 
     override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
@@ -79,6 +84,7 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
                         item,
                         childFragmentManager,
                         viewLifecycleOwner,
+                        metricsCategory,
                     ),
                 )
             }
@@ -91,6 +97,7 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
                         serviceInfo,
                         childFragmentManager,
                         viewLifecycleOwner,
+                        metricsCategory,
                     ),
                 )
             }
@@ -131,6 +138,7 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
     companion object {
         const val ARG_COMPONENT_NAME = "arg_component_name"
         const val ARG_DESCRIPTION = "arg_description"
+        const val ARG_METRICS_CATEGORY = "arg_metrics_category"
 
         /**
          * Use this factory method to create a new instance of this fragment using the provided
@@ -139,12 +147,14 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
         fun newInstance(
             componentName: ComponentName,
             description: String,
+            metricsCategory: Int,
         ): AccessibilityServiceSetupWizardFragment =
             AccessibilityServiceSetupWizardFragment().apply {
                 arguments =
                     Bundle().apply {
                         putParcelable(ARG_COMPONENT_NAME, componentName)
                         putString(ARG_DESCRIPTION, description)
+                        putInt(ARG_METRICS_CATEGORY, metricsCategory)
                     }
             }
 
@@ -153,8 +163,9 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
             containerId: Int,
             componentName: ComponentName,
             description: String,
+            metricsCategory: Int,
         ) {
-            val fragment = newInstance(componentName, description)
+            val fragment = newInstance(componentName, description, metricsCategory)
             fragmentManager
                 .beginTransaction()
                 .replace(containerId, fragment)

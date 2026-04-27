@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.TextReadingPreferenceFragment
@@ -35,6 +36,7 @@ internal class FontSizeSliderItemController(
     private val metadata: FontSizePreference,
 ) : BaseItemController<SliderItem>(item) {
 
+    private val key = metadata.key
     private val fontSizeDataStore = metadata.storage(context) as FontSizeDataStore
     private val fontSizes by lazy { fontSizeDataStore.fontSizeData.value.values }
     private val fontSizesLabel by lazy {
@@ -45,10 +47,12 @@ internal class FontSizeSliderItemController(
             .toTypedArray()
     }
     private val delegate by lazy {
-        FontSizeDelegate(fontSizeDataStore = fontSizeDataStore, dataStoreKey = KEY)
+        FontSizeDelegate(fontSizeDataStore = fontSizeDataStore, dataStoreKey = key)
     }
     val fontSizeReadingFlow: Flow<FontSize>
         get() = delegate.sizePreview
+
+    override val metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY_TEXT_READING_OPTIONS
 
     override fun bindData(item: SliderItem) {
         item.apply {
@@ -66,8 +70,12 @@ internal class FontSizeSliderItemController(
                         }
                     }
                 extraChangeListener =
-                    Slider.OnChangeListener { _, value, _ ->
-                        delegate.onValueChange(index = value.toInt())
+                    Slider.OnChangeListener { _, value, fromUser ->
+                        val intValue = value.toInt()
+                        delegate.onValueChange(index = intValue)
+                        if (fromUser && !item.isTrackingTouch) {
+                            logItemValueChanged(key = key, value = intValue)
+                        }
                     }
                 extraTouchListener =
                     object : Slider.OnSliderTouchListener {
@@ -76,7 +84,9 @@ internal class FontSizeSliderItemController(
                         }
 
                         override fun onStopTrackingTouch(slider: Slider) {
-                            delegate.onStopTrackingTouch(slider.value.toInt())
+                            val intValue = slider.value.toInt()
+                            logItemValueChanged(key = key, value = intValue)
+                            delegate.onStopTrackingTouch(intValue)
                         }
                     }
             }
@@ -86,8 +96,6 @@ internal class FontSizeSliderItemController(
     override fun onItemSelected(activity: FragmentActivity) {}
 
     companion object {
-        const val KEY = "font_size"
-
         /** Creates a new instance of [FontSizeSliderItemController]. */
         @JvmStatic
         fun create(context: Context, item: SliderItem): FontSizeSliderItemController {

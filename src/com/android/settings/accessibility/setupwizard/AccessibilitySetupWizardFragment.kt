@@ -42,30 +42,16 @@ class AccessibilitySetupWizardFragment : BaseSetupWizardFragment() {
     override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
         buildMap {
             val context = requireContext()
-            val screenReaderCompString =
-                context.getString(com.android.internal.R.string.config_defaultAccessibilityService)
             findItem<RestrictedItem>(adapter, R.id.screen_reader_in_suw)?.let {
                 put(
                     R.id.screen_reader_in_suw,
-                    AccessibilityServiceItemController(
-                        context,
-                        it,
-                        screenReaderCompString,
-                        viewModel.screenReaderData,
-                    ),
+                    ScreenReaderServiceItemController(context, it, viewModel),
                 )
             }
-            val selectToSpeakCompString =
-                context.getString(com.android.internal.R.string.config_defaultSelectToSpeakService)
             findItem<RestrictedItem>(adapter, R.id.select_to_speak_in_suw)?.let {
                 put(
                     R.id.select_to_speak_in_suw,
-                    AccessibilityServiceItemController(
-                        context,
-                        it,
-                        selectToSpeakCompString,
-                        viewModel.selectToSpeakData,
-                    ),
+                    SelectToSpeakServiceItemController(context, it, viewModel),
                 )
             }
             findItem<Item>(adapter, R.id.text_reading_options_in_suw)?.let {

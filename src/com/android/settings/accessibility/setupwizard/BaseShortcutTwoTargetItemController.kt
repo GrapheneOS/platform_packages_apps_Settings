@@ -54,6 +54,9 @@ abstract class BaseShortcutTwoTargetItemController(
     private var shortcutObserver: KeyedObserver<String>? = null
     protected abstract val key: String
 
+    override val metricsCategory: Int
+        get() = metadata.metricsCategory
+
     override fun bindData(item: TwoTargetItem) {
         item.title = metadata.getPreferenceTitle(context)
         item.summary = metadata.getSummary(context)
@@ -85,6 +88,7 @@ abstract class BaseShortcutTwoTargetItemController(
     fun writeToDataStore(enabled: Boolean) {
         if (dataStore.getBoolean(key) != enabled) {
             dataStore.setBoolean(key, enabled)
+            logItemValueChanged(key = key, value = if (enabled) 1 else 0)
         }
     }
 
@@ -99,6 +103,7 @@ abstract class BaseShortcutTwoTargetItemController(
             metricsCategory = metadata.metricsCategory,
             target = metadata.componentName,
         )
+        logItemClick(activity)
     }
 
     open fun onSettingsClicked(activity: FragmentActivity) {

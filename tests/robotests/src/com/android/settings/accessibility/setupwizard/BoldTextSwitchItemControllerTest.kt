@@ -48,7 +48,7 @@ class BoldTextSwitchItemControllerTest {
     private val mockDataStore = mock<KeyValueStore>()
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val controller: BoldTextSwitchItemController by lazy {
-        BoldTextSwitchItemController(context, mockSwitchItem, mockDataStore)
+        BoldTextSwitchItemController(context, mockSwitchItem, boldTextDataStore = mockDataStore)
     }
 
     @Test

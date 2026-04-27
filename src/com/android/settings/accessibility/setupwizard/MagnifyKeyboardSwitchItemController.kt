@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.screenmagnification.ui.MagnifyKeyboardSwitchPreference
@@ -33,6 +34,8 @@ class MagnifyKeyboardSwitchItemController(
 
     private val magnifyKeyboardMetadata = MagnifyKeyboardSwitchPreference()
     private var magnifyKeyboardObserver: KeyedObserver<String>? = null
+
+    override val metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_MAGNIFICATION
 
     override fun bindData(item: SwitchItem) {
         item.isChecked =
@@ -65,6 +68,10 @@ class MagnifyKeyboardSwitchItemController(
     }
 
     private fun updateDataStore(value: Boolean) {
+        if (magnifyKeyboardDataStore.getBoolean(MagnifyKeyboardSwitchPreference.KEY) == value) {
+            return
+        }
+        logItemValueChanged(key = MagnifyKeyboardSwitchPreference.KEY, value = if (value) 1 else 0)
         magnifyKeyboardDataStore.setBoolean(MagnifyKeyboardSwitchPreference.KEY, value)
     }
 }

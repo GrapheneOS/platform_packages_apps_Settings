@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.TextReadingPreferenceFragment
@@ -34,12 +35,15 @@ internal class DisplaySizeSliderItemController(
     private val metadata: DisplaySizePreference,
 ) : BaseItemController<SliderItem>(item) {
 
+    private val key = metadata.key
     private val displaySizeDataStore = metadata.storage(context) as DisplaySizeDataStore
     private val delegate by lazy {
-        DisplaySizeDelegate(displaySizeDataStore = displaySizeDataStore, dataStoreKey = KEY)
+        DisplaySizeDelegate(displaySizeDataStore = displaySizeDataStore, dataStoreKey = key)
     }
     val displaySizeReadingFlow: Flow<DisplaySize>
         get() = delegate.sizePreview
+
+    override val metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY_TEXT_READING_OPTIONS
 
     override fun bindData(item: SliderItem) {
         item.apply {
@@ -52,8 +56,12 @@ internal class DisplaySizeSliderItemController(
                     sliderIncrement = getIncrementStep(context)
                     sliderValue = delegate.sizePreview.value.currentIndex
                     extraChangeListener =
-                        Slider.OnChangeListener { _, value, _ ->
-                            delegate.onValueChange(index = value.toInt())
+                        Slider.OnChangeListener { _, value, fromUser ->
+                            val intValue = value.toInt()
+                            delegate.onValueChange(index = intValue)
+                            if (fromUser && !item.isTrackingTouch) {
+                                logItemValueChanged(key = key, value = intValue)
+                            }
                         }
                     extraTouchListener =
                         object : Slider.OnSliderTouchListener {
@@ -62,7 +70,9 @@ internal class DisplaySizeSliderItemController(
                             }
 
                             override fun onStopTrackingTouch(slider: Slider) {
-                                delegate.onStopTrackingTouch(slider.value.toInt())
+                                val intValue = slider.value.toInt()
+                                logItemValueChanged(key = key, value = intValue)
+                                delegate.onStopTrackingTouch(intValue)
                             }
                         }
                 } else {
@@ -81,8 +91,6 @@ internal class DisplaySizeSliderItemController(
     override fun onItemSelected(activity: FragmentActivity) {}
 
     companion object {
-        const val KEY = "display_size"
-
         /** Creates a new instance of [DisplaySizeSliderItemController]. */
         @JvmStatic
         fun create(context: Context, item: SliderItem): DisplaySizeSliderItemController {

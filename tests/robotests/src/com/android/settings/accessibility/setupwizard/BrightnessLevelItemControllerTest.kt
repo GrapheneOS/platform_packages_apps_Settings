@@ -74,7 +74,12 @@ class BrightnessLevelItemControllerTest {
                 on { display } doReturn mockDisplay
                 on { getSystemService(DisplayManager::class.java) } doReturn mockDisplayManager
             }
-            controller = BrightnessLevelItemController(spyActivity, item, mockDataStore)
+            controller =
+                BrightnessLevelItemController(
+                    spyActivity,
+                    item,
+                    brightnessLevelDataStore = mockDataStore,
+                )
         }
     }
 

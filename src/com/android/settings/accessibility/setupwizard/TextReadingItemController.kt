@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.google.android.setupdesign.items.Item
@@ -23,9 +24,12 @@ import com.google.android.setupdesign.items.Item
 /** Controller for the TextReading item in the Accessibility Setup Wizard. */
 class TextReadingItemController(item: Item) : BaseItemController<Item>(item) {
 
+    override val metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY_TEXT_READING_OPTIONS
+
     override fun bindData(item: Item) {}
 
     override fun onItemSelected(activity: FragmentActivity) {
+        logItemClick(activity)
         activity.supportFragmentManager
             .beginTransaction()
             .replace(R.id.fragment_container, TextReadingSetupWizardFragment())

@@ -102,6 +102,7 @@ class AccessibilityServiceSetupWizardFragmentTest {
                 TEST_COMPONENT_NAME,
             )
             putString(AccessibilityServiceSetupWizardFragment.ARG_DESCRIPTION, TEST_SUMMARY)
+            putInt(AccessibilityServiceSetupWizardFragment.ARG_METRICS_CATEGORY, 0)
         }
 
     private fun AccessibilityServiceSetupWizardFragment.findGlifLayout(): GlifLayout =

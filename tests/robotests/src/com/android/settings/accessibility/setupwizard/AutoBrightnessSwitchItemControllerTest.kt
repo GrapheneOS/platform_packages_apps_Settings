@@ -55,7 +55,12 @@ class AutoBrightnessSwitchItemControllerTest {
 
     @Before
     fun setUp() {
-        controller = AutoBrightnessSwitchItemController(context, item, mockDataStore)
+        controller =
+            AutoBrightnessSwitchItemController(
+                context,
+                item,
+                autoBrightnessDataStore = mockDataStore,
+            )
     }
 
     @Test

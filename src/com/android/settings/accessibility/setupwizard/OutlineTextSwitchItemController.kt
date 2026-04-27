@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.TextReadingPreferenceFragment
@@ -28,19 +29,22 @@ import com.google.android.setupdesign.items.SwitchItem
 class OutlineTextSwitchItemController(
     private val context: Context,
     item: SwitchItem,
-    private val outlineTextDataStore: KeyValueStore =
+    private val metadata: OutlineTextPreference =
         OutlineTextPreference(
-                context,
-                TextReadingPreferenceFragment.EntryPoint.SUW_VISION_SETTINGS,
-                true,
-            )
-            .storage(context),
+            context,
+            TextReadingPreferenceFragment.EntryPoint.SUW_VISION_SETTINGS,
+            true,
+        ),
+    private val outlineTextDataStore: KeyValueStore = metadata.storage(context),
 ) : BaseItemController<SwitchItem>(item) {
 
+    private val key = metadata.key
     private var outlineTextObserver: KeyedObserver<String>? = null
 
+    override val metricsCategory: Int = SettingsEnums.SUW_ACCESSIBILITY_TEXT_READING_OPTIONS
+
     override fun bindData(item: SwitchItem) {
-        item.isChecked = outlineTextDataStore.getBoolean(OutlineTextPreference.KEY) ?: false
+        item.isChecked = outlineTextDataStore.getBoolean(key) ?: false
         item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
@@ -49,12 +53,12 @@ class OutlineTextSwitchItemController(
         val observer = KeyedObserver<String> { _, _ -> bindData(targetItem) }
         outlineTextObserver = observer
 
-        outlineTextDataStore.addObserver(OutlineTextPreference.KEY, observer, context.mainExecutor)
+        outlineTextDataStore.addObserver(key, observer, context.mainExecutor)
     }
 
     override fun onStop() {
         outlineTextObserver?.let {
-            outlineTextDataStore.removeObserver(OutlineTextPreference.KEY, it)
+            outlineTextDataStore.removeObserver(key, it)
             outlineTextObserver = null
         }
     }
@@ -64,6 +68,10 @@ class OutlineTextSwitchItemController(
     }
 
     private fun updateDataStore(value: Boolean) {
-        outlineTextDataStore.setBoolean(OutlineTextPreference.KEY, value)
+        if (outlineTextDataStore.getBoolean(key) == value) {
+            return
+        }
+        logItemValueChanged(key = key, value = if (value) 1 else 0)
+        outlineTextDataStore.setBoolean(key, value)
     }
 }

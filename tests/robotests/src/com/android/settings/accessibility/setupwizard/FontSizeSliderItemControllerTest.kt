@@ -91,7 +91,7 @@ class FontSizeSliderItemControllerTest {
         ShadowLooper.idleMainLooper()
         triggerFrame()
 
-        assertThat(dataStore.getInt(FontSizeSliderItemController.KEY)).isEqualTo(2)
+        assertThat(dataStore.getInt(metadata.key)).isEqualTo(2)
     }
 
     @Test
@@ -105,7 +105,7 @@ class FontSizeSliderItemControllerTest {
         ShadowLooper.idleMainLooper()
         triggerFrame()
 
-        assertThat(dataStore.getInt(FontSizeSliderItemController.KEY)).isNotEqualTo(3f)
+        assertThat(dataStore.getInt(metadata.key)).isNotEqualTo(3f)
     }
 
     @Test
@@ -119,7 +119,7 @@ class FontSizeSliderItemControllerTest {
         ShadowLooper.idleMainLooper()
         triggerFrame()
 
-        assertThat(dataStore.getInt(FontSizeSliderItemController.KEY)).isEqualTo(4)
+        assertThat(dataStore.getInt(metadata.key)).isEqualTo(4)
     }
 
     private fun triggerFrame() {
