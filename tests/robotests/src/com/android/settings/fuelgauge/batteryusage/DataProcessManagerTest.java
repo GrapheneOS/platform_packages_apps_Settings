@@ -19,6 +19,8 @@ package com.android.settings.fuelgauge.batteryusage;
 import static androidx.lifecycle.Lifecycle.Event.ON_RESUME;
 import static androidx.lifecycle.Lifecycle.Event.ON_STOP;
 
+import static com.android.settings.fuelgauge.batteryusage.BatteryHistEntry.KEY_TIMESTAMP;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
@@ -617,13 +619,10 @@ public final class DataProcessManagerTest {
         final List<Long> expectedDailyTimestamps =
                 List.of(
                         1640973600000L,     // 2022-01-01 02:00:00
-                        1640984400000L);    // 2022-01-01 05:00:00
-        final List<Integer> expectedDailyLevels = List.of(80, 20);
-        final List<List<Long>> expectedHourlyTimestamps = List.of(List.of(
-                1640973600000L,     // 2022-01-01 02:00:00
-                1640980800000L,     // 2022-01-01 04:00:00
-                1640984400000L));   // 2022-01-01 05:00:00
-        final List<List<Integer>> expectedHourlyLevels = List.of(List.of(80, 40, 20));
+                        1640980800000L);    // 2022-01-01 04:00:00
+        final List<Integer> expectedDailyLevels = List.of(80, -1);
+        final List<List<Long>> expectedHourlyTimestamps = List.of(expectedDailyTimestamps);
+        final List<List<Integer>> expectedHourlyLevels = List.of(expectedDailyLevels);
         verifyExpectedBatteryLevelData(
                 resultData,
                 expectedDailyTimestamps,
@@ -656,6 +655,7 @@ public final class DataProcessManagerTest {
         for (int index = 0; index < timestamps.length; index++) {
             final Map<String, BatteryHistEntry> entryMap = new HashMap<>();
             final ContentValues values = getContentValuesWithBatteryLevel(levels[index]);
+            values.put(KEY_TIMESTAMP, timestamps[index]);
             final BatteryHistEntry entry = new BatteryHistEntry(values);
             entryMap.put(FAKE_ENTRY_KEY, entry);
             batteryHistoryMap.put(timestamps[index], entryMap);

@@ -33,7 +33,6 @@ import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 
 import java.util.ArrayList;
 import java.util.Calendar;
-import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -654,15 +653,8 @@ public class DataProcessManager {
             // 1) earlier than the latest completed period job (startTimestamp)
             // 2) later than current scheduled even-hour job (lastEvenHourTimestamp).
             final long lastEvenHourTimestamp = TimestampUtils.getLastEvenHourTimestamp(currentTime);
-            final Set<Long> batteryHistMapKeySet = processedBatteryHistoryMap.keySet();
-            final long minTimestamp = Collections.min(batteryHistMapKeySet);
-            final long maxTimestamp = Collections.max(batteryHistMapKeySet);
-            if (minTimestamp < startTimestamp) {
-                processedBatteryHistoryMap.remove(minTimestamp);
-            }
-            if (maxTimestamp > lastEvenHourTimestamp) {
-                processedBatteryHistoryMap.remove(maxTimestamp);
-            }
+            processedBatteryHistoryMap.keySet().removeIf(
+                    timestamp -> timestamp < startTimestamp || timestamp > lastEvenHourTimestamp);
         }
         // Wrap and processed history map into easy-to-use format for UI rendering.
         final BatteryLevelData batteryLevelData =
