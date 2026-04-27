@@ -21,6 +21,7 @@ import static com.google.common.truth.Truth.assertThat;
 import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.ImageView;
 
 import androidx.annotation.NonNull;
@@ -99,6 +100,23 @@ public class ShortcutOptionPreferenceTest {
         PreferenceExtKt.inflateViewHolder(mShortcutOptionPreference);
 
         assertThat(onBindListener.isOnBindListenerCalled()).isTrue();
+    }
+
+    @Test
+    public void bindViewHolder_summaryShouldBeFocusableButUnfocusableForTalkBack() {
+        mShortcutOptionPreference.setSummary("summary");
+        mShortcutOptionPreference.onBindViewHolder(mViewHolder);
+
+        View summaryView = mViewHolder.findViewById(android.R.id.summary);
+
+        assertThat(summaryView).isNotNull();
+        assertThat(summaryView.isFocusable()).isTrue();
+
+        AccessibilityNodeInfo info = summaryView.createAccessibilityNodeInfo();
+
+        assertThat(info.isFocusable()).isFalse();
+        assertThat(info.getActionList().contains(
+                AccessibilityNodeInfo.AccessibilityAction.ACTION_FOCUS)).isFalse();
     }
 
     static class TestOnBindListener implements ShortcutOptionPreference.OnBindListener {
