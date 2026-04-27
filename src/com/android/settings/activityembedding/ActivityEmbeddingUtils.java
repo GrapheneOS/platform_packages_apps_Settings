@@ -83,6 +83,14 @@ public class ActivityEmbeddingUtils {
     }
 
     /**
+     * Get the maximum dp width of the primary pane of the activity embedding split.
+     */
+    public static int getPrimaryPaneMaxWidthDp(Context context) {
+        return context.getResources().getInteger(
+                R.integer.config_activity_embed_primary_pane_max_width_dp);
+    }
+
+    /**
      * Returns {@code true} to indicate that Settings app support the Activity Embedding feature on
      * this device. Returns {@code false}, otherwise.
      */

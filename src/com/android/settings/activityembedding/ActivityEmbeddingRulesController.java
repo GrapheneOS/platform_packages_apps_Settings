@@ -16,23 +16,28 @@
 
 package com.android.settings.activityembedding;
 
+import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.Rect;
 import android.util.FeatureFlagUtils;
 import android.util.Log;
 
+import androidx.annotation.VisibleForTesting;
 import androidx.window.embedding.ActivityFilter;
 import androidx.window.embedding.ActivityRule;
 import androidx.window.embedding.EmbeddingAspectRatio;
 import androidx.window.embedding.RuleController;
 import androidx.window.embedding.SplitAttributes;
+import androidx.window.embedding.SplitController;
 import androidx.window.embedding.SplitPairFilter;
 import androidx.window.embedding.SplitPairRule;
 import androidx.window.embedding.SplitPlaceholderRule;
 import androidx.window.embedding.SplitRule;
+import androidx.window.WindowSdkExtensions;
 
 import com.android.settings.R;
 import com.android.settings.Settings;
@@ -87,6 +92,10 @@ public class ActivityEmbeddingRulesController {
         registerHomepagePlaceholderRule();
 
         registerAlwaysExpandRule();
+
+        if (ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(mContext)) {
+            registerSplitAttributesCalculator();
+        }
     }
 
     /** Register a SplitPairRule for 2-pane. */
@@ -310,6 +319,69 @@ public class ActivityEmbeddingRulesController {
         ActivityRule activityRule = new ActivityRule.Builder(activityFilters).setAlwaysExpand(true)
                 .build();
         mRuleController.addRule(activityRule);
+    }
+
+    @SuppressLint("RequiresWindowSdk")
+    private void registerSplitAttributesCalculator() {
+        // SplitController requires a window SDK extension level of 2 or higher.
+        if (WindowSdkExtensions.getInstance().getExtensionVersion() < 2) {
+            return;
+        }
+
+        // If the max primary pane width is not set with value of 0, then we don't need to set a
+        // split attributes calculator.
+        int maxPrimaryPaneWidthDp = ActivityEmbeddingUtils.getPrimaryPaneMaxWidthDp(mContext);
+        if (maxPrimaryPaneWidthDp == 0) {
+            return;
+        }
+
+        SplitController.getInstance(mContext).setSplitAttributesCalculator(params -> {
+            Rect bounds = params.getParentWindowMetrics().getBounds();
+            float density = mContext.getResources().getDisplayMetrics().density;
+            float windowWidthDp = bounds.width() / density;
+            float defaultRatio = ActivityEmbeddingUtils.getSplitRatio(mContext);
+
+            return calculateSplitAttributes(
+                    params.getDefaultSplitAttributes(),
+                    params.areDefaultConstraintsSatisfied(),
+                    windowWidthDp,
+                    defaultRatio,
+                    maxPrimaryPaneWidthDp);
+        });
+    }
+
+    @VisibleForTesting
+    SplitAttributes calculateSplitAttributes(
+            SplitAttributes defaultAttributes,
+            boolean areDefaultConstraintsSatisfied,
+            float windowWidthDp,
+            float defaultRatio,
+            int maxPrimaryPaneWidthDp) {
+
+        if (!areDefaultConstraintsSatisfied) {
+            return new SplitAttributes.Builder(defaultAttributes)
+                    .setSplitType(SplitAttributes.SplitType.SPLIT_TYPE_EXPAND)
+                    .build();
+        }
+
+        float expectedRatio = defaultRatio;
+        float primaryPaneWidthDp = windowWidthDp * defaultRatio;
+        if (primaryPaneWidthDp > maxPrimaryPaneWidthDp) {
+            expectedRatio = maxPrimaryPaneWidthDp / windowWidthDp;
+        }
+
+        // SplitAttributes requires the ratio to be strictly in the range (0.0, 1.0).
+        // If the ratio is outside this range (e.g., due to rounding errors or extreme bounds),
+        // fall back to expand containers.
+        if (expectedRatio <= 0.0f || expectedRatio >= 1.0f) {
+            return new SplitAttributes.Builder(defaultAttributes)
+                    .setSplitType(SplitAttributes.SplitType.SPLIT_TYPE_EXPAND)
+                    .build();
+        }
+
+        return new SplitAttributes.Builder(defaultAttributes)
+                .setSplitType(SplitAttributes.SplitType.ratio(expectedRatio))
+                .build();
     }
 
     private static void addActivityFilter(Set<ActivityFilter> activityFilters, Intent intent) {
