@@ -733,7 +733,7 @@
     <string name="sim_lock_settings_purpose" translatable="false">Allows users to manage the SIM card lock settings, including enabling or disabling the SIM PIN and changing the PIN code.</string>
     <!-- Date and Time Settings screen begin -->
     <string name="date_time_settings_purpose"  translatable="false">Allows users to manage the device\'s date, time, and time zone settings. This includes configuring automatic date, time, and time zone detection; manually setting the date, time, and time zone; configuring if location should be used to determine the time zone; and choosing between 12-hour and 24-hour time formats. Users can also configure whether to receive notifications for time zone changes or upcoming scheduled clock changes, such as Daylight Saving Time.</string>
-    <string name="auto_date_time_purpose" translatable="false">Controls the user\’s ability to automatically set the date and time based on network and wireless signals.</string>
+    <string name="auto_date_time_purpose" translatable="false">Controls the user\'s ability to automatically set the date and time based on network and wireless signals.</string>
     <string name="manual_date_purpose" translatable="false">Allows users to get and manually set the current date.</string>
     <string name="manual_date_precondition" translatable="false">Cannot set date manually when automatic date and time detection is enabled.</string>
     <string name="manual_time_purpose" translatable="false">Allows users to get and manually set the current time.</string>
@@ -742,6 +742,19 @@
     <string name="failed_to_update_time_configuration" translatable="false">Failed to update time configuration.</string>
     <string name="failed_to_set_date" translatable="false">Failed to set date.</string>
     <string name="failed_to_set_time" translatable="false">Failed to set time.</string>
+    <string name="auto_time_zone_purpose" translatable="false">Controls the user\'s ability to automatically set the time zone based on network and wireless signals.</string>
+    <string name="time_zone_purpose" translatable="false">Allows users to manually set the time zone.</string>
+    <string name="manual_time_zone_precondition" translatable="false">Cannot set time zone manually when automatic time zone detection is enabled.</string>
+    <string name="time_zone_id_precondition" translatable="false">Invalid time zone ID.</string>
+    <string name="time_zone_type_description" translatable="false">Options for the manual time zone.</string>
+    <string name="time_format_purpose" translatable="false">Sets the time display format: Automatic (based on app language), 12-hour, or 24-hour.</string>
+    <string name="time_format_value_precondition" translatable="false">Invalid value. Must be \'automatic\', \'12\', or \'24\'.</string>
+    <string name="time_format_type_description" translatable="false">Options for the time display format.</string>
+    <string name="failed_to_update_time_zone_configuration" translatable="false">Failed to update time zone configuration.</string>
+    <string name="failed_to_set_time_zone" translatable="false">Failed to set time zone.</string>
+    <string name="geo_time_zone_detection_not_supported_precondition" translatable="false">Location time zone detection is not supported.</string>
+    <string name="use_location_time_zone_purpose" translatable="false">Whether to use location for time zone detection.</string>
+    <string name="use_location_time_zone_precondition" translatable="false">Cannot set use location for time zone detection when automatic time zone detection is disabled or location time zone detection is not supported.</string>
     <!-- Date and Time Settings screen end -->
     <!-- Device unlock settings screens start -->
     <string name="device_unlock_pref_screen_purpose" translatable="false">Allows users to manage their screen lock settings. This includes setting or modifying their device credential, like a PIN or password, as well as managing their biometrics and other authenticators, like watches, and related preferences for each of these modalities.</string>
