@@ -58,60 +58,45 @@ import org.robolectric.shadows.ShadowSystemProperties
 @RunWith(AndroidJUnit4::class)
 class UserAspectRatioAppApiScreenTest {
 
-    @JvmField
-    @Rule
-    val mockitoRule: MockitoRule = MockitoJUnit.rule()
-    @get:Rule
-    val setFlagsRule = SetFlagsRule()
-    @Spy
-    private val context: Context = ApplicationProvider.getApplicationContext()
+    @JvmField @Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
+    @Spy private val context: Context = ApplicationProvider.getApplicationContext()
+    @Spy private val resources: Resources = context.resources
 
     private lateinit var tester: ApiTester
     private val packageManager = mock<PackageManager>()
 
-    @Mock
-    private lateinit var resources: Resources
-    @Mock
-    private lateinit var launcherApps: LauncherApps
-    @Mock
-    private lateinit var launcherActivities: List<LauncherActivityInfo>
+    @Mock private lateinit var launcherApps: LauncherApps
+    @Mock private lateinit var launcherActivities: List<LauncherActivityInfo>
 
     @Before
     fun setUp() {
         whenever(context.resources).thenReturn(resources)
-        whenever(resources.getStringArray(anyInt())).thenReturn(emptyArray())
+        doReturn(emptyArray<String>()).`when`(resources).getStringArray(anyInt())
         whenever(
-            resources.getBoolean(
-                com.android.internal.R.bool.config_appCompatUserAppAspectRatioSettingsIsEnabled
+                resources.getBoolean(
+                    com.android.internal.R.bool.config_appCompatUserAppAspectRatioSettingsIsEnabled
+                )
             )
-        ).thenReturn(true)
-        whenever(
-            resources.getStringArray(R.array.config_userAspectRatioOverrideEntries)
-        ).thenReturn(arrayOf("App default"))
-        whenever(
-            resources.getIntArray(R.array.config_userAspectRatioOverrideValues)
-        ).thenReturn(intArrayOf(PackageManager.USER_MIN_ASPECT_RATIO_UNSET))
+            .thenReturn(true)
+        whenever(resources.getStringArray(R.array.config_userAspectRatioOverrideEntries))
+            .thenReturn(arrayOf("App default"))
+        whenever(resources.getIntArray(R.array.config_userAspectRatioOverrideValues))
+            .thenReturn(intArrayOf(PackageManager.USER_MIN_ASPECT_RATIO_UNSET))
         whenever(context.getSystemService(Context.LAUNCHER_APPS_SERVICE)).thenReturn(launcherApps)
         whenever(context.getSystemService(LauncherApps::class.java)).thenReturn(launcherApps)
         whenever(launcherApps.getActivityList(anyString(), any())).thenReturn(launcherActivities)
         whenever(context.packageManager).thenReturn(packageManager)
 
         packageManager.stub {
-            on {
-                getInstalledApplicationsAsUser(
-                    any<ApplicationInfoFlags>(),
-                    anyInt()
-                )
-            } doReturn listOf(APP_INFO)
-            on {
-                getApplicationInfo(anyString(), anyInt())
-            } doReturn APP_INFO
+            on { getInstalledApplicationsAsUser(any<ApplicationInfoFlags>(), anyInt()) } doReturn
+                listOf(APP_INFO)
+            on { getApplicationInfo(anyString(), anyInt()) } doReturn APP_INFO
 
             // UserAspectRatioManager checks manifest properties.
             // Throwing NameNotFoundException simulates the property being absent.
-            on {
-                getProperty(anyString(), anyString())
-            } doThrow PackageManager.NameNotFoundException()
+            on { getProperty(anyString(), anyString()) } doThrow
+                PackageManager.NameNotFoundException()
         }
 
         tester = ApiTester(UserAspectRatioAppApiScreen(), context)
@@ -138,10 +123,11 @@ class UserAspectRatioAppApiScreenTest {
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getLaunchIntent_featureDisabled_throwsException() {
         whenever(
-            resources.getBoolean(
-                com.android.internal.R.bool.config_appCompatUserAppAspectRatioSettingsIsEnabled
+                resources.getBoolean(
+                    com.android.internal.R.bool.config_appCompatUserAppAspectRatioSettingsIsEnabled
+                )
             )
-        ).thenReturn(false)
+            .thenReturn(false)
 
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to PACKAGE_NAME))
         assertThrows(FailedPreconditionException::class.java) { tester.getLaunchIntent() }
@@ -177,10 +163,11 @@ class UserAspectRatioAppApiScreenTest {
 
     private companion object {
         const val PACKAGE_NAME = "com.abc.test"
-        val APP_INFO = ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-            flags = ApplicationInfo.FLAG_INSTALLED
-            enabled = true
-        }
+        val APP_INFO =
+            ApplicationInfo().apply {
+                packageName = PACKAGE_NAME
+                flags = ApplicationInfo.FLAG_INSTALLED
+                enabled = true
+            }
     }
 }

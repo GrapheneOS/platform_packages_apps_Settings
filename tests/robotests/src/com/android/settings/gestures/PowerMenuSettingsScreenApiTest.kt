@@ -30,7 +30,6 @@ import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.HardwareUnsupportedException
 import com.android.settings.testutils2.InvalidPreferenceException
 import com.android.settingslib.datastore.SettingsGlobalStore
-import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import com.google.common.truth.Truth.assertThat
 import com.google.common.truth.Truth.assertWithMessage
 import kotlin.test.assertFailsWith
@@ -79,7 +78,8 @@ class PowerMenuSettingsScreenApiTest {
         setLongPressPowerSettingAvailability(false)
 
         val failure = assertFailsWith<HardwareUnsupportedException> { apiTester.getLaunchIntent() }
-        assertThat(failure.reason)
+        assertThat(failure)
+            .hasMessageThat()
             .isEqualTo(
                 "This device does not support setting the power button to open assistant on long press"
             )
@@ -93,7 +93,8 @@ class PowerMenuSettingsScreenApiTest {
             assertFailsWith<HardwareUnsupportedException> {
                 apiTester.get<LongPressPowerActions>(CATEGORY_PREFERENCE_KEY)
             }
-        assertThat(failure.reason)
+        assertThat(failure)
+            .hasMessageThat()
             .isEqualTo(
                 "This device does not support setting the power button to open assistant on long press"
             )
@@ -107,7 +108,8 @@ class PowerMenuSettingsScreenApiTest {
             assertFailsWith<HardwareUnsupportedException> {
                 apiTester.get<Int>(SENSITIVITY_PREFERENCE_KEY)
             }
-        assertThat(failure.reason)
+        assertThat(failure)
+            .hasMessageThat()
             .isEqualTo(
                 "This device does not support setting the power button to open assistant on long press"
             )
@@ -162,7 +164,8 @@ class PowerMenuSettingsScreenApiTest {
             assertFailsWith<InvalidPreferenceException> {
                 apiTester.get<Int>(SENSITIVITY_PREFERENCE_KEY)
             }
-        assertThat(failure.reason)
+        assertThat(failure)
+            .hasMessageThat()
             .isEqualTo(
                 "The device is currently set to launch the Power Menu on long press of the power button"
             )
@@ -180,7 +183,8 @@ class PowerMenuSettingsScreenApiTest {
                 apiTester.get<Int>(SENSITIVITY_PREFERENCE_KEY)
             }
 
-        assertThat(failure.reason)
+        assertThat(failure)
+            .hasMessageThat()
             .isEqualTo(
                 "The device does not support setting alternative sensitivities for long pressing power button for Assistant"
             )
@@ -198,7 +202,8 @@ class PowerMenuSettingsScreenApiTest {
                 apiTester.get<Int>(SENSITIVITY_PREFERENCE_KEY)
             }
 
-        assertThat(failure.reason)
+        assertThat(failure)
+            .hasMessageThat()
             .isEqualTo(
                 "The device does not support setting alternative sensitivities for long pressing power button for Assistant"
             )
@@ -250,8 +255,7 @@ class PowerMenuSettingsScreenApiTest {
 
         PowerMenuSettingsUtils.setLongPressPowerForAssistant(context)
 
-        assertThat(apiTester.get<Int>(SENSITIVITY_PREFERENCE_KEY))
-            .isEqualTo(defaultDuration)
+        assertThat(apiTester.get<Int>(SENSITIVITY_PREFERENCE_KEY)).isEqualTo(defaultDuration)
     }
 
     @Test

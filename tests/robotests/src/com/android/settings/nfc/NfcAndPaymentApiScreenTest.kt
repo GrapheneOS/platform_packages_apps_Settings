@@ -98,7 +98,7 @@ class NfcAndPaymentApiScreenTest {
             assertFailsWith<HardwareUnsupportedException> {
                 tester.get<AnyBoolean>(NfcAndPaymentApiScreen.PREFERENCE_KEY_USE_NFC)
             }
-        assertThat(e.reason).contains(context.getString(R.string.use_nfc_unavailable))
+        assertThat(e).hasMessageThat().contains(context.getString(R.string.use_nfc_unavailable))
     }
 
     @Test
@@ -154,7 +154,8 @@ class NfcAndPaymentApiScreenTest {
             assertFailsWith<HardwareUnsupportedException> {
                 tester.get<AnyBoolean>(NfcAndPaymentApiScreen.PREFERENCE_KEY_SECURE_NFC)
             }
-        assertThat(e.reason)
+        assertThat(e)
+            .hasMessageThat()
             .contains(context.getString(R.string.require_device_unlock_for_nfc_unavailable))
     }
 

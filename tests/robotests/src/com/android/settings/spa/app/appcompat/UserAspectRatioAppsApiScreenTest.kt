@@ -31,7 +31,6 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.Mock
 import org.mockito.Mockito.`when` as whenever
 import org.mockito.Spy
 import org.mockito.junit.MockitoJUnit
@@ -42,8 +41,7 @@ class UserAspectRatioAppsApiScreenTest {
     @JvmField @Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
     @get:Rule val setFlagsRule = SetFlagsRule()
     @Spy private var context: Context = ApplicationProvider.getApplicationContext()
-
-    @Mock private lateinit var resources: Resources
+    @Spy private var resources: Resources = context.resources
 
     private lateinit var tester: ApiTester
 

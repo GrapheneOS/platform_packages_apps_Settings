@@ -83,7 +83,7 @@ class DisplayApiScreenTest {
     fun getLaunchIntent_topLevelDisplayNotAvailable_fails() {
         setShowTopLevelDisplaySettings(false)
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
-        assertThat(failure.reason).contains("does not support")
+        assertThat(failure).hasMessageThat().contains("does not support")
     }
 
     @Test

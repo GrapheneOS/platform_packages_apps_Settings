@@ -93,7 +93,7 @@ class HdrBrightnessApiScreenTest {
     fun getLaunchIntent_hardwareUnsupported_fails() {
         disableHdrSupport()
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
-        assertThat(failure.reason).contains("not supported")
+        assertThat(failure).hasMessageThat().contains("not supported")
     }
 
     @Test
@@ -115,7 +115,7 @@ class HdrBrightnessApiScreenTest {
             assertFailsWith<HardwareUnsupportedException> {
                 tester.get<Boolean>(HDR_BRIGHTNESS_ENABLED_KEY)
             }
-        assertThat(failure.reason).contains("not supported")
+        assertThat(failure).hasMessageThat().contains("not supported")
     }
 
     @Test
@@ -137,7 +137,7 @@ class HdrBrightnessApiScreenTest {
             assertFailsWith<HardwareUnsupportedException> {
                 tester.set(HDR_BRIGHTNESS_ENABLED_KEY, false)
             }
-        assertThat(failure.reason).contains("not supported")
+        assertThat(failure).hasMessageThat().contains("not supported")
         assertThat(getHdrBrightnessEnabledSettingsValue()).isEqualTo(ON)
     }
 
@@ -173,7 +173,7 @@ class HdrBrightnessApiScreenTest {
             assertFailsWith<HardwareUnsupportedException> {
                 tester.get<Int>(HDR_BRIGHTNESS_BOOST_LEVEL_KEY)
             }
-        assertThat(failure.reason).contains("not supported")
+        assertThat(failure).hasMessageThat().contains("not supported")
     }
 
     @Test
@@ -183,7 +183,7 @@ class HdrBrightnessApiScreenTest {
             assertFailsWith<InvalidPreferenceException> {
                 tester.get<Int>(HDR_BRIGHTNESS_BOOST_LEVEL_KEY)
             }
-        assertThat(failure.reason).contains("is disabled")
+        assertThat(failure).hasMessageThat().contains("is disabled")
     }
 
     @Test
@@ -210,7 +210,7 @@ class HdrBrightnessApiScreenTest {
             assertFailsWith<HardwareUnsupportedException> {
                 tester.set(HDR_BRIGHTNESS_BOOST_LEVEL_KEY, 10)
             }
-        assertThat(failure.reason).contains("not supported")
+        assertThat(failure).hasMessageThat().contains("not supported")
         assertThat(getHdrBrightnessBoostLevelSettingsValue()).isEqualTo(1.0f)
     }
 
@@ -223,7 +223,7 @@ class HdrBrightnessApiScreenTest {
             assertFailsWith<InvalidPreferenceException> {
                 tester.set(HDR_BRIGHTNESS_BOOST_LEVEL_KEY, 10)
             }
-        assertThat(failure.reason).contains("is disabled")
+        assertThat(failure).hasMessageThat().contains("is disabled")
         assertThat(getHdrBrightnessBoostLevelSettingsValue()).isEqualTo(1.0f)
     }
 

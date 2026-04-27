@@ -96,14 +96,14 @@ class NightDisplayApiScreenTest {
     fun getLaunchIntent_nightDisplayNotAvailable_fails() {
         NightDisplayTestUtils.setNightDisplayAvailable(false)
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
-        assertThat(failure.reason).contains("not supported")
+        assertThat(failure).hasMessageThat().contains("not supported")
     }
 
     @Test
     fun getLaunchIntent_nightDisplaySettingsBlocked_fails() {
         NightDisplayTestUtils.setNightDisplaySettingsBlocked(true)
         val failure = assertFailsWith<HardwareUnsupportedException> { tester.getLaunchIntent() }
-        assertThat(failure.reason).contains("not supported")
+        assertThat(failure).hasMessageThat().contains("not supported")
     }
 
     @Test
@@ -173,7 +173,7 @@ class NightDisplayApiScreenTest {
             assertFailsWith<InvalidPreferenceException> {
                 tester.get<Int>(NIGHT_DISPLAY_TEMPERATURE_KEY)
             }
-        assertThat(failure.reason).contains("is disabled")
+        assertThat(failure).hasMessageThat().contains("is disabled")
     }
 
     @Test

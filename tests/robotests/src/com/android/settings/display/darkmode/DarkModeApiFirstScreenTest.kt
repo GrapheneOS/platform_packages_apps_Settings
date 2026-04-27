@@ -200,7 +200,9 @@ class DarkModeApiFirstScreenTest {
             assertFailsWith<InvalidPreferenceException> {
                 tester.get<String>(DARK_THEME_START_TIME)
             }
-        assertThat(failure.reason).contains("Dark theme schedule is not set to custom time")
+        assertThat(failure)
+            .hasMessageThat()
+            .contains("Dark theme schedule is not set to custom time")
     }
 
     @Test
@@ -231,7 +233,9 @@ class DarkModeApiFirstScreenTest {
 
         val failure =
             assertFailsWith<InvalidPreferenceException> { tester.get<String>(DARK_THEME_END_TIME) }
-        assertThat(failure.reason).contains("Dark theme schedule is not set to custom time")
+        assertThat(failure)
+            .hasMessageThat()
+            .contains("Dark theme schedule is not set to custom time")
     }
 
     @Test
@@ -254,6 +258,8 @@ class DarkModeApiFirstScreenTest {
 
         val failure =
             assertFailsWith<InvalidPreferenceException> { tester.set(DARK_THEME_END_TIME, "07:45") }
-        assertThat(failure.reason).contains("Dark theme schedule is not set to custom time")
+        assertThat(failure)
+            .hasMessageThat()
+            .contains("Dark theme schedule is not set to custom time")
     }
 }
