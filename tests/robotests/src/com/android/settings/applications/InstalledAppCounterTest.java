@@ -42,6 +42,8 @@ import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
+import com.android.settings.testutils.shadow.ShadowUserManager;
+
 import org.junit.Before;
 import org.junit.Ignore;
 import org.junit.Rule;
@@ -52,6 +54,7 @@ import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowApplication;
 
 import java.util.ArrayList;
@@ -203,15 +206,39 @@ public final class InstalledAppCounterTest {
     }
 
     @Test
+    @Config(shadows = {ShadowUserManager.class})
     @DisableFlags(android.multiuser.Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
-    public void testCountInstalledApps_archivingEnabled_forNonHsum() {
+    public void testCountInstalledApps_archivingEnabled_flagDisabled_forNonHsum() {
+        ShadowUserManager.setIsMultipleAdminEnabled(false);
+
         testCountInstalledApps_archivingEnabled(true);
     }
 
     @Test
+    @Config(shadows = {ShadowUserManager.class})
+    @DisableFlags(android.multiuser.Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
+    public void testCountInstalledApps_archivingEnabled_flagDisabled_forHsum() {
+        ShadowUserManager.setIsMultipleAdminEnabled(true);
+
+        testCountInstalledApps_archivingEnabled(true);
+    }
+
+    @Test
+    @Config(shadows = {ShadowUserManager.class})
     @EnableFlags(android.multiuser.Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
-    public void testCountInstalledApps_archivingEnabled_forHsum() {
+    public void testCountInstalledApps_archivingEnabled_flagEnabled_forHsum() {
+        ShadowUserManager.setIsMultipleAdminEnabled(true);
+
         testCountInstalledApps_archivingEnabled(false);
+    }
+
+    @Test
+    @Config(shadows = {ShadowUserManager.class})
+    @EnableFlags(android.multiuser.Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
+    public void testCountInstalledApps_archivingEnabled_flagEnabled_forNonHsum() {
+        ShadowUserManager.setIsMultipleAdminEnabled(false);
+
+        testCountInstalledApps_archivingEnabled(true);
     }
 
     private void testCountInstalledApps_archivingEnabled(boolean matchAnyUser) {
