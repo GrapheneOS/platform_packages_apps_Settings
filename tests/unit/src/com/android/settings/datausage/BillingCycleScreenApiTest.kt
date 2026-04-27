@@ -149,6 +149,20 @@ class BillingCycleScreenApiTest {
         verify(mockNetworkPolicyRepository).setDataWarningEnabled(TEST_SUB_ID, false)
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun getDataWarningLimit_returnLimit() = runTest {
+        mockNetworkPolicyRepository.stub {
+            onBlocking { getDataWarningLimit(TEST_SUB_ID) } doReturn "2.00 GB"
+        }
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        val result = tester.get<String>(BillingCycleScreenApi.DATA_WARNING_LIMIT_KEY, parameters)
+
+        assertThat(result).isEqualTo("2.00 GB")
+    }
+
     companion object {
         const val TEST_SUB_ID = 1
     }
