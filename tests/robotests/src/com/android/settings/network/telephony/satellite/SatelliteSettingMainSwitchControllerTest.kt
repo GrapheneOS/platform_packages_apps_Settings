@@ -17,6 +17,7 @@
 package com.android.settings.network.telephony.satellite
 
 import android.content.Context
+import android.os.SystemUpdateManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -37,16 +38,18 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.anyBoolean
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.eq
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when`
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.shadow.api.Shadow
+import org.robolectric.shadows.ShadowContextImpl
 
 @RunWith(RobolectricTestRunner::class)
 class SatelliteSettingMainSwitchControllerTest {
@@ -72,6 +75,11 @@ class SatelliteSettingMainSwitchControllerTest {
             .thenReturn(mockSatelliteSettingsRepository)
 
         preferenceScreen = PreferenceManager(context).createPreferenceScreen(context)
+
+        val shadowContext =
+            Shadow.extract((context as android.app.Application).baseContext) as ShadowContextImpl
+        val mockSystemUpdateManager = org.mockito.Mockito.mock(SystemUpdateManager::class.java)
+        shadowContext.setSystemService(Context.SYSTEM_UPDATE_SERVICE, mockSystemUpdateManager)
 
         controller =
             SatelliteSettingMainSwitchController(
