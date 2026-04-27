@@ -2499,6 +2499,8 @@
     <string name="wifi_eap_method">EAP method</string>
     <!-- Label for the phase2 -->
     <string name="please_select_phase2">Phase 2 authentication</string>
+    <!-- Dropdown option for automatically determining the EAP Phase2 method. [CHAR LIMIT=NONE] -->
+    <string name="wifi_eap_phase2_automatic">Automatic</string>
     <!-- Label for the EAP CA certificate of the network -->
     <string name="wifi_eap_ca_cert">CA certificate</string>
     <!-- Label for the EAP minimum TLS version of the network -->

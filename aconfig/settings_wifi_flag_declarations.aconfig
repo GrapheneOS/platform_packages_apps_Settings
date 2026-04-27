@@ -23,3 +23,10 @@ flag {
   description: "Flag for WiFi Multiuser"
   bug: "402214828"
 }
+
+flag {
+  name: "enable_wifi_commercial_networking"
+  namespace: "android_settings"
+  description: "Flag for Commercial Networking Wifi changes"
+  bug: "500482140"
+}

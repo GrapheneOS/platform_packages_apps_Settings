@@ -140,18 +140,21 @@ public class WifiConfigController2 implements TextWatcher,
     public static final int WIFI_EAP_METHOD_AKA  = 5;
     public static final int WIFI_EAP_METHOD_AKA_PRIME  = 6;
 
+    /* The position of "wifi_eap_phase2_automatic" in PEAP/TTLS resource arrays */
+    public static final int WIFI_EAP_PHASE2_AUTOMATIC = 0;
+
     /* These values come from "wifi_peap_phase2_entries" resource array */
-    public static final int WIFI_PEAP_PHASE2_MSCHAPV2   = 0;
-    public static final int WIFI_PEAP_PHASE2_GTC        = 1;
-    public static final int WIFI_PEAP_PHASE2_SIM        = 2;
-    public static final int WIFI_PEAP_PHASE2_AKA        = 3;
-    public static final int WIFI_PEAP_PHASE2_AKA_PRIME  = 4;
+    public static final int WIFI_PEAP_PHASE2_MSCHAPV2   = 1;
+    public static final int WIFI_PEAP_PHASE2_GTC        = 2;
+    public static final int WIFI_PEAP_PHASE2_SIM        = 3;
+    public static final int WIFI_PEAP_PHASE2_AKA        = 4;
+    public static final int WIFI_PEAP_PHASE2_AKA_PRIME  = 5;
 
     /* These values come from "wifi_ttls_phase2_entries" resource array */
-    public static final int WIFI_TTLS_PHASE2_PAP       = 0;
-    public static final int WIFI_TTLS_PHASE2_MSCHAP    = 1;
-    public static final int WIFI_TTLS_PHASE2_MSCHAPV2  = 2;
-    public static final int WIFI_TTLS_PHASE2_GTC       = 3;
+    public static final int WIFI_TTLS_PHASE2_PAP       = 1;
+    public static final int WIFI_TTLS_PHASE2_MSCHAP    = 2;
+    public static final int WIFI_TTLS_PHASE2_MSCHAPV2  = 3;
+    public static final int WIFI_TTLS_PHASE2_GTC       = 4;
 
     private static final String UNDESIRED_CERTIFICATE_MACRANDSECRET = "MacRandSecret";
     private static final String UNDESIRED_CERTIFICATE_MACRANDSAPSECRET = "MacRandSapSecret";
@@ -688,6 +691,28 @@ public class WifiConfigController2 implements TextWatcher,
         }
     }
 
+    /** Converts current Spinner selection to a logical Constant ID. */
+    @VisibleForTesting
+    int getShiftedPhase2Method() {
+        int position = mPhase2Spinner.getSelectedItemPosition();
+        if (position == AdapterView.INVALID_POSITION) {
+            return position;
+        }
+        // If flag is off, Spinner index 0 actually represents Constant 1
+        return com.android.settings.flags.Flags.enableWifiCommercialNetworking()
+                ? position : position + 1;
+    }
+
+    /** Converts a logical Constant ID to the correct Spinner position. */
+    @VisibleForTesting
+    void setShiftedPhase2SpinnerSelection(int logicalId) {
+        int position = com.android.settings.flags.Flags.enableWifiCommercialNetworking()
+                ? logicalId : logicalId - 1;
+        if (position >= 0) {
+            mPhase2Spinner.setSelection(position);
+        }
+    }
+
     /**
      * @return {@link WifiConfiguration} from mWifiEntry and UI edit result.
      */
@@ -772,7 +797,7 @@ public class WifiConfigController2 implements TextWatcher,
                 }
                 config.enterpriseConfig = new WifiEnterpriseConfig();
                 int eapMethod = mEapMethodSpinner.getSelectedItemPosition();
-                int phase2Method = mPhase2Spinner.getSelectedItemPosition();
+                int phase2Method = getShiftedPhase2Method();
                 config.enterpriseConfig.setEapMethod(eapMethod);
                 switch (eapMethod) {
                     case Eap.PEAP:
@@ -795,6 +820,9 @@ public class WifiConfigController2 implements TextWatcher,
                             case WIFI_PEAP_PHASE2_AKA_PRIME:
                                 config.enterpriseConfig.setPhase2Method(Phase2.AKA_PRIME);
                                 break;
+                            case WIFI_EAP_PHASE2_AUTOMATIC:
+                                config.enterpriseConfig.setPhase2Method(Phase2.NONE);
+                                break;
                             default:
                                 Log.e(TAG, "Unknown phase2 method" + phase2Method);
                                 break;
@@ -814,6 +842,9 @@ public class WifiConfigController2 implements TextWatcher,
                                 break;
                             case WIFI_TTLS_PHASE2_GTC:
                                 config.enterpriseConfig.setPhase2Method(Phase2.GTC);
+                                break;
+                            case WIFI_EAP_PHASE2_AUTOMATIC:
+                                config.enterpriseConfig.setPhase2Method(Phase2.NONE);
                                 break;
                             default:
                                 Log.e(TAG, "Unknown phase2 method" + phase2Method);
@@ -1226,19 +1257,22 @@ public class WifiConfigController2 implements TextWatcher,
                 case Eap.PEAP:
                     switch (phase2Method) {
                         case Phase2.MSCHAPV2:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_MSCHAPV2);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_MSCHAPV2);
                             break;
                         case Phase2.GTC:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_GTC);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_GTC);
                             break;
                         case Phase2.SIM:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_SIM);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_SIM);
                             break;
                         case Phase2.AKA:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_AKA);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_AKA);
                             break;
                         case Phase2.AKA_PRIME:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_AKA_PRIME);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_AKA_PRIME);
+                            break;
+                        case Phase2.NONE:
+                            setShiftedPhase2SpinnerSelection(WIFI_EAP_PHASE2_AUTOMATIC);
                             break;
                         default:
                             Log.e(TAG, "Invalid phase 2 method " + phase2Method);
@@ -1248,16 +1282,19 @@ public class WifiConfigController2 implements TextWatcher,
                 case Eap.TTLS:
                     switch (phase2Method) {
                         case Phase2.PAP:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_PAP);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_PAP);
                             break;
                         case Phase2.MSCHAP:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_MSCHAP);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_MSCHAP);
                             break;
                         case Phase2.MSCHAPV2:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_MSCHAPV2);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_MSCHAPV2);
                             break;
                         case Phase2.GTC:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_GTC);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_GTC);
+                            break;
+                        case Phase2.NONE:
+                            setShiftedPhase2SpinnerSelection(WIFI_EAP_PHASE2_AUTOMATIC);
                             break;
                         default:
                             Log.e(TAG, "Invalid phase 2 method " + phase2Method);
@@ -2119,8 +2156,23 @@ public class WifiConfigController2 implements TextWatcher,
         return returnEntries;
     }
 
+    /** Helper to filter "Automatic" from a resource array if the commercial
+     * networking flag is disabled. */
+    private String[] getFilteredPhase2Entries(int resId) {
+        String[] entries = mContext.getResources().getStringArray(resId);
+        if (!com.android.settings.flags.Flags.enableWifiCommercialNetworking()) {
+            // Remove index 0 (Automatic)
+            return Arrays.copyOfRange(entries, 1, entries.length);
+        }
+        return entries;
+    }
+
     private EnhancedSettingsSpinnerAdapter<CharSequence> getSpinnerAdapter(
             int contentStringArrayResId) {
+        if (contentStringArrayResId == R.array.wifi_peap_phase2_entries
+                || contentStringArrayResId == R.array.wifi_ttls_phase2_entries) {
+            return getSpinnerAdapter(getFilteredPhase2Entries(contentStringArrayResId));
+        }
         return getSpinnerAdapter(
                 mContext.getResources().getStringArray(contentStringArrayResId));
     }
@@ -2141,8 +2193,10 @@ public class WifiConfigController2 implements TextWatcher,
     private EnhancedSettingsSpinnerAdapter<CharSequence> getSpinnerAdapterWithEapMethodsTts(
                 int contentStringArrayResId) {
         final Resources res = mContext.getResources();
-        CharSequence[] sourceStrings = res.getStringArray(
-                contentStringArrayResId);
+        CharSequence[] sourceStrings = (
+                contentStringArrayResId == R.array.wifi_peap_phase2_entries_with_sim_auth)
+            ? getFilteredPhase2Entries(contentStringArrayResId)
+            : res.getStringArray(contentStringArrayResId);
         CharSequence[] targetStrings = res.getStringArray(
                 R.array.wifi_eap_method_target_strings);
         CharSequence[] ttsStrings = res.getStringArray(

@@ -45,6 +45,7 @@ import android.net.wifi.WifiManager;
 import android.os.Looper;
 import android.os.Process;
 import android.os.UserManager;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.SubscriptionInfo;
@@ -926,16 +927,17 @@ public class WifiConfigController2Test {
     }
 
     @Test
-    public void selectEapMethod_savedWifiEntry_shouldGetCorrectPosition() {
+    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void selectEapMethod_savedWifiEntry_flagDisabled_shouldGetCorrectPosition() {
         createController(mWifiEntry, WifiConfigUiBase2.MODE_CONNECT, false);
         setUpModifyingSavedPeapConfigController();
         final Spinner eapMethodSpinner = mView.findViewById(R.id.method);
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
         WifiConfiguration wifiConfiguration;
 
         // Test EAP method PEAP
         eapMethodSpinner.setSelection(Eap.PEAP);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_PEAP_PHASE2_MSCHAPV2);
+        mController.setShiftedPhase2SpinnerSelection(
+                WifiConfigController2.WIFI_PEAP_PHASE2_MSCHAPV2);
         wifiConfiguration = mController.getConfig();
 
         assertThat(wifiConfiguration.enterpriseConfig.getEapMethod()).isEqualTo(Eap.PEAP);
@@ -944,12 +946,62 @@ public class WifiConfigController2Test {
 
         // Test EAP method TTLS
         eapMethodSpinner.setSelection(Eap.TTLS);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_TTLS_PHASE2_MSCHAPV2);
+        mController.setShiftedPhase2SpinnerSelection(
+                WifiConfigController2.WIFI_TTLS_PHASE2_MSCHAPV2);
         wifiConfiguration = mController.getConfig();
 
         assertThat(wifiConfiguration.enterpriseConfig.getEapMethod()).isEqualTo(Eap.TTLS);
         assertThat(wifiConfiguration.enterpriseConfig.getPhase2Method()).isEqualTo(
                 Phase2.MSCHAPV2);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void selectEapMethod_savedWifiEntry_flagEnabled_shouldGetCorrectPosition() {
+        createController(mWifiEntry, WifiConfigUiBase2.MODE_CONNECT, false);
+        setUpModifyingSavedPeapConfigController();
+        final Spinner eapMethodSpinner = mView.findViewById(R.id.method);
+        WifiConfiguration wifiConfiguration;
+
+        // Test EAP method PEAP and Phase 2 method MSCHAPV2
+        eapMethodSpinner.setSelection(Eap.PEAP);
+        mController.setShiftedPhase2SpinnerSelection(
+                WifiConfigController2.WIFI_PEAP_PHASE2_MSCHAPV2);
+        wifiConfiguration = mController.getConfig();
+
+        assertThat(wifiConfiguration.enterpriseConfig.getEapMethod()).isEqualTo(Eap.PEAP);
+        assertThat(wifiConfiguration.enterpriseConfig.getPhase2Method()).isEqualTo(
+                Phase2.MSCHAPV2);
+
+        // Test EAP method TTLS and Phase 2 method MSCHAPV2
+        eapMethodSpinner.setSelection(Eap.TTLS);
+        mController.setShiftedPhase2SpinnerSelection(
+                WifiConfigController2.WIFI_TTLS_PHASE2_MSCHAPV2);
+        wifiConfiguration = mController.getConfig();
+
+        assertThat(wifiConfiguration.enterpriseConfig.getEapMethod()).isEqualTo(Eap.TTLS);
+        assertThat(wifiConfiguration.enterpriseConfig.getPhase2Method()).isEqualTo(
+                Phase2.MSCHAPV2);
+
+        // Test EAP method PEAP and Phase 2 method Automatic
+        eapMethodSpinner.setSelection(Eap.PEAP);
+        mController.setShiftedPhase2SpinnerSelection(
+                WifiConfigController2.WIFI_EAP_PHASE2_AUTOMATIC);
+        wifiConfiguration = mController.getConfig();
+
+        assertThat(wifiConfiguration.enterpriseConfig.getEapMethod()).isEqualTo(Eap.PEAP);
+        assertThat(wifiConfiguration.enterpriseConfig.getPhase2Method()).isEqualTo(
+                Phase2.NONE);
+
+        // Test EAP method TTLS and Phase 2 method Automatic
+        eapMethodSpinner.setSelection(Eap.TTLS);
+        mController.setShiftedPhase2SpinnerSelection(
+                WifiConfigController2.WIFI_EAP_PHASE2_AUTOMATIC);
+        wifiConfiguration = mController.getConfig();
+
+        assertThat(wifiConfiguration.enterpriseConfig.getEapMethod()).isEqualTo(Eap.TTLS);
+        assertThat(wifiConfiguration.enterpriseConfig.getPhase2Method()).isEqualTo(
+                Phase2.NONE);
     }
 
     @Test
@@ -1029,8 +1081,7 @@ public class WifiConfigController2Test {
         eapMethodSpinner.setSelection(Eap.PEAP);
 
         // Test phase2 GTC
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_PEAP_PHASE2_GTC);
+        mController.setShiftedPhase2SpinnerSelection(WifiConfigController2.WIFI_PEAP_PHASE2_GTC);
 
         WifiConfiguration wifiConfiguration = mController.getConfig();
 
@@ -1047,8 +1098,7 @@ public class WifiConfigController2Test {
         eapMethodSpinner.setSelection(Eap.PEAP);
 
         // Test phase2 SIM
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_PEAP_PHASE2_SIM);
+        mController.setShiftedPhase2SpinnerSelection(WifiConfigController2.WIFI_PEAP_PHASE2_SIM);
 
         WifiConfiguration wifiConfiguration = mController.getConfig();
 
@@ -1065,8 +1115,7 @@ public class WifiConfigController2Test {
         eapMethodSpinner.setSelection(Eap.PEAP);
 
         // Test phase2 AKA
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_PEAP_PHASE2_AKA);
+        mController.setShiftedPhase2SpinnerSelection(WifiConfigController2.WIFI_PEAP_PHASE2_AKA);
 
         WifiConfiguration wifiConfiguration = mController.getConfig();
 
@@ -1083,8 +1132,8 @@ public class WifiConfigController2Test {
         eapMethodSpinner.setSelection(Eap.PEAP);
 
         // Test phase2 AKA PRIME
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_PEAP_PHASE2_AKA_PRIME);
+        mController.setShiftedPhase2SpinnerSelection(
+                WifiConfigController2.WIFI_PEAP_PHASE2_AKA_PRIME);
 
         WifiConfiguration wifiConfiguration = mController.getConfig();
 
@@ -1093,7 +1142,27 @@ public class WifiConfigController2Test {
     }
 
     @Test
-    public void getEapConfig_withPeapPhase2Unknown_shouldContainNoneMethod() {
+    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void getEapConfig_withPeapPhase2Unknown_flagDisabled_shouldContainNoneMethod() {
+        createController(mWifiEntry, WifiConfigUiBase2.MODE_CONNECT, false);
+        setUpModifyingSavedPeapConfigController();
+
+        // Test EAP method PEAP
+        final Spinner eapMethodSpinner = mView.findViewById(R.id.method);
+        eapMethodSpinner.setSelection(Eap.PEAP);
+
+        // Test phase2 Unknown
+        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
+        phase2Spinner.setSelection(-1);
+
+        WifiConfiguration wifiConfiguration = mController.getConfig();
+
+        assertThat(wifiConfiguration.enterpriseConfig.getPhase2Method()).isEqualTo(Phase2.NONE);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void getEapConfig_withPeapPhase2Unknown_flagEnabled_shouldContainNoneMethod() {
         createController(mWifiEntry, WifiConfigUiBase2.MODE_CONNECT, false);
         setUpModifyingSavedPeapConfigController();
 
@@ -1120,8 +1189,7 @@ public class WifiConfigController2Test {
         eapMethodSpinner.setSelection(Eap.TTLS);
 
         // Test phase2 PAP
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_TTLS_PHASE2_PAP);
+        mController.setShiftedPhase2SpinnerSelection(WifiConfigController2.WIFI_TTLS_PHASE2_PAP);
 
         WifiConfiguration wifiConfiguration = mController.getConfig();
 
@@ -1138,8 +1206,7 @@ public class WifiConfigController2Test {
         eapMethodSpinner.setSelection(Eap.TTLS);
 
         // Test phase2 MSCHAP
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_TTLS_PHASE2_MSCHAP);
+        mController.setShiftedPhase2SpinnerSelection(WifiConfigController2.WIFI_TTLS_PHASE2_MSCHAP);
 
         WifiConfiguration wifiConfiguration = mController.getConfig();
 
@@ -1156,8 +1223,7 @@ public class WifiConfigController2Test {
         eapMethodSpinner.setSelection(Eap.TTLS);
 
         // Test phase2 GTC
-        final Spinner phase2Spinner = mView.findViewById(R.id.phase2);
-        phase2Spinner.setSelection(WifiConfigController2.WIFI_TTLS_PHASE2_GTC);
+        mController.setShiftedPhase2SpinnerSelection(WifiConfigController2.WIFI_TTLS_PHASE2_GTC);
 
         WifiConfiguration wifiConfiguration = mController.getConfig();
 
