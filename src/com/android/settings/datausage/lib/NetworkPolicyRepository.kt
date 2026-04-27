@@ -33,6 +33,7 @@ open class NetworkPolicyRepository(context: Context) {
     private val appContext = context.applicationContext
     private val networkPolicyManager = appContext.getSystemService(NetworkPolicyManager::class.java)
     private val telephonyManager = appContext.getSystemService(TelephonyManager::class.java)
+    private val dataUsageFormatter = DataUsageFormatter(appContext)
 
     /**
      * The default data warning level in bytes, retrieved from system resources. Calculated only
@@ -42,6 +43,23 @@ open class NetworkPolicyRepository(context: Context) {
         val mbToBytes = 1024 * 1024L
         val defaultWarningMb = appContext.resources.getInteger(DEFAULT_WARNING_MB_RES_ID)
         mbToBytes * defaultWarningMb
+    }
+
+    /**
+     * Gets the limit string for data warning using DataUsageFormatter.
+     *
+     * Following the legacy Java logic:
+     * - If warningBytes is not DISABLED: returns formatted data usage string.
+     * - If warningBytes is DISABLED: returns "".
+     */
+    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    open suspend fun getDataWarningLimit(subId: Int): String {
+        val warningBytes = getPolicyWarningBytes(subId)
+        return if (warningBytes != NetworkPolicy.WARNING_DISABLED) {
+            dataUsageFormatter.formatDataUsage(warningBytes)
+        } else {
+            ""
+        }
     }
 
     /** Checks if the data warning is enabled for the specific subscription ID. */

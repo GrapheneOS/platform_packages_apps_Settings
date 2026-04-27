@@ -49,8 +49,6 @@ class NetworkPolicyRepositoryTest {
 
     @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
 
-    @Mock private lateinit var mockResources: Resources
-
     @Mock private lateinit var mockTelephonyManager: TelephonyManager
 
     @Mock private lateinit var mockSubTelephonyManager: TelephonyManager
@@ -58,15 +56,15 @@ class NetworkPolicyRepositoryTest {
     @Mock private lateinit var mockNetworkPolicyManager: NetworkPolicyManager
 
     private lateinit var context: Context
+    private lateinit var resources: Resources
     private lateinit var networkPolicy: NetworkPolicy
     private lateinit var repository: NetworkPolicyRepository
 
     @Before
     fun setUp() {
         context = spy(ApplicationProvider.getApplicationContext<Context>())
-        mockResources.stub {
-            on { getInteger(DEFAULT_WARNING_MB_RES_ID) } doReturn DEFAULT_WARNING_MB
-        }
+        resources = spy(context.resources)
+        resources.stub { on { getInteger(DEFAULT_WARNING_MB_RES_ID) } doReturn DEFAULT_WARNING_MB }
         mockSubTelephonyManager.stub { on { subscriberId } doReturn SUBSCRIBER_ID }
         mockTelephonyManager.stub {
             on { createForSubscriptionId(SUB_ID) } doReturn mockSubTelephonyManager
@@ -75,7 +73,7 @@ class NetworkPolicyRepositoryTest {
         mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
         context.stub {
             on { applicationContext } doReturn context
-            on { resources } doReturn mockResources
+            on { resources } doReturn resources
             on { getSystemService(TelephonyManager::class.java) } doReturn mockTelephonyManager
             on { getSystemService(NetworkPolicyManager::class.java) } doReturn
                 mockNetworkPolicyManager
@@ -151,7 +149,27 @@ class NetworkPolicyRepositoryTest {
 
         assertThat(firstValue).isEqualTo(DEFAULT_WARNING_BYTES)
         assertThat(secondValue).isEqualTo(firstValue)
-        verify(mockResources).getInteger(DEFAULT_WARNING_MB_RES_ID)
+        verify(resources).getInteger(DEFAULT_WARNING_MB_RES_ID)
+    }
+
+    @Test
+    fun getDataWarningLimit_warningEnabled_returnsWarningLimit() = runTest {
+        networkPolicy = createNetworkPolicy(DEFAULT_WARNING_BYTES)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        val limit = repository.getDataWarningLimit(SUB_ID)
+
+        assertThat(limit).isEqualTo("2.00 GB")
+    }
+
+    @Test
+    fun getDataWarningLimit_warningDisabled_returnsEmptyString() = runTest {
+        networkPolicy = createNetworkPolicy(NetworkPolicy.WARNING_DISABLED)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        val limit = repository.getDataWarningLimit(SUB_ID)
+
+        assertThat(limit).isEqualTo("")
     }
 
     companion object {
