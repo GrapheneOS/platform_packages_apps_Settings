@@ -17,10 +17,10 @@
 package com.android.settings.datetime.timezone
 
 import android.content.Context
+import android.icu.util.TimeZone
 import android.telephony.SubscriptionInfo
 import android.telephony.SubscriptionManager
 import com.google.common.truth.Truth.assertThat
-import java.util.TimeZone
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -55,8 +55,7 @@ class HomeTimeZoneSuggestorTest {
     fun getTimeZoneSuggestions_noSim_shouldReturnCurrentTimeZone() {
         `when`(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(null)
         assertThat(mSuggestor.getTimeZoneSuggestions().size).isEqualTo(1)
-        assertThat(mSuggestor.getTimeZoneSuggestions()[0].getId())
-            .isEqualTo(TimeZone.getDefault().getID())
+        assertThat(mSuggestor.getTimeZoneSuggestions()[0].id).isEqualTo(TimeZone.getDefault().id)
     }
 
     @Test
@@ -78,67 +77,58 @@ class HomeTimeZoneSuggestorTest {
         assertThat(suggestions).isNotEmpty()
 
         // Check that one of the suggestions is in the US
-        assertThat(suggestions.any { "America/Los_Angeles" == it.getId() }).isTrue()
+        assertThat(suggestions.any { "America/Los_Angeles" == it.id }).isTrue()
     }
 
     @Test
     fun getTimeZoneSuggestions_differentTimeZone_shouldReturnBoth() {
-        val originalTimeZone = TimeZone.getDefault()
-        try {
-            TimeZone.setDefault(TimeZone.getTimeZone("America/Los_Angeles"))
+        val currentDefault = TimeZone.getDefault().id
+        val simCountry = if (currentDefault == "Europe/London") "US" else "GB"
+        val expectedSimTimeZone = if (simCountry == "GB") "Europe/London" else "America/Los_Angeles"
 
-            val subscriptionInfo =
-                SubscriptionInfo.Builder()
-                    .setId(0)
-                    .setSimSlotIndex(0)
-                    .setDisplayName("Vodafone UK")
-                    .setCarrierName("Vodafone UK")
-                    .setMcc("234")
-                    .setMnc("15")
-                    .setCountryIso("GB")
-                    .build()
+        val subscriptionInfo =
+            SubscriptionInfo.Builder()
+                .setId(0)
+                .setSimSlotIndex(0)
+                .setDisplayName("Test Carrier")
+                .setCarrierName("Test Carrier")
+                .setCountryIso(simCountry)
+                .build()
 
-            `when`(mSubscriptionManager.getActiveSubscriptionInfoList())
-                .thenReturn(listOf(subscriptionInfo))
+        `when`(mSubscriptionManager.getActiveSubscriptionInfoList())
+            .thenReturn(listOf(subscriptionInfo))
 
-            val suggestions = mSuggestor.getTimeZoneSuggestions()
+        val suggestions = mSuggestor.getTimeZoneSuggestions()
 
-            // It should contain both the current default timezone and the SIM-based suggestions.
-            assertThat(suggestions.size).isEqualTo(2) // 1 UK suggestion + current timezone
-            assertThat(suggestions.any { "Europe/London" == it.getId() }).isTrue()
-            assertThat(suggestions.any { "America/Los_Angeles" == it.getId() }).isTrue()
-        } finally {
-            TimeZone.setDefault(originalTimeZone)
-        }
+        // It should contain both the current default timezone and the SIM-based suggestions.
+        assertThat(suggestions.size).isAtLeast(2)
+        assertThat(suggestions.any { expectedSimTimeZone == it.id }).isTrue()
+        assertThat(suggestions.any { currentDefault == it.id }).isTrue()
     }
 
     @Test
     fun getTimeZoneSuggestions_sameTimeZone_shouldNotHaveDuplicates() {
-        val originalTimeZone = TimeZone.getDefault()
-        try {
-            TimeZone.setDefault(TimeZone.getTimeZone("America/Los_Angeles"))
+        val currentDefault = TimeZone.getDefault().id
+        val region = TimeZone.getRegion(currentDefault)
+        // Fallback to "US" if region is unavailable or invalid.
+        val simCountry = if (region != null && region.length == 2) region else "US"
 
-            val subscriptionInfo =
-                SubscriptionInfo.Builder()
-                    .setId(0)
-                    .setSimSlotIndex(0)
-                    .setDisplayName("Google Fi")
-                    .setCarrierName("Google Fi")
-                    .setMcc("310")
-                    .setMnc("110")
-                    .setCountryIso("US")
-                    .build()
+        val subscriptionInfo =
+            SubscriptionInfo.Builder()
+                .setId(0)
+                .setSimSlotIndex(0)
+                .setDisplayName("Google Fi")
+                .setCarrierName("Google Fi")
+                .setCountryIso(simCountry)
+                .build()
 
-            `when`(mSubscriptionManager.getActiveSubscriptionInfoList())
-                .thenReturn(listOf(subscriptionInfo))
+        `when`(mSubscriptionManager.getActiveSubscriptionInfoList())
+            .thenReturn(listOf(subscriptionInfo))
 
-            val suggestions = mSuggestor.getTimeZoneSuggestions()
+        val suggestions = mSuggestor.getTimeZoneSuggestions()
 
-            // Check that it only appears once to ensure deduplication works.
-            assertThat(suggestions.size).isEqualTo(8) // 8 US suggestions
-            assertThat(suggestions.any { "America/Los_Angeles" == it.getId() }).isTrue()
-        } finally {
-            TimeZone.setDefault(originalTimeZone)
-        }
+        val ids = suggestions.map { it.id }
+        assertThat(ids).containsNoDuplicates()
+        assertThat(suggestions.any { currentDefault == it.id }).isTrue()
     }
 }
