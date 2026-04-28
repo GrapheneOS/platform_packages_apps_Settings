@@ -46,6 +46,7 @@ import com.android.settings.RestrictedListPreference
 import com.android.settings.connecteddevice.display.SelectedDisplayPreferenceFragment.PrefInfo
 import com.android.settings.flags.Flags.FLAG_ENABLE_RESOLUTION_REFRESH_RATE_SETTING
 import com.android.settings.testutils.InstantTaskExecutorRule
+import com.android.settingslib.RestrictedSwitchPreference
 import com.android.window.flags.Flags.FLAG_ENABLE_USER_PREFERRED_HDR_MODE
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertNull
@@ -161,12 +162,14 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         setMirroringMode(true)
 
         val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
-        var preference = category.findPreference<MirrorPreference>(PrefInfo.DISPLAY_MIRRORING.key)!!
+        var preference =
+            category.findPreference<RestrictedSwitchPreference>(PrefInfo.DISPLAY_MIRRORING.key)!!
         assertTrue(preference.isEnabled)
         assertTrue(preference.isChecked)
 
         setMirroringMode(false)
-        preference = category.findPreference(PrefInfo.DISPLAY_MIRRORING.key)!!
+        preference =
+            category.findPreference<RestrictedSwitchPreference>(PrefInfo.DISPLAY_MIRRORING.key)!!
         assertTrue(preference.isEnabled)
         assertFalse(preference.isChecked)
     }
@@ -207,7 +210,8 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         mHandler.flush()
 
         val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
-        val preference = category.findPreference<MirrorPreference>(PrefInfo.DISPLAY_MIRRORING.key)!!
+        val preference =
+            category.findPreference<RestrictedSwitchPreference>(PrefInfo.DISPLAY_MIRRORING.key)!!
         assertTrue(preference.isChecked)
         assertFalse(preference.isEnabled)
     }
@@ -462,7 +466,7 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         val valueAfterToggleOn =
             Settings.Secure.getInt(
                 application.contentResolver,
-                Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY
+                Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY,
             )
         assertThat(valueAfterToggleOn).isEqualTo(1)
 
@@ -474,7 +478,7 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         val valueAfterToggleOff =
             Settings.Secure.getInt(
                 application.contentResolver,
-                Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY
+                Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY,
             )
         assertThat(valueAfterToggleOff).isEqualTo(0)
     }

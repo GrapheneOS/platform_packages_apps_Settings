@@ -33,6 +33,7 @@ import com.android.settings.core.SettingsBaseActivity
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settingslib.collapsingtoolbar.widget.ScrollableToolbarItemLayout
+import com.android.settingslib.core.AbstractPreferenceController
 import com.android.settingslib.search.SearchIndexable
 import com.android.settingslib.search.SearchIndexableRaw
 import com.google.android.material.appbar.AppBarLayout
@@ -89,6 +90,11 @@ open class TabbedDisplayPreferenceFragment(
         }
 
         arguments?.let { args ->
+            val key = args.getString(FRAGMENT_ARGS_KEY)
+            if (key == SelectedDisplayPreferenceFragment.PrefInfo.DISPLAY_MIRRORING.key) {
+                viewModel.updateSelectedDisplay(Display.DEFAULT_DISPLAY)
+            }
+
             if (args.containsKey(ExternalDisplaySettingsConfiguration.DISPLAY_ID_ARG)) {
                 val displayId = args.getInt(ExternalDisplaySettingsConfiguration.DISPLAY_ID_ARG)
 
@@ -255,7 +261,9 @@ open class TabbedDisplayPreferenceFragment(
             .beginTransaction()
             .replace(
                 R.id.selected_display_preference_container,
-                SelectedDisplayPreferenceFragment(viewModel),
+                SelectedDisplayPreferenceFragment(viewModel).apply {
+                    arguments = this@TabbedDisplayPreferenceFragment.arguments
+                },
             )
             .commit()
     }
@@ -360,14 +368,16 @@ open class TabbedDisplayPreferenceFragment(
 
     companion object {
 
+        private const val FRAGMENT_ARGS_KEY = ":settings:fragment_args_key"
+
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER: BaseSearchIndexProvider =
-            object : BaseSearchIndexProvider() {
+            object : BaseSearchIndexProvider(R.xml.external_display_search_indexing) {
                 override fun getRawDataToIndex(
                     context: Context,
                     enabled: Boolean,
                 ): MutableList<SearchIndexableRaw?> {
-                    val rawData: MutableList<SearchIndexableRaw?> = mutableListOf()
+                    val rawData = super.getRawDataToIndex(context, enabled)
                     val indexInfo = SearchIndexableRaw(context)
                     indexInfo.key = "external_display_screen_title"
                     indexInfo.title = context.getString(R.string.external_display_settings_title)
@@ -381,6 +391,17 @@ open class TabbedDisplayPreferenceFragment(
                     }
                     rawData.add(indexInfo)
                     return rawData
+                }
+
+                override fun createPreferenceControllers(
+                    context: Context
+                ): List<AbstractPreferenceController> {
+                    return listOf(
+                        MirroringPreferenceController(
+                            context,
+                            SelectedDisplayPreferenceFragment.PrefInfo.DISPLAY_MIRRORING.key,
+                        )
+                    )
                 }
             }
     }
