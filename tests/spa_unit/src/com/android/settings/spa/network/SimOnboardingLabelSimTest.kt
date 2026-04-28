@@ -36,6 +36,7 @@ import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.network.SimOnboardingService
 import com.android.settingslib.spa.testutils.waitUntilExists
 import org.junit.Assert.assertEquals
@@ -101,7 +102,14 @@ class SimOnboardingLabelSimTest {
             SimOnboardingLabelSimImpl(nextAction, cancelAction, mockSimOnboardingService)
         }
 
-        composeTestRule.onNodeWithText(context.getString(R.string.sim_onboarding_label_sim_msg))
+        val descriptionId =
+            if (Utils.isVoiceCapable(context)) {
+                R.string.sim_onboarding_label_sim_msg
+            } else {
+                R.string.sim_onboarding_label_sim_msg_no_call
+            }
+
+        composeTestRule.onNodeWithText(context.getString(descriptionId))
             .assertIsDisplayed()
     }
 

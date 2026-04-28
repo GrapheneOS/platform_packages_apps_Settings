@@ -30,6 +30,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.network.SimOnboardingService
 import com.android.settingslib.spa.widget.preference.ListPreference
 import com.android.settingslib.spa.widget.preference.ListPreferenceModel
@@ -49,10 +50,17 @@ fun SimOnboardingPrimarySimImpl(
     cancelAction: () -> Unit,
     onboardingService: SimOnboardingService,
 ) {
+    val context = LocalContext.current
+    val descriptionId =
+        if (Utils.isVoiceCapable(context)) {
+            R.string.sim_onboarding_primary_sim_msg
+        } else {
+            R.string.sim_onboarding_primary_sim_msg_no_call
+        }
     GlifScaffold(
         imageVector = Icons.Outlined.SignalCellularAlt,
         title = stringResource(id = R.string.sim_onboarding_primary_sim_title),
-        description = stringResource(id = R.string.sim_onboarding_primary_sim_msg),
+        description = stringResource(id = descriptionId),
         actionButton =
             BottomAppBarButton(text = stringResource(id = R.string.done), onClick = nextAction),
         dismissButton =
@@ -68,7 +76,6 @@ fun SimOnboardingPrimarySimImpl(
             mutableIntStateOf(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
         }
 
-        val context = LocalContext.current
         val primarySimInfo =
             remember {
                     flow {

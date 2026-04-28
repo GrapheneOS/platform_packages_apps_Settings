@@ -26,6 +26,7 @@ import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.network.SimOnboardingService
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -96,8 +97,15 @@ class SimOnboardingPrimarySimTest {
             SimOnboardingPrimarySimImpl(nextAction, cancelAction, mockSimOnboardingService)
         }
 
+        val descriptionId =
+            if (Utils.isVoiceCapable(context)) {
+                R.string.sim_onboarding_primary_sim_msg
+            } else {
+                R.string.sim_onboarding_primary_sim_msg_no_call
+            }
+
         composeTestRule
-            .onNodeWithText(context.getString(R.string.sim_onboarding_primary_sim_msg))
+            .onNodeWithText(context.getString(descriptionId))
             .assertIsDisplayed()
     }
 
@@ -114,6 +122,10 @@ class SimOnboardingPrimarySimTest {
 
     @Test
     fun simOnboardingPrimarySimImpl_showVoiceItem() {
+        if (!Utils.isVoiceCapable(context)) {
+            return
+        }
+
         mockSimOnboardingService.stub {
             on { getSelectedSubscriptionInfoListWithRenaming() }
                 .doReturn(listOf(SUB_INFO_1, SUB_INFO_3))
