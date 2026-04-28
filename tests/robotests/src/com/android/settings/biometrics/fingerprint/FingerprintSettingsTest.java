@@ -20,13 +20,19 @@ import static com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.content.Intent;
+import android.hardware.fingerprint.Fingerprint;
 import android.hardware.fingerprint.FingerprintManager;
+import android.os.Bundle;
 import android.os.UserHandle;
 import android.os.UserManager;
 
@@ -35,15 +41,24 @@ import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
 import com.android.settings.R;
+import com.android.settings.msds.MSDLPlayerWrapper;
+import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.testutils.shadow.ShadowUtils;
+
+import com.google.android.msdl.data.model.MSDLToken;
+import com.google.android.msdl.domain.MSDLPlayer;
 
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.annotation.Config;
+import org.robolectric.shadows.ShadowLooper;
+
+import java.util.List;
 
 @RunWith(AndroidJUnit4.class)
 @Config(shadows = {ShadowUtils.class,
@@ -54,6 +69,8 @@ public class FingerprintSettingsTest {
     private FingerprintManager mFingerprintManager;
     @Mock
     private UserManager mUserManager;
+    @Mock
+    private MSDLPlayer mMSDLPlayer;
 
     private Context mContext;
 
@@ -63,11 +80,13 @@ public class FingerprintSettingsTest {
         mContext = spy(ApplicationProvider.getApplicationContext());
         when(mContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
         ShadowUtils.setFingerprintManager(mFingerprintManager);
+        MSDLPlayerWrapper.INSTANCE.setPlayer(mMSDLPlayer);
     }
 
     @After
     public void tearDown() {
         ShadowUtils.reset();
+        MSDLPlayerWrapper.INSTANCE.setPlayer(null);
     }
 
     @Test
@@ -132,5 +151,41 @@ public class FingerprintSettingsTest {
         doReturn(true).when(mFingerprintManager).isHardwareDetected();
 
         assertThat(FingerprintSettings.isFingerprintHardwareDetected(mContext)).isTrue();
+    }
+
+    @Test
+    public void onAuthenticationFailed_shouldPlayFailureToken() {
+        Fingerprint fingerprint = mock(Fingerprint.class);
+        when(fingerprint.getName()).thenReturn("Fingerprint 1");
+
+        when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(true);
+        when(mFingerprintManager.getEnrolledFingerprints(anyInt())).thenReturn(
+                List.of(fingerprint));
+        when(mFingerprintManager.getSensorPropertiesInternal()).thenReturn(List.of());
+
+        byte[] token = new byte[64];
+        Intent intent = new Intent(ApplicationProvider.getApplicationContext(),
+                FingerprintSettings.class);
+        intent.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_CHALLENGE_TOKEN, token);
+        Bundle args = new Bundle();
+        args.putByteArray(ChooseLockSettingsHelper.EXTRA_KEY_CHALLENGE_TOKEN, token);
+        intent.putExtra(com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS, args);
+
+        ArgumentCaptor<FingerprintManager.AuthenticationCallback> callbackCaptor =
+                ArgumentCaptor.forClass(FingerprintManager.AuthenticationCallback.class);
+
+        try (ActivityScenario<FingerprintSettings> scenario = ActivityScenario.launch(intent)) {
+            scenario.onActivity(activity -> {
+                ShadowLooper.idleMainLooper();
+                verify(mFingerprintManager).authenticate(any(), any(),
+                        callbackCaptor.capture(), any(), anyInt());
+
+                callbackCaptor.getValue().onAuthenticationFailed();
+                ShadowLooper.idleMainLooper();
+
+                verify(mMSDLPlayer).playToken(MSDLToken.FAILURE, null);
+            });
+        }
     }
 }
