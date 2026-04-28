@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> ምስክርነቶች"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP ሜተድ"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"ክፍል 2  ማረጋገጥ"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA ምስክር"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"ዝቅተኛ TLS ስሪት"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"የመስመር ላይ የዕውቅና ማረጋገጫ ሁኔታ"</string>

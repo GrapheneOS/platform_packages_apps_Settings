@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Kitambulisho cha <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Mtindo wa EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Uthibitisho wa awamu ya pili"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Cheti cha CA"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Kiwango cha chini cha toleo la TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Hali ya Cheti Mtandaoni"</string>

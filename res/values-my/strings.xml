@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> အထောက်အထားများ"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP နည်းလမ်း"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"အဆင့်(၂) စစ်မှန်ကြောင်းအတည်ပြုခြင်း"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA လက်မှတ်"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"အနိမ့်ဆုံး TLS ဗားရှင်း"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"အွန်လိုင်း လက်မှတ်အခြေအနေ"</string>
@@ -2154,8 +2156,8 @@
     <string name="input_setting_slow_keys_seekbar_desc" msgid="2171726970136563995">"ကီးနှောင့်နှေးခြင်း သတ်မှတ်ကြာချိန်"</string>
     <string name="slow_keys" msgid="2891452895499690837">"အနှေးကီးများ"</string>
     <string name="slow_keys_summary" msgid="3852534180402969185">"မှတ်တမ်းမတင်မီ ကီးတစ်ခုကို မည်မျှကြာကြာ ဖိထားရမည်ကို ပြောင်းနိုင်သည်"</string>
-    <string name="sticky_keys" msgid="7317317044898161747">"ကပ်ခွာကီးများ"</string>
-    <string name="sticky_keys_summary" msgid="1844953803625480623">"ဖြတ်လမ်းလင့်ခ်များအတွက် ခလုတ်များကို တစ်ပြိုင်တည်းဖိထားမည့်အစား တစ်ကြိမ်လျှင် ခလုတ်တစ်ခု နှိပ်နိုင်သည်"</string>
+    <string name="sticky_keys" msgid="7317317044898161747">"ခလုတ်တွဲကီးများ"</string>
+    <string name="sticky_keys_summary" msgid="1844953803625480623">"ဖြတ်လမ်းများအတွက် ခလုတ်များကို တစ်ပြိုင်တည်းဖိထားမည့်အစား တစ်ကြိမ်လျှင် ခလုတ်တစ်ခု နှိပ်နိုင်သည်"</string>
     <string name="mouse_keys" msgid="6237254627808525540">"မောက်စ်ကီးများ"</string>
     <string name="mouse_keys_main_title" msgid="3570638931365221460">"မောက်စ်ကီးများ သုံးရန်"</string>
     <string name="accessibility_mouse_keys_shortcut_title" msgid="7621635104533584115">"မောက်စ်ကီးဖြတ်လမ်းများ"</string>
@@ -2198,7 +2200,7 @@
     <string name="language_and_input_for_work_category_title" msgid="2546950919124199743">"အလုပ်ပရိုဖိုင် လက်ကွက်နှင့် တူးလ်များ"</string>
     <string name="keyboard_default_layout" msgid="5377811770620422301">"မူရင်း"</string>
     <string name="game_controller_settings_title" msgid="7088469312082579978">"ဂိမ်းထိန်းချုပ်ကိရိယာ"</string>
-    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"သင့်ထိန်းချုပ်ကိရိယာ၏ ခလုတ်များဖြင့် စတင်သည့် လုပ်ဆောင်ချက်များကို စိတ်ကြိုက်လုပ်ပါ"</string>
+    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"ထိန်းချုပ်ကိရိယာ ခလုတ်များ၏ လုပ်ဆောင်ချက်ကို စိတ်ကြိုက် ပြင်ဆင်ပါ"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"ခလုတ်များ"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"လမ်းညွှန်ချက်များ"</string>
     <string name="game_controller_button_a" msgid="5071545867597871251">"A ခလုတ်"</string>
@@ -2782,8 +2784,8 @@
     <string name="accessibility_summary_state_disabled" msgid="9173234532752799694">"ပိတ်"</string>
     <string name="accessibility_summary_state_stopped" msgid="2343602489802623424">"အလုပ်မလုပ်ပါ။ အချက်အလက်များအတွက် တို့ပါ။"</string>
     <string name="accessibility_description_state_stopped" msgid="5364752492861199133">"ဤဝန်ဆောင်မှု ချွတ်ယွင်းနေသည်။"</string>
-    <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"အများသုံးနိုင်မှု ဖြတ်လမ်းလင့်ခ်များ"</string>
-    <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"ထိန်းချုပ်ခလုတ်၊ အသံထိန်းခလုတ် ဖြတ်လမ်းလင့်ခ်"</string>
+    <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"အများသုံးနိုင်မှု ဖြတ်လမ်းများ"</string>
+    <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"အများသုံးနိုင်မှုခလုတ်၊ အသံထိန်းခလုတ် ဖြတ်လမ်း"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"အမြန်ဆက်တင်များတွင်ပြပါ"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"အနီ-အစိမ်း၊ အစိမ်း အားနည်း"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"အနီ-အစိမ်း၊ အနီ အားနည်း"</string>

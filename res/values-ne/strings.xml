@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> प्रमाणहरू"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP विधि"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"दोस्रो चरणको प्रमाणीकरण"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA सर्टिफिकेट"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"TLS को न्यूनतम संस्करण"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"सर्टिफिकेटको अनलाइन स्थिति"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"प्रतिक्रिया दिनुहोस्"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"तपाईं \"जुम इन\" सुविधासँग कत्तिको सन्तुष्ट हुनुहुन्छ?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"सर्वेक्षणमा भाग लिनुहोस्"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"एड्मिनले नियन्त्रण गर्नुभएको छ"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"डाउनलोड गरिएका एपहरू"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"प्रयोगात्मक"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"विशेष फ्ल्यागहरू"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"पछिल्लो पटक पूर्ण चार्ज भएको समय"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"पूरा चार्ज हुँदा लगभग यति समय टिक्छ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"डिभाइसमा बाँकी रहेको ब्याट्रीको स्तर अनुमानित हुन्छ र यो मान प्रयोगका आधारमा बदलिन सक्छ"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>⁠"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ब्याट्रीको खपत"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"पछिल्लो पटक पूरा चार्ज भएपछि कत्ति पनि प्रयोग भएको छैन"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"पछिल्लो २४ घन्टामा ब्याट्री प्रयोग गरिएन"</string>

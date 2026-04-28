@@ -389,7 +389,7 @@
     <string name="security_dashboard_summary" msgid="7571035662779425918">"స్క్రీన్ లాక్, Find My Device, యాప్ సెక్యూరిటీ"</string>
     <string name="safety_center_title" msgid="7732397372178774777">"సెక్యూరిటీ &amp; గోప్యత"</string>
     <string name="safety_center_summary" msgid="3554867379951053869">"యాప్ సెక్యూరిటీ, డివైజ్ లాక్, అనుమతులు"</string>
-    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"ముఖం జోడించబడింది"</string>
+    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"ఫేస్ యాడ్ అయింది (ముఖం జోడించబడింది)"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"సెటప్ అవసరం"</string>
     <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"ముఖాన్ని జోడించండి"</string>
     <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"ముఖం"</string>
@@ -585,7 +585,7 @@
     <string name="security_settings_sfps_enroll_progress_a11y_message" msgid="6450772721691523736">"వేలిముద్ర <xliff:g id="PERCENTAGE">%d</xliff:g> శాతం ఎన్‌రోల్ అవుతోంది"</string>
     <string name="security_settings_sfps_animation_a11y_label" msgid="8808819903730940446">"<xliff:g id="PERCENTAGE">%d</xliff:g> శాతం ఎన్‌రోల్ చేయబడింది"</string>
     <string name="security_settings_udfps_enroll_progress_a11y_message" msgid="6183535114682369699">"వేలిముద్ర <xliff:g id="PERCENTAGE">%d</xliff:g> శాతం ఎన్‌రోల్ అవుతోంది"</string>
-    <string name="security_settings_fingerprint_enroll_finish_title" msgid="3606325177406951457">"వేలిముద్ర జోడించబడింది"</string>
+    <string name="security_settings_fingerprint_enroll_finish_title" msgid="3606325177406951457">"వేలిముద్ర యాడ్ అయింది"</string>
     <string name="security_settings_require_screen_on_to_auth_title" msgid="1641621458536715518">"ఏ టైమ్‌లోనైనా అన్‌లాక్ కోసం టచ్ చేయండి"</string>
     <string name="security_settings_require_screen_on_to_auth_description" msgid="4158414711168345398">"స్క్రీన్ ఆఫ్‌లో ఉన్నప్పుడు కూడా సెన్సార్‌ను తాకితే, అన్‌లాక్ అవుతుంది. దీని వల్ల, యాక్సిడెంటల్‌గా అన్‌లాక్ అయ్యే అవకాశం ఎక్కువగా ఉంటుంది."</string>
     <string name="security_settings_require_screen_on_to_auth_keywords" msgid="5557869560397089603">"స్క్రీన్, అన్‌లాక్"</string>
@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> ఆధారాలు"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP పద్ధతి"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2వ దశ ప్రామాణీకరణ"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA సర్టిఫికెట్"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"కనీస TLS వెర్షన్"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ఆన్‌లైన్‌ సర్టిఫికేట్ స్టేటస్"</string>
@@ -2175,7 +2177,7 @@
     <string name="mouse_reverse_vertical_scrolling_summary" msgid="3386655598642587942">"పేజీని కిందికి మూవ్ చేయడానికి పైకి స్క్రోల్ చేయండి"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"స్క్రోలింగ్"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"కంట్రోల్‌డ్ స్క్రోలింగ్"</string>
-    <string name="mouse_scrolling_speed" msgid="3999483025392860903">"స్క్రోలింగ్ వేగం"</string>
+    <string name="mouse_scrolling_speed" msgid="3999483025392860903">"స్క్రోలింగ్ స్పీడ్"</string>
     <string name="mouse_scrolling_speed_make_faster_description" msgid="3542691986036109618">"స్క్రోలింగ్‌ను వేగవంతం చేయండి"</string>
     <string name="mouse_scrolling_speed_make_slower_description" msgid="349335653732016736">"స్క్రోలింగ్‌ను మరింత నెమ్మదిగా చేయండి"</string>
     <string name="mouse_pointer_speed_make_faster_desc" msgid="7764518379488092305">"కర్సర్‌ను వేగవంతం చేయండి"</string>
@@ -2233,7 +2235,7 @@
     <string name="trackpad_reverse_scrolling_summary" msgid="6048648562887499036">"మీరు దిగువకు స్క్రోల్ చేసినప్పుడు కంటెంట్ ఎగువకు వెళుతుంది"</string>
     <string name="trackpad_bottom_right_tap_title" msgid="230337692279220068">"దిగువున కుడి వైపు క్లిక్ చేయడం"</string>
     <string name="trackpad_bottom_right_tap_summary" msgid="4467915480282133447">"టచ్‌-ప్యాడ్ కింద, కుడి మూలన మరిన్ని ఆప్షన్‌లను క్లిక్ చేయండి"</string>
-    <string name="trackpad_pointer_speed" msgid="5672221910698079303">"కర్సర్ వేగం"</string>
+    <string name="trackpad_pointer_speed" msgid="5672221910698079303">"కర్సర్ స్పీడ్"</string>
     <string name="trackpad_pointer_speed_make_faster_desc" msgid="2954555994130361440">"కర్సర్‌ను వేగవంతం చేయండి"</string>
     <string name="trackpad_pointer_speed_make_slower_desc" msgid="3071350599514464670">"కర్సర్‌ను నెమ్మదిగా ఉండేలా సెట్ చేయండి"</string>
     <string name="three_finger_tap_preference_title" msgid="1836080810837854140">"\'మూడు వేళ్లతో ట్యాప్ చేయండి\'ని ఉపయోగించండి"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"మీ ఫీడ్‌బ్యాక్‌ను షేర్ చేయండి"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"మ్యాగ్నిఫికేషన్‌తో మీరు ఎంత మేరకు సంతృప్తి చెందారు?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"సర్వేలో పాల్గొనండి"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"అడ్మిన్ కంట్రోల్‌లో ఉంది"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"డౌన్‌లోడ్ అయిన యాప్‌లు"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ప్రయోగాత్మకం"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"ఫీచర్ ఫ్లాగ్‌లు"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"చివరిసారి పూర్తిగా ఛార్జ్ చేసింది"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"పూర్తి ఛార్జ్ మిగిలి ఉండే సమయం"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"మిగిలి ఉన్న బ్యాటరీ లైఫ్ కేవలం అంచనా మాత్రమే, వినియోగాన్ని బట్టి మారవచ్చు"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"బ్యాటరీ వినియోగం"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"చివరిగా పూర్తి ఛార్జ్ చేసినప్పటి నుండి వినియోగంలో లేదు"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"గత 24 గంటల నుండి ఎలాంటి వినియోగం లేదు"</string>

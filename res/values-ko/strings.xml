@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> 사용자 인증 정보"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP 방식"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2단계 인증"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA 인증서"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"최소 TLS 버전"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"온라인 인증서 상태"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"의견 공유"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"확대에 얼마나 만족하시나요?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"설문조사 참여"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"관리자가 제어"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"다운로드한 앱"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"실험"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"기능 플래그"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"충전 완료 시간"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"충전 완료 후 사용 가능 시간"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"남은 배터리 수명은 대략적인 수치이며, 사용량에 따라 바뀔 수 있습니다."</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g><xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"배터리 사용량"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"마지막으로 완전히 충전한 이후 사용 안함"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"지난 24시간 동안 사용 안 함"</string>

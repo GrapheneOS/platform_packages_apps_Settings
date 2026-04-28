@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> क्रेडेंशियल"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP पद्धत"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"टप्पा 2 प्रमाणीकरण"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA प्रमाणपत्र"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"किमान TLS आवृत्ती"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ऑनलाइन प्रमाणपत्र स्टेटस"</string>
@@ -2153,7 +2155,7 @@
     <string name="input_setting_bounce_keys_seekbar_desc" msgid="4575595566548124309">"बाउन्स की मर्यादा वेळ"</string>
     <string name="input_setting_slow_keys_seekbar_desc" msgid="2171726970136563995">"स्लो की मर्यादा वेळ"</string>
     <string name="slow_keys" msgid="2891452895499690837">"स्लो की"</string>
-    <string name="slow_keys_summary" msgid="3852534180402969185">"की नोंदण्यापूर्वी तुम्हाला ती किती काळ धरून ठेवायची आहे हे बदला"</string>
+    <string name="slow_keys_summary" msgid="3852534180402969185">"की नोंदवण्यापूर्वी तुम्हाला ती किती काळ धरून ठेवायची आहे हे बदला"</string>
     <string name="sticky_keys" msgid="7317317044898161747">"स्टिकी की"</string>
     <string name="sticky_keys_summary" msgid="1844953803625480623">"की एकत्र धरून ठेवण्याऐवजी शॉर्टकटसाठी एकावेळी एक की प्रेस करा"</string>
     <string name="mouse_keys" msgid="6237254627808525540">"माउस की"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"तुमचा फीडबॅक शेअर करा"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"तुम्ही मॅग्निफिकेशनबाबत कितपत समाधानी आहात?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"सर्वेक्षण करा"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"ॲडमिनद्वारे नियंत्रित"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"डाउनलोड केलेली अ‍ॅप्स"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"प्रायोगिक"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"वैशिष्‍ट्य फ्लॅग"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"शेवटचे पूर्ण चार्ज"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"पूर्ण चार्ज सुमारे इतका वेळ टिकते"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"शिल्लक बॅटरी लाइफ अंदाजे आहे आणि वापराच्या आधारे बदलू शकते"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>⁠"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"बॅटरी वापर"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"बॅटरी शेवटची पूर्ण चार्ज केल्यानंतर वापरली गेली नाही"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"मागील २४ तासांमध्ये बॅटरी वापरलेली नाही"</string>

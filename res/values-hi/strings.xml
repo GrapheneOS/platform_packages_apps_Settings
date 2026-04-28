@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> प्रमाणिकता"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"ईएपी तरीका"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"फ़ेज़ 2 ऑथेंटिकेशन"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA सर्टिफ़िकेट"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"कम से कम TLS वाला वर्शन"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"सर्टिफ़िकेट का ऑनलाइन स्टेटस"</string>
@@ -2198,7 +2200,7 @@
     <string name="language_and_input_for_work_category_title" msgid="2546950919124199743">"काम के प्रोफ़ाइल से जुड़े कीबोर्ड और टूल"</string>
     <string name="keyboard_default_layout" msgid="5377811770620422301">"डिफ़ॉल्ट रूप से"</string>
     <string name="game_controller_settings_title" msgid="7088469312082579978">"गेम कंट्रोलर"</string>
-    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"कंट्रोलर के बटन दबाने पर होने वाली कार्रवाइयों को अपनी पसंद के मुताबिक बनाएं"</string>
+    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"अपने हिसाब से यह तय करें कि कंट्रोलर का कौनसा बटन दबाने पर क्या कार्रवाई हो"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"बटन"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"निर्देश"</string>
     <string name="game_controller_button_a" msgid="5071545867597871251">"A बटन"</string>
@@ -2237,7 +2239,7 @@
     <string name="trackpad_pointer_speed_make_faster_desc" msgid="2954555994130361440">"कर्सर की स्पीड बढ़ाएं"</string>
     <string name="trackpad_pointer_speed_make_slower_desc" msgid="3071350599514464670">"कर्सर की स्पीड कम करें"</string>
     <string name="three_finger_tap_preference_title" msgid="1836080810837854140">"तीन उंगलियों से टैप करें"</string>
-    <string name="touchpad_acceleration_title" msgid="176627555191021888">"टचपैड की रफ़्तार"</string>
+    <string name="touchpad_acceleration_title" msgid="176627555191021888">"टचपैड की स्पीड"</string>
     <string name="touchpad_acceleration_summary" msgid="8057075483967535793">"टचपैड पर उंगलियां तेज़ी से चलाने पर, कर्सर ज़्यादा दूर तक मूव करेगा"</string>
     <string name="pointer_fill_style" msgid="561690299676235020">"कर्सर का रंग"</string>
     <string name="pointer_fill_style_black_button" msgid="5831307568100774564">"कर्सर की फ़िल स्टाइल को काले रंग में बदलें"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"सुझाव/राय दें या शिकायत करें"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ज़ूम करने की सुविधा से आप किस हद तक संतुष्ट हैं?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"सर्वे में हिस्सा लें"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"इसका कंट्रोल एडमिन के पास है"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"डाउनलोड किए गए ऐप्लिकेशन"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"प्रयोग के लिए"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"फ़ीचर फ़्लैग"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"पिछली बार पूरी तरह चार्ज किया गया"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"बैटरी पूरी चार्ज होने पर करीब इतनी देर चलती है"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"कितनी बैटरी बची है इसका सिर्फ़ अनुमान मिलता है और इस्तेमाल के आधार पर इसमें बदलाव हो सकता है"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"बैटरी खर्च"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"पिछली बार पूरी चार्ज होने के बाद, बैटरी का इस्तेमाल नहीं किया गया"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"पिछले 24 घंटे में, बैटरी का इस्तेमाल नहीं हुआ"</string>

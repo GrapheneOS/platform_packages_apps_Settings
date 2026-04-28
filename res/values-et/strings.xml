@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Üksuse <xliff:g id="NAME">%1$s</xliff:g> mandaat"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP meetod"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2. etapi autentimine"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA-sertifikaat"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimaalne TLS-i versioon"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Sertifikaadi olek onlainis"</string>
@@ -2159,7 +2161,7 @@
     <string name="mouse_keys" msgid="6237254627808525540">"Hiireklahvid"</string>
     <string name="mouse_keys_main_title" msgid="3570638931365221460">"Kasuta hiireklahve"</string>
     <string name="accessibility_mouse_keys_shortcut_title" msgid="7621635104533584115">"Hiireklahvide otseteed"</string>
-    <string name="mouse_keys_summary" msgid="6512910710030108693">"Kasutage kursori juhtimiseks klaviatuuri."</string>
+    <string name="mouse_keys_summary" msgid="6512910710030108693">"Kasutage kursori juhtimiseks klaviatuuri"</string>
     <string name="mouse_keys_max_speed_title" msgid="2651688711606971145">"Kiirus"</string>
     <string name="mouse_keys_seek_bar_decrease_button_description" msgid="9077624857206032509">"Vähenda"</string>
     <string name="mouse_keys_seek_bar_increase_button_description" msgid="2721662400858172203">"Suurenda"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Andke tagasisidet"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Kui rahul te suurendusega olete?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Osalege küsitluses"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Juhib administraator"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Allalaaditud rakendused"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Katseline"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Funktsiooni märgistamised"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Viimane täislaadimine"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Täislaaditud seade kestab umbes"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Aku järelejäänud tööaeg on ligikaudne ja võib sõltuvalt kasutusest muutuda."</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Akukasutus"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Pole pärast viimast täislaadimist kasutatud"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Pole viimase 24 tunni jooksul kasutatud"</string>
@@ -5181,7 +5181,7 @@
     <string name="account_dashboard_title_with_passkeys" msgid="648242372086733541">"Paroolid, pääsu­võtmed ja kontod"</string>
     <string name="dashboard_title_passwords_passkeys" msgid="1811104856434785799">"Paroolid ja pääsuvõtmed"</string>
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"Kontod ja varundamine"</string>
-    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Andmete varundamine, andmete teisaldamine teisest seadmest."</string>
+    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Andmete varundamine, andmete teisaldamine teisest seadmest"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"Kontode haldamine"</string>
     <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Andmete varundamine või kopeerimine"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Kas lülitada kõik teenused välja?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Paroolid, pääsuvõtmed ja muu salvestatud teave pole sisselogimisel automaattäiteks saadaval."</string>
