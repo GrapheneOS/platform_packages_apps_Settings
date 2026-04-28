@@ -17,6 +17,7 @@
 package com.android.settings.security;
 
 import android.app.Dialog;
+import android.content.DialogInterface;
 import android.os.Bundle;
 import android.util.Log;
 import android.widget.EditText;
@@ -133,6 +134,44 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.enter_current_sim_pin_after_mismatch,
                 numAttemptsRemaining,
                 null);
+    }
+
+    /**
+     * Returns a dialog requesting the user to enter the current SIM PIN when the user starts the
+     * journey to protect the SIM with a PIN.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPin(String requestKey) {
+        return createFragmentWithArgs(
+                R.string.provide_current_sim_pin_title,
+                R.string.provide_current_sim_pin,
+                requestKey);
+    }
+
+    /**
+     * Same as {@code newEnterCurrentPin} but with a hint about the correct format of the PIN.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPinWithHint(String requestKey) {
+        return createFragmentWithArgs(
+                R.string.provide_current_sim_pin_title, R.string.sim_invalid_pin_hint, requestKey);
+    }
+
+    /**
+     * Returns a dialog requesting the user to enter the current SIM PIN when the user has already
+     * tried entering a PIN but the PIN provided is wrong.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPin(
+            int numAttemptsRemaining, String requestKey) {
+        return createFragmentWithArgs(
+                R.string.provide_current_sim_pin_title,
+                R.string.enter_current_sim_pin_after_mismatch,
+                numAttemptsRemaining,
+                requestKey);
     }
 
     /**
@@ -254,6 +293,12 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         return builder.create();
     }
 
+    @Override
+    public void onCancel(@NonNull DialogInterface dialog) {
+        super.onCancel(dialog);
+        invokeCancelCallback();
+    }
+
     @Nullable
     private SimPinEntryListener getPinEntryListener() {
         Fragment parent = getParentFragment();
@@ -285,23 +330,18 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         Bundle result = new Bundle();
         result.putString(BUNDLE_KEY_PIN, pin);
 
-        if (sendFragmentResult(result)) {
-            dismiss();
-            return;
+        if (!sendFragmentResult(result)) {
+            // TODO: b/487265436 - remove this block entirely once fully migrated
+            SimPinEntryListener listener = getPinEntryListener();
+            if (listener != null) {
+                listener.onPinEntered(pin);
+            } else {
+                Log.w(
+                        TAG,
+                        "No parent listener and no request key provided; entered PIN will have no"
+                                + " impact.");
+            }
         }
-
-        // TODO: b/487265436 - remove this block entirely once fully migrated
-        SimPinEntryListener listener = getPinEntryListener();
-        if (listener != null) {
-            listener.onPinEntered(pin);
-            dismiss();
-            return;
-        }
-
-        Log.w(
-                TAG,
-                "No parent listener and no request key provided; entered PIN will have no"
-                        + " impact.");
 
         dismiss();
     }
@@ -310,15 +350,12 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         Bundle result = new Bundle();
         result.putBoolean(BUNDLE_KEY_CANCELLED, true);
 
-        if (sendFragmentResult(result)) {
-            dismiss();
-            return;
-        }
-
-        // TODO: b/487265436 - remove this block entirely once fully migrated
-        SimPinEntryListener listener = getPinEntryListener();
-        if (listener != null) {
-            listener.onEntryCancelled();
+        if (!sendFragmentResult(result)) {
+            // TODO: b/487265436 - remove this block entirely once fully migrated
+            SimPinEntryListener listener = getPinEntryListener();
+            if (listener != null) {
+                listener.onEntryCancelled();
+            }
         }
 
         dismiss();

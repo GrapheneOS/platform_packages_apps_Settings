@@ -52,6 +52,8 @@ public class ControlAutoSimPinManagementFragment extends BaseSimPinFragment {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        use(ManualSimProtectionModePreferenceController.class).obtainViewModel();
+        use(AutomaticSimProtectionModePreferenceController.class).obtainViewModel();
         use(ChangeSimPinPreferenceController.class).obtainViewModel();
     }
 
@@ -60,6 +62,10 @@ public class ControlAutoSimPinManagementFragment extends BaseSimPinFragment {
         super.onViewCreated(view, savedInstanceState);
 
         use(ChangeSimPinPreferenceController.class).setupObservers(getViewLifecycleOwner());
+        use(ManualSimProtectionModePreferenceController.class)
+                .setupObservers(getViewLifecycleOwner());
+        use(AutomaticSimProtectionModePreferenceController.class)
+                .setupObservers(getViewLifecycleOwner());
     }
 
     @Override

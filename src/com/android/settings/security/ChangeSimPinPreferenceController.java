@@ -123,7 +123,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     }
 
     private void handleDialogRequest(
-            @Nullable ChangeSimPinViewModel.Event<ChangeSimPinViewModel.DialogRequest> event) {
+            @Nullable SimPinViewModelEvent<ChangeSimPinViewModel.DialogRequest> event) {
         if (event == null || mViewModel == null) {
             return;
         }
@@ -134,7 +134,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
         }
     }
 
-    private void handlePinChangeResult(@Nullable ChangeSimPinViewModel.Event<PinResult> event) {
+    private void handlePinChangeResult(@Nullable SimPinViewModelEvent<PinResult> event) {
         if (event == null || mViewModel == null) {
             return;
         }
@@ -149,7 +149,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
         }
     }
 
-    private void handleCancelEvent(@Nullable ChangeSimPinViewModel.Event<Boolean> event) {
+    private void handleCancelEvent(@Nullable SimPinViewModelEvent<Boolean> event) {
         if (event == null || mViewModel == null) {
             return;
         }
