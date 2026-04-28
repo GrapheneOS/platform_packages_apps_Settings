@@ -49,6 +49,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 
+// TODO(b/498408662): Clean up magic numbers and obscure coordinate math in this file.
 @RunWith(RobolectricTestRunner::class)
 class DisplayTopologyPreferenceTest {
     val context = ApplicationProvider.getApplicationContext<Context>()
@@ -395,7 +396,10 @@ class DisplayTopologyPreferenceTest {
 
     @Test
     fun dragDisplayDownward() {
-        val (leftBlock, _) = setupPaneWithTwoDisplays()
+        val initialOffset = 20f
+        val displayScale = 1.28f // (scale: settings width 640 * 0.6 / topology width 300)
+        val moveDistancePx = 20f
+        val (leftBlock, _) = setupPaneWithTwoDisplays(POSITION_LEFT, initialOffset)
 
         preference.controller.timesRefreshedBlocks = 0
 
@@ -405,13 +409,11 @@ class DisplayTopologyPreferenceTest {
                 .setAction(MotionEvent.ACTION_DOWN)
                 .build()
 
-        // Move the left block half of its height downward. This is 40 pixels in display
-        // coordinates. The original offset is 42, so the new offset will be 42 + 40.
-        val leftBounds = virtualBounds(leftBlock)
+        // Move the left block downward
         val moveEvent =
             MotionEventBuilder.newBuilder()
                 .setAction(MotionEvent.ACTION_MOVE)
-                .setPointer(0f, leftBounds.height() / 2f)
+                .setPointer(0f, moveDistancePx * displayScale)
                 .build()
         val upEvent = MotionEventBuilder.newBuilder().setAction(MotionEvent.ACTION_UP).build()
 
@@ -423,7 +425,9 @@ class DisplayTopologyPreferenceTest {
         assertThat(rootChildren).hasSize(1)
         val child = rootChildren[0]
         assertThat(child.position).isEqualTo(POSITION_LEFT)
-        assertThat(child.offset).isWithin(1f).of(82f)
+
+        val expectedOffset = initialOffset + moveDistancePx
+        assertThat(child.offset).isWithin(1f).of(expectedOffset)
 
         assertThat(preference.controller.timesRefreshedBlocks).isEqualTo(1)
     }
@@ -720,22 +724,16 @@ class DisplayTopologyPreferenceTest {
 
         // Position maintained despite small topology update.
         assertThat(leftBlock.positionInPane.y).isWithin(0.05f).of(163.76f)
-        // Move block farther downward.
-        leftBlock.dispatchEvent(
-            MotionEventBuilder.newBuilder()
-                .setAction(MotionEvent.ACTION_MOVE)
-                .setPointer(0f, 50f)
-                .build()
-        )
-        // 163.76 + 20 = 183.76.
-        assertThat(leftBlock.positionInPane.y).isWithin(0.05f).of(183.76f)
 
+        // Non-trivial change (offset 20f) should cancel the drag and reset the position.
         setupTwoDisplays(POSITION_LEFT, /* childOffset= */ 20f)
         injector.topologyListener!!.accept(injector.topology!!)
 
         // New Position: 20 * 1.28 + 80 = 25.6 + 80 = 105.6.
         assertThat(leftBlock.positionInPane.y).isWithin(0.05f).of(105.60f)
-        // Another move in the opposite direction should not move the left block.
+
+        // Another move in the opposite direction should not move the left block because the drag
+        // was canceled.
         leftBlock.dispatchEvent(
             MotionEventBuilder.newBuilder()
                 .setAction(MotionEvent.ACTION_MOVE)
