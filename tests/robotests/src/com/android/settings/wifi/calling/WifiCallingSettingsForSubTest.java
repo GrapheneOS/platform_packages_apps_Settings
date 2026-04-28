@@ -43,6 +43,7 @@ import android.os.Bundle;
 import android.os.PersistableBundle;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.CarrierConfigManager;
+import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.telephony.ims.ImsMmTelManager;
 import android.telephony.satellite.SatelliteManager;
@@ -212,6 +213,17 @@ public class WifiCallingSettingsForSubTest {
 
         // Verify that finish() is called
         verify(mFragment).finish();
+    }
+
+    @Test
+    public void onViewCreated_invalidSubId_shouldFinish() {
+        ReflectionHelpers.setField(mFragment, "mSubId",
+              SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+
+        mFragment.onViewCreated(mView, null);
+
+        verify(mFragment).finish();
+        verify(mFragment, never()).getWifiCallingRepository();
     }
 
     @Test

@@ -334,6 +334,11 @@ public class WifiCallingSettingsForSub extends DashboardFragment
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
+        if (!SubscriptionManager.isValidSubscriptionId(mSubId)) {
+            Log.w(TAG, "Invalid subId: " + mSubId);
+            finish();
+            return;
+        }
         getWifiCallingRepository().collectIsWifiCallingReadyFlow(
                 getLifecycleOwner(), (isWifiWifiCallingReadyFlow) -> {
                     if (!isWifiWifiCallingReadyFlow) {
