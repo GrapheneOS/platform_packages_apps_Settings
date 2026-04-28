@@ -29,10 +29,10 @@ import com.android.settingslib.metadata.PreferenceIconProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.widget.SettingsThemeHelper.isExpressiveTheme
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 
 @ProvidePreferenceScreen(SoundScreen.KEY)
 open class SoundScreen : PreferenceScreenMixin, PreferenceIconProvider {
@@ -96,6 +96,7 @@ open class SoundScreen : PreferenceScreenMixin, PreferenceIconProvider {
                 title = R.string.system_sounds_and_vibrations_category_title,
             ) order -111 +=
                 {
+                    +NotificationSoundEnabledPreference() order -55
                     +DialPadTonePreference() order -50
                     +ScreenLockSoundPreference() order -45
                     +ChargingSoundPreference() order -40
