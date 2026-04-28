@@ -38,7 +38,6 @@ import android.os.SystemProperties;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
-import android.text.format.DateUtils;
 
 import androidx.preference.PreferenceScreen;
 
@@ -58,7 +57,6 @@ import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
@@ -66,8 +64,6 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowPowerManager;
-
-import java.time.Duration;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowEntityHeaderController.class, ShadowUtils.class})
@@ -187,31 +183,6 @@ public class BatteryHeaderTextPreferenceControllerTest {
 
         final String expectedResult = "Battery Saver on • " + TIME_LEFT;
         verify(mBatteryHeaderTextPreference).setText(expectedResult);
-    }
-
-    @Test
-    public void updatePreference_powerSaverOn_showPowerSaverOnWithWeekOfDay() {
-        setChargingState(/* isDischarging */ true, /* updatedByStatusFeature */ false);
-        // 24 hours later (guaranteed to not be "today")
-        mBatteryInfo.remainingTimeUs = Duration.ofHours(24).toMillis() * 1000L;
-        mShadowPowerManager.setIsPowerSaveMode(true);
-
-        mController.updateHeaderPreference(mBatteryInfo);
-
-        final ArgumentCaptor<CharSequence> captor = ArgumentCaptor.forClass(CharSequence.class);
-        verify(mBatteryHeaderTextPreference).setText(captor.capture());
-        final String result = captor.getValue().toString();
-
-        long targetMs = System.currentTimeMillis() + (mBatteryInfo.remainingTimeUs / 1000);
-        String expectedDay =
-                DateUtils.formatDateTime(
-                        mContext,
-                        targetMs,
-                        DateUtils.FORMAT_SHOW_WEEKDAY | DateUtils.FORMAT_ABBREV_WEEKDAY);
-
-        assertThat(result).contains("Battery Saver on • ");
-        assertThat(result).contains(TIME_LEFT);
-        assertThat(result).contains(expectedDay);
     }
 
     @Test
@@ -477,7 +448,8 @@ public class BatteryHeaderTextPreferenceControllerTest {
     @EnableFlags(android.os.Flags.FLAG_BATTERY_CHARGING_INFO_API)
     public void updateBatteryStatus_flagOnPluggedForceFullChargeNullLabel_showsNormalLabel() {
         mBatteryInfo.remainingLabel = "remaining label";
-        setupForceFullCharge(/* forceFull= */ true, /* expectedLabel= */ null, /* plugged= */ true);
+        setupForceFullCharge(
+                /* forceFull= */ true, /* expectedLabel= */ null, /* plugged= */ true);
 
         mController.updateBatteryStatus(/* label= */ null, mBatteryInfo);
 
@@ -509,32 +481,6 @@ public class BatteryHeaderTextPreferenceControllerTest {
 
         final String expectedResult = "Low battery • " + TIME_LEFT;
         verify(mBatteryHeaderTextPreference).setText(expectedResult);
-    }
-
-    @Test
-    public void updateHeaderByBatteryTips_lowBatteryTip_showLowBatteryWithWeekOfDay() {
-        setChargingState(/* isDischarging */ true, /* updatedByStatusFeature */ false);
-        // 24 hours later (guaranteed to not be "today")
-        mBatteryInfo.remainingTimeUs = Duration.ofHours(24).toMillis() * 1000L;
-        BatteryTip lowBatteryTip =
-                new LowBatteryTip(BatteryTip.StateType.NEW, /* powerSaveModeOn */ false);
-
-        mController.updateHeaderByBatteryTips(lowBatteryTip, mBatteryInfo);
-
-        final ArgumentCaptor<CharSequence> captor = ArgumentCaptor.forClass(CharSequence.class);
-        verify(mBatteryHeaderTextPreference).setText(captor.capture());
-        final String result = captor.getValue().toString();
-
-        long targetMs = System.currentTimeMillis() + (mBatteryInfo.remainingTimeUs / 1000);
-        String expectedDay =
-                DateUtils.formatDateTime(
-                        mContext,
-                        targetMs,
-                        DateUtils.FORMAT_SHOW_WEEKDAY | DateUtils.FORMAT_ABBREV_WEEKDAY);
-
-        assertThat(result).contains("Low battery • ");
-        assertThat(result).contains(TIME_LEFT);
-        assertThat(result).contains(expectedDay);
     }
 
     @Test
@@ -630,48 +576,13 @@ public class BatteryHeaderTextPreferenceControllerTest {
     @Test
     @EnableFlags(android.os.Flags.FLAG_BATTERY_CHARGING_INFO_API)
     public void updateHeaderPreference_flagOnPluggedForceFullChargeNullLabel_showsNormalLabel() {
-        setupForceFullCharge(/* forceFull= */ true, /* expectedLabel= */ null, /* plugged= */ true);
+        setupForceFullCharge(
+                /* forceFull= */ true, /* expectedLabel= */ null, /* plugged= */ true);
         mBatteryInfo.remainingLabel = "remaining label";
 
         mController.updateHeaderPreference(mBatteryInfo);
 
         verify(mBatteryHeaderTextPreference).setText(mBatteryInfo.remainingLabel);
-    }
-
-    @Test
-    public void updatePreference_dischargingAndToday_showRemainingLabelOnly() {
-        mBatteryInfo.discharging = true;
-        mBatteryInfo.remainingLabel = "Until 6:00 PM";
-        // 0 remaining time to ensure it evaluates to "today"
-        mBatteryInfo.remainingTimeUs = 0;
-
-        mController.updateHeaderPreference(mBatteryInfo);
-
-        verify(mBatteryHeaderTextPreference).setText("Until 6:00 PM");
-    }
-
-    @Test
-    public void updatePreference_dischargingAndTomorrow_showRemainingLabelWithDayOfWeek() {
-        mBatteryInfo.discharging = true;
-        mBatteryInfo.remainingLabel = "Until 6:00 AM";
-        // 24 hours later (guaranteed to not be "today")
-        mBatteryInfo.remainingTimeUs = Duration.ofHours(24).toMillis() * 1000L;
-
-        mController.updateHeaderPreference(mBatteryInfo);
-
-        final ArgumentCaptor<CharSequence> captor = ArgumentCaptor.forClass(CharSequence.class);
-        verify(mBatteryHeaderTextPreference).setText(captor.capture());
-        final String result = captor.getValue().toString();
-
-        long targetMs = System.currentTimeMillis() + (mBatteryInfo.remainingTimeUs / 1000);
-        String expectedDay =
-                DateUtils.formatDateTime(
-                        mContext,
-                        targetMs,
-                        DateUtils.FORMAT_SHOW_WEEKDAY | DateUtils.FORMAT_ABBREV_WEEKDAY);
-
-        assertThat(result).contains("Until 6:00 AM");
-        assertThat(result).contains(expectedDay);
     }
 
     @Test

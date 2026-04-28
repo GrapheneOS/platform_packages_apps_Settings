@@ -29,7 +29,6 @@ import android.hardware.usb.UsbManager;
 import android.hardware.usb.UsbPort;
 import android.hardware.usb.UsbPortStatus;
 import android.os.BatteryManager;
-import android.text.format.DateUtils;
 
 import androidx.preference.Preference;
 import androidx.test.core.app.ApplicationProvider;
@@ -44,8 +43,6 @@ import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
-
-import java.time.Duration;
 
 @RunWith(RobolectricTestRunner.class)
 public class TopLevelBatteryPreferenceControllerTest {
@@ -119,52 +116,13 @@ public class TopLevelBatteryPreferenceControllerTest {
     }
 
     @Test
-    public void getDashboardLabel_returnsRemainingLabel_withoutWeekOfDay() {
-        mController.mPreference = new Preference(mContext);
-        BatteryInfo info = new BatteryInfo();
-        info.batteryPercentString = "10%";
-        info.remainingLabel = "Until 1:00 AM";
-        info.remainingTimeUs = 0;
-
-        final String label =
-                mController
-                        .getDashboardLabel(mContext, info, /* batteryStatusUpdate= */ true)
-                        .toString();
-
-        assertThat(label).isEqualTo("10% - Until 1:00 AM");
-    }
-
-    @Test
-    public void getDashboardLabel_returnsRemainingLabel_withWeekOfDay() {
-        mController.mPreference = new Preference(mContext);
-        BatteryInfo info = new BatteryInfo();
-        info.batteryPercentString = "100%";
-        info.remainingLabel = "Until 9:45 AM";
-        // 24 hours later (guaranteed to not be "today")
-        info.remainingTimeUs = Duration.ofHours(24).toMillis() * 1000L;
-
-        final String label = mController.getDashboardLabel(mContext, info, true).toString();
-
-        final long targetMs = System.currentTimeMillis() + (info.remainingTimeUs / 1000);
-        final String expectedDay =
-                DateUtils.formatDateTime(
-                        mContext,
-                        targetMs,
-                        DateUtils.FORMAT_SHOW_WEEKDAY | DateUtils.FORMAT_ABBREV_WEEKDAY);
-
-        assertThat(label).contains("Until 9:45 AM");
-        assertThat(label).contains(expectedDay);
-    }
-
-    @Test
     public void getDashboardLabel_returnsChargeLabel() {
         mController.mPreference = new Preference(mContext);
         BatteryInfo info = new BatteryInfo();
         info.discharging = false;
         info.chargeLabel = "5% - charging";
 
-        assertThat(mController.getDashboardLabel(mContext, info, /* batteryStatusUpdate= */ true))
-                .isEqualTo(info.chargeLabel);
+        assertThat(mController.getDashboardLabel(mContext, info, true)).isEqualTo(info.chargeLabel);
     }
 
     @Test
@@ -174,7 +132,7 @@ public class TopLevelBatteryPreferenceControllerTest {
         BatteryInfo info = new BatteryInfo();
         info.batteryPercentString = "66%";
 
-        assertThat(mController.getDashboardLabel(mContext, info, /* batteryStatusUpdate= */ true))
+        assertThat(mController.getDashboardLabel(mContext, info, true))
                 .isEqualTo(
                         mContext.getString(
                                 com.android.settingslib.R.string
@@ -189,8 +147,7 @@ public class TopLevelBatteryPreferenceControllerTest {
         info.batteryStatus = BatteryManager.BATTERY_STATUS_NOT_CHARGING;
         info.statusLabel = "expected returned label";
 
-        assertThat(mController.getDashboardLabel(mContext, info, /* batteryStatusUpdate= */ true))
-                .isEqualTo(info.statusLabel);
+        assertThat(mController.getDashboardLabel(mContext, info, true)).isEqualTo(info.statusLabel);
     }
 
     @Test

@@ -141,19 +141,15 @@ public class BatteryHeaderTextPreferenceController extends BasePreferenceControl
             final String powerSaverOn =
                     mContext.getString(R.string.battery_tip_early_heads_up_done_title);
             return mContext.getString(
-                    R.string.battery_state_and_duration,
-                    powerSaverOn,
-                    BatteryUtils.getEnhancedRemainingLabel(mContext, info));
+                    R.string.battery_state_and_duration, powerSaverOn, info.remainingLabel);
         } else if (mBatteryTip != null && mBatteryTip.getType() == BatteryTip.TipType.LOW_BATTERY) {
             // Low battery state
             final String lowBattery = mContext.getString(R.string.low_battery_summary);
             return mContext.getString(
-                    R.string.battery_state_and_duration,
-                    lowBattery,
-                    BatteryUtils.getEnhancedRemainingLabel(mContext, info));
+                    R.string.battery_state_and_duration, lowBattery, info.remainingLabel);
         } else {
             // Discharging state
-            return BatteryUtils.getEnhancedRemainingLabel(mContext, info);
+            return info.remainingLabel;
         }
     }
 
