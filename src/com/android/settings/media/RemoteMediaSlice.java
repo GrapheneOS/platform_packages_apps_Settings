@@ -19,7 +19,6 @@ package com.android.settings.media;
 import static android.app.slice.Slice.EXTRA_RANGE_VALUE;
 import static android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE;
 
-import static com.android.media.flags.Flags.fixOutputSwitcherMultiuserSupport;
 import static com.android.settings.slices.CustomSliceRegistry.REMOTE_MEDIA_SLICE_URI;
 
 import android.app.PendingIntent;
@@ -85,15 +84,9 @@ public class RemoteMediaSlice implements CustomSliceable {
             var outputDialogIntent = new Intent()
                     .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME)
                     .setAction(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG)
-                    .putExtra(MediaOutputConstants.EXTRA_PACKAGE_NAME,
-                            info.getClientPackageName());
-            if (fixOutputSwitcherMultiuserSupport()) {
-                outputDialogIntent.putExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
-                        mContext.getUser());
-                mContext.sendBroadcastAsUser(outputDialogIntent, UserHandle.SYSTEM);
-            } else {
-                mContext.sendBroadcast(outputDialogIntent);
-            }
+                    .putExtra(MediaOutputConstants.EXTRA_PACKAGE_NAME, info.getClientPackageName())
+                    .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE, mContext.getUser());
+            mContext.sendBroadcastAsUser(outputDialogIntent, UserHandle.SYSTEM);
             // Dismiss volume panel
             mContext.sendBroadcast(new Intent()
                     .setPackage(MediaOutputConstants.SETTINGS_PACKAGE_NAME)

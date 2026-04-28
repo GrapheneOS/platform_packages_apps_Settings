@@ -17,7 +17,6 @@
 
 package com.android.settings.media;
 
-import static com.android.media.flags.Flags.FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT;
 import static com.android.settings.slices.CustomSliceRegistry.MEDIA_OUTPUT_INDICATOR_SLICE_URI;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -40,9 +39,6 @@ import android.media.session.MediaSession;
 import android.net.Uri;
 import android.os.Process;
 import android.os.UserHandle;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 import android.text.TextUtils;
 
 import androidx.slice.Slice;
@@ -91,8 +87,6 @@ public class MediaOutputIndicatorSliceTest {
 
     private final List<MediaDevice> mDevices = new ArrayList<>();
 
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Mock
     private LocalBluetoothManager mLocalBluetoothManager;
     @Mock
@@ -219,32 +213,7 @@ public class MediaOutputIndicatorSliceTest {
     }
 
     @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
     public void onNotifyChange_withActiveLocalMedia_verifyIntentExtra() {
-        when(mMediaController.getSessionToken()).thenReturn(mToken);
-        when(mMediaController.getPackageName()).thenReturn(TEST_PACKAGE_NAME);
-        doReturn(mMediaController).when(sMediaOutputIndicatorWorker)
-                .getActiveLocalMediaController();
-        ArgumentCaptor<Intent> argument = ArgumentCaptor.forClass(Intent.class);
-
-        mMediaOutputIndicatorSlice.onNotifyChange(null);
-        verify(mContext, times(2)).sendBroadcast(argument.capture());
-        List<Intent> intentList = argument.getAllValues();
-        Intent intent = intentList.get(0);
-
-        assertThat(TextUtils.equals(TEST_PACKAGE_NAME, intent.getStringExtra(
-                MediaOutputConstants.EXTRA_PACKAGE_NAME))).isTrue();
-        assertThat(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG).isEqualTo(
-                intent.getAction());
-        assertThat(TextUtils.equals(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME,
-                intent.getPackage())).isTrue();
-        assertThat(mToken == intent.getExtras().getParcelable(
-                MediaOutputConstants.KEY_MEDIA_SESSION_TOKEN)).isTrue();
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void onNotifyChange_withActiveLocalMedia_multiuserFlag_verifyIntentExtra() {
         when(mMediaController.getSessionToken()).thenReturn(mToken);
         when(mMediaController.getPackageName()).thenReturn(TEST_PACKAGE_NAME);
         doReturn(mMediaController).when(sMediaOutputIndicatorWorker)
@@ -269,50 +238,8 @@ public class MediaOutputIndicatorSliceTest {
                 mToken);
         assertThat(targetUserCaptor.getValue()).isEqualTo(UserHandle.SYSTEM);
     }
-
     @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void onNotifyChange_withoutActiveLocalMedia_verifyIntentExtra() {
-        doReturn(mMediaController).when(sMediaOutputIndicatorWorker)
-                .getActiveLocalMediaController();
-        ArgumentCaptor<Intent> argument = ArgumentCaptor.forClass(Intent.class);
-
-        mMediaOutputIndicatorSlice.onNotifyChange(null);
-        verify(mContext, times(2)).sendBroadcast(argument.capture());
-        List<Intent> intentList = argument.getAllValues();
-        Intent intent = intentList.get(0);
-
-        assertThat(TextUtils.isEmpty(intent.getStringExtra(
-                MediaOutputConstants.EXTRA_PACKAGE_NAME))).isTrue();
-        assertThat(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG).isEqualTo(
-                intent.getAction());
-        assertThat(TextUtils.equals(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME,
-                intent.getPackage())).isTrue();
-        assertThat(intent.getExtras().getParcelable(
-                MediaOutputConstants.KEY_MEDIA_SESSION_TOKEN) == null).isTrue();
-    }
-
-    @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
     public void onNotifyChange_withoutMediaController_verifyIntentExtra() {
-        doReturn(null).when(sMediaOutputIndicatorWorker)
-                .getActiveLocalMediaController();
-        ArgumentCaptor<Intent> argument = ArgumentCaptor.forClass(Intent.class);
-
-        mMediaOutputIndicatorSlice.onNotifyChange(null);
-        verify(mContext, times(2)).sendBroadcast(argument.capture());
-        List<Intent> intentList = argument.getAllValues();
-        Intent intent = intentList.get(0);
-
-        assertThat(intent.getAction()).isEqualTo(
-                MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
-        assertThat(TextUtils.equals(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME,
-                intent.getPackage())).isTrue();
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void onNotifyChange_withoutMediaController_multiuserFlag_verifyIntentExtra() {
         doReturn(null).when(sMediaOutputIndicatorWorker)
                 .getActiveLocalMediaController();
         ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);

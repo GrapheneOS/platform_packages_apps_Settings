@@ -16,8 +16,6 @@
 
 package com.android.settings.sound;
 
-import static com.android.media.flags.Flags.fixOutputSwitcherMultiuserSupport;
-
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeBroadcast;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
@@ -262,33 +260,21 @@ public class MediaOutputPreferenceController extends AudioSwitchPreferenceContro
     @Override
     public boolean handlePreferenceTreeClick(Preference preference) {
         if (TextUtils.equals(preference.getKey(), getPreferenceKey())) {
+            var intent = new Intent().setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME);
             if (mMediaController == null) {
-                var intent = new Intent()
-                        .setAction(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG)
-                        .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME);
-                if (fixOutputSwitcherMultiuserSupport()) {
-                    intent.putExtra(MediaOutputConstants.EXTRA_USER_HANDLE, mContext.getUser());
-                    mContext.sendBroadcastAsUser(intent, UserHandle.SYSTEM);
-                } else {
-                    mContext.sendBroadcast(intent);
-                }
+                intent.setAction(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG)
+                        .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE, mContext.getUser());
             } else {
-                var intent = new Intent()
-                        .setAction(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG)
-                        .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME)
+                intent.setAction(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG)
                         .putExtra(MediaOutputConstants.EXTRA_PACKAGE_NAME,
                                 mMediaController.getPackageName())
                         .putExtra(MediaOutputConstants.KEY_MEDIA_SESSION_TOKEN,
-                                mMediaController.getSessionToken());
-                if (fixOutputSwitcherMultiuserSupport()) {
-                    var mediaSessionUser = UserHandle.getUserHandleForUid(
-                            mMediaController.getSessionToken().getUid());
-                    intent.putExtra(MediaOutputConstants.EXTRA_USER_HANDLE, mediaSessionUser);
-                    mContext.sendBroadcastAsUser(intent, UserHandle.SYSTEM);
-                } else {
-                    mContext.sendBroadcast(intent);
-                }
+                                mMediaController.getSessionToken())
+                        .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
+                                UserHandle.getUserHandleForUid(
+                                        mMediaController.getSessionToken().getUid()));
             }
+            mContext.sendBroadcastAsUser(intent, UserHandle.SYSTEM);
             return true;
         }
         return false;

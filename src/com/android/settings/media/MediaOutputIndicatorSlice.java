@@ -16,7 +16,6 @@
 
 package com.android.settings.media;
 
-import static com.android.media.flags.Flags.fixOutputSwitcherMultiuserSupport;
 import static com.android.settings.slices.CustomSliceRegistry.MEDIA_OUTPUT_INDICATOR_SLICE_URI;
 
 import android.annotation.ColorInt;
@@ -130,35 +129,24 @@ public class MediaOutputIndicatorSlice implements CustomSliceable {
         final MediaController mediaController = getWorker().getActiveLocalMediaController();
 
         // Launch media output dialog
+        final var outputDialogIntent = new Intent()
+                .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME);
         if (mediaController == null) {
-            var outputDialogIntent = new Intent()
-                    .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME)
-                    .setAction(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
-            if (fixOutputSwitcherMultiuserSupport()) {
-                outputDialogIntent.putExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
-                        mContext.getUser());
-                mContext.sendBroadcastAsUser(outputDialogIntent, UserHandle.SYSTEM);
-            } else {
-                mContext.sendBroadcast(outputDialogIntent);
-            }
+            outputDialogIntent
+                    .setAction(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG)
+                    .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE, mContext.getUser());
         } else {
-            var outputDialogIntent = new Intent()
-                    .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME)
+            outputDialogIntent
                     .setAction(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG)
                     .putExtra(MediaOutputConstants.KEY_MEDIA_SESSION_TOKEN,
                             mediaController.getSessionToken())
                     .putExtra(MediaOutputConstants.EXTRA_PACKAGE_NAME,
-                            mediaController.getPackageName());
-            if (fixOutputSwitcherMultiuserSupport()) {
-                var mediaSessionUser = UserHandle.getUserHandleForUid(
-                        mediaController.getSessionToken().getUid());
-                outputDialogIntent.putExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
-                        mediaSessionUser);
-                mContext.sendBroadcastAsUser(outputDialogIntent, UserHandle.SYSTEM);
-            } else {
-                mContext.sendBroadcast(outputDialogIntent);
-            }
+                            mediaController.getPackageName())
+                    .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
+                            UserHandle.getUserHandleForUid(
+                                mediaController.getSessionToken().getUid()));
         }
+        mContext.sendBroadcastAsUser(outputDialogIntent, UserHandle.SYSTEM);
 
         // Dismiss volume panel
         mContext.sendBroadcast(new Intent()
