@@ -767,6 +767,10 @@
          should be used. -->
     <integer name="config_activity_embed_split_min_sw_dp">600</integer>
 
+    <!-- The maximum width of the primary pane of the activity embedding split in dp. If 0, this is
+         ignored. -->
+    <integer name="config_activity_embed_primary_pane_max_width_dp">0</integer>
+
     <!-- The number of visible app icons while entering app list related pages for preloading.
          Take the "Unrestricted data" page as the example, the visible app icons could be 15
          on 6.4 inches screen size whether the font size and display size are both small. -->
