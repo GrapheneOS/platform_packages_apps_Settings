@@ -40,6 +40,7 @@ import android.content.Intent;
 import android.content.pm.ActivityInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
+import android.content.pm.UserInfo;
 import android.content.res.Resources;
 import android.hardware.biometrics.BiometricManager;
 import android.os.UserManager;
@@ -619,6 +620,33 @@ public class MainClearTest {
         mMainClear.onGlobalLayout();
 
         verify(viewTreeObserver, never()).removeOnGlobalLayoutListener(mMainClear);
+    }
+
+    @Test
+    public void testLoadAccountList_notHeadlessMode_oneUser_otherUsersGone() {
+        ShadowUserManager.setHeadlessSystemUserMode(false);
+        mShadowUserManager.addUser(0, "Owner", 0);
+        UserInfo userInfo = new UserInfo(0, "Owner", 0);
+        mShadowUserManager.addProfile(userInfo);
+
+        mMainClear.establishInitialState();
+
+        View otherUsers = mContentView.findViewById(R.id.other_users_present);
+        assertThat(otherUsers.getVisibility()).isEqualTo(View.GONE);
+    }
+
+    @Test
+    public void testLoadAccountList_headlessMode_oneUser_otherUsersGone() {
+        ShadowUserManager.setHeadlessSystemUserMode(true);
+        mShadowUserManager.addUser(0, "System", 0);
+        mShadowUserManager.addUser(10, "Secondary", 0);
+        UserInfo userInfo = new UserInfo(10, "Secondary", 0);
+        mShadowUserManager.addProfile(userInfo);
+
+        mMainClear.establishInitialState();
+
+        View otherUsers = mContentView.findViewById(R.id.other_users_present);
+        assertThat(otherUsers.getVisibility()).isEqualTo(View.GONE);
     }
 
     private void prepareEuiccState(
