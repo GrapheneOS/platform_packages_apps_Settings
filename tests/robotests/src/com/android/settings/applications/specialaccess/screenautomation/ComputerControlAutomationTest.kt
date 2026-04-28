@@ -92,37 +92,42 @@ class ComputerControlAutomationTest {
     }
 
     @Test
-    fun consentController_getAutomatablePackages_callsConsentManager() {
+    fun consentController_getUserConsents_callsConsentManager() {
         val app = mockApp("test.app", 123)
         val controller = ComputerControlConsentController(context, app)
-        val expectedPackages = arrayOf("com.example.app1", "com.example.app2")
-        whenever(consentManager.getAutomatableAppListForAgent(app.uid, app.packageName))
-            .thenReturn(expectedPackages)
+        val expectedConsents = mapOf("com.example.app1" to ComputerControlConsentManager.ALLOWED)
+        whenever(consentManager.getUserConsents(app.uid, app.packageName))
+            .thenReturn(expectedConsents)
 
-        val packages = controller.getAutomatablePackages()
+        val consents = controller.getUserConsents()
 
-        assertThat(packages).containsExactlyElementsIn(expectedPackages)
+        assertThat(consents).isEqualTo(expectedConsents)
     }
 
     @Test
-    fun consentController_clearAutomatablePackages_callsConsentManager() {
+    fun consentController_clearAllUserConsents_callsConsentManager() {
         val app = mockApp("test.app", 123)
         val controller = ComputerControlConsentController(context, app)
 
-        controller.clearAutomatablePackages()
+        controller.clearAllUserConsents()
 
-        verify(consentManager).clearAutomatableAppListForAgent(app.uid, app.packageName)
+        verify(consentManager).clearAllUserConsents(app.uid, app.packageName)
     }
 
     @Test
-    fun consentController_removeAutomatablePackage_callsConsentManager() {
+    fun consentController_removeUserConsent_callsConsentManager() {
         val app = mockApp("test.app", 123)
         val controller = ComputerControlConsentController(context, app)
         val targetPackage = "com.example.target"
 
-        controller.removeAutomatablePackage(targetPackage)
+        controller.removeUserConsent(targetPackage)
 
         verify(consentManager)
-            .removeAppFromAutomatableAppListForAgent(app.uid, app.packageName, targetPackage)
+            .setUserConsent(
+                app.uid,
+                app.packageName,
+                targetPackage,
+                ComputerControlConsentManager.DEFAULT,
+            )
     }
 }

@@ -148,8 +148,7 @@ class ComputerControlAgentPageProviderTest {
     @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
     fun getSummary_perAppConsentEnabled_noAppsAllowed_returnsNoAppsAllowedString() {
         val app = mockApp("test.app", 123, hasPermission = true)
-        whenever(consentManager.getAutomatableAppListForAgent(app.uid, app.packageName))
-            .thenReturn(arrayOf())
+        whenever(consentManager.getUserConsents(app.uid, app.packageName)).thenReturn(emptyMap())
 
         val summary = listModel.getSummary(context, app)
 
@@ -161,8 +160,8 @@ class ComputerControlAgentPageProviderTest {
     @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
     fun getSummary_perAppConsentEnabled_oneAppAllowed_returnsOneAppAllowedString() {
         val app = mockApp("test.app", 123, hasPermission = true)
-        whenever(consentManager.getAutomatableAppListForAgent(app.uid, app.packageName))
-            .thenReturn(arrayOf("target.app"))
+        whenever(consentManager.getUserConsents(app.uid, app.packageName))
+            .thenReturn(mapOf("target.app" to ComputerControlConsentManager.ALLOWED))
 
         val summary = listModel.getSummary(context, app)
 
@@ -173,8 +172,13 @@ class ComputerControlAgentPageProviderTest {
     @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
     fun getSummary_perAppConsentEnabled_multipleAppsAllowed_returnsCountString() {
         val app = mockApp("test.app", 123, hasPermission = true)
-        whenever(consentManager.getAutomatableAppListForAgent(app.uid, app.packageName))
-            .thenReturn(arrayOf("target.app1", "target.app2"))
+        whenever(consentManager.getUserConsents(app.uid, app.packageName))
+            .thenReturn(
+                mapOf(
+                    "target.app1" to ComputerControlConsentManager.ALLOWED,
+                    "target.app2" to ComputerControlConsentManager.ALLOWED,
+                )
+            )
 
         val summary = listModel.getSummary(context, app)
 

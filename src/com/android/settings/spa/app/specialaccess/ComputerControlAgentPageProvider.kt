@@ -20,6 +20,7 @@ import android.Manifest
 import android.app.AppOpsManager
 import android.app.role.RoleManager
 import android.companion.virtual.VirtualDeviceManager
+import android.companion.virtual.computercontrol.ComputerControlConsentManager
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
@@ -40,11 +41,15 @@ import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Apps
+import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -299,6 +304,166 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
     fun getAppListRoute(): String = PAGE_NAME
 }
 
+/** A page provider for the target app consent page. */
+object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
+    const val COMPUTER_CONTROL_TARGET_APP_CONSENT_PAGE = "ComputerControlTargetAppConsentPage"
+    private val PAGE_PARAMETER =
+        listOf(
+            navArgument(PACKAGE_NAME) { type = NavType.StringType },
+            navArgument(USER_ID) { type = NavType.IntType },
+            navArgument(TARGET_PACKAGE_NAME) { type = NavType.StringType },
+        )
+
+    override val name = COMPUTER_CONTROL_TARGET_APP_CONSENT_PAGE
+    override val parameter = PAGE_PARAMETER
+
+    override fun buildEntry(arguments: Bundle?): List<SettingsEntry> {
+        val owner = SettingsPage.create(name, parameter = parameter, arguments = arguments)
+        return listOf(SettingsEntryBuilder.create("TargetAppConsent", owner).build())
+    }
+
+    @Composable
+    @OptIn(ExperimentalMaterial3ExpressiveApi::class)
+    override fun Page(arguments: Bundle?) {
+        val agentPackageName = arguments?.getString(PACKAGE_NAME)!!
+        val agentUserId = arguments.getInt(USER_ID)
+        val targetPackageName = arguments.getString(TARGET_PACKAGE_NAME)!!
+        val assistantRoleRequirement = remember {
+            android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
+        }
+
+        val agentPackageInfo =
+            remember(agentPackageName, agentUserId) {
+                PackageManagers.getPackageInfoAsUser(agentPackageName, agentUserId)
+            } ?: return
+        val targetPackageInfo =
+            remember(targetPackageName, agentUserId) {
+                PackageManagers.getPackageInfoAsUser(targetPackageName, agentUserId)
+            } ?: return
+
+        val agentApp = agentPackageInfo.applicationInfo!!
+        val targetApp = targetPackageInfo.applicationInfo!!
+
+        val context = LocalContext.current
+        val appRepository = rememberAppRepository()
+        val agentLabel = appRepository.produceLabel(agentApp).value
+        val targetLabel = appRepository.produceLabel(targetApp).value
+
+        val roleManager = rememberContext { context.getSystemService(RoleManager::class.java)!! }
+        val isDefaultAssistant =
+            remember(agentApp.packageName, agentApp.userId) {
+                roleManager
+                    .getRoleHoldersAsUser(
+                        RoleManager.ROLE_ASSISTANT,
+                        UserHandle.of(agentApp.userId),
+                    )
+                    .contains(agentApp.packageName)
+            }
+        val blockAccessForNonAssistantApp = assistantRoleRequirement && !isDefaultAssistant
+
+        val consentController = rememberContext { ComputerControlConsentController(it, agentApp) }
+        var currentConsent by
+            remember(agentApp.uid, agentApp.packageName, targetPackageName) {
+                mutableIntStateOf(
+                    consentController.getUserConsents()[targetPackageName]
+                        ?: ComputerControlConsentManager.DEFAULT
+                )
+            }
+
+        RegularScaffold(title = stringResource(R.string.computer_control_automation_page_title)) {
+            Column(
+                modifier =
+                    Modifier.fillMaxWidth()
+                        .padding(
+                            horizontal = SettingsSpace.small4,
+                            vertical = SettingsSpace.small1,
+                        ),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                Image(
+                    painter = rememberDrawablePainter(appRepository.produceIcon(agentApp).value),
+                    contentDescription =
+                        appRepository.produceIconContentDescription(agentApp).value,
+                    modifier = Modifier.size(SettingsDimension.itemIconContainerSize),
+                )
+                Spacer(Modifier.height(SettingsSpace.small1))
+                Text(
+                    text = agentLabel,
+                    style = MaterialTheme.typography.titleLargeEmphasized,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                Text(
+                    text =
+                        stringResource(
+                            R.string.computer_control_automation_target_app_sub_heading,
+                            targetLabel,
+                        ),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+
+            Text(
+                text =
+                    stringResource(
+                        R.string.computer_control_automation_target_app_content_heading,
+                        agentLabel,
+                        targetLabel,
+                    ),
+                modifier = Modifier.padding(SettingsDimension.itemPadding),
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                style = MaterialTheme.typography.bodyMedium,
+            )
+            if (blockAccessForNonAssistantApp) {
+                AssistantRequirementCard(
+                    agentLabel,
+                    modifier = Modifier.padding(SettingsDimension.itemPadding),
+                )
+                Spacer(modifier = Modifier.height(SettingsSpace.extraSmall4))
+            }
+            val options =
+                listOf(
+                    ListPreferenceOption(
+                        id = ComputerControlConsentManager.ALLOWED,
+                        text = stringResource(R.string.computer_control_automation_always_allow),
+                    ),
+                    ListPreferenceOption(
+                        id = ComputerControlConsentManager.DEFAULT,
+                        text = stringResource(R.string.computer_control_automation_ask_every_time),
+                    ),
+                    ListPreferenceOption(
+                        id = ComputerControlConsentManager.NOT_ALLOWED,
+                        text = stringResource(R.string.computer_control_automation_dont_allow),
+                    ),
+                )
+            Category(modifier = Modifier.selectableGroup()) {
+                for (option in options) {
+                    Radio2(option, currentConsent, enabled = true) {
+                        consentController.setUserConsent(targetPackageName, it)
+                        currentConsent = it
+                    }
+                }
+            }
+            Footer {
+                Text(
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    style = MaterialTheme.typography.bodyMedium,
+                    text =
+                        stringResource(
+                            R.string.computer_control_automation_target_app_footer_summary,
+                            agentLabel,
+                            targetLabel,
+                        ),
+                )
+                if (assistantRoleRequirement) {
+                    Spacer(Modifier.height(SettingsSpace.small1))
+                    AssistantLinkedRequirementFooter()
+                }
+            }
+        }
+    }
+}
+
 /** A page provider for the special access page of an app that can automate other apps. */
 object ComputerControlAppInfoPageProvider : SettingsPageProvider {
 
@@ -343,10 +508,17 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
         val perAppConsentEnabled = remember {
             android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent()
         }
+        val perAppConsentV2Enabled = remember {
+            perAppConsentEnabled &&
+                android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
+        }
         val assistantRoleRequirement = remember {
             android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
         }
         val blockAccessForNonAssistantApp = assistantRoleRequirement && !isDefaultAssistant
+
+        val consentController = rememberContext { ComputerControlConsentController(it, app) }
+        var resetTrigger by remember { mutableIntStateOf(0) }
 
         // Custom composable layout for the app info page to support centered app description
         // without any app version information and custom header layout.
@@ -392,7 +564,7 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
         val footer =
             @Composable {
                 Footer {
-                    if (perAppConsentEnabled) {
+                    if (perAppConsentEnabled && !perAppConsentV2Enabled) {
                         Text(
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             style = MaterialTheme.typography.bodyMedium,
@@ -415,11 +587,31 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                 }
             }
 
-        RegularScaffold(title = stringResource(model.pageTitleResId)) {
+        RegularScaffold(
+            title = stringResource(model.pageTitleResId),
+            actions = {
+                if (perAppConsentV2Enabled) {
+                    AgentAppInfoSettingsMoreOptions(
+                        onReset = {
+                            consentController.clearAllUserConsents()
+                            resetTrigger++
+                            val removeAllMessage =
+                                context.getString(
+                                    R.string
+                                        .computer_control_automation_automatable_all_apps_removed
+                                )
+                            Toast.makeText(context, removeAllMessage, Toast.LENGTH_SHORT).show()
+                        }
+                    )
+                }
+            },
+        ) {
             header()
             packageInfo.applicationInfo?.let {
-                if (perAppConsentEnabled) {
-                    Content(it, !blockAccessForNonAssistantApp)
+                if (perAppConsentV2Enabled) {
+                    PerAppConsentV2Content(app, resetTrigger)
+                } else if (perAppConsentEnabled) {
+                    PerAppConsentV1Content(app, !blockAccessForNonAssistantApp)
                 } else {
                     LegacyContent(it, model)
                 }
@@ -428,17 +620,43 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
         }
     }
 
+    @Composable
+    private fun AgentAppInfoSettingsMoreOptions(onReset: () -> Unit) {
+        val context = LocalContext.current
+        var showMenu by remember { mutableStateOf(false) }
+        Box {
+            IconButton(onClick = { showMenu = true }) {
+                Icon(
+                    imageVector = Icons.Default.MoreVert,
+                    contentDescription =
+                        stringResource(R.string.computer_control_automation_more_options),
+                )
+            }
+            DropdownMenu(expanded = showMenu, onDismissRequest = { showMenu = false }) {
+                DropdownMenuItem(
+                    text = {
+                        Text(stringResource(R.string.computer_control_automation_reset_all_apps))
+                    },
+                    onClick = {
+                        onReset()
+                        showMenu = false
+                    },
+                )
+            }
+        }
+    }
+
     /** The content of the special access page with per app consent enabled. */
     @OptIn(ExperimentalMaterial3ExpressiveApi::class)
     @Composable
-    fun Content(app: ApplicationInfo, isTargetListEnabled: Boolean) {
+    private fun PerAppConsentV1Content(app: ApplicationInfo, isTargetListEnabled: Boolean) {
         val context = LocalContext.current
         val appRepository = rememberAppRepository()
         val appLabel = appRepository.produceLabel(app).value
         val consentController = rememberContext { ComputerControlConsentController(it, app) }
-        var automatablePackages by
+        var consents by
             remember(app.uid, app.packageName) {
-                mutableStateOf(consentController.getAutomatablePackages())
+                mutableStateOf(consentController.getUserConsents())
             }
         // Refresh list on focus gain (in case it changed externally, e.g. in split-screen)
         // TODO (b/485637560): Consider a listener style callback API for app list changes
@@ -447,14 +665,13 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
             val listener =
                 ViewTreeObserver.OnWindowFocusChangeListener { hasFocus ->
                     if (hasFocus) {
-                        automatablePackages = consentController.getAutomatablePackages()
+                        consents = consentController.getUserConsents()
                     }
                 }
             view.viewTreeObserver.addOnWindowFocusChangeListener(listener)
             onDispose { view.viewTreeObserver.removeOnWindowFocusChangeListener(listener) }
         }
-        val displayApps =
-            remember(automatablePackages) { consentController.getDisplayApps(automatablePackages) }
+        val displayApps = remember(consents) { consentController.getAllowedApps(consents) }
         if (displayApps.isNotEmpty()) {
             // Allowed app list header
             Text(
@@ -479,8 +696,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                             enabled = isTargetListEnabled,
                             shape = getAppItemShape(index, displayApps.size),
                         ) {
-                            consentController.removeAutomatablePackage(targetApp.packageName)
-                            automatablePackages = automatablePackages - targetApp.packageName
+                            consentController.removeUserConsent(targetApp.packageName)
+                            consents = consents - targetApp.packageName
                             Toast.makeText(context, removeMessage, Toast.LENGTH_SHORT).show()
                         }
 
@@ -495,8 +712,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                 stringResource(R.string.computer_control_automation_automatable_all_apps_removed)
             Button(
                 onClick = {
-                    consentController.clearAutomatablePackages()
-                    automatablePackages = emptySet()
+                    consentController.clearAllUserConsents()
+                    consents = emptyMap()
                     Toast.makeText(context, removeAllMessage, Toast.LENGTH_SHORT).show()
                 },
                 modifier =
@@ -520,6 +737,118 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                     appLabel,
                 ),
             )
+        }
+    }
+
+    /** The content of the special access page with per app consent v2 enabled. */
+    @Composable
+    private fun PerAppConsentV2Content(app: ApplicationInfo, resetTrigger: Int) {
+        val appRepository = rememberAppRepository()
+        val appLabel = appRepository.produceLabel(app).value
+        val consentController = rememberContext { ComputerControlConsentController(it, app) }
+        var consents by
+            remember(app.uid, app.packageName, resetTrigger) {
+                mutableStateOf(consentController.getUserConsents())
+            }
+        // Refresh list on focus gain (in case it changed externally, e.g. in split-screen)
+        // TODO (b/485637560): Consider a listener style callback API for app list changes
+        val view = LocalView.current
+        DisposableEffect(view) {
+            val listener =
+                ViewTreeObserver.OnWindowFocusChangeListener { hasFocus ->
+                    if (hasFocus) {
+                        consents = consentController.getUserConsents()
+                    }
+                }
+            view.viewTreeObserver.addOnWindowFocusChangeListener(listener)
+            onDispose { view.viewTreeObserver.removeOnWindowFocusChangeListener(listener) }
+        }
+
+        val allowedApps =
+            remember(consents) {
+                consentController.getDisplayApps(
+                    consents.filterValues { it == ComputerControlConsentManager.ALLOWED }.keys
+                )
+            }
+        val deniedApps =
+            remember(consents) {
+                consentController.getDisplayApps(
+                    consents.filterValues { it == ComputerControlConsentManager.NOT_ALLOWED }.keys
+                )
+            }
+        val askEveryTimeApps =
+            remember(consents) {
+                consentController.getDisplayApps(
+                    consents.filterValues { it == ComputerControlConsentManager.DEFAULT }.keys
+                )
+            }
+
+        if (allowedApps.isEmpty() && deniedApps.isEmpty() && askEveryTimeApps.isEmpty()) {
+            Spacer(modifier = Modifier.height(SettingsSpace.small1))
+            ZeroStatePreference(
+                Icons.Filled.Apps,
+                stringResource(
+                    R.string.computer_control_automation_agent_list_empty_title_per_app,
+                    appLabel,
+                ),
+            )
+        } else {
+            ConsentedAppList(
+                title = stringResource(R.string.computer_control_automation_always_allowed),
+                apps = allowedApps,
+                agentApp = app,
+            )
+            ConsentedAppList(
+                title = stringResource(R.string.computer_control_automation_never_allowed),
+                apps = deniedApps,
+                agentApp = app,
+            )
+            ConsentedAppList(
+                title = stringResource(R.string.computer_control_automation_ask_every_time),
+                apps = askEveryTimeApps,
+                agentApp = app,
+            )
+        }
+    }
+
+    /** A list of consented apps. */
+    @Composable
+    private fun ConsentedAppList(
+        title: String,
+        apps: List<ApplicationInfo>,
+        agentApp: ApplicationInfo,
+    ) {
+        if (apps.isEmpty()) {
+            return
+        }
+        Text(
+            text = title,
+            modifier = Modifier.padding(SettingsDimension.itemPadding),
+            color = MaterialTheme.colorScheme.primary,
+            style = MaterialTheme.typography.labelLargeEmphasized,
+        )
+        Category {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                apps.forEachIndexed { index, targetApp ->
+                    val appRepository = rememberAppRepository()
+                    val label = appRepository.produceLabel(targetApp).value
+                    Preference(
+                        object : PreferenceModel {
+                            override val title = label
+                            override val icon = @Composable { AppIcon(app = targetApp) }
+                            override val onClick =
+                                navigator(
+                                    route =
+                                        "${ComputerControlTargetAppConsentPageProvider.COMPUTER_CONTROL_TARGET_APP_CONSENT_PAGE}/" +
+                                            "${agentApp.toRoute()}/${targetApp.packageName}"
+                                )
+                        }
+                    )
+                    if (index < apps.size - 1) {
+                        Spacer(modifier = Modifier.height(2.dp))
+                    }
+                }
+            }
         }
     }
 
@@ -570,6 +899,9 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
     val pageTitleResId = R.string.computer_control_automation_page_title
     val perAppConsentEnabled =
         android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent()
+    val perAppConsentV2Enabled =
+        perAppConsentEnabled &&
+            android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
     val assistantRoleRequirement =
         android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
     val subHeadingResId =
@@ -580,7 +912,9 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
         }
 
     val footerResId =
-        if (perAppConsentEnabled) {
+        if (perAppConsentV2Enabled) {
+            R.string.computer_control_automation_footer_summary_flag_per_app_consent_v2
+        } else if (perAppConsentEnabled) {
             R.string.computer_control_automation_footer_summary_flag_per_app_consent
         } else {
             R.string.computer_control_automation_footer_summary
@@ -620,10 +954,9 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
 
     fun getSummary(context: Context, app: ApplicationInfo): String {
         if (perAppConsentEnabled) {
-            val count =
-                vdm?.computerControlConsentManager
-                    ?.getAutomatableAppListForAgent(app.uid, app.packageName)
-                    ?.size ?: 0
+            val consentController = ComputerControlConsentController(context, app)
+            val consents = consentController.getUserConsents()
+            val count = consents.filterValues { it == ComputerControlConsentManager.ALLOWED }.size
             if (count == 0) {
                 return context.getString(R.string.computer_control_automation_no_apps_allowed)
             }

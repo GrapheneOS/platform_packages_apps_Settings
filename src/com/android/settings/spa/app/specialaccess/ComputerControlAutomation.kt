@@ -18,6 +18,7 @@ package com.android.settings.spa.app.specialaccess
 
 import android.app.AppOpsManager
 import android.companion.virtual.VirtualDeviceManager
+import android.companion.virtual.computercontrol.ComputerControlConsentManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -74,11 +75,13 @@ import kotlinx.coroutines.flow.Flow
 
 internal const val PACKAGE_NAME = "rt_packageName"
 internal const val USER_ID = "rt_userId"
+internal const val TARGET_PACKAGE_NAME = "rt_targetPackageName"
 
 /** Represents an app record for computer control automation, holding its [ApplicationInfo]. */
 data class ComputerControlAgentRecord(
     override val app: ApplicationInfo,
     val isDefaultAssistant: Boolean = false,
+    val userConsent: Int = ComputerControlConsentManager.DEFAULT,
 ) : AppRecord
 
 /**
@@ -111,20 +114,29 @@ internal class ComputerControlConsentController(
         appOpsManager.setMode(appOps.op, app.uid, app.packageName, mode)
     }
 
-    fun getAutomatablePackages(): Set<String> {
-        return consentManager?.getAutomatableAppListForAgent(app.uid, app.packageName)?.toSet()
-            ?: emptySet()
+    fun getUserConsents(): Map<String, Int> {
+        return consentManager?.getUserConsents(app.uid, app.packageName) ?: emptyMap()
     }
 
-    fun clearAutomatablePackages() {
-        consentManager?.clearAutomatableAppListForAgent(app.uid, app.packageName)
+    fun clearAllUserConsents() {
+        consentManager?.clearAllUserConsents(app.uid, app.packageName)
     }
 
-    fun removeAutomatablePackage(targetPackageName: String) {
-        consentManager?.removeAppFromAutomatableAppListForAgent(
-            app.uid,
-            app.packageName,
-            targetPackageName,
+    fun removeUserConsent(targetPackageName: String) {
+        setUserConsent(targetPackageName, ComputerControlConsentManager.DEFAULT)
+    }
+
+    fun setUserConsent(targetPackageName: String, consentState: Int) {
+        consentManager?.setUserConsent(app.uid, app.packageName, targetPackageName, consentState)
+    }
+
+    /**
+     * Converts user consents into a sorted list of [ApplicationInfo] objects that user has
+     * consented to be automated.
+     */
+    fun getAllowedApps(consents: Map<String, Int>): List<ApplicationInfo> {
+        return getDisplayApps(
+            consents.filterValues { it == ComputerControlConsentManager.ALLOWED }.keys
         )
     }
 
@@ -149,21 +161,24 @@ fun <T> T.runIfComputerControlEnabled(block: T.() -> T): T {
     return this
 }
 
-internal fun getAgentsForTarget(
+internal fun getAgentsWithConsentForTarget(
     context: Context,
     targetApp: ApplicationInfo,
-): List<ApplicationInfo> {
+): Map<ApplicationInfo, Int> {
     val userContext = context.createContextAsUser(UserHandle.of(targetApp.userId), 0)
     val permission = android.Manifest.permission.ACCESS_COMPUTER_CONTROL
     val agents =
         userContext.packageManager.getInstalledApplications(0).filter {
             it.hasRequestPermission(permission)
         }
-    return agents.filter { agent ->
-        ComputerControlConsentController(userContext, agent)
-            .getAutomatablePackages()
-            .contains(targetApp.packageName)
-    }
+    return agents
+        .mapNotNull { agent ->
+            val userConsent =
+                ComputerControlConsentController(userContext, agent)
+                    .getUserConsents()[targetApp.packageName]
+            if (userConsent != null) agent to userConsent else null
+        }
+        .toMap()
 }
 
 @Composable
@@ -174,7 +189,7 @@ internal fun AssistantLinkedRequirementFooter() {
         stringResource(R.string.computer_control_automation_default_digital_assistant_settings)
     val annotatedString = buildAnnotatedString {
         append(requirementText)
-        append(" ")
+        append("\n")
         pushLink(
             LinkAnnotation.Clickable(
                 tag = "URL",
