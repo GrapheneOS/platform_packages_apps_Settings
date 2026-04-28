@@ -28,6 +28,7 @@ import android.widget.TextView
 import androidx.annotation.DrawableRes
 import androidx.fragment.app.FragmentManager
 import androidx.fragment.app.setFragmentResult
+import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityDialogUtils
 import com.android.settings.accessibility.AccessibilityUtil
@@ -144,7 +145,11 @@ class MagnificationModeChooser : InstrumentedDialogFragment() {
                 AccessibilityUtil.State.OFF,
             ) == AccessibilityUtil.State.ON
 
-        if (isTripleTapEnabled && mode != MagnificationMode.FULLSCREEN) {
+        if (
+            isTripleTapEnabled &&
+                mode != MagnificationMode.FULLSCREEN &&
+                !Flags.enableMagnificationSkipTripleTapOnImeAndPanel()
+        ) {
             TripleTapWarningDialog.showDialog(parentFragmentManager, requestKey, mode)
         } else {
             MagnificationCapabilities.setCapabilities(requireContext(), mode)
