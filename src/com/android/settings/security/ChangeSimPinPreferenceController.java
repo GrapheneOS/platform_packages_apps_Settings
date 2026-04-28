@@ -16,48 +16,39 @@
 
 package com.android.settings.security;
 
-import static android.telephony.PinResult.PIN_RESULT_TYPE_SUCCESS;
+import static com.android.settings.security.ChangeSimPinViewModel.ErrorType.INVALID_FORMAT;
 
 import android.content.Context;
 import android.telephony.PinResult;
 import android.telephony.SubscriptionManager;
-import android.telephony.TelephonyManager;
 import android.util.Log;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+import androidx.lifecycle.LifecycleOwner;
+import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
-import com.android.settingslib.utils.ThreadUtils;
-
-import com.google.common.util.concurrent.FutureCallback;
-import com.google.common.util.concurrent.Futures;
-import com.google.common.util.concurrent.ListenableFuture;
-
-import java.util.concurrent.Callable;
 
 /**
- * Controller for changing the SIM card's PIN when it's managed by the user.
- * This controller can be used for the preference on the main "SIM lock protection mode" screen or
- * in the inner screen (when the UI for automatic SIM PIN management is turned on).
+ * Controller for changing the SIM card's PIN when it's managed by the user. This controller can be
+ * used for the preference on the main "SIM lock protection mode" screen or in the inner screen
+ * (when the UI for automatic SIM PIN management is turned on).
  *
- * To differentiate between the two, the controller checks if its preference key equals
- * PREFERENCE_ON_PRIMARY_SCREEN.
- * If the controller is for the preference that is on the primary screen, and the UI for automatic
- * SIM PIN management is turned on, then the controller will mark the preference as unavailable.
+ * <p>To differentiate between the two, the controller checks if its preference key equals
+ * PREFERENCE_ON_PRIMARY_SCREEN. If the controller is for the preference that is on the primary
+ * screen, and the UI for automatic SIM PIN management is turned on, then the controller will mark
+ * the preference as unavailable.
  */
-public class ChangeSimPinPreferenceController extends BasePreferenceController implements
-        Preference.OnPreferenceClickListener, EnterSimPinDialogFragment.SimPinEntryListener {
+public class ChangeSimPinPreferenceController extends BasePreferenceController
+        implements Preference.OnPreferenceClickListener {
     protected static final String TAG = "SimPinController";
 
-    private static final int STATE_ENTER_CURRENT_PIN = 0;
-    private static final int STATE_ENTER_NEW_PIN = 1;
-    private static final int STATE_CONFIRM_NEW_PIN = 2;
     private static final String PREFERENCE_ON_PRIMARY_SCREEN =
             "change_manually_managed_sim_pin_primary_screen";
 
@@ -65,17 +56,13 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController i
     private final SubscriptionManager mSubscriptionManager;
 
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
-    // TODO: http://b/487265436 - store state of controller in case of fragment re-creation.
-    private int mState = STATE_ENTER_CURRENT_PIN;
 
-    @Nullable private String mCurrentPin;
-    @Nullable private String mNewPin;
     @Nullable private Preference mPreference;
     @Nullable private BaseSimPinFragment mFragment;
+    @Nullable private ChangeSimPinViewModel mViewModel;
 
     public ChangeSimPinPreferenceController(
-            @NonNull Context context,
-            @NonNull String preferenceKey) {
+            @NonNull Context context, @NonNull String preferenceKey) {
         this(context, preferenceKey, new AutoManagedSimPinHelper(context));
     }
 
@@ -93,11 +80,56 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController i
     public void init(int slotIndex, BaseSimPinFragment fragment) {
         mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
+        // Bind the ViewModel explicitly using this controller's unique preference key
+        mViewModel =
+                new ViewModelProvider(fragment)
+                        .get(getPreferenceKey(), ChangeSimPinViewModel.class);
+    }
+
+    /** Attaches observers to the ViewModel state. Called from the Fragment's onViewCreated. */
+    public void setupObservers(LifecycleOwner viewLifecycleOwner) {
+        if (mViewModel == null) return;
+
+        mViewModel.getDialogRequest().observe(viewLifecycleOwner, this::handleDialogRequest);
+        mViewModel.getPinChangeResult().observe(viewLifecycleOwner, this::handlePinChangeResult);
+        mViewModel.getCancelEvent().observe(viewLifecycleOwner, this::handleCancelEvent);
+    }
+
+    private void handleDialogRequest(
+            @Nullable ChangeSimPinViewModel.Event<ChangeSimPinViewModel.DialogRequest> event) {
+        if (event == null || mViewModel == null) return;
+
+        ChangeSimPinViewModel.DialogRequest request = event.getContentIfNotHandled();
+        if (request != null) {
+            showPinEntryDialog(getDialogForRequest(request));
+        }
+    }
+
+    private void handlePinChangeResult(@Nullable ChangeSimPinViewModel.Event<PinResult> event) {
+        if (event == null || mViewModel == null) return;
+
+        PinResult result = event.getContentIfNotHandled();
+        if (result != null) {
+            Toast.makeText(
+                            mContext,
+                            mContext.getResources().getString(R.string.sim_change_succeeded),
+                            Toast.LENGTH_SHORT)
+                    .show();
+        }
+    }
+
+    private void handleCancelEvent(@Nullable ChangeSimPinViewModel.Event<Boolean> event) {
+        if (event == null || mViewModel == null) return;
+
+        Boolean cancelled = event.getContentIfNotHandled();
+        if (Boolean.TRUE.equals(cancelled) && mFragment != null) {
+            mFragment.forceUpdatePreferences();
+        }
     }
 
     /**
-     * @return true if the user may change the SIM card PIN: If the PIN requirement is on
-     * and the SIM is not enrolled into automatic PIN management.
+     * @return true if the user may change the SIM card PIN: If the PIN requirement is on and the
+     *     SIM is not enrolled into automatic PIN management.
      */
     @VisibleForTesting
     public boolean mayChangeSimPin() {
@@ -139,125 +171,60 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController i
 
     @Override
     public boolean onPreferenceClick(@NonNull Preference preference) {
-        resetState();
-        showPinEntryDialog(getDialogForState(mState, false));
+        if (mViewModel != null) {
+            mViewModel.startChangePinFlow(mSubId);
+        }
         return true;
     }
 
     private void showPinEntryDialog(@Nullable EnterSimPinDialogFragment df) {
-        if (df == null) {
+        if (df == null || mFragment == null) {
             return;
         }
-        if (mFragment != null) {
-            mFragment.setCurrentListener(this);
-            df.showNow(mFragment.getChildFragmentManager(), "CurrentPin");
-        }
-    }
-
-    private void resetState() {
-        mState = STATE_ENTER_CURRENT_PIN;
-        mCurrentPin = null;
-        mNewPin = null;
+        df.showNow(mFragment.getChildFragmentManager(), "CurrentPin");
     }
 
     @NonNull
-    private EnterSimPinDialogFragment getDialogForState(int state, boolean invalidPinInput) {
-        return switch (state) {
-            case STATE_ENTER_CURRENT_PIN ->
-                invalidPinInput ? EnterSimPinDialogFragment.newChangeCurrentPinWithHint()
-                        : EnterSimPinDialogFragment.newChangeCurrentPin();
-            case STATE_ENTER_NEW_PIN ->
-                invalidPinInput ? EnterSimPinDialogFragment.newEnterNewPinWithHint()
-                        : EnterSimPinDialogFragment.newEnterNewPin();
-            case STATE_CONFIRM_NEW_PIN ->
-                invalidPinInput
-                        ? EnterSimPinDialogFragment.newConfirmNewPinInstanceWithHint()
-                        : EnterSimPinDialogFragment.newConfirmNewPin();
-            default -> throw new RuntimeException("Unknown state: " + state);
+    private EnterSimPinDialogFragment getDialogForRequest(
+            ChangeSimPinViewModel.DialogRequest request) {
+        String key = getPreferenceKey();
+
+        return switch (request.state) {
+            case ENTER_CURRENT_PIN -> getDialogForEnterCurrentPin(request, key);
+            case ENTER_NEW_PIN -> getDialogForEnterNewPin(request, key);
+            case CONFIRM_NEW_PIN -> getDialogForConfirmNewPin(request, key);
+            default -> throw new AssertionError("Unknown DialogRequest state");
         };
     }
 
-    @Override
-    public void onPinEntered(String pin) {
-        boolean isPinValid = mAutoManagedSimPinHelper.isPinValid(pin);
-        if (!isPinValid) {
-            showPinEntryDialog(getDialogForState(mState, true));
-            return;
-        }
-
-        if (mState == STATE_ENTER_CURRENT_PIN) {
-            mCurrentPin = pin;
-            mState = STATE_ENTER_NEW_PIN;
-            showPinEntryDialog(getDialogForState(mState, false));
-        } else if (mState == STATE_ENTER_NEW_PIN) {
-            mNewPin = pin;
-            mState = STATE_CONFIRM_NEW_PIN;
-            showPinEntryDialog(getDialogForState(mState, false));
-        } else if (mState == STATE_CONFIRM_NEW_PIN) {
-            if (mNewPin == null || !mNewPin.equals(pin)) {
-                // Show error.
-                showPinEntryDialog(
-                        EnterSimPinDialogFragment.newConfirmNewPinAfterMismatch());
-            } else {
-                tryChangeSimPin();
-            }
-        }
+    @NonNull
+    private EnterSimPinDialogFragment getDialogForEnterCurrentPin(
+            ChangeSimPinViewModel.DialogRequest request, String key) {
+        return switch (request.errorType) {
+            case INCORRECT_PIN ->
+                    EnterSimPinDialogFragment.newChangeCurrentPin(request.attemptsRemaining, key);
+            case INVALID_FORMAT -> EnterSimPinDialogFragment.newChangeCurrentPinWithHint(key);
+            default -> EnterSimPinDialogFragment.newChangeCurrentPin(key);
+        };
     }
 
-    private void tryChangeSimPin() {
-        if (mCurrentPin == null || mNewPin == null) {
-            Log.e(TAG, "Invalid state: Current or new PIN are uninitialized.");
-            return;
+    @NonNull
+    private EnterSimPinDialogFragment getDialogForEnterNewPin(
+            ChangeSimPinViewModel.DialogRequest request, String key) {
+        if (request.errorType == INVALID_FORMAT) {
+            return EnterSimPinDialogFragment.newEnterNewPinWithHint(key);
         }
-        ChangeSimPin changeSimPin = new ChangeSimPin(mCurrentPin, mNewPin);
-        ListenableFuture<PinResult> future = ThreadUtils.postOnBackgroundThread(changeSimPin);
-        Futures.addCallback(future, new FutureCallback<PinResult>() {
-            @Override
-            public void onSuccess(PinResult result) {
-                Log.d(TAG, "PIN change result: " + result);
-                if (result.getResult() != PIN_RESULT_TYPE_SUCCESS) {
-                    resetState();
-                    showPinEntryDialog(
-                            EnterSimPinDialogFragment.newChangeCurrentPin(
-                                            result.getAttemptsRemaining()));
-                } else {
-                    Toast.makeText(mContext,
-                            mContext.getResources().getString(R.string.sim_change_succeeded),
-                            Toast.LENGTH_SHORT).show();
-                    resetState();
-                }
-            }
 
-            @Override
-            public void onFailure(Throwable t) {
-                Log.w(TAG, "SIM PIN change failed: " + t.getMessage());
-                resetState();
-            }
-        }, mContext.getMainExecutor());
+        return EnterSimPinDialogFragment.newEnterNewPin(key);
     }
 
-    @Override
-    public void onEntryCancelled() {
-        resetState();
-        if (mFragment != null) {
-            mFragment.forceUpdatePreferences();
-        }
-    }
-
-    private class ChangeSimPin implements Callable<PinResult> {
-        @NonNull private final String mCurrentPin;
-        @NonNull private final String mNewPin;
-
-        private ChangeSimPin(@NonNull String currentPin, @NonNull String newPin) {
-            mCurrentPin = currentPin;
-            mNewPin = newPin;
-        }
-
-        @Override
-        public PinResult call() {
-            TelephonyManager telephonyManager = mContext.getSystemService(
-                    TelephonyManager.class).createForSubscriptionId(mSubId);
-            return telephonyManager.changeIccLockPin(mCurrentPin, mNewPin);
-        }
+    @NonNull
+    private EnterSimPinDialogFragment getDialogForConfirmNewPin(
+            ChangeSimPinViewModel.DialogRequest request, String key) {
+        return switch (request.errorType) {
+            case MISMATCH -> EnterSimPinDialogFragment.newConfirmNewPinAfterMismatch(key);
+            case INVALID_FORMAT -> EnterSimPinDialogFragment.newConfirmNewPinInstanceWithHint(key);
+            default -> EnterSimPinDialogFragment.newConfirmNewPin(key);
+        };
     }
 }
