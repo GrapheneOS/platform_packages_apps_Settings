@@ -26,7 +26,6 @@ import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
-import androidx.lifecycle.ViewModelProvider;
 
 import com.android.settings.R;
 import com.android.settingslib.utils.StringUtil;
@@ -39,7 +38,13 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     private static final String KEY_TITLE = "dialog_title";
     private static final String KEY_MESSAGE = "dialog_message";
     private static final String KEY_REMAINING_ATTEMPTS = "remaining_attempts";
-    private static final String KEY_VIEW_MODEL_KEY = "view_model_key";
+    private static final String KEY_REQUEST_KEY = "request_key";
+
+    /** Bundle key for returning the entered PIN. */
+    public static final String BUNDLE_KEY_PIN = "entered_pin";
+
+    /** Bundle key for returning a cancelled state. */
+    public static final String BUNDLE_KEY_CANCELLED = "entry_cancelled";
 
     private static final String TAG = "SimPinDialog";
 
@@ -61,25 +66,22 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     }
 
     private static EnterSimPinDialogFragment createFragmentWithArgs(
-            int dialogTitleResource, int dialogMessageResource, @Nullable String viewModelKey) {
+            int dialogTitleResource, int dialogMessageResource, @Nullable String requestKey) {
         return createFragmentWithArgs(
-                dialogTitleResource,
-                dialogMessageResource,
-                /* attemptsRemaining= */ 0,
-                viewModelKey);
+                dialogTitleResource, dialogMessageResource, /* attemptsRemaining= */ 0, requestKey);
     }
 
     private static EnterSimPinDialogFragment createFragmentWithArgs(
             int dialogTitleResource,
             int dialogMessageResource,
             int attemptsRemaining,
-            @Nullable String viewModelKey) {
+            @Nullable String requestKey) {
         Bundle args = new Bundle();
         args.putInt(KEY_TITLE, dialogTitleResource);
         args.putInt(KEY_MESSAGE, dialogMessageResource);
         args.putInt(KEY_REMAINING_ATTEMPTS, attemptsRemaining);
-        if (viewModelKey != null) {
-            args.putString(KEY_VIEW_MODEL_KEY, viewModelKey);
+        if (requestKey != null) {
+            args.putString(KEY_REQUEST_KEY, requestKey);
         }
 
         EnterSimPinDialogFragment fragment = new EnterSimPinDialogFragment();
@@ -139,9 +141,9 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newChangeCurrentPin(String viewModelKey) {
+    static EnterSimPinDialogFragment newChangeCurrentPin(String requestKey) {
         return createFragmentWithArgs(
-                R.string.sim_pin_change, R.string.provide_current_sim_pin, viewModelKey);
+                R.string.sim_pin_change, R.string.provide_current_sim_pin, requestKey);
     }
 
     /**
@@ -149,9 +151,9 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newChangeCurrentPinWithHint(String viewModelKey) {
+    static EnterSimPinDialogFragment newChangeCurrentPinWithHint(String requestKey) {
         return createFragmentWithArgs(
-                R.string.sim_pin_change, R.string.sim_invalid_pin_hint, viewModelKey);
+                R.string.sim_pin_change, R.string.sim_invalid_pin_hint, requestKey);
     }
 
     /**
@@ -161,12 +163,12 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      * @return a dialog instance.
      */
     static EnterSimPinDialogFragment newChangeCurrentPin(
-            int numAttemptsRemaining, String viewModelKey) {
+            int numAttemptsRemaining, String requestKey) {
         return createFragmentWithArgs(
                 R.string.sim_pin_change,
                 R.string.enter_current_sim_pin_after_mismatch,
                 numAttemptsRemaining,
-                viewModelKey);
+                requestKey);
     }
 
     /**
@@ -174,9 +176,9 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterNewPin(String viewModelKey) {
+    static EnterSimPinDialogFragment newEnterNewPin(String requestKey) {
         return createFragmentWithArgs(
-                R.string.provide_new_sim_pin_title, R.string.provide_new_sim_pin, viewModelKey);
+                R.string.provide_new_sim_pin_title, R.string.provide_new_sim_pin, requestKey);
     }
 
     /**
@@ -184,9 +186,9 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterNewPinWithHint(String viewModelKey) {
+    static EnterSimPinDialogFragment newEnterNewPinWithHint(String requestKey) {
         return createFragmentWithArgs(
-                R.string.provide_new_sim_pin_title, R.string.sim_invalid_pin_hint, viewModelKey);
+                R.string.provide_new_sim_pin_title, R.string.sim_invalid_pin_hint, requestKey);
     }
 
     /**
@@ -194,9 +196,9 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newConfirmNewPin(String viewModelKey) {
+    static EnterSimPinDialogFragment newConfirmNewPin(String requestKey) {
         return createFragmentWithArgs(
-                R.string.confirm_new_sim_pin_title, R.string.sim_reenter_new, viewModelKey);
+                R.string.confirm_new_sim_pin_title, R.string.sim_reenter_new, requestKey);
     }
 
     /**
@@ -205,11 +207,11 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newConfirmNewPinAfterMismatch(String viewModelKey) {
+    static EnterSimPinDialogFragment newConfirmNewPinAfterMismatch(String requestKey) {
         return createFragmentWithArgs(
                 R.string.provide_new_sim_pin_title,
                 R.string.confirm_new_sim_pin_after_mismatch,
-                viewModelKey);
+                requestKey);
     }
 
     /**
@@ -217,9 +219,9 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newConfirmNewPinInstanceWithHint(String viewModelKey) {
+    static EnterSimPinDialogFragment newConfirmNewPinInstanceWithHint(String requestKey) {
         return createFragmentWithArgs(
-                R.string.confirm_new_sim_pin_title, R.string.sim_invalid_pin_hint, viewModelKey);
+                R.string.confirm_new_sim_pin_title, R.string.sim_invalid_pin_hint, requestKey);
     }
 
     @Override
@@ -261,29 +263,29 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         return (SimPinEntryListener) parent;
     }
 
-    @Nullable
-    private ChangeSimPinViewModel getViewModel() {
-        Fragment parent = getParentFragment();
-        if (parent == null) {
-            return null;
+    private boolean sendFragmentResult(Bundle result) {
+        Bundle args = getArguments();
+        if (args == null) {
+            return false;
         }
 
-        String viewModelKey = requireArguments().getString(KEY_VIEW_MODEL_KEY);
-        if (viewModelKey != null) {
-            return new ViewModelProvider(parent).get(viewModelKey, ChangeSimPinViewModel.class);
+        String requestKey = args.getString(KEY_REQUEST_KEY);
+        if (requestKey == null) {
+            return false;
         }
 
-        // If there's no key, it's a legacy flow. Do not instantiate a rogue ViewModel.
-        return null;
+        getParentFragmentManager().setFragmentResult(requestKey, result);
+        return true;
     }
 
     private void invokePinEnteredCallback() {
         EditText pinInput = getDialog().findViewById(R.id.current_sim_pin);
         String pin = pinInput.getText().toString();
 
-        ChangeSimPinViewModel vm = getViewModel();
-        if (vm != null) {
-            vm.handlePinEntered(pin);
+        Bundle result = new Bundle();
+        result.putString(BUNDLE_KEY_PIN, pin);
+
+        if (sendFragmentResult(result)) {
             dismiss();
             return;
         }
@@ -292,21 +294,24 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         SimPinEntryListener listener = getPinEntryListener();
         if (listener != null) {
             listener.onPinEntered(pin);
-        } else {
-            Log.w(
-                    TAG,
-                    "No parent listener and no ViewModel key provided; entered PIN will have no"
-                            + " impact.");
+            dismiss();
+            return;
         }
+
+        Log.w(
+                TAG,
+                "No parent listener and no request key provided; entered PIN will have no"
+                        + " impact.");
+
         dismiss();
     }
 
     private void invokeCancelCallback() {
-        dismiss();
+        Bundle result = new Bundle();
+        result.putBoolean(BUNDLE_KEY_CANCELLED, true);
 
-        ChangeSimPinViewModel vm = getViewModel();
-        if (vm != null) {
-            vm.handleEntryCancelled();
+        if (sendFragmentResult(result)) {
+            dismiss();
             return;
         }
 
@@ -315,5 +320,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         if (listener != null) {
             listener.onEntryCancelled();
         }
+
+        dismiss();
     }
 }

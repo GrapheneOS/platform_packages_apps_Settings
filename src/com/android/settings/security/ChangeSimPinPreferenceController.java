@@ -19,6 +19,7 @@ package com.android.settings.security;
 import static com.android.settings.security.ChangeSimPinViewModel.ErrorType.INVALID_FORMAT;
 
 import android.content.Context;
+import android.os.Bundle;
 import android.telephony.PinResult;
 import android.telephony.SubscriptionManager;
 import android.util.Log;
@@ -56,6 +57,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     private final SubscriptionManager mSubscriptionManager;
 
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+    private String mRequestKey;
 
     @Nullable private Preference mPreference;
     @Nullable private BaseSimPinFragment mFragment;
@@ -80,14 +82,13 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     public void init(int slotIndex, BaseSimPinFragment fragment) {
         mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
+        mRequestKey = getClass().getSimpleName() + "_" + getPreferenceKey() + "_" + slotIndex;
     }
 
     /** Obtains the view model for use, recommended to be called during onCreate. */
     public void obtainViewModel() {
-        // Bind the ViewModel explicitly using this controller's unique preference key
-        mViewModel =
-                new ViewModelProvider(mFragment)
-                        .get(getPreferenceKey(), ChangeSimPinViewModel.class);
+        // Bind the ViewModel explicitly using this controller's unique key
+        mViewModel = new ViewModelProvider(mFragment).get(mRequestKey, ChangeSimPinViewModel.class);
     }
 
     /** Attaches observers to the ViewModel state. Called from the Fragment's onViewCreated. */
@@ -99,6 +100,26 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
         mViewModel.getDialogRequest().observe(viewLifecycleOwner, this::handleDialogRequest);
         mViewModel.getPinChangeResult().observe(viewLifecycleOwner, this::handlePinChangeResult);
         mViewModel.getCancelEvent().observe(viewLifecycleOwner, this::handleCancelEvent);
+
+        if (mFragment != null) {
+            mFragment
+                    .getChildFragmentManager()
+                    .setFragmentResultListener(
+                            mRequestKey, viewLifecycleOwner, this::handleFragmentResult);
+        }
+    }
+
+    private void handleFragmentResult(String requestKey, Bundle bundle) {
+        if (mViewModel == null) {
+            return;
+        }
+
+        if (bundle.getBoolean(EnterSimPinDialogFragment.BUNDLE_KEY_CANCELLED, false)) {
+            mViewModel.handleEntryCancelled();
+        } else if (bundle.containsKey(EnterSimPinDialogFragment.BUNDLE_KEY_PIN)) {
+            String pin = bundle.getString(EnterSimPinDialogFragment.BUNDLE_KEY_PIN);
+            mViewModel.handlePinEntered(pin);
+        }
     }
 
     private void handleDialogRequest(
@@ -199,12 +220,10 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     @NonNull
     private EnterSimPinDialogFragment getDialogForRequest(
             ChangeSimPinViewModel.DialogRequest request) {
-        String key = getPreferenceKey();
-
         return switch (request.state) {
-            case ENTER_CURRENT_PIN -> getDialogForEnterCurrentPin(request, key);
-            case ENTER_NEW_PIN -> getDialogForEnterNewPin(request, key);
-            case CONFIRM_NEW_PIN -> getDialogForConfirmNewPin(request, key);
+            case ENTER_CURRENT_PIN -> getDialogForEnterCurrentPin(request, mRequestKey);
+            case ENTER_NEW_PIN -> getDialogForEnterNewPin(request, mRequestKey);
+            case CONFIRM_NEW_PIN -> getDialogForConfirmNewPin(request, mRequestKey);
             default -> throw new AssertionError("Unknown DialogRequest state");
         };
     }
