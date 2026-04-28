@@ -4319,6 +4319,8 @@
 
     <!-- Date&Time settings screen, title of the notification category [CHAR LIMIT=60] -->
     <string name="time_notifications_title">Notifications</string>
+    <!-- Date&Time settings screen, title of the time zone notifications category [CHAR LIMIT=60] -->
+    <string name="time_zone_notifications_category_title">General</string>
     <!-- Date&Time settings screen, summary of the notification category [CHAR LIMIT=NONE] -->
     <string name="time_notifications_summary">Get notified when your time changes automatically</string>
     <!-- Date&Time settings screen, title of the time zone change notification toggle [CHAR LIMIT=60] -->
