@@ -22,8 +22,10 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.os.UserManager
 import androidx.preference.Preference
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.connecteddevice.BluetoothDataStore
 import com.android.settings.connecteddevice.BluetoothPreference
 import com.android.settings.overlay.FeatureFactory
@@ -111,6 +113,9 @@ class BluetoothDeviceRenamePreference(private val bluetoothDataStore: BluetoothD
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean {
+        if (Utils.isGuestUser(context)) {
+            return false
+        }
         return bluetoothDataStore.bluetoothAdapter?.isEnabled == true
     }
 

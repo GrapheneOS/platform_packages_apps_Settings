@@ -27,6 +27,7 @@ import android.net.wifi.SoftApConfiguration
 import android.net.wifi.WifiManager
 import android.os.Build
 import android.os.Looper
+import android.os.UserManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -89,6 +90,16 @@ class MyDeviceInfoApiFirstScreenTest {
     @Test
     fun getDeviceNamePreference_withoutConfig_throwsException() {
         SettingsShadowResources.overrideResource(R.bool.config_show_device_name, false)
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<String>(MyDeviceInfoApiFirstScreen.DEVICE_NAME_KEY)
+        }
+    }
+
+    @Test
+    fun getDeviceNamePreference_guestUser_throwsException() {
+        val userManager = context.getSystemService(UserManager::class.java)
+        shadowOf(userManager).setIsGuestUser(true)
 
         assertFailsWith<FailedPreconditionException> {
             tester.get<String>(MyDeviceInfoApiFirstScreen.DEVICE_NAME_KEY)

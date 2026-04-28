@@ -17,6 +17,7 @@
 package com.android.settings.deviceinfo;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.DISABLED_FOR_USER;
 import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
 import static com.android.settings.deviceinfo.DeviceNamePreferenceController.RES_SHOW_DEVICE_NAME_BOOL;
 
@@ -34,6 +35,7 @@ import android.net.wifi.SoftApConfiguration;
 import android.net.wifi.WifiManager;
 import android.os.Build;
 import android.os.Looper;
+import android.os.UserManager;
 import android.provider.Settings;
 
 import androidx.preference.PreferenceManager;
@@ -59,6 +61,8 @@ public class DeviceNamePreferenceControllerTest {
 
     @Mock
     private WifiManager mWifiManager;
+    @Mock
+    private UserManager mUserManager;
     private PreferenceScreen mScreen;
     private ValidatedEditTextPreference mPreference;
     private DeviceNamePreferenceController mController;
@@ -72,6 +76,7 @@ public class DeviceNamePreferenceControllerTest {
         MockitoAnnotations.initMocks(this);
         mContext = spy(ApplicationProvider.getApplicationContext());
         when(mContext.getSystemService(WifiManager.class)).thenReturn(mWifiManager);
+        when(mContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
         mResources = spy(mContext.getResources());
         when(mContext.getResources()).thenReturn(mResources);
 
@@ -107,6 +112,12 @@ public class DeviceNamePreferenceControllerTest {
     public void getAvailabilityStatus_unsupportedWhenSet() {
         doReturn(false).when(mResources).getBoolean(RES_SHOW_DEVICE_NAME_BOOL);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_guestUser_returnsDisabledForUser() {
+        when(mUserManager.isGuestUser()).thenReturn(true);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_FOR_USER);
     }
 
     @Test

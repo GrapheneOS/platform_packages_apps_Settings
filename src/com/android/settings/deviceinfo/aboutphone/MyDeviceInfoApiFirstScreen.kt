@@ -23,8 +23,10 @@ import android.Manifest.permission.OVERRIDE_WIFI_CONFIG
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import android.os.Build
 import android.os.SystemClock
+import android.os.UserManager
 import android.provider.Settings.Global.DEVICE_NAME
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.android.settings.wifi.tether.WifiDeviceNameTextValidator
 import com.android.settingslib.datastore.Permissions
@@ -63,10 +65,12 @@ class MyDeviceInfoApiFirstScreen :
 
             tags(MUSTPASS)
             preconditions(R.string.device_name_preconditions) {
-                if (context.resources.getBoolean(R.bool.config_show_device_name)) {
-                    Allowed
-                } else {
+                if (!context.resources.getBoolean(R.bool.config_show_device_name)) {
                     HardwareUnsupported(R.string.device_name_not_available)
+                } else if (Utils.isGuestUser(context)) {
+                    Custom("Guest users cannot change device name", stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                } else {
+                    Allowed
                 }
             }
             get {

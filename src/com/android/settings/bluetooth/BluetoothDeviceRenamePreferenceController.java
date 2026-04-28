@@ -18,12 +18,14 @@ package com.android.settings.bluetooth;
 
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.os.UserManager;
 import android.text.TextUtils;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.fragment.app.Fragment;
 import androidx.preference.Preference;
 
+import com.android.settings.Utils;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 
@@ -44,8 +46,10 @@ public class BluetoothDeviceRenamePreferenceController extends
 
     @Override
     public int getAvailabilityStatus() {
-        return mBluetoothAdapter != null && mBluetoothAdapter.isEnabled()
-                ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
+        if (mBluetoothAdapter == null || !mBluetoothAdapter.isEnabled()) {
+            return UNSUPPORTED_ON_DEVICE;
+        }
+        return Utils.isGuestUser(mContext) ? DISABLED_FOR_USER : AVAILABLE;
     }
 
     /**
