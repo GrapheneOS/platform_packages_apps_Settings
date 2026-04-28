@@ -55,7 +55,7 @@ import java.util.List;
 public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceController implements
         LifecycleObserver, MobileNetworkRepository.MobileNetworkCallback {
     private static final String TAG = "ConvertToEsimPreference";
-    private static final String KEY_ESIM_CONVERSION_TOGGLE = "esim_conversion_toggle";
+    private static final String KEY_ESIM_CONVERSION = "esim_conversion";
 
     private Preference mPreference;
     private LifecycleOwner mLifecycleOwner;
@@ -109,7 +109,7 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
 
     @Override
     public int getAvailabilityStatus(int subId) {
-        if (TextUtils.equals(getPreferenceKey(), KEY_ESIM_CONVERSION_TOGGLE)
+        if (getPreferenceKey() != null && getPreferenceKey().startsWith(KEY_ESIM_CONVERSION)
                 && !android.security.Flags.enableAutoSimPinUi()) {
             return CONDITIONALLY_UNAVAILABLE;
         }

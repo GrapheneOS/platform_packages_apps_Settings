@@ -49,9 +49,14 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
 
     @Override
     public void onAttach(Context context) {
+        onAttach(context, new AutoManagedSimPinHelper(context));
+    }
+
+    @VisibleForTesting
+    void onAttach(Context context, AutoManagedSimPinHelper autoManagedSimPinHelper) {
         super.onAttach(context);
 
-        mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(context);
+        mAutoManagedSimPinHelper = autoManagedSimPinHelper;
 
         mControllers = useAll(SimPinProtectionToggleController.class);
         for (SimPinProtectionToggleController controller : mControllers) {
@@ -75,12 +80,15 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
             }
         }
 
-        // TODO: b/503689768 - fix "Convert to eSim" placing
-        int subId = mAutoManagedSimPinHelper.getSubIdForFirstPhysicalSimSlot();
-        ConvertToEsimPreferenceController convertToEsimController =
-                use(ConvertToEsimPreferenceController.class);
-        if (convertToEsimController != null) {
-            convertToEsimController.init(subId, this);
+        List<ConvertToEsimPreferenceController> convertToEsimControllers =
+                useAll(ConvertToEsimPreferenceController.class);
+        for (ConvertToEsimPreferenceController controller : convertToEsimControllers) {
+            String prefKey = controller.getPreferenceKey();
+            if (prefKey.endsWith("_0")) {
+                controller.init(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(0), this);
+            } else if (prefKey.endsWith("_1")) {
+                controller.init(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(1), this);
+            }
         }
     }
 
@@ -119,11 +127,6 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
         }
 
         forceUpdatePreferences();
-    }
-
-    @VisibleForTesting
-    public void setAutoManagedSimPinHelperForTesting(AutoManagedSimPinHelper helper) {
-        mAutoManagedSimPinHelper = helper;
     }
 
     private void initSlotHeader(int slotIndex) {

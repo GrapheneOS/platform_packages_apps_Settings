@@ -37,6 +37,11 @@
             android:key="change_manually_managed_sim_pin_primary_screen_0"
             android:title="@string/sim_pin_change"
             settings:controller="com.android.settings.security.ChangeSimPinPreferenceController"/>
+
+        <Preference
+            android:key="esim_conversion_0"
+            android:title="@string/convert_to_esim_title"
+            settings:controller="com.android.settings.network.telephony.ConvertToEsimPreferenceController"/>
     </PreferenceCategory>
 
     <!-- Second SIM Slot (slot_index = 1) -->
@@ -58,10 +63,11 @@
             android:key="change_manually_managed_sim_pin_primary_screen_1"
             android:title="@string/sim_pin_change"
             settings:controller="com.android.settings.security.ChangeSimPinPreferenceController"/>
+
+        <Preference
+            android:key="esim_conversion_1"
+            android:title="@string/convert_to_esim_title"
+            settings:controller="com.android.settings.network.telephony.ConvertToEsimPreferenceController"/>
     </PreferenceCategory>
 
-    <Preference
-        android:key="esim_conversion_toggle"
-        android:title="@string/convert_to_esim_title"
-        settings:controller="com.android.settings.network.telephony.ConvertToEsimPreferenceController"/>
 </PreferenceScreen>
