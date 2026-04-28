@@ -577,6 +577,8 @@
     <string name="apply_ramping_ringer_purpose" translatable="false">Whether the phone should vibrate first and then ring gradually for incoming calls.</string>
     <string name="haptic_feedback_intensity_purpose" translatable="false">The intensity of haptic feedback. Higher is more intense.</string>
     <string name="keyboard_vibration_enabled_purpose" translatable="false">Whether or not the on-screen keyboard provides haptic feedback when typing.</string>
+    <string name="keyboard_settings_screen_purpose" translatable="false">Allows users to manage keyboard settings, including virtual and physical keyboards, and other input assistance options.</string>
+    <string name="ime_switcher_button_in_navbar_purpose" translatable="false">Allows users to show or hide the input method switcher button in the navigation bar.</string>
     <string name="keyboard_vibration_intensity_purpose" translatable="false">keyboard_vibration_intensity</string>
     <string name="media_vibration_intensity_purpose" translatable="false">The intensity of vibration during media playback. Higher is more intense.</string>
     <string name="notification_vibration_intensity_purpose" translatable="false">The intensity level of vibration for notifications. Higher is more intense.</string>
