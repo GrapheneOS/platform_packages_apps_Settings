@@ -184,7 +184,7 @@ public final class BatteryUsageDataLoader {
                 // No app usage data or battery diff data at this time.
                 final UserIdsSeries userIdsSeries =
                         new UserIdsSeries(context, /* isNonUIRequest= */ true);
-                if (!userIdsSeries.isCurrentUserLocked()) {
+                if (userIdsSeries.canStoreInUsageSlotDatabase()) {
                     loadAppUsageData(context, userIdsSeries);
                     preprocessBatteryUsageSlots(context, userIdsSeries);
                 }

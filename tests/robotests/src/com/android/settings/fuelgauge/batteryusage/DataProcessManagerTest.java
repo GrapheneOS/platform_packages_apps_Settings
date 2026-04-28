@@ -19,6 +19,8 @@ package com.android.settings.fuelgauge.batteryusage;
 import static androidx.lifecycle.Lifecycle.Event.ON_RESUME;
 import static androidx.lifecycle.Lifecycle.Event.ON_STOP;
 
+import static com.android.settings.fuelgauge.batteryusage.BatteryHistEntry.KEY_TIMESTAMP;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
@@ -62,16 +64,22 @@ import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.android.util.concurrent.PausedExecutorService;
+import org.robolectric.annotation.Config;
+import org.robolectric.annotation.Implementation;
+import org.robolectric.annotation.Implements;
 import org.robolectric.shadows.ShadowLooper;
 import org.robolectric.shadows.ShadowPausedAsyncTask;
 
 import java.util.ArrayList;
+import java.util.Calendar;
 import java.util.Collections;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.function.Supplier;
+import java.util.stream.Collectors;
 
 @RunWith(RobolectricTestRunner.class)
 public final class DataProcessManagerTest {
@@ -121,7 +129,7 @@ public final class DataProcessManagerTest {
         doReturn(mIntent).when(mContext).registerReceiver(any(), any());
         doReturn(100).when(mIntent).getIntExtra(eq(BatteryManager.EXTRA_SCALE), anyInt());
         doReturn(66).when(mIntent).getIntExtra(eq(BatteryManager.EXTRA_LEVEL), anyInt());
-        doReturn(true).when(mUserIdsSeries).isMainUserProfileOnly();
+        doReturn(true).when(mUserIdsSeries).canLoadFromUsageSlotDatabase();
 
         mDataProcessManager =
                 new DataProcessManager(
@@ -138,6 +146,7 @@ public final class DataProcessManagerTest {
 
     @After
     public void cleanUp() {
+        ShadowDatabaseUtils.cleanBatteryEvents();
         DatabaseUtils.sFakeSupplier = null;
         DataProcessManager.sFakeBatteryHistoryMap = null;
     }
@@ -342,7 +351,7 @@ public final class DataProcessManagerTest {
         };
         final int[] levels = {100, 99, 98};
         DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
-        DataProcessor.sTestCurrentTimeMillis = timestamps[timestamps.length - 1];
+        TimestampUtils.sTestCurrentTimeMillis = timestamps[timestamps.length - 1];
 
         final BatteryLevelData resultData =
                 DataProcessManager.getBatteryLevelData(
@@ -366,12 +375,12 @@ public final class DataProcessManagerTest {
     }
 
     @Test
-    public void getBatteryLevelData_returnExpectedResult() {
+    public void getBatteryLevelData_fromUIRequest_returnExpectedResult() {
         // Timezone GMT+8: 2022-01-01 00:00:00, 2022-01-01 01:00:00
         final long[] timestamps = {1640966400000L, 1640970000000L};
         final int[] levels = {100, 99};
         DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
-        DataProcessor.sTestCurrentTimeMillis = timestamps[timestamps.length - 1];
+        TimestampUtils.sTestCurrentTimeMillis = timestamps[timestamps.length - 1];
 
         final BatteryLevelData resultData =
                 DataProcessManager.getBatteryLevelData(
@@ -385,7 +394,233 @@ public final class DataProcessManagerTest {
                 List.of(
                         1640966400000L, // 2022-01-01 00:00:00
                         1640970000000L); // 2022-01-01 01:00:00
-        final List<Integer> expectedDailyLevels = List.of(100, 66);
+        final List<Integer> expectedDailyLevels = List.of(100, 66); // current battery level
+        final List<List<Long>> expectedHourlyTimestamps = List.of(expectedDailyTimestamps);
+        final List<List<Integer>> expectedHourlyLevels = List.of(expectedDailyLevels);
+        verifyExpectedBatteryLevelData(
+                resultData,
+                expectedDailyTimestamps,
+                expectedDailyLevels,
+                expectedHourlyTimestamps,
+                expectedHourlyLevels);
+    }
+
+    @Test
+    @Config(shadows = DataProcessManagerTest.ShadowDatabaseUtils.class)
+    public void getBatteryLevelData_fromUIRequestCannotLoadSlotDB_returnExpectedResult() {
+        doReturn(false).when(mUserIdsSeries).canLoadFromUsageSlotDatabase();
+        // 2022-01-01 Timezone GMT+8
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640970001000L/* 01:00:01 */, BatteryEventType.FULL_CHARGED, 100);
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640973600000L/* 02:00:00 */, BatteryEventType.EVEN_HOUR, 80);
+        // Timezone GMT+8: 2022-01-01 [01:00:01, 02:00:01, 03:00:01]
+        final long[] timestamps = {1640970001000L, 1640973601000L, 1640977201000L};
+        final int[] levels = {100, 80, 60};
+        DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
+        TimestampUtils.sTestCurrentTimeMillis = 1640977210000L; // 2022-01-01 03:00:10
+
+        final BatteryLevelData resultData =
+                DataProcessManager.getBatteryLevelData(
+                        mContext,
+                        null,
+                        mUserIdsSeries,
+                        /* isFromPeriodJob= */ false,
+                        /* asyncResponseDelegate= */ null);
+
+        final List<Long> expectedDailyTimestamps =
+                List.of(
+                        1640970001000L,     // 2022-01-01 01:00:01
+                        1640977210000L);    // 2022-01-01 03:00:10
+        final List<Integer> expectedDailyLevels = List.of(100, 66); // current battery level
+        final List<List<Long>> expectedHourlyTimestamps = List.of(List.of(
+                1640970001000L,     // 2022-01-01 01:00:01
+                1640973600000L,     // 2022-01-01 02:00:00
+                1640977210000L));   // 2022-01-01 03:00:10
+        final List<List<Integer>> expectedHourlyLevels = List.of(List.of(100, 80, 66));
+        verifyExpectedBatteryLevelData(
+                resultData,
+                expectedDailyTimestamps,
+                expectedDailyLevels,
+                expectedHourlyTimestamps,
+                expectedHourlyLevels);
+    }
+
+    @Test
+    @Config(shadows = DataProcessManagerTest.ShadowDatabaseUtils.class)
+    public void getBatteryLevelData_fromPeriodJobAtEvenHour_returnExpectedResult() {
+        // 2022-01-01 Timezone GMT+8
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640970001000L/* 01:00:01 */, BatteryEventType.FULL_CHARGED, 100);
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640973600000L/* 02:00:00 */, BatteryEventType.EVEN_HOUR, 80);
+
+        // Timezone GMT+8: 2022-01-01 [01:00:01, 02:00:01, 03:00:01, 04:00:01]
+        final long[] timestamps = {1640970001000L, 1640973601000L, 1640977201000L, 1640980801000L};
+        final int[] levels = {100, 80, 60, 40};
+        DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
+        TimestampUtils.sTestCurrentTimeMillis = 1640980810000L; // 2022-01-01 04:00:10
+
+        final BatteryLevelData resultData =
+                DataProcessManager.getBatteryLevelData(
+                        mContext,
+                        null,
+                        mUserIdsSeries,
+                        /* isFromPeriodJob= */ true,
+                        /* asyncResponseDelegate= */ null);
+
+        final List<Long> expectedDailyTimestamps =
+                List.of(
+                        1640973600000L, // 2022-01-01 02:00:00
+                        1640980800000L); // 2022-01-01 04:00:00
+        final List<Integer> expectedDailyLevels = List.of(80, 40);
+        final List<List<Long>> expectedHourlyTimestamps = List.of(expectedDailyTimestamps);
+        final List<List<Integer>> expectedHourlyLevels = List.of(expectedDailyLevels);
+        verifyExpectedBatteryLevelData(
+                resultData,
+                expectedDailyTimestamps,
+                expectedDailyLevels,
+                expectedHourlyTimestamps,
+                expectedHourlyLevels);
+    }
+
+    @Test
+    @Config(shadows = DataProcessManagerTest.ShadowDatabaseUtils.class)
+    public void getBatteryLevelData_fromPeriodJobAtEvenHourMissingStateData_returnExpectedResult() {
+        // 2022-01-01 Timezone GMT+8
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640970001000L/* 01:00:01 */, BatteryEventType.FULL_CHARGED, 100);
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640973600000L/* 02:00:00 */, BatteryEventType.EVEN_HOUR, 80);
+
+        // Timezone GMT+8: 2022-01-01 [01:00:01, 02:00:01]
+        // BatteryStates since 02:00:01 were lost
+        final long[] timestamps = {1640970001000L, 1640973601000L};
+        final int[] levels = {100, 80};
+        DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
+        TimestampUtils.sTestCurrentTimeMillis = 1640988001000L; // 2022-01-01 06:00:10
+
+        final BatteryLevelData resultData =
+                DataProcessManager.getBatteryLevelData(
+                        mContext,
+                        null,
+                        mUserIdsSeries,
+                        /* isFromPeriodJob= */ true,
+                        /* asyncResponseDelegate= */ null);
+
+        final List<Long> expectedDailyTimestamps =
+                List.of(
+                        1640973600000L,     // 2022-01-01 02:00:00
+                        1640988000000L);    // 2022-01-01 06:00:00
+        final List<Integer> expectedDailyLevels = List.of(80, -1); // current battery level
+        final List<List<Long>> expectedHourlyTimestamps = List.of(List.of(
+                1640973600000L,     // 2022-01-01 02:00:00
+                1640980800000L,     // 2022-01-01 04:00:00
+                1640988000000L));   // 2022-01-01 06:00:00
+        final List<List<Integer>> expectedHourlyLevels = List.of(List.of(80, -1, -1));
+        verifyExpectedBatteryLevelData(
+                resultData,
+                expectedDailyTimestamps,
+                expectedDailyLevels,
+                expectedHourlyTimestamps,
+                expectedHourlyLevels);
+    }
+
+    @Test
+    @Config(shadows = DataProcessManagerTest.ShadowDatabaseUtils.class)
+    public void getBatteryLevelData_fromPeriodJobAtEvenHourMissingSlotData_returnExpectedResult() {
+        // 2022-01-01 Timezone GMT+8
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640970001000L/* 01:00:01 */, BatteryEventType.FULL_CHARGED, 100);
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640973600000L/* 02:00:00 */, BatteryEventType.EVEN_HOUR, 80);
+
+        // Timezone GMT+8: 2022-01-01 [01:00:01, 02:00:01,... 06:00:01]
+        final long[] timestamps = {1640970001000L, 1640973601000L, 1640977201000L,
+                1640980801000L, 1640984401000L, 1640988001000L};
+        final int[] levels = {100, 80, 75, 70, 60, 50};
+        DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
+        TimestampUtils.sTestCurrentTimeMillis = 1640988001000L; // 2022-01-01 06:00:10
+
+        final BatteryLevelData resultData =
+                DataProcessManager.getBatteryLevelData(
+                        mContext,
+                        null,
+                        mUserIdsSeries,
+                        /* isFromPeriodJob= */ true,
+                        /* asyncResponseDelegate= */ null);
+
+        final List<Long> expectedDailyTimestamps =
+                List.of(
+                        1640973600000L,     // 2022-01-01 02:00:00
+                        1640988000000L);    // 2022-01-01 06:00:00
+        final List<Integer> expectedDailyLevels = List.of(80, 50); // current battery level
+        final List<List<Long>> expectedHourlyTimestamps = List.of(List.of(
+                1640973600000L,     // 2022-01-01 02:00:00
+                1640980800000L,     // 2022-01-01 04:00:00
+                1640988000000L));   // 2022-01-01 06:00:00
+        final List<List<Integer>> expectedHourlyLevels = List.of(List.of(80, 70, 50));
+        verifyExpectedBatteryLevelData(
+                resultData,
+                expectedDailyTimestamps,
+                expectedDailyLevels,
+                expectedHourlyTimestamps,
+                expectedHourlyLevels);
+    }
+
+    @Test
+    @Config(shadows = DataProcessManagerTest.ShadowDatabaseUtils.class)
+    public void getBatteryLevelData_fromPeriodJobAtOddHourWithoutMissingSlotData_returnNull() {
+        // 2022-01-01 Timezone GMT+8
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640970001000L/* 01:00:01 */, BatteryEventType.FULL_CHARGED, 100);
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640973600000L/* 02:00:00 */, BatteryEventType.EVEN_HOUR, 80);
+
+        // Timezone GMT+8: 2022-01-01 [01:00:01, 02:00:01, 03:00:01]
+        final long[] timestamps = {1640970001000L, 1640973601000L, 1640977201000L};
+        final int[] levels = {100, 80, 60};
+        DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
+        TimestampUtils.sTestCurrentTimeMillis = 1640977210000L; // 2022-01-01 03:00:10
+
+        assertThat(DataProcessManager.getBatteryLevelData(
+                mContext,
+                null,
+                mUserIdsSeries,
+                /* isFromPeriodJob= */ true,
+                /* asyncResponseDelegate= */ null)).isNull();
+    }
+
+    @Test
+    @Config(shadows = DataProcessManagerTest.ShadowDatabaseUtils.class)
+    public void getBatteryLevelData_fromPeriodJobAtOddHourMissingSlotData_returnExpectedResult() {
+        // 2022-01-01 Timezone GMT+8
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640970001000L/* 01:00:01 */, BatteryEventType.FULL_CHARGED, 100);
+        ShadowDatabaseUtils.addBatteryEvent(
+                1640973600000L/* 02:00:00 */, BatteryEventType.EVEN_HOUR, 80);
+
+        // Timezone GMT+8: 2022-01-01 [01:00:01, 02:00:01, 03:00:01, 05:00:01]
+        // BatteryState at 04:00:01 was lost.
+        final long[] timestamps =
+                {1640970001000L, 1640973601000L, 1640977201000L, 1640984401000L};
+        final int[] levels = {100, 80, 60, 20};
+        DataProcessManager.sFakeBatteryHistoryMap = createHistoryMap(timestamps, levels);
+        TimestampUtils.sTestCurrentTimeMillis = 1640984410000L; // 2022-01-01 05:00:10
+
+        final BatteryLevelData resultData =
+                DataProcessManager.getBatteryLevelData(
+                        mContext,
+                        null,
+                        mUserIdsSeries,
+                        /* isFromPeriodJob= */ true,
+                        /* asyncResponseDelegate= */ null);
+
+        final List<Long> expectedDailyTimestamps =
+                List.of(
+                        1640973600000L,     // 2022-01-01 02:00:00
+                        1640980800000L);    // 2022-01-01 04:00:00
+        final List<Integer> expectedDailyLevels = List.of(80, -1);
         final List<List<Long>> expectedHourlyTimestamps = List.of(expectedDailyTimestamps);
         final List<List<Integer>> expectedHourlyLevels = List.of(expectedDailyLevels);
         verifyExpectedBatteryLevelData(
@@ -420,6 +655,7 @@ public final class DataProcessManagerTest {
         for (int index = 0; index < timestamps.length; index++) {
             final Map<String, BatteryHistEntry> entryMap = new HashMap<>();
             final ContentValues values = getContentValuesWithBatteryLevel(levels[index]);
+            values.put(KEY_TIMESTAMP, timestamps[index]);
             final BatteryHistEntry entry = new BatteryHistEntry(values);
             entryMap.put(FAKE_ENTRY_KEY, entry);
             batteryHistoryMap.put(timestamps[index], entryMap);
@@ -627,6 +863,48 @@ public final class DataProcessManagerTest {
                     .isEqualTo(expectedHourlyTimestamps.get(dailyIndex));
             assertThat(hourlyResultData.get(dailyIndex).getLevels())
                     .isEqualTo(expectedHourlyLevels.get(dailyIndex));
+        }
+    }
+
+    @Implements(DatabaseUtils.class)
+    public static class ShadowDatabaseUtils {
+        private static List<BatteryEvent> sBatteryEvents = null;
+
+        /** Shadow implementation of getBatteryEvents */
+        @Implementation
+        public static List<BatteryEvent> getBatteryEvents(
+                Context context,
+                final Calendar calendar,
+                final long rawStartTimestamp,
+                final List<BatteryEventType> queryBatteryEventTypes) {
+            return sBatteryEvents.stream()
+                    .filter(event -> queryBatteryEventTypes.contains(event.getType())
+                            && event.getTimestamp() >= rawStartTimestamp)
+                    .sorted(Comparator.comparingLong(BatteryEvent::getTimestamp).reversed())
+                    .collect(Collectors.toList());
+        }
+
+        /** Shadow implementation of getLastFullChargeTime */
+        @Implementation
+        public static long getLastFullChargeTime(Context context) {
+            return sBatteryEvents.stream()
+                    .filter(event -> event.getType() == BatteryEventType.FULL_CHARGED)
+                    .mapToLong(BatteryEvent::getTimestamp)
+                    .max().orElse(0L);
+        }
+
+        static void cleanBatteryEvents() {
+            sBatteryEvents = null;
+        }
+
+        static void addBatteryEvent(
+                final long timestamp, final BatteryEventType type, final int level
+        ) {
+            if (sBatteryEvents == null) {
+                sBatteryEvents = new ArrayList<>();
+            }
+            sBatteryEvents.add(BatteryEvent.newBuilder()
+                    .setTimestamp(timestamp).setType(type).setBatteryLevel(level).build());
         }
     }
 }

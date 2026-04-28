@@ -745,7 +745,7 @@ public final class BatteryChartPreferenceControllerTest {
         batteryLevelMap.put(current, 66);
 
         BatteryLevelData.sTestCalendar.setTimeInMillis(current);
-        DataProcessor.sTestCurrentTimeMillis = current;
+        TimestampUtils.sTestCurrentTimeMillis = current;
         return new BatteryLevelData(batteryLevelMap);
     }
 
