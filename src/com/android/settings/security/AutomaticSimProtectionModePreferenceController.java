@@ -85,6 +85,10 @@ public class AutomaticSimProtectionModePreferenceController extends
             return DISABLED_DEPENDENT_SETTING;
         }
 
+        if (!mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId)) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+
         if (!isDeviceSecure()) {
             return DISABLED_DEPENDENT_SETTING;
         }

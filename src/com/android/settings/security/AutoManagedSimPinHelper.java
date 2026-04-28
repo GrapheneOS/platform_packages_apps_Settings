@@ -22,6 +22,8 @@ import android.hardware.biometrics.BiometricPrompt;
 import android.os.CancellationSignal;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.PersistableBundle;
+import android.telephony.CarrierConfigManager;
 import android.telephony.PinResult;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
@@ -47,7 +49,6 @@ class AutoManagedSimPinHelper {
     private final Context mContext;
     private final TelephonyManager mTelephonyManager;
     private final SubscriptionManager mSubscriptionManager;
-
     AutoManagedSimPinHelper(Context context) {
         mContext = context;
         mTelephonyManager = mContext.getSystemService(TelephonyManager.class);
@@ -82,11 +83,20 @@ class AutoManagedSimPinHelper {
     }
 
     /**
-     * Returns true if the SIM for the provided subscription ID has its PIN managed by the
-     * platform.
-     * @param subscriptionId subscription identifying the SIM card.
-     * @return true if the flag is enabled and the SIM in enrolled into auto PIN management.
+     * Returns true if the carrier allows automatic SIM PIN management for the provided
+     * subscription ID.
+     * @param subId subscription identifying the SIM card.
+     * @return true if the carrier config does not hide the automatic SIM PIN management settings.
      */
+    public boolean isAutoPinAllowed(int subId) {
+        CarrierConfigManager ccm = mContext.getSystemService(CarrierConfigManager.class);
+        PersistableBundle b = ccm != null ? ccm.getConfigForSubId(subId) : null;
+        if (b == null) {
+            return true;
+        }
+        return !b.getBoolean(CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL);
+    }
+
     public boolean isPinAutoManagedForSubscription(int subscriptionId) {
         if (!android.security.Flags.autoSimPinManagement()) {
             return false;
@@ -169,7 +179,7 @@ class AutoManagedSimPinHelper {
     public int getSubscriptionIdForSlot(int slotIndex) {
         int[] activeSlots = getActiveSlots();
 
-        if (activeSlots == null || activeSlots.length < (slotIndex + 1) || slotIndex < 0) {
+        if (activeSlots == null || slotIndex < 0 || activeSlots.length < (slotIndex + 1)) {
             return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
         }
 

@@ -181,8 +181,10 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             SubscriptionInfo subInfo = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
             isEmbeddedSim = subInfo != null && subInfo.isEmbedded();
         }
+        boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
 
-        if (isDeviceSecure() && !isEmbeddedSim && Flags.enableAutoSimPinUi()) {
+        if (isDeviceSecure() && !isEmbeddedSim && Flags.enableAutoSimPinUi()
+                && isAutoPinAllowed) {
             mEnrollmentState = EnrollmentState.ENROLL_TO_AUTOMATIC_PIN_MANAGEMENT;
             Log.i(TAG, "Enrolling into automatic PIN management.");
             showAuthenticationDialogSimEnrollment();
@@ -204,15 +206,20 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             return CONDITIONALLY_UNAVAILABLE;
         }
 
+        boolean isAutoPinAllowed =
+                mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
+
         // Manual PIN management only available: Show this preference as available but not
         // the other one.
-        if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY) && !Flags.enableAutoSimPinUi()) {
+        if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY)
+                && (!Flags.enableAutoSimPinUi() || !isAutoPinAllowed)) {
             return AVAILABLE;
         }
 
         // Automatic PIN management as well as manual PIN management: Show this preference as
         // available but not the other one.
-        if (getPreferenceKey().startsWith(AUTO_PIN_KEY) && Flags.enableAutoSimPinUi()) {
+        if (getPreferenceKey().startsWith(AUTO_PIN_KEY)
+                && Flags.enableAutoSimPinUi() && isAutoPinAllowed) {
             return AVAILABLE;
         }
 

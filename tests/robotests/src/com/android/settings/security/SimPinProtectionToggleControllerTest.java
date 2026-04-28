@@ -25,8 +25,10 @@ import static com.android.settings.security.SimPinProtectionToggleController.Enr
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.robolectric.Shadows.shadowOf;
 
@@ -39,6 +41,7 @@ import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.PinResult;
 import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
@@ -138,6 +141,22 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
+    @DisableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void getAvailabilityStatus_flagDisabled() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void getAvailabilityStatus_invalidSubscription() {
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
+                SubscriptionManager.INVALID_SIM_SLOT_INDEX)).thenReturn(
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        mController.init(SubscriptionManager.INVALID_SIM_SLOT_INDEX, mParent);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void getAvailabilityStatus_eSim() {
@@ -168,6 +187,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         builder.setEmbedded(true);
 
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(builder.build());
+        when(mAutoManagedSimPinHelper.isAutoPinAllowed(anyInt())).thenReturn(true);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
         assertThat(mControllerForAutoPinManagement.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
@@ -177,6 +197,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     public void getAvailabilityStatus_pSim_autoManagedPinEnabled() {
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(
                 mSubscriptionInfo);
+        when(mAutoManagedSimPinHelper.isAutoPinAllowed(anyInt())).thenReturn(true);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
         assertThat(mControllerForAutoPinManagement.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
@@ -260,10 +281,65 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         assertDialogShowsAndHasMessage("Wrong PIN. 1 attempt left.");
     }
 
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void onPinEntered_unenrollFromManualEnrollment_correctPin() {
+        configureControllerForUiTest(
+                SimPinProtectionToggleController.EnrollmentState
+                        .UNENROLL_FROM_MANUAL_PIN_MANAGEMENT);
+
+        when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(false), anyInt())).thenReturn(
+                Futures.immediateFuture(new PinResult(PinResult.PIN_RESULT_TYPE_SUCCESS, 0)));
+
+        mController.onPinEntered("1234");
+        shadowOf(Looper.getMainLooper()).idle();
+
+        assertThat(mSimPinTogglePreference.isChecked()).isFalse();
+        assertThat(mSimPinTogglePreference.getSummary()).isEqualTo(
+                mContext.getResources().getString(R.string.sim_choose_protection_mode_title));
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void onPinEntered_unenrollFromManualEnrollment_incorrectPin() {
+        configureControllerForUiTest(
+                SimPinProtectionToggleController.EnrollmentState
+                        .UNENROLL_FROM_MANUAL_PIN_MANAGEMENT);
+
+        when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(false), anyInt())).thenReturn(
+                Futures.immediateFuture(
+                        new PinResult(PinResult.PIN_RESULT_TYPE_INCORRECT, 2)));
+
+        mController.onPinEntered("1234");
+        shadowOf(Looper.getMainLooper()).idle();
+
+        assertThat(mSimPinTogglePreference.isChecked()).isTrue();
+        assertThat(mSimPinTogglePreference.getSummary()).isEqualTo(
+                mContext.getResources().getString(R.string.sim_pin_disable_failed));
+
+        assertDialogShowsAndHasMessage("Wrong PIN. 2 attempts left.");
+    }
+
+    @Test
+    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    public void onPinEntered_autoEnrollment_called() {
+        configureControllerForUiTest(mControllerForAutoPinManagement,
+                SimPinProtectionToggleController.EnrollmentState
+                        .ENROLL_TO_AUTOMATIC_PIN_MANAGEMENT);
+
+        mControllerForAutoPinManagement.onPinEntered("1234");
+
+        verify(mTelephonyManager)
+                .enrollSimInAutoPinManagement(eq("1234"), any(), any());
+    }
+
     private void configureHelperToReturnIncorrectPin(int numAttemptsRemaining) {
         when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(true), anyInt())).thenReturn(
                 Futures.immediateFuture(
-                        new PinResult(PinResult.PIN_RESULT_TYPE_INCORRECT, numAttemptsRemaining)));
+                        new PinResult(PinResult.PIN_RESULT_TYPE_INCORRECT,
+                                numAttemptsRemaining)));
 
         mController.onPinEntered("1234");
         shadowOf(Looper.getMainLooper()).idle();
@@ -324,11 +400,79 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
                 mContext.getResources().getString(R.string.provide_current_sim_pin_title));
     }
 
+    @Test
+    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    public void setChecked_enableOnSecureDevice_pSIM_carrierAllowed() {
+        configureControllerForUiTest();
+
+        SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder(mSubscriptionInfo);
+        builder.setEmbedded(false);
+        when(mSubscriptionManager.getActiveSubscriptionInfo(eq(SUBSCRIPTION_ID))).thenReturn(
+                builder.build());
+        when(mKeyguardManager.isDeviceSecure()).thenReturn(true);
+        when(mAutoManagedSimPinHelper.isAutoPinAllowed(eq(SUBSCRIPTION_ID)))
+            .thenReturn(true);
+
+        mController.setChecked(true);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mAutoManagedSimPinHelper)
+                .showAuthenticationPromptForCallback(any());
+    }
+
+    @Test
+    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    public void setChecked_disable_autoManagedPin() {
+        configureControllerForUiTest();
+
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
+                .thenReturn(true);
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
+
+        mControllerForAutoPinManagement.setChecked(false);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        verify(mAutoManagedSimPinHelper)
+                .showAuthenticationPromptForCallback(any());
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void setChecked_disable_manuallyManagedPin() {
+        configureControllerForUiTest();
+
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
+                .thenReturn(false);
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
+
+        mController.setChecked(false);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        AlertDialog alertDialog = getLatestAlertDialog();
+        assertThat(alertDialog.isShowing()).isTrue();
+        ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
+        assertThat(shadowDialog.getMessage()).isEqualTo(
+                mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getTitle()).isEqualTo(
+                mContext.getResources().getString(R.string.turn_off_manual_sim_pin_title));
+    }
+
     private void configureControllerForUiTest() {
-        Bundle stateBundle = getBundleForState(
+        configureControllerForUiTest(mController,
                 SimPinProtectionToggleController.EnrollmentState.ENROLL_TO_MANUAL_PIN_MANAGEMENT);
-        mController.loadEnrollmentState(stateBundle);
-        mController.displayPreference(mScreen);
+    }
+
+    private void configureControllerForUiTest(
+            SimPinProtectionToggleController.EnrollmentState state) {
+        configureControllerForUiTest(mController, state);
+    }
+
+    private void configureControllerForUiTest(SimPinProtectionToggleController controller,
+            SimPinProtectionToggleController.EnrollmentState state) {
+        Bundle stateBundle = getBundleForState(state);
+        controller.init(SLOT_INDEX, mParent);
+        controller.loadEnrollmentState(stateBundle);
+        controller.displayPreference(mScreen);
     }
 
     @NonNull
