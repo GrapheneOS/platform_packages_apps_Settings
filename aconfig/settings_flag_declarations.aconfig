@@ -65,6 +65,16 @@ flag {
 }
 
 flag {
+    name: "wifi_dialog_transparent"
+    namespace: "android_settings"
+    description: "Feature flag for making WifiDialogActivity transparent."
+    bug: "505647755"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
+
+flag {
     name: "choose_lock_password_keyboard_navigation"
     namespace: "biometrics_framework"
     description: "Feature flag for keyboard navigation improvements in ChooseLockPassword."
