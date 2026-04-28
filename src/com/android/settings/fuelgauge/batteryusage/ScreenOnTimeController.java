@@ -63,6 +63,7 @@ public class ScreenOnTimeController extends BasePreferenceController {
         super.displayPreference(screen);
         mPrefContext = screen.getContext();
         mRootPreference = screen.findPreference(ROOT_PREFERENCE_KEY);
+        mRootPreference.setVisible(false);
         mScreenOnTimeTextPreference = screen.findPreference(SCREEN_ON_TIME_TEXT_PREFERENCE_KEY);
         mScreenTimeCategoryLastFullChargeText =
                 mPrefContext.getString(R.string.screen_time_category_last_full_charge);

@@ -228,6 +228,7 @@ public class BatteryUsageBreakdownController extends BasePreferenceController
         super.displayPreference(screen);
         mPrefContext = screen.getContext();
         mRootPreferenceGroup = screen.findPreference(ROOT_PREFERENCE_KEY);
+        mRootPreferenceGroup.setVisible(false);
         mSpinnerPreference = screen.findPreference(SPINNER_PREFERENCE_KEY);
         mBatteryAdvanceInfoPreferenceGroup =
                 screen.findPreference(BATTERY_ADVANCE_INFO_CATEGORY_KEY);
