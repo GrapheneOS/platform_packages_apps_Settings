@@ -43,7 +43,6 @@ import android.net.Uri;
 
 import androidx.test.core.app.ApplicationProvider;
 
-import com.android.media.flags.Flags;
 import com.android.settings.bluetooth.Utils;
 import com.android.settings.slices.ShadowSliceBackgroundWorker;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
@@ -132,11 +131,7 @@ public class MediaOutputIndicatorWorkerTest {
         verify(mBluetoothEventManager).registerCallback(mMediaOutputIndicatorWorker);
         verify(mContext).registerReceiver(any(BroadcastReceiver.class), any(IntentFilter.class));
         verify(mLocalMediaManager).registerCallback(mMediaOutputIndicatorWorker);
-        if (Flags.cleanupUnnecessaryScanRequestInSettings()) {
-            verify(mLocalMediaManager, never()).startScan();
-        } else {
-            verify(mLocalMediaManager).startScan();
-        }
+        verify(mLocalMediaManager, never()).startScan();
     }
 
     @Test
@@ -202,11 +197,7 @@ public class MediaOutputIndicatorWorkerTest {
         verify(mBluetoothEventManager).unregisterCallback(mMediaOutputIndicatorWorker);
         verify(mContext).unregisterReceiver(any(BroadcastReceiver.class));
         verify(mLocalMediaManager).unregisterCallback(mMediaOutputIndicatorWorker);
-        if (Flags.cleanupUnnecessaryScanRequestInSettings()) {
-            verify(mLocalMediaManager, never()).stopScan();
-        } else {
-            verify(mLocalMediaManager).stopScan();
-        }
+        verify(mLocalMediaManager, never()).stopScan();
     }
 
     @Test
