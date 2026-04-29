@@ -24,6 +24,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_SWITCH_KEY
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_WARNING_SWITCH_KEY
 import com.android.settings.datausage.lib.NetworkPolicyRepository
 import com.android.settings.flags.Flags
@@ -161,6 +162,56 @@ class BillingCycleScreenApiTest {
         val result = tester.get<String>(BillingCycleScreenApi.DATA_WARNING_LIMIT_KEY, parameters)
 
         assertThat(result).isEqualTo("2.00 GB")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun getDataLimitSwitch_dataLimitIsEnabled_returnTrue() = runTest {
+        mockNetworkPolicyRepository.stub {
+            onBlocking { isDataLimitEnabled(TEST_SUB_ID) } doReturn true
+        }
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        val result = tester.get<Boolean>(DATA_LIMIT_SWITCH_KEY, parameters)
+
+        assertThat(result).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun getDataLimitSwitch_dataLimitIsNotEnabled_returnFalse() = runTest {
+        mockNetworkPolicyRepository.stub {
+            onBlocking { isDataLimitEnabled(TEST_SUB_ID) } doReturn false
+        }
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        val result = tester.get<Boolean>(DATA_LIMIT_SWITCH_KEY, parameters)
+
+        assertThat(result).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun setDataLimitSwitch_toTrue_setDataLimitEnabledTrue() = runTest {
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        tester.set(DATA_LIMIT_SWITCH_KEY, true, parameters)
+
+        verify(mockNetworkPolicyRepository).setDataLimitEnabled(TEST_SUB_ID, true)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun setDataLimitSwitch_toFalse_setDataLimitEnabledFalse() = runTest {
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        tester.set(DATA_LIMIT_SWITCH_KEY, false, parameters)
+
+        verify(mockNetworkPolicyRepository).setDataLimitEnabled(TEST_SUB_ID, false)
     }
 
     companion object {

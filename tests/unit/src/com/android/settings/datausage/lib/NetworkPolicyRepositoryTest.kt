@@ -172,13 +172,66 @@ class NetworkPolicyRepositoryTest {
         assertThat(limit).isEqualTo("")
     }
 
+    @Test
+    fun isDataLimitEnabled_limitBytesPositive_returnsTrue() = runTest {
+        networkPolicy = createNetworkPolicy(limitBytes = DEFAULT_LIMIT_BYTES)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        val isEnabled = repository.isDataLimitEnabled(SUB_ID)
+
+        assertThat(isEnabled).isTrue()
+    }
+
+    @Test
+    fun isDataLimitEnabled_limitBytesNegative_returnsFalse() = runTest {
+        networkPolicy = createNetworkPolicy(limitBytes = NetworkPolicy.LIMIT_DISABLED)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        val isEnabled = repository.isDataLimitEnabled(SUB_ID)
+
+        assertThat(isEnabled).isFalse()
+    }
+
+    @Test
+    fun isDataLimitEnabled_invalidSubId_returnsFalseAndBypasses() = runTest {
+        val isEnabled = repository.isDataLimitEnabled(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+
+        assertThat(isEnabled).isFalse()
+    }
+
+    @Test
+    fun setDataLimitEnabled_toTrue_setsDefaultBytes() = runTest {
+        networkPolicy = createNetworkPolicy(limitBytes = NetworkPolicy.LIMIT_DISABLED)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        repository.setDataLimitEnabled(SUB_ID, true)
+
+        verify(mockNetworkPolicyManager).networkPolicies = arrayOf(networkPolicy)
+        assertThat(networkPolicy.limitBytes).isEqualTo(DEFAULT_LIMIT_BYTES)
+    }
+
+    @Test
+    fun setDataLimitEnabled_toFalse_setsLimitDisabled() = runTest {
+        networkPolicy = createNetworkPolicy(limitBytes = DEFAULT_LIMIT_BYTES)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        repository.setDataLimitEnabled(SUB_ID, false)
+
+        verify(mockNetworkPolicyManager).networkPolicies = arrayOf(networkPolicy)
+        assertThat(networkPolicy.limitBytes).isEqualTo(NetworkPolicy.LIMIT_DISABLED)
+    }
+
     companion object {
         private const val SUB_ID = 1
         private const val SUBSCRIBER_ID = "mcc_mnc"
         private const val DEFAULT_WARNING_MB = 2048
         private const val DEFAULT_WARNING_BYTES = DEFAULT_WARNING_MB * 1024L * 1024L
+        private const val DEFAULT_LIMIT_BYTES = 5 * 1024L * 1024L * 1024L
 
-        private fun createNetworkPolicy(warningBytes: Long): NetworkPolicy {
+        private fun createNetworkPolicy(
+            warningBytes: Long = DEFAULT_WARNING_BYTES,
+            limitBytes: Long = DEFAULT_LIMIT_BYTES,
+        ): NetworkPolicy {
             val networkTemplate =
                 NetworkTemplate.Builder(NetworkTemplate.MATCH_MOBILE)
                     .setSubscriberIds(setOf(SUBSCRIBER_ID))
@@ -188,7 +241,7 @@ class NetworkPolicyRepositoryTest {
                 networkTemplate,
                 recurrenceRule,
                 warningBytes,
-                NetworkPolicy.LIMIT_DISABLED,
+                limitBytes,
                 NetworkPolicy.SNOOZE_NEVER,
                 NetworkPolicy.SNOOZE_NEVER,
                 true,
