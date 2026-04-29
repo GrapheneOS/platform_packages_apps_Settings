@@ -16,7 +16,6 @@
 
 package com.android.settings.notification;
 
-import static com.android.media.flags.Flags.FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT;
 import static com.android.settings.core.BasePreferenceController.AVAILABLE_UNSEARCHABLE;
 import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 
@@ -39,9 +38,6 @@ import android.media.MediaRouter2Manager;
 import android.media.RoutingSessionInfo;
 import android.media.session.MediaSessionManager;
 import android.os.UserHandle;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
@@ -84,8 +80,6 @@ public class RemoteVolumeGroupControllerTest {
     private static final int CURRENT_VOLUME = 30;
     private static final int MAX_VOLUME = 100;
 
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Mock
     private LocalMediaManager mLocalMediaManager;
     @Mock
@@ -218,26 +212,7 @@ public class RemoteVolumeGroupControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
     public void handlePreferenceTreeClick_withActiveSession_launchesOutputSwitcher() {
-        final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
-        mController.displayPreference(mScreen);
-        final Preference preference = mPreferenceCategory.findPreference(
-                RemoteVolumeGroupController.SWITCHER_PREFIX + TEST_SESSION_1_ID);
-
-        mController.handlePreferenceTreeClick(preference);
-
-        verify(mContext).sendBroadcast(intentCaptor.capture());
-        var intent = intentCaptor.getValue();
-        assertThat(intent.getAction()).isEqualTo(
-                MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG);
-        assertThat(intent.getStringExtra(MediaOutputConstants.EXTRA_PACKAGE_NAME)).isEqualTo(
-                TEST_PACKAGE_NAME);
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void handlePreferenceTreeClick_withActiveSession_multiuserFlag_launchesOutputSwitcher() {
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
         final ArgumentCaptor<UserHandle> targetUserCaptor = ArgumentCaptor.forClass(
                 UserHandle.class);

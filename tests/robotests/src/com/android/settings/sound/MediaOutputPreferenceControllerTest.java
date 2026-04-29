@@ -23,7 +23,6 @@ import static android.media.AudioSystem.DEVICE_OUT_EARPIECE;
 import static android.media.AudioSystem.DEVICE_OUT_HEARING_AID;
 
 import static com.android.settingslib.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING;
-import static com.android.media.flags.Flags.FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -404,22 +403,7 @@ public class MediaOutputPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
     public void handlePreferenceTreeClick_activeLocalMediaSession_launchesOutputSwitcher() {
-        final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
-        mController.handlePreferenceTreeClick(mPreference);
-        verify(mContext, never()).startActivity(intentCaptor.capture());
-
-        mPreference.setKey(TEST_KEY);
-        mController.handlePreferenceTreeClick(mPreference);
-        verify(mContext).sendBroadcast(intentCaptor.capture());
-        assertThat(intentCaptor.getValue().getAction())
-                .isEqualTo(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG);
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void handlePreferenceTreeClick_activeLocalMediaSession_muFlag_launchesOutputSwitcher() {
         var mediaSessionUid = 15;
         var mediaSessionToken = new MediaSession.Token(mediaSessionUid, null);
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
@@ -444,26 +428,7 @@ public class MediaOutputPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
     public void handlePreferenceTreeClick_noLocalPlayback_launchesSystemOutputSwitcher() {
-        final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
-        mPlaybackState = new PlaybackState.Builder()
-                .setState(PlaybackState.STATE_NONE, 0, 1)
-                .build();
-        when(mMediaController.getPlaybackState()).thenReturn(mPlaybackState);
-        mController = new MediaOutputPreferenceController(mContext, TEST_KEY);
-        mPreference.setKey(TEST_KEY);
-
-        mController.handlePreferenceTreeClick(mPreference);
-
-        verify(mContext).sendBroadcast(intentCaptor.capture());
-        assertThat(intentCaptor.getValue().getAction())
-                .isEqualTo(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void handlePreferenceTreeClick_noLocalPlayback_muFlag_launchesSystemOutputSwitcher() {
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
         final ArgumentCaptor<UserHandle> targetUserCaptor = ArgumentCaptor.forClass(
                 UserHandle.class);
@@ -486,23 +451,7 @@ public class MediaOutputPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
     public void handlePreferenceTreeClick_nullController_launchesSystemOutputSwitcher() {
-        final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
-        mMediaControllers.clear();
-        mController = new MediaOutputPreferenceController(mContext, TEST_KEY);
-        mPreference.setKey(TEST_KEY);
-
-        mController.handlePreferenceTreeClick(mPreference);
-
-        verify(mContext).sendBroadcast(intentCaptor.capture());
-        assertThat(intentCaptor.getValue().getAction())
-                .isEqualTo(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void handlePreferenceTreeClick_nullController_muFlag_launchesSystemOutputSwitcher() {
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
         final ArgumentCaptor<UserHandle> targetUserCaptor = ArgumentCaptor.forClass(
                 UserHandle.class);

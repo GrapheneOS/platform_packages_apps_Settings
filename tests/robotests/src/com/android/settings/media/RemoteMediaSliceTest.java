@@ -20,7 +20,6 @@ import static android.app.slice.Slice.EXTRA_RANGE_VALUE;
 import static android.app.slice.Slice.HINT_LIST_ITEM;
 import static android.app.slice.SliceItem.FORMAT_SLICE;
 
-import static com.android.media.flags.Flags.FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT;
 import static com.android.settings.slices.CustomSliceRegistry.REMOTE_MEDIA_SLICE_URI;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -38,9 +37,6 @@ import android.media.MediaRouter2Manager;
 import android.media.RoutingSessionInfo;
 import android.net.Uri;
 import android.os.UserHandle;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.slice.Slice;
 import androidx.slice.SliceMetadata;
@@ -85,8 +81,6 @@ public class RemoteMediaSliceTest {
 
     private static MediaDeviceUpdateWorker sMediaDeviceUpdateWorker;
 
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Mock
     private LocalMediaManager mLocalMediaManager;
 
@@ -143,27 +137,7 @@ public class RemoteMediaSliceTest {
     }
 
     @Test
-    @DisableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
     public void onNotifyChange_actionLaunchDialog_launchesOutputSwitcher() {
-        final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
-        final Intent intent = new Intent();
-        intent.putExtra(CUSTOMIZED_ACTION,  ACTION_LAUNCH_DIALOG);
-        intent.putExtra(SESSION_INFO,  mRoutingSessionInfos.getFirst());
-
-        mRemoteMediaSlice.onNotifyChange(intent);
-
-        verify(mContext, times(2)).sendBroadcast(intentCaptor.capture());
-        var outputDialogIntent = intentCaptor.getAllValues().getFirst();
-        assertThat(outputDialogIntent.getAction()).isEqualTo(
-                MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG);
-        assertThat(outputDialogIntent.getStringExtra(
-                MediaOutputConstants.EXTRA_PACKAGE_NAME)).isEqualTo(
-                TEST_PACKAGE_NAME);
-    }
-
-    @Test
-    @EnableFlags(FLAG_FIX_OUTPUT_SWITCHER_MULTIUSER_SUPPORT)
-    public void onNotifyChange_actionLaunchDialog_multiuserFlag_launchesOutputSwitcher() {
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
         final ArgumentCaptor<UserHandle> targetUserCaptor = ArgumentCaptor.forClass(
                 UserHandle.class);
