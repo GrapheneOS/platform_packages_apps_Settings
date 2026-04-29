@@ -18,20 +18,17 @@ package com.android.settings.security;
 
 import android.content.Context;
 import android.os.Bundle;
-import android.view.View;
-
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
 
 import com.android.settings.R;
 
 /**
- * Fragment for SIM PIN management features (starting with automatic SIM PIN management, manual SIM
- * PIN management will be migrated to this fragment as well).
+ * Fragment for SIM PIN management features (starting with automatic SIM PIN management, manual
+ * SIM PIN management will be migrated to this fragment as well).
  *
  * <p>This is the container fragment for showing the automatically-generated SIM PIN.
  */
 public class ControlAutoSimPinManagementFragment extends BaseSimPinFragment {
+    private static final String TAG = "ControlAutoSimPinMgmt";
 
     @Override
     public void onAttach(Context context) {
@@ -47,13 +44,6 @@ public class ControlAutoSimPinManagementFragment extends BaseSimPinFragment {
         use(ManualSimProtectionModePreferenceController.class).init(slotIndex, this);
         use(AutomaticSimProtectionModePreferenceController.class).init(slotIndex, this);
         use(ChangeSimPinPreferenceController.class).init(slotIndex, this);
-    }
-
-    @Override
-    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
-        super.onViewCreated(view, savedInstanceState);
-
-        use(ChangeSimPinPreferenceController.class).setupObservers(getViewLifecycleOwner());
     }
 
     @Override
