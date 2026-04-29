@@ -92,6 +92,8 @@ open class SettingsLaunchpadActivity : Activity() {
             }
 
             processIntentAndLaunch()
+        } catch (e: Exception) {
+            Log.e(TAG, "Error in SettingsLaunchpadActivity", e)
         } finally {
             finish()
         }
