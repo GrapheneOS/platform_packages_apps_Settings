@@ -24,6 +24,7 @@ import androidx.compose.material.icons.outlined.SignalCellularAlt
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -72,7 +73,9 @@ fun SimOnboardingLabelSimImpl(
 @Composable
 private fun LabelSimBody(onboardingService: SimOnboardingService) {
     for (subInfo in onboardingService.getSelectableSubscriptionInfoList()) {
-        LabelSimPreference(onboardingService, subInfo)
+        key(subInfo.subscriptionId) {
+            LabelSimPreference(onboardingService, subInfo)
+        }
     }
 }
 
@@ -82,10 +85,10 @@ private fun LabelSimPreference(
     subInfo: SubscriptionInfo,
 ) {
     val currentSimName = onboardingService.getSubscriptionInfoDisplayName(subInfo)
-    var prefTitle by remember {
+    var prefTitle by remember(subInfo.subscriptionId) {
         mutableStateOf(currentSimName)
     }
-    var dialogInputContent by remember {
+    var dialogInputContent by remember(subInfo.subscriptionId) {
         mutableStateOf(currentSimName)
     }
     val phoneNumber = phoneNumber(subInfo)
