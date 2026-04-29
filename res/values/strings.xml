@@ -10900,6 +10900,49 @@
     <string name="abt_verify_another_device_title">Verify with another device</string>
     <!-- [CHAR LIMIT=60] Title for verified boot hash. -->
     <string name="abt_device_information_verified_boot_hash">Verified boot hash</string>
+    <!-- [CHAR LIMIT=NONE] Subtitle for verify with another device screen. -->
+    <string name="abt_verify_another_device_subtitle">You can double-check if your Android version is authentic by using a trusted second device.</string>
+    <!-- [CHAR LIMIT=60] Section title for what is needed to verify. -->
+    <string name="abt_verify_what_you_need_title">What you\'ll need</string>
+    <!-- [CHAR LIMIT=60] Item title for another device. -->
+    <string name="abt_verify_another_device_item_title">Another device with a browser</string>
+    <!-- [CHAR LIMIT=NONE] Item description for another device. -->
+    <string name="abt_verify_another_device_item_desc">Use a computer, tablet, or phone you trust.</string>
+    <!-- [CHAR LIMIT=NONE] First step in how it works. -->
+    <string name="abt_verify_how_it_works_step_1">On your other device, go to the URL shown on the next screen.</string>
+    <!-- [CHAR LIMIT=NONE] Second step in how it works. -->
+    <string name="abt_verify_how_it_works_step_2">Using this device, scan the QR code that appears on your other device.</string>
+    <!-- [CHAR LIMIT=NONE] Third step in how it works. -->
+    <string name="abt_verify_how_it_works_step_3">Check that the information on both screens is identical.</string>
+    <!-- [CHAR LIMIT=60] Button text for starting verification. -->
+    <string name="abt_verify_im_ready_button">I\'m ready</string>
+
+    <!-- [CHAR LIMIT=60] Title for step 2 of verify with another device. -->
+    <string name="abt_verify_step2_title">Visit this web address with your other device</string>
+    <!-- [CHAR LIMIT=NONE] Subtitle for step 2. -->
+    <string name="abt_verify_step2_subtitle">Using your other device, scan this QR code or enter the web address below. Follow the instructions, then return here to continue.</string>
+    <!-- [CHAR LIMIT=NONE] URL for step 2. -->
+    <string name="abt_verify_step2_url">google.com/android/verify</string>
+    <!-- [CHAR LIMIT=NONE] Warning for step 2. -->
+    <string name="abt_verify_step2_warning">Check that you\'re on the right web address</string>
+
+    <!-- [CHAR LIMIT=60] Title for step 3 of verify with another device. -->
+    <string name="abt_verify_step3_title">Scan the QR code on your other device</string>
+    <!-- [CHAR LIMIT=NONE] Subtitle for step 3. -->
+    <string name="abt_verify_step3_subtitle">This sends over your device\'s unique information known as identifiers for the other device to verify.</string>
+
+    <!-- [CHAR LIMIT=NONE] Subtitle for step 4. -->
+    <string name="abt_verify_step4_subtitle">Sending your device information\u2026</string>
+    <!-- [CHAR LIMIT=NONE] Description for step 4. -->
+    <string name="abt_verify_step4_desc">This may take a few moments</string>
+
+    <!-- [CHAR LIMIT=60] Title for step 5 of verify with another device. -->
+    <string name="abt_verify_step5_title">Verification complete</string>
+    <!-- [CHAR LIMIT=NONE] Subtitle for step 5. -->
+    <string name="abt_verify_step5_subtitle">Compare the device information below with those on your other device to make sure they match.</string>
+    <!-- [CHAR LIMIT=NONE] Warning for step 5. -->
+    <string name="abt_verify_step5_warning">If the information on both devices do not match, this device may be using an unsafe version of Android with security risks.</string>
+
     <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->

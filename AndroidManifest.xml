@@ -6290,6 +6290,10 @@
             </intent-filter>
         </service>
 
+        <activity
+            android:name=".binarytransparency.VerifyAnotherDeviceActivity"
+            android:exported="true" />
+
         <!-- This is the longest AndroidManifest.xml ever. -->
 
     </application>
