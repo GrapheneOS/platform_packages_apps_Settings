@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Облікові дані для мережі \"<xliff:g id="NAME">%1$s</xliff:g>\""</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Метод EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Друга фаза автентифікації"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Сертифікат ЦС"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Мінімальна версія TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Статус онлайн-сертифіката"</string>
@@ -4708,7 +4710,7 @@
     <string name="write_system_settings" msgid="5555707701419757421">"Змінювати налаштування системи"</string>
     <string name="permit_write_settings" msgid="3113056800709924871">"Дозволити змінювати налаштування системи"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Додаток зможе змінювати налаштування системи."</string>
-    <string name="external_source_switch_title" msgid="101571983954849473">"Дозволити з цього джерела"</string>
+    <string name="external_source_switch_title" msgid="101571983954849473">"Дозволити із цього джерела"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Відкривати Камеру, покрутивши зап’ястям"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Додаток Камера відкриється, якщо двічі покрутити зап’ястям"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Масштаб"</string>

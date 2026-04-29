@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Credenciales de <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Método EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Autenticación de fase 2"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Certificado AC"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Versión mínima de TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Estado del certificado online"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Comparte tu opinión"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"¿Cuál es tu nivel de satisfacción con la ampliación?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Responder encuesta"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Controlada por el administrador"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Aplicaciones descargadas"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimental"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Marcas de funciones"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Última carga completa"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Duración aproximada de una carga completa"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"La duración de la batería restante es aproximada y puede variar en función del uso"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Uso de batería"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Ningún uso desde la última carga completa"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Sin uso durante las últimas 24 horas"</string>
@@ -4708,7 +4708,7 @@
     <string name="write_system_settings" msgid="5555707701419757421">"Modificar ajustes del sistema"</string>
     <string name="permit_write_settings" msgid="3113056800709924871">"Permitir que se modifiquen ajustes del sistema"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Este permiso permite que una aplicación modifique los ajustes del sistema."</string>
-    <string name="external_source_switch_title" msgid="101571983954849473">"Autorizar de esta fuente"</string>
+    <string name="external_source_switch_title" msgid="101571983954849473">"Autorizar apps de esta fuente"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Doble giro para abrir la cámara"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Gira la muñeca dos veces para abrir la aplicación Cámara"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Tamaño de visualización"</string>

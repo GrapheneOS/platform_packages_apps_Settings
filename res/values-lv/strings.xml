@@ -445,7 +445,7 @@
     <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"Pirksta nospiedums darba profilam"</string>
     <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"Pārbaudīt reģistrētos pirkstu nospiedumus"</string>
     <string name="fingerprint_add_title" msgid="1837610443487902050">"Pievienot pirksta nospiedumu"</string>
-    <string name="security_settings_fingerprint_preference_summary" msgid="8486134175759676037">"{count,plural, =1{Pievienots pirksta nospiedums.}zero{Pievienoti # pirkstu nospiedumi.}one{Pievienots # pirkstu nospiedums.}other{Pievienoti # pirkstu nospiedumi.}}"</string>
+    <string name="security_settings_fingerprint_preference_summary" msgid="8486134175759676037">"{count,plural, =1{Pievienots pirksta nospiedums}zero{Pievienoti # pirkstu nospiedumi}one{Pievienots # pirkstu nospiedums}other{Pievienoti # pirkstu nospiedumi}}"</string>
     <string name="security_settings_fingerprint_preference_summary_none" msgid="1146977379031250790">"Nepieciešama iestatīšana"</string>
     <string name="security_settings_fingerprint_preference_summary_none_new" msgid="510376523784190149">"Pievienot pirksta nospiedumu"</string>
     <string name="security_settings_fingerprint_enroll_introduction_title" msgid="7931650601996313070">"Pirksta nospied. iestatīšana"</string>
@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Lietotāja <xliff:g id="NAME">%1$s</xliff:g> akreditācijas dati"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP metode"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2. fāzes autentifikācija"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA sertifikāts"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Vecākā atbalstītā TLS versija"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Tiešsaistes sertifikāta statuss"</string>
@@ -5181,7 +5183,7 @@
     <string name="account_dashboard_title_with_passkeys" msgid="648242372086733541">"Paroles, piekļuves atslēgas un konti"</string>
     <string name="dashboard_title_passwords_passkeys" msgid="1811104856434785799">"Paroles un piekļuves atslēgas"</string>
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"Konti un dublēšana"</string>
-    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Varat dublēt datus vai kopēt datus no citas ierīces."</string>
+    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Varat dublēt datus vai kopēt datus no citas ierīces"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"Kontu pārvaldība"</string>
     <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Datu dublēšana vai kopēšana"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Vai tiešām izslēgt visus pakalpojumus?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Paroles, piekļuves atslēgas un cita saglabātā informācija nebūs pieejama automātiskai aizpildei, kad pierakstīsieties."</string>
@@ -5903,7 +5905,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Pirksta nospieduma sensors"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Zibpaziņojumi"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Par zibpaziņojumiem"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Izslēgts/saņemot paziņojumus vai atskanot signāliem, mirgo kameras zibspuldze vai tiek parādīts ekrāna zibpaziņojums"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Izslēgts / Saņemot paziņojumus vai atskanot signāliem, mirgo kameras zibspuldze vai tiek parādīts ekrāna zibpaziņojums"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Ieslēgts/saņemot paziņojumus vai atskanot signāliem, mirgo kameras zibspuldze vai tiek parādīts ekrāna zibpaziņojums"</string>
     <string name="flash_notifications_intro" msgid="8409873413480928249">"Kad saņemsiet paziņojumus vai tiks atskaņoti signāli, kameras zibspuldze vai ekrāns mirgos."</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Kad saņemsiet paziņojumus vai tiks atskaņoti signāli, ekrāns mirgos."</string>

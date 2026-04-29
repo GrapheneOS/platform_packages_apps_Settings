@@ -902,7 +902,7 @@
     <string name="bluetooth_key_missing_toast" msgid="8692796546000643569">"המכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g> לא הצליח להתחבר"</string>
     <string name="device_details_title" msgid="1155622417516195481">"פרטי המכשיר"</string>
     <string name="bluetooth_device_keyboard_settings_preference_title" msgid="3411693160917620519">"הגדרות מקלדת"</string>
-    <string name="bluetooth_device_game_controller_settings_preference_title" msgid="291778307796320923">"הגדרות של בקר המשחקים"</string>
+    <string name="bluetooth_device_game_controller_settings_preference_title" msgid="291778307796320923">"הגדרות של שלט המשחק"</string>
     <string name="bluetooth_device_more_settings_preference_title" msgid="6034482566541746500">"הגדרות נוספות"</string>
     <string name="bluetooth_device_more_settings_preference_summary" msgid="7639584132778245426">"עדכוני קושחה, מידע כללי ועוד"</string>
     <string name="bluetooth_device_tip_support" msgid="6072338493592606897">"טיפים ותמיכה"</string>
@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"פרטי כניסה של <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"‏שיטת EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"אימות (שלב 2)"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"‏אישור CA"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"‏גרסת TLS מינימלית"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"סטטוס של אישורי אונליין"</string>
@@ -2153,9 +2155,9 @@
     <string name="input_setting_bounce_keys_seekbar_desc" msgid="4575595566548124309">"פרק הזמן המינימלי לסינון הקשות חוזרות"</string>
     <string name="input_setting_slow_keys_seekbar_desc" msgid="2171726970136563995">"פרק הזמן המינימלי להאטת המקשים"</string>
     <string name="slow_keys" msgid="2891452895499690837">"האטת המקשים"</string>
-    <string name="slow_keys_summary" msgid="3852534180402969185">"שינוי משך הזמן שבו צריך ללחוץ לחיצה ארוכה על מקש לפני שהלחיצה נרשמת"</string>
+    <string name="slow_keys_summary" msgid="3852534180402969185">"שינוי משך הזמן שצריך ללחוץ לחיצה ארוכה על מקש לפני שהיא נרשמת"</string>
     <string name="sticky_keys" msgid="7317317044898161747">"מקשים \"דביקים\""</string>
-    <string name="sticky_keys_summary" msgid="1844953803625480623">"הקשה על מקש אחד בכל פעם במקום על כמה מקשים בו-זמנית בשביל ליצור רצף של מקשי קיצור."</string>
+    <string name="sticky_keys_summary" msgid="1844953803625480623">"לחיצה על מקש אחד כל פעם ברצף של מקשי קיצור, במקום ללחוץ על כמה מקשים בו-זמנית."</string>
     <string name="mouse_keys" msgid="6237254627808525540">"שליטה בעכבר מהמקלדת"</string>
     <string name="mouse_keys_main_title" msgid="3570638931365221460">"הפעלת שליטה בעכבר מהמקלדת"</string>
     <string name="accessibility_mouse_keys_shortcut_title" msgid="7621635104533584115">"קיצור דרך לשליטה בעכבר מהמקלדת"</string>
@@ -2197,8 +2199,8 @@
     <string name="keyboard_shortcuts_helper" msgid="6934420811737731188">"צפייה במקשי הקיצור"</string>
     <string name="language_and_input_for_work_category_title" msgid="2546950919124199743">"מקלדות וכלים בפרופיל העבודה"</string>
     <string name="keyboard_default_layout" msgid="5377811770620422301">"ברירת מחדל"</string>
-    <string name="game_controller_settings_title" msgid="7088469312082579978">"בקר משחקים"</string>
-    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"התאמה אישית של הפעולות שמופעלות על ידי כפתורי הבקר"</string>
+    <string name="game_controller_settings_title" msgid="7088469312082579978">"שלט המשחק"</string>
+    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"הגדרת הכפתורים בשלט"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"כפתורים"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"כיוונים"</string>
     <string name="game_controller_button_a" msgid="5071545867597871251">"‏כפתור A"</string>
@@ -2211,7 +2213,7 @@
     <string name="game_controller_button_r2" msgid="1599573694754627567">"‏כפתור R2"</string>
     <string name="game_controller_button_thumbl" msgid="8420064513456676882">"לחיצה על הסטיק השמאלי"</string>
     <string name="game_controller_button_thumbr" msgid="4876850584413866928">"לחיצה על הסטיק הימני"</string>
-    <string name="game_controller_dpad" msgid="5352745621298140827">"‏לחצני החיצים (D-pad)"</string>
+    <string name="game_controller_dpad" msgid="5352745621298140827">"‏כפתורי החיצים (D-pad)"</string>
     <string name="game_controller_stick_left" msgid="1351741077215302297">"סטיק שמאלי"</string>
     <string name="game_controller_stick_right" msgid="1419620827073193725">"סטיק ימני"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"איפוס לברירת המחדל"</string>
@@ -2226,7 +2228,7 @@
     <string name="trackpad_settings_summary" msgid="2984582991609553396">"מהירות הסמן, תנועות"</string>
     <string name="trackpad_tap_to_click" msgid="1938230946542070746">"נוגעים נגיעה קלה"</string>
     <string name="trackpad_tap_dragging_title" msgid="4198317837427535015">"לחיצה וגרירה כדי להזיז פריטים"</string>
-    <string name="trackpad_tap_dragging_summary" msgid="5605534150661601073">"הזזת פריטים על ידי לחיצה כפולה וגרירה של האצבע על לוח המגע"</string>
+    <string name="trackpad_tap_dragging_summary" msgid="5605534150661601073">"לוחצים לחיצה כפולה וגוררים את האצבע על לוח המגע כדי להזיז פריטים"</string>
     <string name="trackpad_touchpad_gesture_title" msgid="7568052847609914436">"תנועות בלוח המגע"</string>
     <string name="trackpad_touchpad_gesture_summary" msgid="6256074591395359124">"התאמה אישית של תנועות ניווט נפרדות בלוח המגע"</string>
     <string name="trackpad_reverse_scrolling_title" msgid="422877284529360866">"גלילה הפוכה"</string>
@@ -2326,9 +2328,9 @@
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"הקטנת גודל הסמן"</string>
     <string name="pointer_scale_increase_content_description" msgid="8832991916962669031">"הגדלת גודל הסמן"</string>
     <string name="pointer_scale_keywords" msgid="8939432511048322072">"קנה מידה, גודל, קנה המידה של הסמן, גודל הסמן, סמן עכבר גדול, גדול, בולט"</string>
-    <string name="game_controller_settings_category" msgid="8557472715034961918">"בקר משחק"</string>
+    <string name="game_controller_settings_category" msgid="8557472715034961918">"שלט משחק"</string>
     <string name="vibrate_input_devices" msgid="5192591087864449142">"הפניה אוטומטית של רטט"</string>
-    <string name="vibrate_input_devices_summary" msgid="8791680891376689823">"שליחת רטט אל בקר משחק כשמחובר"</string>
+    <string name="vibrate_input_devices_summary" msgid="8791680891376689823">"שליחת רטט אל שלט המשחק שמחובר"</string>
     <string name="keyboard_layout_picker_title" msgid="240504762718562906">"פריסות מקלדת"</string>
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"פריסות"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"מילון אישי"</string>
@@ -2774,7 +2776,7 @@
     <string name="accessibility_audio_adjustment_title" msgid="1332113739136802997">"כוונון אודיו"</string>
     <string name="accessibility_audio_adjustment_subtext" msgid="2190523175597700025">"אודיו במונו, איזון אודיו"</string>
     <string name="accessibility_toggle_audio_description_preference_title" msgid="8916473886256061220">"תיאור קולי"</string>
-    <string name="accessibility_audio_description_summary" msgid="2554789094873781056">"השמעת תיאור של מה שמוצג במסך בתוכניות ובסרטים שתומכים בתכונה הזו"</string>
+    <string name="accessibility_audio_description_summary" msgid="2554789094873781056">"השמעת תיאור של מה שמוצג במסך בתוכניות ובסרטים שתומכים בכך"</string>
     <string name="keywords_audio_description" msgid="6202816411593281252">"תיאור אודיו, תיאור האודיו, אודיו, שמע, תיאור, לקוי ראייה, ליקוי ראייה,"</string>
     <string name="accessibility_summary_shortcut_enabled" msgid="4030427268146752644">"מקש הקיצור פועל"</string>
     <string name="accessibility_summary_shortcut_disabled" msgid="564005462092499068">"מצב כבוי"</string>
@@ -5903,7 +5905,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"חיישן טביעות אצבע"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"הבהוב על התראות"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"מידע על הבהוב על התראות"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"התכונה מושבתת / קבלת התראה באמצעות הבהוב של המצלמה או המסך בהתראות ובשעונים מעוררים"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"מצב מושבת / המסך או המצלמה מהבהבים כשמתקבלת התראה או כשהשעון המעורר מצלצל"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"מופעלת / קבלת התראה באמצעות הבהוב של המצלמה או המסך בהתראות ובשעונים מעוררים"</string>
     <string name="flash_notifications_intro" msgid="8409873413480928249">"המסך או הפלאש יהבהבו כשיתקבלו התראות או יצלצלו שעונים מעוררים"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"המסך יהבהב כשיתקבלו התראות או יצלצלו שעונים מעוררים"</string>

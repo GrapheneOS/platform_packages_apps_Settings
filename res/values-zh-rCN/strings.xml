@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g>凭据"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP 方法"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"阶段 2 身份验证"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA 证书"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"最低 TLS 版本"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"在线证书状态"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"分享反馈"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"您对放大功能的满意度如何？"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"填写调查问卷"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"由管理员控制"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"已下载的应用"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"实验性功能"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"功能标志"</string>
@@ -2486,7 +2487,7 @@
     <string name="accessibility_screen_magnification_state_navbar_gesture" msgid="8067042663897802231">"通过“快捷手势”和“点按屏幕三次”进行放大"</string>
     <string name="accessibility_introduction_title" msgid="8834950581512452348">"<xliff:g id="SERVICE">%1$s</xliff:g>简介"</string>
     <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"显示大小和文字"</string>
-    <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"字体大小、显示大小、粗体文字、为文字添加轮廓"</string>
+    <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"字体大小、显示大小、粗体文字、文字轮廓"</string>
     <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"更改文字显示方式"</string>
     <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"主题：热气球设计"</string>
     <string name="accessibility_text_reading_preview_mail_from" msgid="1797499780365288020">"发件人：李磊"</string>
@@ -2529,7 +2530,7 @@
     <string name="accessibility_tutorial_dialog_link_button" msgid="13364319079385020">"自定义按钮"</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"更多选项"</string>
     <string name="accessibility_shortcut_title" msgid="8125867833704517463">"“<xliff:g id="SERVICE">%1$s</xliff:g>”快捷方式"</string>
-    <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"“无障碍”按钮"</string>
+    <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"无障碍功能按钮"</string>
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"无障碍功能启动手势"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"用两根手指向上滑动"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"用三根手指向上滑动"</string>
@@ -2564,22 +2565,22 @@
     <string name="accessibility_shortcut_settings" msgid="836783442658447995">"快捷方式设置"</string>
     <string name="accessibility_shortcut_service_on_lock_screen_title" msgid="2301019277262462426">"锁屏时使用音量键快捷方式"</string>
     <string name="accessibility_shortcut_description" msgid="2184693606202133549">"允许在锁屏时使用此功能的快捷方式，同时按住两个音量键几秒钟即可。"</string>
-    <string name="accessibility_button_title" msgid="5251235485581552614">"“无障碍”按钮"</string>
+    <string name="accessibility_button_title" msgid="5251235485581552614">"无障碍功能按钮"</string>
     <string name="accessibility_button_intro_text" msgid="80993874471745687">"在任意界面上都能快速使用无障碍功能"</string>
     <string name="accessibility_button_about_title" msgid="3581116105084067926">"关于“无障碍”按钮"</string>
     <string name="accessibility_button_gesture_about_title" msgid="8468987303602865536">"关于“无障碍”按钮和无障碍功能启动手势"</string>
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"详细了解“无障碍”按钮和无障碍功能启动手势"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"请使用“无障碍”按钮。该手势不能与“三按钮”导航搭配使用。"</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"快速使用无障碍功能"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;如要开始使用此功能，请按以下步骤操作：&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 前往无障碍设置&lt;br/&gt; {1,number,integer}. 选择一项功能并点按相应快捷方式&lt;br/&gt; {2,number,integer}. 选择相应按钮以使用此功能&lt;br/&gt;"</string>
+    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;操作步骤&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 前往无障碍设置&lt;br/&gt; {1,number,integer}. 选择一项功能并点按相应快捷方式&lt;br/&gt; {2,number,integer}. 选择要用来执行此功能的按钮&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"位置"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"悬浮在其他应用上"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"导航栏"</string>
-    <string name="accessibility_button_size_title" msgid="5785110470538960881">"大小"</string>
+    <string name="accessibility_button_size_title" msgid="5785110470538960881">"按钮尺寸"</string>
     <string name="accessibility_button_size_selector_large" msgid="6512615443356044467">"大"</string>
     <string name="accessibility_button_size_selector_small" msgid="902858235689652571">"小"</string>
     <string name="accessibility_button_fade_title" msgid="8081993897680588829">"不用时淡化"</string>
-    <string name="accessibility_button_fade_summary" msgid="7865950833524973709">"该按钮会在几秒后淡化，方便您查看屏幕"</string>
+    <string name="accessibility_button_fade_summary" msgid="7865950833524973709">"几秒后自动淡化，方便查看整个界面"</string>
     <string name="accessibility_button_opacity_title" msgid="4727355657530362289">"不用时的透明度"</string>
     <string name="accessibility_button_low_label" msgid="4193015407828927741">"透明"</string>
     <string name="accessibility_button_high_label" msgid="9138077512008190896">"不透明"</string>
@@ -2721,7 +2722,7 @@
     <string name="captioning_more_options_title" msgid="3484496882942539652">"更多选项"</string>
     <string name="accessibility_captioning_preference_intro" msgid="8995427146374031134">"自定义字幕大小和样式，阅读起来更轻松"</string>
     <string name="accessibility_captioning_preference_summary" msgid="8335768472978374255">"部分媒体应用可能不支持这些字幕偏好设置"</string>
-    <string name="accessibility_shortcut_type_software" msgid="2552732582767687515">"“无障碍”按钮"</string>
+    <string name="accessibility_shortcut_type_software" msgid="2552732582767687515">"无障碍功能按钮"</string>
     <string name="accessibility_shortcut_type_software_gesture" msgid="5608959693931019059">"用两根手指从屏幕底部向上滑动"</string>
     <string name="accessibility_shortcut_type_hardware" msgid="4834144210432451916">"按住两个音量键"</string>
     <string name="accessibility_shortcut_type_triple_tap" msgid="7717524216825494543">"点按屏幕三次"</string>
@@ -2783,7 +2784,7 @@
     <string name="accessibility_summary_state_stopped" msgid="2343602489802623424">"无法运行。点按即可查看相关信息。"</string>
     <string name="accessibility_description_state_stopped" msgid="5364752492861199133">"此服务出现故障。"</string>
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"无障碍快捷方式"</string>
-    <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"“无障碍”按钮、音量键快捷键"</string>
+    <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"无障碍功能按钮、音量快捷键"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"在“快捷设置”中显示"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"红绿色盲（绿色弱）"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"红绿色盲（红色弱）"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"上次充满电"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"电池充满电后的大致使用时长"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"剩余电池续航时间为大致数据，可能会因使用情况而变化"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"电池用量"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"自上次充满电后，未曾使用"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"过去 24 小时内未使用过"</string>
@@ -5902,7 +5902,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"指纹传感器"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"闪烁通知"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"闪烁通知简介"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"已关闭 / 收到通知及闹钟响铃时，相机闪光灯或屏幕会闪烁"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"已关闭/收到通知及闹钟响铃时，相机闪光灯或屏幕会闪烁"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"已开启 / 收到通知和闹钟响铃时，您会看到相机闪光灯或屏幕闪烁提醒"</string>
     <string name="flash_notifications_intro" msgid="8409873413480928249">"收到通知或闹钟响铃时，闪烁相机闪光灯或屏幕"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"收到通知或闹钟响铃时闪烁屏幕"</string>

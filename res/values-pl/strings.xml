@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Dane logowania do: <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Metoda EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Uwierzytelnianie w 2 fazie"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Certyfikat urzędu certyfikacji"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimalna wersja TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Stan certyfikatu online"</string>
@@ -2200,7 +2202,7 @@
     <string name="game_controller_settings_title" msgid="7088469312082579978">"Kontroler do gier"</string>
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Dostosuj działania wywoływane przez przyciski kontrolera"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Przyciski"</string>
-    <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Kierunku ruchu"</string>
+    <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Kierunki ruchu"</string>
     <string name="game_controller_button_a" msgid="5071545867597871251">"Przycisk A"</string>
     <string name="game_controller_button_b" msgid="1748230935407462227">"Przycisk B"</string>
     <string name="game_controller_button_x" msgid="5150893082866627799">"Przycisk X"</string>

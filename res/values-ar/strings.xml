@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"بيانات اعتماد <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"‏طريقة EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"مصادقة المرحلة الثانية"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"‏شهادة CA"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"‏الحدّ الأدنى لإصدار بروتوكول أمان طبقة النقل (TLS)"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"حالة الشهادة على الإنترنت"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"ملاحظاتك تهمنا"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ما مدى رضاك عن ميزة التكبير؟"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"المشاركة في الاستطلاع"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"إعدادات يتحكّم فيها المشرف"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"التطبيقات التي نزّلتها"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"إعدادات تجريبية"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"عناصر التحكّم في الميزات"</string>
@@ -2579,7 +2580,7 @@
     <string name="accessibility_button_size_selector_large" msgid="6512615443356044467">"كبير"</string>
     <string name="accessibility_button_size_selector_small" msgid="902858235689652571">"صغير"</string>
     <string name="accessibility_button_fade_title" msgid="8081993897680588829">"تلاشي الزر عند عدم استخدامه"</string>
-    <string name="accessibility_button_fade_summary" msgid="7865950833524973709">"يتلاشي الزر بعد بضع ثوانٍ، ما يسهِّل عليك رؤية الشاشة"</string>
+    <string name="accessibility_button_fade_summary" msgid="7865950833524973709">"يتلاشى الزر بعد بضع ثوانٍ، ما يسهِّل عليك رؤية الشاشة"</string>
     <string name="accessibility_button_opacity_title" msgid="4727355657530362289">"شفافية الزر عند عدم استخدامه"</string>
     <string name="accessibility_button_low_label" msgid="4193015407828927741">"شفاف"</string>
     <string name="accessibility_button_high_label" msgid="9138077512008190896">"غير شفاف"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"آخر شحن كامل"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"يمكن استخدام البطارية المشحونة بالكامل حوالي"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"عمر البطارية المتبقي يكون تقريبيًا ويمكن أن يتغير وفقًا للاستخدام"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"‫<xliff:g id="REMAINING_TIME">%1$s</xliff:g>: <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"استخدام البطارية"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"لم يتم استخدام البطارية منذ آخر عملية شحن كاملة."</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"لم يتم استخدام البطارية في آخر 24 ساعة."</string>
@@ -5181,7 +5181,7 @@
     <string name="account_dashboard_title_with_passkeys" msgid="648242372086733541">"كلمات المرور ومفاتيح المرور والحسابات"</string>
     <string name="dashboard_title_passwords_passkeys" msgid="1811104856434785799">"كلمات المرور ومفاتيح المرور"</string>
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"الحسابات والاحتفاظ بنسخة احتياطية"</string>
-    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"يمكنك الاحتفاظ بنسخة احتياطية من بيانات جهازك أو نسخها من جهاز آخر"</string>
+    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"الاحتفاظ بنسخة احتياطية من بيانات جهازك أو نسخها من جهاز آخر"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"إدارة الحسابات"</string>
     <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"الاحتفاظ بنسخة احتياطية أو نسخ البيانات"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"‏&lt;b&gt;هل نوقف جميع الخدمات؟&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; لن يتوفَّر الملء التلقائي لكلمات المرور ومفاتيح المرور وغيرها من المعلومات المحفوظة عند تسجيل الدخول"</string>

@@ -330,7 +330,7 @@
     <string name="date_time_set_time_title" msgid="2870083415922991906">"Heure"</string>
     <string name="time_format_category_title" msgid="3122743852067365261">"Format 12 heures / 24 heures"</string>
     <string name="time_format_page_title" msgid="2599662358219245734">"Format horaire"</string>
-    <string name="time_more_settings_category_title" msgid="8304427350974443921">"Plus de paramètres"</string>
+    <string name="time_more_settings_category_title" msgid="8304427350974443921">"Autres paramètres"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"Les applications utiliseront le format horaire défini par ce paramètre"</string>
     <string name="time_format_options_category_title" msgid="8323377746209428543">"Sélectionner un format horaire"</string>
     <string name="time_format_automatic" msgid="8627801531369181488">"Automatique"</string>
@@ -903,7 +903,7 @@
     <string name="device_details_title" msgid="1155622417516195481">"Infos sur l\'appareil"</string>
     <string name="bluetooth_device_keyboard_settings_preference_title" msgid="3411693160917620519">"Paramètres du clavier"</string>
     <string name="bluetooth_device_game_controller_settings_preference_title" msgid="291778307796320923">"Paramètres de la manette de jeu"</string>
-    <string name="bluetooth_device_more_settings_preference_title" msgid="6034482566541746500">"Plus de paramètres"</string>
+    <string name="bluetooth_device_more_settings_preference_title" msgid="6034482566541746500">"Autres paramètres"</string>
     <string name="bluetooth_device_more_settings_preference_summary" msgid="7639584132778245426">"Mises à jour du micrologiciel, à propos, etc."</string>
     <string name="bluetooth_device_tip_support" msgid="6072338493592606897">"Aide et conseils"</string>
     <string name="bluetooth_device_mac_address" msgid="4873325074786732703">"Adresse Bluetooth de l\'appareil : <xliff:g id="ADDRESS">%1$s</xliff:g>"</string>
@@ -920,7 +920,7 @@
     <string name="verbose_printer_logging_summary" msgid="6558076303223667013">"Journaux de débogage supplémentaires, y compris le protocole d\'impression Internet (IPP), qui peuvent contenir des informations privées"</string>
     <string name="bluetooth_unpair_dialog_forget_confirm_button" msgid="9184489424930549015">"Dissocier l\'appareil"</string>
     <string name="bluetooth_companion_app_remove_association_confirm_button" msgid="76323555527926915">"Dissocier l\'appli"</string>
-    <string name="device_details_more_settings" msgid="950302792331611271">"Plus de paramètres"</string>
+    <string name="device_details_more_settings" msgid="950302792331611271">"Autres paramètres"</string>
     <string name="bluetooth_max_connected_audio_devices_string" msgid="3114156958598821615">"Nombre maximal d\'appareils audio Bluetooth connectés"</string>
     <string name="bluetooth_max_connected_audio_devices_dialog_title" msgid="4056811727247312473">"Sélectionner le nombre maximal d\'appareils audio Bluetooth connectés"</string>
     <string name="nfc_verbose_vendor_log_title" msgid="5554505631122964628">"Journaux de débogage NFC détaillé du fournisseur"</string>
@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Identifiants de \"<xliff:g id="NAME">%1$s</xliff:g>\""</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Méthode EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Authentification étape 2"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Certificat CA"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Version minimale de TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"État du certificat en ligne"</string>
@@ -4367,7 +4369,7 @@
     <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"Désactiver le <xliff:g id="MODE_NAME">%1$s</xliff:g> ?"</string>
     <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"Ce mode ne s\'activera jamais s\'il est désactivé"</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"Désactiver"</string>
-    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"Activer <xliff:g id="MODE_NAME">%1$s</xliff:g> ?"</string>
+    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"Activer le <xliff:g id="MODE_NAME">%1$s</xliff:g> ?"</string>
     <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"Ce mode peut s\'activer automatiquement en fonction de ses paramètres"</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"Activer"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"Définissez un mode qui suit un horaire régulier"</string>
@@ -5939,7 +5941,7 @@
     <string name="color_inversion_state_on" msgid="1160969033636440368">"Activée"</string>
     <string name="color_inversion_state_off" msgid="6925638668080451724">"Désactivé"</string>
     <string name="color_inversion_feature_summary" msgid="1199876648549627647">"Assombrir les écrans clairs et éclaircir les écrans sombres"</string>
-    <string name="magnification_feature_summary" msgid="4403387702011660253">"Faites un zoom avant pour agrandir le contenu à l\'écran"</string>
+    <string name="magnification_feature_summary" msgid="4403387702011660253">"Faire un zoom avant pour agrandir le contenu à l\'écran"</string>
     <string name="autoclick_disabled" msgid="3213396804955002120">"Désactivé"</string>
     <string name="show_captions_disabled" msgid="924366862253349790">"Désactivé / Personnaliser la taille et le style des sous-titres"</string>
     <string name="show_captions_enabled" msgid="3495595825041704052">"Activés / Personnalisez la taille et le style des sous-titres"</string>

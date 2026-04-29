@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> ઓળખપત્ર"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP પદ્ધતિ"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"ફેઝ 2 પ્રમાણીકરણ"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA સર્ટિફિકેટ"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"ન્યૂનતમ TLS વર્ઝન"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"સર્ટિફિકેટનું ઑનલાઇન સ્ટેટસ"</string>
@@ -2198,7 +2200,7 @@
     <string name="language_and_input_for_work_category_title" msgid="2546950919124199743">"કાર્યાલયનું પ્રોફાઇલ અને સાધનો"</string>
     <string name="keyboard_default_layout" msgid="5377811770620422301">"ડિફૉલ્ટ"</string>
     <string name="game_controller_settings_title" msgid="7088469312082579978">"ગેમ કન્ટ્રોલર"</string>
-    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"તમારા નિયંત્રકના બટન દ્વારા ટ્રિગર થતી ક્રિયાઓને કસ્ટમાઇઝ કરો"</string>
+    <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"તમારા કન્ટ્રોલરના બટન દ્વારા ટ્રિગર થતી ઍક્શનને કસ્ટમાઇઝ કરો"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"બટન"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"દિશાનિર્દેશો"</string>
     <string name="game_controller_button_a" msgid="5071545867597871251">"A બટન"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"તમારો પ્રતિસાદ શેર કરો"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"મોટું કરવાની સુવિધાથી તમે કેટલા સંતુષ્ટ છો?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"સર્વેક્ષણમાં ભાગ લો"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"ઍડમિન દ્વારા નિયંત્રિત"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ડાઉનલોડ કરેલી ઍપ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"પ્રાયોગિક"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"સુવિધાની માહિતી દર્શાવતા ફ્લેગ"</string>
@@ -2571,7 +2572,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"ઍક્સેસિબિલિટી બટન અને સંકેત વિશે વધુ જાણો"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"ઍક્સેસિબિલિટી બટનનો ઉપયોગ કરી રહ્યાં છીએ. 3-બટનથી નૅવિગેશનમાં કોઈ સંકેત ઉપલબ્ધ હોતા નથી."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"ઍક્સેસિબિલિટી સુવિધાઓ ઝડપથી ઍક્સેસ કરો"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;શરુ કરવા માટે:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. ઍક્સેસિબિલિટી સેટિંગ પર જાઓ&lt;br/&gt; {1,number,integer}. કોઈ સુવિધા પસંદ કરો અને શોર્ટકટ પર ટૅપ કરો&lt;br/&gt; {2,number,integer}. સુવિધાને ઍક્સેસ કરવા માટે બટન પસંદ કરો&lt;br/&gt;"</string>
+    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;શરુ કરવા માટે:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. ઍક્સેસિબિલિટી સેટિંગ પર જાઓ&lt;br/&gt; {1,number,integer}. કોઈ સુવિધા પસંદ કરો અને શૉર્ટકટ પર ટૅપ કરો&lt;br/&gt; {2,number,integer}. સુવિધાને ઍક્સેસ કરવા માટે બટન પસંદ કરો&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"લોકેશન"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"અન્ય ઍપની ઉપર ફ્લોટિંગ કરતું"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"નૅવિગેશન બાર પર"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"છેલ્લા સંપૂર્ણ ચાર્જનો સમય"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"સંપૂર્ણ ચાર્જ લગભગ આટલો સમય ચાલે છે"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"બાકી રહેલી બૅટરી આવરદા અંદાજિત છે અને વપરાશના આધારે બદલાઈ શકે છે"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>⁠"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"બૅટરી વપરાશ"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"છેલ્લે પૂર્ણ ચાર્જ કર્યા પછી, કોઈ વપરાશ થયો નથી"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"છેલ્લા 24 કલાકમાં બિલકુલ વપરાશ થયો નથી"</string>

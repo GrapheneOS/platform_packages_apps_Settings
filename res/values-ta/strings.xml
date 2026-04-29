@@ -1073,6 +1073,8 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> நற்சான்றிதழ்"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP முறை"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2 ஆம் நிலை அங்கீகரிப்பு"</string>
+    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
+    <skip />
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA சான்றிதழ்"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"குறைந்தபட்ச TLS பதிப்பு"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ஆன்லைன் சான்றிதழ் நிலை"</string>
@@ -2418,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"உங்கள் கருத்தைப் பகிருங்கள்"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"பெரிதாக்கல் அம்சம் உங்களுக்கு எவ்வளவு திருப்திகரமாக உள்ளது?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"கருத்துக்கணிப்பைத் தொடங்கு"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"நிர்வாகி கட்டுப்படுத்துகிறார்"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"பதிவிறக்கிய ஆப்ஸ்"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"பரிசோதனை முயற்சி"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"அம்சங்களை மாற்றுதல்"</string>
@@ -3008,8 +3009,7 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"கடைசியாக முழு சார்ஜ் செய்தது:"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"முழுச் சார்ஜ் பேட்டரியை உபயோகித்த கால அளவு"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"மீதமிருக்கும் பேட்டரி ஆயுள் தோராயமானதாகும், உபயோகத்தின் அடிப்படையில் மாறலாம்"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
+    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>⁠"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"பேட்டரி உபயோகம்"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"கடைசியாக முழு சார்ஜ் செய்யப்பட்டதிலிருந்து உபயோகிக்கப்படவில்லை"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"கடந்த 24 மணிநேரத்தில் எந்த உபயோகமும் இல்லை"</string>
@@ -3889,7 +3889,7 @@
     <string name="mode_wallpaper_title" msgid="5549693923133928374">"வால்பேப்பரின் ஒளிகுறைத்தல்"</string>
     <string name="mode_wallpaper_title_secondary_list" msgid="5034602021811580157">"வால்பேப்பரின் ஒளிகுறைத்தல்"</string>
     <string name="mode_wallpaper_summary" msgid="665480011615603784">"வால்பேப்பரின் ஒளிர்வை ஃபில்டர் செய்யலாம்"</string>
-    <string name="mode_dark_theme_title" msgid="8099007897943513209">"டார்க் தீமினை இயக்கு"</string>
+    <string name="mode_dark_theme_title" msgid="8099007897943513209">"டார்க் தீமினை இயக்குதல்"</string>
     <string name="mode_dark_theme_title_secondary_list" msgid="4761262694149772845">"டார்க் தீமினை இயக்கு"</string>
     <string name="mode_dark_theme_summary" msgid="2808149708986602464">"டார்க் பின்னணியைப் பயன்படுத்த சாதனத்திற்கான தீமை மாற்றுங்கள், இது கண்களுக்கு ஏற்படும் சிரமத்தைக் குறைக்கும்"</string>
     <string name="mode_display_settings_summary" msgid="5929234706883482380">"{count,plural,offset:2 =0{டிஸ்பிளே மாற்றங்கள் இல்லை}=1{{effect_1}}=2{{effect_1} மற்றும் {effect_2}}=3{{effect_1}, {effect_2} மற்றும் {effect_3}}other{{effect_1}, {effect_2}, மேலும் #}}"</string>
@@ -5935,9 +5935,9 @@
     <string name="generic_accessibility_feature_shortcut_off" msgid="4022872394514077907">"ஆஃப் செய்யப்பட்டுள்ளது"</string>
     <string name="accessibility_shortcut_state_off" msgid="8158137799007601475">"ஆஃப்"</string>
     <string name="daltonizer_state_on" msgid="131013270022603983">"இயக்கப்பட்டுள்ளது"</string>
-    <string name="daltonizer_state_off" msgid="1162285688069856179">"ஆஃப் செய்யப்பட்டுள்ளது"</string>
+    <string name="daltonizer_state_off" msgid="1162285688069856179">"ஆஃப்"</string>
     <string name="color_inversion_state_on" msgid="1160969033636440368">"இயக்கப்பட்டுள்ளது"</string>
-    <string name="color_inversion_state_off" msgid="6925638668080451724">"ஆஃப் செய்யப்பட்டுள்ளது"</string>
+    <string name="color_inversion_state_off" msgid="6925638668080451724">"ஆஃப்"</string>
     <string name="color_inversion_feature_summary" msgid="1199876648549627647">"லைட் ஸ்கிரீன்களை டார்க்காகவும், டார்க் ஸ்கிரீன்களை லைட்டாகவும் மாற்றும்"</string>
     <string name="magnification_feature_summary" msgid="4403387702011660253">"பெரிதாக்கல் மூலம் உங்கள் திரையில் உள்ள உள்ளடக்கத்தைப் பெரிதாக்கலாம்"</string>
     <string name="autoclick_disabled" msgid="3213396804955002120">"முடக்கப்பட்டுள்ளது"</string>
