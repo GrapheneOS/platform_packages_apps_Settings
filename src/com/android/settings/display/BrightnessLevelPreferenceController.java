@@ -18,6 +18,7 @@ import static android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH;
 
 
 import static com.android.systemui.shared.Flags.brightnessDialogOnSystemUser;
+import static com.android.systemui.shared.Flags.brightnessSystemUiDialog;
 
 import android.app.ActivityOptions;
 import android.content.ContentResolver;
@@ -158,8 +159,13 @@ public class BrightnessLevelPreferenceController extends BasePreferenceControlle
         final ActivityOptions options = ActivityOptions.makeCustomAnimation(mContext,
                 android.R.anim.fade_in, android.R.anim.fade_out);
         if (brightnessDialogOnSystemUser()) {
-            options.setOverrideTaskTransition(true);
-            mContext.startActivityAsUser(intent, options.toBundle(), UserHandle.SYSTEM);
+            if (brightnessSystemUiDialog()) {
+                intent.addFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY);
+                mContext.sendBroadcastAsUser(intent, UserHandle.SYSTEM);
+            } else {
+                options.setOverrideTaskTransition(true);
+                mContext.startActivityAsUser(intent, options.toBundle(), UserHandle.SYSTEM);
+            }
         } else {
             mContext.startActivityForResult(preference.getKey(), intent, 0, options.toBundle());
         }
