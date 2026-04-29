@@ -94,7 +94,11 @@
             android:key="running_apps"
             android:title="@string/runningservices_settings_title"
             android:summary="@string/runningservices_settings_summary"
-            android:fragment="com.android.settings.applications.RunningServices" />
+            android:fragment="@string/config_running_services_fragment">
+            <intent
+                android:targetPackage="@string/config_running_services_package"
+                android:targetClass="@string/config_running_services_activity"/>
+        </Preference>
 
         <com.android.settings.development.ColorModePreference
             android:key="picture_color_mode"
