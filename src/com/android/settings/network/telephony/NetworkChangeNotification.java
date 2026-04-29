@@ -16,6 +16,8 @@
 
 package com.android.settings.network.telephony;
 
+import static com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY;
+import static com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS;
 import static com.android.settings.Utils.SETTINGS_PACKAGE_NAME;
 
 import android.app.Notification;
@@ -44,11 +46,11 @@ public class NetworkChangeNotification extends BroadcastReceiver {
     public static final int NETWORK_PROTECTION_2G_NOTIFICATION_ID = 987;
     public static final int NETWORK_PROTECTION_2G_OFF = 1;
     public static final int NETWORK_PROTECTION_2G_ON = 2;
-
     public static final String NETWORK_PROTECTION_2G_NOTIFICATION_ID_KEY =
             "network_protection_2g_notification_id_key";
     public static final String NETWORK_PROTECTION_2G_NOTIFICATION_CHANNEL =
             "network_protection_2g_notification_channel";
+    public static final String ENABLE_2G = "enable_2g";
     private static final long BITMASK_2G = TelephonyManager.NETWORK_TYPE_BITMASK_GSM
             | TelephonyManager.NETWORK_TYPE_BITMASK_GPRS
             | TelephonyManager.NETWORK_TYPE_BITMASK_EDGE
@@ -61,14 +63,12 @@ public class NetworkChangeNotification extends BroadcastReceiver {
             notifyLanguageChange(context);
             return;
         }
-
         UserManager userManager = context.getSystemService(UserManager.class);
         if (userManager != null && !userManager.isMainUser()) {
             Log.d(TAG, "The userId is not the main user");
             return;
         }
         String action = intent.getAction();
-
         if (action == null) {
             Log.w(TAG, "Received unexpected intent with null action.");
             return;
@@ -94,7 +94,7 @@ public class NetworkChangeNotification extends BroadcastReceiver {
      * device capabilities, and 2G support.
      *
      * @param context The application context.
-     * @param subId The subscription ID.
+     * @param subId   The subscription ID.
      * @return {@code true} if the device and subscription are compatible with 2G,
      * {@code false} otherwise.
      */
@@ -109,7 +109,6 @@ public class NetworkChangeNotification extends BroadcastReceiver {
             Log.w(TAG, "on2gDisabledByCarrierRequest invalid sub ID " + subId);
             return false;
         }
-
         TelephonyManager telephonyManager = context.getSystemService(TelephonyManager.class)
                 .createForSubscriptionId(subId);
         if ((telephonyManager.getSupportedRadioAccessFamily() & BITMASK_2G) == 0) {
@@ -143,9 +142,9 @@ public class NetworkChangeNotification extends BroadcastReceiver {
     }
 
     private void createNetworkProtection2gNotification(Context context,
-                                                       CharSequence notificationTitle,
-                                                       CharSequence notificationSummary,
-                                                       int subId, int networkProtection2G) {
+                                                        CharSequence notificationTitle,
+                                                        CharSequence notificationSummary,
+                                                        int subId, int networkProtection2G) {
         final Resources resources = context.getResources();
         int notificationId = NETWORK_PROTECTION_2G_NOTIFICATION_ID + subId;
         NotificationChannel notificationChannel =
@@ -157,6 +156,8 @@ public class NetworkChangeNotification extends BroadcastReceiver {
         resultIntent.setPackage(SETTINGS_PACKAGE_NAME);
         resultIntent.putExtra(Settings.EXTRA_SUB_ID, subId);
         resultIntent.putExtra(NETWORK_PROTECTION_2G_NOTIFICATION_ID_KEY, notificationId);
+        resultIntent.putExtra(EXTRA_SHOW_FRAGMENT_ARGUMENTS, ENABLE_2G);
+        resultIntent.putExtra(EXTRA_FRAGMENT_ARG_KEY, ENABLE_2G);
         PendingIntent resultPendingIntent = PendingIntent.getActivity(context, 0, resultIntent,
                 PendingIntent.FLAG_CANCEL_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         Bundle bundle = new Bundle();
@@ -171,9 +172,7 @@ public class NetworkChangeNotification extends BroadcastReceiver {
                                 resultPendingIntent).setAuthenticationRequired(true).build())
                 .addExtras(bundle)
                 .setAutoCancel(true);
-
         builder.setContentIntent(resultPendingIntent);
-
         // Notify the notification.
         NotificationManager notificationManager =
                 context.getSystemService(NotificationManager.class);
