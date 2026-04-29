@@ -17,12 +17,14 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
+import androidx.fragment.app.FragmentManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.mock
 import org.robolectric.RobolectricTestRunner
 
 /** Tests for [ColorInversionShortcutTwoTargetItemController]. */
@@ -31,11 +33,13 @@ class ColorInversionShortcutTwoTargetItemControllerTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val item = TwoTargetItem()
-    private val controller: ColorInversionShortcutTwoTargetItemController =
-        ColorInversionShortcutTwoTargetItemController.create(context, item)
+    private val mockFragmentManager = mock<FragmentManager>()
 
     @Test
     fun bindData_setsItemPropertiesFromMetadata() {
+        val controller =
+            ColorInversionShortcutTwoTargetItemController.create(context, item, mockFragmentManager)
+
         controller.bindData(item)
 
         assertThat(item.title.toString())

@@ -89,6 +89,8 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
                         context,
                         it,
                         serviceInfo,
+                        childFragmentManager,
+                        viewLifecycleOwner,
                     ),
                 )
             }

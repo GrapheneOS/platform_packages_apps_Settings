@@ -18,6 +18,7 @@ package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
+import androidx.fragment.app.FragmentManager
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
@@ -40,25 +41,25 @@ import com.android.settingslib.metadata.getPreferenceTitle
  * @param metadata The metadata containing title, summary, and component information for the
  *   shortcut.
  * @param dataStore The key-value store where the shortcut preference is persisted.
+ * @param fragmentManager The fragment manager used to show the shortcut tutorial.
  */
 abstract class BaseShortcutTwoTargetItemController(
     protected val context: Context,
     item: TwoTargetItem,
     private val metadata: AccessibilityShortcutPreference,
     private val dataStore: KeyValueStore,
+    private val fragmentManager: FragmentManager,
 ) : BaseItemController<TwoTargetItem>(item) {
 
     private var shortcutObserver: KeyedObserver<String>? = null
     protected abstract val key: String
 
-    init {
-        item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
-    }
-
     override fun bindData(item: TwoTargetItem) {
         item.title = metadata.getPreferenceTitle(context)
         item.summary = metadata.getSummary(context)
         item.isChecked = dataStore.getBoolean(key) ?: false
+
+        item.setOnCheckedChangeListener { _, isChecked -> onToggleClicked(isChecked) }
     }
 
     override fun onStart() {
@@ -78,6 +79,20 @@ abstract class BaseShortcutTwoTargetItemController(
     }
 
     override fun onItemSelected(activity: FragmentActivity) {
+        onSettingsClicked(activity)
+    }
+
+    fun writeToDataStore(enabled: Boolean) {
+        if (dataStore.getBoolean(key) != enabled) {
+            dataStore.setBoolean(key, enabled)
+        }
+    }
+
+    fun showTutorial() {
+        metadata.showShortcutsTutorial(fragmentManager)
+    }
+
+    fun navigateToEditShortcutSettings(activity: FragmentActivity) {
         EditShortcutSetupWizardFragment.show(
             fragmentManager = activity.supportFragmentManager,
             containerId = R.id.fragment_container,
@@ -86,5 +101,18 @@ abstract class BaseShortcutTwoTargetItemController(
         )
     }
 
-    private fun updateDataStore(value: Boolean) = dataStore.setBoolean(key, value)
+    open fun onSettingsClicked(activity: FragmentActivity) {
+        navigateToEditShortcutSettings(activity)
+    }
+
+    open fun onToggleClicked(isChecked: Boolean) {
+        if (dataStore.getBoolean(key) == isChecked) {
+            return
+        }
+
+        writeToDataStore(isChecked)
+        if (isChecked) {
+            showTutorial()
+        }
+    }
 }

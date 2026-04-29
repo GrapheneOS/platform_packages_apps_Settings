@@ -16,14 +16,29 @@
 
 package com.android.settings.accessibility.setupwizard
 
+import android.content.ComponentName
 import android.content.Context
+import androidx.fragment.app.FragmentManager
 import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.rules.ActivityScenarioRule
+import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
+import com.android.settings.EmptySetupWizardActivity
+import com.android.settings.R
+import com.android.settings.accessibility.AccessibilityShortcutsTutorial
+import com.android.settings.accessibility.PreferredShortcut
+import com.android.settings.accessibility.PreferredShortcuts
 import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
+import com.android.settings.accessibility.shared.data.AccessibilityShortcutDataStore
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.test.TestScope
+import org.junit.After
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
@@ -36,6 +51,7 @@ import org.mockito.kotlin.reset
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.shadows.ShadowLooper
 
 /**
  * Tests the shared logic in [BaseShortcutTwoTargetItemController]. We use a "TestController" to
@@ -44,17 +60,37 @@ import org.robolectric.RobolectricTestRunner
 @RunWith(RobolectricTestRunner::class)
 class BaseShortcutTwoTargetItemControllerTest {
 
+    @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
+
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val mockDataStore = mock<KeyValueStore>()
-    private val mockMetadata = mock<AccessibilityShortcutPreference>()
     private val item = TwoTargetItem()
+    private val testScope = TestScope()
+    private val testComponentName = ComponentName("pkg", "cls")
+    private lateinit var shortcutDataStore: AccessibilityShortcutDataStore
+    private lateinit var metadata: AccessibilityShortcutPreference
     private lateinit var controller: TestController
 
     @Before
     fun setUp() {
-        mockMetadata.stub { on { getSummary(any()) } doReturn SUMMARY }
+        shortcutDataStore = createDataStoreFromTestScope(testScope)
+        metadata = TestableAccessibilityShortcutPreference(context, shortcutDataStore)
 
-        controller = TestController(context, item, mockMetadata, mockDataStore)
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller =
+                TestController(
+                    context,
+                    item,
+                    metadata,
+                    mockDataStore,
+                    activity.supportFragmentManager,
+                )
+        }
+    }
+
+    @After
+    fun tearDown() {
+        testScope.cancel()
     }
 
     @Test
@@ -63,7 +99,6 @@ class BaseShortcutTwoTargetItemControllerTest {
 
         controller.bindData(item)
 
-        assertThat(item.summary.toString()).isEqualTo(SUMMARY)
         assertThat(item.isChecked).isTrue()
     }
 
@@ -92,12 +127,64 @@ class BaseShortcutTwoTargetItemControllerTest {
     }
 
     @Test
-    fun switchToggled_updatesDataStore() {
-        controller.bindData(item)
+    fun switchToggled_updatesDataStoreAndShowsTutorial() {
+        mockDataStore.stub { on { getBoolean(eq(TEST_KEY)) } doReturn false }
+        // Set up preferred shortcuts so the tutorial is not skipped
+        PreferredShortcuts.saveUserShortcutType(
+            context,
+            PreferredShortcut(testComponentName.flattenToString(), UserShortcutType.SOFTWARE),
+        )
 
-        item.isChecked = true
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller.onToggleClicked(true)
+            ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
 
-        verify(mockDataStore).setBoolean(eq(TEST_KEY), eq(true))
+            verify(mockDataStore).setBoolean(eq(TEST_KEY), eq(true))
+            val fragment =
+                activity.supportFragmentManager.findFragmentByTag(
+                    AccessibilityShortcutsTutorial.DialogFragment::class.java.simpleName
+                )
+            assertThat(fragment).isNotNull()
+        }
+    }
+
+    @Test
+    fun switchToggledOff_updatesDataStoreAndDoesNotShowTutorial() {
+        mockDataStore.stub { on { getBoolean(eq(TEST_KEY)) } doReturn true }
+
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller.onToggleClicked(false)
+            ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+            verify(mockDataStore).setBoolean(eq(TEST_KEY), eq(false))
+            val fragment =
+                activity.supportFragmentManager.findFragmentByTag(
+                    AccessibilityShortcutsTutorial.DialogFragment::class.java.simpleName
+                )
+            assertThat(fragment).isNull()
+        }
+    }
+
+    @Test
+    fun switchToggled_sameValue_doesNotUpdateDataStore() {
+        mockDataStore.stub { on { getBoolean(eq(TEST_KEY)) } doReturn true }
+
+        controller.onToggleClicked(true)
+
+        verify(mockDataStore, never()).setBoolean(any(), any())
+    }
+
+    @Test
+    fun onItemSelected_navigatesToEditShortcutSettings() {
+        activityScenarioRule.scenario.onActivity { activity ->
+            activity.setContentView(R.layout.accessibility_suw_activity)
+
+            controller.onItemSelected(activity)
+            ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+            val fragment = activity.supportFragmentManager.findFragmentById(R.id.fragment_container)
+            assertThat(fragment).isInstanceOf(EditShortcutSetupWizardFragment::class.java)
+        }
     }
 
     @Test
@@ -112,18 +199,41 @@ class BaseShortcutTwoTargetItemControllerTest {
         verify(mockDataStore).getBoolean(eq(TEST_KEY))
     }
 
+    private fun createDataStoreFromTestScope(
+        testScope: TestScope,
+        componentName: ComponentName = testComponentName,
+        settingsStore: KeyValueStore = SettingsSecureStore.get(context),
+    ): AccessibilityShortcutDataStore =
+        AccessibilityShortcutDataStore(
+            context,
+            componentName,
+            testScope.backgroundScope,
+            settingsStore,
+        )
+
+    private class TestableAccessibilityShortcutPreference(
+        context: Context,
+        override val dataStore: AccessibilityShortcutDataStore,
+    ) :
+        AccessibilityShortcutPreference(
+            context = context,
+            key = TEST_KEY,
+            purpose = 0,
+            componentName = ComponentName("pkg", "cls"),
+        )
+
     /** Fake implementation to test the Base class. */
     private class TestController(
         context: Context,
         item: TwoTargetItem,
         metadata: AccessibilityShortcutPreference,
         dataStore: KeyValueStore,
-    ) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore) {
+        fragmentManager: FragmentManager,
+    ) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore, fragmentManager) {
         override val key = TEST_KEY
     }
 
     companion object {
         private const val TEST_KEY = "test_shortcut_key"
-        private const val SUMMARY = "Shortcut summary"
     }
 }

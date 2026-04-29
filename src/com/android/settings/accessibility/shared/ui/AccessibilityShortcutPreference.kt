@@ -217,6 +217,16 @@ open class AccessibilityShortcutPreference(
 
     protected open fun getSettingsEditable(context: Context): Boolean = true
 
+    /** Shows the accessibility shortcut tutorial. */
+    fun showShortcutsTutorial(fragmentManager: FragmentManager) {
+        showShortcutsTutorial(
+            context,
+            fragmentManager,
+            dataStore.getUserShortcutTypes(),
+            context.isInSetupWizard(),
+        )
+    }
+
     protected fun showShortcutsTutorial(
         context: Context,
         fragmentManager: FragmentManager,

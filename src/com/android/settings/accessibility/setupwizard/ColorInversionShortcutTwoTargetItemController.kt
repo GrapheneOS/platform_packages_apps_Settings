@@ -18,6 +18,7 @@ package com.android.settings.accessibility.setupwizard
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import androidx.fragment.app.FragmentManager
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
@@ -32,7 +33,8 @@ class ColorInversionShortcutTwoTargetItemController(
     item: TwoTargetItem,
     metadata: AccessibilityShortcutPreference,
     dataStore: KeyValueStore,
-) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore) {
+    fragmentManager: FragmentManager,
+) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore, fragmentManager) {
 
     override val key = KEY
 
@@ -42,6 +44,7 @@ class ColorInversionShortcutTwoTargetItemController(
         fun create(
             context: Context,
             item: TwoTargetItem,
+            fragmentManager: FragmentManager,
         ): ColorInversionShortcutTwoTargetItemController {
             val metadata =
                 AccessibilityShortcutPreference(
@@ -58,6 +61,7 @@ class ColorInversionShortcutTwoTargetItemController(
                 item,
                 metadata,
                 metadata.storage(context),
+                fragmentManager,
             )
         }
     }
