@@ -67,7 +67,6 @@ import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
-import org.robolectric.shadows.ShadowDeviceConfig
 import org.robolectric.shadows.ShadowDialog
 import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.ShadowPackageManager
@@ -498,17 +497,18 @@ class A11yServicePreferenceFragmentTest :
 
         launchFragment(a11yServiceInfo)
 
-        assertThat(
-                Settings.Secure.getString(
-                    context.contentResolver,
-                    Settings.Secure.ACCESSIBILITY_SHORTCUT_TARGET_SERVICE,
-                )
-            )
-            .isEqualTo(expectedVolumeShortcutTargets)
+        val expectedTargets =
+            if (expectedVolumeShortcutTargets.isNullOrEmpty()) {
+                emptyList()
+            } else {
+                listOf(expectedVolumeShortcutTargets)
+            }
+        assertThat(a11yManager.getAccessibilityShortcutTargets(HARDWARE))
+            .containsExactlyElementsIn(expectedTargets)
     }
 
     @Test
-    @Config(shadows = [SettingsShadowResources::class, ShadowDeviceConfig::class])
+    @Config(shadows = [SettingsShadowResources::class])
     fun onAttach_writesDefaultService() {
         val a11yServiceInfo = createA11yServiceInfo()
         // Arrange: Set this service as the default accessibility service in resources.
@@ -529,13 +529,8 @@ class A11yServicePreferenceFragmentTest :
 
         // Assert: The default service was written to settings, proving
         // writeConfigDefaultAccessibilityServiceShortcutTargetIfNeeded() was called.
-        assertThat(
-                Settings.Secure.getString(
-                    context.contentResolver,
-                    Settings.Secure.ACCESSIBILITY_SHORTCUT_TARGET_SERVICE,
-                )
-            )
-            .isEqualTo(a11yServiceInfo.componentName.flattenToString())
+        assertThat(a11yManager.getAccessibilityShortcutTargets(HARDWARE))
+            .containsExactly(a11yServiceInfo.componentName.flattenToString())
     }
 
     @Test

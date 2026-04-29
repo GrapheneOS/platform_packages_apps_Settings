@@ -29,7 +29,7 @@ import android.os.Looper
 import android.os.SystemClock
 import android.provider.Settings
 import androidx.annotation.VisibleForTesting
-import com.android.internal.R
+import com.android.settings.accessibility.AccessibilityServiceUtils.writeConfigDefaultAccessibilityServiceShortcutTargetIfNeeded
 import com.android.settings.accessibility.AccessibilitySettings
 import com.android.settings.accessibility.AccessibilityStatsLogUtils
 import com.android.settings.accessibility.a11yservice.ui.A11yServiceScreen
@@ -84,34 +84,9 @@ open class A11yServicePreferenceFragment : DashboardFragment() {
         }
 
         serviceInfo?.let {
-            writeConfigDefaultAccessibilityServiceShortcutTargetIfNeeded(it.componentName)
-        }
-    }
-
-    private fun writeConfigDefaultAccessibilityServiceShortcutTargetIfNeeded(name: ComponentName) {
-        // It might be shortened form (with a leading '.'). Need to unflatten back to ComponentName
-        // first, or it will encounter errors when getting service from
-        // `ACCESSIBILITY_SHORTCUT_TARGET_SERVICE`.
-        val defaultService =
-            ComponentName.unflattenFromString(
-                getString(R.string.config_defaultAccessibilityService)
-            )
-
-        if (defaultService == null || name != defaultService) {
-            return
-        }
-
-        val targetKey = Settings.Secure.ACCESSIBILITY_SHORTCUT_TARGET_SERVICE
-        val targetString = Settings.Secure.getString(requireContext().contentResolver, targetKey)
-
-        // By intentional, we only need to write the config string when the Settings key has never
-        // been set (== null). Empty string also means someone already wrote it before, so we need
-        // to respect the value.
-        if (targetString == null) {
-            Settings.Secure.putString(
-                requireContext().contentResolver,
-                targetKey,
-                defaultService.flattenToString(),
+            writeConfigDefaultAccessibilityServiceShortcutTargetIfNeeded(
+                requireContext(),
+                it.componentName,
             )
         }
     }
@@ -196,8 +171,10 @@ open class A11yServicePreferenceFragment : DashboardFragment() {
         "This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use getPreferenceScreenBindingKeyParameters instead."
     )
     override fun getPreferenceScreenBindingArgs(context: Context): Bundle? {
-        return if (Flags.catalystUseStringBundle() ||
-            CatalystFlagProviderFactory.catalystUseKeyParameters()) {
+        return if (
+            Flags.catalystUseStringBundle() ||
+                CatalystFlagProviderFactory.catalystUseKeyParameters()
+        ) {
             Bundle(1).apply {
                 putString(
                     AccessibilitySettings.EXTRA_COMPONENT_NAME,

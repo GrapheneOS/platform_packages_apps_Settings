@@ -22,6 +22,7 @@ import androidx.fragment.app.FragmentActivity
 import androidx.fragment.app.FragmentManager
 import androidx.lifecycle.LifecycleOwner
 import com.android.settings.accessibility.AccessibilityDialogUtils.DialogEnums.ENABLE_WARNING_FROM_TOGGLE
+import com.android.settings.accessibility.AccessibilityServiceUtils
 import com.android.settings.accessibility.a11yservice.ui.UseServicePreference
 import com.android.settings.accessibility.extensions.isServiceWarningRequired
 import com.android.settings.accessibility.setupwizard.items.MainSwitchItem
@@ -44,6 +45,10 @@ class AccessibilityServiceMainSwitchItemController(
     private var useServiceObserver: KeyedObserver<String>? = null
 
     override fun initialize() {
+        AccessibilityServiceUtils.writeConfigDefaultAccessibilityServiceShortcutTargetIfNeeded(
+            context,
+            serviceInfo.componentName,
+        )
         fragmentManager.setFragmentResultListener(
             SERVICE_WARNING_DIALOG_REQUEST_CODE,
             lifecycleOwner,
