@@ -32,19 +32,12 @@ import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.telephony.SubscriptionManager;
 
-import androidx.annotation.NonNull;
-import androidx.lifecycle.ViewModel;
-import androidx.lifecycle.ViewModelProvider;
-import androidx.lifecycle.ViewModelStore;
-import androidx.lifecycle.viewmodel.CreationExtras;
-
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.robolectric.RobolectricTestRunner;
-import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
 public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionControllerTest {
@@ -54,41 +47,22 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     @Rule
     public final CheckFlagsRule checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule();
 
-    @Mock private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
-
-    @Mock private BaseSimPinFragment mFragment;
+    @Mock
+    private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
     private ChangeSimPinPreferenceController mController;
 
     @Before
     public void setUp() {
         super.setUp();
-
-        when(mFragment.getViewModelStore()).thenReturn(new ViewModelStore());
-        when(mFragment.getDefaultViewModelProviderFactory())
-                .thenReturn(
-                        new ViewModelProvider.Factory() {
-                            @NonNull
-                            @Override
-                            @SuppressWarnings("unchecked")
-                            public <T extends ViewModel> T create(@NonNull Class<T> modelClass) {
-                                return (T)
-                                        new ChangeSimPinViewModel(
-                                                RuntimeEnvironment.getApplication());
-                            }
-                        });
-        when(mFragment.getDefaultViewModelCreationExtras())
-                .thenReturn(CreationExtras.Empty.INSTANCE);
-
-        mController =
-                new ChangeSimPinPreferenceController(
-                        mContext, "change_sim_pin_key", mAutoManagedSimPinHelper);
+        mController = new ChangeSimPinPreferenceController(mContext, "change_sim_pin_key",
+                mAutoManagedSimPinHelper);
     }
 
     private void configureSlot() {
-        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX)))
-                .thenReturn(SUBSCRIPTION_ID);
-        mController.init(SLOT_INDEX, mFragment);
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX))).thenReturn(
+                SUBSCRIPTION_ID);
+        mController.init(SLOT_INDEX, null);
     }
 
     @Test
@@ -96,8 +70,8 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     public void getAvailabilityStatus_simPinTurnedOn() {
         configureSlot();
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
-        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
-                .thenReturn(false);
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(false);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
 
@@ -106,8 +80,8 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     public void getAvailabilityStatus_simPinTurnedOff() {
         configureSlot();
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
-        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
-                .thenReturn(false);
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(false);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_DEPENDENT_SETTING);
     }
 
@@ -116,8 +90,8 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     public void getAvailabilityStatus_simPinTurnedOnAndPlatformManaged() {
         configureSlot();
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
-        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
-                .thenReturn(true);
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                eq(SUBSCRIPTION_ID))).thenReturn(true);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_DEPENDENT_SETTING);
     }
@@ -131,9 +105,9 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_invalidSubscriptionId() {
-        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX)))
-                .thenReturn(SubscriptionManager.INVALID_SUBSCRIPTION_ID);
-        mController.init(SLOT_INDEX, mFragment);
+        when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX))).thenReturn(
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        mController.init(SLOT_INDEX, null);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 }
