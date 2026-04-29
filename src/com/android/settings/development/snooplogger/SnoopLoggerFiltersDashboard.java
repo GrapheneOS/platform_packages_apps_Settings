@@ -23,10 +23,15 @@ import android.provider.SearchIndexableResource;
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.development.DeveloperOptionAwareMixin;
+import com.android.settings.development.bluetooth.SnoopLogFilterProfileMapPreferenceController;
+import com.android.settings.development.bluetooth.SnoopLogFilterProfilePbapPreferenceController;
+import com.android.settings.development.bluetooth.SnoopLogHost;
 import com.android.settings.search.BaseSearchIndexProvider;
+import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.development.DevelopmentSettingsEnabler;
 import com.android.settingslib.search.SearchIndexable;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -34,7 +39,7 @@ import java.util.List;
  */
 @SearchIndexable
 public class SnoopLoggerFiltersDashboard extends DashboardFragment implements
-        DeveloperOptionAwareMixin {
+        DeveloperOptionAwareMixin, SnoopLogHost {
 
     private static final String TAG = "SnoopLoggerFiltersDashboard";
 
@@ -51,6 +56,24 @@ public class SnoopLoggerFiltersDashboard extends DashboardFragment implements
     @Override
     protected int getPreferenceScreenResId() {
         return R.xml.snoop_logger_filters_settings;
+    }
+
+    @Override
+    public void onSettingChanged() {
+        use(SnoopLogFilterProfileMapPreferenceController.class).onSettingChanged();
+        use(SnoopLogFilterProfilePbapPreferenceController.class).onSettingChanged();
+    }
+
+    @Override
+    protected List<AbstractPreferenceController> createPreferenceControllers(Context context) {
+        return buildPreferenceControllers(context);
+    }
+
+    private static List<AbstractPreferenceController> buildPreferenceControllers(Context context) {
+        final List<AbstractPreferenceController> controllers = new ArrayList<>();
+        controllers.add(new SnoopLogFilterProfilePbapPreferenceController(context));
+        controllers.add(new SnoopLogFilterProfileMapPreferenceController(context));
+        return controllers;
     }
 
     @Override
@@ -71,6 +94,12 @@ public class SnoopLoggerFiltersDashboard extends DashboardFragment implements
                     final SearchIndexableResource sir = new SearchIndexableResource(context);
                     sir.xmlResId = R.xml.snoop_logger_filters_settings;
                     return List.of(sir);
+                }
+
+                @Override
+                public List<AbstractPreferenceController> createPreferenceControllers(
+                        Context context) {
+                    return buildPreferenceControllers(context);
                 }
 
                 @Override
