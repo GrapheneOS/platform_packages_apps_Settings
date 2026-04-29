@@ -74,7 +74,7 @@ public class ConversationPriorityPreference extends Preference {
 
     private void init(Context context) {
         mContext = context;
-        setLayoutResource(R.layout.notification_2025_priority_conversation_preference);
+        setLayoutResource(R.layout.notification_priority_conversation_preference);
     }
 
     public void setImportance(int importance) {

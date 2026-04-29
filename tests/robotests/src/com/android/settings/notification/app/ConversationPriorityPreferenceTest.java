@@ -56,7 +56,7 @@ public class ConversationPriorityPreferenceTest {
     public void createNewPreference_shouldSetLayout() {
         final ConversationPriorityPreference preference =
                 new ConversationPriorityPreference(mContext);
-        int layoutId = R.layout.notification_2025_priority_conversation_preference;
+        int layoutId = R.layout.notification_priority_conversation_preference;
         assertThat(preference.getLayoutResource()).isEqualTo(layoutId);
     }
 

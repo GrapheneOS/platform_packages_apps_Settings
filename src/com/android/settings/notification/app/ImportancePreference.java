@@ -77,7 +77,7 @@ public class ImportancePreference extends Preference {
                 R.drawable.notification_importance_button_background_selected);
         unselectedBackground = context.getDrawable(
                 R.drawable.notification_importance_button_background_unselected);
-        setLayoutResource(R.layout.notification_2025_importance_preference);
+        setLayoutResource(R.layout.notification_importance_preference);
     }
 
     public void setImportance(int importance) {

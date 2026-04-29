@@ -58,7 +58,7 @@
             android:layout_alignParentEnd="true">
 
             <include
-                layout="@*android:layout/notification_2025_expand_button"
+                layout="@*android:layout/notification_expand_button"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content" />
 
