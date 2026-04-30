@@ -19,6 +19,7 @@ package com.android.settings.binarytransparency
 import android.os.SystemProperties
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
+import android.util.Base64
 import android.util.Log
 import com.android.keyattestation.verifier.KeyDescription
 import com.android.keyattestation.verifier.VerificationResult
@@ -191,5 +192,19 @@ object AttestationUtils {
             .map { java.lang.String.format("%02x", it) }
             .joinToString("")
             .uppercase()
+    }
+
+    internal fun toPemString(cert: X509Certificate): String? {
+        try {
+            val startHeader = "-----BEGIN CERTIFICATE-----"
+            val endHeader = "-----END CERTIFICATE-----"
+            return Base64.encodeToString(cert.encoded, Base64.NO_WRAP)
+                .chunked(64)
+                .joinToString("\n")
+                .let { "$startHeader\n$it\n$endHeader" }
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to parse certificate to PEM string", e)
+            return null
+        }
     }
 }

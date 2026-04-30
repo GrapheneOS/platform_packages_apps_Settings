@@ -27,6 +27,7 @@ import com.google.android.setupdesign.util.ThemeHelper
 class VerifyAnotherDeviceActivity : FragmentActivity() {
 
     var scannedInformation: String = ""
+    var buildInformation: Map<AttestationUtils.AttestedBuildInformation, String?> = emptyMap()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         if (ThemeHelper.shouldApplyGlifExpressiveStyle(applicationContext)) {
@@ -52,8 +53,8 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
                 PRE_REQS -> VerifyAnotherDeviceStep1Fragment()
                 SHOW_WEB_ADDRESS -> VerifyAnotherDeviceStep2Fragment()
                 SCAN_QR_CODE -> VerifyAnotherDeviceStep3Fragment()
-                // PROCESSING -> VerifyAnotherDeviceStep4Fragment()
-                // RESULT -> VerifyAnotherDeviceStep5Fragment()
+                PROCESSING -> VerifyAnotherDeviceStep4Fragment()
+                RESULT -> VerifyAnotherDeviceStep5Fragment()
                 else -> {
                     Log.e(TAG, "Unknown step: $step")
                     finish()
