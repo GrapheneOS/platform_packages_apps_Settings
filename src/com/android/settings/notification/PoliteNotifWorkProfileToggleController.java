@@ -16,8 +16,8 @@
 
 package com.android.settings.notification;
 
-import static com.android.settings.notification.PoliteNotificationGlobalPreferenceController.ON;
 import static com.android.settings.notification.PoliteNotificationGlobalPreferenceController.OFF;
+import static com.android.settings.notification.PoliteNotificationGlobalPreferenceController.ON;
 
 import android.content.ContentResolver;
 import android.content.Context;
@@ -38,7 +38,6 @@ import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
-import com.android.server.notification.Flags;
 import com.android.settings.core.TogglePreferenceController;
 
 /**
@@ -93,11 +92,6 @@ public class PoliteNotifWorkProfileToggleController extends TogglePreferenceCont
 
     @Override
     public int getAvailabilityStatus() {
-        // TODO: b/291897570 - remove this when the feature flag is removed!
-        if (!Flags.politeNotifications()) {
-            return CONDITIONALLY_UNAVAILABLE;
-        }
-
         if (!isCoolDownEnabledForPrimary()) {
             return CONDITIONALLY_UNAVAILABLE;
         }

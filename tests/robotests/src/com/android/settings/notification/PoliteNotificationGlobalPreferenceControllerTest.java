@@ -25,7 +25,6 @@ import android.content.Context;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
-import com.android.server.notification.Flags;
 import com.android.settings.core.BasePreferenceController;
 
 import org.junit.Before;
@@ -52,8 +51,6 @@ public class PoliteNotificationGlobalPreferenceControllerTest {
         mContext = RuntimeEnvironment.application;
         setCoolDownEnabled(true);
         assertThat(isCoolDownEnabled()).isTrue();
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         mController = new PoliteNotificationGlobalPreferenceController(mContext, PREFERENCE_KEY);
     }
 
@@ -62,15 +59,6 @@ public class PoliteNotificationGlobalPreferenceControllerTest {
         assertThat(mController.isAvailable()).isTrue();
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
                 BasePreferenceController.AVAILABLE);
-    }
-
-    @Test
-    public void isAvailable_flagDisabled_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.disableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
-        assertThat(mController.isAvailable()).isFalse();
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(
-                BasePreferenceController.CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test

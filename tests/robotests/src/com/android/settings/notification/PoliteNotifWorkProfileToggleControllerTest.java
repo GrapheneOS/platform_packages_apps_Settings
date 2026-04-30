@@ -26,13 +26,11 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.os.UserHandle;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
 import androidx.preference.Preference;
 
-import com.android.server.notification.Flags;
 import com.android.settings.core.BasePreferenceController;
 
 import org.junit.Before;
@@ -72,8 +70,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
     @Test
     public void isAvailable_flagEnabled_coolDownEnabled_workProfileExists_shouldReturnTrue() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         assertThat(mController.isAvailable()).isTrue();
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
                 BasePreferenceController.AVAILABLE);
@@ -81,8 +77,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
     @Test
     public void isAvailable_flagEnabled_coolDownDisabled_workProfileExists_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         setCoolDownEnabled(false);
         assertThat(isCoolDownEnabled()).isFalse();
         assertThat(mController.isAvailable()).isFalse();
@@ -92,23 +86,12 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
     @Test
     public void isAvailable_flagEnabled_workProfileMissing_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         when(mAudioHelper.getManagedProfileId(any())).thenReturn(UserHandle.USER_NULL);
         mController = new PoliteNotifWorkProfileToggleController(mContext, PREFERENCE_KEY,
                 mAudioHelper);
         assertThat(mController.isAvailable()).isFalse();
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
                 BasePreferenceController.DISABLED_FOR_USER);
-    }
-
-    @Test
-    public void isAvailable_coolDownEnabled_flagDisabled_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.disableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
-        assertThat(mController.isAvailable()).isFalse();
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(
-                BasePreferenceController.CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
@@ -138,7 +121,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_POLITE_NOTIFICATIONS)
     public void isChecked_coolDownEnabled_noWorkProfile_shouldReturnFalse() {
         when(mAudioHelper.getManagedProfileId(any())).thenReturn(UserHandle.USER_NULL);
         mController = new PoliteNotifWorkProfileToggleController(mContext, PREFERENCE_KEY,
