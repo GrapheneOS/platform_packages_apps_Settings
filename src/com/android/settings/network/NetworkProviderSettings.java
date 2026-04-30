@@ -719,7 +719,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
 
         if (com.android.settings.flags.Flags.receiveTroubleshootingMessage()
                 && mTroubleshootingServiceConnection.isTroubleshootingServiceExists(getContext())) {
-            Trace.beginSection("TAG" + ".troubleshooting bind service.");
+            Trace.beginAsyncSection("TroubleshootingServiceConnection#ServiceBinding", 0);
             mTroubleshootingServiceConnection.bindService(getContext());
         }
     }
@@ -729,7 +729,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         super.onPause();
         if (com.android.settings.flags.Flags.receiveTroubleshootingMessage()) {
             mTroubleshootingServiceConnection.unbindService(getContext());
-            Trace.endSection();
+            Trace.endAsyncSection("TroubleshootingServiceConnection#ServiceBinding", 0);
         }
     }
 
