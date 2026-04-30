@@ -85,26 +85,13 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
         </androidx.cardview.widget.CardView>
 
-        <LinearLayout
+        <com.google.android.setupdesign.view.BulletPointView
+            android:icon="@drawable/ic_warning_tinted_24dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:gravity="center"
-            android:orientation="horizontal">
+            android:summary="@string/abt_verify_step2_warning" />
 
-            <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
-                android:layout_marginEnd="16dp"
-                android:src="@drawable/ic_warning_tinted_24dp"
-                android:tint="#F29900" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/abt_verify_step2_warning"
-                android:textAppearance="?android:attr/textAppearanceSmall"
-                android:textColor="#F29900" />
-        </LinearLayout>
     </LinearLayout>
 </com.google.android.setupdesign.GlifLayout>
