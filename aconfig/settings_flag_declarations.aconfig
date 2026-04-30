@@ -83,3 +83,13 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+    name: "other_users_storage_bugfix"
+    namespace: "android_settings"
+    description: "Fix storage reporting for other users"
+    bug: "505268333"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}

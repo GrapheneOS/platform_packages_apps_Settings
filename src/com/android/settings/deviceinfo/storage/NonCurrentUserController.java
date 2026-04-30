@@ -191,7 +191,24 @@ public class NonCurrentUserController extends AbstractPreferenceController imple
         if (result != null) {
             long totalSize = 0;
             for (int id : mProfiles) {
-                totalSize += stats.get(id).externalStats.totalBytes;
+                if (com.android.settings.flags.Flags.otherUsersStorageBugfix()) {
+                    final StorageAsyncLoader.StorageResult resultForId = stats.get(id);
+                    if (resultForId != null) {
+                        // Include the size of all internal apps and games, subtracting the
+                        // duplicate code size to avoid double counting across profiles.
+                        totalSize += resultForId.allAppsExceptGamesSize
+                                + resultForId.gamesSize
+                                - resultForId.duplicateCodeSize;
+                        if (resultForId.externalStats != null) {
+                            // Include external storage usage, but exclude appBytes since
+                            // they are already accounted for in the internal app sizes above.
+                            totalSize += resultForId.externalStats.totalBytes
+                                    - resultForId.externalStats.appBytes;
+                        }
+                    }
+                } else {
+                    totalSize += stats.get(id).externalStats.totalBytes;
+                }
             }
             setSize(totalSize, true /* animate */);
             // TODO(b/171758224): Update the source of size info
