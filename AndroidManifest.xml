@@ -2689,7 +2689,7 @@
         </activity>
 
         <activity
-            android:name="Settings$AccessibilityEditShortcutsActivity"
+            android:name=".accessibility.AccessibilityEditShortcutsActivity"
             android:label="@string/accessibility_settings"
             android:exported="true"
             android:permission="android.permission.MANAGE_ACCESSIBILITY">

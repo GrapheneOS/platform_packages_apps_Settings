@@ -24,8 +24,6 @@ import android.view.View
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragmentInContainer
 import androidx.test.core.app.ApplicationProvider
-import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.google.android.setupcompat.template.FooterBarMixin
@@ -48,19 +46,15 @@ class EditShortcutSetupWizardFragmentTest {
     }
 
     @Test
-    fun newInstance_withMagnification_setsCorrectTarget() {
-        val fragment =
-            EditShortcutSetupWizardFragment.newInstance(
-                METRICS_CATEGORY,
-                TEST_TITLE,
-                MAGNIFICATION_COMPONENT_NAME,
-            )
+    fun newInstance_setsCorrectTargets() {
+        val testTargets = arrayOf("target1", "target2")
+        val fragment = EditShortcutSetupWizardFragment.newInstance(METRICS_CATEGORY, testTargets)
 
         val targets =
             fragment.arguments?.getStringArray(
                 EditShortcutSetupWizardFragment.ARG_KEY_SHORTCUT_TARGETS
             )
-        assertThat(targets).isEqualTo(arrayOf(MAGNIFICATION_CONTROLLER_NAME))
+        assertThat(targets).isEqualTo(testTargets)
     }
 
     @Test
@@ -73,7 +67,7 @@ class EditShortcutSetupWizardFragmentTest {
                         .requireView()
                         .findViewById<GlifLayout>(R.id.edit_shortcut_suw_screen_layout)
 
-                assertThat(layout.headerTextView.text).isEqualTo(TEST_TITLE)
+                assertThat(layout.headerTextView.text.toString()).isNotEmpty()
             }
         }
     }
@@ -121,23 +115,18 @@ class EditShortcutSetupWizardFragmentTest {
     private fun createTestArgs() =
         EditShortcutSetupWizardFragment.newInstance(
                 METRICS_CATEGORY,
-                TEST_TITLE,
-                TEST_COMPONENT_NAME,
+                arrayOf(TEST_COMPONENT_NAME.flattenToString()),
             )
             .arguments
 
     private fun launchFragment(args: Bundle?): FragmentScenario<EditShortcutSetupWizardFragment> =
         launchFragmentInContainer<EditShortcutSetupWizardFragment>(
             fragmentArgs = args,
-            // Using the same theme pattern as your success case
             themeResId = R.style.GlifTheme,
         )
 
     companion object {
         private const val METRICS_CATEGORY = SettingsEnums.ACCESSIBILITY_MAGNIFICATION_SETTINGS
-        private const val TEST_TITLE = "Edit Shortcut"
         private val TEST_COMPONENT_NAME = ComponentName("pkg", "cls")
-        private const val EXTRA_TEST_KEY = "test_key"
-        private const val EXTRA_TEST_VALUE = "test_value"
     }
 }

@@ -22,11 +22,10 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.FragmentManager
-import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
+import com.android.settings.accessibility.shortcuts.AccessibilityShortcutUtils
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.items.Item
@@ -37,12 +36,19 @@ import kotlinx.coroutines.flow.MutableStateFlow
 class EditShortcutSetupWizardFragment : BaseSetupWizardFragment() {
 
     private lateinit var screenTitle: CharSequence
+    private var screenDescription: CharSequence? = null
     private lateinit var shortcutTargets: Set<String>
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        screenTitle = arguments?.getCharSequence(ARG_SCREEN_TITLE) ?: ""
         shortcutTargets = arguments?.getStringArray(ARG_KEY_SHORTCUT_TARGETS)?.toSet() ?: emptySet()
+        val titles =
+            AccessibilityShortcutUtils.getTitlesForShortcutTargets(
+                requireContext(),
+                shortcutTargets,
+            )
+        screenTitle = titles.first
+        screenDescription = titles.second
     }
 
     override fun createControllers(adapter: RecyclerItemAdapter): Map<Int, BaseItemController<*>> =
@@ -121,37 +127,29 @@ class EditShortcutSetupWizardFragment : BaseSetupWizardFragment() {
 
         // Set Header Text
         glifLayout.headerText = screenTitle
+        // Set Description Text
+        screenDescription?.let { glifLayout.descriptionText = it }
         // Set Primary Button
         val mixin = glifLayout.getMixin(FooterBarMixin::class.java)
         AccessibilitySetupWizardUtils.setPrimaryButton(context, mixin, R.string.done) {
-            parentFragmentManager.popBackStack()
+            requireActivity().onBackPressedDispatcher.onBackPressed()
         }
 
         return view
     }
 
     companion object {
-        const val ARG_SCREEN_TITLE = "arg_screen_title"
         const val ARG_METRICS_CATEGORY = "arg_metrics_category"
         const val ARG_KEY_SHORTCUT_TARGETS = "targets"
 
         fun newInstance(
             metricsCategory: Int,
-            screenTitle: CharSequence,
-            target: ComponentName,
+            targets: Array<String>,
         ): EditShortcutSetupWizardFragment {
-            val targetString =
-                if (MAGNIFICATION_COMPONENT_NAME == target) {
-                    MAGNIFICATION_CONTROLLER_NAME
-                } else {
-                    target.flattenToString()
-                }
-
             val args =
                 Bundle().apply {
                     putInt(ARG_METRICS_CATEGORY, metricsCategory)
-                    putCharSequence(ARG_SCREEN_TITLE, screenTitle)
-                    putStringArray(ARG_KEY_SHORTCUT_TARGETS, arrayOf(targetString))
+                    putStringArray(ARG_KEY_SHORTCUT_TARGETS, targets)
                 }
 
             return EditShortcutSetupWizardFragment().apply { arguments = args }
@@ -161,14 +159,18 @@ class EditShortcutSetupWizardFragment : BaseSetupWizardFragment() {
             fragmentManager: FragmentManager,
             containerId: Int,
             metricsCategory: Int,
-            screenTitle: CharSequence,
             target: ComponentName,
         ) {
-            val fragment = newInstance(metricsCategory, screenTitle, target)
+            val targetString =
+                AccessibilityShortcutUtils.getMappedShortcutTargets(
+                        listOf(target.flattenToString())
+                    )
+                    .first()
+            val fragment = newInstance(metricsCategory, arrayOf(targetString))
             fragmentManager
                 .beginTransaction()
                 .replace(containerId, fragment)
-                .addToBackStack(null)
+                .addToBackStack(/* name= */ null)
                 .commit()
         }
     }
