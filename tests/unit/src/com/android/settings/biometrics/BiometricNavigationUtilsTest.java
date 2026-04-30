@@ -298,6 +298,8 @@ public class BiometricNavigationUtilsTest {
                 (EnforcingAdmin) intent.getParcelableExtra(
                         DevicePolicyManager.EXTRA_ENFORCING_ADMIN))
                 .isEqualTo(enforcingAdmin);
+        assertThat(intent.getStringExtra(DevicePolicyManager.EXTRA_RESTRICTION))
+                .isEqualTo(UserManager.DISALLOW_BIOMETRIC);
     }
 
     private void assertSettingsPageLaunchRequested(boolean shouldContainExtras) {
