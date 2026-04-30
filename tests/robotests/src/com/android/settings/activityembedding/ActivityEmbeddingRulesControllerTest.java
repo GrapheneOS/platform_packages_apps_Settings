@@ -19,27 +19,37 @@ package com.android.settings.activityembedding;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.ContextWrapper;
+import android.content.Intent;
 import android.content.res.Resources;
 
 import androidx.window.WindowSdkExtensions;
+import androidx.window.embedding.ActivityFilter;
+import androidx.window.embedding.ActivityRule;
+import androidx.window.embedding.EmbeddingRule;
 import androidx.window.embedding.SplitAttributes;
 import androidx.window.embedding.SplitController;
 import androidx.window.embedding.SplitPairFilter;
 import androidx.window.embedding.SplitPairRule;
 
+import com.android.settings.biometrics.face.FaceEnrollActivityClassProvider;
+import com.android.settings.biometrics.fingerprint.FingerprintEnroll;
+import com.android.settings.biometrics.fingerprint.FingerprintEnrollActivityClassProvider;
+import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils;
 import com.android.settings.testutils.shadow.ShadowRuleController;
 import com.android.settings.testutils.shadow.ShadowSplitController;
 
-import org.junit.Before;
 import org.junit.After;
+import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -47,6 +57,8 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
+
+import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {
@@ -67,6 +79,14 @@ public class ActivityEmbeddingRulesControllerTest {
         mMockSplitController = mock(SplitController.class);
         ShadowSplitController.setSplitController(mMockSplitController);
         mController = new ActivityEmbeddingRulesController(mContext);
+
+        FakeFeatureFactory factory = FakeFeatureFactory.setupForTest();
+        when(factory.searchFeatureProvider.buildSearchIntent(any(), anyInt()))
+                .thenReturn(new Intent("test_action"));
+        when(factory.mFingerprintFeatureProvider.getEnrollActivityClassProvider(any()))
+                .thenReturn(FingerprintEnrollActivityClassProvider.getInstance());
+        when(factory.mFaceFeatureProvider.getEnrollActivityClassProvider())
+                .thenReturn(FaceEnrollActivityClassProvider.getInstance());
     }
 
     @After
@@ -201,6 +221,43 @@ public class ActivityEmbeddingRulesControllerTest {
         mController.initRules();
 
         verify(mMockSplitController, never()).setSplitAttributesCalculator(any());
+    }
+
+    @Test
+    public void initRules_shouldRegisterAlwaysExpandRuleForAddAdditionalFingerprint() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+
+        mController.initRules();
+
+        List<EmbeddingRule> rules = ShadowRuleController.getAddedRules();
+        ActivityRule alwaysExpandRule = null;
+        for (EmbeddingRule rule : rules) {
+            if (rule instanceof ActivityRule && ((ActivityRule) rule).getAlwaysExpand()) {
+                alwaysExpandRule = (ActivityRule) rule;
+                break;
+            }
+        }
+
+        assertThat(alwaysExpandRule).isNotNull();
+        ComponentName componentName = new ComponentName(mContext,
+                FingerprintEnroll.AddAdditionalFingerprint.class);
+        boolean found = false;
+        for (ActivityFilter filter : alwaysExpandRule.getFilters()) {
+            if (filter.getComponentName().equals(componentName)) {
+                found = true;
+                break;
+            }
+        }
+        assertThat(found).isTrue();
+    }
+
+    @Test
+    public void initRules_embeddingDisabled_shouldNotRegisterRules() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(false);
+
+        mController.initRules();
+
+        assertThat(ShadowRuleController.getAddedRules()).isEmpty();
     }
 
     private Context createMockContextWithMaxWidth(int maxPrimaryPaneWidthDp) {
