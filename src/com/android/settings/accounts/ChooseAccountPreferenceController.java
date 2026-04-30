@@ -32,6 +32,7 @@ import android.content.pm.PackageManager;
 import android.content.res.Resources;
 import android.graphics.drawable.Drawable;
 import android.os.UserHandle;
+import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.VisibleForTesting;
@@ -138,7 +139,10 @@ public class ChooseAccountPreferenceController extends BasePreferenceController 
         for (int i = 0; i < mAuthDescs.length; i++) {
             final String accountType = mAuthDescs[i].type;
             final CharSequence providerName = getLabelForType(accountType);
-
+            if (TextUtils.isEmpty(providerName)) {
+                Log.w(TAG, "Label is not provided for type = " + accountType);
+                continue;
+            }
             // Skip preferences for authorities not specified. If no authorities specified,
             // then include them all.
             final List<String> accountAuths = getAuthoritiesForAccountType(accountType);
