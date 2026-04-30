@@ -26,6 +26,8 @@ import com.google.android.setupdesign.util.ThemeHelper
 /** Activity for verifying the device with another device. */
 class VerifyAnotherDeviceActivity : FragmentActivity() {
 
+    var scannedInformation: String = ""
+
     override fun onCreate(savedInstanceState: Bundle?) {
         if (ThemeHelper.shouldApplyGlifExpressiveStyle(applicationContext)) {
             ThemeHelper.trySetSuwTheme(this)
@@ -48,8 +50,8 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
         val fragment =
             when (step) {
                 PRE_REQS -> VerifyAnotherDeviceStep1Fragment()
-                // SHOW_WEB_ADDRESS -> VerifyAnotherDeviceStep2Fragment()
-                // SCAN_QR_CODE -> VerifyAnotherDeviceStep3Fragment()
+                SHOW_WEB_ADDRESS -> VerifyAnotherDeviceStep2Fragment()
+                SCAN_QR_CODE -> VerifyAnotherDeviceStep3Fragment()
                 // PROCESSING -> VerifyAnotherDeviceStep4Fragment()
                 // RESULT -> VerifyAnotherDeviceStep5Fragment()
                 else -> {

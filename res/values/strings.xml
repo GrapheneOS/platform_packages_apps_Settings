@@ -10921,8 +10921,6 @@
     <string name="abt_verify_step2_title">Visit this web address with your other device</string>
     <!-- [CHAR LIMIT=NONE] Subtitle for step 2. -->
     <string name="abt_verify_step2_subtitle">Using your other device, scan this QR code or enter the web address below. Follow the instructions, then return here to continue.</string>
-    <!-- [CHAR LIMIT=NONE] URL for step 2. -->
-    <string name="abt_verify_step2_url">google.com/android/verify</string>
     <!-- [CHAR LIMIT=NONE] Warning for step 2. -->
     <string name="abt_verify_step2_warning">Check that you\'re on the right web address</string>
 
