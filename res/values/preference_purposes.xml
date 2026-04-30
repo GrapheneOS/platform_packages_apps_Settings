@@ -870,4 +870,5 @@
     <string name="ethernet_screen_purpose" translatable="false">Allows the user to view the connectivity status, network configuration details (such as IP address and DNS), and data usage for a wired Ethernet connection.</string>
     <string name="manage_storage_screen_purpose" translatable="false">Allows the user to enable and configure the Storage manager to automatically free up device space by removing photos and videos that have already been backed up to the cloud.</string>
     <string name="files_browse_purpose" translatable="false">Allows the user to browse, search, and manage files stored on the device across different categories like images, videos, and downloads to help identify and remove content to free up storage space.</string>
+    <string name="device_finders_subpage_screen_purpose" translatable="false">Provides options and settings for device finding services, allowing the user to locate, lock, or erase a lost device.</string>
 </resources>

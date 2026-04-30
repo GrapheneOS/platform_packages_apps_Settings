@@ -24,6 +24,7 @@ import com.android.settingslib.search.SearchIndexable
 import com.android.settingslib.search.SearchIndexableRaw
 
 /** Fragment for displaying Device Finders subpage within the Safety Center in Settings. */
+// Lint.IfChange
 @SearchIndexable
 class DeviceFindersSubpageFragment : SafetyCenterSubpageFragment() {
 
@@ -59,3 +60,4 @@ class DeviceFindersSubpageFragment : SafetyCenterSubpageFragment() {
             }
     }
 }
+// Lint.ThenChange(DeviceFindersSubpageApiScreen.kt)

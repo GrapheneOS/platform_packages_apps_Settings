@@ -207,6 +207,7 @@ import com.android.settings.regionalpreferences.RegionPickerApiFirstScreen
 import com.android.settings.regionalpreferences.TemperatureUnitApiFirstScreen
 import com.android.settings.safetycenter.ui.AccountSecuritySubpageScreenApi
 import com.android.settings.safetycenter.ui.AppSecurityScreenApi
+import com.android.settings.safetycenter.ui.DeviceFindersSubpageApiScreen
 import com.android.settings.safetycenter.ui.DeviceUnlockApiScreen
 import com.android.settings.safetycenter.ui.MoreSecurityPrivacyScreenApi
 import com.android.settings.safetycenter.ui.PrivacyControlsScreenApi
@@ -818,6 +819,7 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = CellularSecurityScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LocationSettingsScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LocationServicesScreenApi.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = DeviceFindersSubpageApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = TextToSpeechApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = EthernetScreen.KEY),
         PerScreenCatalystConfig(
