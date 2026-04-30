@@ -807,6 +807,30 @@ class SettingsLaunchpadActivityTest {
     }
 
     @Test
+    fun onCreate_unexpectedException_shouldNotCrashAndFinish() {
+        val crashScreenKey = "crash_screen_key"
+        PreferenceScreenRegistry.preferenceScreenMetadataFactories =
+            FixedArrayMap(1) {
+                it.put(crashScreenKey, PreferenceScreenMetadataFactory {
+                    throw RuntimeException("Simulated unexpected exception")
+                })
+            }
+
+        val intent =
+            Intent(context, SettingsLaunchpadActivity::class.java).apply {
+                putExtra(EXTRA_SCREEN_KEY, crashScreenKey)
+            }
+
+        val controller = setupActivity(intent)
+        val activity = controller.get()
+
+        controller.create()
+
+        assertThat(activity.isFinishing).isTrue()
+        assertThat(getNextStartedActivity(activity)).isNull()
+    }
+
+    @Test
     fun onCreate_screenIsSensitive_shouldBlockLaunch() {
         fakeFactory.sensitivityLevelToReturn = SensitivityLevel.DO_NOT_EXPOSE
 
