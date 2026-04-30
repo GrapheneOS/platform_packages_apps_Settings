@@ -50,6 +50,7 @@ public class BundleCombinedPreferenceController extends BasePreferenceController
     static final String WORK_PREF_KEY = "work_profile_pref";
     static final String TYPE_CATEGORY_KEY = "enabled_classification_types";
     static final String EXCLUDED_APPS_CATEGORY_KEY = "notification_bundle_excluded_apps_list";
+    static final String EXPAND_CATEGORY_KEY = "expand_category";
     static final String ALWAYS_EXPAND_KEY = "always_expand_pref";
     static final String AUTO_EXPAND_KEY = "auto_expand_pref";
     static final String NEVER_EXPAND_KEY = "never_expand_pref";
@@ -67,6 +68,7 @@ public class BundleCombinedPreferenceController extends BasePreferenceController
 
     private @Nullable TwoStatePreference mGlobalPref;
     private @Nullable TwoStatePreference mWorkPref;
+    private @Nullable PreferenceCategory mExpandCategoryPref;
     private @Nullable SelectorWithWidgetPreference mExpandAlwaysPref;
     private @Nullable SelectorWithWidgetPreference mExpandAutoPref;
     private @Nullable SelectorWithWidgetPreference mExpandNeverPref;
@@ -132,6 +134,7 @@ public class BundleCombinedPreferenceController extends BasePreferenceController
             mWorkPref.setOnPreferenceChangeListener(mWorkPrefListener);
         }
 
+        mExpandCategoryPref = category.findPreference(EXPAND_CATEGORY_KEY);
         mExpandAlwaysPref = category.findPreference(ALWAYS_EXPAND_KEY);
         if (mExpandAlwaysPref != null) {
             mExpandAlwaysPref.setOnClickListener(mExpansionListener);
@@ -196,6 +199,16 @@ public class BundleCombinedPreferenceController extends BasePreferenceController
         // if global switch is off hide the whole category
         if (mTypesPrefCategory != null) {
             mTypesPrefCategory.setVisible(isBundlingEnabled);
+            List<NotificationBackend.ClassificationType> classificationTypes =
+                    mBackend.getClassificationTypes(mContext);
+            for (NotificationBackend.ClassificationType type : classificationTypes) {
+                String prefKey = String.valueOf(type.typeId);
+                TwoStatePreference typePref =
+                        mTypesPrefCategory.findPreference(prefKey);
+                if (typePref != null) {
+                    typePref.setChecked(type.enabled);
+                }
+            }
         }
 
         // if global switch is off hide the whole category
@@ -203,6 +216,9 @@ public class BundleCombinedPreferenceController extends BasePreferenceController
             mExcludedAppsPrefCategory.setVisible(isBundlingEnabled);
         }
 
+        if (mExpandCategoryPref != null) {
+            mExpandCategoryPref.setVisible(isBundlingEnabled);
+        }
         if (mExpandNeverPref != null) {
             mExpandNeverPref.setVisible(isBundlingEnabled);
             if (isBundlingEnabled) {

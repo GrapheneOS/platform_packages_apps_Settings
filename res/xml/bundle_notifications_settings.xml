@@ -52,6 +52,7 @@
         </com.android.settingslib.widget.UntitledPreferenceCategory>
 
         <PreferenceCategory
+            android:key="expand_category"
             android:title="@string/notification_bundle_expansion_category_title">
             <com.android.settingslib.widget.SelectorWithWidgetPreference
                 android:key="auto_expand_pref"

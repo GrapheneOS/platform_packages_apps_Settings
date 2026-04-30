@@ -29,6 +29,7 @@ import static com.android.settings.notification.BundleCombinedPreferenceControll
 import static com.android.settings.notification.BundleCombinedPreferenceController.AUTO_EXPAND_KEY;
 import static com.android.settings.notification.BundleCombinedPreferenceController.AUTO_EXPAND_VALUE;
 import static com.android.settings.notification.BundleCombinedPreferenceController.EXCLUDED_APPS_CATEGORY_KEY;
+import static com.android.settings.notification.BundleCombinedPreferenceController.EXPAND_CATEGORY_KEY;
 import static com.android.settings.notification.BundleCombinedPreferenceController.GLOBAL_KEY;
 import static com.android.settings.notification.BundleCombinedPreferenceController.NEVER_EXPAND_KEY;
 import static com.android.settings.notification.BundleCombinedPreferenceController.NEVER_EXPAND_VALUE;
@@ -92,6 +93,7 @@ public class BundleCombinedPreferenceControllerTest {
     private PreferenceScreen mPreferenceScreen;
     private PreferenceCategory mPrefCategory;
     private PreferenceCategory mTypesPrefCategory;
+    private PreferenceCategory mExpandCategoryPref;
     private MainSwitchPreference mGlobalSwitch;
     private SwitchPreferenceCompat mWorkSwitch;
     private SelectorWithWidgetPreference mExpandAlwaysPref;
@@ -122,6 +124,7 @@ public class BundleCombinedPreferenceControllerTest {
         mExpandNeverPref = mPreferenceScreen.findPreference(NEVER_EXPAND_KEY);
         mTypesPrefCategory = mPreferenceScreen.findPreference(TYPE_CATEGORY_KEY);
         mExcludedAppsPrefCategory = mPreferenceScreen.findPreference(EXCLUDED_APPS_CATEGORY_KEY);
+        mExpandCategoryPref = mPreferenceScreen.findPreference(EXPAND_CATEGORY_KEY);
 
         mController.updateState(mPrefCategory);
     }
@@ -244,6 +247,7 @@ public class BundleCombinedPreferenceControllerTest {
         assertThat(mExpandAlwaysPref.isVisible()).isFalse();
         assertThat(mExpandAutoPref.isVisible()).isFalse();
         assertThat(mExpandNeverPref.isVisible()).isFalse();
+        assertThat(mExpandAlwaysPref.isVisible()).isFalse();
     }
 
     @Test
