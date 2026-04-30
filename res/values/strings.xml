@@ -13772,6 +13772,8 @@
     <string name="sim_onboarding_label_sim_title">Label your SIMs</string>
     <!-- Body text of dual sim onboarding's label sim page. [CHAR LIMIT=NONE] -->
     <string name="sim_onboarding_label_sim_msg">You’ll see these labels when making calls, sending texts, and using data, and in Settings</string>
+    <!-- Body text of dual sim onboarding's label sim page when call not supported. [CHAR LIMIT=NONE] -->
+    <string name="sim_onboarding_label_sim_msg_no_call">You’ll see these labels when sending texts, and using data, and in Settings</string>
     <!-- Title of dual sim onboarding's label sim dialog. [CHAR LIMIT=30] -->
     <string name="sim_onboarding_label_sim_dialog_title">SIM label</string>
     <!-- Label text of dual sim onboarding's label sim dialog. [CHAR LIMIT=30] -->
@@ -13784,6 +13786,8 @@
     <string name="sim_onboarding_primary_sim_title">Set your primary SIMs</string>
     <!-- Body text of dual sim onboarding's primary sim page. [CHAR LIMIT=NONE] -->
     <string name="sim_onboarding_primary_sim_msg">Choose which SIMs to use by default for calls, texts, and data</string>
+    <!-- Body text of dual sim onboarding's primary sim page when call not supported. [CHAR LIMIT=NONE] -->
+    <string name="sim_onboarding_primary_sim_msg_no_call">Choose which SIMs to use by default for texts and data</string>
 
     <!-- Title of primary sim at SIMs page. [CHAR LIMIT=30] -->
     <string name="primary_sim_title">Your primary SIMs</string>

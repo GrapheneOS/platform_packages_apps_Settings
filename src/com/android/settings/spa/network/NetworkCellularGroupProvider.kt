@@ -45,6 +45,7 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.android.settings.network.SubscriptionInfoListViewModel
 import com.android.settings.network.telephony.DataSubscriptionRepository
@@ -249,13 +250,15 @@ fun PrimarySimImpl(
         }
     },
 ) {
-    CreatePrimarySimListPreference(
-        stringResource(id = R.string.primary_sim_calls_title),
-        primarySimInfo.callsList,
-        callsSelectedId,
-        ImageVector.vectorResource(R.drawable.ic_phone),
-        actionSetCalls,
-    )
+    if (Utils.isVoiceCapable(context)) {
+        CreatePrimarySimListPreference(
+            stringResource(id = R.string.primary_sim_calls_title),
+            primarySimInfo.callsList,
+            callsSelectedId,
+            ImageVector.vectorResource(R.drawable.ic_phone),
+            actionSetCalls,
+        )
+    }
     CreatePrimarySimListPreference(
         stringResource(id = R.string.primary_sim_texts_title),
         primarySimInfo.smsList,
