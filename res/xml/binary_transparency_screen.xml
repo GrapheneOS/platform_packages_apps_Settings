@@ -35,7 +35,12 @@
 
     <Preference
         android:key="abt_verify_another_device_intro_preference"
-        android:title="@string/abt_verify_another_device_title" />
+        android:title="@string/abt_verify_another_device_title"
+        android:summary="@string/abt_verify_another_device_subtitle">
+        <intent
+            android:targetPackage="com.android.settings"
+            android:targetClass="com.android.settings.binarytransparency.VerifyAnotherDeviceActivity" />
+    </Preference>
 
     <Preference
         android:key="abt_device_information_preference"
