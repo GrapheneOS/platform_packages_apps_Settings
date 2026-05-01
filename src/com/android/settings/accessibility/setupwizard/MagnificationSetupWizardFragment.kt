@@ -45,7 +45,11 @@ class MagnificationSetupWizardFragment : BaseSetupWizardFragment() {
             findItem<TwoTargetItem>(adapter, R.id.magnification_shortcut_in_suw)?.let {
                 put(
                     R.id.magnification_shortcut_in_suw,
-                    MagnificationShortcutTwoTargetItemController.create(context, it),
+                    MagnificationShortcutTwoTargetItemController.create(
+                        context,
+                        it,
+                        childFragmentManager,
+                    ),
                 )
             }
             findItem<SwitchItem>(adapter, R.id.magnify_keyboard_in_suw)?.let {

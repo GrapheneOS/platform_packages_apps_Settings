@@ -168,12 +168,7 @@ class A11yServiceShortcutPreference(
 
                 ENABLE_WARNING_FROM_SHORTCUT_TOGGLE -> {
                     dataStore.setBoolean(key, true)
-                    showShortcutsTutorial(
-                        context,
-                        context.childFragmentManager,
-                        dataStore.getUserShortcutTypes(),
-                        shortcutPreference.context.isInSetupWizard(),
-                    )
+                    showShortcutsTutorial(context.childFragmentManager)
                 }
             }
         } else {
@@ -190,7 +185,7 @@ class A11yServiceShortcutPreference(
 
     companion object {
         const val KEY = "service_shortcut"
-        private const val SERVICE_WARNING_DIALOG_REQUEST_CODE =
+        const val SERVICE_WARNING_DIALOG_REQUEST_CODE =
             "serviceWarningRequestFromA11yServiceShortcut"
     }
 }

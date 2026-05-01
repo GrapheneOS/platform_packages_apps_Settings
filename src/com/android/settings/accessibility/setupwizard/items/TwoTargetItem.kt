@@ -18,12 +18,16 @@ package com.android.settings.accessibility.setupwizard.items
 
 import android.content.Context
 import android.util.AttributeSet
+import android.view.View
 import com.android.settings.R
 import com.google.android.setupcompat.partnerconfig.PartnerConfigHelper
 import com.google.android.setupdesign.items.SwitchItem
 
 /** A custom [SwitchItem] with two target areas divided by a vertical divider. */
 class TwoTargetItem : SwitchItem {
+
+    /** Callback triggered when the item is being bound to a view. */
+    var onBindViewListener: ((View) -> Unit)? = null
 
     constructor() : super()
 
@@ -34,4 +38,9 @@ class TwoTargetItem : SwitchItem {
     }
 
     override fun getDefaultLayoutResource(): Int = R.layout.setup_two_target_item
+
+    override fun onBindView(view: View) {
+        super.onBindView(view)
+        onBindViewListener?.invoke(view)
+    }
 }

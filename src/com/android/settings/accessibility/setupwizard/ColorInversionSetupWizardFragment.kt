@@ -44,7 +44,11 @@ class ColorInversionSetupWizardFragment : BaseSetupWizardFragment() {
             findItem<TwoTargetItem>(adapter, R.id.color_inversion_shortcut_in_suw)?.let {
                 put(
                     R.id.color_inversion_shortcut_in_suw,
-                    ColorInversionShortcutTwoTargetItemController.create(context, it),
+                    ColorInversionShortcutTwoTargetItemController.create(
+                        context,
+                        it,
+                        childFragmentManager,
+                    ),
                 )
             }
             findItem<FooterItem>(adapter, R.id.color_inversion_footer_in_suw)?.let {

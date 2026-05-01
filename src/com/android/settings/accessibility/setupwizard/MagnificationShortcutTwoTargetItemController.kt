@@ -18,6 +18,7 @@ package com.android.settings.accessibility.setupwizard
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import androidx.fragment.app.FragmentManager
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
@@ -30,7 +31,8 @@ class MagnificationShortcutTwoTargetItemController(
     item: TwoTargetItem,
     metadata: AccessibilityShortcutPreference,
     dataStore: KeyValueStore,
-) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore) {
+    fragmentManager: FragmentManager,
+) : BaseShortcutTwoTargetItemController(context, item, metadata, dataStore, fragmentManager) {
 
     override val key = KEY
 
@@ -40,6 +42,7 @@ class MagnificationShortcutTwoTargetItemController(
         fun create(
             context: Context,
             item: TwoTargetItem,
+            fragmentManager: FragmentManager,
         ): MagnificationShortcutTwoTargetItemController {
             val metadata =
                 AccessibilityShortcutPreference(
@@ -56,6 +59,7 @@ class MagnificationShortcutTwoTargetItemController(
                 item,
                 metadata,
                 metadata.storage(context),
+                fragmentManager,
             )
         }
     }
