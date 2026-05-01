@@ -45,7 +45,7 @@ import java.util.Map;
  * Shadow for {@link InputManager} that has accessors for registered {@link
  * InputManager.InputDeviceListener}s.
  */
-@Implements(value = InputManager.class, callThroughByDefault = false)
+@Implements(value = InputManager.class)
 public class ShadowInputManager extends org.robolectric.shadows.ShadowInputManager {
 
     private final List<InputManager.InputDeviceListener> mInputDeviceListeners = new ArrayList<>();
