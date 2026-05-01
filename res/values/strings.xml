@@ -11756,6 +11756,10 @@
     <string name="disabled_by_policy_title_parental_controls">Ask for help</string>
     <!-- Dialog content shown when the user interacts with a restricted setting on a supervised device. [CHAR LIMIT=NONE] -->
     <string name="disabled_by_policy_content_parental_controls">To change this setting, the person who set up controls for your device or account will need to change it for you.</string>
+    <!-- Dialog title shown when an action is blocked due to the restriction on a supervised user. [CHAR LIMIT=50] -->
+    <string name="disabled_by_policy_title_other_user_supervision">Blocked by parental controls</string>
+    <!-- Dialog content shown when an action is blocked due to the restriction on a supervised user. [CHAR LIMIT=NONE] -->
+    <string name="disabled_by_policy_content_other_user_supervision">This setting is currently blocked by parental controls on this device. To change this setting, the person who manages parental controls will need to change it for you.</string>
     <!-- Shown when the user tries to change phone settings that are blocked by their IT admin [CHAR LIMIT=200] -->
     <string name="default_admin_support_msg">For more info, contact your IT admin</string>
     <!-- Shown in dialog to allow user to see more information about the device admin [CHAR LIMIT=30] -->
