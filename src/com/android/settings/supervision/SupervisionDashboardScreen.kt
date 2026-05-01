@@ -220,7 +220,10 @@ open class SupervisionDashboardScreen :
                     R.string.device_supervision_features_title,
                 ) order -100 +=
                     {
-                        if (Flags.enableSupervisionPackageUsageApis()) {
+                        if (
+                            Flags.enableSupervisionPackageUsageApis() &&
+                                Flags.enableSupervisionSettingsSessionUpdates()
+                        ) {
                             +SupervisionManageAllAppsScreen.KEY order 2
                         }
                     }

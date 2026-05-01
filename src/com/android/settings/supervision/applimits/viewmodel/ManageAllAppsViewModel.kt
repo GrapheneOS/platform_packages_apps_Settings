@@ -16,6 +16,7 @@
 
 package com.android.settings.supervision.applimits.viewmodel
 
+import android.app.supervision.PackageUsagePolicy
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
@@ -24,34 +25,51 @@ import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepos
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 /** ViewModel for managing the state of supervision app limits. */
-class SupervisionAppLimitsViewModel(private val repository: SupervisionAppLimitsRepository) :
-    ViewModel() {
+class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsRepository) : ViewModel() {
 
-    private val _installedApps = MutableStateFlow<List<AppItemData>>(emptyList())
     /** List of installed apps on the device. */
+    private val _installedApps = MutableStateFlow<List<AppItemData>>(emptyList())
     val installedApps: StateFlow<List<AppItemData>> = _installedApps.asStateFlow()
+    var selectedPackageName: String? = null
 
     init {
-        loadInstalledApps()
+        viewModelScope.launch { _installedApps.value = repository.loadInstalledApps() }
     }
 
-    private fun loadInstalledApps() {
-        viewModelScope.launch { _installedApps.value = repository.getInstalledApps() }
+    /** Updates the installed apps with the new policy. */
+    fun updateInstalledApps(policy: PackageUsagePolicy) {
+        val packageName = policy.getPackageName()
+        _installedApps.update { list ->
+            list.map { app ->
+                // Only update if the new policy has a higher version number than the current
+                // one to avoid stale policy overrides.
+                if (
+                    app.packageName == packageName &&
+                        (app.policy == null || policy.version > app.policy.version)
+                ) {
+
+                    app.copy(policy = policy)
+                } else {
+                    app
+                }
+            }
+        }
     }
 
     /**
-     * Factory for creating a [SupervisionAppLimitsViewModel] with a constructor that takes a
+     * Factory for creating a [ManageAllAppsViewModel] with a constructor that takes a
      * [SupervisionAppLimitsRepository].
      */
     class Factory(private val repository: SupervisionAppLimitsRepository) :
         ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
-            if (modelClass.isAssignableFrom(SupervisionAppLimitsViewModel::class.java)) {
-                return SupervisionAppLimitsViewModel(repository) as T
+            if (modelClass.isAssignableFrom(ManageAllAppsViewModel::class.java)) {
+                return ManageAllAppsViewModel(repository) as T
             }
             throw IllegalArgumentException("Unknown ViewModel class: $modelClass")
         }

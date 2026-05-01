@@ -18,13 +18,13 @@ package com.android.settings.supervision.applimits.data
 
 import android.app.supervision.PackageUsagePolicy
 import android.graphics.drawable.Drawable
-import java.time.Duration
 import java.time.Instant
 
 /** Data class for an app item. */
 data class AppItemData(
-  val appName: String?,
-  val packageName: String,
-  val icon: Drawable?,
-  val installationTime: Instant,
+    val appName: String?,
+    val packageName: String,
+    val icon: Drawable?,
+    val installationTime: Instant,
+    val policy: PackageUsagePolicy?,
 )
