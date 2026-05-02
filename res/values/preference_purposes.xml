@@ -739,6 +739,7 @@
     <string name="account_detail_screen_parameter_purpose" translatable="false">The account name.</string>
     <string name="accounts_as_user_type_description" translatable="false">The name of an account on the device.</string>
     <!-- Account detail screen end -->
+    <string name="alarms_and_reminders_package_type_description" translatable="false">An installed app that can set alarms and reminders. This includes apps that have requested the SCHEDULE_EXACT_ALARM permission, but have not requested the USE_EXACT_ALARM permission and are not on the battery optimization allowlist.</string>
     <string name="sim_lock_settings_purpose" translatable="false">Allows users to manage the SIM card lock settings, including enabling or disabling the SIM PIN and changing the PIN code.</string>
     <!-- Date and Time Settings screen begin -->
     <string name="date_time_settings_purpose"  translatable="false">Allows users to manage the device\'s date, time, and time zone settings. This includes configuring automatic date, time, and time zone detection; manually setting the date, time, and time zone; configuring if location should be used to determine the time zone; and choosing between 12-hour and 24-hour time formats. Users can also configure whether to receive notifications for time zone changes or upcoming scheduled clock changes, such as Daylight Saving Time.</string>
