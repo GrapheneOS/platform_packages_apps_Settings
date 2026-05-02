@@ -16,31 +16,59 @@
 
 package com.android.settings.supervision.applimits.view
 
-import android.app.Application
+import android.app.Activity.RESULT_OK
 import android.app.settings.SettingsEnums
+import android.app.supervision.PackageUsagePolicy
+import android.app.supervision.Policy
+import android.app.supervision.SupervisionManager
 import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import androidx.activity.result.ActivityResult
+import androidx.activity.result.ActivityResultLauncher
+import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
+import androidx.annotation.VisibleForTesting
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
-import androidx.lifecycle.ViewModelStoreOwner
+import androidx.lifecycle.repeatOnLifecycle
 import androidx.preference.Preference
 import androidx.preference.PreferenceGroup
+import com.android.settings.CatalystFragment
 import com.android.settings.R
 import com.android.settings.core.PreferenceScreenMixin
+import com.android.settings.core.SubSettingLauncher
+import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepositoryImpl
-import com.android.settings.supervision.applimits.viewmodel.SupervisionAppLimitsViewModel
+import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
+import com.android.settingslib.metadata.EXTRA_BINDING_SCREEN_KEY
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.supervision.SupervisionIntentProvider
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 
 /** Screen for managing all apps on the device. (Settings > Parental controls > App limits). */
 @ProvidePreferenceScreen(SupervisionManageAllAppsScreen.KEY)
-open class SupervisionManageAllAppsScreen : PreferenceScreenMixin, PreferenceLifecycleProvider {
+open class SupervisionManageAllAppsScreen :
+    PreferenceScreenMixin, PreferenceLifecycleProvider, Preference.OnPreferenceClickListener {
 
-    private lateinit var viewModel: SupervisionAppLimitsViewModel
+    private lateinit var fragmentViewModel: ManageAllAppsViewModel
+    private lateinit var supervisionCredentialLauncher: ActivityResultLauncher<Intent>
+    private lateinit var lifeCycleContext: PreferenceLifecycleContext
+    private var supervisionManager: SupervisionManager? = null
+
+    private val supervisionListener =
+        object : SupervisionManager.SupervisionListener() {
+            override fun onPolicyChanged(policy: Policy) {
+                if (policy is PackageUsagePolicy) {
+                    fragmentViewModel.updateInstalledApps(policy)
+                }
+            }
+        }
 
     override val key: String = KEY
 
@@ -63,31 +91,111 @@ open class SupervisionManageAllAppsScreen : PreferenceScreenMixin, PreferenceLif
 
     override fun onCreate(context: PreferenceLifecycleContext) {
         if (isContainer(context)) {
+            lifeCycleContext = context
             val appLimitsRepository = createRepository(context)
-            val application = context.applicationContext as Application
-            val factory = SupervisionAppLimitsViewModel.Factory(appLimitsRepository)
-            val viewModelStoreOwner = context.lifecycleOwner as ViewModelStoreOwner
-            viewModel =
-                ViewModelProvider(viewModelStoreOwner, factory)[
-                    SupervisionAppLimitsViewModel::class.java]
+            val factory = ManageAllAppsViewModel.Factory(appLimitsRepository)
+            val fragment = context.lifecycleOwner as CatalystFragment
+            fragmentViewModel =
+                ViewModelProvider(fragment, factory).get(ManageAllAppsViewModel::class.java)
+
+            supervisionCredentialLauncher =
+                context.registerForActivityResult(StartActivityForResult(), ::onConfirmCredentials)
+
+            supervisionManager = context.getSystemService(SupervisionManager::class.java)
+            // Register here instead of onResume()/onStart() to listen to policy changes even when
+            // this fragment is in the backstack after a configuration change (e.g. device
+            // rotation).
+            supervisionManager?.registerSupervisionListener(supervisionListener)
 
             val preferenceGroup = context.findPreference<PreferenceGroup>(INSTALLED_APPS_GROUP)
             preferenceGroup?.let { group ->
                 context.lifecycleScope.launch {
-                    viewModel.installedApps.collect { apps ->
-                        group.removeAll()
-                        apps.forEach { app ->
-                            val pref =
-                                Preference(context).apply {
-                                    title = app.appName
-                                    icon = app.icon
-                                }
-                            group.addPreference(pref)
+                    fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                        fragmentViewModel.installedApps.collect { apps ->
+                            group.removeAll()
+                            val sortedApps =
+                                apps.sortedWith(
+                                    compareBy<AppItemData> {
+                                            it.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED
+                                        }
+                                        .thenBy { it.appName }
+                                )
+                            sortedApps.forEach { app ->
+                                val pref =
+                                    AppLimitPreference(context).apply {
+                                        setAppItemData(app)
+                                        setOnPreferenceClickListener(
+                                            this@SupervisionManageAllAppsScreen
+                                        )
+                                    }
+                                group.addPreference(pref)
+                            }
                         }
                     }
                 }
             }
         }
+    }
+
+    override fun onDestroy(context: PreferenceLifecycleContext) {
+        if (isContainer(context)) {
+            supervisionManager?.unregisterSupervisionListener(supervisionListener)
+        }
+    }
+
+    override fun onActivityResult(
+        context: PreferenceLifecycleContext,
+        requestCode: Int,
+        resultCode: Int,
+        data: Intent?,
+    ): Boolean {
+        if (requestCode != REQUEST_CODE_APP_LIMIT_EDITOR) {
+            return false
+        }
+        if (resultCode == RESULT_OK) {
+            val policy =
+                data?.getParcelableExtra(
+                    SupervisionAppLimitEditorScreen.UPDATED_POLICY_KEY,
+                    PackageUsagePolicy::class.java,
+                )
+
+            if (policy != null) {
+                // Optimistic update
+                fragmentViewModel.updateInstalledApps(policy)
+            }
+        }
+        return true
+    }
+
+    @VisibleForTesting(otherwise = VisibleForTesting.PRIVATE)
+    fun onConfirmCredentials(result: ActivityResult) {
+        if (result.resultCode == RESULT_OK) {
+            val fragment = lifeCycleContext.lifecycleOwner as CatalystFragment
+            fragmentViewModel.selectedPackageName?.let { pkg ->
+                val intent =
+                    SubSettingLauncher(lifeCycleContext)
+                        .setDestination(CatalystFragment::class.java.name)
+                        .setArguments(
+                            Bundle().apply {
+                                putString(
+                                    EXTRA_BINDING_SCREEN_KEY,
+                                    SupervisionAppLimitEditorScreen.KEY,
+                                )
+                                putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, pkg)
+                                putParcelable(
+                                    SupervisionAppLimitEditorScreen.ARG_POLICY,
+                                    fragmentViewModel.installedApps.value
+                                        .firstOrNull { it.packageName == pkg }
+                                        ?.policy,
+                                )
+                            }
+                        )
+                        .setSourceMetricsCategory(getMetricsCategory())
+                        .setResultListener(fragment, REQUEST_CODE_APP_LIMIT_EDITOR)
+                        .launch()
+            }
+        }
+        fragmentViewModel.selectedPackageName = null
     }
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
@@ -98,8 +206,21 @@ open class SupervisionManageAllAppsScreen : PreferenceScreenMixin, PreferenceLif
             ) order 0
         }
 
+    override fun onPreferenceClick(preference: Preference): Boolean {
+        if (preference is AppLimitPreference) {
+            fragmentViewModel.selectedPackageName = preference.key
+            val intent =
+                SupervisionIntentProvider.getConfirmSupervisionCredentialsIntent(lifeCycleContext)
+            if (intent != null) {
+                supervisionCredentialLauncher.launch(intent)
+            }
+        }
+        return true
+    }
+
     companion object {
         const val KEY = "supervision_manage_all_apps"
         internal const val INSTALLED_APPS_GROUP = "installed_apps_group"
+        internal const val REQUEST_CODE_APP_LIMIT_EDITOR = 47392
     }
 }

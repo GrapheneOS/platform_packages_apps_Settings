@@ -1,0 +1,336 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.supervision.applimits.view
+
+import android.app.Activity
+import android.app.settings.SettingsEnums
+import android.app.supervision.PackageUsagePolicy
+import android.app.supervision.flags.Flags
+import android.content.Context
+import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.Drawable
+import android.os.Looper.getMainLooper
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import androidx.lifecycle.ViewModelProvider
+import androidx.preference.SwitchPreferenceCompat
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.CatalystFragment
+import com.android.settings.R
+import com.android.settings.supervision.SupervisionSessionController
+import com.android.settings.supervision.applimits.data.AppItemData
+import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
+import com.android.settings.supervision.applimits.viewmodel.AppLimitEditorViewModel
+import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.widget.IntroPreference
+import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
+import kotlinx.coroutines.test.setMain
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.mockito.Answers.CALLS_REAL_METHODS
+import org.mockito.kotlin.UseConstructor.Companion.withArguments
+import org.mockito.kotlin.anyOrNull
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.eq
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.shadows.androidx.fragment.FragmentController
+
+@ExperimentalCoroutinesApi
+@RunWith(AndroidJUnit4::class)
+class SupervisionAppLimitEditorScreenTest {
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
+    private val mockRepository = mock<SupervisionAppLimitsRepository>()
+    private lateinit var testFragment: CatalystFragment
+    private val context: Context = ApplicationProvider.getApplicationContext()
+    private val testPackageName = "com.android.settings.test"
+    private val testLabel = "testLabel"
+
+    private val preferenceScreenCreator =
+        object : SupervisionAppLimitEditorScreen() {
+            override fun createRepository(context: Context): SupervisionAppLimitsRepository =
+                mockRepository
+        }
+
+    private val mockLifeCycleContext =
+        mock<PreferenceLifecycleContext>(
+            useConstructor = withArguments(context),
+            defaultAnswer = CALLS_REAL_METHODS,
+        )
+
+    private val testDispatcher = UnconfinedTestDispatcher()
+
+    @Before
+    fun setUp() {
+        Dispatchers.setMain(testDispatcher)
+        testFragment = CatalystFragment()
+        FragmentController.of(testFragment).create().start().resume()
+
+        val args =
+            android.os.Bundle().apply {
+                putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                putParcelable(
+                    SupervisionAppLimitEditorScreen.ARG_POLICY,
+                    PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_ALLOWED)
+                        .build(),
+                )
+            }
+        testFragment.arguments = args
+
+        mockLifeCycleContext.stub {
+            on { preferenceScreenKey } doReturn SupervisionAppLimitEditorScreen.KEY
+            on { lifecycleOwner } doReturn testFragment
+            on { lifecycleScope } doReturn TestScope(testDispatcher)
+            on { getSystemService(Context.USER_SERVICE) } doReturn mock()
+        }
+        // Reset the singleton instance to null to ensure that the next call to getInstance will
+        // create a new instance.
+        SupervisionSessionController.instance = null
+    }
+
+    @Test
+    fun key() {
+        assertThat(preferenceScreenCreator.key).isEqualTo(SupervisionAppLimitEditorScreen.KEY)
+    }
+
+    @Test
+    fun getMetricsCategory() {
+        assertThat(preferenceScreenCreator.getMetricsCategory())
+            .isEqualTo(SettingsEnums.SUPERVISION_APP_LIMIT_EDITOR)
+    }
+
+    @Test
+    fun getPurpose() {
+        assertThat(preferenceScreenCreator.purpose)
+            .isEqualTo(R.string.supervision_app_limit_editor_purpose)
+    }
+
+    @Test
+    fun getHighlightMenuKey() {
+        assertThat(preferenceScreenCreator.highlightMenuKey)
+            .isEqualTo(R.string.menu_key_supervision)
+    }
+
+    @Test
+    fun onCreate_updatesIntroPreference() {
+        val testIcon = ColorDrawable(Color.RED)
+        mockInstalledApps(testPackageName, testIcon, testLabel)
+
+        val introPreference = IntroPreference(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<IntroPreference>(SupervisionAppLimitEditorIntroPreference.KEY)
+            } doReturn introPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(introPreference.title).isEqualTo(testLabel)
+        assertThat(introPreference.icon).isEqualTo(testIcon)
+    }
+
+    @Test
+    fun onCreate_restoresPolicyFromArguments() {
+        val restoredPolicy =
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_BLOCKED).build()
+        testFragment.arguments?.putParcelable(
+            SupervisionAppLimitEditorScreen.RESTORED_POLICY_KEY,
+            restoredPolicy,
+        )
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        assertThat(shadowOf(testFragment.requireActivity()).resultCode)
+            .isEqualTo(Activity.RESULT_OK)
+        val resultIntent = shadowOf(testFragment.requireActivity()).resultIntent
+        assertThat(
+                resultIntent?.getParcelableExtra(
+                    SupervisionAppLimitEditorScreen.UPDATED_POLICY_KEY,
+                    PackageUsagePolicy::class.java,
+                )
+            )
+            .isEqualTo(restoredPolicy)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onPause_savesPolicy() {
+        runBlocking {
+            mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+            preferenceScreenCreator.onCreate(mockLifeCycleContext)
+            shadowOf(getMainLooper()).idle()
+
+            val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+            // Subscribe to the flow so it performs mapping
+            val job = launch { viewModel.appItem.collect {} }
+
+            viewModel.updateBlockingPolicy(true) // Set a pending change
+            val pendingPolicy = viewModel.updatedPolicy!!
+
+            // Start a real session to satisfy the active session check
+            val controller = SupervisionSessionController.getInstance(context)
+            controller.startSession(0, SupervisionSessionController.SUPERVISION_AUTH_SESSION_KEY)
+
+            preferenceScreenCreator.onPause(mockLifeCycleContext)
+
+            verify(mockRepository).setPolicy(pendingPolicy)
+            // Verify pending policy is cleared to avoid double-saves
+            assertThat(viewModel.updatedPolicy).isNull()
+
+            job.cancel()
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onResume_finishesIfSessionExpired() {
+        // We don't start a session, so session will be inactive.
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        preferenceScreenCreator.onResume(mockLifeCycleContext)
+
+        assertThat(testFragment.activity?.isFinishing).isTrue()
+    }
+
+    @Test
+    fun onCreate_updatesSwitchPreference_whenAllowed() {
+        mockInstalledApps(
+            testPackageName,
+            ColorDrawable(Color.RED),
+            testLabel,
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_ALLOWED).build(),
+        )
+        val switchPreference = SwitchPreferenceCompat(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(switchPreference.isChecked).isTrue()
+    }
+
+    @Test
+    fun onCreate_updatesSwitchPreference_whenBlocked() {
+        mockInstalledApps(
+            testPackageName,
+            ColorDrawable(Color.RED),
+            testLabel,
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_BLOCKED).build(),
+        )
+        val switchPreference = SwitchPreferenceCompat(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(switchPreference.isChecked).isFalse()
+    }
+
+    @Test
+    fun onCreate_updatesSwitchPreference_whenNull() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, null)
+        val switchPreference = SwitchPreferenceCompat(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(switchPreference.isChecked).isTrue()
+    }
+
+    @Test
+    fun onPreferenceChange_updatesPolicy() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val switchPreference = SwitchPreferenceCompat(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        switchPreference.callChangeListener(false)
+
+        val resultIntent = shadowOf(testFragment.requireActivity()).resultIntent
+        val updatedPolicy =
+            resultIntent?.getParcelableExtra(
+                SupervisionAppLimitEditorScreen.UPDATED_POLICY_KEY,
+                PackageUsagePolicy::class.java,
+            )
+        assertThat(updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_BLOCKED)
+
+        val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+        assertThat(viewModel.updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_BLOCKED)
+    }
+
+    private fun mockInstalledApps(
+        packageName: String,
+        icon: Drawable,
+        appName: String,
+        policy: PackageUsagePolicy? =
+            PackageUsagePolicy.Builder(packageName, PackageUsagePolicy.TYPE_ALLOWED).build(),
+    ) {
+        val app =
+            AppItemData(
+                appName = appName,
+                packageName = packageName,
+                icon = icon,
+                installationTime = java.time.Instant.ofEpochMilli(1000L),
+                policy = policy,
+            )
+        mockRepository.stub {
+            onBlocking { getAppData(eq(testPackageName), anyOrNull()) } doReturn app
+        }
+    }
+}
