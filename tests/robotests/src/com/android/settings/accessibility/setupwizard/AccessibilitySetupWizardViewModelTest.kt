@@ -5,7 +5,7 @@
  * you may not use this file except in compliance with the License.
  * You may obtain a copy of the License at
  *
- *      http://www.android.org/licenses/LICENSE-2.0
+ *      http://www.apache.org/licenses/LICENSE-2.0
  *
  * Unless required by applicable law or agreed to in writing, software
  * distributed under the License is distributed on an "AS IS" BASIS,
@@ -20,6 +20,7 @@ import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.Application
 import android.content.ComponentName
 import com.android.settings.accessibility.data.AccessibilityRepository
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.data.ServiceData
 import com.android.settings.accessibility.setupwizard.data.ServiceDataBuilder
 import com.google.common.truth.Truth.assertThat
@@ -85,6 +86,7 @@ class AccessibilitySetupWizardViewModelTest {
     @After
     fun tearDown() {
         Dispatchers.resetMain()
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
     @Test

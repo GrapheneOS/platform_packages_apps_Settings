@@ -27,6 +27,7 @@ import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityShortcutsTutorial
 import com.android.settings.accessibility.PreferredShortcut
 import com.android.settings.accessibility.PreferredShortcuts
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.android.settings.accessibility.shared.data.AccessibilityShortcutDataStore
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
@@ -91,6 +92,7 @@ class BaseShortcutTwoTargetItemControllerTest {
     @After
     fun tearDown() {
         testScope.cancel()
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
     @Test

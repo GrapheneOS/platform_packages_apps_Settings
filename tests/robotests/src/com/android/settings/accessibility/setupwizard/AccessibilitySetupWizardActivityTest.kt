@@ -29,8 +29,10 @@ import androidx.test.ext.junit.rules.ActivityScenarioRule
 import com.android.settings.R
 import com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS
 import com.android.settings.accessibility.Flags
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.testutils.SystemProperty
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
 import org.junit.AfterClass
 import org.junit.BeforeClass
 import org.junit.Rule
@@ -46,6 +48,11 @@ class AccessibilitySetupWizardActivityTest {
     @get:Rule val setFlagsRule: SetFlagsRule = SetFlagsRule()
     @get:Rule
     val activityScenarioRule = ActivityScenarioRule(AccessibilitySetupWizardActivity::class.java)
+
+    @After
+    fun tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
+    }
 
     @Test
     fun onCreate_loadsDefaultFragment() {
