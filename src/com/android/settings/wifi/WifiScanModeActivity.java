@@ -21,6 +21,7 @@ import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.content.pm.PackageItemInfo;
 import android.net.wifi.WifiManager;
 import android.os.Bundle;
 import android.os.UserManager;
@@ -29,6 +30,7 @@ import android.util.EventLog;
 import android.util.Log;
 import android.view.WindowManager;
 
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
@@ -43,7 +45,7 @@ import com.android.settingslib.wifi.WifiPermissionChecker;
 public class WifiScanModeActivity extends FragmentActivity {
     private static final String TAG = "WifiScanModeActivity";
     private DialogFragment mDialog;
-    @VisibleForTesting String mApp;
+    @VisibleForTesting @Nullable String mApp;
     @VisibleForTesting WifiPermissionChecker mWifiPermissionChecker;
 
     @Override
@@ -78,7 +80,13 @@ public class WifiScanModeActivity extends FragmentActivity {
             mApp = null;
             return;
         }
-        mApp = Utils.getApplicationLabel(getApplicationContext(), packageName).toString();
+        final CharSequence label = Utils.getApplicationLabel(getApplicationContext(), packageName);
+        mApp = (label != null)
+                ? "\u201C" + TextUtils.makeSafeForPresentation(label.toString(),
+                PackageItemInfo.MAX_SAFE_LABEL_LENGTH, 0 /* ellipsizeDip */,
+                TextUtils.SAFE_STRING_FLAG_SINGLE_LINE | PackageItemInfo.SAFE_LABEL_FLAG_TRIM)
+                + "\u201D"
+                : null;
     }
 
     @VisibleForTesting
