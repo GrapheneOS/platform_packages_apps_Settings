@@ -26,7 +26,6 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragment
 import androidx.test.core.app.ApplicationProvider
-import com.android.settings.accessibility.shared.dialogs.DisableAccessibilityServiceDialogFragment
 import com.android.settings.accessibility.textreading.data.BoldTextDataStore
 import com.android.settings.accessibility.textreading.data.DisplaySizeDataStore
 import com.android.settings.accessibility.textreading.data.FontSizeDataStore
@@ -178,8 +177,8 @@ class TextReadingResetDialogTest {
 
     @Test
     fun getMetricsCategory() {
-        assertThat(DisableAccessibilityServiceDialogFragment().metricsCategory)
-            .isEqualTo(SettingsEnums.DIALOG_ACCESSIBILITY_SERVICE_DISABLE)
+        assertThat(TextReadingResetDialog().metricsCategory)
+            .isEqualTo(SettingsEnums.DIALOG_RESET_SETTINGS)
     }
 
     private fun launchDialog(): AlertDialog {
