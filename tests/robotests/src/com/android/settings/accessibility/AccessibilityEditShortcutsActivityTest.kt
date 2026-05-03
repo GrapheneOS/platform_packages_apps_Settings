@@ -26,7 +26,9 @@ import android.provider.Settings
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -40,6 +42,11 @@ class AccessibilityEditShortcutsActivityTest {
     @get:Rule val setFlagsRule: SetFlagsRule = SetFlagsRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
+
+    @After
+    fun tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
+    }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SETUPLIB_IN_A11Y_SETUP_PAGE)

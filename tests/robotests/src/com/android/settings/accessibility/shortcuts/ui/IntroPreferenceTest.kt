@@ -22,9 +22,11 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.REDUCE_BRIGHT_COLORS_COMPONENT_NAME
 import com.android.settings.R
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.shared.utils.FRAMEWORK_ACCESSIBILITY_FEATURE_NAME
 import com.android.settingslib.widget.TopIntroPreference
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -38,6 +40,11 @@ class IntroPreferenceTest {
     @Before
     fun setUp() {
         preference = IntroPreference(emptySet())
+    }
+
+    @After
+    fun tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
     @Test

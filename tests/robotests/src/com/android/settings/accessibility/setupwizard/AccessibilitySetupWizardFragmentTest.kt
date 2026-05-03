@@ -27,6 +27,7 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.accessibility.data.AccessibilityRepository
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.data.ServiceData
 import com.android.settings.accessibility.setupwizard.data.ServiceDataBuilder
 import com.android.settings.testutils.SystemProperty
@@ -37,6 +38,7 @@ import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.MutableStateFlow
+import org.junit.After
 import org.junit.AfterClass
 import org.junit.Before
 import org.junit.BeforeClass
@@ -71,6 +73,11 @@ class AccessibilitySetupWizardFragmentTest {
         mockRepository.stub {
             on { getAccessibilityServiceInfoFlow(any()) } doReturn MutableStateFlow(null)
         }
+    }
+
+    @After
+    fun tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
     @Test

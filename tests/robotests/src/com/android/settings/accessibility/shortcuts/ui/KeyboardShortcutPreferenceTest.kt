@@ -27,11 +27,13 @@ import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
 import com.android.settings.R
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.shared.utils.getAccessibilityFeatureName
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -69,6 +71,11 @@ class KeyboardShortcutPreferenceTest {
                 context = appContext,
                 targets = setOf(MAGNIFICATION_CONTROLLER_NAME),
             )
+    }
+
+    @After
+    fun tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
     @Test
