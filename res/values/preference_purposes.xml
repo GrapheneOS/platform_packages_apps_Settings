@@ -816,6 +816,10 @@
     <string name="app_notifications_allow" translatable="false">Controls whether the app is allowed to post notifications.</string>
     <string name="app_notifications_dot" translatable="false">Controls whether a dot will be shown over the app icon in the home screen if the app has posted notifications.</string>
 
+    <!-- Notifications > History -->
+    <string name="notification_history_screen_purpose" translatable="false">Allows users to see a list of recently dismissed or snoozed notifications, as well as a summary of the notifications received in the last 24 hours.</string>
+    <string name="notification_history_active_purpose" translatable="false">Whether notifications will appear in Notification History. Turning it on will only affect future notifications; turning it off will also clear the history.</string>
+
     <!-- Notifications > Notifications in Lock Screen -->
     <string name="lock_screen_notifications_purpose" translatable="false">Allows users to configure lock screen notification settings, including what content to show and display style.</string>
 
