@@ -40,6 +40,7 @@ import java.util.Locale;
 /**
  * A fragment to include all the settings related to Gesture Navigation mode.
  */
+// LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class GestureNavigationSettingsFragment extends DashboardFragment {
 
@@ -215,3 +216,4 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
             };
 
 }
+// LINT.ThenChange(GestureNavigationSettingsApiScreen.kt)
