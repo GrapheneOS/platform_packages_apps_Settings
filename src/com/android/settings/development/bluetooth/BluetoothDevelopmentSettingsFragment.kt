@@ -136,10 +136,7 @@ class BluetoothDevelopmentSettingsFragment :
             .forEach { it.onHDAudioEnabled(enabled) }
     }
 
-    override fun onSettingChanged() {
-        use(SnoopLogFilterProfileMapPreferenceController::class.java)?.onSettingChanged()
-        use(SnoopLogFilterProfilePbapPreferenceController::class.java)?.onSettingChanged()
-    }
+    override fun onSettingChanged() {}
 
     override fun createPreferenceControllers(context: Context) =
         buildPreferenceControllers(context, settingsLifecycle, this, a2dpConfigStore)
@@ -158,8 +155,6 @@ class BluetoothDevelopmentSettingsFragment :
                 SnoopLogSocketPreferenceController(context),
                 StackLogPreferenceController(context),
                 DefaultLaunchPreferenceController(context, "snoop_logger_filters_dashboard"),
-                SnoopLogFilterProfilePbapPreferenceController(context),
-                SnoopLogFilterProfileMapPreferenceController(context),
                 DeviceNoNamePreferenceController(context),
                 AvrcpVersionPreferenceController(context),
                 MapVersionPreferenceController(context),
