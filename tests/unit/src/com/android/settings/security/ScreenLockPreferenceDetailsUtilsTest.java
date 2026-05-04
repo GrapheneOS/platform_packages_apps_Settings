@@ -41,6 +41,7 @@ import android.content.res.Resources;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.os.storage.StorageManager;
+import android.platform.test.annotations.RequiresFlagsEnabled;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -295,6 +296,7 @@ public class ScreenLockPreferenceDetailsUtilsTest {
     }
 
     @Test
+    @RequiresFlagsEnabled(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getPasswordQualityManagedEnforcingAdmin_passwordQualityUnset_shouldReturnNull() {
         when(mDevicePolicyManager.getPasswordQuality(/* component= */ null, USER_ID)).thenReturn(
                 PASSWORD_QUALITY_UNSPECIFIED);
@@ -304,6 +306,7 @@ public class ScreenLockPreferenceDetailsUtilsTest {
     }
 
     @Test
+    @RequiresFlagsEnabled(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getPasswordQualityManagedEnforcingAdmin_passwordQualityManaged_shouldReturnAdmin() {
         when(mDevicePolicyManager.getPasswordQuality(/* component= */ null, USER_ID)).thenReturn(
                 PASSWORD_QUALITY_MANAGED);
