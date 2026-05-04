@@ -18,7 +18,6 @@ package com.android.settings.notification
 
 import android.Manifest.permission.WRITE_SETTINGS
 import android.provider.Settings
-import com.android.server.notification.Flags as NotificationFlags
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
@@ -37,7 +36,7 @@ class PoliteNotificationsApiScreen :
         purpose = R.string.notification_cooldown_screen_purpose,
     ) {
     init {
-        flag { Flags.catalystMigration26q2() && NotificationFlags.politeNotifications() }
+        flag { Flags.catalystMigration26q2() }
         tags(APP_FUNCTION_NOTIFICATIONS)
         preference(
             key = MAIN_SWITCH_KEY,

@@ -25,7 +25,6 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.server.notification.Flags as NotificationFlags
 import com.android.settings.flags.Flags
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.MissingPermissionException
@@ -51,7 +50,7 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_allFlagsEnabled_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
@@ -63,18 +62,11 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
-    @DisableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
-    fun getScreen_notificationFlagsDisabled_isNull() {
-        assertThat(tester.getScreen()).isNull()
-    }
-
-    @Test
     fun getLaunchIntent_hasIntent() {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
     @Test
-    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun getMainSwitchPreference_defaultOn_returnTrue() {
         Settings.System.putInt(
             context.contentResolver,
@@ -86,7 +78,6 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun getMainSwitchPreference_defaultOff_returnFalse() {
         Settings.System.putInt(
             context.contentResolver,
@@ -98,7 +89,6 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun setMainSwitchPreference_asTrue_returnOn() {
         tester.set(PoliteNotificationsApiScreen.MAIN_SWITCH_KEY, true)
 
@@ -113,7 +103,6 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun setMainSwitchPreference_asFalse_returnOff() {
         tester.set(PoliteNotificationsApiScreen.MAIN_SWITCH_KEY, false)
 
@@ -128,7 +117,6 @@ class PoliteNotificationsApiScreenTest {
     }
 
     @Test
-    @EnableFlags(NotificationFlags.FLAG_POLITE_NOTIFICATIONS)
     fun setMainSwitchPreference_noPermission_throwsException() {
         shadowApplication.denyPermissions(WRITE_SETTINGS)
 
