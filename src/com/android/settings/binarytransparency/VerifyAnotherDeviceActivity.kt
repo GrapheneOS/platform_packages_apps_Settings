@@ -75,5 +75,8 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
         const val SCAN_QR_CODE = 3
         const val PROCESSING = 4
         const val RESULT = 5
+
+        // TODO(b/480983004) - Update the URL to the prod URL once it is available.
+        const val WEB_APP_URL = "https://abt-webapp-186767687372.us-west1.run.app"
     }
 }

@@ -10863,7 +10863,7 @@
     <!-- [CHAR LIMIT=60] Label when build is not Play Protect certified. -->
     <string name="abt_official_certified_android_build_summary_negative">Not certified</string>
     <!-- [CHAR LIMIT=NONE] Explanation for Play Protect certification when build is Play Protect certified. -->
-    <string name="abt_official_certified_android_build_summary_explanation_positive">Certified\n\nThis device passed Android compatibility testing and can securely run apps from Google and the Play Store.</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive">This device passed Android compatibility testing and can securely run apps from Google and the Play Store.</string>
     <!-- [CHAR LIMIT=NONE] Explanation for Play Protect certification when build is not Play Protect certified. -->
     <string name="abt_official_certified_android_build_summary_explanation_negative">This device has not passed Android compatibility testing and may be unsafe.</string>
     <!-- [CHAR LIMIT=60] Title for build prevalence. -->
@@ -10886,16 +10886,6 @@
     <string name="abt_bootloader_locked_summary_explanation_positive">While the bootloader is locked, only official, verified Android builds can be installed on this device.</string>
     <!-- [CHAR LIMIT=NONE] Explanation for bootloader when bootloader is unlocked. -->
     <string name="abt_bootloader_locked_summary_explanation_negative">While the bootloader is unlocked, unofficial and potentially dangerous builds can be installed on this device. To lock the bootloader, follow the instructions from the device manufacturer.</string>
-    <!-- [CHAR LIMIT=60] Title for root access. -->
-    <string name="abt_root_access_title">Root access</string>
-    <!-- [CHAR LIMIT=60] Summary for root access when root access is restricted. -->
-    <string name="abt_root_access_summary_positive">Restricted</string>
-    <!-- [CHAR LIMIT=60] Summary for root access when root access is unrestricted. -->
-    <string name="abt_root_access_summary_negative">Unrestricted</string>
-    <!-- [CHAR LIMIT=NONE] Explanation for root access when root access is restricted. -->
-    <string name="abt_root_access_summary_explanation_positive">Restricted root access limits potential damage that malware can do on the device.</string>
-    <!-- [CHAR LIMIT=NONE] Explanation for root access when root access is unrestricted. -->
-    <string name="abt_root_access_summary_explanation_negative">Unrestricted root access exposes your device to serious security breaches and even potential damage. To restrict root access, follow the instructions from the device manufacturer.</string>
     <!-- [CHAR LIMIT=60] Title for verify with another device. -->
     <string name="abt_verify_another_device_title">Verify with another device</string>
     <!-- [CHAR LIMIT=60] Title for verified boot hash. -->
