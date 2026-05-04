@@ -81,8 +81,10 @@ class CatalystStateGetterExecutorTest {
                 initializer.put("parameterized_screen", mockParameterizedFactory)
                 initializer.put("unparameterized_screen", mockUnparameterizedFactory)
             }
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories =
-            PreferenceScreenRegistry.preferenceScreenMetadataFactories.merge(testFactories)
+        PreferenceScreenRegistry.apiPreferenceScreenFactories =
+            PreferenceScreenRegistry.apiPreferenceScreenFactories.merge(testFactories)
+        PreferenceScreenRegistry.uiPreferenceScreenFactories =
+            PreferenceScreenRegistry.uiPreferenceScreenFactories.merge(testFactories)
     }
 
     @Test
@@ -380,8 +382,11 @@ class CatalystStateGetterExecutorTest {
                 initializer.put("screen1", factory1)
                 initializer.put("screen2", factory2)
             }
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories =
-            PreferenceScreenRegistry.preferenceScreenMetadataFactories.merge(testFactories)
+
+        PreferenceScreenRegistry.apiPreferenceScreenFactories =
+            PreferenceScreenRegistry.apiPreferenceScreenFactories.merge(testFactories)
+        PreferenceScreenRegistry.uiPreferenceScreenFactories =
+            PreferenceScreenRegistry.uiPreferenceScreenFactories.merge(testFactories)
 
         val itemParam1 =
             GenericDocument.Builder<GenericDocument.Builder<*>>(

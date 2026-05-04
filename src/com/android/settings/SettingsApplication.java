@@ -55,6 +55,7 @@ import com.android.settingslib.metadata.PreferenceScreenRegistry;
 import com.android.settingslib.metadata.ProvidePreferenceScreenOptions;
 import com.android.settingslib.preference.PreferenceBindingFactory;
 import com.android.settingslib.spa.framework.common.SpaEnvironmentFactory;
+import com.android.settingslib.metadata.preferencesapi.adapter.ApiAdapterUtils;
 
 import com.google.android.setupcompat.util.WizardManagerHelper;
 
@@ -94,8 +95,17 @@ public class SettingsApplication extends Application {
                     }
             );
             PreferenceScreenRegistry.INSTANCE.setApiContextGenerator(SettingsApiContext::new);
-            PreferenceScreenRegistry.INSTANCE.setPreferenceScreenMetadataFactories(
-                    preferenceScreenFactories());
+
+            FixedArrayMap<String, PreferenceScreenMetadataFactory> factories =
+                    preferenceScreenFactories();
+            PreferenceScreenRegistry.INSTANCE.setUiPreferenceScreenFactories(factories);
+            if (com.android.settingslib.catalyst.flags.Flags.settingsCatalystInfraUpdate26q4()) {
+                PreferenceScreenRegistry.INSTANCE.setApiPreferenceScreenFactories(
+                        ApiAdapterUtils.wrapFactories(factories));
+            } else {
+                PreferenceScreenRegistry.INSTANCE.setApiPreferenceScreenFactories(factories);
+            }
+
             PreferenceScreenRegistry.INSTANCE.setPreferenceUiActionMetricsLogger(
                     new SettingsMetricsLogger(this));
             PreferenceBindingFactory.setDefaultFactory(new SettingsPreferenceBindingFactory());

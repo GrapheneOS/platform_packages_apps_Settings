@@ -307,15 +307,16 @@ class SettingsLaunchpadActivityTest {
         fakeStaticSpaApiFactory = PreferenceScreenMetadataFactory { FakeStaticSpaScreen() }
         fakeCustomIntentFactory = PreferenceScreenMetadataFactory { FakeCustomIntentScreen() }
 
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories =
-            FixedArrayMap(6) {
-                it.put(API_SCREEN_KEY, fakeApiFactory)
-                it.put(API_SCREEN_WITH_PERMISSIONS_KEY, fakeApiWithPermissionsFactory)
-                it.put(CUSTOM_INTENT_SCREEN_KEY, fakeCustomIntentFactory)
-                it.put(DYNAMIC_SPA_SCREEN_KEY, fakeDynamicSpaApiFactory)
-                it.put(STATIC_SPA_SCREEN_KEY, fakeStaticSpaApiFactory)
-                it.put(TEST_SCREEN_KEY, fakeFactory)
-            }
+        val factories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(6) {
+            it.put(API_SCREEN_KEY, fakeApiFactory)
+            it.put(API_SCREEN_WITH_PERMISSIONS_KEY, fakeApiWithPermissionsFactory)
+            it.put(CUSTOM_INTENT_SCREEN_KEY, fakeCustomIntentFactory)
+            it.put(DYNAMIC_SPA_SCREEN_KEY, fakeDynamicSpaApiFactory)
+            it.put(STATIC_SPA_SCREEN_KEY, fakeStaticSpaApiFactory)
+            it.put(TEST_SCREEN_KEY, fakeFactory)
+        }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
     }
 
     @After
@@ -816,12 +817,13 @@ class SettingsLaunchpadActivityTest {
     @Test
     fun onCreate_unexpectedException_shouldNotCrashAndFinish() {
         val crashScreenKey = "crash_screen_key"
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories =
-            FixedArrayMap(1) {
-                it.put(crashScreenKey, PreferenceScreenMetadataFactory {
-                    throw RuntimeException("Simulated unexpected exception")
-                })
-            }
+        val factories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) {
+            it.put(crashScreenKey, PreferenceScreenMetadataFactory {
+                throw RuntimeException("Simulated unexpected exception")
+            })
+        }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
 
         val intent =
             Intent(context, SettingsLaunchpadActivity::class.java).apply {

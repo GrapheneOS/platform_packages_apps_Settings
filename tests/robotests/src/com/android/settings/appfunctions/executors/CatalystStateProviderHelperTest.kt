@@ -32,6 +32,7 @@ import com.android.settingslib.metadata.KEY_PACKAGE_NAME
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceScreenMetadata
+import com.android.settingslib.metadata.PreferenceScreenMetadataFactory
 import com.android.settingslib.metadata.PreferenceScreenMetadataParameterizedFactory
 import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.ValidatedKeyParameters
@@ -256,9 +257,11 @@ class CatalystStateProviderHelperTest {
             override fun create(context: Context) = createWithKeyParameters(context, mock())
         }
 
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories = FixedArrayMap(1) {
-            it.put(screenKey, factory)
+        val testFactories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) { test ->
+            test.put(screenKey, factory)
         }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = testFactories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = testFactories
 
         val result = getEnabledPreferencesHierarchy(
             config = config,
@@ -310,9 +313,11 @@ class CatalystStateProviderHelperTest {
             override fun create(context: Context) = create(context, Bundle.EMPTY)
         }
 
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories = FixedArrayMap(1) {
-            it.put(screenKey, factory)
+        val testFactories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) { test ->
+            test.put(screenKey, factory)
         }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = testFactories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = testFactories
 
         val result = getEnabledPreferencesHierarchy(
             config = config,
@@ -370,9 +375,11 @@ class CatalystStateProviderHelperTest {
             override fun create(context: Context) = createWithKeyParameters(context, mock())
         }
 
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories = FixedArrayMap(1) {
-            it.put(screenKey, factory)
+        val testFactories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) { test ->
+            test.put(screenKey, factory)
         }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = testFactories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = testFactories
 
         val result = getEnabledPreferencesHierarchy(
             config = config,

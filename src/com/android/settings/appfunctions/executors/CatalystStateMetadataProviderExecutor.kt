@@ -159,7 +159,7 @@ class CatalystStateMetadataProviderExecutor(
                                                         } else {
                                                             val factory =
                                                                 PreferenceScreenRegistry
-                                                                    .preferenceScreenMetadataFactories[
+                                                                    .apiPreferenceScreenFactories[
                                                                         screenKey]
                                                             val isParameterized =
                                                                 factory is
