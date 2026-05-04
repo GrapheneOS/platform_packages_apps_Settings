@@ -538,7 +538,7 @@
     <string name="credentials_install_summary" product="default" msgid="879796378361350092">"Installera certifikat från SD-kort"</string>
     <string name="credentials_install_summary" product="desktop" msgid="8585932964626513863">"Installera certifikat från lagringsenhet"</string>
     <string name="really_remove_account_message" product="tablet" msgid="5134483498496943623">"Om du tar bort kontot tar du också bort alla meddelanden, kontakter och andra data från surfplattan!"</string>
-    <string name="really_remove_account_message" product="default" msgid="6681864753604250818">"Om du tar bort kontot tar du också bort alla meddelanden, kontakter och andra data från mobilen!"</string>
+    <string name="really_remove_account_message" product="default" msgid="6681864753604250818">"Om du tar bort kontot tar du också bort alla meddelanden, kontakter och annan data från telefonen!"</string>
     <string name="really_remove_account_message" product="device" msgid="1482438683708606820">"Om du tar bort kontot tar du också bort alla meddelanden, kontakter och andra data från enheten."</string>
     <string name="really_remove_account_message" product="desktop" msgid="1482438683708606820">"Om du tar bort kontot tar du också bort alla meddelanden, kontakter och andra data från enheten."</string>
     <string name="data_usage_auto_sync_on_dialog" product="tablet" msgid="7137933271689383781">"Alla kontoändringar som görs på webben kopieras automatiskt till surfplattan.\n\nFör vissa konton kopieras även alla ändringar som görs på surfplattan automatiskt till webben. Google-konton fungerar på det sättet."</string>
