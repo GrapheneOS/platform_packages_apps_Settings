@@ -221,6 +221,26 @@ class NetworkPolicyRepositoryTest {
         assertThat(networkPolicy.limitBytes).isEqualTo(NetworkPolicy.LIMIT_DISABLED)
     }
 
+    @Test
+    fun getDataLimitSummary_limitBytesPositive_returnsLimitSummary() = runTest {
+        networkPolicy = createNetworkPolicy(limitBytes = DEFAULT_LIMIT_BYTES)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        val limit = repository.getDataLimitSummary(SUB_ID)
+
+        assertThat(limit).isEqualTo("5.00 GB")
+    }
+
+    @Test
+    fun getDataLimitSummary_limitDisabled_returnsEmptyString() = runTest {
+        networkPolicy = createNetworkPolicy(limitBytes = NetworkPolicy.LIMIT_DISABLED)
+        mockNetworkPolicyManager.stub { on { networkPolicies } doReturn arrayOf(networkPolicy) }
+
+        val limit = repository.getDataLimitSummary(SUB_ID)
+
+        assertThat(limit).isEqualTo("")
+    }
+
     companion object {
         private const val SUB_ID = 1
         private const val SUBSCRIBER_ID = "mcc_mnc"

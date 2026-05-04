@@ -122,6 +122,19 @@ class BillingCycleScreenApi :
                 }
             }
         }
+
+        preference(DATA_LIMIT_SUMMARY_KEY, R.string.data_limit_summary_purpose, AnyString) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute {
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.getDataLimitSummary(subId)
+                }
+            }
+        }
     }
 
     companion object {
@@ -131,6 +144,7 @@ class BillingCycleScreenApi :
         const val DATA_WARNING_SWITCH_KEY = "data_warning_switch"
         const val DATA_WARNING_LIMIT_KEY = "data_warning_limit"
         const val DATA_LIMIT_SWITCH_KEY = "data_limit_switch"
+        const val DATA_LIMIT_SUMMARY_KEY = "data_limit_summary"
         val SUBSCRIBER_ID_PERMISSIONS = allOf(Manifest.permission.READ_PHONE_STATE)
     }
 }
