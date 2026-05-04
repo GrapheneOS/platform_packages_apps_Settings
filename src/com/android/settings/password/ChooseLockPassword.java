@@ -1234,6 +1234,9 @@ public class ChooseLockPassword extends SettingsActivity {
                 return;
             }
             mLayout.setHeaderText(text);
+            if (getActivity() != null) {
+                getActivity().setTitle(text);
+            }
         }
 
         private Drawable getIcon() {
