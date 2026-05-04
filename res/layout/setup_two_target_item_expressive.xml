@@ -41,6 +41,8 @@
         android:layout_height="wrap_content"
         android:layout_marginBottom="@dimen/sud_items_padding_bottom_extra"
         android:layout_weight="1"
+        android:layout_gravity="center_vertical"
+        android:gravity="center_vertical"
         android:orientation="vertical">
 
         <com.google.android.setupdesign.view.RichTextView
