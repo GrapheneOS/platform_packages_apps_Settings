@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Poverilnice za <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Način EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Preverjanje pristnosti v fazi 2"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Samodejno"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Overjeno potrdilo"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Najnižja različica protokola TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Stanje spletnega potrdila"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Nedavne aplikacije"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Obvestila"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Hitre nastavitve"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Opomba"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Vklop/izklop ogleda namizja"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Izberite bližnjico za <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"spodnji levi kot"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{S prstom povlecite navzdol z vrha zaslona. Ta bližnjica bo na voljo po dokončani nastavitvi naprave.}one{Z # prstom povlecite navzdol z vrha zaslona. Ta bližnjica bo na voljo po dokončani nastavitvi naprave.}two{Z # prstoma povlecite navzdol z vrha zaslona. Ta bližnjica bo na voljo po dokončani nastavitvi naprave.}few{S # prsti povlecite navzdol z vrha zaslona. Ta bližnjica bo na voljo po dokončani nastavitvi naprave.}other{S # prsti povlecite navzdol z vrha zaslona. Ta bližnjica bo na voljo po dokončani nastavitvi naprave.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tipka v zgornji vrstici"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Pritisnite tipko za dostopnost v zgornji vrstici tipkovnice"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"tipka v zgornji vrstici"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Hitre nastavitve"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tipki za glasnost"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tipki za glasnost"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Zadnja polna napolnjenost"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Polno napolnjena naprava deluje približno"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Preostali čas delovanja baterije je približen in se lahko spremeni glede na uporabo naprave."</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>⁠"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Poraba baterije"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Brez uporabe od zadnje polne napolnjenosti"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Ni bilo uporabe v zadnjih 24 urah."</string>
@@ -4426,7 +4424,7 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ne zdaj"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Preberite več o napredni zaščiti pomnilnika."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Preverjanje operacijskega sistema Android"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Preverjanje varnosti delovne različice v napravi"</string>
+    <string name="binary_transparency_summary" msgid="4450501576319304114">"Preverjanje varnosti različice v napravi"</string>
     <string name="keywords_binary_transparency" msgid="1169074731039245552">"preverjanje, preglednost, binarni program"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Preverjanje operacijskega sistema Android preveri, ali naprava uporablja uradno in varno različico Androida.\n\nZa dodatno varnost lahko za neodvisno preverjanje uporabite zaupanja vredno drugo napravo."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Podatki niso na voljo."</string>
@@ -4435,16 +4433,16 @@
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ni potrjena"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Potrjena\n\nTa naprava je uspešno opravila preizkus združljivosti z Androidom in lahko varno izvaja aplikacije iz Googla in Trgovine Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Ta naprava ni uspešno opravila preizkusa združljivosti z Androidom in morda ni varna."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Razširjenost delovne različice"</string>
+    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Razširjenost različice"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko razširjena"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Manj pogosta"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ta delovna različica je trenutno nameščena v velikem številu naprav Android. Široko razširjene delovne različice so preverjene in pri njih obstaja manjša verjetnost, da jih je kdo spreminjal."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ta delovna različica je na voljo samo v majhnem številu naprav iste vrste kot vaša naprava. Pri manj pogostih delovnih različicah obstaja večja verjetnost, da niso varne. To težavo boste morda odpravili, če boste posodobili napravo."</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ta različica je trenutno nameščena v velikem številu naprav Android. Široko razširjene različice so preverjene in pri njih obstaja manjša verjetnost, da jih je kdo spreminjal."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ta različica je na voljo samo v majhnem številu naprav iste vrste kot vaša naprava. Pri manj pogostih različicah obstaja večja verjetnost, da niso varne. To težavo boste morda odpravili, če boste posodobili napravo."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Zagonski nalagalnik"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zaklenjeno"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odklenjeno"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Ko je zagonski nalagalnik zaklenjen, je v tej napravi mogoče namestiti samo uradne, preverjene delovne različice Androida."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Ko je zagonski nalagalnik odklenjen, je v tej napravi mogoče namestiti neuradne in potencialno nevarne delovne različice. Če želite zakleniti zagonski nalagalnik, upoštevajte navodila proizvajalca naprave."</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Ko je zagonski nalagalnik zaklenjen, je v tej napravi mogoče namestiti samo uradne, preverjene različice Androida."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Ko je zagonski nalagalnik odklenjen, je v tej napravi mogoče namestiti neuradne in potencialno nevarne različice. Če želite zakleniti zagonski nalagalnik, upoštevajte navodila proizvajalca naprave."</string>
     <string name="abt_root_access_title" msgid="5289174575393438219">"Skrbniški dostop"</string>
     <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Omejen"</string>
     <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neomejen"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neomejen skrbniški dostop napravo izpostavlja resnim varnostnim vdorom in celo morebitnim poškodbam. Če želite omejiti skrbniški dostop, upoštevajte navodila proizvajalca naprave."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Preverjanje z drugo napravo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Zgoščena vrednost preverjanja ob zagonu"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ta delovni profil upravlja:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Upravlja: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Privzeto odpiranje"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Tukaj so prikazane aplikacije, za katere ste v dovoljenjih izbrali &lt;strong&gt;Vedno dovoli&lt;/strong&gt;. Aplikacije, ki ste jih dovolili &lt;strong&gt;Samo tokrat&lt;/strong&gt; ali jih niste dovolili, niso prikazane."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Če ne dovolite avtomatizacije zaslona, bo aplikacija <xliff:g id="ID_1">%1$s</xliff:g> morda še vedno lahko na druge načine komunicirala z aplikacijami, ki so povezane s storitvijo <xliff:g id="ID_2">%1$s</xliff:g>."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Ko na tem zaslonu odstranite aplikacijo, bo aplikacija <xliff:g id="ID_1">%1$s</xliff:g> morda še vedno lahko na druge načine komunicirala z aplikacijami, ki so povezane s storitvijo <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Aplikacija <xliff:g id="ID_1">%1$s</xliff:g> bo morda še vedno lahko na druge načine komunicirala z aplikacijo, ki je povezana s storitvijo <xliff:g id="ID_2">%1$s</xliff:g>, tudi če tega ne dovolite pri avtomatizaciji zaslona."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Aplikacijam dovolite, da vam pomagajo dokončati opravila z interakcijo z vsebino na zaslonu drugih aplikacij"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Aplikacijam dovolite, da si ogledajo vsebino na zaslonu in komunicirajo z njo, da vam pomagajo dokončati opravila"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vedno vprašaj"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikacija je bila odstranjena"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Vse aplikacije so bile odstranjene"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Nastavitve pomočnika"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Več možnosti"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Ponastavi vse aplikacije"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Vedno dovoljeno"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ni dovoljeno"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Avtomatiziranje aplikacije <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"Aplikacija <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> si lahko ogleda vsebino na zaslonu aplikacije <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> in komunicira z njo, da vam pomaga dokončati opravila."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"Aplikacija <xliff:g id="ID_1">%1$s</xliff:g> bo morda še vedno lahko na druge načine komunicirala z aplikacijo <xliff:g id="ID_2">%2$s</xliff:g>, tudi če tega ne dovolite pri avtomatizaciji zaslona."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Ena dovoljena aplikacija}one{# dovoljena aplikacija}two{# dovoljeni aplikaciji}few{# dovoljene aplikacije}other{# dovoljenih aplikacij}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Ena dovoljena aplikacija}one{# dovoljena aplikacija}two{# dovoljeni aplikaciji}few{# dovoljene aplikacije}other{# dovoljenih aplikacij}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nobena aplikacija nima dovoljenja"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nobena aplikacija nima dovoljenja"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Odstrani vse aplikacije"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Privzeti digitalni pomočnik"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ne more uporabljati avtomatizacije zaslona"</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Potrebuješ starša"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Prosi za pomoč"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Če želiš spremeniti to nastavitev, jo mora spremeniti oseba, ki je nastavila nadzor za tvojo napravo ali račun."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Za več informacij se obrnite na skrbnika za IT."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Več podrobnosti"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Skrbnik lahko nadzira in upravlja aplikacije ter podatke, povezane s tem delovnim profilom, vključno z nastavitvami, dovoljenji, dostopom za podjetje, omrežno dejavnostjo in podatki o lokaciji naprave."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Izberite nastavitev mobilnega omrežja, ki omogoča uporabo več kartic SIM v tej napravi."</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Dodajanje oznak karticam SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Te oznake bodo prikazane med klici, pošiljanjem sporočil SMS in prenosom podatkov ter v nastavitvah."</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Oznaka kartice SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Oznaka"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Izbira kartic SIM za uporabo"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Uporabljate lahko dve kartici SIM hkrati."</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Nastavitev glavnih kartic SIM"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Izberite, katere kartice SIM naj bodo privzeto uporabljene za klice, sporočila in prenos podatkov."</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Vaše glavne kartice SIM"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Klici"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Sporočila SMS"</string>
@@ -6143,6 +6194,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Vsaka trgovina vsebino ocenjuje drugače. Kategorija vsebine aplikacije se lahko razlikuje med trgovinami."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtriranje aplikacij po kategorijah vsebine"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Omejitve uporabe aplikacij"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtri spletne vsebine"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"filtri spletnih mest, blokiranje spletnih mest, filtri v brskalniku, blokiranje eksplicitnih spletnih mest, filtriranje spletnih mest, blokiranje rezultatov iskanja, filtriranje eksplicitnih rezultatov iskanja, omejitve vsebine"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Spletna mesta"</string>

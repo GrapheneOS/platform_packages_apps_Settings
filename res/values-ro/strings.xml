@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Date de conectare la <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Metodă EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Autentificare faza 2"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automat"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Certificat CA"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Versiunea TLS minimă"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Starea certificatelor online"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Aplicații recente"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificări"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Setări rapide"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Notă"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Afișează / ascunde desktopul"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Alege o comandă rapidă pentru <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"colțul din stânga jos"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Trimite feedback"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Care este gradul tău de mulțumire față de mărire?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Răspunde la sondaj"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Controlat de administrator"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Aplicații descărcate"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Experimentale"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Semnalări ale funcției"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Glisează în jos din partea de sus a ecranului. Această comandă rapidă va fi disponibilă după ce finalizezi configurarea dispozitivului.}few{Glisează în jos cu # degete din partea de sus a ecranului. Această comandă rapidă va fi disponibilă după ce finalizezi configurarea dispozitivului.}other{Glisează în jos cu # degete din partea de sus a ecranului. Această comandă rapidă va fi disponibilă după ce finalizezi configurarea dispozitivului.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tasta de pe rândul de sus"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Apasă tasta de accesibilitate de pe rândul de sus al tastaturii"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"tasta de pe rândul de sus"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Setări rapide"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Butoane de volum"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"butoane de volum"</string>
@@ -2573,7 +2571,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Află mai multe despre butonul de accesibilitate și gest"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Folosirea butonului de accesibilitate. Gestul nu este disponibil în cazul navigării cu 3 butoane."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Accesează rapid funcțiile de accesibilitate"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&amp;gtPentru a începe&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Accesează setările de accesibilitate&lt;br/&gt; {1,number,integer}. Selectează o funcție și atinge comanda rapidă&lt;br/&gt; {2,number,integer}. Alege butonul pentru a accesa funcția&lt;br/&gt;"</string>
+    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;Pentru a începe&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Accesează setările de accesibilitate&lt;br/&gt; {1,number,integer}. Selectează o funcție și atinge comanda rapidă&lt;br/&gt; {2,number,integer}. Alege butonul pentru a accesa funcția&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Locație"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Se afișează peste alte aplicații"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Bară de navigare"</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Ultima încărcare completă"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Încărcarea completă durează aproximativ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Autonomia rămasă a bateriei este aproximativă și se poate modifica în funcție de utilizare"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Utilizarea bateriei"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nu a fost folosită de la ultima încărcare completă"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nu a fost folosită în ultimele 24 h"</string>
@@ -4454,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Accesul root nerestricționat expune dispozitivul la încălcări grave ale securității și chiar la deteriorare. Pentru a restricționa accesul root, urmează instrucțiunile producătorului dispozitivului."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Confirmă cu alt dispozitiv"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valoare hash pentru pornirea verificată"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Acest profil de serviciu este gestionat de:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gestionat de <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Deschide în mod prestabilit"</string>
@@ -4664,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aplicațiile pentru care ai ales &lt;strong&gt;Permite întotdeauna&lt;/strong&gt; în permisiuni sunt afișate aici. Nu se afișează aplicațiile cărora le-ai acordat permisiunea &lt;strong&gt;Doar de data aceasta&lt;/strong&amp;gt sau cărora nu le-ai acordat permisiunea."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Dacă nu permiți automatizarea ecranului, <xliff:g id="ID_1">%1$s</xliff:g> poate interacționa în continuare cu aplicațiile conectate la <xliff:g id="ID_2">%1$s</xliff:g> în alte moduri"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Când elimini o aplicație de pe acest ecran, <xliff:g id="ID_1">%1$s</xliff:g> poate interacționa în continuare cu aplicațiile conectate la <xliff:g id="ID_2">%1$s</xliff:g> în alte moduri."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> poate interacționa în continuare cu o aplicație conectată la <xliff:g id="ID_2">%1$s</xliff:g> în alte moduri, chiar dacă nu permiți automatizarea ecranului."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Permite aplicațiilor să te ajute să finalizezi activități interacționând cu conținutul de pe ecran al altor aplicații."</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Permite aplicațiilor să vadă conținutul de pe ecran și să interacționeze cu acesta pentru a te ajuta să finalizezi activități."</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Întreabă de fiecare dată"</string>
@@ -4675,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplicația a fost eliminată"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Toate aplicațiile au fost eliminate"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Setări pentru asistent"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Mai multe opțiuni"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Resetează toate aplicațiile"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Permis întotdeauna"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nepermis"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Se automatizează <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> poate să vadă conținutul de pe ecran din <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> și să interacționeze cu acesta pentru a te ajuta să finalizezi activități."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> poate interacționa în continuare cu <xliff:g id="ID_2">%2$s</xliff:g> în alte moduri, chiar dacă nu permiți automatizarea ecranului."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{O aplicație permisă}few{# aplicații permise}other{# de aplicații permise}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{O aplicație permisă}few{# aplicații permise}other{# de aplicații permise}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nicio aplicație permisă"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nu este permisă nicio aplicație"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Elimină toate aplicațiile"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Asistentul digital prestabilit"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nu poate folosi automatizarea ecranului"</string>
@@ -4739,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Acord parental necesar"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Solicită ajutor"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Dacă dorești să modifici setarea, persoana care a configurat opțiunile de control pentru dispozitivul sau contul tău va trebui să o modifice pentru tine."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Pentru mai multe informații, contactează administratorul IT"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Mai multe detalii"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administratorul poate să monitorizeze și să gestioneze aplicațiile și datele asociate profilului de serviciu, inclusiv setările, permisiunile, accesul la nivelul companiei, activitatea în rețea și informațiile despre locația dispozitivului."</string>
@@ -5470,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Setează preferințele privind rețeaua mobilă pentru a folosi mai multe carduri SIM pe acest dispozitiv"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Etichetează-ți cardurile SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Vei vedea aceste etichete când apelezi, trimiți mesaje și folosești date, precum și în Setări"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Etichetă SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etichetă"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Selectează cardurile SIM"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Poți folosi două carduri SIM în același timp"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Setează cardurile SIM principale"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Alege ce carduri SIM folosești în mod prestabilit pentru apeluri, mesaje și date"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Cardurile SIM principale"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Apeluri"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Mesaje text"</string>
@@ -6144,6 +6193,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Fiecare magazin evaluează diferit conținutul. Evaluarea unei aplicații poate varia în funcție de magazin."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrează aplicațiile după evaluările conținutului"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limitele pentru aplicații"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtre de conținut web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtre pentru site-uri, Blochează site-uri, Filtre pentru browser, Blochează site-urile cu conținut explicit, Filtrează site-urile, Blochează rezultatele căutării, Filtrează rezultatele explicite ale căutării, restricții de conținut"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Site-uri"</string>

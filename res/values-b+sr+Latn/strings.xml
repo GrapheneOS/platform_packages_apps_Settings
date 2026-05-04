@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Akreditiv za <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP metod"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Potvrda identiteta druge faze"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automatski"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA sertifikat"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimalna TLS verzija"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Status onlajn sertifikata"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Nedavne aplikacije"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Obaveštenja"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Brza podešavanja"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Napomena"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Prikaži/sakrij računar"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Odaberite prečicu za <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"donji levi ugao"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Prevucite nadole od vrha ekrana. Ova prečica će biti dostupna kada završite sa podešavanjem uređaja.}one{Prevucite nadole od vrha ekrana pomoću # prsta. Ova prečica će biti dostupna kada završite sa podešavanjem uređaja.}few{Prevucite nadole od vrha ekrana pomoću # prsta. Ova prečica će biti dostupna kada završite sa podešavanjem uređaja.}other{Prevucite nadole od vrha ekrana pomoću # prstiju. Ova prečica će biti dostupna kada završite sa podešavanjem uređaja.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Ključ gornjeg reda"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Pritisnite taster za pristupačnost u gornjem redu tastature"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"taster u gornjem redu"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Brza podešavanja"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tasteri za jačinu zvuka"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tasteri za jačinu zvuka"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Poslednje potpuno punjenje"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Puna baterija traje oko"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Preostalo trajanje baterije je približno i može da se menja u zavisnosti od načina korišćenja"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Potrošnja baterije"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nije bilo korišćenja od poslednjeg potpunog punjenja"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nema korišćenja u poslednja 24 sata"</string>
@@ -4445,13 +4443,31 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Otključan"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Dok je pokretački program zaključan, na ovaj uređaj mogu da se instaliraju samo zvanične i verifikovane Android verzije."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Dok je pokretački program otključan, na ovaj uređaj mogu da se instaliraju nezvanične i potencijalno opasne verzije. Da biste zaključali pokretački program, pratite uputstva proizvođača uređaja."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Pristup rutovanju"</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"Pristup osnovnom nivou"</string>
     <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Ograničen"</string>
     <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neograničen"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ograničen pristup rutovanju smanjuje potencijalnu štetu koju malver može da nanese uređaju."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neograničen pristup rutovanju izlaže uređaj ozbiljnim bezbednosnim propustima, pa čak i potencijalnom oštećenju. Da biste ograničili pristup rutovanju, pratite uputstva proizvođača uređaja."</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ograničen pristup osnovnom nivou smanjuje potencijalnu štetu koju malver može da nanese uređaju."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neograničen pristup osnovnom nivou izlaže uređaj ozbiljnim bezbednosnim propustima, pa čak i potencijalnom oštećenju. Da biste ograničili pristup osnovnom nivou, pratite uputstva proizvođača uređaja."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifikujte pomoću drugog uređaja"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Heš verifikovanog pokretanja"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Autentičnost verzije Android-a možete dodatno da proverite pomoću drugog pouzdanog uređaja."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Šta vam treba"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Drugi uređaj sa pregledačem"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Koristite pouzdani računar, tablet ili telefon."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Na drugom uređaju otvorite URL koji će se prikazati na sledećem ekranu."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Skenirajte ovim uređajem QR kôd koji će se prikazati na drugom uređaju."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Uverite se da su informacije na oba ekrana potpuno iste."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Spreman/na sam"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Idite na ovu veb-adresu pomoću drugog uređaja"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Pomoću drugog uređaja skenirajte ovaj QR kôd ili unesite veb-adresu navedenu u nastavku. Pratite uputstva, a zatim se vratite ovde da biste nastavili."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Proverite da li ste na pravoj veb-adresi"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Skenirajte QR kôd na drugom uređaju"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Ovim se drugom uređaju šalju jedinstveni podaci uređaja, poznati kao identifikatori, radi verifikacije."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Šalju se informacije o uređaju…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Ovo može da potraje nekoliko trenutaka"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifikacija je završena"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Uporedite podatke o uređaju u nastavku sa podacima na drugom uređaju da biste se uverili da su isti."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ako se podaci na uređajima ne podudaraju, ovaj uređaj možda koristi nebezbednu verziju Android-a koja nosi bezbednosne rizike."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ovim poslovnim profilom upravlja:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Upravlja <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Podrazumevano otvaraj"</string>
@@ -4662,6 +4678,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ovde se prikazuju aplikacije za koje ste odabrali &lt;strong&gt;Uvek dozvoli&lt;/strong&gt; u dozvolama. Aplikacije koje ste dozvolili &lt;strong&gt;Samo ovaj put&lt;/strong&gt; ili niste dozvolili se ne prikazuju."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ako ne dozvolite automatizaciju ekrana, <xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa aplikacijama koje su povezane sa aplikacijom <xliff:g id="ID_2">%1$s</xliff:g> na druge načine."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kada uklonite aplikaciju na ovom ekranu, <xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa aplikacijama koje su povezane sa aplikacijom <xliff:g id="ID_2">%1$s</xliff:g> na druge načine."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa aplikacijom koja je povezana sa aplikacijom <xliff:g id="ID_2">%1$s</xliff:g> na druge načine, čak i ako joj ne dozvolite automatizaciju ekrana."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Dozvolite aplikacijama da vam pomažu u obavljanju zadataka pomoću interakcije sa sadržajem ekrana drugih aplikacija"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Dozvolite aplikacijama da vide sadržaj ekrana i ostvaruju interakciju sa njim kako bi vam pomogle da obavljate zadatke"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Uvek pitaj"</string>
@@ -4673,9 +4690,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikacija je uklonjena"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Sve aplikacije su uklonjene"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Podešavanja Pomoćnika"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Još opcija"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Resetuj sve aplikacije"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Uvek dozvoljeno"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nije dozvoljeno"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatizuje se aplikacija <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> može da vidi sadržaj ekrana aplikacije <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> i da ostvaruje interakciju sa njim kako bi vam pomogla da obavljate zadatke."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa aplikacijom <xliff:g id="ID_2">%2$s</xliff:g> na druge načine, čak i ako joj ne dozvolite automatizaciju ekrana."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Dozvoljena je 1 aplikacija}one{Dozvoljena je # aplikacija}few{Dozvoljene su # aplikacije}other{Dozvoljeno je # aplikacija}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Dozvoljena je 1 aplikacija}one{Dozvoljena je # aplikacija}few{Dozvoljene su # aplikacije}other{Dozvoljeno je # aplikacija}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nijedna aplikacija nema dozvolu"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nijedna aplikacija nema dozvolu"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Ukloni sve aplikacije"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Podrazumevani digitalni pomoćnik"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ne može da koristi automatizaciju ekrana"</string>
@@ -4737,6 +4762,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Potreban je roditelj"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Zatražite pomoć"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Da biste promenili ovo podešavanje, osoba koja je podesila kontrole za uređaj ili nalog mora da promeni to podešavanje za vas."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Obratite se IT administratoru za više informacija"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Još detalja"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administrator može da nadgleda aplikacije i podatke povezane sa poslovnim profilom, uključujući podešavanja, dozvole, korporativni pristup, aktivnosti na mreži i informacije o lokaciji uređaja, kao i da upravlja njima."</string>
@@ -5468,12 +5497,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Podesite podešavanja mobilne mreže da biste koristili više SIM kartica na ovom uređaju"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Označite SIM kartice"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Videćete ove oznake u toku poziva, slanja SMS poruka i korišćenja prenosa podataka, kao i u Podešavanjima."</string>
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Ove oznake ćete videti pri slanju poruka, korišćenju prenosa podataka i u Podešavanjima"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Oznaka SIM kartice"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Oznaka"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Izbor SIM kartica za upotrebu"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Možete da koristite 2 SIM kartice istovremeno"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Podesite primarne SIM kartice"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Odaberite koje SIM kartice ćete koristiti podrazumevano za pozive, SMS poruke i prenos podataka"</string>
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Odaberite koje SIM kartice ćete koristiti podrazumevano za SMS-ove i prenos podataka"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Primarne SIM kartice"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Pozivi"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Tekstualne poruke"</string>
@@ -6142,6 +6173,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Svaka prodavnica ocenjuje sadržaj na različit način. Ocena aplikacije može da se razlikuje u različitim prodavnicama."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrirajte aplikacije prema ocenama sadržaja"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ograničenja aplikacija"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filteri veb-sadržaja"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"filteri veb-sajtova, blokiranje sajtova, filteri pregledača, blokiranje eksplicitnih sajtova, filtriranje sajtova, blokiranje rezultata pretrage, filtriranje eksplicitnih rezultata pretrage, ograničenja sadržaja"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Veb-sajtovi"</string>

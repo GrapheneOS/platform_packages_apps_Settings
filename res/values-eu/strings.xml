@@ -2290,7 +2290,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Azkenaldiko aplikazioak"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Jakinarazpenak"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Ezarpen bizkorrak"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Oharra"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Erakutsi/Ezkutatu une batez mahaigaina"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Aukeratu lasterbide bat honetarako: <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"beheko ezkerreko izkina"</string>
@@ -2420,8 +2421,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Partekatu iritzia"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Zeinen gustura zaude luparekin?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Erantzun inkestari"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Administratzaileak kontrolatzen du"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Deskargatutako aplikazioak"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Esperimentalak"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Eginbideen markak"</string>
@@ -2547,8 +2547,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Pasatu hatza pantailaren goialdetik beherantz. Gailuaren konfigurazio-prozesua amaitzean egongo da erabilgarri lasterbidea.}other{Pasatu # hatz pantailaren goialdetik beherantz. Gailuaren konfigurazio-prozesua amaitzean egongo da erabilgarri lasterbidea.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Goiko errenkadako tekla"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Sakatu teklatuaren goiko errenkadako erabilerraztasun-tekla"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"goiko errenkadako tekla"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Ezarpen bizkorrak"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Bolumen-botoiak"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"bolumen-botoiak"</string>
@@ -3010,8 +3009,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Guztiz kargatu zen azken aldia"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Bateria osoaren iraupena, gutxi gorabehera"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Gelditzen den bateriari buruzko informazioa gutxi gorabeherakoa da, eta baliteke erabileraren arabera aldatzea"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Bateria-erabilera"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Erabilerarik ez bateria guztiz kargatu zenetik"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Erabilerarik ez azken 24 orduetan"</string>
@@ -4454,6 +4451,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Administrazio-sarbide mugagabea izanez gero, baliteke gailuak segurtasun-urratze larriak jasatea eta kalteak izatea. Administrazio-sarbidea mugatzeko, jarraitu gailuaren fabrikatzailearen argibideei."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Egiaztatu beste gailu batekin"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Abioko egiaztapenaren hash-a"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Honek kudeatzen du laneko profil hau:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Kudeatzailea: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ireki modu lehenetsian"</string>
@@ -4664,6 +4697,8 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Baimenetan &lt;strong&gt;Eman beti baimena&lt;/strong&gt; aukera duten aplikazioak hemen agertzen dira. &lt;strong&gt;Oraingo honetan soilik&lt;/strong&gt; baimena duten edo baimenik ez duten aplikazioak ez dira agertzen."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Pantaila automatizatzeko baimena ematen ez badiozu ere, baliteke <xliff:g id="ID_1">%1$s</xliff:g> zerbitzuak <xliff:g id="ID_2">%1$s</xliff:g> zerbitzuarekin konektatutako aplikazioekin beste modu batzuetan interakzioan jardun ahal izatea."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Pantaila honetatik aplikazio bat kentzen duzunean, baliteke <xliff:g id="ID_1">%1$s</xliff:g> zerbitzuak <xliff:g id="ID_2">%1$s</xliff:g> zerbitzuarekin konektatutako aplikazioekin beste modu batzuetan interakzioan jardun ahal izatea."</string>
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (8656185667468636935) -->
+    <skip />
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Eman beste aplikazioen pantailako edukiarekin interakzioan jardunez zereginak osatzeko baimena aplikazioei"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Eman pantailako edukia ikusteko eta harekin interakzioan jarduteko baimena aplikazioei, zereginak osatzen laguntzeko"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Galdetu beti"</string>
@@ -4675,9 +4710,24 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Kendu da aplikazioa"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Kendu dira aplikazio guztiak"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Laguntzailea zerbitzuaren ezarpenak"</string>
+    <!-- no translation found for computer_control_automation_more_options (8738484838442664603) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_reset_all_apps (5153170633905754159) -->
+    <skip />
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Eman baimena beti"</string>
+    <!-- no translation found for computer_control_automation_never_allowed (8121073191230093422) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (5734454862730318857) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_content_heading (6997401913785312403) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (1157382537438161269) -->
+    <skip />
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 aplikaziok dauka baimena}other{# aplikaziok daukate baimena}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 aplikazio baimendu da}other{# aplikazio baimendu dira}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Ez zaio eman baimena ezein aplikaziori"</string>
+    <!-- no translation found for computer_control_automation_no_agents_allowed (9103831520599493458) -->
+    <skip />
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Kendu aplikazio guztiak"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Laguntzaile digital lehenetsia"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> zerbitzuak ezin du erabili pantailaren automatizazioa"</string>
@@ -4739,6 +4789,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Guraso baten laguntza beharko duzu"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Eskatu laguntza"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Zure gailuaren edo kontuaren murriztapenak konfiguratu dituen pertsonak aldatu beharko du ezarpen hori."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Informazio gehiago lortzeko, jarri IKT saileko administratzailearekin harremanetan"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Xehetasun gehiago"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administratzaileak gainbegiratu eta kudeatu egin ditzake laneko profilarekin erlazionatutako aplikazioak eta datuak, besteak beste, ezarpenak, baimenak, enpresaren sarbide-baimenak, sareko jarduerak eta gailuaren kokapen-informazioa."</string>
@@ -5470,12 +5524,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Gailu honetan SIM bat baino gehiago erabiltzeko, ezarri sare mugikorraren hobespenak"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Ezarri etiketak SIMei"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Deiak egitean, testu-mezuak bidaltzean, datuak erabiltzean eta ezarpenetan ikusiko dituzu etiketa hauek"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIMaren etiketa"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etiketa"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Hautatu zein SIM erabili"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"2 SIM erabil ditzakezu aldi berean"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Ezarri zure SIM nagusiak"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Aukeratu zein SIM erabili nahi duzun modu lehenetsian deiak egiteko, testu-mezuak bidaltzeko eta datuak erabiltzeko"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Zure SIM nagusiak"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Deiak"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Testu-mezuak"</string>
@@ -6143,6 +6201,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Denda bakoitzak modu ezberdinean sailkatzen du edukia. Baliteke aplikazio baten sailkapena denda batetik bestera aldatzea."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Iragazi aplikazioak edukiaren sailkapenen arabera"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Aplikazioen mugak"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Sareko edukia iragazteko aukerak"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Webguneen iragazkiak, webguneak blokeatzea, arakatzaileen iragazkiak, webgune esplizituak blokeatzea, webguneak iragaztea, bilaketa-emaitzak blokeatzea, bilaketa-emaitza esplizituak iragaztea, edukiaren murriztapenak"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Webguneak"</string>

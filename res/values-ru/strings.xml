@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Учетные данные (<xliff:g id="NAME">%1$s</xliff:g>)"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Метод EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Второй этап аутентификации"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Автоматически"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Сертификат центра сертификации"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Минимальная версия TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Статус онлайн-сертификата"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Недавние приложения"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Уведомления"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Быстрые настройки"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Заметка"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Показать или скрыть рабочий стол"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Выберите быструю команду: <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"левый нижний угол"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Проведите вниз от верхнего края экрана. Этот жест будет доступен, когда вы завершите настройку устройства.}one{Проведите вниз от верхнего края экрана # пальцем. Этот жест будет доступен, когда вы завершите настройку устройства.}few{Проведите вниз от верхнего края экрана # пальцами. Этот жест будет доступен, когда вы завершите настройку устройства.}many{Проведите вниз от верхнего края экрана # пальцами. Этот жест будет доступен, когда вы завершите настройку устройства.}other{Проведите вниз от верхнего края экрана # пальца. Этот жест будет доступен, когда вы завершите настройку устройства.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Клавиша верхнего ряда"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Нажмите клавишу специальных возможностей в верхнем ряду клавиатуры."</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"клавиша верхнего ряда"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Быстрые настройки"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Кнопки регулировки громкости"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"кнопки регулировки громкости"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Последняя полная зарядка"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Время работы при полном заряде батареи"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Оставшееся время работы от батареи указывается приблизительно и может меняться в зависимости от интенсивности использования."</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g>, <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Расход заряда"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Батарея не использовалась с момента последней полной зарядки"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Батарея не использовалась за последние 24 часа"</string>
@@ -4436,10 +4434,10 @@
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Сертифицировано\n\nЭто устройство прошло проверку на совместимость с Android. На нем можно безопасно запускать приложения от Google и из Google Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Это устройство не прошло проверку на совместимость с Android и может быть небезопасным."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Распространенность сборки"</string>
-    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко распространенные"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Редкие"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко распространенная"</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Редкая"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Эта сборка установлена на многих устройствах Android. Широко распространенные сборки проверены, и их сложнее подделать."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Эта сборка установлена только на небольшом количестве устройств того же типа, что и ваше. Нераспространенные сборки с большей вероятностью небезопасны. Возможно, проблема исчезнет после обновления устройства."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Эта сборка установлена только на небольшом количестве устройств того же типа, что и ваше. Редкие сборки с большей вероятностью небезопасны. Возможно, проблема исчезнет после обновления устройства."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Загрузчик операционной системы"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заблокирован"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Разблокирован"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Неограниченный root-доступ ставит под угрозу безопасность вашего устройства и даже может привести к его повреждению. Чтобы ограничить root-доступ, следуйте инструкциям от производителя устройства."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Подтверждение на другом устройстве"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш проверки при запуске"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Профилем управляет:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управляется приложением \"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>\""</string>
     <string name="launch_by_default" msgid="892824422067985734">"Открывать по умолчанию"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Здесь показаны приложения, для которых вы выбрали &lt;strong&gt;Разрешать всегда&lt;/strong&gt;. В списке нет приложений, для которых указан вариант &lt;strong&gt;Только в этот раз&lt;/strong&gt; или запрещен доступ."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Даже если вы запретите сервису \"<xliff:g id="ID_1">%1$s</xliff:g>\" выполнять автоматические действия, он сможет работать с приложениями, подключенными к сервису \"<xliff:g id="ID_2">%1$s</xliff:g>\" другими способами."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Даже когда вы удалите приложения на этом экране, сервис \"<xliff:g id="ID_1">%1$s</xliff:g>\" сможет работать с ними, если они подключены к сервису \"<xliff:g id="ID_2">%1$s</xliff:g>\" другими способами."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Даже если вы запретите сервису \"<xliff:g id="ID_1">%1$s</xliff:g>\" автоматические действия, он по-прежнему сможет другими способами взаимодействовать с приложениями, подключенными к сервису \"<xliff:g id="ID_2">%1$s</xliff:g>\"."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Разрешить приложениям взаимодействовать с содержимым экрана в других приложениях, чтобы помогать вам выполнять задачи"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Разрешить приложениям просматривать контент на экране и взаимодействовать с ним, чтобы помогать вам выполнять задачи"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Спрашивать каждый раз"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Приложение удалено."</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Все приложения удалены."</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Настройки помощника"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Дополнительные параметры"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Сбросить для всех приложений"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Разрешать всегда"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Нет разрешения"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Разрешены автоматические действия в приложении \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"Сервис \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" может просматривать содержимое экрана в приложении \"<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>\" и взаимодействовать с этим контентом, чтобы помогать вам выполнять задачи."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"Даже если вы запретите сервису \"<xliff:g id="ID_1">%1$s</xliff:g>\" автоматические действия, он по-прежнему сможет взаимодействовать с приложением \"<xliff:g id="ID_2">%2$s</xliff:g>\" другими способами."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Разрешено в 1 приложении}one{Разрешено в # приложении}few{Разрешено в # приложениях}many{Разрешено в # приложениях}other{Разрешено в # приложения}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Разрешено в 1 приложении}one{Разрешено в # приложении}few{Разрешено в # приложениях}many{Разрешено в # приложениях}other{Разрешено в # приложения}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Не разрешено ни в одном приложении"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Ни у одного приложения нет разрешения"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Удалить все приложения"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Цифровой помощник по умолчанию"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g>: нет поддержки автоматических действий"</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Нужна помощь родителя"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Обратись за помощью к родителю"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Этот параметр может изменить только пользователь, который настроил родительский контроль на твоем устройстве или в аккаунте."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Чтобы узнать подробности, обратитесь к своему администратору."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Подробнее…"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Администратор может контролировать настройки, приложения, разрешения и параметры доступа к корпоративным ресурсам в этом профиле, а также связанные с ним данные, например сведения о местоположении или действиях в сети."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Настройте параметры мобильной сети, чтобы использовать несколько SIM-карт на этом устройстве."</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Названия SIM-карт"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Эти названия будут видны, когда вы будете звонить, отправлять SMS и пользоваться мобильным интернетом, а также в настройках."</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Название SIM-карты"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Название"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Выберите нужные SIM-карты"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Вы можете использовать две SIM-карты одновременно."</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Назначьте основные SIM-карты"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Выберите, какие SIM-карты будут использоваться по умолчанию для звонков, SMS и доступа к интернету."</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Основные SIM-карты"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Звонки"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"SMS"</string>
@@ -5941,7 +5992,7 @@
     <string name="color_inversion_state_on" msgid="1160969033636440368">"Включено"</string>
     <string name="color_inversion_state_off" msgid="6925638668080451724">"Отключено"</string>
     <string name="color_inversion_feature_summary" msgid="1199876648549627647">"Сделать светлые цвета темными, а темные – светлыми"</string>
-    <string name="magnification_feature_summary" msgid="4403387702011660253">"Увеличивайте масштаб контента на экране"</string>
+    <string name="magnification_feature_summary" msgid="4403387702011660253">"Увеличивать масштаб контента на экране"</string>
     <string name="autoclick_disabled" msgid="3213396804955002120">"Отключено"</string>
     <string name="show_captions_disabled" msgid="924366862253349790">"Отключено/Настроить размер и стиль субтитров"</string>
     <string name="show_captions_enabled" msgid="3495595825041704052">"Включено/Настроить размер и стиль субтитров"</string>
@@ -6143,6 +6194,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Рейтинг приложения может различаться в зависимости от магазина"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Фильтруйте приложения по возрастным ограничениям."</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничения для приложений"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фильтры веб-контента"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фильтры сайтов, заблокировать сайты, фильтры браузера, заблокировать сайты для взрослых, отфильтровать сайты, заблокировать результаты поиска, отфильтровать результаты поиска для взрослых, ограничения на контент"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Сайты"</string>

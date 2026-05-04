@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> အထောက်အထားများ"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP နည်းလမ်း"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"အဆင့်(၂) စစ်မှန်ကြောင်းအတည်ပြုခြင်း"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"အလိုအလျောက်"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA လက်မှတ်"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"အနိမ့်ဆုံး TLS ဗားရှင်း"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"အွန်လိုင်း လက်မှတ်အခြေအနေ"</string>
@@ -2290,9 +2289,10 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"မကြာသေးမီက အက်ပ်များ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"အကြောင်းကြားချက်များ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"အမြန်ဆက်တင်များ"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"မှတ်စုရေးရန်"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ဒက်စ်တော့ကို ချောင်းကြည့်ရန်/ချောင်းမကြည့်ရန်"</string>
-    <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> အတွက် ဖြတ်လမ်းလင့်ခ်ရွေးရန်"</string>
+    <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> အတွက် ဖြတ်လမ်းရွေးရန်"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ဘယ်ဘက် အောက်ခြေထောင့်"</string>
     <string name="action_corner_bottom_right_name" msgid="1031603363418505375">"ညာဘက် အောက်ခြေထောင့်"</string>
     <string name="action_corner_top_left_name" msgid="8077670910600032291">"ဘယ်ဘက် ထိပ်ထောင့်"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"သင့်အကြံပြုချက်ကို မျှဝေပါ"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"ချဲ့ခြင်းကို မည်မျှစိတ်တိုင်းကျသလဲ။"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"စစ်တမ်းစတင်ရန်"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"စီမံခန့်ခွဲသူက ထိန်းချုပ်ထားသည်"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ဒေါင်းလုဒ်လုပ်ထားသော အက်ပ်များ"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"စမ်းသပ်ဆဲ"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"အထူး အလံပြသမှုများ"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{သင့်ဖန်သားပြင်ထိပ်မှ အောက်သို့ ပွတ်ဆွဲပါ။ စက်ပစ္စည်းစနစ်ထည့်သွင်းမှု အပြီးသတ်ပြီးနောက် ဤဖြတ်လမ်းလင့်ခ်ကို ရနိုင်မည်။}other{သင့်ဖန်သားပြင်ထိပ်မှ အောက်သို့ လက် # ချောင်းဖြင့် ပွတ်ဆွဲပါ။ စက်ပစ္စည်းစနစ်ထည့်သွင်းမှု အပြီးသတ်ပြီးနောက် ဤဖြတ်လမ်းလင့်ခ်ကို ရနိုင်မည်။}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ထိပ်ဆုံးအတန်း ကီး"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"ကီးဘုတ်ထိပ်ဆုံးအတန်းရှိ အများသုံးနိုင်မှုကီးကို နှိပ်ပါ"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"ထိပ်ဆုံးအတန်း ကီး"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"အမြန်ဆက်တင်များ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"အသံထိန်းခလုတ်"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"အသံထိန်းခလုတ်"</string>
@@ -2608,7 +2606,7 @@
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"‘တိုးချဲ့’ သုံး၍မရလျှင် ‘ပုံမှန်’ သုံးပါ။"</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"မဖြစ်မနေ ပြောင်းပြန်လုပ်ခြင်း၊ အရောင်ပြောင်းပြန်ပြုလုပ်ခြင်း၊ အရောင်ခြားနားမှု၊ စမတ်ပြောင်းပြန်"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"မဖြစ်မနေ ပြောင်းပြန်လုပ်ခြင်း၊ အရောင်ပြောင်းပြန်ပြုလုပ်ခြင်း၊ အရောင်ခြားနားမှု၊ စမတ်ပြောင်းပြန်၊ အက်ပ်အလိုက်၊ ခြွင်းချက်များ၊ အက်ပ်တစ်ခုချင်း၊ အက်ပ်များအတွက် အမှောင်မုဒ်"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"တိုးချဲ့ထားသော အမှောင်အပြင်အဆင်"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"တိုးချဲ့ အမှောင်အပြင်အဆင်"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ချဲ့ထားသည့် အမှောင်အပြင်အဆင် ဆက်တင်များ"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"ချဲ့ထားသည့် အမှောင်အပြင်အဆင် ဆက်တင်များကို ဖွင့်ရန်"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"တိုးချဲ့ထားသော အမှောင်အပြင်အဆင်သည် ဖတ်ရှုရ လွယ်ကူစေရန် အက်ပ်များကို အလိုအလျောက် မှောင်စေသည်။\n\n၎င်းကို အသုံးပြုရန် အက်ပ်၏ ဖွင့်/ပိတ် ခလုတ်ကို ဖွင့်ထားပါ။ အက်ပ်ကို ကြည့်ရ မမှန်ပါက အက်ပ်၏ ကိုယ်ပိုင်အပြင်အဆင်ကို သုံးရန် ၎င်း၏ ဖွင့်/ပိတ် ခလုတ်ကို ပိတ်ပါ။"</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"နောက်ဆုံးအကြိမ် အားအပြည့် သွင်းခဲ့ချိန်"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"အားအပြည့်သွင်းထားပြီး သုံးနိုင်ချိန်"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ကျန်ရှိသော ဘက်ထရီ သက်တမ်းက ခန့်မှန်းခြေဖြစ်ပြီး အသုံးပြုမှုအပေါ် အခြေခံ၍ ပြောင်းနိုင်သည်"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ဘက်ထရီ အသုံးပြုမှု"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"နောက်ဆုံးအားအပြည့်သွင်းပြီး အသုံးပြုမှုမရှိပါ"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ပြီးခဲ့သော ၂၄ နာရီအတွင်း အသုံးပြုမှု မရှိပါ"</string>
@@ -4454,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ကန့်သတ်မထားသော စနစ်စီမံခန့်ခွဲသူသုံးခွင့်သည် သင့်စက်ကို ပြင်းထန်သော လုံခြုံရေးချိုးဖောက်မှုများနှင့် ပျက်စီးနိုင်သည်အထိ ဖြစ်စေနိုင်သည်။ စနစ်စီမံခန့်ခွဲသူသုံးခွင့်ကို ကန့်သတ်ရန် စက်ထုတ်လုပ်သူ၏ ညွှန်ကြားချက်များကို လိုက်နာပါ။"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"အခြားစက်ဖြင့် အတည်ပြုပါ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"အတည်ပြုထားသော စနစ်စတင်မှု ဟက်ရှ်ကုဒ်"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ဤအလုပ်ပရိုဖိုင်ကို စီမံခန့်ခွဲသူ-"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> မှ စီမံသည်။"</string>
     <string name="launch_by_default" msgid="892824422067985734">"အလိုအလျောက် ဖွင့်ရန်"</string>
@@ -4664,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ခွင့်ပြုချက်များတွင် &lt;strong&gt;အမြဲခွင့်ပြုရန်&lt;/strong&gt; ရွေးထားသော အက်ပ်များကို ဤနေရာတွင် ပြထားသည်။ &lt;strong&gt;ဤတစ်ကြိမ်သာ&lt;/strong&gt; ခွင့်ပြုထားသော (သို့) ခွင့်ပြုမထားသော အက်ပ်များကို မပြပါ။"</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"စခရင်အလိုအလျောက်စနစ်ကို ခွင့်မပြုပါက <xliff:g id="ID_1">%1$s</xliff:g> သည် အခြားနည်းလမ်းများသုံး၍ <xliff:g id="ID_2">%1$s</xliff:g> ကို ချိတ်ဆက်ထားသော အက်ပ်များနှင့် ပြန်လှန်တုံ့ပြန်နိုင်သေးသည်။"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ဤစခရင်တွင် အက်ပ်ကို ဖယ်ရှားသောအခါ <xliff:g id="ID_1">%1$s</xliff:g> သည် <xliff:g id="ID_2">%1$s</xliff:g> ကို ချိတ်ဆက်ထားသော အက်ပ်များနှင့် အခြားနည်းလမ်းများဖြင့် ပြန်လှန်တုံ့ပြန်နိုင်သေးသည်။"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"စခရင် အလိုအလျောက်စနစ်အတွက် <xliff:g id="ID_1">%1$s</xliff:g> အား သင် ခွင့်မပြုလျှင်ပင် ၎င်းသည် <xliff:g id="ID_2">%1$s</xliff:g> ကို ချိတ်ဆက်ထားသော အက်ပ်တစ်ခုနှင့် အခြားနည်းလမ်းများဖြင့် ပြန်လှန်တုံ့ပြန်နိုင်ပါသေးသည်။"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"အခြားအက်ပ်များ၏ စခရင်အကြောင်းအရာနှင့် ပြန်လှန်တုံ့ပြန်ခြင်းဖြင့် လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် အက်ပ်များအား ခွင့်ပြုနိုင်သည်"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် အက်ပ်များအား စခရင်အကြောင်းအရာကို ကြည့်ခွင့်၊ ပြန်လှန်တုံ့ပြန်ခွင့်ပြုပါ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"အကြိမ်တိုင်း မေးရန်"</string>
@@ -4675,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"အက်ပ်ကို ဖယ်ရှားလိုက်ပါပြီ"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"အက်ပ်အားလုံးကို ဖယ်ရှားလိုက်သည်"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"အထောက်အကူ ဆက်တင်များ"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"နောက်ထပ် ရွေးစရာများ"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"အက်ပ်အားလုံး ပြင်ဆင်သတ်မှတ်ရန်"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"အမြဲခွင့်ပြုထားသည်"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ခွင့်ပြုမထားပါ"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ကို အလိုအလျောက်လုပ်ခြင်း"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> သည် လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ၏ စခရင်အကြောင်းအရာကို ကြည့်နိုင်၊ ပြန်လှန်တုံ့ပြန်နိုင်သည်။"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"စခရင် အလိုအလျောက်စနစ်အတွက် <xliff:g id="ID_1">%1$s</xliff:g> အား သင် ခွင့်မပြုလျှင်ပင် ၎င်းသည် <xliff:g id="ID_2">%2$s</xliff:g> နှင့် အခြားနည်းလမ်းများဖြင့် ပြန်လှန်တုံ့ပြန်နိုင်ပါသေးသည်။"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{အက်ပ် ၁ ခု ခွင့်ပြုသည်}other{အက်ပ် # ခု ခွင့်ပြုသည်}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{အက်ပ် ၁ ခု ခွင့်ပြုထားသည်}other{အက်ပ် # ခု ခွင့်ပြုထားသည်}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ခွင့်ပြုထားသည့် အက်ပ်မရှိပါ"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"မည်သည့်အက်ပ်မျှ ခွင့်ပြုမထားပါ"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"အက်ပ်အားလုံးကို ဖယ်ရှားရန်"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"မူရင်း ဒစ်ဂျစ်တယ်အထောက်အကူ"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> သည် စခရင်အလိုအလျောက်စနစ်ကို သုံး၍မရပါ"</string>
@@ -4739,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"မိဘ လိုအပ်သည်"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"အကူအညီ တောင်းရန်"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ဤဆက်တင် ပြောင်းရန်အတွက် သင့်စက် (သို့) အကောင့်အတွက် သတ်မှတ်ချက်များ စနစ်ထည့်သွင်းသည့် ပုဂ္ဂိုလ်သည် သင့်အတွက် ၎င်းကိုပြောင်းရန် လိုအပ်ပါမည်။"</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"ပိုမိုသိရှိလိုပါက IT စီမံခန့်ခွဲသူထံ ဆက်သွယ်ပါ"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"နောက်ထပ် အသေးစိတ်များ"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"သင်၏စီမံခန့်ခွဲသူသည် ဆက်တင်များ၊ ခွင့်ပြုချက်များ၊ ပူးပေါင်းသုံးစွဲခွင့်များ၊ ကွန်ရက်လုပ်ဆောင်ချက်နှင့် စက်ပစ္စည်း၏ တည်နေရာ အချက်အလက်များအပါအဝင် သင်၏ အလုပ်ပရိုဖိုင်နှင့် ဆက်စပ်နေသည့် အက်ပ်နှင့် ဒေတာများကို စောင့်ကြည့်စီမံနိုင်ပါသည်။"</string>
@@ -5470,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"ဤစက်ပစ္စည်းတွင် ဆင်းမ်ကတ်အများအပြားသုံးရန် မိုဘိုင်းကွန်ရက် သတ်မှတ်ချက်များ ထည့်ပါ"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"ဆင်းမ်ကတ်များကို အမည်ပေးခြင်း"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"ဤအမည်များကို ဖုန်းခေါ်ဆိုချိန်၊ စာတိုပို့ချိန်၊ ဒေတာသုံးချိန်များနှင့် ‘ဆက်တင်များ’ တွင် တွေ့ရပါမည်"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"ဆင်းမ်ကတ်အမည်"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"အမည်"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"သုံးမည့်ဆင်းမ်ကတ် ရွေးခြင်း"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"ဆင်းမ်ကတ် ၂ ခုကို တစ်ပြိုင်နက် အသုံးပြုနိုင်သည်"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"ပင်မဆင်းမ်ကတ်များ သတ်မှတ်ခြင်း"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"ဖုန်းခေါ်ဆိုမှု၊ စာတိုနှင့် ဒေတာများအတွက် မူရင်းအဖြစ်သုံးမည့် ဆင်းမ်ကတ်များကို ရွေးပါ"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"သင်၏ ပင်မဆင်းမ်ကတ်များ"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"ခေါ်ဆိုမှုများ"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"စာတိုများ"</string>
@@ -5661,7 +5710,7 @@
     <string name="lockscreen_trivial_disabled_controls_summary" msgid="7593626010580689155">"အသုံးပြုရန်အတွက် \"စက်ထိန်းစနစ် ပြရန်\" ကို ဦးစွာဖွင့်ပါ"</string>
     <string name="lockscreen_double_line_clock_summary" msgid="4109235686687860393">"လော့ခ်မျက်နှာပြင် အကြောင်းအရာအလိုက် နာရီအရွယ်အစား ပြောင်းလဲသည်"</string>
     <string name="lockscreen_double_line_clock_setting_toggle" msgid="802271087416091548">"ပြောင်းလဲနိုင်သောနာရီ"</string>
-    <string name="lockscreen_quick_affordances_title" msgid="8615741551327565793">"ဖြတ်လမ်းလင့်ခ်"</string>
+    <string name="lockscreen_quick_affordances_title" msgid="8615741551327565793">"ဖြတ်လမ်းများ"</string>
     <plurals name="lockscreen_quick_affordances_summary" formatted="false" msgid="4225396036524703997">
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>၊ <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
@@ -5880,7 +5929,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{ပြီးခဲ့သော # လအတွင်း ထည့်သွင်းထားသည့် အက်ပ်များ}other{ပြီးခဲ့သော # လအတွင်း ထည့်သွင်းထားသည့် အက်ပ်များ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{ပြီးခဲ့သော # လကျော်က ထည့်သွင်းထားသည့် အက်ပ်များ}other{ပြီးခဲ့သော # လကျော်က ထည့်သွင်းထားသည့် အက်ပ်များ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"စခရင်သုံးခွင့်"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"ပုဂ္ဂိုလ်ရေးအတွေ့အကြုံ မန်နေဂျာ"</string>
+    <string name="personal_context_title" msgid="103343730520411003">"ကိုယ်ပိုင်အချက်အလက်များဆိုင်ရာ မန်နေဂျာ"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"ကြိုတင်အကူအညီ ရယူရန် ဤအက်ပ်၏ စခရင်အကြောင်းအရာကို သုံးခွင့်ပြုပါ"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"အချိုးအစား"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ဤအက်ပ်ကို သင့် <xliff:g id="DEVICE_NAME">%1$s</xliff:g> နှင့် အံကိုက်ဖြစ်အောင် ရေးဆွဲမထားပါက အချိုးအစားသစ်ဖြင့် စမ်းကြည့်နိုင်သည်"</string>
@@ -6144,6 +6193,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ဆိုင်တစ်ခုစီသည် အကြောင်းအရာကို ကွဲပြားစွာ အဆင့်သတ်မှတ်သည်။ အက်ပ်တစ်ခု၏ အဆင့်သတ်မှတ်ချက်သည် စတိုးများအလိုက် ကွဲပြားနိုင်သည်။"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"အရွယ်သတ်မှတ်ချက်များဖြင့် အက်ပ်များကို စစ်ထုတ်ရန်"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"အက်ပ်ကန့်သတ်ချက်များ"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ဝဘ်အကြောင်းအရာဖီလ်တာ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ဝဘ်ဆိုက်ဖီလ်တာ၊ ဝဘ်ဆိုက်များပိတ်ထားရန်၊ ဘရောင်ဇာဖီလ်တာများ၊ မဖွယ်မရာဝဘ်ဆိုက်များ ပိတ်ထားရန်၊ ဝဘ်ဆိုက်များကို စစ်ထုတ်ရန်၊ ရှာဖွေမှုရလဒ်များ ပိတ်ထားရန်၊ မဖွယ်မရာ ရှာဖွေမှုရလဒ်များကို စစ်ထုတ်ရန်၊ အကြောင်းအရာ ကန့်သတ်ချက်များ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ဝဘ်ဆိုက်"</string>

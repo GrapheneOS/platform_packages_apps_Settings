@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"פרטי כניסה של <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"‏שיטת EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"אימות (שלב 2)"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"אוטומטי"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"‏אישור CA"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"‏גרסת TLS מינימלית"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"סטטוס של אישורי אונליין"</string>
@@ -1518,8 +1517,8 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏הקוד הסודי של כרטיס ה-SIM מנוהל על ידי Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"כדי להשתמש בטלפון נדרש קוד אימות"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"‏כדי להשתמש בהגנה אוטומטית על כרטיס ה-SIM, צריך להגדיר נעילת מסך. כרגע אפשר להשתמש רק בהגנה ידנית"</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"‏כדי לנעול את כרטיס ה-SIM צריך קוד אימות"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"‏כדי להמשיך, צריך להקליד את קוד האימות הנוכחי של כרטיס ה-SIM"</string>
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"‏כדי לנעול את כרטיס ה-SIM צריך קוד סודי"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"‏כדי להמשיך, צריך להקליד את הקוד הסודי הנוכחי של כרטיס ה-SIM"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"‏כדי לבטל את נעילת כרטיס ה-SIM צריך קוד אימות"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"שימוש בברירת מחדל של הספק"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"‏בחירת מצב ההגנה של כרטיס ה-SIM"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"האפליקציות האחרונות"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"התראות"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"הגדרות מהירות"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"הערה"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"הצגה/הסתרה של שולחן העבודה"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"בחירת קיצור דרך בשביל <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"הפינה השמאלית התחתונה"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"שיתוף משוב"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"מה מידת שביעות הרצון שלך מההגדלה?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"למילוי הסקר"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"בשליטת אדמין"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"אפליקציות שהורדת"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"ניסיוני"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"סימוני תכונות"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{מחליקים למטה מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}one{מחליקים למטה עם # אצבעות מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}two{מחליקים למטה עם # אצבעות מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}other{מחליקים למטה עם # אצבעות מהחלק העליון של המסך. קיצור הדרך יהיה זמין כשהגדרת המכשיר תסתיים.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"מקש בשורה העליונה"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"צריך ללחוץ על מקש הנגישות בשורה העליונה של המקלדת"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"מקש בשורה העליונה"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"הגדרות מהירות"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"כפתורי עוצמת הקול"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"כפתורי עוצמת הקול"</string>
@@ -2608,7 +2606,7 @@
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"אם נתקלת בבעיות באפשרות המורחבת, עליך להפעיל את האפשרות הרגילה."</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"אילוץ היפוך, היפוך צבעים, ניגודיות, היפוך חכם"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"אילוץ היפוך, היפוך צבעים, ניגודיות, היפוך חכם, לפי אפליקציה, חריגים, אפליקציות בודדות, מצב כהה לאפליקציות"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"עיצוב כהה בכל האפליקציות במכשיר"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"עיצוב כהה במכשיר"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"הגדרות התכונה \"עיצוב כהה בכל האפליקציות במכשיר\""</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"פתיחת ההגדרות המורחבות של העיצוב הכהה"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"כשהתכונה \"עיצוב כהה בכל האפליקציות במכשיר\" מופעלת, אפליקציות נוספות מוצגות בעיצוב כהה באופן אוטומטי כדי לשפר את הקריאות.\n\nכדי להשתמש בתכונה הזו, צריך להשאיר את המתג של האפליקציה הרצויה במצב מופעל. אם אפליקציה מסוימת לא מוצגת באופן תקין, אפשר להשבית את המתג המתאים כדי להשתמש בעיצוב המקורי שלה."</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"הטעינה המלאה האחרונה"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"טעינה מלאה מספיקה בערך ל"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"אורך חיי הסוללה משוער ועשוי להשתנות על פי השימוש בפועל"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"שימוש בסוללה"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ללא שימוש מאז הטעינה המלאה האחרונה"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"לא נעשה שימוש ב-24 השעות האחרונות"</string>
@@ -3165,7 +3161,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"התראות רשת"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"‏קבלת התראה כשהמכשיר מתחבר לרשת לא מוצפנת, או כשרשת מתעדת את המזהה הייחודי של המכשיר או של כרטיס ה-SIM"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"סוג הרשת"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"‏התכונה \"הגנה ברשתות 2G\" מונעת חיבור לרשתות 2G. אלה הן רשתות פחות מאובטחות. זה עלול להגביל את הקישוריות במקומות מסוימים. תמיד אפשר להשתמש ברשת 2G לשיחות חירום, אבל יכול להיות שלא תהיה אפשרות להתחבר לשיחות במצב \"נדידה\" כשנמצאים בחו\"ל."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"‏התכונה \"הגנה ברשתות 2G\" מונעת חיבור לרשתות פחות מאובטחות. הפעלת שלה עלולה להגביל את הקישוריות במקומות מסוימים. תמיד אפשר להשתמש ברשת 2G לשיחות חירום, אבל בחו\"ל יכול להיות שלא תהיה אפשרות להתחבר לשיחות במצב \"נדידה\"."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"‏הגנה ברשתות 2G"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"הצפנה"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"דורות של רשתות"</string>
@@ -4430,7 +4426,7 @@
     <string name="binary_transparency_title" msgid="3431998402074002481">"‏בדיקת תקינות ה-Android OS"</string>
     <string name="binary_transparency_summary" msgid="4450501576319304114">"‏בדיקת האבטחה של גרסת ה-build במכשיר"</string>
     <string name="keywords_binary_transparency" msgid="1169074731039245552">"אימות, שקיפות, בינארי"</string>
-    <string name="abt_about_app" msgid="3992467552225931416">"‏בדיקת תקינות ה-Android OS מוודאת שהמכשיר שלך מריץ גרסה רשמית ומאובטחת של Android.\n\nכדי לשפר עוד את האבטחה, אפשר לבצע אימות עצמאי באמצעות מכשיר שני מהימן."</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"‏בדיקת תקינות ה-Android OS מוודאת שהמכשיר שלך מריץ גרסה רשמית ומאובטחת של Android.\n\nכדי להוסיף שכבת הגנה, אפשר לבצע אימות נפרד באמצעות מכשיר שני מהימן."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"אין מידע זמין."</string>
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏אישור תאימות ל-Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"מאושר"</string>
@@ -4438,22 +4434,40 @@
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"‏מאושר\n\nהמכשיר הזה עבר את בדיקת התאימות של Android ויכול להריץ בצורה מאובטחת אפליקציות מ-Google ומחנות Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏המכשיר הזה לא עבר בדיקות תאימות של Android ויכול להיות שהוא לא בטוח."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"‏שכיחות גרסת ה-build"</string>
-    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"תפוצה נרחבת"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"תפוצה רחבה"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"לא נפוצה"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"‏הגרסה הזו מותקנת כרגע במספר גדול של מכשירי Android. גרסאות שמופצות באופן נרחב עוברות אימות, ויש סיכוי קטן יותר שמישהו יבצע בהן שינויים לא מורשים."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"‏הגרסה הזו נמצאת רק במספר קטן של מכשירים מאותו סוג כמו המכשיר שלך. גרסאות build לא נפוצות הן בדרך כלל פחות בטוחות. יכול להיות שהבעיה תיפתר אחרי עדכון המכשיר."</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"‏נכון לעכשיו, הגרסה הזו מותקנת במספר רב של מכשירי Android. גרסאות בתפוצה רחבה עוברות אימות, כך שיש פחות סיכוי שמישהו יבצע בהן שינויים לא מורשים."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"הגרסה הזו נמצאת רק במעט מכשירים מאותו סוג כמו שלך. גרסאות לא נפוצות הן בדרך כלל פחות בטוחות. יכול להיות שהבעיה תיפתר אחרי עדכון המכשיר."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"תוכנת אתחול"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"נעולה"</string>
-    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"לא נעולה"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏כאשר תוכנת האתחול נעולה, אפשר להתקין במכשיר הזה רק גרסאות רשמיות ומאומתות של Android."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"כשתוכנת האתחול פתוחה, אפשר להתקין במכשיר הזה גרסאות לא רשמיות שעלולות להיות מסוכנות. כדי לנעול את תוכנת האתחול, צריך לפעול לפי ההוראות של יצרן המכשיר."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"גישת רוט"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"פתוחה"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏כשתוכנת האתחול נעולה, המכשיר מאפשר התקנה רק של גרסאות רשמיות ומאומתות של Android."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"כשתוכנת האתחול פתוחה, המכשיר מאפשר התקנה של גרסאות לא רשמיות שעלולות להיות מסוכנות. כדי לנעול את תוכנת האתחול, צריך לפעול לפי ההוראות של יצרן המכשיר."</string>
+    <string name="abt_root_access_title" msgid="5289174575393438219">"‏גישת רוט (Root)"</string>
     <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"מוגבלת"</string>
     <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ללא הגבלה"</string>
     <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"‏גישת רוט (Root) מוגבלת מצמצמת את הנזק הפוטנציאלי שתוכנות זדוניות יכולות לגרום במכשיר."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"‏גישת רוט (Root) ללא הגבלה חושפת את המכשיר שלך לפרצות אבטחה חמורות ואפילו לנזק פוטנציאלי. כדי להגביל גישה כזו, עליך לפעול לפי ההוראות של יצרן המכשיר."</string>
+    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"‏גישת רוט (Root) ללא הגבלה חושפת את המכשיר שלך לפרצות אבטחה חמורות ואפילו לנזק. כדי להגביל גישה כזו, עליך לפעול לפי ההוראות של יצרן המכשיר."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"אימות באמצעות מכשיר אחר"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"‏הגיבוב (hash) של ההפעלה המאומתת"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏אפשר לוודא שגרסת ה-Android מקורית באמצעות מכשיר שני מהימן."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"הדרישות"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"מכשיר אחר עם דפדפן"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"כדאי להשתמש במחשב, בטאבלט או בטלפון מהימנים."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"‏במכשיר השני, נכנסים לכתובת ה-URL שבמסך הבא."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"‏באמצעות המכשיר הזה, סורקים את קוד ה-QR שמופיע במכשיר השני."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"מוודאים שהמידע בשני המסכים זהה."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"בסדר"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"צריך להיכנס לכתובת האינטרנט הזו במכשיר השני"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"‏במכשיר השני, סורקים את קוד ה-QR הזה או מקלידים את כתובת האינטרנט שבהמשך. פועלים לפי ההוראות ואז חוזרים לכאן כדי להמשיך."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"צריך לוודא שנמצאים בכתובת האינטרנט הנכונה"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"‏צריך לסרוק את קוד ה-QR במכשיר השני"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"ככה נשלחים הפרטים הייחודיים של המכשיר שלך, שנקראים מזהים, למכשיר השני לצורך אימות."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"פרטי המכשיר נשלחים…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"זה יכול לקחת כמה דקות"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"האימות הסתיים"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"משווים את פרטי המכשיר שלמטה לפרטים במכשיר השני כדי לוודא שהם זהים."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏אם הפרטים בשני המכשירים לא זהים, יכול להיות שהמכשיר הזה משתמש בגרסה לא בטוחה של Android עם סיכוני אבטחה."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"פרופיל העבודה הזה מנוהל על ידי:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"מנוהל על ידי <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"פתיחה כברירת מחדל"</string>
@@ -4664,6 +4678,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏כאן מופיעות אפליקציות שהוגדרו &lt;strong&gt;בלי הגבלת שימוש&lt;/strong&gt; בהרשאות. אפליקציות שאישרת &lt;strong&gt;רק הפעם&lt;/strong&gt; או שלא אישרת לא מוצגות."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"גם אם האינטראקציה האוטומטית עם התוכן במסך לא תאושר, יכול להיות שעדיין תהיה ל-<xliff:g id="ID_1">%1$s</xliff:g> אפשרות לאינטראקציה כזו באפליקציות שמחוברות אל <xliff:g id="ID_2">%1$s</xliff:g> בדרכים אחרות."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"כשמסירים אפליקציה מהמסך הזה, יכול להיות שעדיין תהיה לאפליקציה <xliff:g id="ID_1">%1$s</xliff:g> אפשרות לקיים אינטראקציה עם אפליקציות שמחוברות אל <xliff:g id="ID_2">%1$s</xliff:g> בדרכים אחרות."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"גם אם לא אישרת את האוטומציה של המסך, יכול להיות שהאפליקציה <xliff:g id="ID_1">%1$s</xliff:g> עדיין תוכל לקיים אינטראקציה כזו עם אפליקציה שמחוברת אל <xliff:g id="ID_2">%1$s</xliff:g> בדרכים אחרות."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"אם תינתן הרשאה, האפליקציות יוכלו לעזור במשימות על ידי אינטראקציה עם תוכן המסך של אפליקציות אחרות"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"מתן הרשאה לאפליקציות לראות את תוכן המסך ולקיים איתו אינטראקציה כדי לעזור לך במשימות"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"אני רוצה לבחור בכל פעם"</string>
@@ -4675,9 +4690,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"האפליקציה הוסרה"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"כל האפליקציות הוסרו"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"‏ההגדרות של ה-Assistant"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"אפשרויות נוספות"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"איפוס כל האפליקציות"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"מותר תמיד"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"אסור"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"מתבצעת אוטומציה באפליקציה <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"האפליקציה <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> יכולה לראות את תוכן המסך של <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ולקיים איתו אינטראקציה כדי לעזור לך במשימות."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"גם אם לא אישרת את האוטומציה של המסך, יכול להיות שהאפליקציה <xliff:g id="ID_1">%1$s</xliff:g> עדיין תוכל לקיים אינטראקציה כזו עם <xliff:g id="ID_2">%2$s</xliff:g> בדרכים אחרות."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{אפליקציה אחת קיבלה הרשאה}one{‫# אפליקציות קיבלו הרשאה}two{‫# אפליקציות קיבלו הרשאה}other{‫# אפליקציות קיבלו הרשאה}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{אפליקציה אחת קיבלה הרשאה}one{‫# אפליקציות קיבלו הרשאה}two{‫# אפליקציות קיבלו הרשאה}other{‫# אפליקציות קיבלו הרשאה}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"אין אפליקציות שקיבלו הרשאה"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"אין אפליקציות שקיבלו הרשאה"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"הסרה של כל האפליקציות"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"העוזר האישי שמוגדר כברירת מחדל"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"אי אפשר להשתמש באינטראקציה אוטומטית עם התוכן במסך באפליקציה <xliff:g id="ID_1">%1$s</xliff:g>"</string>
@@ -4739,6 +4762,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"צריך להיעזר בהורה"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"בקשת עזרה"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"כדי לשנות את ההגדרה הזו, מי שהגדיר/ה את אמצעי הבקרה במכשיר או בחשבון שלך צריך/ה לשנות אותה עבורך."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"‏למידע נוסף, אפשר ליצור קשר עם האדמין ממחלקת ה-IT"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"פרטים נוספים"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"מנהל המכשיר יכול לפקח על אפליקציות ונתונים המשויכים לפרופיל העבודה שלך ולנהל אותם, כולל הגדרות, הרשאות, גישה ארגונית, פעילות הרשת ומידע על מיקום המכשיר."</string>
@@ -5470,12 +5497,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"‏רוצה  להשתמש בכמה כרטיסי SIM במכשיר הזה? צריך להגדיר את ההעדפות של הרשת הסלולרית"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"‏הגדרת שמות לכרטיסי ה-SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"השמות האלה מופיעים בהגדרות הטלפון, כשמדברים בטלפון, כששולחים הודעות וכשמשתמשים בחבילת הגלישה"</string>
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"התוויות האלה יופיעו כששולחים הודעות טקסט, כשמשתמשים בחבילת הגלישה ובהגדרות"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"‏התווית של כרטיס ה-SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"תווית"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"‏בחירה באיזה כרטיסי SIM להשתמש"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"‏ניתן להשתמש בשני כרטיסי SIM בו-זמנית"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"‏הגדרת כרטיסי ה-SIM העיקריים"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"‏אפשר לבחור באיזה כרטיס SIM להשתמש כברירת מחדל לשיחות, הודעות ואינטרנט"</string>
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"‏עליך לבחור באילו כרטיסי SIM להשתמש כברירת מחדל להודעות טקסט ולחבילת הגלישה"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"‏כרטיסי ה-SIM העיקריים"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"שיחות"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"הודעות טקסט"</string>
@@ -5687,7 +5716,7 @@
     <string name="media_controls_resume_title" msgid="855076860336652370">"הצמדה של נגן המדיה"</string>
     <string name="media_controls_resume_description" msgid="3163482266454802097">"לצורך המשך מהיר של ההפעלה, נגן המדיה נשאר פתוח בהגדרות המהירות"</string>
     <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"הצגת מדיה במסך הנעילה"</string>
-    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"נגן המדיה יישאר פתוח במסך הנעילה כדי להפעיל אותו במהירות"</string>
+    <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"נגן המדיה יישאר פתוח במסך הנעילה כדי לאפשר הפעלה מהירה"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"הסתרת הנגן"</string>
     <string name="media_controls_show_player" msgid="8504571042365814021">"הצגת הנגן"</string>
     <string name="keywords_media_controls" msgid="8345490568291778638">"מדיה"</string>
@@ -5881,7 +5910,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{אפליקציות שהותקנו במהלך החודש האחרון}one{אפליקציות שהותקנו במהלך # החודשים האחרונים}two{האפליקציות הותקנו במהלך החודשיים האחרונים}other{אפליקציות שהותקנו במהלך # החודשים האחרונים}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{האפליקציות הותקנו לפני יותר מחודש אחד (#)}one{האפליקציות הותקנו לפני יותר מ-# חודשים}two{האפליקציות הותקנו לפני יותר מחודשיים (#)}other{האפליקציות הותקנו לפני יותר מ-# חודשים}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"גישה למסך"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"ניהול החוויה שלי"</string>
+    <string name="personal_context_title" msgid="103343730520411003">"ניהול ההקשר האישי"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"מתן הרשאת גישה לתוכן המסך של האפליקציה הזו כדי לקבל עזרה יזומה"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"יחס גובה-רוחב"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"אם אין לאפליקציה הזו הגדרות מובנות לתצוגה במכשיר <xliff:g id="DEVICE_NAME">%1$s</xliff:g>, ההגדרה הזו תציג אותה ביחס גובה-רוחב חדש"</string>
@@ -6144,6 +6173,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"כל חנות מסווגת את התוכן בצורה שונה. סיווג האפליקציה עשוי להיות שונה בין החנויות."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"סינון אפליקציות לפי סיווגי תוכן"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"הגבלת זמן השימוש באפליקציות"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"מסנני תוכן מהאינטרנט"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"מסנני אתרים, חסימת אתרים, מסנני דפדפן, חסימת אתרים בוטים, סינון אתרים, חסימת תוצאות חיפוש, סינון תוצאות חיפוש בוטות, הגבלות תוכן"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"אתרים"</string>

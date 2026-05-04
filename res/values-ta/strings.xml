@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> நற்சான்றிதழ்"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP முறை"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2 ஆம் நிலை அங்கீகரிப்பு"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"தானியங்கு"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA சான்றிதழ்"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"குறைந்தபட்ச TLS பதிப்பு"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ஆன்லைன் சான்றிதழ் நிலை"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"சமீபத்திய ஆப்ஸ்"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"அறிவிப்புகள்"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"விரைவு அமைப்புகள்"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"குறிப்பு"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"டெஸ்க்டாப்பைக் காட்டுதல்/மறைத்தல்"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>க்கு ஷார்ட்கட்டைத் தேர்வுசெய்யுங்கள்"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"கீழ் இடது மூலை"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{திரையின் மேலிருந்து கீழ்நோக்கி ஸ்வைப் செய்யுங்கள். சாதன அமைவை நிறைவுசெய்ததும் இந்த ஷார்ட்கட் கிடைக்கும்.}other{# விரல்களால் திரையின் மேலிருந்து கீழ்நோக்கி ஸ்வைப் செய்யுங்கள். சாதன அமைவை நிறைவுசெய்ததும் இந்த ஷார்ட்கட் கிடைக்கும்.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"மேல் வரிசைப் பட்டன்"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"கீபோர்டின் மேல் வரிசையில் உள்ள மாற்றுத்திறன் வசதி பட்டனை அழுத்தவும்"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"மேல் வரிசை பட்டன்"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"விரைவு அமைப்புகள்"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ஒலியளவு பட்டன்கள்"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ஒலியளவு பட்டன்கள்"</string>
@@ -2579,7 +2578,7 @@
     <string name="accessibility_button_size_title" msgid="5785110470538960881">"அளவு"</string>
     <string name="accessibility_button_size_selector_large" msgid="6512615443356044467">"பெரியது"</string>
     <string name="accessibility_button_size_selector_small" msgid="902858235689652571">"சிறியது"</string>
-    <string name="accessibility_button_fade_title" msgid="8081993897680588829">"பயன்படுத்தாதபோது மங்கலாகு"</string>
+    <string name="accessibility_button_fade_title" msgid="8081993897680588829">"பயன்படுத்தாதபோது மங்கலாகுதல்"</string>
     <string name="accessibility_button_fade_summary" msgid="7865950833524973709">"சில வினாடிகளில் மங்கலாகி விடுவதால் உங்கள் திரையை மிக எளிதாகப் பார்க்கலாம்"</string>
     <string name="accessibility_button_opacity_title" msgid="4727355657530362289">"பயன்படுத்தாதபோது இருக்கும் தெளிவுத்திறன்"</string>
     <string name="accessibility_button_low_label" msgid="4193015407828927741">"தெளிவுத்திறன் உடையது"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"கடைசியாக முழு சார்ஜ் செய்தது:"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"முழுச் சார்ஜ் பேட்டரியை உபயோகித்த கால அளவு"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"மீதமிருக்கும் பேட்டரி ஆயுள் தோராயமானதாகும், உபயோகத்தின் அடிப்படையில் மாறலாம்"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>⁠"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"பேட்டரி உபயோகம்"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"கடைசியாக முழு சார்ஜ் செய்யப்பட்டதிலிருந்து உபயோகிக்கப்படவில்லை"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"கடந்த 24 மணிநேரத்தில் எந்த உபயோகமும் இல்லை"</string>
@@ -3819,7 +3817,7 @@
     <string name="live_caption_title" msgid="8617086825712756983">"உடனடி சப்டைட்டில்கள்"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"அழைப்புகள், வீடியோக்கள் மற்றும் பிற மீடியாவுக்கான சப்டைட்டில்களைப் பெறலாம்"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"அழைப்புகள், வீடியோக்கள் மற்றும் பிற மீடியாவுக்கான சப்டைட்டில்கள் ஆன் செய்யப்பட்டுள்ளன"</string>
-    <string name="live_caption_off_summary" msgid="6761535729357010911">"அழைப்புகள், வீடியோக்கள் மற்றும் பிற மீடியாவுக்கான சப்டைட்டில்கள் ஆஃப் செய்யப்பட்டுள்ளன"</string>
+    <string name="live_caption_off_summary" msgid="6761535729357010911">"ஆஃப் செய்யப்பட்டுள்ளது / அழைப்பு, வீடியோ போன்றவற்றிற்குச் சப்டைட்டல்களைப் பெறலாம்"</string>
     <string name="spatial_audio_wired_headphones" msgid="2237355789145828648">"வயருள்ள ஹெட்ஃபோன்கள்"</string>
     <string name="spatial_audio_text" msgid="8201387855375146000">"இணக்கமான மீடியாவிலிருந்து வரும் ஆடியோ இன்னும் ஆழ்ந்த இசை அனுபவத்தைத் தரும்"</string>
     <string name="spatial_summary_off" msgid="8272678804629774378">"ஆஃப்"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"கட்டுப்பாடற்ற ரூட் அணுகலால் உங்கள் சாதனத்தில் மோசமான பாதுகாப்பு மீறல்களும் சேதமும் ஏற்படலாம். ரூட் அணுகலைக் கட்டுப்படுத்த, சாதன உற்பத்தியாளர் வழங்கிய வழிமுறைகளைப் பின்பற்றுங்கள்."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"வேறொரு சாதனம் மூலம் சரிபாருங்கள்"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"சரிபார்க்கப்பட்ட தொடக்கத்தின் ஹேஷ்"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"இந்தப் பணிக் கணக்கை நிர்வகிப்பது:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"நிர்வகிப்பது: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"இயல்பாகத் திறத்தல்"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"அனுமதிகளில் &lt;strong&gt;எப்போதும் அனுமதி&lt;/strong&gt; என்பதை நீங்கள் தேர்வுசெய்த ஆப்ஸ் இங்கே காட்டப்படுகின்றன. &lt;strong&gt;இந்த முறை மட்டும்&lt;/strong&gt; என்று நீங்கள் அனுமதித்த ஆப்ஸோ அனுமதிக்காத ஆப்ஸோ காட்டப்படவில்லை."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"நீங்கள் திரை ஆட்டோமேஷனை அனுமதிக்கவில்லை என்றாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸைப் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து அணுக முடியும்."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"இந்தத் திரையில் ஓர் ஆப்ஸை நீங்கள் அகற்றினாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸைப் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து அணுக முடியும்."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"திரை ஆட்டோமேஷனுக்கு நீங்கள் அனுமதிக்கவில்லை என்றாலும் <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஓர் ஆப்ஸுடன் <xliff:g id="ID_1">%1$s</xliff:g> ஆப்ஸ் பிற வழிகளில் தொடர்ந்து அணுக முடியும்."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"பிற ஆப்ஸின் திரை உள்ளடக்கத்தை அணுகுவதன் மூலம் பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ ஆப்ஸை அனுமதிக்கலாம்"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, திரையில் உள்ளவற்றைப் பார்க்கவும் அவற்றை அணுகவும் ஆப்ஸை அனுமதிக்கும்"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ஒவ்வொரு முறையும் கேள்"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ஆப்ஸ் அகற்றப்பட்டது"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"அனைத்து ஆப்ஸும் அகற்றப்பட்டன"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"அசிஸ்டண்ட் அமைப்புகள்"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"கூடுதல் விருப்பங்கள்"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"அனைத்து ஆப்ஸையும் மீட்டமை"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"எப்போதும் அனுமதியுள்ளது"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"அனுமதிக்கப்படாதவை"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ஆப்ஸை ஆட்டோமேட் செய்கிறது"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ஆப்ஸின் திரை உள்ளடக்கத்தை <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ஆப்ஸால் பார்க்கவும் அணுகவும் முடியும்."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"திரை ஆட்டோமேஷனுக்கு நீங்கள் அனுமதிக்கவில்லை என்றாலும், <xliff:g id="ID_2">%2$s</xliff:g> ஆப்ஸுடன் <xliff:g id="ID_1">%1$s</xliff:g> ஆப்ஸ் பிற வழிகளில் தொடர்ந்து அணுக முடியும்."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 ஆப்ஸ் அனுமதிக்கப்பட்டுள்ளது}other{# ஆப்ஸ் அனுமதிக்கப்பட்டுள்ளன}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ஆப்ஸ் அனுமதிக்கப்பட்டுள்ளது}other{# ஆப்ஸ் அனுமதிக்கப்பட்டுள்ளன}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"எந்த ஆப்ஸும் அனுமதிக்கப்படவில்லை"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"எந்த ஆப்ஸும் அனுமதிக்கப்படவில்லை"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"அனைத்து ஆப்ஸையும் அகற்று"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"இயல்பு டிஜிட்டல் அசிஸ்டண்ட்"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> திரை ஆட்டோமேஷனைப் பயன்படுத்த முடியாது"</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"பெற்றோர் ஒப்புதல் தேவை"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"உதவி பெறுங்கள்"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"இந்த அமைப்பை மாற்ற, உங்கள் சாதனத்திற்கோ கணக்கிற்கோ கட்டுப்பாடுகளை அமைக்கும் நபர் இதை உங்களுக்காக மாற்ற வேண்டும்."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"கூடுதல் தகவல்களுக்கு உங்கள் IT நிர்வாகியைத் தொடர்புகொள்ளுங்கள்"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"மேலும் விவரங்கள்"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"உங்கள் நிர்வாகியால் அமைப்புகள், அனுமதிகள், கார்ப்பரேட் அணுகல், நெட்வொர்க் செயல்பாடு, சாதனத்தின் இருப்பிடத் தகவல் உட்பட உங்கள் பணி விவரத்துடன் தொடர்புடைய பயன்பாடுகளையும் தரவையும் கண்காணிக்கவும் நிர்வகிக்கவும் முடியும்."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"இந்தச் சாதனத்தில் ஒன்றுக்கும் மேற்பட்ட சிம்களைப் பயன்படுத்துவதற்கு ஏற்றவாறு உங்கள் மொபைல் நெட்வொர்க் விருப்பத்தேர்வுகளை அமைக்கலாம்"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"சிம்களுக்கு லேபிளிடுங்கள்"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"அழைப்பு மேற்கொள்ளும்போதும் மெசேஜ் அனுப்பும்போதும் டேட்டா பயன்படுத்தும்போதும் அமைப்புகளிலும் இந்த லேபிள்களைப் பார்ப்பீர்கள்"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"சிம் லேபிள்"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"லேபிள்"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"எந்த சிம் பயன்படுத்துவது எனத் தேர்வுசெய்க"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"நீங்கள் ஒரே சமயத்தில் 2 சிம்களைப் பயன்படுத்தலாம்"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"உங்கள் முதன்மை சிம்மை அமைத்தல்"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"அழைப்புகள், மெசேஜ்கள், டேட்டா ஆகியவற்றுக்கு இயல்பாக எந்தெந்த சிம்களைப் பயன்படுத்த வேண்டும் என்பதைத் தேர்வுசெய்யுங்கள்"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"உங்கள் முதன்மை சிம்கள்"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"அழைப்புகள்"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"மெசேஜ்கள்"</string>
@@ -6141,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ஒவ்வொரு ஸ்டோரும் உள்ளடக்கத்திற்கு வெவ்வேறு விதமாக மதிப்பீடு வழங்கும். ஆப்ஸின் மதிப்பீடு ஸ்டோர்களுக்கு ஏற்ப மாறுபடலாம்."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"உள்ளடக்கத்திற்கான தகுந்த வயதின்படி ஆப்ஸை ஃபில்டர் செய்யலாம்"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ஆப்ஸ் வரம்புகள்"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"இணைய உள்ளடக்க ஃபில்டர்கள்"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"இணையதள ஃபில்டர்கள், தளங்களைத் தடுத்தல், பிரவுசர் ஃபில்டர்கள், வெளிப்படையான தளங்களைத் தடுத்தல், தளங்களை ஃபில்டர் செய்தல், தேடல் முடிவுகளைத் தடுத்தல், வெளிப்படையான தேடல் முடிவுகளை ஃபில்டர் செய்தல், உள்ளடக்கக் கட்டுப்பாடுகள்"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"இணையதளங்கள்"</string>

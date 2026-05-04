@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Акредитиви на <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP-метод"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Автентикација во фаза 2"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Автоматски"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA-сертификат"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Минимална верзија на TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Статус на онлајн сертификатот"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Неодамнешни апликации"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Известувања"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Брзи поставки"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Белешка"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Ѕирни/отѕирни ја работната површина"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Изберете кратенка за <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"долен лев агол"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Споделете повратни информации"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Колку сте задоволни од зголемувањето?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Пополнете ја анкетата"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Контролирано од администраторот"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Преземени апликации"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Експериментално"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Ознаки за функции"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Повлечете надолу од горниот дел на екранот. Кратенкава ќе биде достапна откако ќе го довршите поставувањето на уредот.}one{Повлечете надолу со # прст од горниот дел на екранот. Кратенкава ќе биде достапна откако ќе го довршите поставувањето на уредот.}other{Повлечете надолу со # прста од горниот дел на екранот. Кратенкава ќе биде достапна откако ќе го довршите поставувањето на уредот.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Копче во најгорниот ред"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Притиснете го копчето за пристапност во најгорниот ред на тастатурата"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"копче во најгорниот ред"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Брзи поставки"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Копчиња за јачина на звук"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"копчиња за јачина на звук"</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Последно целосно полнење"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Целосното полнење трае околу"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Преостанатото траење на батеријата е приближно и може да се менува во зависност од користењето"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Користење на батеријата"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Нема користење од последното целосно полнење"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Не е користена во минатите 24 часа"</string>
@@ -4454,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Неограничениот пристап со администраторски права го изложува вашиот уред на сериозни безбедносни пропусти, па дури и на потенцијална штета. За да го ограничите пристапот со администраторски права, следете ги инструкциите од производителот на уредот."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Потврдете со друг уред"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хаш на потврдено подигање"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Со овој работен профил управува:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управувано од <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Отворај стандардно"</string>
@@ -4664,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Апликациите за коишто сте избрале &lt;strong&gt;Секогаш дозволено&lt;/strong&gt; во дозволите се прикажани овде. Не се прикажуваат апликациите на коишто сте им дозволиле &lt;strong&gt;Само овој пат&lt;/strong&gt; или не сте им дозволиле."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ако не дозволите автоматизација на екранот, <xliff:g id="ID_1">%1$s</xliff:g> можеби сѐ уште ќе може да стапува во интеракција со апликациите што се поврзани со <xliff:g id="ID_2">%1$s</xliff:g> на други начини"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Кога ќе отстраните апликација на екранов, <xliff:g id="ID_1">%1$s</xliff:g> можеби сѐ уште ќе може да стапува во интеракција со апликациите што се поврзани со <xliff:g id="ID_2">%1$s</xliff:g> на други начини."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Апликацијата <xliff:g id="ID_1">%1$s</xliff:g> сепак ќе може да воспоставува интеракција на други начини со апликациите што се поврзани со <xliff:g id="ID_2">%1$s</xliff:g>, дури и ако не ѝ дадете дозвола за автоматизација на екранот."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Дозволете им на апликациите да ви помагаат да ги завршувате задачите со стапување во интеракција со содржините на екранот на други апликации"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Дозволете им на апликациите да ги гледаат и да стапуваат во интеракција со содржините на екранот за да ви помагаат да ги завршувате задачите"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Прашувај секогаш"</string>
@@ -4675,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Апликацијата е отстранета"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Сите апликации се отстранети"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Поставки за „Помошникот“"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Повеќе опции"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Ресетирај ги сите апликации"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Секогаш дозволено"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Не е дозволено"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Се автоматизира <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> може да ги гледа и да стапува во интеракција со содржините на екранот на <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> за да ви помага да ги завршувате задачите."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> сѐ уште ќе може на други начини да стапува во интеракција со <xliff:g id="ID_2">%2$s</xliff:g>, дури и ако не ѝ дадете дозвола за автоматизација на екранот."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Дозволена е 1 апликација}one{Дозволени се # апликациja}other{Дозволени се # апликации}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Дозволена е 1 апликација}one{# дозволени апликации}other{# дозволени апликации}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Нема дозволени апликации"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Нема апликации со дозвола"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Отстрани ги сите апликации"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Стандарден дигитален помошник"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> не може да користи автоматизација на екранот"</string>
@@ -4710,7 +4751,7 @@
     <string name="write_system_settings" msgid="5555707701419757421">"Менување системски поставки"</string>
     <string name="permit_write_settings" msgid="3113056800709924871">"Дозволи менување на системските поставки"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Оваа дозвола ѝ овозможува на апликацијата да менува системски поставки."</string>
-    <string name="external_source_switch_title" msgid="101571983954849473">"Дозволи од изворов"</string>
+    <string name="external_source_switch_title" msgid="101571983954849473">"Дозволи од овој извор"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Завртете двапати за камерата"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Завртете го зглобот двапати за да ја отворите апликација за камера"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Големина на приказот"</string>
@@ -4739,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Потребен е родител"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Побарајте помош"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"За да ја промените оваа поставка, лицето кое ги поставило контролите за вашиот уред или сметка ќе треба да ја промени за вас."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"За повеќе информации, контактирајте со IT-администраторот"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Повеќе детали"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Администраторот може да ги следи и да управува со апликациите и податоците поврзани со вашиот работен профил, заедно со поставките, дозволите, корпоративниот пристап, мрежната активност и информациите за локацијата на уредот."</string>
@@ -5470,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Одредете ги поставките за мобилната мрежа за да користите повеќе SIM-картички на уредов"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Етикетирајте ги SIM-картичките"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Ќе ги гледате етикетиве кога упатувате повици, испраќате пораки и користите мобилен интернет, како и во „Поставки“"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Етикета на SIM-картичката"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Етикета"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Изберете SIM за користење"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Може да користите 2 SIM-картички истовремено"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Поставете примарни SIM-картички"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Изберете кои SIM-картички да се користат стандардно за повици, пораки и мобилен интернет"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Вашите главни SIM-картички"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Повици"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Пораки"</string>
@@ -6143,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Секоја продавница ги категоризира содржините различно. Категоријата на апликацијата може да се разликува во зависност од продавницата."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтрирајте ги апликациите според категоризацијата"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничувања за апликациите"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтри за веб-содржини"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Филтри на веб-сајтови, блокирање сајтови, филтри на прелистувачи, блокирање експлицитни сајтови, филтрирање сајтови, блокирање резултати од пребарување, филтрирање експлицитни резултати од пребарување, ограничувања за содржини"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сајтови"</string>

@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> اسنادات"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"‏EAP طریقہ"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"مرحلہ 2 توثیق"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"خودکار"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"‏CA سرٹیفکیٹ"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"‏کم از کم TLS ورژن"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"آن لائن سرٹیفکیٹ کی صورتحال"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"حالیہ ایپس"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"اطلاعات"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"فوری ترتیبات"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"نوٹ"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ڈیسک ٹاپ کو پیک/ان پیک کریں"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"‫<xliff:g id="CORNER">%1$s</xliff:g> کے لیے ایک شارٹ کٹ منتخب کریں"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"نیچے دایاں کونا"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"اپنے تاثرات کا اشتراک کریں"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"آپ میگنیفکیشن سے کتنے مطمئن ہیں؟"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"سروے مکمل کریں"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"کنٹرول کردہ بذریعہ منتظم"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"ڈاؤن لوڈ کردہ ایپس"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"تجرباتی"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"خصوصیت کے پرچم"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{اپنی اسکرین کے اوپر سے نیچے کی طرف سوائپ کریں۔ یہ شارٹ کٹ آپ کے آلہ کا سیٹ اپ مکمل کرنے کے بعد دستیاب ہوگا۔}other{اپنی اسکرین کے اوپر سے # انگلیوں سے نیچے کی طرف سوائپ کریں۔ یہ شارٹ کٹ آپ کے آلہ کا سیٹ اپ مکمل کرنے کے بعد دستیاب ہوگا۔}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"اوپری قطار کی کلید"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"کی بورڈ کی اوپری قطار میں ایکسیسبیلٹی کلید کو دبائیں"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"اوپری قطار کی کلید"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"فوری ترتیبات"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"والیوم کلیدیں"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"والیوم کلیدیں"</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"پچھلا مکمل چارج"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"پورا چارج ہونے پر تقریباً اتنی دیر تک بیٹری چلتی ہے"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"باقی بیٹری لائف تخمینی ہے اور استعمال کی بنیاد پر تبدیل ہو سکتی ہے"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"بیٹری کا استعمال"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"پچھلے مکمل چارج کے بعد سے کوئی استعمال نہیں"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"گزشتہ 24 گھنٹے میں بیٹری کا کوئی استعمال نہیں"</string>
@@ -4454,6 +4450,24 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"غیر پابندی شدہ روٹ تک رسائی آپ کے آلے کو سنگین سیکیورٹی کی خلاف ورزیوں اور یہاں تک کہ ممکنہ نقصان سے بھی دوچار کرتی ہے۔ روٹ تک رسائی کو محدود کرنے کے لیے، آلہ کے مینوفیکچرر کی ہدایات پر عمل کریں۔"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"کسی دوسرے آلے سے تصدیق کریں"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"تصدیق شدہ بوٹ ہیش"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏آپ ایک قابل اعتماد دوسرا آلہ استعمال کر کے دو بار چیک کر سکتے ہیں کہ آیا آپ کا Android ورژن مستند ہے۔"</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"آپ کو کس چیز کی ضرورت ہوگی"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"براؤزر والا دوسرا آلہ"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ایسا کمپیوٹر، ٹیبلیٹ یا فون استعمال کریں جس پر آپ بھروسہ کرتے ہیں۔"</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"‏اپنے دوسرے آلے پر، اگلی اسکرین پر دکھائے گئے URL پر جائیں۔"</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"‏اس آلہ کا استعمال کرتے ہوئے، اپنے دوسرے آلہ پر ظاہر ہونے والے QR کوڈ کو اسکین کریں۔"</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"چیک کریں کہ دونوں اسکرینوں پر معلومات ایک جیسی ہیں۔"</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"میں تیار ہوں"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"اپنے دوسرے آلے کے ساتھ اس ویب پتہ پر جائیں"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"‏اپنا دوسرا آلہ استعمال کرتے ہوئے، اس QR کوڈ کو اسکین کریں یا نیچے دیا گیا ویب پتہ درج کریں۔ ہدایات پر عمل کریں، پھر جاری رکھنے کے لیے یہاں واپس آئیں۔"</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"چیک کریں کہ آپ درست ویب پتے پر ہیں"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"‏اپنے نئے آلے پر QR کوڈ کو اسکین کریں"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"یہ آپ کے آلے کی منفرد معلومات بھیجتا ہے جسے دوسرے آلے کی توثیق کے لیے شناخت کاران کے نام سے جانا جاتا ہے۔"</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"آپ کے آلے کی معلومات بھیجی جا رہی ہے…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"اس میں کچھ وقت لگ سکتا ہے"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"توثیق مکمل ہو گئی"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ذیل میں آلہ کی معلومات کا اپنے دوسرے آلہ پر موجود معلومات سے موازنہ کریں تاکہ یہ یقینی بنایا جا سکے کہ وہ مماثل ہیں۔"</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏اگر دونوں آلات پر موجود معلومات مماثل نہیں ہیں تو ہو سکتا ہے یہ آلہ سیکیورٹی خطرات کے ساتھ Android کا غیر محفوظ ورژن استعمال کر رہا ہو۔"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"یہ دفتری پروفائل اس کے زیر انتظام ہے:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"‫<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> کے زیر انتظام ہے"</string>
     <string name="launch_by_default" msgid="892824422067985734">"بطور ڈیفالٹ کھولیں"</string>
@@ -4664,6 +4678,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏وہ ایپس جن کے لیے آپ نے اجازتوں میں &lt;strong&gt;ہمیشہ اجازت دیں&lt;/strong&gt; کو منتخب کیا ہے وہ یہاں دکھائی گئی ہیں۔ وہ ایپس جنہیں آپ نے &lt;strong&gt;صرف اس بار&lt;/strong&gt; اجازت دی ہے یا اجازت نہیں دی ہے وہ نہیں دکھائی جاتی ہیں۔"</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"اگر آپ اسکرین آٹومیشن کی اجازت نہیں دیتے ہیں تو بھی <xliff:g id="ID_1">%1$s</xliff:g> ان ایپس کے ساتھ تعامل کر سکتی ہے جو <xliff:g id="ID_2">%1$s</xliff:g> سے دوسرے طریقوں سے منسلک ہیں۔"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"جب آپ اس اسکرین پر کسی ایپ کو ہٹاتے ہیں تو بھی <xliff:g id="ID_1">%1$s</xliff:g> ان ایپس کے ساتھ تعامل کر سکتی ہے جو <xliff:g id="ID_2">%1$s</xliff:g> سے دوسرے طریقوں سے منسلک ہیں۔"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"‫<xliff:g id="ID_1">%1$s</xliff:g> اب بھی اس ایپ کے ساتھ تعامل کر سکتی ہے جو <xliff:g id="ID_2">%1$s</xliff:g> سے دوسرے طریقوں سے منسلک ہے، چاہے آپ اسے اسکرین آٹومیشن کے لیے اجازت نہ دیں۔"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ایپس کو دیگر ایپس کی اسکرین کے مواد کے ساتھ تعامل کر کے ٹاسکس مکمل کرنے میں آپ کی مدد کرنے کی اجازت دیں"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ایپس کو ٹاسکس مکمل کرنے میں آپ کی مدد کرنے کے لیے اسکرین کے مواد کو دیکھنے اور اس کے ساتھ تعامل کرنے کی اجازت دیں"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ہر بار پوچھیں"</string>
@@ -4675,9 +4690,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ایپ ہٹا دی گئی"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"تمام ایپس ہٹا دی گئیں"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"اسسٹنٹ کی ترتیبات"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"مزید اختیارات"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"تمام ایپس کو ری سیٹ کریں"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ہمیشہ اجازت یافتہ"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"اجازت نہیں ہے"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"‫<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> کو خودکار بنایا جا رہا ہے"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"‫<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> آپ کو ٹاسکس مکمل کرنے میں مدد کرنے کے لیے <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> کی اسکرین کے مواد کو دیکھ سکتی ہے اور اس کے ساتھ تعامل کر سکتی ہے۔"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"اگرچہ آپ اسکرین آٹومیشن کے لیے <xliff:g id="ID_1">%1$s</xliff:g> کو اجازت نہیں دیتے ہیں لیکن یہ اب بھی <xliff:g id="ID_2">%2$s</xliff:g> کے ساتھ دوسرے طریقوں سے تعامل کر سکتی ہے۔"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{‫1 ایپ کی اجازت ہے}other{‫# ایپس کی اجازت ہے}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{‫1 ایپ کو اجازت دی گئی}other{‫# ایپس کی اجازت ہے}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"کسی ایپ کو اجازت نہیں ہے"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"کسی ایپ کو اجازت نہیں ہے"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"تمام ایپس کو ہٹائیں"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ڈیفالٹ ڈیجیٹل اسسٹنٹ"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"‫<xliff:g id="ID_1">%1$s</xliff:g> اسکرین آٹومیشن کا استعمال نہیں کر سکتی"</string>
@@ -4739,6 +4762,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"والد/والدہ درکار ہیں"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"مدد طلب کریں"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"اس ترتیب کو تبدیل کرنے کے لیے، آپ کے آلہ یا اکاؤنٹ کے لیے کنٹرولز سیٹ کرنے والے شخص کو آپ کے لیے اسے تبدیل کرنے کی ضرورت ہوگی۔"</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"‏مزید معلومات کے لیے، اپنے IT منتظم سے رابطہ کریں"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"مزید تفصیلات"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"آپ کا منتظم آپ کے دفتری پروفائل سے وابستہ ایپس اور ڈیٹا، بشمول ترتیبات، اجازتیں، کارپوریٹ رسائی، نیٹ ورک کی سرگرمی اور آلہ کے مقام کی معلومات مانیٹر اور منظم کر سکتا ہے۔"</string>
@@ -5470,12 +5497,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"‏اس آلے پر متعدد SIMs کا استعمال کرنے کے لیے اپنے موبائل نیٹ ورک کی ترجیحات سیٹ کریں"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"‏اپنی SIMs پر لیبل لگائیں"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"آپ کو یہ لیبلز کال کرنے، ٹیکسٹ بھیجنے، ڈیٹا کا استعمال کرنے پر اور ترتیبات میں نظر آئیں گے"</string>
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"آپ کو یہ لیبلز ٹیکسٹ بھیجنے، ڈیٹا کا استعمال کرنے پر اور ترتیبات میں نظر آئیں گے"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"‏SIM لیبل"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"لیبل"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"‏منتخب کریں کہ کون سا SIM استعمال کرنا ہے"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"‏آپ ایک وقت میں 2 SIM کا استعمال کر سکتے ہیں"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"‏اپنی بنیادی SIMs سیٹ کریں"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"‏منتخب کریں کہ کالز، ٹیکسٹس اور ڈیٹا کے لیے بطور ڈیفالٹ کون سی SIM استعمال کرنی ہے"</string>
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"‏منتخب کریں کہ ٹیکسٹس اور ڈیٹا کے لیے بطور ڈیفالٹ کون سی SIMs استعمال کرنی ہیں"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"‏آپ کی بنیادی SIMs"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"کالز"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"ٹیکسٹس"</string>
@@ -6143,6 +6172,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ہر اسٹور مواد کی درجہ بندی مختلف طریقے سے کرتا ہے۔ ایپ کی درجہ بندی اسٹورز میں مختلف ہو سکتی ہے۔"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"مواد کی درجہ بندیوں کے لحاظ سے ایپس کو فلٹر کریں"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ایپ کی حدود"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ویب مواد فلٹرز"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ویب سائٹ کے فلٹرز، سائٹس بلاک کریں، براؤزر فلٹرز، فُحش سائٹس بلاک کریں، سائٹس کو فلٹر کریں، تلاش کے نتائج کو بلاک کریں، فُحش تلاش کے نتائج کو فلٹر کریں، مواد کی پابندیاں"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ویب سائٹس"</string>

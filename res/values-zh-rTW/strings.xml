@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g>憑證"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP 方法"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"階段 2 驗證"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"自動"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA 憑證"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"最低傳輸層安全標準版本"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"線上憑證狀態"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"最近使用的應用程式"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"快速設定"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"附註"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"查看/隱藏桌面"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"選擇<xliff:g id="CORNER">%1$s</xliff:g>的捷徑"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下角"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"提供意見"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"你對放大功能的滿意度為何？"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"參加問卷調查"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"由管理員控管"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"下載的應用程式"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"實驗性"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"功能標記"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{從螢幕頂端向下滑動。完成裝置設定後即可使用這個捷徑。}other{用 # 指從螢幕頂端向下滑動。完成裝置設定後即可使用這個捷徑。}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"頂端資料列索引鍵"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"按下鍵盤最上排的無障礙鍵"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"頂端資料列索引鍵"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"快速設定"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"音量鍵"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"音量鍵"</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"上次完全充飽電"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"電池在充飽後的預估使用時間"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"電池的剩餘使用時間為概略值，而且會隨使用情形變化"</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"電池用量"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"自上次充飽電後未曾使用"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"過去 24 小時未曾使用"</string>
@@ -4454,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"若未限制 Root 存取權，裝置會有嚴重的安全性漏洞，甚至可能受損。如要限制 Root 存取權，請按照裝置製造商的指示操作。"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"透過其他裝置驗證"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"驗證開機程序雜湊"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"這個工作資料夾是由下列應用程式管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由 <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> 管理"</string>
     <string name="launch_by_default" msgid="892824422067985734">"預設開啟"</string>
@@ -4664,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"這裡會顯示你選擇「一律允許」&lt;strong&gt;&lt;/strong&gt;權限的應用程式，不會顯示你選擇「僅允許這一次」&lt;strong&gt;&lt;/strong&gt;或「不允許」的應用程式。"</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"如果不允許螢幕自動化動作，「<xliff:g id="ID_1">%1$s</xliff:g>」仍可能透過其他方式與連結至「<xliff:g id="ID_2">%1$s</xliff:g>」的應用程式互動。"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"移除這個畫面上的應用程式後，「<xliff:g id="ID_1">%1$s</xliff:g>」可能還是能以其他方式與連結至「<xliff:g id="ID_2">%1$s</xliff:g>」的應用程式互動。"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"即使不允許「<xliff:g id="ID_1">%1$s</xliff:g>」執行螢幕自動化操作，該應用程式仍可能透過其他方式與連結「<xliff:g id="ID_2">%1$s</xliff:g>」的應用程式互動。"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"允許應用程式與其他應用程式的畫面內容互動，協助你完成工作"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"允許應用程式查看畫面，並與當中的內容互動，協助你完成工作"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"每次都詢問"</string>
@@ -4675,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"應用程式已從清單中移除"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"已移除所有應用程式"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"數位助理設定"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"更多選項"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"重設所有應用程式"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"一律允許"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"不允許"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"自動化「<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>」"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"「<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>」可查看「<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>」的畫面，並與當中的內容互動，協助你完成工作。"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"即使不允許「<xliff:g id="ID_1">%1$s</xliff:g>」執行螢幕自動化操作，該應用程式仍可能透過其他方式與「<xliff:g id="ID_2">%2$s</xliff:g>」互動。"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"未允許任何應用程式"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"未允許任何應用程式"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"移除所有應用程式"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"預設數位助理"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"「<xliff:g id="ID_1">%1$s</xliff:g>」無法使用螢幕自動化功能"</string>
@@ -4739,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"必須由家長操作"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"請求協助"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"只有原先在裝置或帳戶上設定監護功能的使用者，才能替你變更這項設定。"</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"詳情請洽 IT 管理員"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"其他詳細資訊"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"你的管理員可以監控及管理與你的工作資料夾相關聯的應用程式和資料，包括設定、權限、公司系統權限、網路活動，以及裝置的位置資訊。"</string>
@@ -5470,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"如要在這部裝置上使用多張 SIM 卡，請設定偏好的行動網路"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"為 SIM 卡加上標籤"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"撥打電話、傳送訊息及使用數據網路和「設定」頁面時，你會看到這些標籤"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM 卡標籤"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"標籤"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"選取要使用的 SIM 卡"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"你可以同時使用 2 張 SIM 卡"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"設定主要 SIM 卡"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"選擇用於通話、訊息和數據傳輸的預設 SIM 卡"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"你的主要 SIM 卡"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"通話"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"訊息"</string>
@@ -5880,7 +5929,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{過去 # 個月內安裝的應用程式}other{過去 # 個月內安裝的應用程式}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{超過 # 個月前安裝的應用程式}other{超過 # 個月前安裝的應用程式}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"螢幕存取權"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"個人化建議管理工具"</string>
+    <string name="personal_context_title" msgid="103343730520411003">"個人化脈絡管理工具"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"允許存取這個應用程式的畫面內容，以主動提供協助"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"顯示比例"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"如果這個應用程式不適合用 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 的預設比例顯示，請嘗試新比例"</string>
@@ -6143,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"各商店的內容分級標準不同，因此應用程式在不同商店的內容分級可能有差異。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"依內容分級篩選應用程式"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"應用程式使用限制"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"網路內容篩選器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"網站篩選器, 封鎖網站, 瀏覽器篩選器, 封鎖露骨內容網站, 篩選網站, 封鎖搜尋結果, 篩選露骨搜尋結果, 內容限制"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"網站"</string>

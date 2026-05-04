@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> credentials"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP method"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Phase 2 authentication"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automatic"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA certificate"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimum TLS version"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Online Certificate Status"</string>
@@ -2056,8 +2055,8 @@
     <string name="force_stop_dlg_text" msgid="1527286468544457368">"If you force stop an app, it may misbehave."</string>
     <string name="app_disable_dlg_positive" msgid="1414218905322009505">"Disable app"</string>
     <string name="app_disable_dlg_text" msgid="2449382902751908916">"If you disable this app, Android and other apps may no longer function as intended. Keep in mind, you can’t delete this app since it came pre-installed on your device. By disabling, you turn this app off and hide it on your device."</string>
-    <string name="hsu_app_warning_dialog_title" msgid="3592774932265338674">"System User App"</string>
-    <string name="hsu_app_warning_dialog_message" msgid="6322037379880072092">"This app is running for the System User. Changes you make will affect all users on this device."</string>
+    <string name="hsu_app_warning_dialog_title" msgid="3592774932265338674">"System user app"</string>
+    <string name="hsu_app_warning_dialog_message" msgid="6322037379880072092">"This app is running for the system user. Changes you make will affect all users on this device."</string>
     <string name="hsu_app_admin_only_explanation" msgid="5126471515079300857">"Only the device admin can manage this app."</string>
     <string name="app_install_details_group_title" msgid="1172114479073704677">"Store"</string>
     <string name="app_install_details_title" msgid="7783556181897142187">"App details"</string>
@@ -2290,7 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Recent apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notifications"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Quick settings"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Note"</string>
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Note-taking"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Peek/unpeek desktop"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Choose a shortcut for the <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"bottom-left corner"</string>
@@ -3008,7 +3007,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Last full charge"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Full charge lasts about"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Remaining battery life is approximate and can change based on usage"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Battery usage"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"No usage since last full charge"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"No usage for past 24 hr"</string>
@@ -4451,6 +4449,24 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Unrestricted root access exposes your device to serious security breaches and even potential damage. To restrict root access, follow the instructions from the device manufacturer."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verify with another device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot hash"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"You can double-check if your Android version is authentic by using a trusted second device."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"What you\'ll need"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Another device with a browser"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Use a computer, tablet, or phone you trust."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"On your other device, go to the URL shown on the next screen."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Using this device, scan the QR code that appears on your other device."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Check that the information on both screens is identical."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"I\'m ready"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Visit this web address with your other device"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Using your other device, scan this QR code or enter the web address below. Follow the instructions, then return here to continue."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Check that you\'re on the right web address"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Scan the QR code on your other device"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"This sends over your device\'s unique information known as identifiers for the other device to verify."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Sending your device information…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"This may take a few moments"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verification complete"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compare the device information below with those on your other device to make sure they match."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"If the information on both devices do not match, this device may be using an unsafe version of Android with security risks."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"This work profile is managed by:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Managed by <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Open by default"</string>
@@ -4661,6 +4677,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps for which you chose &lt;strong&gt;Always Allow&lt;/strong&gt; in permissions are shown here. Apps you allowed &lt;strong&gt;Only this time&lt;/strong&gt; or didn’t allow aren’t shown."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"If you don’t allow screen automation, <xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"When you remove an app on this screen, <xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with an app that is connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways, even if you don’t allow it for screen automation."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Allow apps to help you complete tasks by interacting with other apps’ screen content"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Allow apps to see and interact with screen content to help you complete tasks"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Ask every time"</string>
@@ -4672,9 +4689,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App removed"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"All apps removed"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant settings"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"More options"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Reset all apps"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Always allowed"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Not allowed"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automating <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> can see and interact with screen content of <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>, to help you complete tasks."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with <xliff:g id="ID_2">%2$s</xliff:g> in other ways, even if you don’t allow it for screen automation."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app allowed}other{# apps allowed}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app allowed}other{# apps allowed}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"No apps allowed"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"No apps allowed"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Remove all apps"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Default digital assistant"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> can’t use screen automation"</string>
@@ -4736,6 +4761,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Parent needed"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Ask for help"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"To change this setting, the person who set up controls for your device or account will need to change it for you."</string>
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Blocked by parental controls"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"This setting is currently blocked by parental controls on this device. To change this setting, the person who manages parental controls will need to change it for you."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"For more info, contact your IT admin"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"More details"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Your admin can monitor and manage apps and data associated with your work profile, including settings, permissions, corporate access, network activity, and the device\'s location information."</string>
@@ -5467,12 +5494,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Set your mobile network preferences to use multiple SIMs on this device"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Label your SIMs"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"You’ll see these labels when making calls, sending texts, and using data, and in Settings"</string>
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"You’ll see these labels when sending texts, and using data, and in Settings"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM label"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Label"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Select which SIMs to use"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"You can use 2 SIMs at a time"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Set your primary SIMs"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Choose which SIMs to use by default for calls, texts, and data"</string>
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Choose which SIMs to use by default for texts and data"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Your primary SIMs"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Calls"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Texts"</string>
@@ -6140,6 +6169,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Each store rates content differently. An app’s rating may vary across stores."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filter apps by content ratings"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App limits"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
