@@ -26,7 +26,6 @@ import android.util.Log
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.withStarted
 import androidx.preference.Preference
-import com.android.keyattestation.verifier.VerifiedBootState
 import com.android.settings.R
 import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInformation
 import com.android.settings.dashboard.DashboardFragment
@@ -213,12 +212,6 @@ class BinaryTransparencyFragment() : DashboardFragment() {
                 expandableInformation[BOOTLOADER_LOCKED_KEY] = bootloaderLocked.toBoolean()
             }
 
-            val rootedBuild = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_STATE_KEY]
-            if (rootedBuild != null) {
-                expandableInformation[ROOT_ACCESS_KEY] =
-                    rootedBuild.equals(VerifiedBootState.VERIFIED.toString(), ignoreCase = true)
-            }
-
             use(ExpandableOptionsPreferenceController::class.java)
                 .setExpandableInformation(expandableInformation)
 
@@ -275,6 +268,5 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         public const val CERTIFIED_BUILD_KEY = "abt_official_certified_build_preference_group"
         public const val BUILD_PREVALENCE_KEY = "abt_build_prevalence_preference_group"
         public const val BOOTLOADER_LOCKED_KEY = "abt_bootloader_locked_preference_group"
-        public const val ROOT_ACCESS_KEY = "abt_root_access_preference_group"
     }
 }

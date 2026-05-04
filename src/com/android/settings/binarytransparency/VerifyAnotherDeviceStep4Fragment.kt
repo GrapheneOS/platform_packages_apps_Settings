@@ -117,7 +117,7 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
     private suspend fun postAttestationToWebApp(sessionId: String, certs: List<X509Certificate>) {
         try {
             val certsBase64 = certs.map { AttestationUtils.toPemString(it) }.joinToString("\n")
-            val url = URL("${VERIFIER_WEB_SERVICE_URL}/session/$sessionId")
+            val url = URL("${VerifyAnotherDeviceActivity.WEB_APP_URL}/session/$sessionId")
             val connection = url.openConnection() as HttpURLConnection
             connection.requestMethod = "POST"
             connection.doOutput = true
@@ -142,8 +142,5 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
 
     companion object {
         private const val TAG = "VerifyAnotherDeviceStep4Fragment"
-        // TODO(b/480983004) - Update the URL to the prod URL once it is available.
-        private const val VERIFIER_WEB_SERVICE_URL =
-            "https://abt-webapp-186767687372.us-west1.run.app"
     }
 }

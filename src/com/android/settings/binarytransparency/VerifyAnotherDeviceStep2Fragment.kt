@@ -43,10 +43,12 @@ class VerifyAnotherDeviceStep2Fragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         val abtQrCode = view.findViewById<ImageView>(R.id.abt_qr_code)
-        abtQrCode.setImageBitmap(QrCodeGenerator.encodeQrCode(WEB_APP_URL, QR_SIZE, false))
+        abtQrCode.setImageBitmap(
+            QrCodeGenerator.encodeQrCode(VerifyAnotherDeviceActivity.WEB_APP_URL, QR_SIZE, false)
+        )
 
         val abtQrCodeUrl = view.findViewById<TextView>(R.id.abt_qr_code_url)
-        abtQrCodeUrl.text = WEB_APP_URL
+        abtQrCodeUrl.text = VerifyAnotherDeviceActivity.WEB_APP_URL
 
         val glifLayout = view.findViewById<GlifLayout>(R.id.setup_wizard_layout)
         val mixin = glifLayout.getMixin(FooterBarMixin::class.java)
@@ -74,7 +76,6 @@ class VerifyAnotherDeviceStep2Fragment : Fragment() {
 
     companion object {
         private const val TAG = "VerifyAnotherDeviceStep2Fragment"
-        private const val WEB_APP_URL = "https://abt-webapp-186767687372.us-west1.run.app"
         private const val QR_SIZE = 512
     }
 }

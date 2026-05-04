@@ -66,14 +66,6 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
             R.string.abt_bootloader_locked_summary_explanation_positive,
             R.string.abt_bootloader_locked_summary_explanation_negative,
         ),
-        ROOT_ACCESS(
-            BinaryTransparencyFragment.ROOT_ACCESS_KEY,
-            R.string.abt_root_access_title,
-            R.string.abt_root_access_summary_positive,
-            R.string.abt_root_access_summary_negative,
-            R.string.abt_root_access_summary_explanation_positive,
-            R.string.abt_root_access_summary_explanation_negative,
-        ),
     }
 
     fun setExpandableInformation(expandableInformation: Map<String, Boolean>) {

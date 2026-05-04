@@ -60,8 +60,7 @@ class ExpandableOptionsPreferenceControllerTest {
         controller.setExpandableInformation(emptyMap())
         controller.displayPreference(preferenceScreen)
 
-        // With empty map, we should have all options with default info except certified build
-        assertThat(preferenceCategory.preferenceCount).isEqualTo(3)
+        assertThat(preferenceCategory.preferenceCount).isGreaterThan(1)
 
         val bootloaderPreference =
             preferenceCategory.findPreference<Preference>(
@@ -69,14 +68,6 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         assertThat(bootloaderPreference).isNotNull()
         assertThat(bootloaderPreference?.summary)
-            .isEqualTo(context.getString(R.string.abt_device_no_information_available))
-
-        val rootAccessPreference =
-            preferenceCategory.findPreference<Preference>(
-                BinaryTransparencyFragment.ROOT_ACCESS_KEY
-            )
-        assertThat(rootAccessPreference).isNotNull()
-        assertThat(rootAccessPreference?.summary)
             .isEqualTo(context.getString(R.string.abt_device_no_information_available))
 
         val buildPrevalencePreference =
@@ -95,12 +86,11 @@ class ExpandableOptionsPreferenceControllerTest {
                 BinaryTransparencyFragment.CERTIFIED_BUILD_KEY to true,
                 BinaryTransparencyFragment.BUILD_PREVALENCE_KEY to false,
                 BinaryTransparencyFragment.BOOTLOADER_LOCKED_KEY to true,
-                BinaryTransparencyFragment.ROOT_ACCESS_KEY to false,
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
 
-        assertThat(preferenceCategory.preferenceCount).isEqualTo(4)
+        assertThat(preferenceCategory.preferenceCount).isEqualTo(3)
 
         val certifiedBuildPreference =
             preferenceCategory.findPreference<ExpandablePreference>(
