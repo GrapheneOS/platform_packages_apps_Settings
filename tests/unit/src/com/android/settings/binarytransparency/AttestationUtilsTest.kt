@@ -24,8 +24,8 @@ import org.junit.runner.RunWith
 class AttestationUtilsTest {
 
     @Test
-    fun extractBuildInformation_nullCerts_returnsEmptyMap() {
-        val result = AttestationUtils.extractBuildInformation(null)
+    fun extractBuildInformation_emptyCerts_returnsEmptyMap() {
+        val result = AttestationUtils.extractBuildInformation(emptyList())
 
         assertThat(result).isEmpty()
     }

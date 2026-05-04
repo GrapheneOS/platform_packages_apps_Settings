@@ -16,6 +16,7 @@
 
 package com.android.settings.binarytransparency
 
+import android.app.AlertDialog
 import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
@@ -33,6 +34,7 @@ import com.android.settingslib.widget.FooterPreference
 import com.google.gson.Gson
 import java.net.HttpURLConnection
 import java.net.URL
+import java.security.cert.X509Certificate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -80,24 +82,73 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         displayBuildInformation(buildInformation)
     }
 
+    private fun showAlertDialogAndTerminateActivity(title: Int, message: Int) {
+        Log.i(TAG, "showAlertDialogAndTerminateActivity")
+        requireActivity().runOnUiThread {
+            AlertDialog.Builder(requireActivity())
+                .setTitle(title)
+                .setMessage(message)
+                .setPositiveButton(R.string.okay, { _, _ -> requireActivity().finish() })
+                .show()
+        }
+    }
+
     private suspend fun getBuildInformation(
         challenge: ByteArray
     ): Map<AttestedBuildInformation, String?> {
-        val certs = AttestationUtils.generateAttestationCertificate(challenge)
-        if (certs == null) {
-            Log.e(TAG, "Failed to generate attestation certificate")
-            return emptyMap<AttestedBuildInformation, String?>()
+        val certs: List<X509Certificate>
+        try {
+            certs = AttestationUtils.generateAttestationCertificate(challenge)
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to get build information", e)
+            showAlertDialogAndTerminateActivity(
+                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_attestation_generation_failed,
+            )
+            return emptyMap()
+        }
+        Log.i(TAG, "certs: $certs")
+
+        if (AttestationUtils.prodAnchors.isEmpty()) {
+            Log.e(TAG, "Could not download trust anchors")
+            showAlertDialogAndTerminateActivity(
+                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_network_error,
+            )
+            return emptyMap()
         }
 
         if (!AttestationUtils.validateCertificateChain(certs, challenge)) {
             Log.e(TAG, "Failed to validate attestation certificate")
-            return emptyMap<AttestedBuildInformation, String?>()
+            showAlertDialogAndTerminateActivity(
+                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_attestation_validation_failed,
+            )
+            return emptyMap()
         }
 
         val buildInformation = AttestationUtils.extractBuildInformation(certs)
 
         val vbmetaDigest = buildInformation[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY]
-        val info = getBuildInformationFromNetwork(vbmetaDigest)
+        if (vbmetaDigest == null || vbmetaDigest.isEmpty()) {
+            Log.e(TAG, "could not get verified boot hash")
+            showAlertDialogAndTerminateActivity(
+                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_vbmeta_digest_null,
+            )
+            return emptyMap()
+        }
+        val info: String
+        try {
+            info = getBuildInformationFromNetwork(vbmetaDigest)
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to get build information from network", e)
+            showAlertDialogAndTerminateActivity(
+                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_network_error,
+            )
+            return emptyMap()
+        }
         if (info.isNotEmpty()) {
             val mutableMap = mutableMapOf<String, String>()
             val mapping: Map<String, String> =
@@ -144,7 +195,11 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         return if (connection.responseCode == HttpURLConnection.HTTP_OK) {
             connection.inputStream.bufferedReader().use { it.readText() }
         } else {
-            Log.e(TAG, "Failed to read from network, response code: ${connection.responseCode}")
+            Log.e(TAG, "Service failed to return OK, response code: ${connection.responseCode}")
+            showAlertDialogAndTerminateActivity(
+                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_server_error,
+            )
             ""
         }
     }
