@@ -767,4 +767,57 @@ public class ChooseLockPasswordTest {
 
         assertThat(event.getScreenInfos()).hasSize(1);
     }
+
+    @Test
+    public void title_shouldUpdateOnFailureAndResetOnTyping() {
+        ChooseLockPassword activity = setupActivityWithPinTypeAndDefaultPolicy();
+        ChooseLockPasswordFragment fragment = getChooseLockPasswordFragment(activity);
+        ScrollToParentEditText passwordEntry = activity.findViewById(R.id.password_entry);
+
+        GlifLayout layout = activity.findViewById(R.id.setup_wizard_layout);
+        FooterBarMixin mixin = layout.getMixin(FooterBarMixin.class);
+        Button nextButton = mixin.getPrimaryButtonView();
+
+        // 1. Enter first PIN
+        passwordEntry.setText("482619");
+        fragment.updateUi();
+        nextButton.performClick();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert we are in NeedToConfirm
+        assertThat(fragment.mUiStage).isEqualTo(ChooseLockPasswordFragment.Stage.NeedToConfirm);
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_reenter_your_pin_header));
+
+        // 2. Enter wrong PIN (Attempt 1)
+        passwordEntry.setText("916284");
+        fragment.updateUi();
+        nextButton.performClick();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert we are in ConfirmWrong
+        assertThat(fragment.mUiStage).isEqualTo(ChooseLockPasswordFragment.Stage.ConfirmWrong);
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_confirm_pins_dont_match));
+
+        // 3. Start typing again (change text)
+        passwordEntry.setText("91628");
+        fragment.updateUi();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert title resets to "Re-enter your PIN"
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_reenter_your_pin_header));
+
+        // 4. Enter wrong PIN again (Attempt 2)
+        passwordEntry.setText("916284");
+        fragment.updateUi();
+        nextButton.performClick();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert title changes back to "PINs don't match"
+        assertThat(fragment.mUiStage).isEqualTo(ChooseLockPasswordFragment.Stage.ConfirmWrong);
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_confirm_pins_dont_match));
+    }
 }
