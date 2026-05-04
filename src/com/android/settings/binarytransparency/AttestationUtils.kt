@@ -17,6 +17,7 @@
 package com.android.settings.binarytransparency
 
 import android.os.SystemProperties
+import android.security.keystore.AttestationUtils as KeystoreAttestationUtils
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
@@ -35,8 +36,6 @@ import java.security.cert.TrustAnchor
 import java.security.cert.X509Certificate
 import java.security.spec.ECGenParameterSpec
 import java.time.Instant
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 
 /** Utility class for attestation certificate generation and validation. */
 object AttestationUtils {
@@ -80,34 +79,27 @@ object AttestationUtils {
      * @param challenge The challenge to be used for generating the certificate.
      * @return The list of certificates in the certificate chain.
      */
-    fun generateAttestationCertificate(challenge: ByteArray): List<X509Certificate>? {
-        return try {
-            val keyPairGenerator =
-                KeyPairGenerator.getInstance(KeyProperties.KEY_ALGORITHM_EC, "AndroidKeyStore")
-            keyPairGenerator.initialize(
-                KeyGenParameterSpec.Builder(KEYSTORE_ALIAS, KeyProperties.PURPOSE_SIGN)
-                    .setAlgorithmParameterSpec(ECGenParameterSpec("secp256r1"))
-                    .setDigests(KeyProperties.DIGEST_SHA256)
-                    .setAttestationChallenge(challenge)
-                    .setAttestationIds(
-                        intArrayOf(android.security.keystore.AttestationUtils.ID_TYPE_IMEI)
-                    )
-                    .setDevicePropertiesAttestationIncluded(true)
-                    .build()
-            )
-            keyPairGenerator.generateKeyPair()
+    fun generateAttestationCertificate(challenge: ByteArray): List<X509Certificate> {
+        val keyPairGenerator =
+            KeyPairGenerator.getInstance(KeyProperties.KEY_ALGORITHM_EC, "AndroidKeyStore")
+        keyPairGenerator.initialize(
+            KeyGenParameterSpec.Builder(KEYSTORE_ALIAS, KeyProperties.PURPOSE_SIGN)
+                .setAlgorithmParameterSpec(ECGenParameterSpec("secp256r1"))
+                .setDigests(KeyProperties.DIGEST_SHA256)
+                .setAttestationChallenge(challenge)
+                .setAttestationIds(intArrayOf(KeystoreAttestationUtils.ID_TYPE_IMEI))
+                .setDevicePropertiesAttestationIncluded(true)
+                .build()
+        )
+        keyPairGenerator.generateKeyPair()
 
-            val keyStore = KeyStore.getInstance("AndroidKeyStore")
-            keyStore.load(null)
-            keyStore
-                .getCertificateChain(KEYSTORE_ALIAS)
-                .orEmpty()
-                .map { it as X509Certificate }
-                .toList()
-        } catch (e: Exception) {
-            Log.e(TAG, "Failed to generate attestation certificate", e)
-            emptyList()
-        }
+        val keyStore = KeyStore.getInstance("AndroidKeyStore")
+        keyStore.load(null)
+        return keyStore
+            .getCertificateChain(KEYSTORE_ALIAS)
+            .orEmpty()
+            .map { it as X509Certificate }
+            .toList()
     }
 
     /**
@@ -120,28 +112,16 @@ object AttestationUtils {
     suspend fun validateCertificateChain(
         certList: List<X509Certificate>,
         challenge: ByteArray,
-    ): Boolean =
-        withContext(Dispatchers.IO) {
-            try {
-                if (certList.isEmpty()) {
-                    Log.e(TAG, "Attestation certificate is null")
-                    return@withContext false
-                }
-
-                if (prodAnchors.isEmpty()) {
-                    Log.e(TAG, "Prod anchors are empty, skipping certificate chain validation")
-                    return@withContext false
-                }
-
-                val verifier = Verifier({ prodAnchors }, { emptySet() }, Instant::now)
-                val result =
-                    verifier.verify(certList, ChallengeMatcher(ByteString.copyFrom(challenge)))
-                result is VerificationResult.Success
-            } catch (e: Exception) {
-                Log.e(TAG, "Failed to validate certificate chain", e)
-                false
-            }
+    ): Boolean {
+        if (certList.isEmpty()) {
+            Log.e(TAG, "Attestation certificate is null")
+            return false
         }
+
+        val verifier = Verifier({ prodAnchors }, { emptySet() }, Instant::now)
+        val result = verifier.verify(certList, ChallengeMatcher(ByteString.copyFrom(challenge)))
+        return result is VerificationResult.Success
+    }
 
     /**
      * Extracts the build information from the attestation certificate.
@@ -150,9 +130,9 @@ object AttestationUtils {
      * @return The map of attested build information.
      */
     fun extractBuildInformation(
-        certs: List<X509Certificate>?
+        certs: List<X509Certificate>
     ): Map<AttestedBuildInformation, String?> {
-        if (certs == null) {
+        if (certs.isEmpty()) {
             Log.e(TAG, "Attestation certificate is null")
             return emptyMap()
         }
