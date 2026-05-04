@@ -212,21 +212,21 @@ class IllustrationItem : Item {
                 return
             }
         apply {
-            setAnimation(inputStream, null)
-            repeatCount = LottieDrawable.INFINITE
             setFailureListener { throwable ->
                 Log.w(TAG, "Failed to load Lottie animation from URI: $uri", throwable)
             }
+            setAnimation(inputStream, null)
+            repeatCount = LottieDrawable.INFINITE
         }
     }
 
     private fun LottieAnimationView.prepareAnimation(@RawRes resId: Int) {
         apply {
-            setAnimation(resId)
-            repeatCount = LottieDrawable.INFINITE
             setFailureListener { throwable ->
                 Log.w(TAG, "Failed to load Lottie animation from resource ID: $resId", throwable)
             }
+            setAnimation(resId)
+            repeatCount = LottieDrawable.INFINITE
         }
     }
 
