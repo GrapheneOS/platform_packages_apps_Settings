@@ -16,7 +16,7 @@
 
 package com.android.settings.biometrics;
 
-import static android.app.admin.DevicePolicyIdentifiers.KEYGUARD_DISABLED_FEATURES_POLICY;
+
 
 import static com.android.settings.Utils.SETTINGS_PACKAGE_NAME;
 import static com.android.settings.biometrics.BiometricEnrollBase.EXTRA_FROM_SETTINGS_SUMMARY;
@@ -147,7 +147,7 @@ public class BiometricNavigationUtils {
                 .isCurrentUserOrProfile(context, enforcingAdmin.getUserHandle().getIdentifier())) {
             targetUserId = enforcingAdmin.getUserHandle().getIdentifier();
         }
-        intent.putExtra(DevicePolicyManager.EXTRA_RESTRICTION, KEYGUARD_DISABLED_FEATURES_POLICY);
+        intent.putExtra(DevicePolicyManager.EXTRA_RESTRICTION, UserManager.DISALLOW_BIOMETRIC);
         intent.putExtra(Intent.EXTRA_USER_ID, targetUserId);
         intent.putExtra(DevicePolicyManager.EXTRA_ENFORCING_ADMIN, enforcingAdmin);
         return intent;
