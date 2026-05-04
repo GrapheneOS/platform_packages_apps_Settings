@@ -80,16 +80,14 @@ public final class PreferredShortcuts {
             type = defaultTypes;
         }
 
-        if (Flags.preferredShortcutFiltersNavigationMode()) {
-            // GESTURE is only usable in gesture navigation mode.
-            if ((type & UserShortcutType.GESTURE) == UserShortcutType.GESTURE
-                    && !AccessibilityUtil.isGestureNavigateEnabled(context)) {
-                // Replace GESTURE with SOFTWARE
-                type = type & ~GESTURE;
-                type = type | SOFTWARE;
-            }
-            // SOFTWARE is usable in all navigation modes.
+        // GESTURE is only usable in gesture navigation mode.
+        if ((type & UserShortcutType.GESTURE) == UserShortcutType.GESTURE
+                && !AccessibilityUtil.isGestureNavigateEnabled(context)) {
+            // Replace GESTURE with SOFTWARE
+            type = type & ~GESTURE;
+            type = type | SOFTWARE;
         }
+        // SOFTWARE is usable in all navigation modes.
 
         return type;
     }

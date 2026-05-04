@@ -30,7 +30,6 @@ import android.content.ComponentName;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
@@ -241,23 +240,6 @@ public class PreferredShortcutsTest {
                 .isEqualTo(UserShortcutType.HARDWARE);
     }
 
-    @DisableFlags(com.android.settings.accessibility.Flags
-            .FLAG_PREFERRED_SHORTCUT_FILTERS_NAVIGATION_MODE)
-    @Test
-    public void retrieveUserShortcutType_preferGesture_buttonNav_flagOff_returnsGesture() {
-        String target = COMPONENT_NAME_1.flattenToString();
-        final PreferredShortcut shortcut = new PreferredShortcut(target, GESTURE);
-        PreferredShortcuts.saveUserShortcutType(mContext, shortcut);
-
-        Settings.Secure.putIntForUser(mContext.getContentResolver(),
-                Settings.Secure.NAVIGATION_MODE, NAV_BAR_MODE_3BUTTON, mContext.getUserId());
-
-        assertThat(PreferredShortcuts.retrieveUserShortcutType(mContext, target, GESTURE))
-                .isEqualTo(GESTURE);
-    }
-
-    @EnableFlags(com.android.settings.accessibility.Flags
-            .FLAG_PREFERRED_SHORTCUT_FILTERS_NAVIGATION_MODE)
     @Test
     public void retrieveUserShortcutType_preferGesture_buttonNav_returnsSoftware() {
         String target = COMPONENT_NAME_1.flattenToString();
