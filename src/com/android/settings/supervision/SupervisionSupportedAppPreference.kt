@@ -51,7 +51,10 @@ class SupervisionSupportedAppPreference(
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun onCreate(context: PreferenceLifecycleContext) {
-        if (Flags.enableSupportedAppsRetrievalUpdates()) {
+        if (
+            Flags.enableSupportedAppsRetrievalUpdates() &&
+                Flags.enableSupervisionSettingsUiUpdates()
+        ) {
             this.lifecycleContext = context
             attachFooter(learnMoreLink)
         }
@@ -59,7 +62,10 @@ class SupervisionSupportedAppPreference(
 
     override fun createWidget(context: Context) =
         NonClickablePreference(context, /* attrs= */ null).apply {
-            if (!Flags.enableSupportedAppsRetrievalUpdates()) {
+            if (
+                !Flags.enableSupportedAppsRetrievalUpdates() ||
+                    !Flags.enableSupervisionSettingsUiUpdates()
+            ) {
                 val packageManager = context.packageManager
 
                 val applicationInfo =
@@ -77,7 +83,11 @@ class SupervisionSupportedAppPreference(
 
     override fun bind(preference: androidx.preference.Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
-        if (Flags.enableSupportedAppsRetrievalUpdates() && (preference is NonClickablePreference)) {
+        if (
+            Flags.enableSupportedAppsRetrievalUpdates() &&
+                Flags.enableSupervisionSettingsUiUpdates() &&
+                (preference is NonClickablePreference)
+        ) {
             val packageManager = preference.context.packageManager
 
             val applicationInfo =
