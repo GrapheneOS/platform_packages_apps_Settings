@@ -50,7 +50,6 @@ class BluetoothDashboardScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
             precondition("The device hardware and bluetooth adapter must support Bluetooth and Auto-on.") {
                 val bluetoothManager = context.getSystemService(BluetoothManager::class.java)
                 val bluetoothAdapter =

@@ -52,19 +52,21 @@ class AdvancedConnectedDeviceApiScreen :
             type = AnyBoolean,
             purpose = R.string.connection_preferences_uwb_purpose,
         ) {
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition(R.string.uwb_settings_general_precondition) {
-                if (isUwbUserRestricted(context)) {
-                    EnterpriseRestriction(R.string.uwb_settings_unavailable_user_restriction)
+            precondition(R.string.uwb_policy_precondition) {
+                if (!isUwbUserRestricted(context)) {
+                    Allowed
                 } else {
-                    val uwbController = getUwbController(context)
-                    when (uwbController.availabilityStatus) {
-                        UwbPreferenceController.UNSUPPORTED_ON_DEVICE ->
-                            HardwareUnsupported(R.string.uwb_settings_unavailable_hardware)
-                        UwbPreferenceController.CONDITIONALLY_UNAVAILABLE ->
-                            RegionalRestriction(R.string.uwb_settings_unavailable_regulation)
-                        else -> Allowed
-                    }
+                    EnterpriseRestriction(R.string.uwb_settings_unavailable_user_restriction)
+                }
+            }
+            precondition(R.string.uwb_settings_general_precondition) {
+                val uwbController = getUwbController(context)
+                when (uwbController.availabilityStatus) {
+                    UwbPreferenceController.UNSUPPORTED_ON_DEVICE ->
+                        HardwareUnsupported(R.string.uwb_settings_unavailable_hardware)
+                    UwbPreferenceController.CONDITIONALLY_UNAVAILABLE ->
+                        RegionalRestriction(R.string.uwb_settings_unavailable_regulation)
+                    else -> Allowed
                 }
             }
             get { execute { getUwbController(context).isChecked } }

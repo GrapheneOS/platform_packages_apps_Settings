@@ -76,8 +76,7 @@ class AccountDetailApiScreen :
             }
         }
 
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-        precondition(R.string.account_detail_screen_preconditions) {
+        precondition(R.string.user_profile_enabled_precondition) {
             val userManager: UserManager =
                 context.getSystemService(UserManager::class.java)
                     ?: error("UserManager is not available.")
@@ -86,11 +85,14 @@ class AccountDetailApiScreen :
             if (!userInfo.isEnabled) {
                 Custom(PRECONDITIONS_USER_DISABLED, stability = PreconditionStability.UNSTABLE)
             } else {
-                if (getAccountsAsUser(Process.myUserHandle()).isNotEmpty()) {
-                    Allowed
-                } else {
-                    Custom(PRECONDITIONS_NO_ACCOUNT, stability = PreconditionStability.UNSTABLE)
-                }
+                Allowed
+            }
+        }
+        precondition(R.string.has_account_precondition) {
+            if (getAccountsAsUser(Process.myUserHandle()).isNotEmpty()) {
+                Allowed
+            } else {
+                Custom(PRECONDITIONS_NO_ACCOUNT, stability = PreconditionStability.UNSTABLE)
             }
         }
     }

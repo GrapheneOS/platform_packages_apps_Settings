@@ -61,7 +61,6 @@ class AppLocalePickerApiFirstScreen :
             }
         }
 
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
         precondition(R.string.app_locale_picker_screen_preconditions) {
             val packageName = keyParameters?.get(ARG_PACKAGE_NAME) ?: ""
             if (!TextUtils.isEmpty(packageName) && canDisplayLocaleUi(context, packageName)) {
