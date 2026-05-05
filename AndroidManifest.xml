@@ -3005,6 +3005,20 @@
         </activity>
 
         <activity
+            android:name=".supervision.applimits.view.SupervisionManageAllAppsActivity"
+            android:label="@string/supervision_manage_all_apps_title"
+            android:exported="true"
+            android:featureFlag="android.app.supervision.flags.enable_supervision_package_usage_apis">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.action.MANAGE_SUPERVISION_APP_LIMITS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_supervision" />
+        </activity>
+
+        <activity
             android:name=".supervision.credentialmanagement.SupervisionPinManagementActivity"
             android:label="@string/supervision_pin_management_preference_title"
             android:exported="true">
