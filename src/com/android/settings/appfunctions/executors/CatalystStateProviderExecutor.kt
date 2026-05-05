@@ -26,6 +26,7 @@ import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
+import com.android.settings.fuelgauge.AdvancedPowerUsageDetailScreen
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceHierarchyNode
@@ -78,6 +79,7 @@ class CatalystStateProviderExecutor(
     ): DeviceStateProviderExecutorResult {
         // Cache the app list as it is used for multiple screens and is expensive to compute.
         AppListRepositoryImpl.useCaching = true
+        AdvancedPowerUsageDetailScreen.useCaching = true
         try {
             val perScreenDeviceStatesList = mutableListOf<PerScreenDeviceStates>()
             val maxParallelism = Settings.Global.getInt(
@@ -210,6 +212,7 @@ class CatalystStateProviderExecutor(
         } finally {
             // Disable caching for the next execution to avoid stale data.
             AppListRepositoryImpl.useCaching = false
+            AdvancedPowerUsageDetailScreen.useCaching = false
         }
     }
 

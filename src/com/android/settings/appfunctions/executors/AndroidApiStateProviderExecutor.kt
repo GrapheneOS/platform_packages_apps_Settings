@@ -41,7 +41,6 @@ import com.android.settings.appfunctions.stateprovidersources.ScreenTimeoutState
 import com.android.settings.appfunctions.stateprovidersources.SharedDeviceStateData
 import com.android.settings.appfunctions.stateprovidersources.WifiStatusStateSource
 import com.android.settings.appfunctions.stateprovidersources.ZenModesStateSource
-import com.android.settings.fuelgauge.batteryusage.BatteryUsageStateSource
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.async
@@ -66,7 +65,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
             AppsStorageStateSource(),
             BatterySaverStateSource(),
             BatteryStatusStateSource(),
-            BatteryUsageStateSource(),
             BubblesStateSource(),
             LockScreenStateSource(),
             ManagedProfileStateSource(),
