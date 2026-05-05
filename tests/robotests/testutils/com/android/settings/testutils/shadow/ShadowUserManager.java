@@ -53,6 +53,7 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
 
     private static boolean sIsSupportsMultipleUsers;
     private static boolean sIsMultipleAdminEnabled = false;
+    private static boolean sIsHeadlessSystemUserMode = false;
 
     private static final int PRIMARY_USER_ID = 0;
 
@@ -86,6 +87,9 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
     public static void reset() {
         sIsSupportsMultipleUsers = false;
         sIsMultipleAdminEnabled = false;
+        sIsHeadlessSystemUserMode = false;
+        getShadow().mUserProfileInfos.clear();
+        getShadow().mUserInfoMap.clear();
     }
 
     /**
@@ -278,10 +282,7 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
 
     @Implementation
     protected UserInfo getUserInfo(@UserIdInt int userId) {
-        return mUserProfileInfos.stream()
-                .filter(userInfo -> userInfo.id == userId)
-                .findFirst()
-                .orElse(super.getUserInfo(userId));
+        return mUserInfoMap.getOrDefault(userId, super.getUserInfo(userId));
     }
 
     @Implementation
@@ -372,6 +373,15 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
         } else {
             userInfo.flags &= ~UserInfo.FLAG_ADMIN;
         }
+    }
+
+    @Implementation
+    protected static boolean isHeadlessSystemUserMode() {
+        return sIsHeadlessSystemUserMode;
+    }
+
+    public static void setHeadlessSystemUserMode(boolean isHeadlessSystemUserMode) {
+        sIsHeadlessSystemUserMode = isHeadlessSystemUserMode;
     }
 
     @Implementation

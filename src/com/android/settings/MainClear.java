@@ -666,7 +666,8 @@ public class MainClear extends InstrumentedFragment implements OnGlobalLayoutLis
         }
         // Checking for all other users and their profiles if any.
         View otherUsers = mContentView.findViewById(R.id.other_users_present);
-        final boolean hasOtherUsers = (um.getUserCount() - profilesSize) > 0;
+        int nonHumanUsersCount = UserManager.isHeadlessSystemUserMode() ? 1 : 0;
+        boolean hasOtherUsers = (um.getUserCount() - profilesSize) > nonHumanUsersCount;
         otherUsers.setVisibility(hasOtherUsers ? View.VISIBLE : View.GONE);
     }
 
