@@ -226,12 +226,13 @@ class SupervisionManageAllAppsScreenTest {
             val data =
                 Intent().putExtra(SupervisionAppLimitEditorScreen.UPDATED_POLICY_KEY, mockPolicy)
 
-            val handled = preferenceScreenCreator.onActivityResult(
-                mockLifeCycleContext,
-                SupervisionManageAllAppsScreen.REQUEST_CODE_APP_LIMIT_EDITOR,
-                Activity.RESULT_OK,
-                data,
-            )
+            val handled =
+                preferenceScreenCreator.onActivityResult(
+                    mockLifeCycleContext,
+                    SupervisionManageAllAppsScreen.REQUEST_CODE_APP_LIMIT_EDITOR,
+                    Activity.RESULT_OK,
+                    data,
+                )
 
             assertThat(handled).isTrue()
         }

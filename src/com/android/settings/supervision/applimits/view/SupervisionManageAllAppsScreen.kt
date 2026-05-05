@@ -34,6 +34,7 @@ import androidx.lifecycle.repeatOnLifecycle
 import androidx.preference.Preference
 import androidx.preference.PreferenceGroup
 import com.android.settings.CatalystFragment
+import com.android.settings.CatalystSettingsActivity
 import com.android.settings.R
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.core.SubSettingLauncher
@@ -50,6 +51,9 @@ import com.android.settingslib.supervision.SupervisionIntentProvider
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
+
+class SupervisionManageAllAppsActivity :
+    CatalystSettingsActivity(SupervisionManageAllAppsScreen.KEY)
 
 /** Screen for managing all apps on the device. (Settings > Parental controls > App limits). */
 @ProvidePreferenceScreen(SupervisionManageAllAppsScreen.KEY)
