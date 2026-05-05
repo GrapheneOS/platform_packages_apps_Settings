@@ -112,10 +112,6 @@
     <!-- no translation found for wifi_peap_phase2_entries:0 (216057524135120526) -->
     <!-- no translation found for wifi_peap_phase2_entries_with_sim_auth:0 (7299975321525223825) -->
     <!-- no translation found for wifi_ttls_phase2_entries:0 (155063150538826206) -->
-    <!-- no translation found for wifi_ttls_phase2_entries:1 (1722532224002865691) -->
-    <!-- no translation found for wifi_ttls_phase2_entries:2 (5641187721704624900) -->
-    <!-- no translation found for wifi_ttls_phase2_entries:3 (1279572643991028136) -->
-    <!-- no translation found for wifi_ttls_phase2_entries:4 (5544257282434724346) -->
   <string-array name="wifi_ip_settings">
     <item msgid="6665889765350160154">"DHCP"</item>
     <item msgid="6215795691318745695">"Statisch"</item>
@@ -515,7 +511,7 @@
   <string-array name="display_over_apps_permission_change_exempt">
   </string-array>
   <string-array name="action_corner_action_titles">
-    <item msgid="8199124402836468201">"Keine"</item>
+    <item msgid="8199124402836468201">"Keiner"</item>
     <item msgid="321837941231023175">"Startseite"</item>
     <item msgid="953234843613969792">"Zuletzt aktive Apps"</item>
     <item msgid="1713942773283586136">"Benachrichtigungen"</item>
