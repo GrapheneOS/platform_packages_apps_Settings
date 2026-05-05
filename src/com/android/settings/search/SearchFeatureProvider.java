@@ -134,7 +134,7 @@ public interface SearchFeatureProvider {
             ActivityEmbeddingRulesController.registerTwoPanePairRuleForSearchInPrimaryPane(
                     context,
                     searchComponentName,
-                    intent.getAction());
+                    null /* secondaryIntentAction */);
         } else {
             ActivityEmbeddingRulesController.registerTwoPanePairRuleForSettingsHome(
                     context,
