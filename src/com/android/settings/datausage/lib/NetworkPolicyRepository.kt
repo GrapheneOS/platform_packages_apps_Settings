@@ -118,6 +118,23 @@ open class NetworkPolicyRepository(context: Context) {
     open suspend fun setPolicyWarningBytes(subId: Int, warningBytes: Long) =
         updatePolicy(subId) { it.warningBytes = warningBytes }
 
+    /**
+     * Gets the limit string for data limit using DataUsageFormatter.
+     *
+     * Following the legacy Java logic:
+     * - If limitBytes is not DISABLED: returns formatted data usage string.
+     * - If limitBytes is DISABLED: returns "".
+     */
+    @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
+    open suspend fun getDataLimitSummary(subId: Int): String {
+        val limitBytes = getPolicyLimitBytes(subId)
+        return if (limitBytes != NetworkPolicy.LIMIT_DISABLED) {
+            dataUsageFormatter.formatDataUsage(limitBytes)
+        } else {
+            ""
+        }
+    }
+
     /** Retrieves the network policy limit in bytes for the specific subscription ID. */
     @RequiresPermission(Manifest.permission.READ_PHONE_STATE)
     private suspend fun getPolicyLimitBytes(subId: Int): Long =

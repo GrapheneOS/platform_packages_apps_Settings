@@ -24,6 +24,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_SUMMARY_KEY
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_LIMIT_SWITCH_KEY
 import com.android.settings.datausage.BillingCycleScreenApi.Companion.DATA_WARNING_SWITCH_KEY
 import com.android.settings.datausage.lib.NetworkPolicyRepository
@@ -212,6 +213,20 @@ class BillingCycleScreenApiTest {
         tester.set(DATA_LIMIT_SWITCH_KEY, false, parameters)
 
         verify(mockNetworkPolicyRepository).setDataLimitEnabled(TEST_SUB_ID, false)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun getDataLimitSummary_returnSummary() = runTest {
+        mockNetworkPolicyRepository.stub {
+            onBlocking { getDataLimitSummary(TEST_SUB_ID) } doReturn "5.00 GB"
+        }
+        val parameters = Parameters(Settings.EXTRA_SUB_ID to TEST_SUB_ID.toString())
+        tester.initializeScreenParameters(parameters)
+
+        val result = tester.get<String>(DATA_LIMIT_SUMMARY_KEY, parameters)
+
+        assertThat(result).isEqualTo("5.00 GB")
     }
 
     companion object {

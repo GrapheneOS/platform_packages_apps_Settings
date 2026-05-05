@@ -873,6 +873,7 @@
     <string name="data_warning_switch_purpose" translatable="false">Whether to enable mobile data usage warnings when approaching the set limit.</string>
     <string name="data_warning_limit_purpose" translatable="false">Summary of the current data warning limit.</string>
     <string name="data_limit_switch_purpose" translatable="false">Whether to enable mobile data usage limits.</string>
+    <string name="data_limit_summary_purpose" translatable="false">Summary of the current data limit.</string>
     <!-- Hearing device control screen start -->
     <string name="hearing_device_control_purpose" translatable="false">Control hearing device settings like ambient volume and presets.</string>
     <string name="hearing_device_bluetooth_address_purpose" translatable="false">The MAC address of the connected Bluetooth hearing device.</string>
