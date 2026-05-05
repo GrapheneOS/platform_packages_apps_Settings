@@ -85,6 +85,11 @@ public class ShadowAudioStreamsHelper {
         return sMockHelper.getAllSourcesByDevice();
     }
 
+    @Implementation
+    public String getProgramInfo(int broadcastId) {
+        return sMockHelper.getProgramInfo(broadcastId);
+    }
+
     /** Gets {@link CachedBluetoothDevice} in sharing or le connected */
     @Implementation
     public static Optional<CachedBluetoothDevice> getCachedBluetoothDeviceInSharingOrLeConnected(

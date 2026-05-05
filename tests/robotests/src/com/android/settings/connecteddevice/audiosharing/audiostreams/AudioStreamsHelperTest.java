@@ -315,6 +315,46 @@ public class AudioStreamsHelperTest {
     }
 
     @Test
+    public void getProgramInfo_hasSource_returnsProgramInfo() {
+        List<BluetoothDevice> devices = new ArrayList<>();
+        devices.add(mDevice);
+        when(mAssistant.getAllConnectedDevices()).thenReturn(devices);
+        BluetoothLeBroadcastReceiveState source = mock(BluetoothLeBroadcastReceiveState.class);
+        when(mDeviceManager.findDevice(any())).thenReturn(mCachedDevice);
+        when(mCachedDevice.getDevice()).thenReturn(mDevice);
+        when(mCachedDevice.getGroupId()).thenReturn(GROUP_ID);
+        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(source));
+        when(source.getBroadcastId()).thenReturn(BROADCAST_ID_1);
+        when(source.getSourceDevice()).thenReturn(mDevice);
+        when(mDevice.getAddress()).thenReturn("11:22:33:44:55:66");
+        List<Long> bisSyncState = new ArrayList<>();
+        bisSyncState.add(1L);
+        when(source.getBisSyncState()).thenReturn(bisSyncState);
+
+        BluetoothLeAudioContentMetadata contentMetadata =
+                mock(BluetoothLeAudioContentMetadata.class);
+        when(contentMetadata.getProgramInfo()).thenReturn("Program Info Test");
+        when(source.getSubgroupMetadata()).thenReturn(ImmutableList.of(contentMetadata));
+
+        String programInfo = mHelper.getProgramInfo(BROADCAST_ID_1);
+        assertThat(programInfo).isEqualTo("Program Info Test");
+    }
+
+    @Test
+    public void getProgramInfo_noSource_returnsNull() {
+        List<BluetoothDevice> devices = new ArrayList<>();
+        devices.add(mDevice);
+        when(mAssistant.getAllConnectedDevices()).thenReturn(devices);
+        when(mDeviceManager.findDevice(any())).thenReturn(mCachedDevice);
+        when(mCachedDevice.getDevice()).thenReturn(mDevice);
+        when(mCachedDevice.getGroupId()).thenReturn(GROUP_ID);
+        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of());
+
+        String programInfo = mHelper.getProgramInfo(BROADCAST_ID_1);
+        assertThat(programInfo).isNull();
+    }
+
+    @Test
     public void startMediaService_noDevice_doNothing() {
         mHelper.startMediaService(mContext, BROADCAST_ID_1, BROADCAST_NAME);
 

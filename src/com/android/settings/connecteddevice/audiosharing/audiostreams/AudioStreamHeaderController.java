@@ -46,6 +46,7 @@ import com.android.settingslib.widget.LayoutPreference;
 
 import java.util.concurrent.Executor;
 import java.util.concurrent.Executors;
+import java.util.Objects;
 
 import javax.annotation.Nullable;
 
@@ -156,7 +157,10 @@ public class AudioStreamHeaderController extends BasePreferenceController
                         () -> {
                             var sourceState = mAudioStreamsHelper.getConnectedBroadcastIdAndState(
                                     mHysteresisModeFixAvailable).get(mBroadcastId);
-                            var latestSummary = getLatestSummary(sourceState);
+
+                            String programInfo = mAudioStreamsHelper.getProgramInfo(mBroadcastId);
+
+                            var latestSummary = getLatestSummary(sourceState, programInfo);
                             ThreadUtils.postOnMainThread(
                                     () -> {
                                         if (mHeaderController != null) {
@@ -187,14 +191,19 @@ public class AudioStreamHeaderController extends BasePreferenceController
         mBroadcastId = broadcastId;
     }
 
-    private String getLatestSummary(@Nullable LocalBluetoothLeBroadcastSourceState state) {
+    private String getLatestSummary(
+            @Nullable LocalBluetoothLeBroadcastSourceState state,
+            @Nullable String programInfo) {
         if (state == null) {
             return AUDIO_STREAM_HEADER_NOT_LISTENING_SUMMARY;
         }
-        if (mHysteresisModeFixAvailable) {
-            return state == STREAMING
-                    ? mContext.getString(AUDIO_STREAM_HEADER_LISTENING_NOW_SUMMARY)
-                    : mContext.getString(AUDIO_STREAM_HEADER_PRESENT_NOW_SUMMARY);
+
+        if (mHysteresisModeFixAvailable && state != STREAMING) {
+            return mContext.getString(AUDIO_STREAM_HEADER_PRESENT_NOW_SUMMARY);
+        }
+
+        if (programInfo != null && !Objects.equals(programInfo, mBroadcastName)) {
+            return programInfo;
         }
         return mContext.getString(AUDIO_STREAM_HEADER_LISTENING_NOW_SUMMARY);
     }

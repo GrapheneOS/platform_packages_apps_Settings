@@ -184,6 +184,38 @@ public class AudioStreamHeaderControllerTest {
     }
 
     @Test
+    public void testDisplayPreference_sourceStreaming_hasProgramInfo_setSummary() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(BROADCAST_ID, STREAMING));
+        when(mAudioStreamsHelper.getProgramInfo(BROADCAST_ID)).thenReturn("Program Info Test");
+
+        mController.displayPreference(mScreen);
+
+        verify(mHeaderController).setLabel(BROADCAST_NAME);
+        verify(mHeaderController).setIcon(any(Drawable.class));
+        verify(mHeaderController).setSummary("Program Info Test");
+        verify(mHeaderController).done(true);
+        verify(mScreen).addPreference(any());
+    }
+
+    @Test
+    public void
+            testDisplayPreference_streaming_sameName_fallback() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(BROADCAST_ID, STREAMING));
+        when(mAudioStreamsHelper.getProgramInfo(BROADCAST_ID)).thenReturn(BROADCAST_NAME);
+
+        mController.displayPreference(mScreen);
+
+        verify(mHeaderController).setLabel(BROADCAST_NAME);
+        verify(mHeaderController).setIcon(any(Drawable.class));
+        verify(mHeaderController)
+                .setSummary(mContext.getString(AUDIO_STREAM_HEADER_LISTENING_NOW_SUMMARY));
+        verify(mHeaderController).done(true);
+        verify(mScreen).addPreference(any());
+    }
+
+    @Test
     public void testDisplayPreference_sourceNotStreaming_setSummary() {
         when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
                 .thenReturn(Collections.emptyMap());

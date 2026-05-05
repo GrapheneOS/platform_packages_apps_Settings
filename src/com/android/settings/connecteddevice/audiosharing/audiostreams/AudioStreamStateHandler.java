@@ -84,23 +84,25 @@ class AudioStreamStateHandler {
                         controller.removePreference(preference);
                         return;
                     }
+                    CharSequence dynamicSummary = getDynamicSummary(preference, helper);
                     String summary =
                             getSummary() != EMPTY_STRING_RES
                                     ? preference.getContext().getString(getSummary())
                                     : "";
+                    CharSequence finalSummary = dynamicSummary != null ? dynamicSummary : summary;
                     if (newState
                             == AudioStreamsProgressCategoryController.AudioStreamState
                                     .ADD_SOURCE_BAD_CODE) {
-                        SpannableString summarySpan = new SpannableString(summary);
+                        SpannableString summarySpan = new SpannableString(finalSummary);
                         int colorError = Utils.getColorErrorDefaultColor(preference.getContext());
                         summarySpan.setSpan(
                                 new ForegroundColorSpan(colorError),
                                 0,
-                                summary.length(),
+                                finalSummary.length(),
                                 SPAN_EXCLUSIVE_INCLUSIVE);
                         preference.setSummary(summarySpan);
                     } else {
-                        preference.setSummary(summary);
+                        preference.setSummary(finalSummary);
                     }
                     preference.setIsConnected(
                             newState
@@ -140,6 +142,15 @@ class AudioStreamStateHandler {
     @StringRes
     int getSummary() {
         return EMPTY_STRING_RES;
+    }
+
+    /**
+     * The dynamic preference summary for the audio stream state. This method is intended
+     * to be optionally overridden.
+     */
+    @Nullable
+    CharSequence getDynamicSummary(AudioStreamPreference preference, AudioStreamsHelper helper) {
+        return null;
     }
 
     /**
