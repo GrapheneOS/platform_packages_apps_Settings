@@ -939,4 +939,7 @@
     <!-- Gesture Navigation Settings screen begin -->
     <string name="gesture_navigation_settings_screen_purpose" translatable="false">Allows users to configuring Gesture Navigation settings and access the Gesture Navigation Demo.</string>
     <!-- Gesture Navigation Settings screen end -->
+    <!-- Gesture Navigation Mode screen begin -->
+    <string name="gesture_navigation_mode_screen_purpose" translatable="false">Allows users to manage the device\'s navigation mode. This includes choosing between Gesture Navigation and 3-Button Navigation.</string>
+    <!-- Gesture Navigation Mode screen end -->
 </resources>
