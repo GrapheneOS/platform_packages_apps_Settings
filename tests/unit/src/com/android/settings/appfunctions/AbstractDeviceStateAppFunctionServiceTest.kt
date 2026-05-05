@@ -31,6 +31,7 @@ import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -93,9 +94,9 @@ class AbstractDeviceStateAppFunctionServiceTest {
             "test.package",
             SigningInfo(),
             CancellationSignal(),
-            mockCallback
+            mockCallback,
         )
-        latch.await(5, TimeUnit.SECONDS)
+        assertTrue("Callback timed out", latch.await(20, TimeUnit.SECONDS))
 
         verify(mockMetricsLogger)
             .logAppFunctionError(
@@ -127,9 +128,9 @@ class AbstractDeviceStateAppFunctionServiceTest {
             "test.package",
             SigningInfo(),
             CancellationSignal(),
-            mockCallback
+            mockCallback,
         )
-        latch.await(5, TimeUnit.SECONDS)
+        assertTrue("Callback timed out", latch.await(20, TimeUnit.SECONDS))
 
         verify(mockMetricsLogger)
             .logAppFunction(

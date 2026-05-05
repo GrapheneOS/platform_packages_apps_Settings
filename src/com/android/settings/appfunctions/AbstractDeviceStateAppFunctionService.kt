@@ -209,7 +209,6 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                         applicationContext.getLocale().toString(),
                     )
                 val response = buildResponse(responseData)
-                callback.onResult(response)
 
                 val executeDurationMs = SystemClock.elapsedRealtime() - startMs
                 Log.d(TAG, "app function ${request.functionIdentifier} fulfilled.")
@@ -220,6 +219,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                     executeDurationMs,
                     applicationContext,
                 )
+                callback.onResult(response)
             } catch (e: Exception) {
                 // TODO(b/491141423): granular exceptions handle
                 metricsLogger.logAppFunctionError(
