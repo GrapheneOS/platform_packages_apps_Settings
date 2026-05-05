@@ -17,13 +17,13 @@
 package com.android.settings.activityembedding;
 
 import static com.google.common.truth.Truth.assertThat;
+
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
-import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 
+import android.content.ComponentName;
 import android.content.Context;
 import android.content.ContextWrapper;
 import android.content.res.Resources;
@@ -31,12 +31,15 @@ import android.content.res.Resources;
 import androidx.window.WindowSdkExtensions;
 import androidx.window.embedding.SplitAttributes;
 import androidx.window.embedding.SplitController;
+import androidx.window.embedding.SplitPairFilter;
+import androidx.window.embedding.SplitPairRule;
 
 import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils;
+import com.android.settings.testutils.shadow.ShadowRuleController;
 import com.android.settings.testutils.shadow.ShadowSplitController;
 
 import org.junit.Before;
-import org.junit.Rule;
+import org.junit.After;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -48,6 +51,7 @@ import org.robolectric.annotation.Implements;
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {
         ShadowActivityEmbeddingUtils.class,
+        ShadowRuleController.class,
         ShadowSplitController.class,
         ActivityEmbeddingRulesControllerTest.ShadowWindowSdkExtensions.class
 })
@@ -63,6 +67,28 @@ public class ActivityEmbeddingRulesControllerTest {
         mMockSplitController = mock(SplitController.class);
         ShadowSplitController.setSplitController(mMockSplitController);
         mController = new ActivityEmbeddingRulesController(mContext);
+    }
+
+    @After
+    public void tearDown() {
+        ShadowRuleController.reset();
+    }
+
+    @Test
+    public void registerTwoPanePairRuleForSearchInPrimaryPane_addsRuleWithWildcard() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
+
+        ComponentName searchComponent = new ComponentName(mContext, "SearchActivity");
+        ActivityEmbeddingRulesController.registerTwoPanePairRuleForSearchInPrimaryPane(
+                mContext, searchComponent, null /* secondaryIntentAction */);
+
+        SplitPairRule rule = (SplitPairRule) ShadowRuleController.getAddedRules().get(0);
+        SplitPairFilter filter = rule.getFilters().iterator().next();
+        assertThat(ShadowRuleController.getAddedRules()).hasSize(1);
+        assertThat(filter.getPrimaryActivityName()).isEqualTo(searchComponent);
+        assertThat(filter.getSecondaryActivityName().getClassName()).isEqualTo("*");
+        assertThat(filter.getSecondaryActivityIntentAction()).isNull();
     }
 
     @Test
