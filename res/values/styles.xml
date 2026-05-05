@@ -78,7 +78,7 @@
         <item name="android:dropDownVerticalOffset">@dimen/min_tap_target_size</item>
     </style>
 
-    <style name="Theme.Network" parent="@style/Theme.Material3.DynamicColors.DayNight">
+    <style name="Theme.Network" parent="@style/Theme.Material3.DynamicColors.DayNight.FocusRings">
         <item name="textInputStyle">@style/Widget.Network.TextInputLayout</item>
     </style>
 

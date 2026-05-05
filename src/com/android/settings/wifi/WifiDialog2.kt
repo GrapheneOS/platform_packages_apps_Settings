@@ -28,7 +28,6 @@ import android.widget.TextView
 import androidx.annotation.OpenForTesting
 import androidx.appcompat.app.AlertDialog
 import com.android.settings.R
-import com.android.settings.widget.FocusIndicatorDrawable
 import com.android.settings.wifi.utils.WifiDialogHelper
 import com.android.settingslib.RestrictedLockUtils
 import com.android.settingslib.RestrictedLockUtilsInternal
@@ -47,7 +46,6 @@ constructor(
     private val hideSubmitButton: Boolean = mode == WifiConfigUiBase2.MODE_VIEW,
     private val hideMeteredAndPrivacy: Boolean = false,
     private val isSysUiCaller: Boolean = false,
-    private val showFocusRingIndicator: Boolean = false,
 ) : AlertDialog(context, style), WifiConfigUiBase2, DialogInterface.OnClickListener {
     /** Host UI component of WifiDialog2 can receive callbacks by this interface. */
     interface WifiDialog2Listener {
@@ -73,15 +71,8 @@ constructor(
         }
         view = layoutInflater.inflate(R.layout.wifi_dialog, null)
         setView(view)
-        controller =
-            WifiConfigController2(
-                this,
-                view,
-                wifiEntry,
-                mode,
-                hideMeteredAndPrivacy,
-                showFocusRingIndicator,
-            )
+        controller = WifiConfigController2(this, view, wifiEntry, mode, hideMeteredAndPrivacy)
+
         super.onCreate(savedInstanceState)
         if (hideSubmitButton) {
             controller.hideSubmitButton()
@@ -115,16 +106,6 @@ constructor(
                 val ssid = ssidEditText.text.toString()
                 listener.onScan(this, ssid)
             }
-        }
-        if (showFocusRingIndicator) {
-            val cancelButton = getButton(BUTTON_NEGATIVE)
-            val submitButton = getButton(BUTTON_SUBMIT)
-            cancelButton?.setSingleLine(false)
-            cancelButton?.foreground =
-                FocusIndicatorDrawable.Builder(context).withCornerRadius(2).build()
-            submitButton?.setSingleLine(false)
-            submitButton?.foreground =
-                FocusIndicatorDrawable.Builder(context).withCornerRadius(2).build()
         }
     }
 

@@ -92,28 +92,4 @@ class WifiDialog2Test {
             assertThat(modal.context.themeResId).isEqualTo(wifiDialog2.context.themeResId)
         }
     }
-
-    @Test
-    fun onStart_showFocusRingsTrue_appliesFocusIndicatorToCancelButton() {
-        activityScenarioRule.scenario.onActivity { activity ->
-            val wifiDialog2 =
-                WifiDialog2(
-                    context = activity,
-                    listener = listener,
-                    wifiEntry = mockWifiEntry,
-                    mode = WifiConfigUiBase2.MODE_CONNECT,
-                    style = R.style.SuwAlertDialogThemeCompat_Light,
-                    hideSubmitButton = false,
-                    showFocusRingIndicator = true,
-                )
-            wifiDialog2.show()
-
-            val cancelButton = wifiDialog2.getCancelButton()
-            assertThat(cancelButton).isNotNull()
-            assertThat(cancelButton?.isSingleLine).isFalse()
-            assertThat(cancelButton?.foreground).isNotNull()
-
-            wifiDialog2.dismiss()
-        }
-    }
 }

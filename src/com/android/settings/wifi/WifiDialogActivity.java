@@ -46,7 +46,6 @@ import androidx.annotation.VisibleForTesting;
 import com.android.settings.R;
 import com.android.settings.SetupWizardUtils;
 import com.android.settings.Utils;
-import com.android.settings.accessibility.shared.utils.SetupWizardUtilKt;
 import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.wifi.WifiUtils;
@@ -232,8 +231,7 @@ public class WifiDialogActivity extends ObservableActivity implements WifiDialog
             mDialog2 = new WifiDialog2(this, this,
                     mNetworkDetailsTracker == null ? null : mNetworkDetailsTracker.getWifiEntry(),
                     WifiConfigUiBase2.MODE_CONNECT, targetStyle, /*hideSubmitButton=*/ false ,
-                    /*hideMeteredAndPrivacy=*/ false, /*isSysUiCaller=*/ false,
-                    /*showFocusRingIndicator=*/ SetupWizardUtilKt.shouldShowFocusRingsInSuw(this));
+                    /*hideMeteredAndPrivacy=*/ false, /*isSysUiCaller=*/ false);
         } else {
             mDialog = WifiDialog.createModal(this, this, mAccessPoint,
                     WifiConfigUiBase.MODE_CONNECT, targetStyle);
