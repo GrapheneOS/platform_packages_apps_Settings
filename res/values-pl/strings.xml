@@ -366,7 +366,7 @@
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> po wygaszeniu"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Zaraz po wygaszeniu, z wyjątkiem sytuacji, gdy blokadę anuluje <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> po wygaszeniu, z wyjątkiem sytuacji, gdy blokadę anuluje <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
-    <string name="owner_info_settings_title" msgid="3555626140700093017">"Dodaj tekst na ekranie blokady"</string>
+    <string name="owner_info_settings_title" msgid="3555626140700093017">"Dodawaj tekst na ekranie blokady"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Brak"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Np. Android Jurka."</string>
     <string name="location_settings_title" msgid="8375074508036087178">"Lokalizacja"</string>
@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Dane logowania do: <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"Metoda EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Uwierzytelnianie w 2 fazie"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automatycznie"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"Certyfikat urzędu certyfikacji"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimalna wersja TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Stan certyfikatu online"</string>
@@ -1450,7 +1449,7 @@
     <string name="screensaver_settings_summary_postured" msgid="6346392320858994892">"Gdy jest w pionie"</string>
     <string name="screensaver_settings_summary_postured_and_charging" msgid="5111797042509819055">"Gdy jest w pionie i podczas ładowania"</string>
     <string name="screensaver_settings_summary_on" msgid="4210827304351483645">"Wł. / <xliff:g id="SCREEN_SAVER">%1$s</xliff:g>"</string>
-    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Włączony /{dream_name} i jeszcze {count,plural, =1{1}few{#}many{#}other{#}}"</string>
+    <string name="screensaver_settings_summary_multiple" msgid="7150087116390559168">"Opcja włączona /{dream_name} i jeszcze {count,plural, =1{1}few{#}many{#}other{#}}"</string>
     <string name="screensaver_settings_summary_off" msgid="8720357504939106923">"Wył."</string>
     <string name="screensaver_settings_when_to_dream" msgid="7756170756065029160">"Kiedy pokazywać"</string>
     <string name="screensaver_settings_low_light_mode" msgid="271972828076673743">"Tryb słabego oświetlenia"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Ostatnio używane aplikacje"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Powiadomienia"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Szybkie ustawienia"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Notatka"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Pokaż/ukryj pulpit"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Wybierz skrót do umieszczenia w rogu (<xliff:g id="CORNER">%1$s</xliff:g>)"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"lewy dolny róg"</string>
@@ -2308,7 +2308,7 @@
     <string name="modifier_keys_picker_title" msgid="244545904150587851">"Wybierz klawisz modyfikujący"</string>
     <string name="modifier_keys_picker_summary" msgid="739397232249560785">"Wybierz nowy klawisz jako <xliff:g id="MODIFIER_KEY_DEFAULT_NAME">%1$s</xliff:g>:"</string>
     <string name="keyboard_a11y_settings" msgid="2564659018555385728">"Ułatwienia dostępu z klawiatury fizycznej"</string>
-    <string name="keyboard_a11y_settings_summary" msgid="1698531156574098722">"Klawisze trwałe, Klawisze z filtrem powtórzeń, klawisze sterowania myszą"</string>
+    <string name="keyboard_a11y_settings_summary" msgid="1698531156574098722">"Klawisze trwałe, klawisze z filtrem powtórzeń, klawisze sterowania myszą"</string>
     <string name="keyboard_repeat_keys_title" msgid="6346877755243280735">"Powtarzaj znaki klawiszy"</string>
     <string name="keyboard_repeat_keys_timeout_title" msgid="3411871149974652293">"Opóźnienie przed powtórzeniem"</string>
     <string name="keyboard_repeat_keys_increase_delay_desc" msgid="9131810864682287872">"Zwiększ opóźnienie"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Prześlij opinię"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Jak oceniasz powiększenie?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Wypełnij ankietę"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Kontrolowane przez administratora"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Pobrane aplikacje"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperymentalne"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Flagi funkcji"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Przesuń palcem z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}few{Przesuń # palcami z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}many{Przesuń # palcami z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}other{Przesuń # palca z góry ekranu w dół. Ten skrót będzie dostępny po zakończeniu konfiguracji urządzenia.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Klawisz w górnym rzędzie"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Naciśnij klawisz ułatwień dostępu w górnym rzędzie klawiatury"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"klawisz w górnym rzędzie"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Szybkie ustawienia"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Przyciski głośności"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"przyciski głośności"</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Ostatnie naładowanie"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Pełne naładowanie wystarczy na około"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Pozostały czas pracy na baterii jest przybliżony i może się zmienić w zależności od sposobu korzystania."</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Wykorzystanie baterii"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Brak wykorzystania od ostatniego pełnego naładowania"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Brak wykorzystania w ciągu ostatnich 24 godzin"</string>
@@ -3159,7 +3155,7 @@
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"Automatycznie wybiera najlepsze połączenie sieciowe w celu wydłużenia czasu pracy na baterii"</string>
     <string name="cellular_security_title" msgid="5562899485544677941">"Bezpieczeństwo sieci komórkowej"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"Typ sieci, szyfrowanie, ustawienia powiadomień"</string>
-    <string name="cellular_security_top_intro" msgid="4190908521080878539">"Te ustawienia pomagają chronić połączenia, wiadomości i dane przed przestarzałymi lub niezaszyfrowanymi sieciami, które mogłyby narazić Cię na kradzież danych lub inwigilację"</string>
+    <string name="cellular_security_top_intro" msgid="4190908521080878539">"Te ustawienia pomagają chronić połączenia, wiadomości i dane przed przestarzałymi lub niezaszyfrowanymi sieciami, które mogłyby narazić Cię na kradzież danych lub inwigilację."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Bezpieczeństwo sieci komórkowej"</string>
     <string name="cellular_security_notifications" msgid="4619728340612184944">"Powiadomienia"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Powiadomienia dotyczące sieci"</string>
@@ -4454,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Nieograniczony dostęp na poziomie roota naraża urządzenie na poważne naruszenia zabezpieczeń, a nawet na potencjalne uszkodzenie. Aby ograniczyć dostęp na poziomie roota, postępuj zgodnie z instrukcjami producenta urządzenia."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Zweryfikuj na innym urządzeniu"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Wartość skrótu weryfikacji podczas uruchamiania"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Tym profilem służbowym zarządza:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Zarządzane przez: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Otwieranie domyślne"</string>
@@ -4664,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Tutaj są widoczne aplikacje z uprawnieniem &lt;strong&gt;Zawsze zezwalaj&lt;/strong&gt;. Aplikacje z uprawnieniem &lt;strong&gt;Tylko tym razem&lt;/strong&gt; lub bez uprawnień nie są tutaj wyświetlane."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Jeśli nie zezwolisz na automatyzację ekranu, aplikacja <xliff:g id="ID_1">%1$s</xliff:g> nadal będzie mogła wchodzić w interakcje z aplikacjami połączonymi z aplikacją <xliff:g id="ID_2">%1$s</xliff:g> w inny sposób"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Po usunięciu aplikacji z tego ekranu <xliff:g id="ID_1">%1$s</xliff:g> nadal może wchodzić w interakcje z aplikacjami połączonymi z aplikacją <xliff:g id="ID_2">%1$s</xliff:g> w inny sposób."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> nadal może wchodzić w interakcje z aplikacją połączoną z <xliff:g id="ID_2">%1$s</xliff:g> w inny sposób, nawet jeśli nie zezwolisz na to w przypadku automatyzacji ekranu."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Zezwalaj aplikacjom na pomaganie w wykonywaniu zadań przez interakcję z zawartością ekranu innych aplikacji"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Zezwalaj aplikacjom na odczytywanie zawartości ekranu oraz wchodzenie w interakcje z jego elementami, aby ułatwić wykonywanie zadań"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Zawsze pytaj"</string>
@@ -4675,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Usunięto aplikację"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Wszystkie aplikacje zostały usunięte"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Ustawienia Asystenta"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Więcej opcji"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Resetuj wszystkie aplikacje"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Zawsze zezwalaj"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Brak zezwolenia"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatyzuję <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> może odczytywać zawartość ekranu aplikacji <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> i wchodzić z nią w interakcje, aby pomagać w wykonywaniu zadań."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> nadal może wchodzić w interakcje z <xliff:g id="ID_2">%2$s</xliff:g> w inny sposób, nawet jeśli nie zezwolisz na to w przypadku automatyzacji ekranu."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 aplikacja dozwolona}few{# aplikacje dozwolone}many{# aplikacji dozwolonych}other{# aplikacji dozwolonej}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 aplikacja dozwolona}few{# aplikacje dozwolone}many{# aplikacji dozwolonych}other{# aplikacji dozwolonej}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nie zezwolono żadnym aplikacjom"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nie zezwolono żadnym aplikacjom"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Usuń wszystkie aplikacje"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Domyślny asystent cyfrowy"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nie może korzystać z automatyzacji ekranu"</string>
@@ -4739,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Potrzebny jest rodzic"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Poproś o pomoc"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"To ustawienie może zmienić tylko osoba, która skonfigurowała ustawienia na Twoim urządzeniu lub koncie."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Aby uzyskać więcej informacji, skontaktuj się z administratorem IT"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Więcej szczegółów"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administrator może monitorować aplikacje i dane powiązane z Twoim profilem służbowym (w tym ustawienia, uprawnienia, firmowe uprawnienia dostępu, aktywność w sieci i informacje o lokalizacji urządzenia) oraz nimi zarządzać."</string>
@@ -5470,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Skonfiguruj preferencje sieci komórkowej, aby korzystać z kilku kart SIM na tym urządzeniu"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Oznacz karty SIM etykietami"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Etykiety wyświetlą się podczas wykonywania połączeń, wysyłania wiadomości i korzystania z transmisji danych, a także w Ustawieniach"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Etykieta karty SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etykieta"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Wybierz, której karty SIM użyć"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Możesz używać 2 kart SIM jednocześnie"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Skonfiguruj podstawowe karty SIM"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Wybierz, z których kart SIM chcesz domyślnie korzystać w przypadku połączeń, wiadomości i transmisji danych"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Twoje podstawowe karty SIM"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Połączenia"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"SMS-y"</string>
@@ -6145,6 +6194,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Każdy sklep ocenia treści inaczej. Ocena aplikacji może się różnić w zależności od sklepu."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtruj aplikacje według ocen treści"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limity korzystania z aplikacji"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtry treści z internetu"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtry witryn, blokowanie witryn, filtry przeglądarki, blokowanie witryn dla pełnoletnich, filtrowanie witryn, blokowanie wyników wyszukiwania, filtrowanie wyników wyszukiwania dla pełnoletnich, ograniczenia treści"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Witryny"</string>

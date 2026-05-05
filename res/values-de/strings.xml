@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Anmeldedaten für <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP-Methode"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Phase-2-Authentifizierung"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automatisch"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA-Zertifikat"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Mindestversion von TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Online-Zertifikatstatus"</string>
@@ -1519,7 +1518,7 @@
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Smartphone kann nur mit PIN genutzt werden"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Für den automatischen SIM-Schutz ist ein Sperrbildschirm erforderlich; nur manueller SIM-Schutz verfügbar"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"PIN eingeben, um SIM-Lock zu aktivieren"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"SIM-PIN eingeben, um fortzufahren"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Gib deine aktuelle PIN für die SIM-Karte ein, um fortzufahren"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"PIN eingeben, um SIM-Lock zu deaktivieren"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Mobilfunkanbieter-Standardeinst. nutzen"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM-Sicherheitsmodus auswählen"</string>
@@ -2218,7 +2217,7 @@
     <string name="game_controller_stick_right" msgid="1419620827073193725">"Rechter Stick"</string>
     <string name="game_controller_remapping_reset_preference_title" msgid="649377683257651371">"Auf Standard zurücksetzen"</string>
     <string name="game_controller_remapping_reset_dialog_title" msgid="2983250640475811715">"Auf Standard zurücksetzen?"</string>
-    <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Alle Controller-Einstellungen werden auf die Standardeinstellungen zurückgesetzt"</string>
+    <string name="game_controller_remapping_reset_dialog_message" msgid="6675448345609566154">"Alle Controller-Einstellungen werden dann auf die Standardeinstellungen zurückgesetzt"</string>
     <string name="game_controller_reset_dialog_button" msgid="4119182187827816149">"Zurücksetzen"</string>
     <string name="game_controller_remapping_preference_content_description" msgid="4483442504610146166">"Derzeit <xliff:g id="ACTUAL_VALUE">%1$s</xliff:g> zugewiesen"</string>
     <string name="trackpad_settings" msgid="2071131324087677005">"Touchpad"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Zuletzt aktive Apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Benachrichtigungen"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Schnelleinstellungen"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Hinweis"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Desktop ein-/ausblenden"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Kurzbefehl für <xliff:g id="CORNER">%1$s</xliff:g> auswählen"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"linke untere Ecke"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Wische vom oberen Displayrand nach unten. Diese Touchgeste ist nach Abschluss der Geräteeinrichtung verfügbar.}other{Wische vom oberen Displayrand mit # Finger nach unten. Diese Touchgeste ist nach Abschluss der Geräteeinrichtung verfügbar.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Taste in der obersten Reihe"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Drücke die Taste für die Bedienungshilfen in der obersten Reihe der Tastatur"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"Taste in der obersten Reihe"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Schnelleinstellungen"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Lautstärketasten"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"Lautstärketasten"</string>
@@ -2572,7 +2571,7 @@
     <string name="accessibility_button_gesture_footer_learn_more_content_description" msgid="4144803517680297869">"Weitere Informationen zum Button „Bedienungshilfen“ und zu Gesten"</string>
     <string name="accessibility_button_intro" msgid="2601976470525277903">"Button „Bedienungshilfen“ wird verwendet. Bei Bedienung über 3 Buttons ist die Touchgeste nicht verfügbar."</string>
     <string name="accessibility_button_summary" msgid="8510939012631455831">"Schnell auf Bedienungshilfen zugreifen"</string>
-    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;So gehts&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gehe zu den Einstellungen für Bedienungshilfen&lt;br/&gt; {1,number,integer}. Wähle eine Bedienungshilfe aus und tippe auf den Kurzbefehl&lt;br/&gt; {2,number,integer}. Wähle den Button aus, die du für den Zugriff auf die Bedienungshilfe verwenden möchtest&lt;br/&gt;"</string>
+    <string name="accessibility_button_description" msgid="7669538706120092399">"&lt;b&gt;So gehts&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Gehe zu den Einstellungen für Bedienungshilfen&lt;br/&gt; {1,number,integer}. Wähle eine Bedienungshilfe aus und tippe auf den Kurzbefehl&lt;br/&gt; {2,number,integer}. Wähle den Button aus, den du für den Zugriff auf die Bedienungshilfe verwenden möchtest&lt;br/&gt;"</string>
     <string name="accessibility_button_location_title" msgid="7182107846092304942">"Ort"</string>
     <string name="accessibility_button_location_selector_floating" msgid="613662170240578361">"Unverankert über anderen Apps"</string>
     <string name="accessibility_button_location_selector_navigation_bar" msgid="8361525920513752108">"Navigationsleiste"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Letztes komplettes Aufladen"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Ungefähre Nutzungsdauer bei vollständiger Aufladung"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Die verbleibende Akkulaufzeit ist eine Schätzung und kann sich je nach Nutzung ändern"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Akkunutzung"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Keine Nutzung seit der letzten vollständigen Aufladung"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Keine Nutzung in den letzten 24 Stunden"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Durch uneingeschränkten Root-Zugriff können ernsthafte Sicherheitsverstöße und sogar potenzielle Schäden auftreten. Folge zum Einschränken des Root-Zugriffs der Anleitung des Geräteherstellers."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Mit anderem Gerät verifizieren"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash des Bootmodus mit Verifikation"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Dieses Arbeitsprofil wird verwaltet von:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Verwaltet von <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Standardmäßig öffnen"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier werden Apps angezeigt, für die du in den Berechtigungen &lt;strong&gt;Immer zulassen&lt;/strong&gt; ausgewählt hast. Apps, für die du &lt;strong&gt;Nur dieses Mal&lt;/strong&gt; ausgewählt oder die du gar nicht zugelassen hast, werden nicht angezeigt."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Wenn du die Bildschirmautomatisierung nicht erlaubst, kann <xliff:g id="ID_1">%1$s</xliff:g> möglicherweise trotzdem auf andere Weise mit Apps interagieren, die mit <xliff:g id="ID_2">%1$s</xliff:g> verbunden sind."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Wenn du eine App auf diesem Bildschirm entfernst, kann <xliff:g id="ID_1">%1$s</xliff:g> möglicherweise trotzdem auf andere Weise mit Apps interagieren, die mit <xliff:g id="ID_2">%1$s</xliff:g> verbunden sind."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> kann möglicherweise trotzdem auf andere Weise mit einer App interagieren, die mit <xliff:g id="ID_2">%1$s</xliff:g> verbunden ist, auch wenn du die Bildschirmautomatisierung nicht zulässt."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Apps erlauben, mit Bildschirminhalten anderer Apps zu interagieren, um dir beim Erledigen von Aufgaben zu helfen"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Apps erlauben, Bildschirminhalte abzurufen und mit ihnen zu interagieren, um dir beim Erledigen von Aufgaben zu helfen"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Jedes Mal fragen"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App entfernt"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle Apps entfernt"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Einstellungen für Assistenten"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Weitere Optionen"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Alle Apps zurücksetzen"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Immer erlaubt"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nicht zulässig"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatisierung für <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kann Bildschirminhalte von <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> kann möglicherweise trotzdem auf andere Weise mit <xliff:g id="ID_2">%2$s</xliff:g> interagieren, auch wenn du die Bildschirmautomatisierung nicht zulässt."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 App zugelassen}other{# Apps zugelassen}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 App zugelassen}other{# Apps zugelassen}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Keine Apps zugelassen"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Zugriff für keine Apps zugelassen"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle Apps entfernen"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standardmäßiger digitaler Assistent"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> kann Bildschirmautomatisierung nicht nutzen"</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Elternerlaubnis erforderlich"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Um Hilfe bitten"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Wenn du diese Einstellung ändern möchtest, muss die Person, die die Einstellungen für dein Gerät oder Konto festgelegt hat, die Änderung für dich vornehmen."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Wenn du mehr wissen möchtest, wende dich an deinen IT-Administrator"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Weitere Details"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Dein Administrator kann die mit deinem Arbeitsprofil verbundenen Apps und Daten überwachen und verwalten, einschließlich der Einstellungen, Berechtigungen, Zugriffe auf Unternehmensinhalte, Netzwerkaktivitäten und Standortdaten des Geräts."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Du kannst in den Einstellungen für das Mobilfunknetz festlegen, dass auf diesem Gerät mehrere SIM-Karten verwendet werden"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"SIM-Karten mit Namen versehen"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Diese Namen werden angezeigt, wenn du telefonierst oder Nachrichten sendest, Daten verwendest oder die Einstellungen aufrufst"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Name der SIM-Karte"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Name"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"SIM-Karten auswählen"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Du kannst zwei SIM-Karten gleichzeitig verwenden"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Primäre SIM-Karten festlegen"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Du kannst auswählen, welche SIM-Karte standardmäßig für Anrufe, welche für SMS und welche für Daten verwendet wird"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Primäre SIM-Karten"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Anrufe"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"SMS"</string>
@@ -6141,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Jeder App-Shop stuft Inhalte anders ein. Die Einstufung einer App kann daher je nach App-Shop unterschiedlich sein."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Apps nach Altersfreigabe filtern"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-Limits"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filter für Webinhalte"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefilter, Websites blockieren, Browserfilter, Anstößige Websites blockieren, Websites filtern, Suchergebnisse blockieren, Anstößige Suchergebnisse filtern, Inhaltsbeschränkungen"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

@@ -24,6 +24,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"Non sei autorizzato a modificare la lingua del dispositivo."</string>
     <string name="modifier_keys_reset_message" msgid="5236994817619936058">"Sei sicuro di voler reimpostare il comportamento predefinito di tutti i tasti di modifica?"</string>
     <string name="dark_theme_survey_notification_summary" msgid="8706870943336979672">"Quanto sei soddisfatto del tema scuro?"</string>
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Gestita dall\'amministratore"</string>
     <string name="credentials_settings_not_available" msgid="7433088409177429600">"Le credenziali non sono disponibili per questo utente"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Sei già connesso a una rete VPN sempre attiva. Se ti connetti a un\'altra rete, la rete VPN attuale verrà sostituita e la modalità sempre attiva verrà disattivata."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Sei già connesso a una rete VPN. Se ti connetti a un\'altra rete, la VPN attuale verrà sostituita."</string>

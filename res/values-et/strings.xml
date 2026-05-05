@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Üksuse <xliff:g id="NAME">%1$s</xliff:g> mandaat"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP meetod"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2. etapi autentimine"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automaatne"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA-sertifikaat"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimaalne TLS-i versioon"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Sertifikaadi olek onlainis"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Hiljutised rakendused"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Märguanded"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Kiirseaded"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Märkus"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Töölaua piilumine / piilumise lõpetamine"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Valige otsetee <xliff:g id="CORNER">%1$s</xliff:g> jaoks"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"vasaku alanurga"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Tõmmake sõrmega ekraani ülaservast alla. See otsetee on saadaval pärast seadme seadistuse lõpetamist.}other{Tõmmake # sõrmega ekraani ülaservast alla. See otsetee on saadaval pärast seadme seadistuse lõpetamist.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Ülemise rea klahv"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Vajutage klaviatuuri ülemisel real juurdepääsetavuse klahvi."</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"ülemise rea klahv"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Kiirseaded"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Helitugevuse klahvid"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"helitugevuse klahvid"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Viimane täislaadimine"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Täislaaditud seade kestab umbes"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Aku järelejäänud tööaeg on ligikaudne ja võib sõltuvalt kasutusest muutuda."</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Akukasutus"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Pole pärast viimast täislaadimist kasutatud"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Pole viimase 24 tunni jooksul kasutatud"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Piiramatu juurjuurdepääs seab teie seadme tõsiste turvarikkumiste ja isegi võimalike kahjustuste ohtu. Juurjuurdepääsu piiramiseks järgige seadme tootja juhiseid."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Teise seadmega kinnitamine"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Süsteemikontrolliga alglaadimise räsi"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Seda tööprofiili hallatakse rakendusega"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Haldab <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Vaikimisi avamine"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Siin kuvatakse rakendused, mille puhul tegite lubades valiku &lt;strong&gt;Luba alati&lt;/strong&gt;. Rakendusi, mille puhul tegite valiku &lt;strong&gt;Ainult see kord&lt;/strong&gt; või mille puhul te ei andnud luba, ei kuvata."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Kui te ei luba ekraanikuva automatiseerimist, võib <xliff:g id="ID_1">%1$s</xliff:g> siiski saada interakteeruda rakendustega, mis on rakendusega <xliff:g id="ID_2">%1$s</xliff:g> ühendatud muudel viisidel."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kui eemaldate rakenduse sellel ekraanikuval, võib <xliff:g id="ID_1">%1$s</xliff:g> siiski saada interakteeruda rakendustega, mis on rakendusega <xliff:g id="ID_2">%1$s</xliff:g> ühendatud muudel viisidel."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> võib siiski interakteeruda rakendustega, mis on teenusega <xliff:g id="ID_2">%1$s</xliff:g> ühendatud muudel viisidel, isegi kui te ei luba seda ekraani automatiseerimiseks."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Lubage rakendustel aidata teil toiminguid teha, interakteerudes teiste rakenduste ekraanisisuga."</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Lubage rakendustel vaadata ekraanikuva sisu ja sellega toiminguid teha, et teile abiks olla."</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Küsi iga kord"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Rakendus eemaldati."</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Kõik rakendused on eemaldatud"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistendi seaded"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Rohkem valikuid"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Lähtesta kõik rakendused"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Alati lubatud"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Pole lubatud"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Rakenduse <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> automatiseerimine"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> saab vaadata rakenduse <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ekraanikuva sisu ja sellega interakteeruda, et teile abiks olla."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> võib siiski interakteeruda rakendusega <xliff:g id="ID_2">%2$s</xliff:g> muudel viisidel, isegi kui te ei luba seda ekraanikuva automatiseerimiseks."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Üks rakendus on lubatud}other{# rakendust on lubatud}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Üks rakendus on lubatud}other{# rakendust on lubatud}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Ükski rakendus pole lubatud."</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Ükski rakendus pole lubatud"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Eemalda kõik rakendused"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Digitaalse assistendi vaikerakendus"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ei saa ekraani automatiseerimist kasutada."</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Vaja on vanema abi"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Abi küsimine"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Selle seade muutmiseks peab selle teie eest muutma inimene, kes teie seadme või konto järelevalve seadistas."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Lisateabe saamiseks võtke ühendust IT-administraatoriga."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Rohkem üksikasju"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Teie administraator saab jälgida ja hallata teie tööprofiiliga seotud rakendusi ning andmeid, sh seadeid, lube, ettevõtte juurdepääsu, võrgutegevusi ja seadme asukohateavet."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Seadistage oma mobiilsidevõrgu eelistused, et selles seadmes mitut SIM-i kasutada."</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"SIM-idele sildi lisamine"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Näete neid silte helistamisel, tekstsõnumite saatmisel ja andmeside kasutamisel ning seadetes."</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM-i silt"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Silt"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Kasutamiseks SIM-ide valimine"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Saate korraga kasutada kahte SIM-i"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Peamiste SIM-ide määramine"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Valige, milliseid SIM-e kõnede, tekstsõnumite ja andmeside jaoks vaikimisi kasutada."</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Teie peamised SIM-id"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Kõned"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Tekstsõnumid"</string>
@@ -6141,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Iga pood hindab sisu erinevalt. Rakenduse reiting võib poodides erineda."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Rakenduste filtreerimine sisureitingu järgi"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Rakenduste piirangud"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Veebisisu filtrid"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"veebisaidi filtrid, blokeeri saidid, brauseri filtrid, blokeeri vulgaarsed saidid, saitide filtreerimine, blokeeri otsingutulemused, vulgaarsete otsingutulemuste filtreerimine, sisupiirangud"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Veebisaidid"</string>

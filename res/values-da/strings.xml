@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Loginoplysninger til <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP-metode"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Fase 2-godkendelse"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automatisk"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA-certifikat"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimumversion af TLS"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Certifikatstatus online"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Seneste apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notifikationer"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Kvikmenu"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Note"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Vis/skjul skrivebordet"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Vælg en genvej til <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"nederste venstre hjørne"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Stryg nedad fra toppen af skærmen. Denne genvej er tilgængelig, når du har gennemført konfigurationen af enheden.}one{Stryg nedad fra toppen af skærmen med # finger. Denne genvej er tilgængelig, når du har gennemført konfigurationen af enheden.}other{Stryg nedad fra toppen af skærmen med # fingre. Denne genvej er tilgængelig, når du har gennemført konfigurationen af enheden.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Tast på øverste række"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Tryk på tasten til hjælpefunktioner på tastaturets øverste række"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"tast på øverste række"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Kvikmenu"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Lydstyrkeknapper"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"lydstyrkeknapper"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Sidste fulde opladning"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"En fuld opladning holder omkring"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Den resterende batteritid er omtrentlig og kan ændre sig afhængigt af brug"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Batteriforbrug"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Intet forbrug siden sidste fulde opladning"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Ikke brugt i løbet af de seneste 24 timer"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Ubegrænset rodadgang gør din enhed sårbar over for alvorlige sikkerhedsbrud og endda potentiel skade. Følg vejledningen fra enhedsproducenten for at begrænse rodadgang."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificer med en anden enhed"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-værdi for verificeret opstart"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Denne arbejdsprofil administreres af:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administreret af <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Åbn som standard"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps, hvor du har valgt &lt;strong&gt;Altid tilladt&lt;/strong&gt; under tilladelser, vises her. Apps, du har givet tilladelse &lt;strong&gt;Kun denne gang&lt;/strong&gt; eller ikke har givet tilladelse, vises ikke."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Hvis du ikke tillader skærmautomatisering, kan <xliff:g id="ID_1">%1$s</xliff:g> muligvis stadig interagere med apps, der er knyttet til <xliff:g id="ID_2">%1$s</xliff:g> på andre måder."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Når du fjerner en app på denne skærm, kan <xliff:g id="ID_1">%1$s</xliff:g> muligvis stadig interagere med apps, der er knyttet til <xliff:g id="ID_2">%1$s</xliff:g> på andre måder."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> kan muligvis stadig interagere med en app, der er knyttet til <xliff:g id="ID_2">%1$s</xliff:g> på andre måder, selvom du ikke tillader det i forbindelse med skærmautomatisering."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Tillad, at apps hjælper dig med at udføre opgaver ved at interagere med skærmindhold i andre apps"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Tillad, at apps ser og interagerer med skærmindhold for at hjælpe dig med at udføre opgaver"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Spørg hver gang"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Appen er fjernet"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps er fjernet"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Indstillinger for Assistent"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Flere valgmuligheder"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Nulstil alle apps"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altid tilladt"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ikke tilladt"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatiserer <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kan se og interagere med skærmindhold i <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> for at hjælpe dig med at udføre opgaver."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> kan muligvis stadig interagere med <xliff:g id="ID_2">%2$s</xliff:g> på andre måder, selvom du ikke tillader det i forbindelse med skærmautomatisering."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app er tilladt}one{# app er tilladt}other{# apps er tilladt}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app er tilladt}one{# app er tilladt}other{# apps er tilladt}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Ingen apps har tilladelse"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Ingen apps har tilladelse"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Fjern alle apps"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Digital standardassistent"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> kan ikke bruge skærmautomatisering"</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Dette kræver en forælder"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Bed om hjælp"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Hvis du vil ændre denne indstilling, skal den person, der har konfigureret indstillingerne for din enhed eller konto, ændre den for dig."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Få flere oplysninger ved at kontakte din it-administrator."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Flere oplysninger"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Din administrator kan overvåge og administrere apps og data, der er knyttet til din arbejdsprofil, herunder indstillinger, tilladelser, virksomhedsadgang, netværksaktivitet og enhedens lokationsoplysninger."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Angiv dine præferencer for mobilnetværket for at bruge flere SIM-kort på denne enhed"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Navngiv dine SIM-kort"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Du kan se disse etiketter, når du foretager opkald, sender beskeder, bruger data og under Indstillinger"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Etiket på SIM-kort"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etiket"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Vælg, hvilke SIM-kort du vil bruge"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Du kan bruge 2 SIM-kort ad gangen"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Angiv dine primære SIM-kort"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Vælg, hvilke SIM-kort der skal bruges som standard i forbindelse med opkald, beskeder og data"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Dine primære SIM-kort"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Opkald"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Beskeder"</string>
@@ -6141,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Hver butik klassificerer indhold forskelligt. En apps klassificering kan variere fra butik til butik."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrér apps efter indholdsklassificeringer"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Appgrænser"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Indholdsfiltre til webindhold"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefiltre, blokere websites, browserfiltre, blokere eksplicitte websites, filtrere websites, blokere søgeresultater, filtrere eksplicitte søgeresultater, indholdsbegrænsninger"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

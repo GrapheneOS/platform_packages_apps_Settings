@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"بيانات اعتماد <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"‏طريقة EAP"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"مصادقة المرحلة الثانية"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"تلقائي"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"‏شهادة CA"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"‏الحدّ الأدنى لإصدار بروتوكول أمان طبقة النقل (TLS)"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"حالة الشهادة على الإنترنت"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"التطبيقات المستخدَمة مؤخرًا"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"الإشعارات"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"الإعدادات السريعة"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"ملاحظة"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"إظهار سطح المكتب أو إخفاؤه"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"يُرجى اختيار اختصار  <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"الزاوية السفلية اليمنى"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{مرِّر سريعًا من أعلى الشاشة إلى أسفلها. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}zero{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبع. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}two{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام إصبعين. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}few{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # أصابع. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}many{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبعًا. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}other{مرِّر سريعًا من أعلى الشاشة إلى أسفلها باستخدام # إصبع. سيكون هذا الاختصار متاحًا بعد الانتهاء من عملية إعداد الجهاز.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"مفتاح الصف العلوي"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"اضغط على مفتاح تسهيل الاستخدام في الصف العلوي من لوحة المفاتيح"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"مفتاح الصف العلوي"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"الإعدادات السريعة"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"مفتاحا مستوى الصوت"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"مفتاحا مستوى الصوت"</string>
@@ -2601,13 +2600,13 @@
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"المظهر الداكن العادي"</string>
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"يتم تفعيل وضع \"المظهر الداكن\" على جهازك وعلى التطبيقات التي تتوافق معه"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"الموسَّع"</string>
-    <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"المظهر الداكن الموسَّع"</string>
+    <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"توسيع المظهر الداكن"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"التطبيقات الفردية"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"يتم تطبيق \"المظهر الداكن\" تلقائيًا على معظم التطبيقات التي لا تتوافق معه، ما يساعد في تحسين تسهيل الاستخدام"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"إذا واجهت مشاكل في الخيار الموسَّع، يمكنك استخدام الخيار العادي."</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"فرض قلب الألوان، قلب الألوان، تبايُن، قلب الألوان الذكي"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"فرض قلب الألوان، قلب الألوان، تبايُن، قلب الألوان الذكي، لكل تطبيق، استثناءات، تطبيقات فردية، الوضع الداكن للتطبيقات"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"المظهر الداكن الموسَّع"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"توسيع المظهر الداكن"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"إعدادات \"المظهر الداكن الموسَّع\""</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"فتح إعدادات \"المظهر الداكن الموسَّع\""</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"تحوّل ميزة \"توسيع المظهر الداكن\" مظهر تطبيقات عديدة إلى المظهر الداكن تلقائيًا لتحسين إمكانية القراءة.\n\nيجب إبقاء مفتاح التبديل الخاص بأحد التطبيقات مفعَّلاً لاستخدام \"توسيع المظهر الداكن\". وإذا كان مظهر أحد التطبيقات غير مناسب، يمكنك إيقاف مفتاح التبديل لاستخدام المظهر الخاص بالتطبيق."</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"آخر شحن كامل"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"يمكن استخدام البطارية المشحونة بالكامل حوالي"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"عمر البطارية المتبقي يكون تقريبيًا ويمكن أن يتغير وفقًا للاستخدام"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"‫<xliff:g id="REMAINING_TIME">%1$s</xliff:g>: <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"استخدام البطارية"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"لم يتم استخدام البطارية منذ آخر عملية شحن كاملة."</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"لم يتم استخدام البطارية في آخر 24 ساعة."</string>
@@ -4443,15 +4441,51 @@
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"برنامج الإقلاع"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"مُقفل"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"غير مُقفل"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏عندما يكون برنامج الإقلاع مقفلاً، لا يمكن تثبيت سوى إصدارات Android الرسمية التي تم التحقّق منها على هذا الجهاز."</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏عندما يكون برنامج الإقلاع مقفلاً، لا يمكنك على هذا الجهاز تثبيت سوى إصدارات Android الرسمية التي تم التحقّق منها."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"عندما يكون برنامج الإقلاع غير مقفل، يمكن تثبيت إصدارات غير رسمية وقد تكون خطيرة على هذا الجهاز. لقفل برنامج الإقلاع، يجب اتّباع التعليمات التي تقدّمها الشركة المصنّعة للجهاز."</string>
     <string name="abt_root_access_title" msgid="5289174575393438219">"الوصول إلى الجذر"</string>
     <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"محدود"</string>
     <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"غير محدود"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"إنّ الوصول المقيّد إلى الجذر يقلل من الأضرار المحتمَلة التي يمكن أن تتسبب بها البرامج الضارة على الجهاز."</string>
+    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"إنّ الوصول المحدود إلى الجذر يقلل من الأضرار المحتمَلة التي يمكن أن تتسبب بها البرامج الضارة على الجهاز."</string>
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"إنّ الوصول غير المحدود إلى الجذر يعرّض جهازك لاختراقات أمنية خطيرة وأضرار محتمَلة. ولتقييد الوصول إلى الجذر، يجب اتّباع التعليمات المقدَّمة من الشركة المصنّعة للجهاز."</string>
-    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"إجراء عملية التحقّق باستخدام جهاز آخر"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"التحقّق باستخدام جهاز آخر"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"تجزئة \"التشغيل المتحقّق منه\""</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"تتم إدارة ملف العمل هذا بواسطة:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"يديرها <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"الفتح تلقائيًا"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏تظهر هنا التطبيقات التي اخترت لها الإذن &lt;strong&gt;السماح دومًا&lt;/strong&gt; في الأذونات. ولا يتم عرض التطبيقات التي سمحت بها &lt;strong&gt;هذه المرّة فقط&lt;/strong&gt; أو غير المسموح بها."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"في حال عدم السماح بميزة \"التفاعل الآلي مع الشاشة\"، قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع التطبيقات المرتبطة بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"عند إزالة أحد التطبيقات من هذه الشاشة، قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع التطبيقات المرتبطة بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع تطبيق مرتبط بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى، حتى إذا لم يتم السماح له باستخدام ميزة \"التفاعل الآلي مع الشاشة\"."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"السماح للتطبيقات بمساعدتك في إكمال المهام من خلال التفاعل مع محتوى شاشة التطبيقات الأخرى"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"السماح للتطبيقات بالاطّلاع على محتوى الشاشة والتفاعل معه لمساعدتك في إكمال المهام"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"السؤال في كل مرّة"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"تمت إزالة التطبيق"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"تمت إزالة كل التطبيقات"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"إعدادات المساعد"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"خيارات إضافية"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"إعادة ضبط كل التطبيقات"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"مسموح باستخدامه دومًا"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"التطبيقات غير المسموح لها"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"التشغيل الآلي لتطبيق \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"بإمكان \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" الاطّلاع على محتوى شاشة \"<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>\" والتفاعل معه لمساعدتك في إكمال المهام."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع \"<xliff:g id="ID_2">%2$s</xliff:g>\" بطرق أخرى، حتى إذا لم يتم السماح له باستخدام ميزة \"التفاعل الآلي مع الشاشة\"."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{تم السماح بتطبيق واحد}zero{تم السماح بـ # تطبيق}two{تم السماح بتطبيقَين}few{تم السماح بـ # تطبيقات}many{تم السماح بـ # تطبيقًا}other{تم السماح بـ # تطبيق}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{تم السماح بتطبيق واحد}zero{تم السماح بـ # تطبيق}two{تم السماح بتطبيقَين}few{تم السماح بـ # تطبيقات}many{تم السماح بـ # تطبيقًا}other{تم السماح بـ # تطبيق}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"لم يتم السماح لأي تطبيقات"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"لم يتم السماح لأي تطبيقات"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"إزالة كل التطبيقات"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"المساعد الرقمي التلقائي"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"لا يمكن لـ \"<xliff:g id="ID_1">%1$s</xliff:g>\" استخدام ميزة \"التفاعل الآلي مع الشاشة\""</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"موافقة أحد الوالدين مطلوبة"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"طلب المساعدة"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"لا يمكن تغيير هذا الإعداد إلا من قِبل المستخدم الذي ضبط أدوات رقابة الأهل لجهازك أو حسابك."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"لمزيد من المعلومات، يمكنك التواصل مع مشرف تكنولوجيا المعلومات."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"مزيد من التفاصيل"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"يمكن للمشرف مراقبة التطبيقات والبيانات المرتبطة بملفات العمل وإدارتها، بما في ذلك الإعدادات والأذونات والدخول إلى المؤسسة ونشاط الشبكة ومعلومات موقع الجهاز."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"‏يمكنك ضبط الإعدادات المفضّلة لشبكة الجوّال لاستخدام شرائح SIM متعدّدة على هذا الجهاز"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"‏تصنيف شرائح SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"ستظهر هذه التصنيفات عند إجراء مكالمات أو إرسال رسائل نصية أو استخدام بيانات الجوّال، ويمكن الوصول إليها في \"الإعدادات\""</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"‏تصنيف شريحة SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"التصنيف"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"‏اختيار شرائح SIM لاستخدامها"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"‏يمكنك استخدام شريحتَي SIM في الوقت نفسه"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"‏إعداد شرائح SIM الرئيسية"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"‏يمكنك اختيار شرائح SIM التي تريد استخدامها تلقائيًا لإجراء المكالمات أو إرسال الرسائل النصية أو استخدام بيانات الجوّال"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"‏شرائح SIM الرئيسية"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"المكالمات"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"الرسائل النصية"</string>
@@ -5882,7 +5933,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{التطبيقات التي تم تثبيتها خلال آخر شهر}zero{التطبيقات التي تم تثبيتها خلال آخر # شهر}two{التطبيقات التي تم تثبيتها خلال آخر شهرَين}few{التطبيقات التي تم تثبيتها خلال آخر # شهور}many{التطبيقات التي تم تثبيتها خلال آخر # شهرًا}other{التطبيقات التي تم تثبيتها خلال آخر # شهر}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{التطبيقات التي تم تثبيتها قبل أكثر من شهر واحد}zero{التطبيقات التي تم تثبيتها قبل أكثر من # شهر}two{التطبيقات التي تم تثبيتها قبل أكثر من شهرَين}few{التطبيقات التي تم تثبيتها قبل أكثر من # شهور}many{التطبيقات التي تم تثبيتها قبل أكثر من # شهرًا}other{التطبيقات التي تم تثبيتها قبل أكثر من # شهر}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"الاطّلاع على محتوى الشاشة"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"مدير \"سياقك الذكي\""</string>
+    <string name="personal_context_title" msgid="103343730520411003">"إدارة سياقك الشخصي"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"السماح بالوصول إلى محتوى شاشة هذا التطبيق للحصول على مساعدة استباقية"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"نسبة العرض إلى الارتفاع"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"جرِّب نسبة عرض إلى ارتفاع جديدة لعرض هذا التطبيق في حال لم يكن مصمّمًا ليلائم \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"."</string>
@@ -6145,6 +6196,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"قد يختلف تقييم التطبيق من متجر إلى آخر، حسب النهج الذي يتبعه كل متجر."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"فلترة التطبيقات حسب تقييمات المحتوى"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"المدة القصوى لاستخدام التطبيقات"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"فلاتر محتوى الويب"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"فلاتر المواقع الإلكترونية، حظر المواقع الإلكترونية، فلاتر المتصفّح، حظر المواقع الإلكترونية التي تتضمّن محتوى فاضحًا، فلترة المواقع الإلكترونية، حظر نتائج البحث، فلترة نتائج البحث الفاضحة، قيود المحتوى"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"المواقع الإلكترونية"</string>
@@ -6233,8 +6288,8 @@
     <string name="safety_center_issues_banner_group_expandable_title" msgid="3710448986851994773">"تنبيهات إضافية"</string>
     <string name="safety_center_issues_banner_group_collapsible_title" msgid="7634388110493742279">"تنبيهات أقل"</string>
     <string name="safety_center_dismissed_issues_subsection_title" msgid="3097430988082288937">"التنبيهات التي تم إغلاقها"</string>
-    <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"تصغير التنبيهات التي تم إغلاقها"</string>
-    <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"عرض التنبيهات التي تم إغلاقها"</string>
+    <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"تصغير التنبيهات التي أغلقتها"</string>
+    <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"عرض التنبيهات التي أغلقتها"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"إغلاق هذا التنبيه؟"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"يمكنك مراجعة إعدادات الأمان والخصوصية في أي وقت لإضافة المزيد من إجراءات الحماية"</string>
     <string name="safety_center_resolved_issue_fallback" msgid="223765674640909183">"اكتمل الإجراء"</string>

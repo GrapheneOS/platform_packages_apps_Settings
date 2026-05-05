@@ -366,7 +366,7 @@
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> na time-out"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Onmiddellijk na time-out, behalve wanneer ontgrendeld gehouden door <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> na time-out, behalve wanneer ontgrendeld gehouden door <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
-    <string name="owner_info_settings_title" msgid="3555626140700093017">"Toevoegen op vergrendelscherm"</string>
+    <string name="owner_info_settings_title" msgid="3555626140700093017">"Tekst op vergrendelscherm"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Geen"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Bijvoorbeeld \'Android van Jan\'."</string>
     <string name="location_settings_title" msgid="8375074508036087178">"Locatie"</string>
@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Inloggegevens voor <xliff:g id="NAME">%1$s</xliff:g>"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP-methode"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"Phase 2-verificatie"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automatisch"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA-certificaat"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Minimale TLS-versie"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Online certificaatstatus"</string>
@@ -1461,10 +1460,10 @@
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Tijdelijk uit vanwege Batterijbesparing"</string>
     <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Modus voor weinig licht gebruiken"</string>
     <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Kies wat je wilt tonen in de modus voor weinig licht"</string>
-    <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Klok voor weinig licht"</string>
+    <string name="low_light_display_behavior_low_light_clock_dream" msgid="2235561363691252383">"Gedimde klok"</string>
     <string name="low_light_display_behavior_summary_on" msgid="4218678742261840224">"Aan / <xliff:g id="LOW_LIGHT_MODE">%1$s</xliff:g>"</string>
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"Uit"</string>
-    <string name="low_light_display_behavior_low_light_clock_dream_full_summary" msgid="1145914465090731721">"De klok voor weinig licht wordt getoond als je omgeving donker is"</string>
+    <string name="low_light_display_behavior_low_light_clock_dream_full_summary" msgid="1145914465090731721">"De gedimde klok wordt getoond als je omgeving donker is"</string>
     <string name="ambient_display_screen_title" msgid="8615947016991429325">"Inactief scherm"</string>
     <string name="ambient_display_category_triggers" msgid="1216640141609270011">"Wanneer tonen"</string>
     <string name="doze_title" msgid="1523090408230862316">"Scherm activeren voor meldingen"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Recente apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Meldingen"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Snelle instellingen"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Notitie"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Bureaublad tonen/verbergen"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Kies een snelkoppeling voor de <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"linkerbenedenhoek"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Swipe omlaag vanaf de bovenkant van het scherm. Dit snelle gebaar is beschikbaar nadat je het apparaat hebt ingesteld.}other{Swipe met # vingers omlaag vanaf de bovenkant van het scherm. Dit snelle gebaar is beschikbaar nadat je het apparaat hebt ingesteld.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Toets op bovenste rij"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Druk op de toegankelijkheidstoets op de bovenste rij van het toetsenbord"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"toets op bovenste rij"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Snelle instellingen"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Volumeknoppen"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"volumeknoppen"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Laatste volledige lading"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Geschatte gebruikstijd na volledige lading"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Resterende batterijduur is een schatting en hangt af van het gebruik"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Batterijgebruik"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Geen gebruik sinds laatste volledige lading"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Geen gebruik in de afgelopen 24 u"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Onbeperkte roottoegang stelt je apparaat bloot aan ernstige beveiligingslekken en zelfs aan mogelijke schade. Volg de instructies van de apparaatfabrikant om de roottoegang te beperken."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiëren met een ander apparaat"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified Boot-hash"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Dit werkprofiel wordt beheerd door:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Beheerd door <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Standaard openen"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier worden apps getoond waarvoor je &lt;strong&gt;Altijd toestaan&lt;/strong&gt; in de rechten hebt gekozen. Apps die je &lt;strong&gt;Alleen deze keer&lt;/strong&gt; hebt toegestaan of niet hebt toegestaan, worden niet getoond."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Als je schermautomatisering niet toestaat, kan <xliff:g id="ID_1">%1$s</xliff:g> nog steeds op andere manieren interactie hebben met apps die zijn verbonden met <xliff:g id="ID_2">%1$s</xliff:g>."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Als je een app op dit scherm verwijdert, kan <xliff:g id="ID_1">%1$s</xliff:g> nog steeds op andere manieren interactie hebben met apps die zijn verbonden met <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> kan misschien nog steeds op andere manieren interactie hebben met een app die is verbonden met <xliff:g id="ID_2">%1$s</xliff:g>, ook als je dit niet toestaat voor schermautomatisering."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Sta apps toe om je te helpen taken uit te voeren door interactie te hebben met de schermcontent van andere apps"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Sta apps toe om schermcontent te bekijken en er interactie mee te hebben om je te helpen taken uit te voeren"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Altijd vragen"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App verwijderd"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps verwijderd"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellingen"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Meer opties"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Alle apps resetten"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altijd toegestaan"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Niet toegestaan"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> automatiseren"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kan de schermcontent van <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> kan misschien nog steeds op andere manieren interactie hebben met <xliff:g id="ID_2">%2$s</xliff:g>, ook als je dit niet toestaat voor schermautomatisering."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app toegestaan}other{# apps toegestaan}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app toegestaan}other{# apps toegestaan}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Geen apps toegestaan"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Geen apps toegestaan"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle apps verwijderen"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standaard digitale assistent"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> kan schermautomatisering niet gebruiken"</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Ouder nodig"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Vragen om hulp"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Als je deze instelling wilt wijzigen, moet de persoon die de opties voor ouderlijk toezicht voor je apparaat of account heeft ingesteld, deze voor je wijzigen."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Neem voor meer informatie contact op met je IT-beheerder"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Meer informatie"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Je beheerder kan apps en gegevens bijhouden en beheren die aan je werkprofiel zijn gekoppeld (waaronder instellingen, rechten, zakelijke toegang, netwerkactiviteit en locatiegegevens van het apparaat)."</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Stel je voorkeuren voor mobiele netwerken in om meerdere simkaarten te gebruiken op dit apparaat"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Simkaarten labelen"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Je ziet deze labels als je belt, tekstberichten stuurt of data gebruikt, en in Instellingen"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Simlabel"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Label"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Sims selecteren voor gebruik"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Je kunt 2 sims tegelijk gebruiken"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Primaire simkaarten instellen"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Kies welke simkaarten je standaard wilt gebruiken voor gesprekken, tekstberichten en data"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Je primaire simkaarten"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Gesprekken"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Tekstberichten"</string>
@@ -5878,7 +5929,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps in de afgelopen # maand geïnstalleerd}other{Apps in de afgelopen # maanden geïnstalleerd}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps meer dan # maand geleden geïnstalleerd}other{Apps meer dan # maanden geleden geïnstalleerd}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"Schermtoegang"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"Personal Context Manager"</string>
+    <string name="personal_context_title" msgid="103343730520411003">"Persoonlijke context-beheerder"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"Geef toegang tot de schermcontent van deze app om proactieve hulp te krijgen"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Beeldverhouding"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Geef deze app in een nieuwe beeldverhouding weer als die niet is ontworpen voor je <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6141,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Elke winkel beoordeelt content anders. De beoordeling van een app kan per winkel verschillen."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Apps filteren op contentclassificaties"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-limieten"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webcontentfilters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefilters, Sites blokkeren, Browserfilters, Expliciete sites blokkeren, Sites filteren, Zoekresultaten blokkeren, Expliciete zoekresultaten filteren, Contentbeperkingen"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6229,8 +6284,8 @@
     <string name="safety_center_issues_banner_group_expandable_title" msgid="3710448986851994773">"Meer meldingen"</string>
     <string name="safety_center_issues_banner_group_collapsible_title" msgid="7634388110493742279">"Minder meldingen"</string>
     <string name="safety_center_dismissed_issues_subsection_title" msgid="3097430988082288937">"Gesloten meldingen"</string>
-    <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"Gesloten meldingen samenvouwen"</string>
-    <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"Gesloten meldingen bekijken"</string>
+    <string name="safety_center_collapse_dismissed_issues" msgid="1906333435017081366">"Genegeerde meldingen samenvouwen"</string>
+    <string name="safety_center_expand_dismissed_issues" msgid="6075170862549670397">"Genegeerde meldingen bekijken"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_title" msgid="181880492023793974">"Deze melding sluiten?"</string>
     <string name="safety_center_issue_card_dismiss_confirmation_message" msgid="6644443810531446787">"Check je beveiligings- en privacyinstellingen wanneer je wilt om meer beveiliging toe te voegen"</string>
     <string name="safety_center_resolved_issue_fallback" msgid="223765674640909183">"Actie afgerond"</string>

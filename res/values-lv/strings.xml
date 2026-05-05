@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"Lietotāja <xliff:g id="NAME">%1$s</xliff:g> akreditācijas dati"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP metode"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2. fāzes autentifikācija"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"Automātiski"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA sertifikāts"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"Vecākā atbalstītā TLS versija"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"Tiešsaistes sertifikāta statuss"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Pēdējās izmantotās lietotnes"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Paziņojumi"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Ātrie iestatījumi"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"Piezīme"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Apskatīt/neapskatīt darbvirsmu"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Izvēlieties saīsni šim stūrim: <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"apakšējais kreisais stūris"</string>
@@ -2420,8 +2420,7 @@
     <string name="magnification_survey_notification_title" msgid="8308432889772152950">"Sniedziet atsauksmes"</string>
     <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"Cik apmierināts esat ar palielinājumu?"</string>
     <string name="magnification_survey_notification_action" msgid="8042464088582144918">"Piedalīties aptaujā"</string>
-    <!-- no translation found for disabled_by_admin_summary_text (2772254665073241833) -->
-    <skip />
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Kontrolē administrators"</string>
     <string name="user_installed_services_category_title" msgid="2639470729311439731">"Lejupielādētās lietotnes"</string>
     <string name="experimental_category_title" msgid="898904396646344152">"Eksperimentāla"</string>
     <string name="feature_flags_dashboard_title" msgid="348990373716658289">"Funkciju karodziņi"</string>
@@ -2547,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Velciet lejup no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}zero{Velciet lejup ar # pirkstiem no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}one{Velciet lejup ar # pirkstu no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}other{Velciet lejup ar # pirkstiem no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"Augšējās rindas taustiņš"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"Nospiediet pieejamības taustiņu tastatūras augšējā rindā."</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"augšējās rindas taustiņš"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Ātrie iestatījumi"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Skaļuma pogas"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"skaļuma pogas"</string>
@@ -3010,8 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"Pēdējā pilnā uzlāde"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"Darbības ilgums pēc pilnas uzlādes"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"Atlikušais akumulatora darbības ilgums ir aptuvens un var mainīties atkarībā no lietojuma."</string>
-    <!-- no translation found for battery_remaining_with_day_of_week (5680485265931009087) -->
-    <skip />
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"Akumulatora lietojums"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"Nav lietots kopš pēdējās pilnās uzlādes"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"Nav lietots pēdējo 24 h laikā"</string>
@@ -4454,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neierobežota saknes piekļuve pakļauj jūsu ierīci nopietniem drošības pārkāpumiem un pat iespējamiem bojājumiem. Lai ierobežotu saknes piekļuvi, izpildiet ierīces ražotāja sniegtos norādījumus."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificēšana, izmantojot citu ierīci"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verificētas palaišanas jaucējvērtība"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šis darba profils tiek pārvaldīts, izmantojot:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Pārvalda <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atvērt pēc noklusējuma"</string>
@@ -4664,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Šeit ir redzamas lietotnes, kurām atļaujās izvēlējāties opciju &lt;strong&gt;Vienmēr atļaut&lt;/strong&gt;. Nav redzamas lietotnes, kurām tika piešķirta atļauja &lt;strong&gt;Tikai šoreiz&lt;/strong&gt; vai atļauja netika piešķirta."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ja neatļausiet ekrāna automatizāciju, lietotne <xliff:g id="ID_1">%1$s</xliff:g> joprojām varēs citādi mijiedarboties ar lietotnēm, kas ir saistītas ar lietotni <xliff:g id="ID_2">%1$s</xliff:g>."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Ja noņemsiet lietotni šajā ekrānā, lietotne <xliff:g id="ID_1">%1$s</xliff:g> joprojām varēs citādi mijiedarboties ar lietotnēm, kas ir saistītas ar lietotni <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> joprojām varēs citos veidos mijiedarboties ar lietotni, kas ir saistīta ar lietotni <xliff:g id="ID_2">%1$s</xliff:g>, pat ja neatļausiet to izmantot ekrāna automatizācijai."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Atļaujiet lietotnēm palīdzēt jums izpildīt uzdevumus, mijiedarbojoties ar citu lietotņu ekrāna saturu."</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Atļaujiet lietotnēm skatīt ekrāna saturu un mijiedarboties ar to, lai palīdzētu jums izpildīt uzdevumus."</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vaicāt katru reizi"</string>
@@ -4675,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Noņemta lietotne"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Visas lietotnes ir noņemtas."</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Asistenta iestatījumi"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Citas opcijas"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Atiestatīt visas lietotnes"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Vienmēr atļaut"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nav atļauta"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Notiek lietotnes <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> automatizācija"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> var skatīt lietotnes <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ekrāna saturu un mijiedarboties ar to, lai palīdzētu jums izpildīt uzdevumus."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> joprojām varēs citos veidos mijiedarboties ar lietotni <xliff:g id="ID_2">%2$s</xliff:g>, pat ja neatļausiet to izmantot ekrāna automatizācijai."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Atļauta 1 lietotne}zero{Atļautas # lietotnes}one{Atļauta # lietotne}other{Atļautas # lietotnes}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Atļauta 1 lietotne}zero{Atļautas # lietotnes}one{Atļauta # lietotne}other{Atļautas # lietotnes}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nav atļauta neviena lietotne"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nav atļauta neviena lietotne"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Noņemt visas lietotnes"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Noklusējuma digitālais asistents"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nevar izmantot ekrāna automatizāciju"</string>
@@ -4739,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Nepieciešama vecāku palīdzība"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Lūdziet palīdzību"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Ja vēlaties mainīt šo iestatījumu, lūdziet to darīt personai, kas iestatīja jūsu ierīces vai konta kontroli."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Lai iegūtu plašāku informāciju, sazinieties ar savu IT administratoru."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Plašāka informācija"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administrators var pārraudzīt un pārvaldīt ar jūsu darba profilu saistītās lietotnes un datus, tostarp iestatījumus, atļaujas, korporatīvo piekļuvi, darbības tīklā un informāciju par ierīces atrašanās vietu."</string>
@@ -5470,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Lai šajā ierīcē varētu izmantot vairākas SIM kartes, attiecīgi iestatiet mobilā tīkla preferences."</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"SIM iezīmju pievienošana"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Šīs iezīmes būs redzamas, veicot zvanus, sūtot īsziņas un izmantojot datus, kā arī iestatījumos."</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM iezīme"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Iezīme"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Izmantojamo SIM karšu atlase"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Jūs nevarat izmantot divas SIM kartes vienlaikus."</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Galveno SIM karšu iestatīšana"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Izvēlieties, kuras SIM kartes pēc noklusējuma izmantot zvaniem, īsziņām un datiem."</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"Jūsu galvenās SIM kartes"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Zvani"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Īsziņas"</string>
@@ -5840,7 +5889,7 @@
     <string name="dream_complications_toggle_title" msgid="4273232303027449163">"Rādīt papildu informāciju"</string>
     <string name="dream_complications_toggle_summary" msgid="8088911054987524904">"Ekrānsaudzētājā tiek rādīts pulksteņa laiks, laikapstākļu prognoze vai cita informācija."</string>
     <string name="dream_home_controls_toggle_title" msgid="706799741564479248">"Rādīt mājas viedierīču pārvaldības pogas"</string>
-    <string name="dream_home_controls_toggle_summary" msgid="4102519907917430579">"Ekrānsaudzētājā rādīt mājas viedierīču pārvaldības pogas"</string>
+    <string name="dream_home_controls_toggle_summary" msgid="4102519907917430579">"Ekrānsaudzētājā rādīt mājas viedierīču pārvaldības pogas."</string>
     <string name="dream_more_settings_category" msgid="3119192146760773748">"Citi iestatījumi"</string>
     <string name="dream_setup_title" msgid="2458303874255396142">"Ekrānsaudzētāja izvēle"</string>
     <string name="customize_button_title" msgid="1110284655990203359">"Pielāgot"</string>
@@ -6144,6 +6193,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Katrā veikalā saturs tiek vērtēts atšķirīgi. Lietotnes vērtējums dažādos veikalos var atšķirties."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrēt lietotnes pēc satura vērtējumiem"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Lietotņu ierobežojumi"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Tīmekļa satura filtri"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Vietņu filtri, Bloķēt vietnes, Pārlūka filtri, Bloķēt necenzētas vietnes, Filtrēt vietnes, Bloķēt meklēšanas rezultātus, Filtrēt necenzētus meklēšanas rezultātus, satura ierobežojumi"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Vietnes"</string>

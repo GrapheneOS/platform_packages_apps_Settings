@@ -75,8 +75,8 @@
     <string name="bluetooth_pair_right_ear_button" msgid="3979894494803078852">"కుడి చెవి పెయిర్"</string>
     <string name="bluetooth_pair_left_ear_button" msgid="1019938875726073791">"ఎడమ చెవి పెయిర్"</string>
     <string name="bluetooth_pair_other_ear_dialog_title" msgid="3814943511999984012">"మీ మరో చెవిని పెయిర్ చేయి"</string>
-    <string name="bluetooth_pair_other_ear_dialog_left_ear_message" msgid="5711642363615781647">"మీ ఎడమ వినికిడి పరికరం కనెక్ట్ చేయబడింది.\n\nకుడి వైపు వినికిడి పరికరాన్ని పెయిర్ చేయడానికి, అది ఆన్ చేయబడిందని, పెయిర్ చేయడానికి సిద్ధంగా ఉందని నిర్ధారించుకోండి."</string>
-    <string name="bluetooth_pair_other_ear_dialog_right_ear_message" msgid="631521133525979967">"మీ కుడి వినికిడి పరికరం కనెక్ట్ చేయబడింది.\n\nఎడమ వైపు వినికిడి పరికరాన్ని పెయిర్ చేయడానికి, అది ఆన్ చేయబడిందని, పెయిర్ చేయడానికి సిద్ధంగా ఉందని నిర్ధారించుకోండి."</string>
+    <string name="bluetooth_pair_other_ear_dialog_left_ear_message" msgid="5711642363615781647">"మీ ఎడమ హియరింగ్ డివైజ్‌ కనెక్ట్ అయింది.\n\nకుడి వైపు హియరింగ్ డివైజ్‌ను పెయిర్ చేయడానికి, అది ఆన్ అయి ఉందని, పెయిర్ చేయడానికి సిద్ధంగా ఉందని నిర్ధారించుకోండి."</string>
+    <string name="bluetooth_pair_other_ear_dialog_right_ear_message" msgid="631521133525979967">"మీ కుడి హియరింగ్ డివైజ్‌ కనెక్ట్ అయింది.\n\nఎడమ వైపు హియరింగ్ డివైజ్‌ను పెయిర్ చేయడానికి, అది ఆన్ అయి ఉందని, పెయిర్ చేయడానికి సిద్ధంగా ఉందని నిర్ధారించుకోండి."</string>
     <string name="bluetooth_pair_other_ear_dialog_right_ear_positive_button" msgid="533612082529204078">"కుడి చెవి పెయిర్"</string>
     <string name="bluetooth_pair_other_ear_dialog_left_ear_positive_button" msgid="6500192653171220257">"ఎడమ చెవి పెయిర్ చేయి"</string>
     <string name="bluetooth_hearing_device_settings_title" msgid="6060072560486755057">"వినికిడి డివైజ్‌ సెట్టింగ్‌లు"</string>
@@ -121,7 +121,7 @@
     <string name="bluetooth_notif_message" msgid="5584717784198086653">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>తో పెయిర్ చేయడానికి ట్యాప్ చేయండి."</string>
     <string name="bluetooth_devices_card_off_title" msgid="1320149821945129127">"బ్లూటూత్ ఆఫ్‌లో ఉంది"</string>
     <string name="bluetooth_devices_card_off_summary" msgid="2276527382891105858">"దీన్ని ఆన్ చేయడానికి ట్యాప్ చేయండి"</string>
-    <string name="device_picker" msgid="2427027896389445414">"బ్లూటూత్ పరికరాన్ని ఎంచుకోండి"</string>
+    <string name="device_picker" msgid="2427027896389445414">"బ్లూటూత్ డివైజ్‌ను ఎంచుకోండి"</string>
     <string name="bluetooth_ask_enablement" msgid="1529030199895339199">"<xliff:g id="APP_NAME">%1$s</xliff:g> బ్లూటూత్‌ను ఆన్ చేయాలనుకుంటోంది"</string>
     <string name="bluetooth_ask_disablement" msgid="1879788777942714761">"<xliff:g id="APP_NAME">%1$s</xliff:g> బ్లూటూత్‌ను ఆఫ్ చేయాలనుకుంటోంది"</string>
     <string name="bluetooth_ask_enablement_no_name" msgid="5091401961637405417">"యాప్ బ్లూటూత్‌ను ఆన్ చేయాలనుకుంటోంది"</string>
@@ -137,8 +137,8 @@
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"కొత్త డివైజ్‌ను పెయిర్ చేయండి"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"బ్లూటూత్ A2DP హార్డ్‌వేర్ ఆఫ్‌లోడ్‌ను డిజేబుల్ చేయండి"</string>
     <string name="bluetooth_disable_le_audio_hw_offload" msgid="4656853795514691257">"బ్లూటూత్ LE ఆడియో హార్డ్‌వేర్ ఆఫ్‌లోడ్‌ను డిజేబుల్ చేయండి"</string>
-    <string name="bluetooth_disable_hw_offload_dialog_title" msgid="6001142380445276918">"పరికరాన్ని రీస్టార్ట్ చేయాలా?"</string>
-    <string name="bluetooth_disable_hw_offload_dialog_message" msgid="1524373895333698779">"మీరు ఈ సెట్టింగ్‌ను మార్చడానికి మీ పరికరాన్ని రీస్టార్ట్ చేయాలి."</string>
+    <string name="bluetooth_disable_hw_offload_dialog_title" msgid="6001142380445276918">"డివైజ్‌ను రీస్టార్ట్ చేయాలా?"</string>
+    <string name="bluetooth_disable_hw_offload_dialog_message" msgid="1524373895333698779">"మీరు ఈ సెట్టింగ్‌ను మార్చడానికి మీ డివైజ్‌ను రీస్టార్ట్ చేయాలి."</string>
     <string name="bluetooth_disable_hw_offload_dialog_confirm" msgid="5594859658551707592">"రీస్టార్ట్ చేయండి"</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel" msgid="3663690305043973720">"రద్దు చేయండి"</string>
     <string name="bluetooth_leaudio_mode" msgid="5206961943393400814">"బ్లూటూత్ LE ఆడియో మోడ్"</string>
@@ -495,7 +495,7 @@
     <string name="mandatory_biometrics_prompt_description" msgid="6790144699440050735">"ఐడెంటిటీ చెక్ ఆన్‌లో ఉంది, దానికి బయోమెట్రిక్ అవసరం"</string>
     <string name="go_to_settings" msgid="4394928396153474179">"సెట్టింగ్‌లకు వెళ్లండి"</string>
     <string name="identity_check_lockout_error_title" msgid="7486409651908283892">"ఐడెంటిటీ చెక్ ఆన్‌లో ఉంది, ఇది మీరేనని వెరిఫై చేయడం సాధ్యం కాలేదు"</string>
-    <string name="identity_check_lockout_error_description_1" msgid="4882147327291296884">"బయోమెట్రిక్ డేటా చాలా సార్లు విఫలమయ్యింది. మళ్లీ ట్రై చేయడానికి మీ పరికరాన్ని లాక్ చేసి, అన్‌లాక్ చేయండి."</string>
+    <string name="identity_check_lockout_error_description_1" msgid="4882147327291296884">"బయోమెట్రిక్ డేటా చాలా సార్లు విఫలమయ్యింది. మళ్లీ ట్రై చేయడానికి మీ డివైజ్‌ను లాక్ చేసి, అన్‌లాక్ చేయండి."</string>
     <string name="identity_check_lockout_error_two_factor_auth_description_1" msgid="8369894114882274736">"బయోమెట్రిక్ డేటా చాలా సార్లు విఫలమయ్యింది. మళ్లీ ట్రై చేయండి."</string>
     <string name="identity_check_lockout_error_description_2" msgid="5512321457771307067">"మీరు దొంగతనం నుండి రక్షణ సెట్టింగ్‌లలో గుర్తింపును వెరిఫై చేయడాన్ని మేనేజ్ చేయవచ్చు. సెట్టింగ్‌లకు వెళ్లండి"</string>
     <string name="identity_check_general_error_title" msgid="5073929400896102674">"కొనసాగించడానికి బయోమెట్రిక్ అవసరం"</string>
@@ -699,7 +699,7 @@
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"యాప్‌లను ఇన్‌స్టాల్ చేయండి"</b>\n"మీ స్పేస్‌లో మీరు ప్రైవేట్‌గా ఉంచాలనుకునే యాప్‌లను ఇన్‌స్టాల్ చేయండి"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"గుర్తుంచుకోండి"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"మీ స్పేస్‌ను మీరు లాక్ చేసినప్పుడు యాప్‌లు ఆగిపోతాయి"</b>\n"మీ స్పేస్‌ను మీరు లాక్ చేసినప్పుడు, మీ స్పేస్‌లోని యాప్‌లు ఆగిపోతాయి, వాటి నుండి మీకు నోటిఫికేషన్‌లు రావు"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"బ్యాక్‌గ్రౌండ్‌లో రన్ చేయాల్సిన లేదా అతి ముఖ్యమైన నోటిఫికేషన్‌లను పంపే యాప్‌లకు ప్రైవేట్ స్పేస్‌లు తగినవి కావు, ఉదాహరణకు, మెడికల్ యాప్‌లు. ఎందుకంటే మీ స్పేస్ లాక్ చేయబడినప్పుడు నోటిఫికేషన్‌లతో పాటు, బ్యాక్‌గ్రౌండ్‌లో యాక్టివిటీ ఆగిపోతుంది.\n\nమీ ప్రైవేట్ స్పేస్ లాక్ అయినప్పుడు మీ ప్రైవేట్ స్పేస్‌లోని యాప్‌లు అనుమతి మేనేజర్, గోప్యతా డ్యాష్‌బోర్డ్, ఇతర సెట్టింగ్‌లలో కనిపించవు.\n\nమీ ప్రైవేట్ స్పేస్‌ను కొత్త పరికరానికి తరలించడం సాధ్యం కాదు. మీరు దానిని మరొక పరికరంలో ఉపయోగించాలంటే, మరొక ప్రైవేట్ స్పేస్‌ను సెటప్ చేయవలసి ఉంటుంది.\n\nమీ పరికరాన్ని కంప్యూటర్‌కు కనెక్ట్ చేసే లేదా మీ పరికరంలో హానికరమైన యాప్‌లను ఇన్‌స్టాల్ చేసే ఎవరైనా మీ ప్రైవేట్ స్పేస్‌ను యాక్సెస్ చేయగలరు."</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"బ్యాక్‌గ్రౌండ్‌లో రన్ అవ్వాల్సిన లేదా ముఖ్యమైన నోటిఫికేషన్‌లను పంపాల్సిన యాప్‌లకు (ఉదాహరణకు మెడికల్ యాప్స్) ప్రైవేట్ స్పేస్‌లు సరిపోవు. ఎందుకంటే మీ స్పేస్ లాక్ అయినప్పుడు నోటిఫికేషన్‌లు, బ్యాక్‌గ్రౌండ్ యాక్టివిటీ ఆగిపోతాయి.\n\nమీ ప్రైవేట్ స్పేస్ లాక్ అయి ఉన్నప్పుడు, అందులోని యాప్‌లు పర్మిషన్ మేనేజర్, గోప్యతా డ్యాష్‌బోర్డ్ లేదా ఇతర సెట్టింగ్‌లలో కనిపించవు.\n\nమీ ప్రైవేట్ స్పేస్‌ను కొత్త డివైజ్‌లోకి మార్చడం కుదరదు. మీరు వేరే డివైజ్‌లో దీనిని ఉపయోగించాలనుకుంటే, మరో ప్రైవేట్ స్పేస్‌ను సెటప్ చేయాలి.\n\nమీ డివైజ్‌ను కంప్యూటర్‌కు కనెక్ట్ చేసే లేదా మీ డివైజ్‌లో హానికరమైన యాప్‌లను ఇన్‌స్టాల్ చేసే ఎవరైనా మీ ప్రైవేట్ స్పేస్‌ను యాక్సెస్ చేయగలరు."</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"బ్యాక్‌గ్రౌండ్‌లో రన్ చేయాల్సిన లేదా అతి ముఖ్యమైన నోటిఫికేషన్‌లను పంపే యాప్‌లకు ప్రైవేట్ స్పేస్‌లు తగినవి కావు, ఉదాహరణకు, మెడికల్ యాప్‌లు. ఎందుకంటే మీ స్పేస్ లాక్ అయినప్పుడు నోటిఫికేషన్‌లతో పాటు, బ్యాక్‌గ్రౌండ్‌లో యాక్టివిటీ ఆగిపోతుంది.\n\nమీ ప్రైవేట్ స్పేస్ లాక్ అయినప్పుడు మీ ప్రైవేట్ స్పేస్‌లోని యాప్‌లు అనుమతి మేనేజర్, గోప్యతా డ్యాష్‌బోర్డ్, ఇతర సెట్టింగ్‌లలో కనిపించవు.\n\nమీ ప్రైవేట్ స్పేస్‌ను కొత్త డివైజ్‌లోకి రీస్టోర్ చేయడం సాధ్యం కాదు. మీరు దానిని మరొక డివైజ్‌లో ఉపయోగించాలంటే, మరొక ప్రైవేట్ స్పేస్‌ను సెటప్ చేయవలసి ఉంటుంది.\n\nమీ డివైజ్‌ను కంప్యూటర్‌కు కనెక్ట్ చేసే లేదా మీ డివైజ్‌లో హానికరమైన యాప్‌లను ఇన్‌స్టాల్ చేసే ఎవరైనా మీ ప్రైవేట్ స్పేస్‌ను యాక్సెస్ చేయగలరు."</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"ప్రైవేట్ స్పేస్ గూర్చి మరింత తెలుసుకోండి"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"దీనికి కొన్ని క్షణాలు పడుతుంది"</string>
@@ -927,8 +927,8 @@
     <string name="nfc_verbose_vendor_log_summary" msgid="3049128322855928507">"డివైజ్‌ల‌కు నిర్దిష్టమైన విక్రేత లాగ్‌లను కూడా బగ్‌రిపోర్ట్‌లలో చేర్చండి, వీటిలో ప్రైవేట్ సమాచారం ఉండవచ్చు."</string>
     <string name="nfc_snoop_log_title" msgid="1576197495976952388">"ఫిల్టర్ చేయని NFC NCI లాగ్"</string>
     <string name="nfc_snoop_log_summary" msgid="3988383328800163180">"ప్రైవేట్ సమాచారాన్ని కలిగి ఉండే NFC ప్యాకెట్ల వివరాలను క్యాప్చర్ చేయండి."</string>
-    <string name="nfc_reboot_dialog_title" msgid="2033983438635768169">"పరికరాన్ని రీస్టార్ట్ చేయాలా?"</string>
-    <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"వివరణాత్మక NFC లాగింగ్ అనేది, యాప్ డెవలప్‌మెంట్ ప్రయోజనాల కోసం మాత్రమే ఉద్దేశించబడింది. బగ్ రిపోర్ట్‌లలో అదనపు NFC డేటా చేర్చబడుతుంది, ఇందులో ప్రైవేట్ సమాచారం ఉండవచ్చు. ఈ సెట్టింగ్‌ను మార్చడానికి మీ పరికరాన్ని రీస్టార్ట్ చేయండి."</string>
+    <string name="nfc_reboot_dialog_title" msgid="2033983438635768169">"డివైజ్‌ను రీస్టార్ట్ చేయాలా?"</string>
+    <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"డీటెయిల్డ్ NFC లాగింగ్ కేవలం డెవలప్‌మెంట్ ప్రయోజనాల కోసం మాత్రమే. బగ్ రిపోర్ట్‌లలో అదనపు NFC డేటా ఉంటుంది, ఇందులో ప్రైవేట్ సమాచారం ఉండవచ్చు. ఈ సెట్టింగ్‌ను మార్చడానికి మీ డివైజ్‌ను రీస్టార్ట్ చేయండి."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"రీస్టార్ట్ చేయండి"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"ఎక్స్‌టర్నల్ డిస్‌ప్లేలు"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"బిల్ట్-ఇన్ డిస్‌ప్లే"</string>
@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> ఆధారాలు"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP పద్ధతి"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"2వ దశ ప్రామాణీకరణ"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"ఆటోమేటిక్"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA సర్టిఫికెట్"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"కనీస TLS వెర్షన్"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ఆన్‌లైన్‌ సర్టిఫికేట్ స్టేటస్"</string>
@@ -1110,19 +1109,19 @@
     <string name="wifi_dpp_failure_timeout" msgid="7902971341771145564">"పరికరం ప్లగ్-ఇన్ చేసి ఉండి, అందులో ఛార్జింగ్ ఉండి, అది ఆన్‌లో ఉందని నిర్ధారించుకోండి"</string>
     <string name="wifi_dpp_failure_generic" msgid="6559442892600448442">"పరికరం ప్లగ్-ఇన్ చేయబడి, ఛార్జ్ చేయబడి మరియు ఆన్ చేయబడి ఉండేలా చూడండి. సమస్య ఇంకా కొనసాగితే, పరికరం తయారీదారుని సంప్రదించండి"</string>
     <string name="wifi_dpp_failure_not_supported" msgid="2908961523550486480">"“<xliff:g id="SSID">%1$s</xliff:g>”ను జోడించడానికి ఈ పరికరం మద్దతు ఇవ్వదు"</string>
-    <string name="wifi_dpp_failure_cannot_find_network" msgid="8519567801353014036">"పరికరాన్ని మీ Wi-Fi యాక్సెస్ పాయింట్/రూటర్ కు దగ్గరగా జరపడానికి ప్రయత్నించండి"</string>
+    <string name="wifi_dpp_failure_cannot_find_network" msgid="8519567801353014036">"డివైజ్‌ను మీ Wi-Fi యాక్సెస్ పాయింట్/రూటర్‌కు దగ్గరగా జరపడానికి ప్రయత్నించండి"</string>
     <string name="wifi_dpp_failure_enrollee_authentication" msgid="7008840843663520852">"మీ పాస్‌వర్డ్‌ని సరిచూసుకొని, మళ్లీ ట్రై చేయండి"</string>
     <string name="wifi_dpp_failure_enrollee_rejected_configuration" msgid="982310033782652478">"పరికరం తయారీదారుని సంప్రదించండి"</string>
     <string name="wifi_dpp_check_connection_try_again" msgid="6118892932595974823">"కనెక్షన్‌ను పరిశీలించి, మళ్లీ ట్రై చేయండి"</string>
     <string name="wifi_dpp_check_connection_no_matched_ssid" msgid="3608318690698685427">"ఈ Wi-Fi నెట్‌వర్క్ ప్రస్తుతం అందుబాటులో లేదు"</string>
     <string name="wifi_dpp_check_connection_no_matched_security" msgid="1462706753123341376">"ఈ QR కోడ్‌తో సమస్య ఉంది. వేరొక విధంగా కనెక్ట్ చేయడానికి ట్రై చేయండి."</string>
     <string name="wifi_dpp_choose_network" msgid="3987007684129341427">"నెట్‌వర్క్‌ను ఎంచుకోండి"</string>
-    <string name="wifi_dpp_choose_network_to_connect_device" msgid="4321618376432197593">"మీ పరికరాన్ని కనెక్ట్ చేయడానికి ఒక నెట్‌వర్క్‌ని ఎంచుకోండి"</string>
-    <string name="wifi_dpp_add_device_to_wifi" msgid="5170095438763569255">"“<xliff:g id="SSID">%1$s</xliff:g>”కి ఈ పరికరాన్ని జోడించాలా?"</string>
+    <string name="wifi_dpp_choose_network_to_connect_device" msgid="4321618376432197593">"మీ డివైజ్‌ను కనెక్ట్ చేయడానికి ఒక నెట్‌వర్క్‌ని ఎంచుకోండి"</string>
+    <string name="wifi_dpp_add_device_to_wifi" msgid="5170095438763569255">"“<xliff:g id="SSID">%1$s</xliff:g>”కి ఈ డివైజ్‌ను జోడించాలా?"</string>
     <string name="wifi_dpp_wifi_shared_with_device" msgid="4484366631307204949">"ఈ పరికరంతో Wi‑Fi షేర్ చేయబడింది"</string>
-    <string name="wifi_dpp_add_another_device" msgid="3307575293580739604">"మరొక పరికరాన్ని జోడించండి"</string>
+    <string name="wifi_dpp_add_another_device" msgid="3307575293580739604">"మరొక డివైజ్‌ను జోడించండి"</string>
     <string name="wifi_dpp_choose_different_network" msgid="8963625819804792157">"వేరే నెట్‌వర్క్‌ను ఎంచుకోండి"</string>
-    <string name="wifi_dpp_could_not_add_device" msgid="6865710911186601933">"పరికరాన్ని జోడించడం సాధ్యపడలేదు"</string>
+    <string name="wifi_dpp_could_not_add_device" msgid="6865710911186601933">"డివైజ్‌ను జోడించడం సాధ్యపడలేదు"</string>
     <string name="wifi_dpp_device_found" msgid="633646744759830603">"పరికరం కనుగొనబడింది"</string>
     <string name="wifi_dpp_sharing_wifi_with_this_device" msgid="7250369936882080107">"ఈ పరికరంతో Wi‑Fiని షేర్ చేస్తోంది…"</string>
     <string name="wifi_dpp_connecting" msgid="2312769193202897589">"కనెక్ట్ అవుతోంది…"</string>
@@ -1538,7 +1537,7 @@
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g>ని ఉపయోగించండి"</string>
     <string name="sim_preferred_message" msgid="4894337280925553873">"<xliff:g id="NEW_SIM">%1$s</xliff:g> ఇది ఇప్పుడు మీ ప్రైమరీ SIM"</string>
     <string name="enable_auto_data_switch_dialog_title" msgid="3563043560556718994">"మొబైల్ డేటాను మెరుగుపరచాలా?"</string>
-    <string name="enable_auto_data_switch_dialog_message" msgid="5777287241521946883">"<xliff:g id="BACKUP_CARRIER">%1$s</xliff:g> మెరుగైన నెట్‌వర్క్‌ను కలిగి ఉన్నప్పుడు, మొబైల్ డేటా కోసం ఆటోమేటిక్‌గా దానికి మారడానికి మీ పరికరాన్ని అనుమతించండి."</string>
+    <string name="enable_auto_data_switch_dialog_message" msgid="5777287241521946883">"<xliff:g id="BACKUP_CARRIER">%1$s</xliff:g> మెరుగైన నెట్‌వర్క్‌ను కలిగి ఉన్నప్పుడు, మొబైల్ డేటా కోసం ఆటోమేటిక్‌గా దానికి స్విచ్ అవ్వడానికి మీ డివైజ్‌ను అనుమతించండి."</string>
     <string name="auto_data_switch_dialog_managed_profile_warning" msgid="6839438290079866605">\n\n"మీ సంస్థకు కాల్స్, మెసేజ్‌లు, నెట్‌వర్క్ ట్రాఫిక్ కనిపించవచ్చు."</string>
     <string name="wrong_pin_code_pukked" msgid="3414172752791445033">"సిమ్ పిన్ కోడ్ చెల్లదు మీరు తప్పనిసరిగా మీ డివైజ్‌ను అన్‌లాక్ చేయడానికి మీ క్యారియర్‌ను ఇప్పుడు సంప్రదించాలి."</string>
     <string name="wrong_pin_code" msgid="8124222991071607958">"{count,plural, =1{తప్పు SIM PIN,మీ పరికరం అన్లాక్ చేయమని క్యారియర్‌ను సంప్రదించడానికి ముందు మీకు # ప్రయత్నం మిగిలుంది.}other{తప్పు SIM PIN కోడ్, మీకు # ప్రయత్నాలు మిగిలి ఉన్నాయి.}}"</string>
@@ -1732,7 +1731,7 @@
     <string name="network_reset_not_available" msgid="1966334631394607829">"ఈ వినియోగదారు కోసం నెట్‌వర్క్ రీసెట్ అందుబాటులో లేదు"</string>
     <string name="reset_network_complete_toast" msgid="1367872474130621115">"నెట్‌వర్క్ సెట్టింగ్‌లు రీసెట్ చేయబడ్డాయి"</string>
     <string name="reset_esim_error_title" msgid="6516110227665862295">"eSIMలను ఫ్యాక్టరీ రీసెట్ చేయడం సాధ్యపడదు"</string>
-    <string name="reset_esim_error_msg" msgid="8459527827897797168">"ఏదో పొరపాటు జరిగింది, మీ eSIMలు ఫ్యాక్టరీ రీసెట్ చేయబడలేదు.\n\nమీ పరికరాన్ని రీస్టార్ట్ చేసి, మళ్లీ ట్రై చేయండి."</string>
+    <string name="reset_esim_error_msg" msgid="8459527827897797168">"ఏదో పొరపాటు జరిగింది, మీ eSIMలను తొలగించడం కుదరలేదు.\n\nమీ డివైజ్‌ను రీస్టార్ట్ చేసి, మళ్లీ ట్రై చేయండి."</string>
     <string name="reset_private_space_delete_title" msgid="2555885198282572990">"ప్రైవేట్ స్పేస్‌ను తొలగించండి"</string>
     <string name="main_clear_title" msgid="277664302144837723">"మొత్తం డేటాను తొలగించండి (ఫ్యాక్టరీ రీసెట్)"</string>
     <string name="main_clear_short_title" msgid="4752094765533020696">"మొత్తం డేటాను తొలగించండి (ఫ్యాక్టరీ రీసెట్)"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ఇటీవలి యాప్‌లు"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"నోటిఫికేషన్‌లు"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"క్విక్ సెట్టింగ్స్"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"గమనిక"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"డెస్క్‌టాప్‌ను చూడండి/చూడకండి"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> కోసం షార్ట్‌కట్‌ను ఎంచుకోండి"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"దిగువ ఎడమ వైపున మూల"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{మీ స్క్రీన్ పైభాగం నుండి కిందికి స్వైప్ చేయండి. మీరు డివైజ్‌ సెటప్‌ను పూర్తి చేసిన తర్వాత ఈ షార్ట్‌కట్ అందుబాటులో ఉంటుంది.}other{మీ స్క్రీన్ పైభాగం నుండి # వేళ్లతో కిందికి స్వైప్ చేయండి. మీరు డివైజ్‌ సెటప్‌ను పూర్తి చేసిన తర్వాత ఈ షార్ట్‌కట్ అందుబాటులో ఉంటుంది.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ఎగువ అడ్డు వరుస కీ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"కీబోర్డ్ పై వరుసలో ఉన్న యాక్సెసిబిలిటీ కీని నొక్కండి"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"పై అడ్డు వరుస కీ"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"క్విక్ సెట్టింగ్స్"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"వాల్యూమ్ కీలు"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"వాల్యూమ్ కీలు"</string>
@@ -2760,12 +2759,12 @@
     <string name="hac_disclaimer_message" msgid="5279579026956312543"></string>
     <string name="accessibility_hearing_device_about_title" msgid="7883758309646288250">"వినికిడి పరికరాల గురించి పరిచయం"</string>
     <string name="accessibility_hearing_device_footer_summary" msgid="5513620078219951077">"ASHA లేదా LE ఆడియో సపోర్ట్ చేయని ఇతర హియరింగ్ డివైజ్‌లను కనుగొనడానికి, &lt;b&gt;కొత్త డివైజ్‌ను పెయిర్ చేయండి&lt;/b&gt; &gt; &lt;b&gt;మరిన్ని డివైజ్‌లను చూడండి&lt;/b&gt;ని ట్యాప్ చేయండి"</string>
-    <string name="accessibility_hearing_device_footer_summary_tts" msgid="955527026890456959">"ASHA లేదా LE ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి పరికరాలను కనుగొనడానికి, "<b>"కొత్త పరికరాన్ని పెయిర్ చేయండి"</b>" ఆపై "<b>"మరిన్ని పరికరాలను చూడండి"</b>"ని ట్యాప్ చేయండి"</string>
-    <string name="accessibility_hearing_device_footer_asha_only_summary" msgid="3377169209330540616">"ASHA ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి పరికరాలను కనుగొనడానికి, &lt;b&gt;కొత్త పరికరాన్ని పెయిర్ చేయండి&lt;/b&gt; &gt; &lt;b&gt;మరిన్ని పరికరాలను చూడండి&lt;/b&gt;ని ట్యాప్ చేయండి"</string>
-    <string name="accessibility_hearing_device_footer_asha_only_summary_tts" msgid="8192971114504608531">"ASHA ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి పరికరాలను కనుగొనడానికి, "<b>"కొత్త పరికరాన్ని పెయిర్ చేయండి"</b>" ఆపై "<b>"మరిన్ని డివైజ్‌లను చూడండి"</b>" ట్యాప్ చేయండి"</string>
-    <string name="accessibility_hearing_device_footer_hap_only_summary" msgid="3531758698830915205">"LE ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి పరికరాలను కనుగొనడానికి, &lt;b&gt;కొత్త పరికరాన్ని పెయిర్ చేయండి&lt;/b&gt; &gt; &lt;b&gt;మరిన్ని పరికరాలను చూడండి&lt;/b&gt;ని ట్యాప్ చేయండి"</string>
-    <string name="accessibility_hearing_device_footer_hap_only_summary_tts" msgid="4440097982533045507">"LE ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి పరికరాలను కనుగొనడానికి, "<b>"కొత్త పరికరాన్ని పెయిర్ చేయండి"</b>" ఆపై "<b>"మరిన్ని పరికరాలను చూడండి"</b>"ని ట్యాప్ చేయండి"</string>
-    <string name="accessibility_hearing_device_pairing_page_title" msgid="6608901091770850295">"వినికిడి పరికరాన్ని పెయిర్ చేయండి"</string>
+    <string name="accessibility_hearing_device_footer_summary_tts" msgid="955527026890456959">"ASHA లేదా LE ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి డివైజ్‌లను కనుగొనడానికి, "<b>"కొత్త డివైజ్‌ను పెయిర్ చేయండి"</b>" ఆపై "<b>"మరిన్ని డివైజ్‌లను చూడండి"</b>"ని ట్యాప్ చేయండి"</string>
+    <string name="accessibility_hearing_device_footer_asha_only_summary" msgid="3377169209330540616">"ASHA ఆడియో సపోర్ట్ చేయని ఇతర హియరింగ్ డివైజ్‌లను కనుగొనడానికి, &lt;b&gt;కొత్త డివైజ్‌ను పెయిర్ చేయండి&lt;/b&gt; &gt; &lt;b&gt;మరిన్ని డివైజ్‌లను చూడండి&lt;/b&gt;ని ట్యాప్ చేయండి"</string>
+    <string name="accessibility_hearing_device_footer_asha_only_summary_tts" msgid="8192971114504608531">"ASHA ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి డివైజ్‌లను కనుగొనడానికి, "<b>"కొత్త డివైజ్‌ను పెయిర్ చేయండి"</b>" ఆపై "<b>"మరిన్ని డివైజ్‌లను చూడండి"</b>"ని ట్యాప్ చేయండి"</string>
+    <string name="accessibility_hearing_device_footer_hap_only_summary" msgid="3531758698830915205">"LE ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి డివైజ్‌లను కనుగొనడానికి, &lt;b&gt;కొత్త డివైజ్‌ను పెయిర్ చేయండి&lt;/b&gt; &gt; &lt;b&gt;మరిన్ని డివైజ్‌లను చూడండి&lt;/b&gt;ని ట్యాప్ చేయండి"</string>
+    <string name="accessibility_hearing_device_footer_hap_only_summary_tts" msgid="4440097982533045507">"LE ఆడియో సపోర్ట్ చేయని ఇతర వినికిడి డివైజ్‌లను కనుగొనడానికి, "<b>"కొత్త డివైజ్‌ను పెయిర్ చేయండి"</b>" ఆపై "<b>"మరిన్ని డివైజ్‌లను చూడండి"</b>"ని ట్యాప్ చేయండి"</string>
+    <string name="accessibility_hearing_device_pairing_page_title" msgid="6608901091770850295">"పెయిర్ హియరింగ్ డివైజ్"</string>
     <string name="accessibility_hearing_device_pairing_intro" msgid="7022201665808166517">"మీరు ఈ పేజీలో ASHA, LE ఆడియో హియరింగ్ డివైజ్‌లను పెయిర్ చేయవచ్చు. మీ హియరింగ్ డివైజ్ ఆన్ చేయబడిందని, పెయిర్ చేయడానికి సిద్ధంగా ఉందని నిర్ధారించుకోండి."</string>
     <string name="accessibility_hearing_device_pairing_asha_only_intro" msgid="5679230908462987522">"ఈ పేజీలో ASHA వినికిడి డివైజ్‌లను పెయిర్ చేసే అవకాశం మీకు ఉంటుంది. మీ వినికిడి డివైజ్ ఆన్ చేసి ఉందని, పెయిర్ చేయడానికి సిద్ధంగా ఉందని నిర్ధారించుకోండి."</string>
     <string name="accessibility_hearing_device_pairing_hap_only_intro" msgid="2233661046254311681">"ఈ పేజీలో LE ఆడియో వినికిడి డివైజ్‌లను పెయిర్ చేసే అవకాశం మీకు ఉంటుంది. మీ వినికిడి డివైజ్ ఆన్ చేసి ఉందని, పెయిర్ చేయడానికి సిద్ధంగా ఉందని నిర్ధారించుకోండి."</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"చివరిసారి పూర్తిగా ఛార్జ్ చేసింది"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"పూర్తి ఛార్జ్ మిగిలి ఉండే సమయం"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"మిగిలి ఉన్న బ్యాటరీ లైఫ్ కేవలం అంచనా మాత్రమే, వినియోగాన్ని బట్టి మారవచ్చు"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"బ్యాటరీ వినియోగం"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"చివరిగా పూర్తి ఛార్జ్ చేసినప్పటి నుండి వినియోగంలో లేదు"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"గత 24 గంటల నుండి ఎలాంటి వినియోగం లేదు"</string>
@@ -4044,7 +4042,7 @@
     <string name="lock_screen_notifications_interstitial_title" msgid="1360388192096354315">"లాక్ స్క్రీన్"</string>
     <string name="lock_screen_notifications_summary_show_profile" msgid="8373401288962523946">"మొత్తం వర్క్ నోటిఫికేషన్ కంటెంట్‌ను చూపు"</string>
     <string name="lock_screen_notifications_summary_hide_profile" msgid="2183455323048921579">"గోప్యమైన వర్క్ ప్లేస్ కంటెంట్‌ను దాచండి"</string>
-    <string name="lock_screen_notifications_interstitial_message_profile" msgid="1456262034599029028">"మీరు మీ పరికరాన్ని లాక్ చేసినప్పుడు, ప్రొఫైల్ నోటిఫికేషన్‌లు ఎలా కనిపించాలనుకుంటున్నారు?"</string>
+    <string name="lock_screen_notifications_interstitial_message_profile" msgid="1456262034599029028">"మీ డివైజ్‌ లాక్ అయి ఉన్నప్పుడు, ప్రొఫైల్ నోటిఫికేషన్‌లు ఎలా కనిపించాలి?"</string>
     <string name="lockscreen_notification_show_switch" msgid="7324668881962101312">"లాక్ స్క్రీన్‌లో చూడండి"</string>
     <string name="lockscreen_notification_what_to_show_title" msgid="707880305538256400">"లాక్‌స్క్రీన్‌పై వేటిని చూపాలి"</string>
     <string name="lock_screen_notification_show_viewed_notifs" msgid="4104703346314965171">"వీక్షించిన నోటిఫికేషన్‌లను చూపించు"</string>
@@ -4380,7 +4378,7 @@
     <string name="zen_mode_blurb_transit" msgid="38808687370288052">"ఆటోమేటిక్ సెట్టింగ్‌ల సర్దుబాట్లతో మెరుగైన పబ్లిక్ ట్రాన్స్‌పోర్ట్ రైడ్‌ను ఆస్వాదించండి"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"అంతరాయాలను సాధ్యమైనంతగా తగ్గించండి. ముఖ్యమైన వ్యక్తులు, యాప్‌లు మాత్రమే మిమ్మల్ని కాంటాక్ట్ చేసేందుకు అనుమతించండి"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"రెగ్యులర్ షెడ్యూల్‌ను ఫాలో అయ్యే మోడ్‌ను సెట్ చేయండి"</string>
-    <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"రోజువారీ ఈవెంట్‌లతో మీ పరికరాన్ని సింక్‌లో ఉంచండి"</string>
+    <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"రోజువారీ ఈవెంట్‌లతో మీ డివైజ్‌ను సింక్‌లో ఉంచండి"</string>
     <string name="zen_mode_inspiration_bedtime" msgid="6294822414181670666">"100% ఉత్సాహంతో నిద్ర లేవండి"</string>
     <string name="zen_mode_inspiration_driving" msgid="8237825783857483135">"రోడ్డుపై ఉన్నప్పుడు ముందు, భద్రతకు ప్రాధాన్యత ఇవ్వండి"</string>
     <string name="zen_mode_inspiration_immersive" msgid="4062437428955782933">"ఫుల్ ఫోకస్‌తో, ఫుల్ కాన్‌సెన్‌ట్రేషన్‌తో ఉండండి"</string>
@@ -4411,17 +4409,17 @@
     <string name="confirm_sim_deletion_description" msgid="4439657901673639063">"eSIMను ఫ్యాక్టరీ రీసెట్ చేసే ముందు ఇది మీరేనని వెరిఫై చేయండి"</string>
     <string name="memtag_title" msgid="5096176296797727201">"అడ్వాన్స్‌డ్ మెమరీ రక్షణ బీటా"</string>
     <string name="memtag_toggle" msgid="8695028758462939212">"అధునాతన మెమరీ రక్షణ"</string>
-    <string name="memtag_intro" msgid="579408691329568953">"ఈ బీటా ఫీచర్ మీ సెక్యూరిటకి ప్రమాదం కలిగించే బగ్‌ల నుండి మీ పరికరాన్ని రక్షించడంలో మీకు సహాయపడుతుంది."</string>
+    <string name="memtag_intro" msgid="579408691329568953">"ఈ బీటా ఫీచర్ మీ సెక్యూరిటీకి ప్రమాదం కలిగించే బగ్‌ల నుండి డివైజ్‌ను రక్షించడంలో మీకు సహాయపడుతుంది."</string>
     <string name="memtag_on" msgid="824938319141503923">"ఆన్‌లో ఉంది"</string>
     <string name="memtag_off" msgid="4835589640091709019">"ఆఫ్‌లో ఉంది"</string>
     <string name="memtag_on_pending" msgid="1592053425431532361">"రీస్టార్ట్ చేసిన తర్వాత ఆన్ చేయండి"</string>
     <string name="memtag_off_pending" msgid="1543177181383593726">"రీస్టార్ట్ చేసిన తర్వాత ఆఫ్ చేయండి"</string>
     <string name="memtag_force_off" msgid="1143468955988138470">"ప్రస్తుతం ఈ డివైజ్‌కు అందుబాటులో లేదు"</string>
     <string name="memtag_force_on" msgid="3254349938627883664">"మీ పరికరంకు ఎల్లప్పుడూ ఆన్‌లో ఉంచండి"</string>
-    <string name="memtag_footer" msgid="8480784485124271376">"అధునాతన మెమరీ ప్రొటెక్షన్ ఆన్ లేదా ఆఫ్ చేయడానికి మీరు మీ పరికరాన్ని రీస్టార్ట్ చేయవలసి ఉంటుంది. ఇది ఆన్‌లో ఉన్నప్పుడు, మీరు పరికరం పనితీరు మందగించడం గమనించవచ్చు."</string>
-    <string name="memtag_reboot_title" msgid="1413471876903578769">"పరికరాన్ని రీస్టార్ట్ చేయాలా?"</string>
-    <string name="memtag_reboot_message_on" msgid="3270256606602439418">"అధునాతన మెమరీ రక్షణను ఆన్ చేయడానికి మీరు మీ పరికరాన్ని రీస్టార్ట్ చేయవలసి ఉంటుంది."</string>
-    <string name="memtag_reboot_message_off" msgid="2567062468140476451">"అధునాతన మెమరీ రక్షణను ఆఫ్ చేయడానికి మీరు మీ పరికరాన్ని రీస్టార్ట్ చేయవలసి ఉంటుంది."</string>
+    <string name="memtag_footer" msgid="8480784485124271376">"అడ్వాన్స్‌డ్ మెమరీ ప్రొటెక్షన్‌ను ఆన్ లేదా ఆఫ్ చేయడానికి మీరు మీ డివైజ్‌ను రీస్టార్ట్ చేయాలి. అది ఆన్‌లో ఉన్నప్పుడు, డివైజ్ పనితీరు నెమ్మదించడాన్ని మీరు గమనించవచ్చు."</string>
+    <string name="memtag_reboot_title" msgid="1413471876903578769">"డివైజ్‌ను రీస్టార్ట్ చేయాలా?"</string>
+    <string name="memtag_reboot_message_on" msgid="3270256606602439418">"అడ్వాన్స్‌డ్ మెమరీ ప్రొటెక్షన్‌ను ఆన్ చేయడానికి మీరు మీ డివైజ్‌ను రీస్టార్ట్ చేయాలి."</string>
+    <string name="memtag_reboot_message_off" msgid="2567062468140476451">"అడ్వాన్స్‌డ్ మెమరీ ప్రొటెక్షన్‌ను ఆఫ్ చేయడానికి మీరు మీ డివైజ్‌ను రీస్టార్ట్ చేయాలి."</string>
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"రీస్టార్ట్"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ఇప్పుడు కాదు"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"అధునాతన మెమరీ రక్షణ గురించి మరింత తెలుసుకోండి."</string>
@@ -4452,6 +4450,24 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"అపరిమిత రూట్ యాక్సెస్ వల్ల మీ డివైజ్ తీవ్రమైన సెక్యూరిటీ ముప్పులకు గురయ్యే అవకాశం ఉంది, అంతేకాకుండా ఇది మీ డివైజ్‌ను శాశ్వతంగా పాడు చేయవచ్చు. రూట్ యాక్సెస్‌ను పరిమితం చేయడానికి, డివైజ్ తయారీదారు అందించిన సూచనలను పాటించండి."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"వేరొక డివైజ్‌తో వెరిఫై చేయండి"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"వెరిఫై చేయబడిన బూట్ హ్యాష్"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"మీరు నమ్మదగిన మరొక డివైజ్‌ను ఉపయోగించి, మీ Android వెర్షన్ అసలైనదో కాదో డబుల్-చెక్ చేసుకోవచ్చు."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"మీకు అవసరమైనవి"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"బ్రౌజర్ ఉన్న మరొక డివైజ్"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"మీరు విశ్వసించే కంప్యూటర్, టాబ్లెట్ లేదా ఫోన్‌ను ఉపయోగించండి."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"మీ ఇతర డివైజ్‌లో, తదుపరి స్క్రీన్‌పై కనిపించే URLకు వెళ్లండి."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"ఈ డివైజ్‌తో, మీ ఇతర డివైజ్‌లో కనిపించే QR కోడ్‌ను స్కాన్ చేయండి."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"రెండు స్క్రీన్‌లలోని సమాచారం ఒకేలా ఉందో లేదో సరిచూసుకోండి."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"నేను సిద్ధంగా ఉన్నాను"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"మీ మరో డివైజ్‌లో ఈ వెబ్ అడ్రస్‌ను తెరవండి"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"మీ మరో డివైజ్‌ని ఉపయోగించి, ఈ QR కోడ్‌ను స్కాన్ చేయండి లేదా దిగువున ఉన్న వెబ్ అడ్రస్‌ను ఎంటర్ చేయండి. సూచనలను పాటించండి, ఆపై కొనసాగించడానికి ఇక్కడికి తిరిగి రండి."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"మీరు సరైన వెబ్ అడ్రస్‌లోనే ఉన్నారని నిర్ధారించుకోండి"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"మీ మరో డివైజ్‌లో ఉన్న QR కోడ్‌ను స్కాన్ చేయండి"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"మరో డివైజ్ వెరిఫై చేయడం కోసం, ఇది మీ డివైజ్‌కు సంబంధించిన \'ఐడెంటిఫయర్‌లు\' అని పిలిచే ప్రత్యేక సమాచారాన్ని పంపుతుంది."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"మీ డివైజ్ సమాచారాన్ని పంపుతోంది…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"దీనికి కొన్ని క్షణాలు పట్టవచ్చు"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"వెరిఫికేషన్ పూర్తయింది"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"దిగువున ఉన్న డివైజ్ సమాచారాన్ని మీ ఇతర డివైజ్‌లోని సమాచారంతో పోల్చి, అవి రెండూ మ్యాచ్ అయ్యేటట్లు చూసుకోండి."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"రెండు డివైజ్‌లలోని సమాచారం మ్యాచ్ అవ్వకపోతే, ఈ డివైజ్ భద్రతాపరమైన రిస్క్‌లు ఉన్న సురక్షితం కాని Android వెర్షన్‌ను ఉపయోగిస్తుండవచ్చు."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ఈ వర్క్ ప్రొఫైల్‌ను మేనేజ్ చేస్తున్నది:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"మేనేజ్ చేస్తున్నది: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ఆటోమేటిక్‌గా తెరవండి"</string>
@@ -4516,7 +4532,7 @@
     <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"ఏజెంట్ యాక్సెస్"</string>
     <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"ఈ యాప్‌లోని సమాచారాన్ని యాక్సెస్ చేయగల లేదా దానిలో చర్యలు తీసుకోగల ఏజెంట్‌లు"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"సక్రియం చేయడానికి నొక్కండి"</string>
-    <string name="tap_to_wake_summary" msgid="6641039858241611072">"పరికరాన్ని సక్రియం చేయడానికి స్క్రీన్‌పై ఎక్కడైనా రెండుసార్లు నొక్కండి"</string>
+    <string name="tap_to_wake_summary" msgid="6641039858241611072">"డివైజ్‌ను మేల్కొల్పడానికి స్క్రీన్‌పై ఎక్కడైనా డబుల్ ట్యాప్ చేయండి"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"లింక్‌లను తెరవడం"</string>
     <string name="domain_urls_summary_none" msgid="1132578967643384733">"సపోర్ట్ చేసే లింక్‌లను తెరవదు"</string>
     <string name="domain_urls_summary_one" msgid="3312008753802762892">"<xliff:g id="DOMAIN">%s</xliff:g>ని తెరిచేది(వి)"</string>
@@ -4651,7 +4667,7 @@
     <string name="allow_overlay_description" msgid="1607235723669496298">"ఈ యాప్‌ని మీరు ఉపయోగించే ఇతర యాప్‌ల ఎగువున ప్రదర్శించడానికి అనుమతించండి. ఈ యాప్ మీరు స్క్రీన్‌పై ఎక్కడ ట్యాప్ చేస్తున్నారు, ఏది మారుస్తున్నారు అనేది చూడగలుగుతుంది."</string>
     <string name="media_routing_control_title" msgid="6402800638960066807">"మీడియా అవుట్‌పుట్‌ను మార్చండి"</string>
     <string name="allow_media_routing_control" msgid="4907036637509360616">"యాప్‌నకు మీడియా అవుట్‌పుట్ మార్చే అనుమతివ్వు"</string>
-    <string name="allow_media_routing_description" msgid="8343709701298051207">"కనెక్ట్ అయిన పరికరాలలో ఏవి ఇతర యాప్‌లలోని ఆడియో లేదా వీడియోను ప్లే చేయాలో ఎంచుకునే వీలును ఈ యాప్‌నకు కల్పించండి. అనుమతిస్తే, హెడ్‌ఫోన్స్, స్పీకర్‌ల వంటి అందుబాటులో ఉన్న పరికరాల లిస్ట్‌ను ఈ యాప్ యాక్సెస్ చేయగలదు, అలాగే ఆడియో లేదా వీడియోను స్ట్రీమ్ చేయడానికి లేదా ప్రసారం చేయడానికి ఏ అవుట్‌పుట్ పరికరాన్ని ఉపయోగించాలో ఇదే ఎంచుకుంటుంది."</string>
+    <string name="allow_media_routing_description" msgid="8343709701298051207">"కనెక్ట్ అయిన డివైజ్‌లలో ఏవి ఇతర యాప్‌లలోని ఆడియో లేదా వీడియోను ప్లే చేయాలో ఎంచుకునే వీలును ఈ యాప్‌నకు కల్పించండి. అనుమతిస్తే, హెడ్‌ఫోన్స్, స్పీకర్‌ల వంటి అందుబాటులో ఉన్న డివైజ్‌ల లిస్ట్‌ను ఈ యాప్ యాక్సెస్ చేయగలదు, అలాగే ఆడియో లేదా వీడియోను స్ట్రీమ్ చేయడానికి లేదా ప్రసారం చేయడానికి ఏ అవుట్‌పుట్ డివైజ్‌ను ఉపయోగించాలో ఇదే ఎంచుకుంటుంది."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"అన్ని ఫైళ్లకు యాక్సెస్"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"అన్ని ఫైళ్లను మేనేజ్‌ చేయడానికి అనుమతించండి"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ఈ డివైజ్‌లో, లేదా కనెక్ట్ చేయబడిన ఏవైనా స్టోరేజ్ వాల్యూమ్‌ల్లో, అన్ని ఫైళ్లను రీడ్ చేయడానికి, మార్చడానికి, తొలగించడానికి ఈ యాప్‌నకు అనుమతిని ఇవ్వండి. అటువంటి అనుమతిని మీరు మంజూరు చేస్తే, మీకు ప్రత్యేకంగా తెలియపరచకుండానే మీ ఫైళ్లను ఈ యాప్ యాక్సెస్ చేయవచ్చు."</string>
@@ -4662,6 +4678,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"మీరు అనుమతులలో &lt;strong&gt;ఎల్లప్పుడూ అనుమతించండి&lt;/strong&gt;ని ఎంచుకున్న యాప్‌లు ఇక్కడ చూపబడతాయి. మీరు &lt;strong&gt;ఈసారి మాత్రమే&lt;/strong&gt; అనుమతించిన లేదా అనుమతించని యాప్‌లు చూపబడవు."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"మీరు స్క్రీన్ ఆటోమేషన్‌ను అనుమతించకపోయినా, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"మీరు ఈ స్క్రీన్‌లో యాప్‌ను తీసివేసినప్పుడు, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"మీరు స్క్రీన్ ఆటోమేషన్ కోసం అనుమతించకపోయినా, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌తో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ఇతర యాప్‌ల స్క్రీన్ కంటెంట్‌తో ఇంటరాక్ట్ అవ్వడం ద్వారా, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి యాప్‌లను అనుమతించండి"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి స్క్రీన్ కంటెంట్‌ను చూడటానికి, ఇంటరాక్ట్ అవ్వడానికి యాప్‌లను అనుమతించండి"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ప్రతిసారి అడగాలి"</string>
@@ -4673,9 +4690,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"యాప్‌ను తీసివేశారు"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"యాప్‌లన్నీ రిమూవ్ అయ్యాయి"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant సెట్టింగ్‌లు"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"మరిన్ని ఆప్షన్‌లు"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"అన్ని యాప్‌లను రీసెట్ చేయండి"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ఎల్లవేళలా అనుమతించబడుతుంది"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"అనుమతించబడలేదు"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ఆటోమేట్ అవుతోంది"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> స్క్రీన్ కంటెంట్‌ను చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"మీరు స్క్రీన్ ఆటోమేషన్ కోసం అనుమతించకపోయినా, <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇతర మార్గాల్లో <xliff:g id="ID_2">%2$s</xliff:g>‌తో ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 యాప్‌ను అనుమతించారు}other{# యాప్‌లను అనుమతించారు}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 యాప్‌ను అనుమతించారు}other{# యాప్‌లను అనుమతించారు}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ఏ యాప్‌నకు అనుమతి లేదు"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"ఏ యాప్‌నకు అనుమతి లేదు"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"యాప్‌లన్నింటినీ రిమూవ్ చేయండి"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించలేదు"</string>
@@ -4737,6 +4762,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"తల్లి/తండ్రి అవసరం"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"సహాయం కోసం అడగండి"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ఈ సెట్టింగ్‌ను మార్చడానికి, మీ డివైజ్ లేదా ఖాతా కోసం కంట్రోల్స్‌ను సెటప్ చేసిన వ్యక్తి దాన్ని మీ కోసం మార్చవలసి ఉంటుంది."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"మరింత సమాచారం కోసం, మీ IT అడ్మిన్‌ను కాంటాక్ట్ చేయండి"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"మరిన్ని వివరాలు"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"సెట్టింగ్‌లు, అనుమతులు, కార్పొరేట్ యాక్సెస్, నెట్‌వర్క్ యాక్టివిటీ మరియు డివైజ్ యొక్క లొకేషన్ సమాచారంతో పాటు మీ కార్యాలయ ప్రొఫైల్‌కి అనుబంధితంగా ఉన్న యాప్‌లు మరియు డేటాను మీ అడ్మిన్ పర్యవేక్షించగలరు, మేనేజ్ చేయగలరు ."</string>
@@ -5036,7 +5065,7 @@
     <string name="emergency_gesture_call_for_help_title" msgid="4969340870836239982">"సహాయం కోసం కాల్ చేయండి"</string>
     <string name="emergency_gesture_call_for_help_dialog_title" msgid="8901271205171421201">"సహాయం కోసం కాల్ చేయాల్సిన నంబర్"</string>
     <string name="emergency_gesture_call_for_help_summary" msgid="6552830427932669221">"<xliff:g id="PHONE_NUMBER">%1$s</xliff:g>. మార్చడానికి ట్యాప్ చేయండి"</string>
-    <string name="emergency_gesture_number_override_notes" msgid="233018570696200402">"ఒకవేళ మీరు ఎమర్జెన్సీ కాని నంబర్‌ను ఎంటర్ చేస్తే:\n • ఎమర్జెన్సీ సహాయం వాడటానికి మీ పరికరాన్ని తప్పనిసరిగా అన్‌లాక్ చేయాలి\n • మీ కాల్‌కు సమాధానం లభించకపోవచ్చు"</string>
+    <string name="emergency_gesture_number_override_notes" msgid="233018570696200402">"ఒకవేళ మీరు ఎమర్జెన్సీ కాని నంబర్‌ను ఎంటర్ చేస్తే:\n • ఎమర్జెన్సీ సహాయం వాడటానికి మీ డివైజ్‌ను తప్పనిసరిగా అన్‌లాక్ చేయాలి\n • మీ కాల్‌కు సమాధానం లభించకపోవచ్చు"</string>
     <string name="fingerprint_swipe_for_notifications_title" msgid="2271217256447175017">"నోటిఫికేషన్‌ల కోసం వేలిముద్రతో స్వైప్ చేయండి"</string>
     <string name="fingerprint_gesture_screen_title" msgid="9086261338232806522">"వేలిముద్రతో స్వైప్ చేయి"</string>
     <string name="fingerprint_swipe_for_notifications_suggestion_title" msgid="2956636269742745449">"నోటిఫికేషన్‌లను త్వరగా చూడండి"</string>
@@ -5092,12 +5121,12 @@
     <string name="enterprise_privacy_ca_certs_personal" msgid="1516422660828485795">"మీ వ్యక్తిగత ప్రొఫైల్‌‌లో విశ్వసనీయ ఆధారాలు"</string>
     <string name="enterprise_privacy_ca_certs_work" msgid="4318941788592655561">"మీ కార్యాలయ ప్రొఫైల్‌‌లో విశ్వసనీయ ఆధారాలు"</string>
     <string name="enterprise_privacy_number_ca_certs" msgid="4540897122831942658">"{count,plural, =1{కనీసం # CA సర్టిఫికెట్}other{కనీసం # CA సర్టిఫికెట్‌లు}}"</string>
-    <string name="enterprise_privacy_lock_device" msgid="464054894363899866">"నిర్వాహకులు పరికరాన్ని లాక్ చేయగలరు మరియు పాస్‌వర్డ్‌ని రీసెట్ చేయగలరు"</string>
+    <string name="enterprise_privacy_lock_device" msgid="464054894363899866">"అడ్మిన్ డివైజ్‌ను లాక్ చేయగలరు, పాస్‌వర్డ్‌ని రీసెట్ చేయగలరు"</string>
     <string name="enterprise_privacy_wipe_device" msgid="869589182352244591">"పరికరంలో ఉన్న మొత్తం డేటాను నిర్వాహకులు తొలగించగలరు"</string>
     <string name="enterprise_privacy_failed_password_wipe_device" msgid="7045164901334821226">"మొత్తం డివైజ్‌ డేటాను తొలగించడానికి ముందు పాస్‌వర్డ్ విఫలయత్నాలు"</string>
     <string name="enterprise_privacy_failed_password_wipe_work" msgid="2537582942554484170">"కార్యాలయ ప్రొఫైల్ డేటాను తొలగించడానికి ముందు పాస్‌వర్డ్ విఫలయత్నాలు"</string>
     <string name="enterprise_privacy_number_failed_password_wipe" msgid="2695842143305867642">"{count,plural, =1{# ప్రయత్నం}other{# ప్రయత్నాలు}}"</string>
-    <string name="do_disclosure_generic" msgid="3067459392402324538">"ఈ పరికరాన్ని మీ సంస్థ నిర్వహిస్తోంది."</string>
+    <string name="do_disclosure_generic" msgid="3067459392402324538">"ఈ డివైజ్‌ను మీ సంస్థ మేనేజ్ చేస్తోంది."</string>
     <string name="do_disclosure_with_name" msgid="867544298924410766">"ఈ పరికరం <xliff:g id="ORGANIZATION_NAME">%s</xliff:g> ద్వారా నిర్వహించబడుతోంది."</string>
     <string name="do_disclosure_learn_more_separator" msgid="5714364437437041671">" "</string>
     <string name="learn_more" msgid="3534519107947510952">"మరింత తెలుసుకోండి"</string>
@@ -5108,17 +5137,17 @@
     <string name="financed_privacy_intro" msgid="7836497475568741579">"సెటప్ చేసే సమయంలో మీ క్రెడిట్ ప్రొవైడర్ ఈ డివైజ్‌లో సెట్టింగ్‌లను మార్చవచ్చు, సాఫ్ట్‌వేర్‌ను ఇన్‌స్టాల్ చేయవచ్చు.\n\nమీరు పేమెంట్‌ను మిస్‌ అయినట్లు అయితే, మీ క్రెడిట్ ప్రొవైడర్ మీ డివైజ్‌ను లాక్ చేయగలరు, డివైజ్‌ సెట్టింగ్‌లను మార్చగలరు.\n\nమరింత తెలుసుకోవడానికి, మీ క్రెడిట్ ప్రొవైడర్‌ను కాంటాక్ట్ అవ్వండి."</string>
     <string name="financed_privacy_restrictions_category" msgid="2472659467919651602">"మీ పరికరానికి నిధులు సమకూర్చబడి ఉంటే, మీరు వీటిని చేయలేరు:"</string>
     <string name="financed_privacy_install_apps" msgid="7381718005710210851">"Play Store వెలుపలి నుండి యాప్‌లను ఇన్‌స్టాల్ చేయండి"</string>
-    <string name="financed_privacy_safe_mode" msgid="5362149445732602578">"మీ పరికరాన్ని సురక్షిత మోడ్‌లోకి రీబూట్ చేయండి"</string>
+    <string name="financed_privacy_safe_mode" msgid="5362149445732602578">"మీ డివైజ్‌ను సురక్షిత మోడ్‌లోకి రీబూట్ చేయండి"</string>
     <string name="financed_privacy_multi_users" msgid="1727194928477613081">"మీ పరికరానికి మల్టిపుల్ యూజర్‌లను జోడించండి"</string>
     <string name="financed_privacy_config_date_time" msgid="8567370445374984365">"తేదీ, టైమ్, ఇంకా టైమ్ జోన్‌లను మార్చండి"</string>
     <string name="financed_privacy_developer_options" msgid="7602001474669831672">"డెవలపర్ ఆప్షన్‌లను ఉపయోగించండి"</string>
     <string name="financed_privacy_credit_provider_capabilities_category" msgid="8737902277892987998">"మీ క్రెడిట్ ప్రొవైడర్ వీటిని చేయగలదు:"</string>
     <string name="financed_privacy_IMEI" msgid="1852413860963824799">"మీ IMEI నంబర్‌ను యాక్సెస్ చేయండి"</string>
-    <string name="financed_privacy_factory_reset" msgid="5505016667590160732">"ఏదైనా తప్పు జరిగితే మీ పరికరాన్ని ఫ్యాక్టరీ రీసెట్ చేయండి"</string>
+    <string name="financed_privacy_factory_reset" msgid="5505016667590160732">"ఏదైనా తప్పు జరిగితే మీ డివైజ్‌ను ఫ్యాక్టరీ రీసెట్ చేయండి"</string>
     <string name="financed_privacy_locked_mode_category" msgid="3708288398912647751">"మీ పరికరం లాక్ చేయబడి ఉంటే, మీరు దీన్ని వీటికి మాత్రమే ఉపయోగించవచ్చు:"</string>
     <string name="financed_privacy_emergency_calls" msgid="1108183987142736497">"ఎమర్జెన్సీ కాల్స్ చేయండి"</string>
     <string name="financed_privacy_system_info" msgid="4158031444108708927">"తేదీ, టైమ్, నెట్‌వర్క్ స్టేటస్ ఇంకా బ్యాటరీ వంటి సిస్టమ్ సమాచారాన్ని చూడండి"</string>
-    <string name="financed_privacy_turn_on_off_device" msgid="3331566753152790571">"మీ పరికరాన్ని ఆన్ లేదా ఆఫ్ చేయండి"</string>
+    <string name="financed_privacy_turn_on_off_device" msgid="3331566753152790571">"మీ డివైజ్‌ను ఆన్ లేదా ఆఫ్ చేయండి"</string>
     <string name="financed_privacy_notifications" msgid="5932303271274089968">"నోటిఫికేషన్‌లు &amp; టెక్స్ట్ మెసేజ్‌లను చూడండి"</string>
     <string name="financed_privacy_allowlisted_apps" msgid="8333040812194879963">"క్రెడిట్ ప్రొవైడర్ అనుమతించిన యాప్‌లను యాక్సెస్ చేయండి"</string>
     <string name="financed_privacy_fully_paid_category" msgid="9221763928564246923">"ఒక్కసారి మీరు పూర్తి మొత్తాన్ని చెల్లించిన తర్వాత:"</string>
@@ -5455,7 +5484,7 @@
     <string name="privileged_action_disable_fail_text" msgid="6236231745255527458">"ఏదో పొరపాటు జరిగింది, మీ SIM ఆఫ్ చేయడం సాధ్యపడలేదు."</string>
     <string name="sim_action_enable_dsds_title" msgid="226508711751577169">"2 SIMలు ఉపయోగిస్తారా?"</string>
     <string name="sim_action_enable_dsds_text" msgid="970986559326263949">"ఈ పరికరంలో ఒకే సమయంలో 2 SIMలు యాక్టివ్‌గా ఉండే సౌకర్యం ఉంది. ఒక సమయంలో ఒక్క SIMనే ఉపయోగించాలనుకుంటే, \"వద్దు, ధన్యవాదాలు\"ను ట్యాప్ చేయండి."</string>
-    <string name="sim_action_restart_title" msgid="7054617569121993825">"పరికరాన్ని రీస్టార్ట్ చేయాలా?"</string>
+    <string name="sim_action_restart_title" msgid="7054617569121993825">"డివైజ్‌ను రీస్టార్ట్ చేయాలా?"</string>
     <string name="sim_action_yes" msgid="8076556020131395515">"అవును"</string>
     <string name="sim_action_reboot" msgid="3508948833333441538">"రీస్టార్ట్ చేయి"</string>
     <string name="sim_action_no_thanks" msgid="435717748384544195">"వద్దు, ధన్యవాదాలు"</string>
@@ -5463,24 +5492,26 @@
     <string name="sim_switch_button" msgid="1405772571706095387">"స్విచ్ చేయి"</string>
     <string name="sim_action_turn_off" msgid="3506698692916473000">"ఆఫ్ చేయండి"</string>
     <string name="dsds_activation_failure_title" msgid="4467364110584914794">"SIMను యాక్టివేట్ చేయడం సాధ్యం కాదు"</string>
-    <string name="dsds_activation_failure_body_msg2" msgid="73044349546544410">"SIMను తిరిగి ఆన్ చేయడానికి ట్రై చేయండి. సమస్య ఇంకా కొనసాగితే, మీ పరికరాన్ని రీస్టార్ట్ చేయండి."</string>
+    <string name="dsds_activation_failure_body_msg2" msgid="73044349546544410">"SIMను తిరిగి ఆన్ చేయడానికి ట్రై చేయండి. సమస్య ఇంకా కొనసాగితే, మీ డివైజ్‌ను రీస్టార్ట్ చేయండి."</string>
     <string name="sim_onboarding_dialog_starting_title" msgid="4212945803784596345">"మీ SIM ప్రాధాన్యతలను సెట్ చేయండి"</string>
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"ఈ డివైజ్‌‌‌లో పలు SIMలను ఉపయోగించడానికి మీ మొబైల్ నెట్‌వర్క్ ప్రాధాన్యతలను సెట్ చేయండి"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"మీ SIMలను లేబుల్ చేయండి"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"కాల్స్ చేస్తున్నప్పుడు, టెక్స్ట్‌ మెసేజ్‌లను పంపేటప్పుడు, డేటాను ఉపయోగిస్తున్నప్పుడు, సెట్టింగ్‌లలో మీరు ఈ లేబుళ్లను చూస్తారు"</string>
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"మీరు టెక్స్ట్ మెసేజ్‌లు పంపేటప్పుడు, డేటాను ఉపయోగిస్తున్నప్పుడు ఇంకా సెట్టింగ్‌లలో ఈ లేబుళ్లను చూడవచ్చు"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM లేబుల్"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"లేబుల్"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"ఏ SIMలను ఉపయోగించాలో ఎంచుకోండి"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"మీరు ఒకేసారి 2 SIMలను ఉపయోగించవచ్చు"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"మీ ప్రధాన SIMలను సెట్ చేయండి"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"కాల్స్, టెక్స్ట్ మెసేజ్‌లు, ఇంకా డేటా కోసం ఏ SIMలను ఆటోమేటిక్‌గా ఉపయోగించాలో ఎంచుకోండి"</string>
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"టెక్స్ట్ మెసేజ్‌లు, డేటా కోసం ఏ SIMలను డిఫాల్ట్‌గా ఉపయోగించాలో ఎంచుకోండి"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"మీ ప్రధాన SIMలు"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"కాల్స్"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"టెక్స్ట్ మెసేజ్‌లు"</string>
     <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"ఆటోమేటిక్‌గా డేటాను మార్చడం"</string>
     <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"ఉన్న SIMలలో దేని కవరేజీ, లభ్యత మెరుగ్గా ఉంటుందో దాని డేటాను ఉపయోగించండి"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"2 SIMలను ఉపయోగించడానికి రీస్టార్ట్ చేయండి"</string>
-    <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"ఒకేసారి 2 SIMలను ఉపయోగించడానికి, మీ పరికరాన్ని రీస్టార్ట్ చేసి, ఆపై రెండు SIMలను ఆన్ చేయండి"</string>
+    <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"ఒకేసారి 2 SIMలను ఉపయోగించడానికి, మీ డివైజ్‌ను రీస్టార్ట్ చేసి, ఆపై రెండు SIMలను ఆన్ చేయండి"</string>
     <string name="sim_action_restart_dialog_cancel" msgid="665560106686565624">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g>‌ని మాత్రమే ఉపయోగించండి"</string>
     <string name="sim_onboarding_phoneNumber_data_only" msgid="8158409121949373662">"డేటా మాత్రమే"</string>
     <string name="sim_onboarding_setup" msgid="8678504891830386486">"ప్రారంభించండి"</string>
@@ -5513,7 +5544,7 @@
     <string name="erase_sim_confirm_button" msgid="8309115684335320541">"తొలగించండి"</string>
     <string name="erasing_sim" msgid="4237180547590463930">"eSIMను ఫ్యాక్టరీ రీసెట్ చేస్తోంది…"</string>
     <string name="erase_sim_fail_title" msgid="1445700500168357303">"eSIMను తొలగించడం సాధ్యపడదు"</string>
-    <string name="erase_sim_fail_text" msgid="6898841004987411547">"ఏదో పొరపాటు జరిగింది, ఈ eSIM ఫ్యాక్టరీ రీసెట్ చేయబడలేదు.\n\nమీ పరికరాన్ని రీస్టార్ట్ చేసి, మళ్లీ ట్రై చేయండి."</string>
+    <string name="erase_sim_fail_text" msgid="6898841004987411547">"ఏదో పొరపాటు జరిగింది, ఈ eSIM ఫ్యాక్టరీ రీసెట్ అవలేదు.\n\nమీ డివైజ్‌ను రీస్టార్ట్ చేసి, మళ్లీ ట్రై చేయండి."</string>
     <string name="wifi_warning_dialog_title" msgid="7328515476966592390">"తొలగించే ముందు Wi‑Fiకి కనెక్ట్ చేయండి"</string>
     <string name="wifi_warning_dialog_text" msgid="6584060137703953174">"ఇది మీ eSIMను సులభంగా ఉపయోగించడానికి మీకు సహాయం చేస్తుంది, మీ క్యారియర్‌ను సంప్రదించాల్సిన అవసరం లేదు"</string>
     <string name="wifi_warning_continue_button" msgid="8171574741789688214">"శాశ్వతంగా తొలగించండి"</string>
@@ -5522,7 +5553,7 @@
     <string name="network_connection_request_dialog_summary" msgid="7693038309792726170">"మీ పరికరానికి కనెక్ట్ కావడానికి <xliff:g id="APPNAME">%1$s</xliff:g> యాప్ తాత్కాలిక Wi‑Fi నెట్‌వర్క్‌ను ఉపయోగించాలనుకుంటుంది"</string>
     <string name="network_connection_timeout_dialog_message" msgid="598509083077743772">"పరికరాలు ఏవీ కనుగొనబడలేదు. పరికరాలు ఆన్‌లో ఉన్నాయని మరియు కనెక్ట్ చేయడానికి అందుబాటులో ఉన్నాయని నిర్ధారించుకోండి."</string>
     <string name="network_connection_timeout_dialog_ok" msgid="6022675321823723755">"మళ్లీ ట్రై చేయండి"</string>
-    <string name="network_connection_errorstate_dialog_message" msgid="3360714322047603239">"ఏదో తప్పు జరిగింది. ఈ అప్లికేషన్ పరికరాన్ని ఎంచుకునే రిక్వెస్ట్‌ను రద్దు చేసింది."</string>
+    <string name="network_connection_errorstate_dialog_message" msgid="3360714322047603239">"ఏదో తప్పు జరిగింది. ఈ అప్లికేషన్ డివైజ్‌ను ఎంచుకునే రిక్వెస్ట్‌ను రద్దు చేసింది."</string>
     <string name="network_connection_connect_successful" msgid="2587314077675642476">"విజయవంతంగా కనెక్ట్ చేయబడింది"</string>
     <string name="network_connection_connect_failure" msgid="6803313816657494319">"కనెక్షన్ విఫలమైంది"</string>
     <string name="network_connection_request_dialog_showall" msgid="6392059758456994944">"అన్నింటినీ చూపు"</string>
@@ -5575,8 +5606,8 @@
     <string name="development_memtag_footer" msgid="5681925148773626562">"MTEని ఆన్ చేయడం వలన పరికరం పనితీరు నెమ్మదిగా ఉండవచ్చు."</string>
     <string name="development_memtag_learn_more" msgid="8961984806973926704">"MTE గురించి మరింత తెలుసుకోండి"</string>
     <string name="development_memtag_toggle" msgid="2474420239518386894">"మీరు MTEని ఆఫ్‌ చేసేంత వరకు ఎనేబుల్ చేసి ఉంచండి"</string>
-    <string name="development_memtag_reboot_message_on" msgid="8100075676107327847">"MTEని ఆన్ చేయడానికి మీరు మీ పరికరాన్ని రీస్టార్ట్ చేయవలసి ఉంటుంది."</string>
-    <string name="development_memtag_reboot_message_off" msgid="3703925647922079456">"MTEని ఆఫ్ చేయడానికి మీరు మీ పరికరాన్ని రీస్టార్ట్ చేయవలసి ఉంటుంది."</string>
+    <string name="development_memtag_reboot_message_on" msgid="8100075676107327847">"MTEని ఆన్ చేయడానికి మీరు మీ డివైజ్‌ను రీస్టార్ట్ చేయవలసి ఉంటుంది."</string>
+    <string name="development_memtag_reboot_message_off" msgid="3703925647922079456">"MTEని ఆఫ్ చేయడానికి మీరు మీ డివైజ్‌ను రీస్టార్ట్ చేయవలసి ఉంటుంది."</string>
     <string name="reboot_with_mte_title" msgid="2320125810211279">"సింగిల్ సెషన్ కోసం MTEని ఎనేబుల్ చేయండి"</string>
     <string name="reboot_with_mte_message" msgid="1232881567956207641">"సిస్టమ్ రీస్టార్ట్ అవుతుంది, మెమరీ ట్యాగింగ్ ఎక్స్‌టెన్షన్ (MTE)తో ప్రయోగాలు చేయడానికి అనుమతిస్తుంది. MTE సిస్టమ్ పనితీరు, స్థిరత్వాన్ని ప్రతికూలంగా ప్రభావితం చేయవచ్చు. తదుపరి రీబూట్‌లో రీసెట్ చేయబడుతుంది."</string>
     <string name="reboot_with_mte_summary" msgid="3896537791216432882">"MTE ఎనేబుల్ చేయబడిన ఒక సెషన్ కోసం రీస్టార్ట్ చేయండి"</string>
@@ -5677,7 +5708,7 @@
     <string name="overlay_settings_title" msgid="1032863083496396365">"సెట్టింగ్‌లలో స్క్రీన్ ఓవర్‌లేలను అనుమతించండి"</string>
     <string name="overlay_settings_summary" msgid="2745336273786148166">"సెట్టింగ్‌లలోకి వెళ్లి, ఇతర యాప్‌లపై స్క్రీన్ ఓవర్‌లే పద్ధతిలో కనిపించదగ్గ యాప్‌లకు అనుమతినివ్వండి"</string>
     <string name="allow_mock_modem" msgid="3832264806530479214">"డమ్మీ మోడెమ్ సర్వీస్‌ను అనుమతించండి"</string>
-    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"ఇన్‌స్ట్రుమెంటేషన్ టెస్టింగ్ కోసం డమ్మీ మోడెమ్ సర్వీస్‌ను అమలు చేయడానికి ఈ పరికరాన్ని అనుమతించండి. ఫోన్ సాధారణ వినియోగ సమయంలో దీన్ని ఎనేబుల్ చేయవద్దు"</string>
+    <string name="allow_mock_modem_summary" msgid="9097416612748005374">"ఇన్‌స్ట్రుమెంటేషన్ టెస్టింగ్ కోసం డమ్మీ మోడెమ్ సర్వీస్‌ను అమలు చేయడానికి ఈ డివైజ్‌ను అనుమతించండి. ఫోన్ సాధారణ వినియోగ సమయంలో దీన్ని ఎనేబుల్ చేయవద్దు"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications" msgid="4987116103699222633">"స్క్రీన్ షేర్ ప్రొటెక్షన్‌లను డిజేబుల్ చేయండి"</string>
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"రాబోయే స్క్రీన్ షేర్ సెషన్‌ల కోసం గోప్యమైన (సెన్సిటివ్) యాప్ కంటెంట్‌కు సంబంధించిన సిస్టమ్ ప్రొటెక్షన్లను (రక్షణలను) ఆఫ్ చేయండి"</string>
     <string name="media_controls_title" msgid="403271085636252597">"మీడియా"</string>
@@ -6027,7 +6058,7 @@
     <string name="audio_sharing_incompatible_dialog_title" msgid="4586805264392802115">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌తో ఆడియోను షేర్ చేయడం సాధ్యపడలేదు"</string>
     <string name="audio_sharing_incompatible_dialog_content" msgid="3943223683620405311">"LE ఆడియోను సపోర్ట్ చేసే హెడ్‌ఫోన్స్‌తో మాత్రమే ఆడియో షేరింగ్ పని చేస్తుంది"</string>
     <string name="audio_sharing_block_pairing_dialog_title" msgid="1756723860075818856">"ఆడియో షేరింగ్‌ను ఆఫ్ చేయండి"</string>
-    <string name="audio_sharing_block_pairing_dialog_content" msgid="6352030314206654722">"కొత్త పరికరాన్ని పెయిర్ చేయడానికి, ముందుగా ఆడియో షేరింగ్‌ను ఆఫ్ చేయండి."</string>
+    <string name="audio_sharing_block_pairing_dialog_content" msgid="6352030314206654722">"కొత్త డివైజ్‌ను పెయిర్ చేయడానికి, ముందుగా ఆడియో షేరింగ్‌ను ఆఫ్ చేయండి."</string>
     <string name="audio_sharing_turn_off_button_label" msgid="1934956352475393641">"ఆఫ్ చేయండి"</string>
     <string name="share_audio_notification_title" msgid="5201976754820387782">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌కు ఆడియోను షేర్ చేయండి"</string>
     <string name="audio_sharing_device_volume_description" msgid="3218967346006222765">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> వాల్యూమ్"</string>
@@ -6051,7 +6082,7 @@
     <string name="audio_streams_dialog_listen" msgid="7290340191504987685">"వినండి"</string>
     <string name="audio_streams_dialog_retry" msgid="4456843891970998556">"మళ్లీ ట్రై చేయండి"</string>
     <string name="audio_streams_dialog_listen_to_audio_stream" msgid="8585253007762261528">"ఆడియో స్ట్రీమ్‌ను వినండి"</string>
-    <string name="audio_streams_dialog_control_volume" msgid="7615062686016713544">"ఆడియో స్ట్రీమ్ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌లో ప్లే అవుతుంది. వాల్యూమ్‌ను కంట్రోల్ చేయడానికి ఈ పరికరాన్ని ఉపయోగించండి."</string>
+    <string name="audio_streams_dialog_control_volume" msgid="7615062686016713544">"ఆడియో స్ట్రీమ్ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌లో ప్లే అవుతుంది. వాల్యూమ్‌ను కంట్రోల్ చేయడానికి ఈ డివైజ్‌ను ఉపయోగించండి."</string>
     <string name="audio_streams_dialog_cannot_listen" msgid="4432257183698209966">"ఆడియో స్ట్రీమ్‌ను వినడం సాధ్యపడదు"</string>
     <string name="audio_streams_dialog_default_device" msgid="6159800303379303266">"కనెక్ట్ చేయబడిన అనుకూల హెడ్‌ఫోన్స్"</string>
     <string name="audio_streams_activity_title" msgid="6766869545769831935">"ఆడియో స్ట్రీమ్‌లు"</string>
@@ -6142,6 +6173,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ప్రతి స్టోర్ కంటెంట్‌ను వేర్వేరుగా రేట్ చేస్తుంది. స్టోర్‌లను బట్టి యాప్ రేటింగ్ మారవచ్చు."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"కంటెంట్ రేటింగ్‌ల ఆధారంగా యాప్‌లను ఫిల్టర్ చేయండి"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"యాప్‌లపై పరిమితులు"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"వెబ్ కంటెంట్ ఫిల్టర్‌లు"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"వెబ్‌సైట్ ఫిల్టర్‌లు, సైట్‌లను బ్లాక్ చేయండి, బ్రౌజర్ ఫిల్టర్‌లు, అందరికీ తగని సైట్‌లను బ్లాక్ చేయండి, సైట్‌లను ఫిల్టర్ చేయండి, సెర్చ్ ఫలితాలను బ్లాక్ చేయండి, అందరికీ తగని సెర్చ్ ఫలితాలను ఫిల్టర్ చేయండి, కంటెంట్ పరిమితులు"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"వెబ్‌సైట్‌లు"</string>

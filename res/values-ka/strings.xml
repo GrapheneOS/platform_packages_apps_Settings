@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> ავტორიზაციის მონაცემები"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP მეთოდი"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"ავტორიზაციის მეორე ფაზა"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"ავტომატური"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA სერტიფიკატი"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"მინიმალური TLS ვერსია"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ონლაინ-სერტიფიკატის სტატუსი"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ბოლოდროინდელი აპები"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"შეტყობინებები"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"სწრაფი პარამეტრები"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"შენიშვნა"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"დესკტოპის ჩახედვა/ჩახედვის გაუქმება"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"აირჩიეთ მალსახმობი <xliff:g id="CORNER">%1$s</xliff:g>-ისთვის"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ქვედა მარცხენა კუთხე"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{გადაფურცლეთ ეკრანის ზემოდან ქვემოთ ეს მალსახმობი ხელმისაწვდომი იქნება მოწყობილობის დაყენების დასრულების შემდეგ.}other{გადაფურცლეთ # თითით ეკრანის ზემოდან ქვემოთ. ეს მალსახმობი ხელმისაწვდომი იქნება მოწყობილობის დაყენების დასრულების შემდეგ.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ზედა მწკრივის კლავიში"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"დააჭირეთ მარტივი წვდომის კლავიშს კლავიატურის ზედა მწკრივში"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"ზედა მწკრივის კლავიში"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"სწრაფი პარამეტრები"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ხმის ღილაკები"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ხმის ღილაკები"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ბოლო სრული დატენვა"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"სრული დატენვიდან მუშაობის ხანგრძლივობაა"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ბატარეის მუშაობის დარჩენილი ხანგრძლივობა მიახლოებითია და შეიძლება შეიცვალოს მოხმარების მიხედვით"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ბატარეის მოხმარება"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"სრული დამუხტვის შემდეგ არ გამოყენებულა"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ბოლო 24 საათში გამოყენება არ მომხდარა"</string>
@@ -4452,6 +4450,24 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"შეუზღუდავი „root წვდომა“ თქვენს მოწყობილობას უსაფრთხოების სერიოზული დარღვევების და პოტენციური დაზიანების საფრთხის წინაშე აყენებს. „root წვდომის“ შესაზღუდად მიჰყევით მოწყობილობის მწარმოებლის ინსტრუქციას."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"დადასტურება სხვა მოწყობილობის საშუალებით"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"დადასტურებული ჩატვირთვის ჰეში"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"შეგიძლიათ გადაამოწმოთ, არის თუ არა თქვენი Android-ის ვერსია ავთენტური, ამისთვის გამოიყენეთ მეორე სანდო მოწყობილობა."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"დასადასტურებელი ინფორმაცია"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"სხვა მოწყობილობა ბრაუზერით"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"გამოიყენეთ კომპიუტერი, ტაბლეტი ან ტელეფონი, რომელსაც ენდობით."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"თქვენს სხვა მოწყობილობაზე გადადით შემდეგ ეკრანზე ნაჩვენებ URL-ზე."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"ამ მოწყობილობის გამოყენებით დაასკანირეთ QR კოდი, რომელიც გამოჩნდება თქვენს სხვა მოწყობილობაზე."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"შეამოწმეთ, რომ ინფორმაცია ორივე ეკრანზე იდენტური იყოს."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"მზად ვარ"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"ეწვიეთ ამ ვებმისამართს თქვენი სხვა მოწყობილობიდან"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"თქვენი სხვა მოწყობილობის გამოყენებით დაასკანირეთ ეს QR კოდი ან შეიყვანეთ ქვემოთ მოცემული ვებმისამართი. მიჰყევით ინსტრუქციას, შემდეგ დაბრუნდით აქ გასაგრძელებლად."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"შეამოწმეთ, რომ სწორ ვებმისამართზე ხართ"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"დაასკანირეთ QR კოდი თქვენს სხვა მოწყობილობაზე"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"ეს აგზავნის თქვენი მოწყობილობის უნიკალურ ინფორმაციას, რომელიც ცნობილია იდენტიფიკატორების სახელით, სხვა მოწყობილობისთვის დასადასტურებლად."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"მიმდინარეობს თქვენი მოწყობილობის ინფორმაციის გაგზავნა…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"ამას შეიძლება მცირე დრო დასჭირდეს"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"დადასტურება დასრულებულია"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"შეადარეთ ქვემოთ მოცემული ინფორმაცია თქვენი სხვა მოწყობილობის ინფორმაციას, რათა დარწმუნდეთ, რომ ისინი ემთხვევა."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"თუ ორივე მოწყობილობაზე ინფორმაცია არ ემთხვევა, ეს მოწყობილობა შესაძლოა იყენებდეს Android-ის დაუცველ ვერსიას, რომელიც შეიცავს უსაფრთხოების რისკებს."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ამ სამუშაო პროფილს მართავს:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"მმართველი: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"გახსნა ნაგულისხმევად"</string>
@@ -4662,6 +4678,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"აპები, რომლებისთვისაც აირჩიეთ &lt;strong&gt;ყოველთვის დაშვება&lt;/strong&gt; ნებართვებში, აქ გამოჩნდება. აპები, რომლებისთვისაც დაუშვით &lt;strong&gt;მხოლოდ ამ ერთხელ&lt;/strong&gt; ან არ დაუშვით, არ გამოჩნდება."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"თუ ეკრანის ავტომატიზაციას არ დაუშვებთ, <xliff:g id="ID_1">%1$s</xliff:g> მაინც შეძლებს <xliff:g id="ID_2">%1$s</xliff:g>-თან დაკავშირებულ აპებთან ინტერაქციას სხვა გზებით."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ამ ეკრანზე აპის ამოშლისას <xliff:g id="ID_1">%1$s</xliff:g> მაინც შეძლებს <xliff:g id="ID_2">%1$s</xliff:g>-თან დაკავშირებულ აპებთან ინტერაქციას სხვა გზებით."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g>-მ(ა) შესაძლოა მაინც შეძლოს <xliff:g id="ID_2">%1$s</xliff:g>-თან დაკავშირებულ აპთან ინტერაქცია სხვა გზებით, მაშინაც კი, თუ მას ეკრანის ავტომატიზაციის ნებართვას არ მისცემთ."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ნება დართეთ აპებს, დაგეხმაროთ ამოცანების შესრულებაში სხვა აპების ეკრანის კონტენტთან ინტერაქციის გზით"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"დართეთ აპებს ეკრანის კონტენტის ნახვისა და მასთან დაკავშირების ნება ამოცანების შესრულებაში დასახმარებლად"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ყოველთვის მკითხეთ"</string>
@@ -4673,9 +4690,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"აპი ამოიშალა"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ყველა აპი ამოიშალა"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ასისტენტის პარამეტრები"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"სხვა ვარიანტები"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"ყველა აპის საწყის პარამეტრებზე დაბრუნება"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ყოველთვის დაშვებული"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"არ არის დაშვებული"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"მიმდინარეობს <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>-ის ავტომატიზაცია"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-ს შეუძლია <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>-ის ეკრანის კონტენტის ნახვა და მასთან ინტერაქცია, რათა დაგეხმაროთ ამოცანების შესრულებაში."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g>-მ(ა) შესაძლოა მაინც შეძლოს <xliff:g id="ID_2">%2$s</xliff:g>-თან ინტერაქცია სხვა გზებით, მაშინაც კი, თუ მას ეკრანის ავტომატიზაციის ნებართვას არ მისცემთ."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{დაშვებულია 1 აპი}other{დაშვებულია # აპი}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{დაშვებულია 1 აპი}other{დაშვებულია # აპი}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"დაშვებული აპები არ არის"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"დაშვებული აპები არ არის"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ყველა აპის ამოშლა"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ნაგულისხმევი ციფრული ასისტენტი"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ეკრანის ავტომატიზაციას ვერ გამოიყენებს"</string>
@@ -4737,6 +4762,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"საჭიროა მშობელი"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"დახმარების თხოვნა"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ამ პარამეტრის შესაცვლელად ადამიანმა, რომელმაც დააყენა კონტროლი თქვენი მოწყობილობისთვის ან ანგარიშისთვის, უნდა შეცვალოს ის თქვენთვის."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"დამატებითი ინფორმაციისთვის დაუკავშირდით თქვენს IT ადმინისტრატორს"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"დაწვრილებით"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"თქვენს ადმინისტრატორს შეუძლია სამსახურის პროფილთან დაკავშირებული აპებისა და მონაცემების (მათ შორის, პარამეტრების, ნებართვების, კორპორაციული წვდომის, ქსელის აქტივობისა და თქვენი მოწყობილობის მდებარეობის ინფორმაციის) მონიტორინგი და მართვა."</string>
@@ -5468,12 +5497,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"მობილური ქსელის პრეფერენციების კონფიგურაცია ამ მოწყობილობაზე რამდენიმე SIM-ის გამოსაყენებლად"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"მიამაგრეთ ლეიბლი SIM-ებს"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"ეს ლეიბლები გამოჩნდება ზარების განხორციელებისას, ტექსტური შეტყობინებების გაგზავნისას და ინტერნეტის გამოყენებისას, ასევე, პარამეტრებში"</string>
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"ეს ლეიბლები გამოჩნდება ტექსტური შეტყობინებების გაგზავნისას და ინტერნეტის გამოყენებისას, ასევე, პარამეტრებში"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM-ლეიბლი"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"ლეიბლი"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"SIM-ების არჩევა"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"ერთდროულად 2 SIM-ის გამოყენება შეგიძლიათ"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"ძირითადი SIM-ების კონფიგურაცია"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"აირჩიეთ ზარებისთვის, ტექსტური შეტყობინებების გაგზავნისთვის და ინტერნეტისთვის ნაგულისხმევად გამოსაყენებელი SIM-ები"</string>
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"აირჩიეთ ტექსტური შეტყობინებების გაგზავნისთვის და ინტერნეტისთვის ნაგულისხმევად გამოსაყენებელი SIM-ები"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"თქვენი ძირითადი SIM-ები"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"ზარები"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"ტექსტი"</string>
@@ -6141,6 +6172,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"თითოეული მაღაზია კონტენტს განსხვავებულად აფასებს. აპს შეიძლება სხვადასხვა მაღაზიაში განსხვავებული ასაკობრივი შეზღუდვა ჰქონდეს."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"აპების გაფილტვრა ასაკობრივი შეზღუდვის მიხედვით"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"აპის ლიმიტები"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ვებკონტენტის ფილტრები"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ვებსაიტის ფილტრები, დაბლოკილი საიტები, ბრაუზერის ფილტრები, დაბლოკილი უხამსი საიტები, გაფილტრული საიტები, დაბლოკილი ძიების შედეგები, ფილტრის უხამსი ძიების შედეგები, კონტენტის შეზღუდვები"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ვებსაიტები"</string>

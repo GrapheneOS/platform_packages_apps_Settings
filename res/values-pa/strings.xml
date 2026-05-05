@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> ਕ੍ਰੀਡੈਂਸ਼ੀਅਲ"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP ਵਿਧੀ"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"ਫੇਜ਼ 2 ਪ੍ਰਮਾਣੀਕਰਨ"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"ਸਵੈਚਲਿਤ"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA ਪ੍ਰਮਾਣ-ਪੱਤਰ"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"ਘੱਟੋ-ਘੱਟ TLS ਵਰਜਨ"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ਪ੍ਰਮਾਣ-ਪੱਤਰ ਦੀ ਆਨਲਾਈਨ ਸਥਿਤੀ"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ਹਾਲੀਆ ਐਪਾਂ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"ਸੂਚਨਾਵਾਂ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"ਨੋਟ"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ਡੈਸਕਟਾਪ ਦੀ ਝਲਕ ਦੇਖੋ/ਹਟਾਓ"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> ਵਰਤਣ ਲਈ ਕੋਈ ਸ਼ਾਰਟਕੱਟ ਚੁਣੋ"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ਹੇਠਲਾ-ਖੱਬਾ ਕੋਨਾ"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਤੁਹਾਡੇ ਵੱਲੋਂ ਡੀਵਾਈਸ ਦਾ ਸੈੱਟਅੱਪ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇਹ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਹੋ ਜਾਵੇਗਾ।}one{# ਉਂਗਲ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਤੁਹਾਡੇ ਵੱਲੋਂ ਡੀਵਾਈਸ ਦਾ ਸੈੱਟਅੱਪ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇਹ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਹੋ ਜਾਵੇਗਾ।}other{# ਉਂਗਲਾਂ ਨਾਲ ਆਪਣੀ ਸਕ੍ਰੀਨ ਦੇ ਸਿਖਰ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਸਵਾਈਪ ਕਰੋ। ਤੁਹਾਡੇ ਵੱਲੋਂ ਡੀਵਾਈਸ ਦਾ ਸੈੱਟਅੱਪ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਇਹ ਸ਼ਾਰਟਕੱਟ ਉਪਲਬਧ ਹੋ ਜਾਵੇਗਾ।}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"ਪਹਿਲੀ ਕਤਾਰ ਦੀ ਕੁੰਜੀ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"ਕੀ-ਬੋਰਡ ਦੀ ਸਿਖਰਲੀ ਕਤਾਰ ਵਿੱਚ ਪਹੁੰਚਯੋਗਤਾ ਕੁੰਜੀ ਨੂੰ ਦਬਾਓ"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"ਪ੍ਰਮੁੱਖ ਕਤਾਰ ਦੀ ਕੁੰਜੀ"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"ਅਵਾਜ਼ ਕੁੰਜੀਆਂ"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"ਅਵਾਜ਼ ਕੁੰਜੀਆਂ"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ਪਿਛਲੀ ਵਾਰ ਪੂਰਾ ਚਾਰਜ ਕੀਤਾ:"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"ਪੂਰਾ ਚਾਰਜ ਕਰਨ \'ਤੇ ਚੱਲਣ ਦਾ ਲਗਭਗ ਸਮਾਂ"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ਬਾਕੀ ਬਚੀ ਬੈਟਰੀ ਲਾਈਫ਼ ਅੰਦਾਜ਼ਨ ਹੈ ਅਤੇ ਵਰਤੋਂ ਦੇ ਆਧਾਰ \'ਤੇ ਬਦਲ ਸਕਦੀ ਹੈ"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>⁠"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ਬੈਟਰੀ ਵਰਤੋਂ"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"ਪਿਛਲੀ ਵਾਰ ਪੂਰਾ ਚਾਰਜ ਕਰਨ ਤੋਂ ਬਾਅਦ ਕੋਈ ਵਰਤੋਂ ਨਹੀਂ"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"ਪਿਛਲੇ 24 ਘੰਟਿਆਂ ਦੌਰਾਨ ਕੋਈ ਵਰਤੋਂ ਨਹੀਂ"</string>
@@ -4452,6 +4450,42 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਰੂਟ ਪਹੁੰਚ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਨੂੰ ਗੰਭੀਰ ਸੁਰੱਖਿਆ ਉਲੰਘਣਾਵਾਂ ਅਤੇ ਸੰਭਾਵੀ ਨੁਕਸਾਨ ਦੇ ਜੋਖਮ ਵਿੱਚ ਪਾਉਂਦੀ ਹੈ। ਰੂਟ ਪਹੁੰਚ ਨੂੰ ਪ੍ਰਤਿਬੰਧਿਤ ਕਰਨ ਲਈ, ਡੀਵਾਈਸ ਨਿਰਮਾਤਾ ਦੀਆਂ ਹਿਦਾਇਤਾਂ ਦੀ ਪਾਲਣਾ ਕਰੋ।"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ਕਿਸੇ ਹੋਰ ਡੀਵਾਈਸ ਨਾਲ ਪੁਸ਼ਟੀ ਕਰੋ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ਪੁਸ਼ਟੀਕਿਰਤ ਬੂਟ ਹੈਸ਼"</string>
+    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <skip />
+    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <skip />
+    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
+    <skip />
+    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
+    <skip />
+    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
+    <skip />
+    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
+    <skip />
+    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
+    <skip />
+    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
+    <skip />
+    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ਇਸ ਕੰਮ ਸੰਬੰਧੀ ਪ੍ਰੋਫਾਈਲ ਦਾ ਇਨ੍ਹਾਂ ਵੱਲੋਂ ਪ੍ਰਬੰਧਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ਦੁਆਰਾ ਪ੍ਰਬੰਧਿਤ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਵਜੋਂ ਖੋਲ੍ਹੋ"</string>
@@ -4662,6 +4696,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ਉਹ ਐਪਾਂ ਜਿਨ੍ਹਾਂ ਲਈ ਤੁਸੀਂ ਇਜਾਜ਼ਤਾਂ ਵਿੱਚ &lt;strong&gt;ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ&lt;/strong&gt; ਨੂੰ ਚੁਣਿਆ ਹੈ, ਉਹ ਇੱਥੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ। ਉਹ ਐਪਾਂ ਦਿਖਾਈ ਨਹੀਂ ਦਿੰਦੀਆਂ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ &lt;strong&gt;ਸਿਰਫ਼ ਇਸ ਵਾਰ&lt;/strong&gt; ਆਗਿਆ ਦਿੱਤੀ ਹੈ ਜਾਂ ਆਗਿਆ ਨਹੀਂ ਦਿੱਤੀ ਹੈ।"</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"ਜੇ ਤੁਸੀਂ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦੇ, ਤਾਂ <xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਐਪਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਜੋ <xliff:g id="ID_2">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ ਕਨੈਕਟ ਹਨ।"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ਜਦੋਂ ਤੁਸੀਂ ਇਸ ਸਕ੍ਰੀਨ \'ਤੇ ਕਿਸੇ ਐਪ ਨੂੰ ਹਟਾਉਂਦੇ ਹੋ, ਤਾਂ <xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਐਪਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਜੋ <xliff:g id="ID_2">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ ਕਨੈਕਟ ਹਨ।"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"ਭਾਵੇਂ ਤੁਸੀਂ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਲਈ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦੇ, ਤਾਂ ਵੀ <xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਐਪਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਜੋ <xliff:g id="ID_2">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ ਕਨੈਕਟ ਹਨ।"</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ਹੋਰ ਐਪਾਂ ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਕੇ, ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਐਪਾਂ ਨੂੰ ਆਗਿਆ ਦਿਓ"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਐਪਾਂ ਨੂੰ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖਣ ਅਤੇ ਉਸ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿਓ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ਹਰ ਵਾਰ ਪੁੱਛੋ"</string>
@@ -4673,9 +4708,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ਐਪ ਨੂੰ ਹਟਾਇਆ ਗਿਆ"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ਸਾਰੀਆਂ ਐਪਾਂ ਹਟਾਈਆਂ ਗਈਆਂ"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ਸੈਟਿੰਗਾਂ"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ਹੋਰ ਵਿਕਲਪ"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"ਸਾਰੀਆਂ ਐਪਾਂ ਨੂੰ ਰੀਸੈੱਟ ਕਰੋ"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ਆਗਿਆ ਨਹੀਂ ਹੈ"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ਨੂੰ ਆਟੋਮੇਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ਕਾਰਜਾਂ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖ ਸਕਦੀ ਹੈ ਅਤੇ ਉਸ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਸਕਦੀ ਹੈ।"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"ਭਾਵੇਂ ਤੁਸੀਂ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਲਈ ਇਸਦੀ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦੇ, ਤਾਂ ਵੀ <xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ <xliff:g id="ID_2">%2$s</xliff:g> ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।"</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 ਐਪ ਦੀ ਆਗਿਆ ਹੈ}one{# ਐਪ ਦੀ ਆਗਿਆ ਹੈ}other{# ਐਪਾਂ ਦੀ ਆਗਿਆ ਹੈ}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ਐਪ ਦੀ ਆਗਿਆ ਹੈ}one{# ਐਪ ਦੀ ਆਗਿਆ ਹੈ}other{# ਐਪਾਂ ਦੀ ਆਗਿਆ ਹੈ}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ਕਿਸੇ ਵੀ ਐਪ ਨੂੰ ਆਗਿਆ ਨਹੀਂ ਹੈ"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"ਕਿਸੇ ਵੀ ਐਪ ਨੂੰ ਆਗਿਆ ਨਹੀਂ ਹੈ"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ਸਾਰੀਆਂ ਐਪਾਂ ਨੂੰ ਹਟਾਓ"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ"</string>
@@ -4737,6 +4780,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"ਮਾਂ-ਪਿਓ ਦੀ ਲੋੜ ਹੈ"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"ਮਦਦ ਮੰਗੋ"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ਇਸ ਸੈਟਿੰਗ ਨੂੰ ਬਦਲਣ ਲਈ, ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਜਾਂ ਖਾਤੇ ਲਈ ਕੰਟਰੋਲਾਂ ਦਾ ਸੈੱਟ ਅੱਪ ਕਰਨ ਵਾਲੇ ਵਿਅਕਤੀ ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਇਸਨੂੰ ਬਦਲਣਾ ਪਵੇਗਾ।"</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ, ਆਪਣੇ ਆਈ.ਟੀ. ਪ੍ਰਸ਼ਾਸਕ ਨਾਲ ਸੰਪਰਕ ਕਰੋ"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"ਹੋਰ ਵੇਰਵੇ"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"ਤੁਹਾਡਾ ਪ੍ਰਸ਼ਾਸਕ ਸੈਟਿੰਗਾਂ, ਇਜਾਜ਼ਤਾਂ, ਕਾਰਪੋਰੇਟ ਪਹੁੰਚ, ਨੈੱਟਵਰਕ ਸਰਗਰਮੀ, ਅਤੇ ਡੀਵਾਈਸ ਦੀ ਟਿਕਾਣਾ ਜਾਣਕਾਰੀ ਸਮੇਤ ਤੁਹਾਡੇ ਕਾਰਜ ਪ੍ਰੋਫਾਈਲ ਨਾਲ ਸਬੰਧਿਤ ਐਪਾਂ ਅਤੇ ਡਾਟੇ ਦੀ ਨਿਗਰਾਨੀ ਅਤੇ ਪ੍ਰਬੰਧਨ ਕਰ ਸਕਦਾ ਹੈ।"</string>
@@ -5468,12 +5515,16 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"ਇਸ ਡੀਵਾਈਸ \'ਤੇ ਇੱਕ ਤੋਂ ਵੱਧ ਸਿਮ ਵਰਤਣ ਲਈ ਆਪਣੀਆਂ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਤਰਜੀਹਾਂ ਸੈੱਟ ਕਰੋ"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"ਆਪਣੇ ਸਿਮ ਲੇਬਲਬੱਧ ਕਰੋ"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"ਤੁਹਾਨੂੰ ਇਹ ਲੇਬਲ ਕਾਲ ਕਰਨ, ਲਿਖਤ ਸੁਨੇਹੇ ਭੇਜਣ ਅਤੇ ਡਾਟਾ ਦੀ ਵਰਤੋਂ ਕਰਨ ਵੇਲੇ ਅਤੇ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਦਿਸਣਗੇ"</string>
+    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
+    <skip />
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"ਸਿਮ ਦਾ ਲੇਬਲ"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"ਲੇਬਲ"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"ਵਰਤਣ ਲਈ ਸਿਮ ਚੁਣੋ"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"ਤੁਸੀਂ ਇੱਕੋ ਵੇਲੇ 2 ਸਿਮ ਵਰਤ ਸਕਦੇ ਹੋ"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"ਆਪਣੇ ਮੁੱਖ ਸਿਮ ਸੈੱਟ ਕਰੋ"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"ਉਹ ਸਿਮ ਚੁਣੋ ਜਿਸਦੀ ਵਰਤੋਂ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਤੌਰ \'ਤੇ ਕਾਲਾਂ, ਲਿਖਤ ਸੁਨੇਹਿਆਂ ਅਤੇ ਡਾਟੇ ਲਈ ਕੀਤੀ ਜਾਵੇਗੀ"</string>
+    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
+    <skip />
     <string name="primary_sim_title" msgid="2508161011657571566">"ਤੁਹਾਡੇ ਮੁੱਖ ਸਿਮ"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"ਕਾਲਾਂ"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"ਲਿਖਤ ਸੁਨੇਹੇ"</string>
@@ -6141,6 +6192,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ਹਰੇਕ ਸਟੋਰ ਸਮੱਗਰੀ ਨੂੰ ਵੱਖ-ਵੱਖ ਤਰੀਕਿਆਂ ਨਾਲ ਰੇਟ ਕਰਦਾ ਹੈ। ਐਪ ਦੀ ਰੇਟਿੰਗ ਸਟੋਰਾਂ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਹੋ ਸਕਦੀ ਹੈ।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ਸਮੱਗਰੀ ਰੇਟਿੰਗਾਂ ਮੁਤਾਬਕ ਐਪਾਂ ਨੂੰ ਫਿਲਟਰ ਕਰੋ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ਐਪ ਸਮਾਂ-ਸੀਮਾਵਾਂ"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ਵੈੱਬ ਸਮੱਗਰੀ ਫਿਲਟਰ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ਵੈੱਬਸਾਈਟ ਫਿਲਟਰ, ਸਾਈਟਾਂ ਬਲਾਕ ਕਰੋ, ਬ੍ਰਾਊਜ਼ਰ ਫਿਲਟਰ, ਅਸ਼ਲੀਲ ਸਾਈਟਾਂ ਬਲਾਕ ਕਰੋ, ਸਾਈਟਾਂ ਫਿਲਟਰ ਕਰੋ, ਖੋਜ ਨਤੀਜੇ ਬਲਾਕ ਕਰੋ, ਅਸ਼ਲੀਲ ਖੋਜ ਨਤੀਜੇ ਫਿਲਟਰ ਕਰੋ, ਸਮੱਗਰੀ ਸੰਬੰਧੀ ਪਾਬੰਦੀਆਂ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ਵੈੱਬਸਾਈਟਾਂ"</string>

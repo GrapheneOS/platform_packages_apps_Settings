@@ -1073,8 +1073,7 @@
     <string name="passpoint_content" msgid="5219226173518418335">"<xliff:g id="NAME">%1$s</xliff:g> ക്രെഡൻഷ്യലുകൾ"</string>
     <string name="wifi_eap_method" msgid="3776009521349381742">"EAP രീതി"</string>
     <string name="please_select_phase2" msgid="577633852089847142">"രണ്ടാം ഘട്ട പരിശോധിച്ചുറപ്പിക്കൽ"</string>
-    <!-- no translation found for wifi_eap_phase2_automatic (6596900985596056267) -->
-    <skip />
+    <string name="wifi_eap_phase2_automatic" msgid="6596900985596056267">"സ്വയമേവ"</string>
     <string name="wifi_eap_ca_cert" msgid="8033404008276298886">"CA സർട്ടിഫിക്കറ്റ്"</string>
     <string name="wifi_eap_min_tls_ver" msgid="174023604103299457">"മിനിമം TLS പതിപ്പ്"</string>
     <string name="wifi_eap_ocsp" msgid="8713933962516871238">"ഓൺലെെൻ സർട്ടിഫിക്കറ്റ് നില"</string>
@@ -2290,7 +2289,8 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"അടുത്തിടെ ഉപയോഗിച്ച ആപ്പുകൾ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"അറിയിപ്പുകൾ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ദ്രുത ക്രമീകരണം"</string>
-    <string name="action_corner_action_note_title" msgid="676681755341991937">"കുറിപ്പ്"</string>
+    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
+    <skip />
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ഡെസ്ക്ടോപ്പ് പീക്ക് ചെയ്യുക/പീക്ക് ചെയ്തത് മാറ്റുക"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> എന്നതിനുള്ള കുറുക്കുവഴി തിരഞ്ഞെടുക്കുക"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"താഴെ ഇടത് മൂല"</string>
@@ -2546,8 +2546,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{നിങ്ങളുടെ സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. നിങ്ങൾ ഉപകരണ സജ്ജീകരണം പൂർത്തിയാക്കിയ ശേഷം, ഈ കുറുക്കുവഴി ലഭ്യമാകും.}other{നിങ്ങളുടെ സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് # വിരലുകൾ ഉപയോഗിച്ച് സ്വൈപ്പ് ചെയ്യുക. നിങ്ങൾ ഉപകരണ സജ്ജീകരണം പൂർത്തിയാക്കിയ ശേഷം, ഈ കുറുക്കുവഴി ലഭ്യമാകും.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9079252650426357718">"മുകളിലെ വരിയിലെ കീ"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8621163788222109641">"കീബോർഡിന്റെ മുകളിലെ വരിയിലെ ഉപയോഗസഹായി കീ അമർത്തുക"</string>
-    <!-- no translation found for accessibility_shortcut_top_row_key_keyword (2548173541461069973) -->
-    <skip />
+    <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"മുകളിലെ വരിയിലെ കീ"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"ദ്രുത ക്രമീകരണം"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"വോളിയം കീകൾ"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"വോളിയം കീകൾ"</string>
@@ -3009,7 +3008,6 @@
     <string name="battery_last_full_charge" msgid="8308424441475063956">"ഒടുവിൽ ഫുൾ ചാർജ് ചെയ്‌തത്"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"ഏകദേശം ഇനിപ്പറയുന്ന സമയം പൂർണ്ണമായ ചാർജ് നീണ്ടുനിൽക്കും:"</string>
     <string name="battery_footer_summary" msgid="6753248007004259000">"ശേഷിക്കുന്ന ബാറ്ററി ലൈഫ് ഏകദേശ കണക്കാണ്, ഉപയോഗത്തിനനുസരിച്ച് അത് മാറാം"</string>
-    <string name="battery_remaining_with_day_of_week" msgid="5680485265931009087">"<xliff:g id="REMAINING_TIME">%1$s</xliff:g> <xliff:g id="DAY_OF_WEEK">%2$s</xliff:g>"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"ബാറ്ററി ഉപയോഗം"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"അവസാനം പൂർണ്ണമായി ചാർജ് ചെയ്‌ത ശേഷം ഉപയോഗിച്ചിട്ടില്ല"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"കഴിഞ്ഞ 24 മണിക്കൂറിനിടെ ഉപയോഗിച്ചിട്ടില്ല"</string>
@@ -4452,6 +4450,24 @@
     <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"നിയന്ത്രണമില്ലാത്ത റൂട്ട് ആക്‌സസ് നിങ്ങളുടെ ഉപകരണത്തെ ഗുരുതരമായ സുരക്ഷാ ലംഘനങ്ങൾക്കും കേടുപാടുകൾക്കും വിധേയമാക്കുന്നു. റൂട്ട് ആക്‌സസ് നിയന്ത്രിക്കാൻ, ഉപകരണ നിർമ്മാതാവിൽ നിന്നുള്ള നിർദ്ദേശങ്ങൾ പാലിക്കുക."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"മറ്റൊരു ഉപകരണം ഉപയോഗിച്ച് പരിശോധിച്ചുറപ്പിക്കുക"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് ഹാഷ്"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിച്ച് നിങ്ങളുടെ Android പതിപ്പ് ആധികാരികമാണോ എന്ന് നിങ്ങൾക്ക് വീണ്ടും പരിശോധിക്കാം."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"നിങ്ങൾക്ക് എന്തെല്ലാം ആവശ്യമാണ്"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ബ്രൗസറുള്ള മറ്റൊരു ഉപകരണം"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"നിങ്ങൾക്ക് വിശ്വാസമുള്ള കമ്പ്യൂട്ടറോ ടാബ്‌ലെറ്റോ ഫോണോ ഉപയോഗിക്കുക."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"നിങ്ങളുടെ മറ്റേ ഉപകരണത്തിൽ, അടുത്ത സ്ക്രീനിൽ കാണിച്ചിരിക്കുന്ന URL-ലേക്ക് പോകുക."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"ഈ ഉപകരണം ഉപയോഗിച്ച്, നിങ്ങളുടെ മറ്റൊരു ഉപകരണത്തിൽ ദൃശ്യമാകുന്ന QR കോഡ് സ്കാൻ ചെയ്യുക."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"രണ്ട് സ്ക്രീനുകളിലെയും വിവരങ്ങൾ സമാനമാണോയെന്ന് പരിശോധിക്കുക."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"ഞാൻ തയ്യാറാണ്"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"നിങ്ങളുടെ മറ്റേ ഉപകരണം ഉപയോഗിച്ച് ഈ വെബ് വിലാസം സന്ദർശിക്കുക"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"നിങ്ങളുടെ മറ്റൊരു ഉപകരണം ഉപയോഗിച്ച്, ഈ QR കോഡ് സ്കാൻ ചെയ്യുക അല്ലെങ്കിൽ ചുവടെയുള്ള വെബ് വിലാസം നൽകുക. നിർദ്ദേശങ്ങൾ പാലിച്ച്, ശേഷം തുടരുന്നതിനായി ഇവിടേക്ക് മടങ്ങുക."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"നിങ്ങൾ ശരിയായ വെബ് വിലാസത്തിലാണോയെന്ന് പരിശോധിക്കുക"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"നിങ്ങളുടെ മറ്റേ ഉപകരണത്തിൽ QR കോഡ് സ്‌കാൻ ചെയ്യുക"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"പരിശോധിച്ചുറപ്പിക്കാൻ, മറ്റേ ഉപകരണത്തിലേക്ക് നിങ്ങളുടെ ഉപകരണത്തിന്റെ ഐഡന്റിഫയറുകൾ എന്നറിയപ്പെടുന്ന തനത് വിവരങ്ങൾ ഇത് അയയ്ക്കുന്നു."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"നിങ്ങളുടെ ഉപകരണ വിവരങ്ങൾ അയയ്ക്കുന്നു…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"ഇതിന് കുറച്ച് സമയമെടുത്തേക്കാം"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"പരിശോധിച്ചുറപ്പിച്ചു"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"താഴെയുള്ള ഉപകരണ വിവരങ്ങൾ നിങ്ങളുടെ മറ്റേ ഉപകരണത്തിലെ വിവരങ്ങളുമായി പൊരുത്തപ്പെടുന്നുണ്ടെന്ന് ഉറപ്പാക്കാൻ അവ താരതമ്യം ചെയ്യുക."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"രണ്ട് ഉപകരണങ്ങളിലെയും വിവരങ്ങൾ പൊരുത്തപ്പെടുന്നില്ലെങ്കിൽ, ഈ ഉപകരണം സുരക്ഷാ അപകടസാധ്യതകളുള്ള, സുരക്ഷിതമല്ലാത്ത Android-പതിപ്പായിരിക്കാം ഉപയോഗിക്കുന്നത്."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ഈ ഔദ്യോഗിക പ്രൊഫൈൽ നിയന്ത്രിക്കുന്നത്:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> നിയന്ത്രിക്കുന്നു"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ഡിഫോൾട്ടായി തുറക്കുക"</string>
@@ -4662,6 +4678,7 @@
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"അനുമതികളിൽ നിങ്ങൾ &lt;strong&gt;എപ്പോഴും അനുവദിക്കുക&lt;/strong&gt; തിരഞ്ഞെടുത്ത ആപ്പുകൾ ഇവിടെ കാണിച്ചിരിക്കുന്നു. &lt;strong&gt;ഈ തവണ മാത്രം&lt;/strong&gt; എന്ന് നിങ്ങൾ അനുവദിച്ചതോ അനുവദിക്കാതിരുന്നതോ ആയ ആപ്പുകൾ കാണിക്കില്ല."</string>
     <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"നിങ്ങൾ സ്ക്രീൻ ഓട്ടോമേഷൻ അനുവദിക്കുന്നില്ലെങ്കിൽ, <xliff:g id="ID_2">%1$s</xliff:g> എന്നതിലേക്ക് കണക്റ്റ് ചെയ്തിരിക്കുന്ന ആപ്പുകളുമായി മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ <xliff:g id="ID_1">%1$s</xliff:g> എന്നതിന് തുടർന്നും ഇടപഴകാൻ കഴിഞ്ഞേക്കാം."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ഈ സ്ക്രീനിൽ നിന്ന് നിങ്ങൾ ഒരു ആപ്പ് നീക്കം ചെയ്യുമ്പോൾ, <xliff:g id="ID_2">%1$s</xliff:g> എന്നതിലേക്ക് കണക്റ്റ് ചെയ്തിരിക്കുന്ന ആപ്പുകളുമായി മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ <xliff:g id="ID_1">%1$s</xliff:g> എന്നതിന് തുടർന്നും ഇടപഴകാൻ കഴിഞ്ഞേക്കാം."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"സ്ക്രീൻ ഓട്ടോമേഷനായി നിങ്ങൾ <xliff:g id="ID_1">%1$s</xliff:g> എന്നതിനെ അനുവദിക്കുന്നില്ലെങ്കിൽ പോലും, <xliff:g id="ID_2">%1$s</xliff:g> എന്നതിലേക്ക് കണക്റ്റ് ചെയ്തിരിക്കുന്ന ആപ്പുമായി മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ ഇടപഴകാൻ അതിന് തുടർന്നും കഴിഞ്ഞേക്കാം."</string>
     <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"മറ്റ് ആപ്പുകളുടെ സ്ക്രീൻ ഉള്ളടക്കവുമായി ഇടപഴകിക്കൊണ്ട്, ടാസ്ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് ആപ്പുകളെ അനുവദിക്കുക"</string>
     <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും ആപ്പുകളെ അനുവദിക്കുക"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"എല്ലായ്‌പ്പോഴും ചോദിക്കുക"</string>
@@ -4673,9 +4690,17 @@
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ആപ്പ് നീക്കം ചെയ്‌തു"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"എല്ലാ ആപ്പുകളും നീക്കം ചെയ്തു"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ക്രമീകരണം"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"കൂടുതൽ ഓപ്ഷനുകൾ"</string>
+    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"എല്ലാ ആപ്പുകളും റീസെറ്റ് ചെയ്യുക"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"എപ്പോഴും അനുവദനീയം"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"അനുവാദം ലഭിച്ചില്ല"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ഓട്ടോമേറ്റ് ചെയ്യുന്നു"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> എന്നതിന് <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> എന്നതിന്റെ സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും കഴിയും."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"നിങ്ങൾ സ്ക്രീൻ ഓട്ടോമേഷന് <xliff:g id="ID_1">%1$s</xliff:g> എന്നതിനെ അനുവദിക്കുന്നില്ലെങ്കിൽ പോലും, മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ അതിന് <xliff:g id="ID_2">%2$s</xliff:g> എന്നതുമായി ഇടപഴകാൻ കഴിഞ്ഞേക്കാം."</string>
     <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{ഒരു ആപ്പിന് അനുവാദം നൽകി}other{# ആപ്പുകൾക്ക് അനുവാദം നൽകി}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{ഒരു ആപ്പിന് അനുവാദം നൽകി}other{# ആപ്പുകൾക്ക് അനുവാദം നൽകി}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ആപ്പുകൾക്കൊന്നും അനുവാദം നൽകിയിട്ടില്ല"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"ആപ്പുകൾക്കൊന്നും അനുമതി നൽകിയിട്ടില്ല"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"എല്ലാ ആപ്പുകളും നീക്കം ചെയ്യുക"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്‌റ്റന്റ്"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> എന്നതിന് സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകില്ല"</string>
@@ -4737,6 +4762,10 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"രക്ഷിതാവ് ആവശ്യമാണ്"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"സഹായം അഭ്യർത്ഥിക്കുക"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ഈ ക്രമീകരണം മാറ്റാൻ, നിങ്ങളുടെ ഉപകരണത്തിനോ അക്കൗണ്ടിനോ ആയി നിയന്ത്രണങ്ങൾ സജ്ജീകരിച്ച വ്യക്തി അത് നിങ്ങൾക്കായി മാറ്റേണ്ടതുണ്ട്."</string>
+    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
+    <skip />
+    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
+    <skip />
     <string name="default_admin_support_msg" msgid="8816296554831532033">"കൂടുതൽ വിവരങ്ങൾക്ക്, നിങ്ങളുടെ ഐടി അഡ്‌മിനെ ബന്ധപ്പെടുക"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"കൂടുതൽ‍ വിശദാംശങ്ങൾ"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"ക്രമീകരണവും അനുമതികളും കോർപ്പറേറ്റ് ആക്‌സസ്സും നെറ്റ്‌വർക്ക് ആക്‌റ്റിവിറ്റിയും ഉപകരണത്തിന്റെ ലൊക്കേഷൻ വിവരങ്ങളും ഉൾപ്പെടെ, നിങ്ങളുടെ ഔദ്യോഗിക പ്രൊഫൈലുമായി ബന്ധപ്പെട്ട ആപ്‌സും ഡാറ്റയും നിരീക്ഷിക്കാനും മാനേജുചെയ്യാനും അഡ്‌മിന് കഴിയും."</string>
@@ -5468,12 +5497,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"ഈ ഉപകരണത്തിൽ ഒന്നിലധികം സിമ്മുകൾ ഉപയോഗിക്കാൻ നിങ്ങളുടെ മൊബൈൽ നെറ്റ്‌വർക്ക് മുൻഗണനകൾ സജ്ജീകരിക്കുക"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"സിമ്മുകൾ ലേബൽ ചെയ്യുക"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"കോളുകൾ ചെയ്യുമ്പോഴും ടെക്‌സ്റ്റുകൾ അയയ്‌ക്കുമ്പോഴും ഡാറ്റ ഉപയോഗിക്കുമ്പോഴും ക്രമീകരണത്തിലും നിങ്ങൾക്ക് ഈ ലേബലുകൾ കാണാം"</string>
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"ടെക്‌സ്റ്റുകൾ അയയ്‌ക്കുമ്പോഴും ഡാറ്റ ഉപയോഗിക്കുമ്പോഴും ക്രമീകരണത്തിലും നിങ്ങൾക്ക് ഈ ലേബലുകൾ കാണാം"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"സിം ലേബൽ"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"ലേബൽ"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"ആവശ്യമുള്ള സിം തിരഞ്ഞെടുക്കൂ"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"നിങ്ങൾക്ക് ഒരേസമയം 2 സിമ്മുകൾ ഉപയോഗിക്കാം"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"പ്രാഥമിക സിമ്മുകൾ സജ്ജീകരിക്കൂ"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"കോളുകൾക്കും ടെക്‌സ്റ്റുകൾക്കും ഡാറ്റയ്‌ക്കും ഡിഫോൾട്ടായി ഏത് സിം ആണ് ഉപയോഗിക്കേണ്ടതെന്ന് തിരഞ്ഞെടുക്കുക"</string>
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"ടെക്സ്റ്റുകൾക്കും ഡാറ്റയ്ക്കും ഡിഫോൾട്ടായി ഏതൊക്കെ സിമ്മുകൾ ഉപയോഗിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"നിങ്ങളുടെ പ്രാഥമിക സിമ്മുകൾ"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"കോളുകൾ"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"ടെക്‌സ്റ്റുകൾ"</string>
@@ -5878,7 +5909,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{കഴിഞ്ഞ # മാസത്തിനിടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}other{# മാസത്തിന് മുമ്പ് ഇൻസ്‌റ്റാൾ ചെയ്ത ആപ്പുകൾ}}"</string>
     <string name="ai_assist_category" msgid="6115635022788919643">"സ്ക്രീൻ ആക്സസ്"</string>
-    <string name="personal_context_title" msgid="103343730520411003">"Personal Context Manager"</string>
+    <string name="personal_context_title" msgid="103343730520411003">"പേഴ്‌സണൽ കോൺടെക്സ്റ്റ് മാനേജർ"</string>
     <string name="personal_context_switch_summary" msgid="1766362196303258988">"സമയോചിതമായ സഹായം ലഭിക്കാൻ ഈ ആപ്പിന്റെ സ്ക്രീൻ ഉള്ളടക്കത്തിലേക്ക് ആക്സസ് അനുവദിക്കുക"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"വീക്ഷണ അനുപാതം"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"ഈ ആപ്പ് നിങ്ങളുടെ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> എന്നതിന് അനുയോജ്യമായ രീതിയിലല്ല രൂപകൽപ്പന ചെയ്‌തിരിക്കുന്നതെങ്കിൽ, അത് കാണാൻ ഒരു പുതിയ വീക്ഷണ അനുപാതം പരീക്ഷിച്ച് നോക്കൂ"</string>
@@ -6141,6 +6172,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ഓരോ സ്റ്റോറും ഉള്ളടക്കം വ്യത്യസ്തമായി റേറ്റ് ചെയ്യുന്നു. ആപ്പിന്റെ റേറ്റിംഗ്, സ്റ്റോറുകളിൽ ഉടനീളം വ്യത്യാസപ്പെടാം."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ഉള്ളടക്ക റേറ്റിംഗുകൾ അനുസരിച്ച് ആപ്പുകൾ ഫിൽട്ടർ ചെയ്യുക"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ആപ്പ് പരിധികൾ"</string>
+    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"വെബ് ഉള്ളടക്ക ഫിൽട്ടറുകൾ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"വെബ്സൈറ്റ് ഫിൽട്ടറുകൾ, സൈറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, ബ്രൗസർ ഫിൽട്ടറുകൾ, പ്രായപൂർത്തിയായവർക്കുള്ള സെെറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, സൈറ്റുകൾ ഫിൽട്ടർ ചെയ്യൽ, തിരയൽ ഫിൽട്ടറുകൾ ബ്ലോക്ക് ചെയ്യൽ, പ്രായപൂർത്തിയായവർക്കുള്ള തിരയൽ ഫലങ്ങൾ ഫിൽട്ടർ ചെയ്യൽ, ഉള്ളടക്ക നിയന്ത്രണങ്ങൾ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"വെബ്സൈറ്റുകൾ"</string>
