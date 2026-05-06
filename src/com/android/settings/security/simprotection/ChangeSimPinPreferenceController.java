@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
-import static com.android.settings.security.ChangeSimPinViewModel.ErrorType.INVALID_FORMAT;
+import static com.android.settings.security.simprotection.model.ChangeSimPinViewModel.ErrorType.INVALID_FORMAT;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -36,6 +36,8 @@ import androidx.preference.PreferenceScreen;
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.security.simprotection.model.ChangeSimPinViewModel;
+import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
 
 /**
  * Controller for changing the SIM card's PIN when it's managed by the user. This controller can be

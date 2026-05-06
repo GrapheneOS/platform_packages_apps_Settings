@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static com.google.common.base.Preconditions.checkNotNull;
 
@@ -38,6 +38,9 @@ import androidx.preference.SwitchPreferenceCompat;
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.security.simprotection.model.ActionRequest;
+import com.android.settings.security.simprotection.model.SimPinToggleViewModel;
+import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
 import com.android.settingslib.PrimarySwitchPreference;
 
 /**

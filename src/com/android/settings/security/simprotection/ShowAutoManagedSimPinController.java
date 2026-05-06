@@ -14,7 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
+
+import static com.google.common.base.Preconditions.checkNotNull;
 
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
@@ -35,8 +37,8 @@ import com.android.settings.core.BasePreferenceController;
  * Controller for showing the automatically-generated SIM PIN. Ensures that the user is
  * authenticated before calling into the TelephonyManager for retrieving the SIM PIN.
  */
-public class ShowAutoManagedSimPinController extends BasePreferenceController implements
-        Preference.OnPreferenceClickListener {
+public class ShowAutoManagedSimPinController extends BasePreferenceController
+        implements Preference.OnPreferenceClickListener {
     private static final String TAG = "AutoManagedSimPin";
     // The tag used for the DialogFragment's showNow method.
     private static final String FRAGMENT_TAG = "PinShow";
@@ -45,15 +47,14 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController im
 
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 
-    @Nullable
-    private Fragment mFragment;
+    @Nullable private Fragment mFragment;
 
-    private Preference mPreference;
+    @Nullable private Preference mPreference;
 
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
-    public ShowAutoManagedSimPinController(@NonNull Context context,
-            @NonNull String preferenceKey) {
+    public ShowAutoManagedSimPinController(
+            @NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
         mTelephonyManager = context.getSystemService(TelephonyManager.class);
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(mContext);
@@ -76,7 +77,7 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController im
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
 
-        mPreference = screen.findPreference(getPreferenceKey());
+        mPreference = checkNotNull(screen.findPreference(getPreferenceKey()));
         mPreference.setOnPreferenceClickListener(this);
     }
 
@@ -111,18 +112,21 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController im
 
                     @Override
                     public void onAuthenticationError(int errorCode, CharSequence errString) {
-                        Log.w(TAG, "Authentication error for showing PIN, error code "
-                                + errorCode + " message: " + errString);
+                        Log.w(
+                                TAG,
+                                "Authentication error for showing PIN, error code "
+                                        + errorCode
+                                        + " message: "
+                                        + errString);
                     }
                 };
 
         mAutoManagedSimPinHelper.showAuthenticationPromptForCallback(authenticationCallback);
     }
 
-    private class GetAutoManagedPinReceiver implements
-            OutcomeReceiver<String, TelephonyManager.SimAutoPinManagementException> {
-        private GetAutoManagedPinReceiver() {
-        }
+    private class GetAutoManagedPinReceiver
+            implements OutcomeReceiver<String, TelephonyManager.SimAutoPinManagementException> {
+        private GetAutoManagedPinReceiver() {}
 
         @Override
         public void onResult(String result) {
@@ -146,8 +150,9 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController im
     }
 
     private void getPlatformManagedPin() {
-        mTelephonyManager.createForSubscriptionId(mSubId).getAutoManagedPinForSim(
-                mContext.getMainExecutor(),
-                new GetAutoManagedPinReceiver());
+        mTelephonyManager
+                .createForSubscriptionId(mSubId)
+                .getAutoManagedPinForSim(
+                        mContext.getMainExecutor(), new GetAutoManagedPinReceiver());
     }
 }

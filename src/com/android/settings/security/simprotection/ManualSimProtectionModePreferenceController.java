@@ -14,11 +14,13 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.content.Context;
 
 import androidx.annotation.NonNull;
+
+import com.android.settings.security.simprotection.model.SimProtectionModeViewModel;
 
 /** Controller for the "Manual" sim protection mode preference. */
 public class ManualSimProtectionModePreferenceController

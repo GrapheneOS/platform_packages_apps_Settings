@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
@@ -39,6 +39,7 @@ import androidx.lifecycle.ViewModelStore;
 import androidx.lifecycle.viewmodel.CreationExtras;
 
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.security.simprotection.model.ChangeSimPinViewModel;
 
 import org.junit.Before;
 import org.junit.Rule;

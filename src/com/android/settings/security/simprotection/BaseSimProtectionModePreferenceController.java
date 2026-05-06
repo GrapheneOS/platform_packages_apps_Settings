@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
@@ -33,7 +33,9 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.dashboard.DashboardFragment;
-import com.android.settings.security.SimProtectionModeViewModel.RoutedSimPinViewModelEvent;
+import com.android.settings.security.simprotection.model.ActionRequest;
+import com.android.settings.security.simprotection.model.SimProtectionModeViewModel;
+import com.android.settings.security.simprotection.model.SimProtectionModeViewModel.RoutedSimPinViewModelEvent;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
 /** Base class for controllers of SIM protection-related preferences. */

@@ -24,24 +24,24 @@
         <com.android.settingslib.widget.SelectorWithWidgetPreference
             android:key="sim_protection_mode_manual_key"
             android:title="@string/sim_pin_protection_mode_manual"
-            settings:controller="com.android.settings.security.ManualSimProtectionModePreferenceController"
+            settings:controller="com.android.settings.security.simprotection.ManualSimProtectionModePreferenceController"
             />
         <com.android.settingslib.widget.SelectorWithWidgetPreference
             android:key="sim_protection_mode_automatic_key"
             android:title="@string/sim_pin_protection_mode_automatic"
-            settings:controller="com.android.settings.security.AutomaticSimProtectionModePreferenceController"
+            settings:controller="com.android.settings.security.simprotection.AutomaticSimProtectionModePreferenceController"
             />
     </PreferenceCategory>
 
     <Preference
         android:key="show_platform_managed_sim_pin_key"
         android:title="@string/sim_display_platform_managed_pin_title"
-        settings:controller="com.android.settings.security.ShowAutoManagedSimPinController"
+        settings:controller="com.android.settings.security.simprotection.ShowAutoManagedSimPinController"
         />
 
     <Preference
         android:key="change_manually_managed_sim_pin"
         android:title="@string/sim_pin_change"
-        settings:controller="com.android.settings.security.ChangeSimPinPreferenceController"
+        settings:controller="com.android.settings.security.simprotection.ChangeSimPinPreferenceController"
         />
 </PreferenceScreen>

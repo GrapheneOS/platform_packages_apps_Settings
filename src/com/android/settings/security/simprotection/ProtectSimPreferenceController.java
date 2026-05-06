@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.content.Context;
 
 /**
  * Preference controller for the "Protect SIM" card preference. The only difference in behaviour
  * from the {@code SimLockPreferenceController} is that it makes the preference available if the
- * flag for automatic SIM PIN management is on, while {@code SimLockPreferenceController} does
- * the opposite.
+ * flag for automatic SIM PIN management is on, while {@code SimLockPreferenceController} does the
+ * opposite.
  */
 public class ProtectSimPreferenceController extends SimLockPreferenceController {
     public ProtectSimPreferenceController(Context context, String key) {

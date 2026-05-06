@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.content.Context;
 import android.hardware.biometrics.BiometricManager;
@@ -43,32 +43,34 @@ import java.util.concurrent.Callable;
  * A class for functionality used by various controllers of the automatic SIM card PIN management
  * feature.
  *
- * As the controllers cannot share a base class, this class contains the common functionality.
+ * <p>As the controllers cannot share a base class, this class contains the common functionality.
  */
-class AutoManagedSimPinHelper {
+public class AutoManagedSimPinHelper {
     private final Context mContext;
     private final TelephonyManager mTelephonyManager;
     private final SubscriptionManager mSubscriptionManager;
-    AutoManagedSimPinHelper(Context context) {
+
+    public AutoManagedSimPinHelper(Context context) {
         mContext = context;
         mTelephonyManager = mContext.getSystemService(TelephonyManager.class);
         mSubscriptionManager = mContext.getSystemService(SubscriptionManager.class);
     }
 
     /**
-     * Displays an authentication prompt that accepts strong biometric authenticators as well
-     * as device lock.
+     * Displays an authentication prompt that accepts strong biometric authenticators as well as
+     * device lock.
      *
      * @param authenticationCallback The callback for authentication success/failure.
      */
     public void showAuthenticationPromptForCallback(
             BiometricPrompt.AuthenticationCallback authenticationCallback) {
-        final BiometricPrompt.Builder builder = new BiometricPrompt.Builder(mContext)
-                .setUseDefaultTitle();
+        final BiometricPrompt.Builder builder =
+                new BiometricPrompt.Builder(mContext).setUseDefaultTitle();
 
         final BiometricManager bm = mContext.getSystemService(BiometricManager.class);
-        int authenticators = BiometricManager.Authenticators.DEVICE_CREDENTIAL
-                | BiometricManager.Authenticators.BIOMETRIC_STRONG;
+        int authenticators =
+                BiometricManager.Authenticators.DEVICE_CREDENTIAL
+                        | BiometricManager.Authenticators.BIOMETRIC_STRONG;
         if (bm.canAuthenticate(authenticators) != BiometricManager.BIOMETRIC_SUCCESS) {
             authenticators = BiometricManager.Authenticators.DEVICE_CREDENTIAL;
         }
@@ -77,14 +79,16 @@ class AutoManagedSimPinHelper {
 
         final BiometricPrompt bp = builder.build();
         final Handler handler = new Handler(Looper.getMainLooper());
-        bp.authenticate(new CancellationSignal(),
+        bp.authenticate(
+                new CancellationSignal(),
                 runnable -> handler.post(runnable),
                 authenticationCallback);
     }
 
     /**
-     * Returns true if the carrier allows automatic SIM PIN management for the provided
-     * subscription ID.
+     * Returns true if the carrier allows automatic SIM PIN management for the provided subscription
+     * ID.
+     *
      * @param subId subscription identifying the SIM card.
      * @return true if the carrier config does not hide the automatic SIM PIN management settings.
      */
@@ -106,8 +110,9 @@ class AutoManagedSimPinHelper {
             return false;
         }
 
-        return mTelephonyManager.createForSubscriptionId(
-                subscriptionId).getSimAutoPinManagementEnrollmentStatus()
+        return mTelephonyManager
+                        .createForSubscriptionId(subscriptionId)
+                        .getSimAutoPinManagementEnrollmentStatus()
                 == TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
     }
 
@@ -118,6 +123,7 @@ class AutoManagedSimPinHelper {
     /**
      * Returns true if the provided PIN is valid. Assumes the string is numeric only since that's
      * the input field type.
+     *
      * @param pin String to check.
      * @return true if it is between 4 and 8 characters, false otherwise.
      */
@@ -150,8 +156,9 @@ class AutoManagedSimPinHelper {
     }
 
     /**
-     * Returns an array of active slots, without duplicates, ordered by priority:
-     * Physical SIMs (sorted by slot index), followed by eSIMs.
+     * Returns an array of active slots, without duplicates, ordered by priority: Physical SIMs
+     * (sorted by slot index), followed by eSIMs.
+     *
      * @return an array of active slots.
      */
     public int[] getActiveSlots() {
@@ -162,13 +169,14 @@ class AutoManagedSimPinHelper {
         }
 
         // Sort: Physical SIMs first, then eSIMs. Tie-breaker is the physical slot index.
-        subInfoList.sort((info1, info2) -> {
-            // If both pSIM or both eSIM
-            if (info1.isEmbedded() == info2.isEmbedded()) {
-                return Integer.compare(info1.getSimSlotIndex(), info2.getSimSlotIndex());
-            }
-            return info1.isEmbedded() ? 1 : -1;
-        });
+        subInfoList.sort(
+                (info1, info2) -> {
+                    // If both pSIM or both eSIM
+                    if (info1.isEmbedded() == info2.isEmbedded()) {
+                        return Integer.compare(info1.getSimSlotIndex(), info2.getSimSlotIndex());
+                    }
+                    return info1.isEmbedded() ? 1 : -1;
+                });
 
         return subInfoList.stream()
                 .mapToInt(SubscriptionInfo::getSimSlotIndex)
@@ -185,8 +193,8 @@ class AutoManagedSimPinHelper {
 
         int activeSlot = activeSlots[slotIndex];
 
-        SubscriptionInfo info = mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(
-                activeSlot);
+        SubscriptionInfo info =
+                mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(activeSlot);
         if (info == null) {
             return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
         }
@@ -195,9 +203,9 @@ class AutoManagedSimPinHelper {
     }
 
     /**
-     * Callable for setting the ICC Lock state. Needed as this should not be called on the UI
-     * thread (as opposed to API related to automatic SIM PIN management, which takes an outcome
-     * receiver and calls it).
+     * Callable for setting the ICC Lock state. Needed as this should not be called on the UI thread
+     * (as opposed to API related to automatic SIM PIN management, which takes an outcome receiver
+     * and calls it).
      */
     private static final class SetIccLockState implements Callable<PinResult> {
         private final String mPin;
@@ -219,9 +227,9 @@ class AutoManagedSimPinHelper {
         }
     }
 
-    ListenableFuture<PinResult> setIccLockState(String pin, boolean enabled, int subId) {
-        Callable<PinResult> setIccLockState = new SetIccLockState(pin, enabled, subId,
-                mTelephonyManager);
+    public ListenableFuture<PinResult> setIccLockState(String pin, boolean enabled, int subId) {
+        Callable<PinResult> setIccLockState =
+                new SetIccLockState(pin, enabled, subId, mTelephonyManager);
         return ThreadUtils.postOnBackgroundThread(setIccLockState);
     }
 }

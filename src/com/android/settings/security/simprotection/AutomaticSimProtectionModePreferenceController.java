@@ -14,13 +14,15 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.app.KeyguardManager;
 import android.content.Context;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
+
+import com.android.settings.security.simprotection.model.SimProtectionModeViewModel;
 
 /** Controller for the "Automatic (Android-managed)" sim protection mode preference. */
 public class AutomaticSimProtectionModePreferenceController
