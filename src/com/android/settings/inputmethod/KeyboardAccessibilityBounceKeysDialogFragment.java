@@ -40,17 +40,17 @@ public class KeyboardAccessibilityBounceKeysDialogFragment extends
 
     @Override
     protected void updateInputSettingKeysValue(int thresholdTimeMillis) {
-        InputSettings.setAccessibilityBounceKeysThreshold(getContext(), thresholdTimeMillis);
+        InputSettings.setAccessibilityBounceKeysThreshold(requireContext(), thresholdTimeMillis);
     }
 
     @Override
     protected void onCustomValueUpdated(int thresholdTimeMillis) {
-        mMetricsFeatureProvider.action(getContext(), ACTION_BOUNCE_KEYS_CUSTOM_VALUE_CHANGE,
+        mMetricsFeatureProvider.action(requireContext(), ACTION_BOUNCE_KEYS_CUSTOM_VALUE_CHANGE,
                 thresholdTimeMillis);
     }
 
     @Override
     protected int getInputSettingKeysValue() {
-        return InputSettings.getAccessibilityBounceKeysThreshold(getContext());
+        return InputSettings.getAccessibilityBounceKeysThreshold(requireContext());
     }
 }
