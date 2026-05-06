@@ -15,6 +15,10 @@
   ~ limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Help article URL for private DNS -->
+    <string name="help_uri_private_dns" translatable="false" product="default"></string>
+    <string name="help_uri_private_dns" translatable="false" product="desktop">https://support.google.com/android?p=laptop_advanced_network</string>
+
     <!-- Bluetooth settings.  Message for disconnecting from all profiles of a bluetooth device. [CHAR LIMIT=NONE] -->
     <string name="bluetooth_disconnect_all_profiles" product="default">Your phone will disconnect from "<xliff:g id="device_name">%1$s</xliff:g>."</string>
     <!-- Bluetooth settings.  Message for disconnecting from all profiles of a bluetooth device. [CHAR LIMIT=NONE] -->
