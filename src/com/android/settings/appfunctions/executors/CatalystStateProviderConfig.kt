@@ -59,9 +59,7 @@ import com.android.settings.applications.contacts.ContactsStorageApiScreen
 import com.android.settings.applications.intentpicker.AppLaunchApiScreen
 import com.android.settings.applications.managedomainurls.OpeningLinksApiScreen
 import com.android.settings.applications.specialaccess.AlarmsAndRemindersAppDetailApiFirstScreen
-import com.android.settings.applications.specialaccess.AlarmsAndRemindersAppDetailScreen
 import com.android.settings.applications.specialaccess.AlarmsAndRemindersAppListApiFirstScreen
-import com.android.settings.applications.specialaccess.AlarmsAndRemindersAppListScreen
 import com.android.settings.applications.specialaccess.AllFilesAccessAppDetailScreen
 import com.android.settings.applications.specialaccess.AllFilesAccessAppListScreen
 import com.android.settings.applications.specialaccess.DisplayOverOtherAppsAppDetailScreen
@@ -446,7 +444,6 @@ private fun getCatalystScreenConfigs() =
             screenKey = DisplayOverOtherAppsAppDetailScreen.KEY,
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = AllFilesAccessAppDetailScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = AlarmsAndRemindersAppDetailScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = TetherScreen.KEY,
@@ -610,8 +607,6 @@ private fun getCatalystScreenConfigs() =
             screenKey = AlarmsAndRemindersAppListApiFirstScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
-        PerScreenCatalystConfig(enabled = true, screenKey = AlarmsAndRemindersAppListScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = AlarmsAndRemindersAppDetailScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = AlarmsAndRemindersAppDetailApiFirstScreen.KEY,

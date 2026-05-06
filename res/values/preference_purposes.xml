@@ -296,6 +296,7 @@
     <string name="installed_app_detail_manage_app_unused_precondition_exempt_app">This application is a critical system app and is exempt from the \'Manage app if unused\' feature.</string>
     <string name="installed_app_detail_manage_app_unused_precondition_null_app">The specified application could not be found on the device.</string>
     <string name="special_access_alarms_and_reminders_app_detail_purpose" translatable="false">Allows users to control whether the app can set alarms and reminders</string>
+    <string name="special_access_alarms_and_reminders_app_list_purpose" translatable="false">Allows users to manage which apps can set alarms and reminders, which can be used to interrupt the user or get their attention.</string>
     <string name="internet_settings_purpose" translatable="false">Allows users to manage Wi-Fi connectivity, including toggling Wi-Fi on or off, selecting from available networks, and viewing non-carrier data usage.</string>
     <string name="main_toggle_wifi_purpose" translatable="false">Whether Wi-Fi is enabled on the device</string>
     <string name="non_carrier_data_usage_purpose" translatable="false">The amount of data used over Wi-Fi connections</string>
