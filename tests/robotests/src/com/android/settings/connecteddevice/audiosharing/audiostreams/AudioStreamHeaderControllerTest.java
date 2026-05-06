@@ -37,6 +37,7 @@ import static org.mockito.Mockito.when;
 
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothDevice;
+import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastAssistant;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.bluetooth.BluetoothStatusCodes;
@@ -187,7 +188,7 @@ public class AudioStreamHeaderControllerTest {
     public void testDisplayPreference_sourceStreaming_hasProgramInfo_setSummary() {
         when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
                 .thenReturn(Map.of(BROADCAST_ID, STREAMING));
-        when(mAudioStreamsHelper.getProgramInfo(BROADCAST_ID)).thenReturn("Program Info Test");
+        when(mAudioStreamsHelper.getProgramInfo(anyInt())).thenReturn("Program Info Test");
 
         mController.displayPreference(mScreen);
 
@@ -333,6 +334,29 @@ public class AudioStreamHeaderControllerTest {
         // Called twice, once in displayPreference, the other one in callback
         verify(mHeaderController, times(2))
                 .setSummary(mContext.getString(AUDIO_STREAM_HEADER_PRESENT_NOW_SUMMARY));
+        verify(mHeaderController, times(2)).done(true);
+    }
+
+    @Test
+    public void testCallback_onReceiveStateChanged_updateProgramInfo() {
+        when(mAudioStreamsHelper.getConnectedBroadcastIdAndState(anyBoolean()))
+                .thenReturn(Map.of(BROADCAST_ID, STREAMING));
+
+        BluetoothLeBroadcastReceiveState state = mock(BluetoothLeBroadcastReceiveState.class);
+        List<Long> bisSyncState = new ArrayList<>();
+        bisSyncState.add(1L);
+        when(state.getBisSyncState()).thenReturn(bisSyncState);
+
+        BluetoothLeAudioContentMetadata contentMetadata =
+                mock(BluetoothLeAudioContentMetadata.class);
+        when(contentMetadata.getProgramInfo()).thenReturn("New Program Info");
+        when(state.getSubgroupMetadata()).thenReturn(Collections.singletonList(contentMetadata));
+
+        mController.displayPreference(mScreen);
+        mController.mBroadcastAssistantCallback.onReceiveStateChanged(
+                mock(BluetoothDevice.class), /* sourceId= */ 0, state);
+
+        verify(mHeaderController).setSummary("New Program Info");
         verify(mHeaderController, times(2)).done(true);
     }
 }

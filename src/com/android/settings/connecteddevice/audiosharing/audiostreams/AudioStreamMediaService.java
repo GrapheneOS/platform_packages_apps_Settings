@@ -146,6 +146,7 @@ public class AudioStreamMediaService extends Service {
     private boolean mHysteresisModeFixAvailable;
     private int mBroadcastId;
     private int mSourceId;
+    private String mCurrentProgramInfo;
     @VisibleForTesting
     @Nullable
     Map<BluetoothDevice, LocalBluetoothLeBroadcastSourceState> mStateByDevice;
@@ -305,11 +306,18 @@ public class AudioStreamMediaService extends Service {
             return;
         }
 
-        // Service running with the same broadcast Id, we have new device joining or a state update.
-        if (mStateByDevice != null && (!mStateByDevice.containsKey(device) || mStateByDevice.get(
-                device) != state)) {
+        boolean isStateChanged = mStateByDevice != null
+                && (!mStateByDevice.containsKey(device) || mStateByDevice.get(device) != state);
+
+        String resolvedProgramInfo = getResolvedProgramInfo(broadcastId, programInfo);
+        boolean isProgramInfoChanged = !Objects.equals(mCurrentProgramInfo, resolvedProgramInfo);
+
+        // Service running with the same broadcast Id, we have new device joining, a state update,
+        // or program info update.
+        if (isStateChanged || isProgramInfoChanged) {
             Log.d(TAG, "handleIntentData(): sending " + data + " to handleNewDeviceOrState()");
             handleNewDeviceOrState(device, state, sourceId, programInfo, selectedChannelIndex);
+            return;
         }
 
         Log.d(TAG, "handleIntentData(): nothing to update.");
@@ -328,9 +336,14 @@ public class AudioStreamMediaService extends Service {
         mStateByDevice = new HashMap<>();
         mStateByDevice.put(device, state);
         cacheSelectedChannelIndex(selectedChannelIndex, device);
-        String broadcastName = getBroadcastName(device, sourceId, programInfo);
+
+        String resolvedProgramInfo = getResolvedProgramInfo(mBroadcastId, programInfo);
+        mCurrentProgramInfo = resolvedProgramInfo;
+
+        String broadcastName = getBroadcastName(device, sourceId, resolvedProgramInfo);
         MediaSession.Token token = getOrCreateLocalMediaSession(broadcastName);
-        startForeground(NOTIFICATION_ID, buildNotification(token, programInfo, broadcastName));
+        startForeground(NOTIFICATION_ID,
+                buildNotification(token, resolvedProgramInfo, broadcastName));
     }
 
     private void handleNewBroadcastId(int broadcastId, BluetoothDevice device,
@@ -371,6 +384,7 @@ public class AudioStreamMediaService extends Service {
         mLocalSession.setMetadata(
                 new MediaMetadata.Builder()
                         .putString(MediaMetadata.METADATA_KEY_TITLE, title)
+                        .putString(MediaMetadata.METADATA_KEY_DISPLAY_SUBTITLE, mCurrentProgramInfo)
                         .putLong(MediaMetadata.METADATA_KEY_DURATION, STATIC_PLAYBACK_DURATION)
                         .build());
         mLocalSession.setActive(true);
@@ -488,14 +502,19 @@ public class AudioStreamMediaService extends Service {
             Log.w(TAG, "mNotificationManager or mLocalSession is null, ignore update.");
             return;
         }
-        String broadcastName = getBroadcastName(device, sourceId, programInfo);
-        mLocalSession.setMetadata(new MediaMetadata.Builder().putString(
-                MediaMetadata.METADATA_KEY_TITLE,
-                broadcastName).putLong(
-                MediaMetadata.METADATA_KEY_DURATION, STATIC_PLAYBACK_DURATION).build());
+        String resolvedProgramInfo = getResolvedProgramInfo(mBroadcastId, programInfo);
+        mCurrentProgramInfo = resolvedProgramInfo;
+
+        String broadcastName = getBroadcastName(device, sourceId, resolvedProgramInfo);
+        mLocalSession.setMetadata(new MediaMetadata.Builder()
+                .putString(MediaMetadata.METADATA_KEY_TITLE, broadcastName)
+                .putString(MediaMetadata.METADATA_KEY_DISPLAY_SUBTITLE, resolvedProgramInfo)
+                .putLong(MediaMetadata.METADATA_KEY_DURATION, STATIC_PLAYBACK_DURATION)
+                .build());
         mLocalSession.setPlaybackState(getPlaybackState());
         mNotificationManager.notify(NOTIFICATION_ID,
-                buildNotification(mLocalSession.getSessionToken(), programInfo, broadcastName));
+                buildNotification(
+                        mLocalSession.getSessionToken(), resolvedProgramInfo, broadcastName));
     }
 
     private String getBroadcastName(BluetoothDevice sink, int sourceId, String programInfo) {
@@ -514,6 +533,14 @@ public class AudioStreamMediaService extends Service {
             return DEFAULT_BROADCAST_NAME;
         }
         return metadata.getBroadcastName();
+    }
+
+    private String getResolvedProgramInfo(int broadcastId, String fallbackProgramInfo) {
+        String resolvedProgramInfo = null;
+        if (mAudioStreamsHelper != null) {
+            resolvedProgramInfo = mAudioStreamsHelper.getProgramInfo(broadcastId);
+        }
+        return resolvedProgramInfo != null ? resolvedProgramInfo : fallbackProgramInfo;
     }
 
     private List<BluetoothDevice> getDeviceInValidState() {

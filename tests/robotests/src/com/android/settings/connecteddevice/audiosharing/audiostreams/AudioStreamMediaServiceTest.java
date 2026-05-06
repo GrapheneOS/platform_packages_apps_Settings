@@ -281,8 +281,9 @@ public class AudioStreamMediaServiceTest {
     @Test
     public void onStartCommand_programInfoEqualsBroadcastName_fallbackNotificationText() {
         mAudioStreamMediaService.onCreate();
-
         when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(null);
+        doReturn("Listening now").when(mAudioStreamMediaService)
+                .getString(com.android.settings.R.string.audio_streams_listening_now);
 
         String programInfo = "Test Program Info";
         Intent intent = new Intent();
@@ -298,9 +299,8 @@ public class AudioStreamMediaServiceTest {
         var notification = notificationCapture.getValue();
 
         CharSequence contentText = notification.extras.getCharSequence(Notification.EXTRA_TEXT);
-        String expectedFallback =
-                mContext.getString(com.android.settings.R.string.audio_streams_listening_now);
-        assertThat(contentText.toString()).isEqualTo(expectedFallback);
+        assertThat(contentText).isNotNull();
+        assertThat(contentText.toString()).isEqualTo("Listening now");
     }
 
     @Test
@@ -397,6 +397,38 @@ public class AudioStreamMediaServiceTest {
         assertThat(device1ToSelectedChannel).isEqualTo(new HashSet<>(List.of(2)));
         verify(mAudioStreamMediaService, never()).stopSelf();
         verify(mNotificationManager).notify(anyInt(), any());
+    }
+
+    @Test
+    public void onStartCommand_updateProgramInfo() {
+        mAudioStreamMediaService.onCreate();
+        when(mAudioStreamsHelper.getProgramInfo(anyInt())).thenReturn(null);
+
+        Intent intent1 = new Intent();
+        intent1.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(mDevice, 1, 1, "Initial Program Info", STREAMING,
+                        new HashSet<>(List.of(1))));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        Intent intent2 = new Intent();
+        intent2.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(mDevice, 1, 1, "Updated Program Info", STREAMING,
+                        new HashSet<>(List.of(1))));
+
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(1);
+        when(metadata.getBroadcastName()).thenReturn("My Broadcast Name");
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        mAudioStreamMediaService.onStartCommand(intent2, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<Notification> notificationCapture =
+                ArgumentCaptor.forClass(Notification.class);
+        verify(mNotificationManager).notify(anyInt(), notificationCapture.capture());
+        Notification notification = notificationCapture.getValue();
+
+        CharSequence contentText = notification.extras.getCharSequence(Notification.EXTRA_TEXT);
+        assertThat(contentText.toString()).isEqualTo("Updated Program Info");
     }
 
     @Test

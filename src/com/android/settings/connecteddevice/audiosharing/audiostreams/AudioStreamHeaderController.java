@@ -22,6 +22,7 @@ import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssista
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.getLocalSourceState;
 
 import android.bluetooth.BluetoothDevice;
+import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastAssistant;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.content.Context;
@@ -89,10 +90,10 @@ public class AudioStreamHeaderController extends BasePreferenceController
                     super.onReceiveStateChanged(sink, sourceId, state);
                     var localSourceState = getLocalSourceState(state);
                     if (localSourceState == STREAMING) {
-                        updateSummary();
+                        updateSummary(state);
                     } else if (mHysteresisModeFixAvailable && localSourceState == PAUSED) {
                         // if source paused, only update the summary
-                        updateSummary();
+                        updateSummary(state);
                     }
                 }
             };
@@ -152,13 +153,29 @@ public class AudioStreamHeaderController extends BasePreferenceController
     }
 
     private void updateSummary() {
+        updateSummary(null);
+    }
+
+    private void updateSummary(@Nullable BluetoothLeBroadcastReceiveState state) {
         var unused =
                 ThreadUtils.postOnBackgroundThread(
                         () -> {
-                            var sourceState = mAudioStreamsHelper.getConnectedBroadcastIdAndState(
-                                    mHysteresisModeFixAvailable).get(mBroadcastId);
+                            var sourceState = state != null
+                                    ? getLocalSourceState(state)
+                                    : mAudioStreamsHelper.getConnectedBroadcastIdAndState(
+                                            mHysteresisModeFixAvailable).get(mBroadcastId);
 
-                            String programInfo = mAudioStreamsHelper.getProgramInfo(mBroadcastId);
+                            String programInfo = null;
+                            if (state != null) {
+                                programInfo = state.getSubgroupMetadata().stream()
+                                        .map(BluetoothLeAudioContentMetadata::getProgramInfo)
+                                        .filter(i -> i != null && !i.isEmpty())
+                                        .findFirst()
+                                        .orElse(null);
+                            }
+                            if (programInfo == null) {
+                                programInfo = mAudioStreamsHelper.getProgramInfo(mBroadcastId);
+                            }
 
                             var latestSummary = getLatestSummary(sourceState, programInfo);
                             ThreadUtils.postOnMainThread(

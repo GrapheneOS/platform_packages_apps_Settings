@@ -36,6 +36,7 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyBoolean;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.mock;
@@ -503,6 +504,49 @@ public class AudioStreamsProgressCategoryControllerTest {
         assertThat(preferences.get(1).getAudioStreamBroadcastId())
                 .isEqualTo(ALREADY_CONNECTED_BROADCAST_ID);
         assertThat(states.get(1)).isEqualTo(SOURCE_ADDED);
+    }
+
+    @Test
+    public void testHandleSourceStreaming_updateProgramInfo() {
+        // Setup a device
+        ShadowAudioStreamsHelper.setCachedBluetoothDeviceInSharingOrLeConnected(mDevice);
+
+        // Setup initial source streaming
+        BluetoothLeBroadcastReceiveState connected =
+                createConnectedMock(ALREADY_CONNECTED_BROADCAST_ID);
+        List<BluetoothLeBroadcastReceiveState> list = new ArrayList<>();
+        var data = mock(BluetoothLeAudioContentMetadata.class);
+        when(connected.getSubgroupMetadata()).thenReturn(ImmutableList.of(data));
+        when(data.getProgramInfo()).thenReturn("Initial Program Info");
+        list.add(connected);
+        when(mAudioStreamsHelper.getAllSourcesByDevice()).thenReturn(Map.of(mSourceDevice, list));
+        when(mAudioStreamsHelper.getProgramInfo(ALREADY_CONNECTED_BROADCAST_ID))
+                .thenReturn("Different Info");
+        when(mDevice.getDevice()).thenReturn(mSourceDevice);
+
+        mController.displayPreference(mScreen);
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Verify first preference created with state SOURCE_ADDED
+        ArgumentCaptor<AudioStreamPreference> preferenceCaptor =
+                ArgumentCaptor.forClass(AudioStreamPreference.class);
+        verify(mController).moveToState(preferenceCaptor.capture(), eq(SOURCE_ADDED));
+        var preference = preferenceCaptor.getValue();
+        assertThat(preference).isNotNull();
+
+        // Now simulate an update with new program info
+        BluetoothLeBroadcastReceiveState updated =
+                createConnectedMock(ALREADY_CONNECTED_BROADCAST_ID);
+        var updatedData = mock(BluetoothLeAudioContentMetadata.class);
+        when(updated.getSubgroupMetadata()).thenReturn(ImmutableList.of(updatedData));
+        when(updatedData.getProgramInfo()).thenReturn("Updated Program Info");
+
+        mController.handleSourceStreaming(mSourceDevice, updated);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Verify that preference summary was updated
+        assertThat(preference.getSummary().toString()).isEqualTo("Updated Program Info");
     }
 
     @Test
