@@ -16,6 +16,7 @@
 
 package com.android.settings.security;
 
+import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
@@ -30,6 +31,7 @@ import androidx.annotation.VisibleForTesting;
 import androidx.preference.PreferenceCategory;
 
 import com.android.settings.R;
+import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.network.telephony.ConvertToEsimPreferenceController;
 
 import java.util.List;
@@ -38,7 +40,7 @@ import java.util.List;
  * Fragment for showing the PrimarySwitchPreference toggle for toggling SIM protection (in general)
  * on/off.
  */
-public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
+public class ProtectSimPrimaryScreenFragment extends DashboardFragment {
 
     private static final String TAG = "ProtectSimPrimaryFrag";
 
@@ -50,6 +52,16 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
     // for a given slot, to handle manual and automatic PIN management modes.
     private List<SimPinProtectionToggleController> mControllers;
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
+
+    @Override
+    protected String getLogTag() {
+        return TAG;
+    }
+
+    @Override
+    public int getMetricsCategory() {
+        return SettingsEnums.AUTOMATIC_SIM_PIN_MANAGEMENT;
+    }
 
     @Override
     public void onAttach(Context context) {
@@ -100,6 +112,10 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
+        for (SimPinProtectionToggleController controller : mControllers) {
+            controller.setupObservers(getViewLifecycleOwner());
+        }
+
         for (ChangeSimPinPreferenceController controller : mChangePinControllers) {
             controller.setupObservers(getViewLifecycleOwner());
         }
@@ -113,20 +129,14 @@ public class ProtectSimPrimaryScreenFragment extends BaseSimPinFragment {
     @Override
     public void onSaveInstanceState(@NonNull Bundle outState) {
         super.onSaveInstanceState(outState);
-        for (SimPinProtectionToggleController controller : mControllers) {
-            if (controller.isAvailable()) {
-                controller.storeEnrollmentState(outState);
-            }
-        }
     }
 
     @Override
     public void onCreate(Bundle bundle) {
         super.onCreate(bundle);
+
         for (SimPinProtectionToggleController controller : mControllers) {
-            if (controller.isAvailable()) {
-                controller.loadEnrollmentState(bundle);
-            }
+            controller.obtainViewModel();
         }
 
         for (ChangeSimPinPreferenceController controller : mChangePinControllers) {

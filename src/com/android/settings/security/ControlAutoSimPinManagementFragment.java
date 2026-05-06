@@ -16,6 +16,7 @@
 
 package com.android.settings.security;
 
+import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.View;
@@ -24,6 +25,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import com.android.settings.R;
+import com.android.settings.dashboard.DashboardFragment;
 
 /**
  * Fragment for SIM PIN management features (starting with automatic SIM PIN management, manual SIM
@@ -31,7 +33,19 @@ import com.android.settings.R;
  *
  * <p>This is the container fragment for showing the automatically-generated SIM PIN.
  */
-public class ControlAutoSimPinManagementFragment extends BaseSimPinFragment {
+public class ControlAutoSimPinManagementFragment extends DashboardFragment {
+
+    private static final String TAG = "ControlAutoSimPinFrag";
+
+    @Override
+    protected String getLogTag() {
+        return TAG;
+    }
+
+    @Override
+    public int getMetricsCategory() {
+        return SettingsEnums.AUTOMATIC_SIM_PIN_MANAGEMENT;
+    }
 
     @Override
     public void onAttach(Context context) {

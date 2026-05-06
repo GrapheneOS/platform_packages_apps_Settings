@@ -26,7 +26,6 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
-import androidx.fragment.app.Fragment;
 
 import com.android.settings.R;
 import com.android.settingslib.utils.StringUtil;
@@ -53,21 +52,8 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         super();
     }
 
-    // TODO: b/487265436 - replace the need for this entirely
-    public interface SimPinEntryListener {
-        /**
-         * Called when the user has entered a PIN and confirmed it.
-         *
-         * @param pin provided by the user.
-         */
-        void onPinEntered(String pin);
-
-        /** Called when the user has cancelled PIN entry. */
-        void onEntryCancelled();
-    }
-
     private static EnterSimPinDialogFragment createFragmentWithArgs(
-            int dialogTitleResource, int dialogMessageResource, @Nullable String requestKey) {
+            int dialogTitleResource, int dialogMessageResource, String requestKey) {
         return createFragmentWithArgs(
                 dialogTitleResource, dialogMessageResource, /* attemptsRemaining= */ 0, requestKey);
     }
@@ -91,49 +77,16 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     }
 
     /**
-     * Returns a dialog requesting the user to enter the current SIM PIN when the user starts the
-     * journey to protect the SIM with a PIN.
-     *
-     * @return a dialog instance.
-     */
-    static EnterSimPinDialogFragment newEnterCurrentPin() {
-        return createFragmentWithArgs(
-                R.string.provide_current_sim_pin_title, R.string.provide_current_sim_pin, null);
-    }
-
-    /**
      * Returns a dialog requesting the user to enter the current SIM PIN when the user initiates
      * turning off the manual SIM PIN protection.
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOff() {
+    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOff(String requestKey) {
         return createFragmentWithArgs(
-                R.string.turn_off_manual_sim_pin_title, R.string.provide_current_sim_pin, null);
-    }
-
-    /**
-     * Same as {@code newEnterCurrentPin} but with a hint about the correct format of the PIN.
-     *
-     * @return a dialog instance.
-     */
-    static EnterSimPinDialogFragment newEnterCurrentPinWithHint() {
-        return createFragmentWithArgs(
-                R.string.provide_current_sim_pin_title, R.string.sim_invalid_pin_hint, null);
-    }
-
-    /**
-     * Returns a dialog requesting the user to enter the current SIM PIN when the user has already
-     * tried entering a PIN but the PIN provided is wrong.
-     *
-     * @return a dialog instance.
-     */
-    static EnterSimPinDialogFragment newEnterCurrentPin(int numAttemptsRemaining) {
-        return createFragmentWithArgs(
-                R.string.provide_current_sim_pin_title,
-                R.string.enter_current_sim_pin_after_mismatch,
-                numAttemptsRemaining,
-                null);
+                R.string.turn_off_manual_sim_pin_title,
+                R.string.provide_current_sim_pin,
+                requestKey);
     }
 
     /**
@@ -299,15 +252,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         invokeCancelCallback();
     }
 
-    @Nullable
-    private SimPinEntryListener getPinEntryListener() {
-        Fragment parent = getParentFragment();
-        if (parent == null || !(parent instanceof SimPinEntryListener)) {
-            return null;
-        }
-        return (SimPinEntryListener) parent;
-    }
-
     private boolean sendFragmentResult(Bundle result) {
         Bundle args = getArguments();
         if (args == null) {
@@ -331,16 +275,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         result.putString(BUNDLE_KEY_PIN, pin);
 
         if (!sendFragmentResult(result)) {
-            // TODO: b/487265436 - remove this block entirely once fully migrated
-            SimPinEntryListener listener = getPinEntryListener();
-            if (listener != null) {
-                listener.onPinEntered(pin);
-            } else {
-                Log.w(
-                        TAG,
-                        "No parent listener and no request key provided; entered PIN will have no"
-                                + " impact.");
-            }
+            Log.w(TAG, "No request key provided; entered PIN will have no impact.");
         }
 
         dismiss();
@@ -350,14 +285,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         Bundle result = new Bundle();
         result.putBoolean(BUNDLE_KEY_CANCELLED, true);
 
-        if (!sendFragmentResult(result)) {
-            // TODO: b/487265436 - remove this block entirely once fully migrated
-            SimPinEntryListener listener = getPinEntryListener();
-            if (listener != null) {
-                listener.onEntryCancelled();
-            }
-        }
-
+        sendFragmentResult(result);
         dismiss();
     }
 }

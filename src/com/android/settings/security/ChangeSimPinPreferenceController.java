@@ -35,6 +35,7 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
+import com.android.settings.dashboard.DashboardFragment;
 
 /**
  * Controller for changing the SIM card's PIN when it's managed by the user. This controller can be
@@ -60,7 +61,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     private String mRequestKey;
 
     @Nullable private Preference mPreference;
-    @Nullable private BaseSimPinFragment mFragment;
+    @Nullable private DashboardFragment mFragment;
     @Nullable private ChangeSimPinViewModel mViewModel;
 
     public ChangeSimPinPreferenceController(
@@ -79,7 +80,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     }
 
     /** Initializes the controller with the sim slot and the parent fragment. */
-    public void init(int slotIndex, BaseSimPinFragment fragment) {
+    public void init(int slotIndex, DashboardFragment fragment) {
         mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
         mRequestKey = getClass().getSimpleName() + "_" + getPreferenceKey() + "_" + slotIndex;

@@ -16,134 +16,227 @@
 
 package com.android.settings.security;
 
+import static com.google.common.base.Preconditions.checkNotNull;
+
 import android.app.KeyguardManager;
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
 import android.os.Bundle;
-import android.os.OutcomeReceiver;
 import android.security.Flags;
-import android.telephony.PinResult;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
-import android.telephony.TelephonyManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+import androidx.lifecycle.LifecycleOwner;
+import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.PreferenceScreen;
 import androidx.preference.SwitchPreferenceCompat;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
+import com.android.settings.dashboard.DashboardFragment;
 import com.android.settingslib.PrimarySwitchPreference;
-
-import com.google.common.util.concurrent.FutureCallback;
-import com.google.common.util.concurrent.Futures;
-import com.google.common.util.concurrent.ListenableFuture;
 
 /**
  * Controller for the SIM card protection preference (automatic and manual PIN management).
  *
- * It is responsible for enabling/disabling the preference (whether the SIM PIN is manually
- * or automatically managed), triggering the authentication dialog for enrollment/unenrollment and
+ * <p>It is responsible for enabling/disabling the preference (whether the SIM PIN is manually or
+ * automatically managed), triggering the authentication dialog for enrollment/unenrollment and
  * reporting the correct status for the toggle.
  */
-public class SimPinProtectionToggleController extends TogglePreferenceController implements
-        EnterSimPinDialogFragment.SimPinEntryListener {
+public class SimPinProtectionToggleController extends TogglePreferenceController {
     private static final String TAG = "AutoManagedSimPin";
     private static final String MANUAL_PIN_ONLY_KEY = "sim_pin_manual_management_only_toggle";
     private static final String AUTO_PIN_KEY = "sim_pin_auto_management_toggle";
+
     private KeyguardManager mKeyguardManager;
-
-    public enum EnrollmentState {
-        ENROLL_TO_MANUAL_PIN_MANAGEMENT(0),
-        ENROLL_TO_AUTOMATIC_PIN_MANAGEMENT(1),
-        UNENROLL_FROM_MANUAL_PIN_MANAGEMENT(2);
-
-        /** Bundle extra key for the enum value. */
-        public static final String EXTRA_ENROLLMENT_STATE_VALUE = "enrollment_state_value";
-        private final int mIntValue;
-
-        EnrollmentState(int intValue) {
-            this.mIntValue = intValue;
-        }
-
-        public int getIntValue() {
-            return mIntValue;
-        }
-
-        /**
-         * Creates an enrollment state from a bundle.
-         * @param args bundle with state.
-         * @return EnrollmentState created from the int stored in the bundle.
-         */
-        @NonNull
-        public static EnrollmentState fromBundle(@Nullable Bundle args) {
-            if (args == null) {
-                return ENROLL_TO_MANUAL_PIN_MANAGEMENT;
-            }
-            int value = args.getInt(EXTRA_ENROLLMENT_STATE_VALUE,
-                    ENROLL_TO_MANUAL_PIN_MANAGEMENT.mIntValue);
-            return fromIntValue(value);
-        }
-
-        private static EnrollmentState fromIntValue(int value) {
-            for (EnrollmentState entry : EnrollmentState.values()) {
-                if (entry.mIntValue == value) {
-                    return entry;
-                }
-            }
-            return ENROLL_TO_MANUAL_PIN_MANAGEMENT;
-        }
-
-        /**
-         * Stores the enum in the bundle.
-         * @param bundle to store the enum in.
-         */
-        public void storeState(@NonNull Bundle bundle) {
-            bundle.putInt(EXTRA_ENROLLMENT_STATE_VALUE, this.mIntValue);
-        }
-    }
-
-    private TelephonyManager mTelephonyManager;
     private SubscriptionManager mSubscriptionManager;
 
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
-    private EnrollmentState mEnrollmentState;
+    @Nullable private String mRequestKey;
 
     // Used when android.security.Flags.enableAutoSimPinUi() is false.
-    @Nullable
-    private SwitchPreferenceCompat mSwitchPreference = null;
+    @Nullable private SwitchPreferenceCompat mSwitchPreference = null;
 
     // Used when android.security.Flags.enableAutoSimPinUi() is true.
-    @Nullable
-    private PrimarySwitchPreference mPrimarySwitchPreference = null;
-    @Nullable
-    private BaseSimPinFragment mFragment;
+    @Nullable private PrimarySwitchPreference mPrimarySwitchPreference = null;
+    @Nullable private DashboardFragment mFragment;
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
+    @Nullable private SimPinToggleViewModel mViewModel;
 
-    public SimPinProtectionToggleController(@NonNull Context context,
-            @NonNull String preferenceKey) {
+    public SimPinProtectionToggleController(
+            @NonNull Context context, @NonNull String preferenceKey) {
         this(context, preferenceKey, new AutoManagedSimPinHelper(context));
     }
 
     @VisibleForTesting
-    public SimPinProtectionToggleController(@NonNull Context context,
-            @NonNull String preferenceKey, AutoManagedSimPinHelper autoManagedSimPinHelper) {
+    public SimPinProtectionToggleController(
+            @NonNull Context context,
+            @NonNull String preferenceKey,
+            AutoManagedSimPinHelper autoManagedSimPinHelper) {
         super(context, preferenceKey);
-        mTelephonyManager = context.getSystemService(TelephonyManager.class);
         mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
         mAutoManagedSimPinHelper = autoManagedSimPinHelper;
         mKeyguardManager = mContext.getSystemService(KeyguardManager.class);
+    }
 
-        mEnrollmentState = EnrollmentState.ENROLL_TO_AUTOMATIC_PIN_MANAGEMENT;
+    /** Initializes the controller with the sim slot and the parent fragment. */
+    public void init(int slotIndex, DashboardFragment fragment) {
+        mFragment = fragment;
+        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
+        mRequestKey = getClass().getSimpleName() + "_" + getPreferenceKey() + "_" + slotIndex;
+    }
+
+    /** Obtains the view model for use, recommended to be called during onCreate. */
+    public void obtainViewModel() {
+        if (mFragment != null && mRequestKey != null) {
+            mViewModel =
+                    new ViewModelProvider(mFragment).get(mRequestKey, SimPinToggleViewModel.class);
+        }
+    }
+
+    @VisibleForTesting
+    public void setViewModelForTesting(SimPinToggleViewModel viewModel) {
+        mViewModel = viewModel;
+    }
+
+    /** Attaches observers to the ViewModel state. Called from the Fragment's onViewCreated. */
+    public void setupObservers(LifecycleOwner viewLifecycleOwner) {
+        if (mViewModel == null) {
+            return;
+        }
+
+        mViewModel.getUiActionRequest().observe(viewLifecycleOwner, this::handleUiAction);
+        mViewModel.getFlowResult().observe(viewLifecycleOwner, this::handleFlowResult);
+
+        if (mFragment != null && mRequestKey != null) {
+            mFragment
+                    .getChildFragmentManager()
+                    .setFragmentResultListener(
+                            mRequestKey, viewLifecycleOwner, this::handlePinEntryFragmentResult);
+        }
+    }
+
+    private void handlePinEntryFragmentResult(String requestKey, Bundle bundle) {
+        if (mViewModel == null) {
+            return;
+        }
+
+        if (bundle.getBoolean(EnterSimPinDialogFragment.BUNDLE_KEY_CANCELLED, false)) {
+            mViewModel.handleEntryCancelled();
+        } else if (bundle.containsKey(EnterSimPinDialogFragment.BUNDLE_KEY_PIN)) {
+            String pin = bundle.getString(EnterSimPinDialogFragment.BUNDLE_KEY_PIN);
+            mViewModel.handlePinEntered(pin);
+        }
+    }
+
+    private void handleUiAction(@Nullable SimPinViewModelEvent<ActionRequest> event) {
+        if (event == null || mViewModel == null) {
+            return;
+        }
+
+        ActionRequest request = event.getContentIfNotHandled();
+        if (request == null) {
+            return;
+        }
+
+        switch (request) {
+            case ActionRequest.PromptBiometrics promptBiometrics -> showAuthenticationDialog();
+            case ActionRequest.ShowPinDialog showPinDialog -> handleShowPinDialogRequest();
+            case ActionRequest.ShowInvalidPinFormatDialog showInvalidPinFormatDialog ->
+                    showPinEntryDialog(
+                            EnterSimPinDialogFragment.newEnterCurrentPinWithHint(
+                                    checkNotNull(mRequestKey)));
+            case ActionRequest.ShowIncorrectPinDialog incorrectPinReq ->
+                    showPinEntryDialog(
+                            EnterSimPinDialogFragment.newEnterCurrentPin(
+                                    incorrectPinReq.getAttemptsRemaining(),
+                                    checkNotNull(mRequestKey)));
+            case ActionRequest.ShowGeneratedPin generatedReq ->
+                    showGeneratedPinDialog(generatedReq.getGeneratedPin());
+            default -> Log.e(TAG, "Unknown action request received");
+        }
+    }
+
+    private void handleShowPinDialogRequest() {
+        if (mViewModel == null) {
+            return;
+        }
+
+        EnterSimPinDialogFragment df =
+                mViewModel.getActiveFlow() == SimPinToggleViewModel.ToggleFlow.TURNING_OFF_MANUAL
+                        ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOff(mRequestKey)
+                        : EnterSimPinDialogFragment.newEnterCurrentPin(mRequestKey);
+        showPinEntryDialog(df);
+    }
+
+    private void handleFlowResult(
+            @Nullable SimPinViewModelEvent<SimPinToggleViewModel.ToggleFlowResult> event) {
+        if (event == null || mViewModel == null) {
+            return;
+        }
+
+        SimPinToggleViewModel.ToggleFlowResult result = event.getContentIfNotHandled();
+        if (result == null) {
+            return;
+        }
+
+        if (result.resultCode() == SimPinToggleViewModel.ResultCode.CANCELLED) {
+            setPreferenceState(isChecked(), getSummary());
+            return;
+        }
+
+        boolean success = result.resultCode() == SimPinToggleViewModel.ResultCode.SUCCESS;
+        switch (result.flow()) {
+            case TURNING_ON_MANUAL -> {
+                if (success) {
+                    setPreferenceState(
+                            true,
+                            mContext.getResources()
+                                    .getString(R.string.sim_protection_mode_manually_managed));
+                } else {
+                    setPreferenceState(
+                            false,
+                            mContext.getResources().getString(R.string.sim_pin_enable_failed));
+                }
+            }
+            case TURNING_OFF_MANUAL -> {
+                if (success) {
+                    setPreferenceState(
+                            false,
+                            mContext.getResources()
+                                    .getString(R.string.sim_choose_protection_mode_title));
+                } else {
+                    setPreferenceState(
+                            true,
+                            mContext.getResources().getString(R.string.sim_pin_disable_failed));
+                }
+            }
+            case TURNING_ON_AUTOMATIC -> {
+                if (success) {
+                    setPreferenceState(true);
+                } else {
+                    setPreferenceState(false, mContext.getString(R.string.sim_enrollment_failed));
+                }
+            }
+            case TURNING_OFF_AUTOMATIC -> {
+                if (success) {
+                    setPreferenceState(false);
+                } else {
+                    setPreferenceState(true, getSummary());
+                }
+            }
+            default -> Log.e(TAG, "Unknown flow specified in flow result");
+        }
     }
 
     @Override
     public boolean isChecked() {
-        boolean isPlatformManaged = mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
-                mSubId);
+        boolean isPlatformManaged =
+                mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(mSubId);
         boolean isIccLockEnabled = mAutoManagedSimPinHelper.isIccLockEnabled(mSubId);
 
         return isPlatformManaged || isIccLockEnabled;
@@ -151,6 +244,10 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
     @Override
     public boolean setChecked(boolean isChecked) {
+        if (mViewModel == null) {
+            return false;
+        }
+
         if (isChecked) {
             enableManualOrAutomaticSimPin();
         } else {
@@ -162,37 +259,44 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         return true;
     }
 
+    private void enableManualOrAutomaticSimPin() {
+        if (mViewModel == null) {
+            return;
+        }
+
+        boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
+        boolean useAuto =
+                isDeviceSecure() && !isEmbedded() && Flags.enableAutoSimPinUi() && isAutoPinAllowed;
+
+        if (useAuto) {
+            Log.i(TAG, "Enrolling into automatic PIN management.");
+        } else {
+            Log.i(TAG, "Enrolling into manual PIN management.");
+        }
+        mViewModel.startToggleOnFlow(mSubId, useAuto);
+    }
+
     private void disableManualOrAutomaticSimPin() {
+        if (mViewModel == null) {
+            return;
+        }
+
         if (mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(mSubId)) {
-            showAuthenticationDialogSimUnenrollment(
-                    mTelephonyManager.createForSubscriptionId(mSubId));
+            mViewModel.startToggleOffFlow(mSubId, /* isAuto= */ true);
         } else if (mAutoManagedSimPinHelper.isIccLockEnabled(mSubId)) {
-            mEnrollmentState = EnrollmentState.UNENROLL_FROM_MANUAL_PIN_MANAGEMENT;
-            showPinEntryDialog();
+            mViewModel.startToggleOffFlow(mSubId, /* isAuto= */ false);
         } else {
             Log.e(TAG, "Error: SIM PIN not automatically or manually managed.");
         }
     }
 
-    private void enableManualOrAutomaticSimPin() {
-        boolean isEmbeddedSim = false;
-
-        if (mSubscriptionManager.isValidSubscriptionId(mSubId)) {
-            SubscriptionInfo subInfo = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
-            isEmbeddedSim = subInfo != null && subInfo.isEmbedded();
+    private boolean isEmbedded() {
+        if (!SubscriptionManager.isValidSubscriptionId(mSubId)) {
+            return false;
         }
-        boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
 
-        if (isDeviceSecure() && !isEmbeddedSim && Flags.enableAutoSimPinUi()
-                && isAutoPinAllowed) {
-            mEnrollmentState = EnrollmentState.ENROLL_TO_AUTOMATIC_PIN_MANAGEMENT;
-            Log.i(TAG, "Enrolling into automatic PIN management.");
-            showAuthenticationDialogSimEnrollment();
-        } else {
-            Log.i(TAG, "Enrolling into manual PIN management.");
-            mEnrollmentState = EnrollmentState.ENROLL_TO_MANUAL_PIN_MANAGEMENT;
-            showPinEntryDialog();
-        }
+        SubscriptionInfo subInfo = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
+        return subInfo != null && subInfo.isEmbedded();
     }
 
     @Override
@@ -206,8 +310,7 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             return CONDITIONALLY_UNAVAILABLE;
         }
 
-        boolean isAutoPinAllowed =
-                mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
+        boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
 
         // Manual PIN management only available: Show this preference as available but not
         // the other one.
@@ -219,7 +322,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         // Automatic PIN management as well as manual PIN management: Show this preference as
         // available but not the other one.
         if (getPreferenceKey().startsWith(AUTO_PIN_KEY)
-                && Flags.enableAutoSimPinUi() && isAutoPinAllowed) {
+                && Flags.enableAutoSimPinUi()
+                && isAutoPinAllowed) {
             return AVAILABLE;
         }
 
@@ -267,53 +371,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         setPreferenceSummary(getSummary());
     }
 
-    /**
-     * Stores the current enrollment state in the bundle.
-     */
-    void storeEnrollmentState(@NonNull Bundle bundle) {
-        mEnrollmentState.storeState(bundle);
-    }
-
-    /**
-     * Sets the enrollment state (in case of instance restore).
-     * @param bundle the bundle to load the state from.
-     */
-    void loadEnrollmentState(@Nullable Bundle bundle) {
-        mEnrollmentState = EnrollmentState.fromBundle(bundle);
-    }
-
     private boolean isDeviceSecure() {
         return mKeyguardManager != null ? mKeyguardManager.isDeviceSecure() : false;
-    }
-
-    /** Initializes the controller with the sim slot and the parent fragment. */
-    public void init(int slotIndex, BaseSimPinFragment fragment) {
-        mFragment = fragment;
-        mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
-    }
-
-    private class EnrollmentResultReceiver implements
-            OutcomeReceiver<String, TelephonyManager.SimAutoPinManagementException> {
-
-        @Override
-        public void onResult(String generatedPin) {
-            setPreferenceState(true);
-
-            DisplaySimPinDialogFragment df = DisplaySimPinDialogFragment.newInstance(true,
-                    generatedPin);
-
-            if (mFragment != null) {
-                df.showNow(mFragment.getChildFragmentManager(), "PinShow");
-            }
-        }
-
-        @Override
-        public void onError(
-                @NonNull TelephonyManager.SimAutoPinManagementException error) {
-            OutcomeReceiver.super.onError(error);
-            Log.w(TAG, "Error enrolling: " + error.getErrorCode());
-            setPreferenceState(false, mContext.getString(R.string.sim_enrollment_failed));
-        }
     }
 
     private void setPreferenceSummary(CharSequence summary) {
@@ -342,170 +401,42 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         }
     }
 
-    private class UnenrollmentResultReceiver implements
-            OutcomeReceiver<Void, TelephonyManager.SimAutoPinManagementException> {
-        @Override
-        public void onResult(Void result) {
-            setPreferenceState(false);
-            Log.d(TAG, "Unenrollment successful.");
-        }
-
-        @Override
-        public void onError(
-                @NonNull TelephonyManager.SimAutoPinManagementException error) {
-            OutcomeReceiver.super.onError(error);
-            setPreferenceState(true);
-            Log.w(TAG, "Error unenrolling: " + error.getErrorCode());
-        }
-    }
-
-    private void showPinEntryDialog(int attemptsRemaining) {
-        showPinEntryDialog(EnterSimPinDialogFragment.newEnterCurrentPin(attemptsRemaining));
-    }
-
-    private void showPinEntryDialog() {
-        EnterSimPinDialogFragment df;
-
-        if (mEnrollmentState == EnrollmentState.UNENROLL_FROM_MANUAL_PIN_MANAGEMENT) {
-            df = EnterSimPinDialogFragment.newEnterCurrentPinToTurnOff();
-        } else {
-            df = EnterSimPinDialogFragment.newEnterCurrentPin();
-        }
-        showPinEntryDialog(df);
-    }
-
     private void showPinEntryDialog(EnterSimPinDialogFragment df) {
         if (mFragment != null) {
-            mFragment.setCurrentListener(this);
             df.showNow(mFragment.getChildFragmentManager(), "CurrentPin");
         }
     }
 
-    /**
-     * To be called by the SIM PIN entry dialog to proceed with enrollment after the user
-     * has provided the PIN.
-     *
-     * @param pin The current SIM PIN as provided by the user.
-     */
-    @Override
-    public void onPinEntered(String pin) {
-        switch (mEnrollmentState) {
-            case ENROLL_TO_MANUAL_PIN_MANAGEMENT -> {
-                Log.d(TAG, "Enrolling into manual PIN management mode.");
-
-                ListenableFuture<PinResult> future = mAutoManagedSimPinHelper.setIccLockState(
-                        pin, /* enabled= */ true, mSubId);
-                Futures.addCallback(future, new FutureCallback<PinResult>() {
-                    @Override
-                    public void onSuccess(PinResult result) {
-                        boolean success = result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS;
-                        int summaryResId;
-                        if (success) {
-                            summaryResId = R.string.sim_protection_mode_manually_managed;
-                        } else {
-                            summaryResId = R.string.sim_pin_enable_failed;
-                        }
-
-                        setPreferenceState(success,
-                                mContext.getResources().getString(summaryResId));
-                        if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT
-                                && result.getAttemptsRemaining() > 0) {
-                            showPinEntryDialog(result.getAttemptsRemaining());
-                        }
-                    }
-
-                    @Override
-                    public void onFailure(Throwable t) {
-                        setPreferenceState(false,
-                                mContext.getResources().getString(R.string.sim_pin_enable_failed));
-                    }
-                }, mContext.getMainExecutor());
-            }
-            case ENROLL_TO_AUTOMATIC_PIN_MANAGEMENT -> {
-                Log.d(TAG, "Enrolling into automatic PIN management mode.");
-                TelephonyManager tm = mTelephonyManager.createForSubscriptionId(mSubId);
-                tm.enrollSimInAutoPinManagement(pin, mContext.getMainExecutor(),
-                        new EnrollmentResultReceiver());
-            }
-            case UNENROLL_FROM_MANUAL_PIN_MANAGEMENT -> {
-                Log.d(TAG, "Unenrolling from manual PIN management mode.");
-
-                ListenableFuture<PinResult> future = mAutoManagedSimPinHelper.setIccLockState(
-                        pin, /* enabled= */ false, mSubId);
-                Futures.addCallback(future, new FutureCallback<PinResult>() {
-                    @Override
-                    public void onSuccess(PinResult result) {
-                        boolean success = result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS;
-                        int summaryResId;
-                        if (success) {
-                            summaryResId = R.string.sim_choose_protection_mode_title;
-                        } else {
-                            summaryResId = R.string.sim_pin_disable_failed;
-                        }
-
-                        setPreferenceState(!success,
-                                mContext.getResources().getString(summaryResId));
-                        if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT
-                                && result.getAttemptsRemaining() > 0) {
-                            showPinEntryDialog(result.getAttemptsRemaining());
-                        }
-                    }
-
-                    @Override
-                    public void onFailure(Throwable t) {
-                        setPreferenceState(true,
-                                mContext.getResources().getString(R.string.sim_pin_disable_failed));
-                        Log.w(TAG, "Failure to set ICC lock state: " + t.getMessage());
-                    }
-                }, mContext.getMainExecutor());
-            }
+    private void showGeneratedPinDialog(String generatedPin) {
+        if (mFragment != null && generatedPin != null) {
+            DisplaySimPinDialogFragment df =
+                    DisplaySimPinDialogFragment.newInstance(true, generatedPin);
+            df.showNow(mFragment.getChildFragmentManager(), "PinShow");
         }
     }
 
-    /**
-     * To be called by the SIM PIN entry dialog when the user cancels the enrollment.
-     */
-    @Override
-    public void onEntryCancelled() {
-        setPreferenceState(isChecked());
-    }
-
-    private void showAuthenticationDialogSimEnrollment() {
+    private void showAuthenticationDialog() {
         final BiometricPrompt.AuthenticationCallback authenticationCallback =
                 new BiometricPrompt.AuthenticationCallback() {
                     @Override
                     public void onAuthenticationSucceeded(
                             BiometricPrompt.AuthenticationResult result) {
-                        showPinEntryDialog();
+                        if (mViewModel != null) {
+                            mViewModel.handleAuthenticationSuccess();
+                        }
                     }
 
                     @Override
                     public void onAuthenticationError(int errorCode, CharSequence errString) {
-                        Log.w(TAG, "Authentication error for enrolling, error code " + errorCode
-                                + " message: " + errString);
-                        setPreferenceState(false);
-                    }
-                };
-
-        mAutoManagedSimPinHelper.showAuthenticationPromptForCallback(authenticationCallback);
-    }
-
-    private void showAuthenticationDialogSimUnenrollment(TelephonyManager telephonyManager) {
-        final BiometricPrompt.AuthenticationCallback authenticationCallback =
-                new BiometricPrompt.AuthenticationCallback() {
-                    @Override
-                    public void onAuthenticationSucceeded(
-                            BiometricPrompt.AuthenticationResult result) {
-                        telephonyManager.unenrollSimFromAutoPinManagement(
-                                mContext.getMainExecutor(),
-                                new UnenrollmentResultReceiver());
-                    }
-
-                    @Override
-                    public void onAuthenticationError(int errorCode, CharSequence errString) {
-                        Log.w(TAG, "Authentication error for unenrollment, error code "
-                                + errorCode + " message: " + errString);
-                        setPreferenceState(false, getSummary());
+                        Log.w(
+                                TAG,
+                                "Authentication error, error code "
+                                        + errorCode
+                                        + " message: "
+                                        + errString);
+                        if (mViewModel != null) {
+                            mViewModel.handleAuthenticationError();
+                        }
                     }
                 };
 

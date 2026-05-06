@@ -1,0 +1,82 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.security;
+
+import androidx.annotation.NonNull;
+
+/**
+ * Base class representing a specific UI action requested by the ViewModel. Designed as a closed
+ * hierarchy to guarantee mutually exclusive, valid UI states.
+ */
+public abstract sealed class ActionRequest {
+
+    /** Action to prompt the user for biometric authentication. */
+    public static final class PromptBiometrics extends ActionRequest {}
+
+    /** Action to show the standard SIM PIN entry dialog. */
+    public static final class ShowPinDialog extends ActionRequest {}
+
+    /**
+     * Action to show the PIN entry dialog with a warning that the previously entered PIN failed
+     * format validation.
+     */
+    public static final class ShowInvalidPinFormatDialog extends ActionRequest {}
+
+    /**
+     * Action to show the PIN entry dialog with a warning that the entered PIN was incorrect,
+     * including the number of hardware attempts remaining.
+     */
+    public static final class ShowIncorrectPinDialog extends ActionRequest {
+        /** The number of unlock attempts remaining before the SIM is locked. */
+        private final int mAttemptsRemaining;
+
+        /**
+         * @param attemptsRemaining The number of attempts remaining before SIM lock.
+         */
+        public ShowIncorrectPinDialog(int attemptsRemaining) {
+            this.mAttemptsRemaining = attemptsRemaining;
+        }
+
+        /**
+         * @return The number of unlock attempts remaining before the SIM is locked.
+         */
+        public int getAttemptsRemaining() {
+            return mAttemptsRemaining;
+        }
+    }
+
+    /** Action to display a newly generated SIM PIN to the user. */
+    public static final class ShowGeneratedPin extends ActionRequest {
+        /** The automatically generated PIN. */
+        @NonNull private final String mGeneratedPin;
+
+        /**
+         * @param generatedPin The PIN string to display.
+         */
+        public ShowGeneratedPin(@NonNull String generatedPin) {
+            this.mGeneratedPin = generatedPin;
+        }
+
+        /**
+         * @return The automatically generated PIN.
+         */
+        @NonNull
+        public String getGeneratedPin() {
+            return mGeneratedPin;
+        }
+    }
+}

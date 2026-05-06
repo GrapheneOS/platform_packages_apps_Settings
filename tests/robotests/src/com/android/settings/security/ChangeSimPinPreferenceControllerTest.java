@@ -38,6 +38,8 @@ import androidx.lifecycle.ViewModelProvider;
 import androidx.lifecycle.ViewModelStore;
 import androidx.lifecycle.viewmodel.CreationExtras;
 
+import com.android.settings.dashboard.DashboardFragment;
+
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
@@ -56,7 +58,7 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
 
     @Mock private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
-    @Mock private BaseSimPinFragment mFragment;
+    @Mock private DashboardFragment mFragment;
 
     private ChangeSimPinPreferenceController mController;
 
