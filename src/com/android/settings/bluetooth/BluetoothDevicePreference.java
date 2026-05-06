@@ -95,6 +95,8 @@ public final class BluetoothDevicePreference extends GearPreference {
 
     private AlertDialog mDisconnectDialog;
     @Nullable private AlertDialog mBlockPairingDialog;
+    @Nullable private AlertDialog mPairingFailureDialog;
+    @Nullable private AlertDialog mConnectionFailureDialog;
     private String contentDescription = null;
     private boolean mHideSecondTarget = false;
     private boolean mIsCallbackRemoved = true;
@@ -209,6 +211,14 @@ public final class BluetoothDevicePreference extends GearPreference {
         if (mDisconnectDialog != null) {
             mDisconnectDialog.dismiss();
             mDisconnectDialog = null;
+        }
+        if (mPairingFailureDialog != null) {
+            mPairingFailureDialog.dismiss();
+            mPairingFailureDialog = null;
+        }
+        if (mConnectionFailureDialog != null) {
+            mConnectionFailureDialog.dismiss();
+            mConnectionFailureDialog = null;
         }
     }
 
@@ -358,6 +368,19 @@ public final class BluetoothDevicePreference extends GearPreference {
             // Show the alert dialog if pairing or connection fails.
             // Run this on main thread in order to make sure the dialog only appear once
             if (BluetoothUtils.isBluetoothDiagnosisAvailable(getContext())) {
+                if (mPairingFailureDialog != null
+                        && mPairingFailureDialog.isShowing()
+                        && !BluetoothUtils.showPairingFailure(mCachedDevice)) {
+                    mPairingFailureDialog.dismiss();
+                    mPairingFailureDialog = null;
+                }
+                if (mConnectionFailureDialog != null
+                        && mConnectionFailureDialog.isShowing()
+                        && !BluetoothUtils.showConnectionFailure(mCachedDevice)) {
+                    mConnectionFailureDialog.dismiss();
+                    mConnectionFailureDialog = null;
+                }
+
                 if (mCachedDevice.getBondFailureTimeMillis() != mLastBondingFailureTimeMillis
                         && BluetoothUtils.showPairingFailure(mCachedDevice)
                         && mItemView != null
@@ -375,7 +398,13 @@ public final class BluetoothDevicePreference extends GearPreference {
                                                         + mCachedDevice.getAddress()
                                                         + " at "
                                                         + mCachedDevice.getBondFailureTimeMillis());
-                                        getContext().getMainExecutor().execute(result::show);
+                                        getContext().getMainExecutor().execute(() -> {
+                                            if (mPairingFailureDialog != null) {
+                                                mPairingFailureDialog.dismiss();
+                                            }
+                                            mPairingFailureDialog = result;
+                                            mPairingFailureDialog.show();
+                                        });
                                     }
                                 }));
                 } else if (mCachedDevice.getConnectionFailureTimeMillis()
@@ -398,7 +427,13 @@ public final class BluetoothDevicePreference extends GearPreference {
                                                         + mCachedDevice
                                                                 .getConnectionFailureTimeMillis()
                                         );
-                                        getContext().getMainExecutor().execute(result::show);
+                                        getContext().getMainExecutor().execute(() -> {
+                                            if (mConnectionFailureDialog != null) {
+                                                mConnectionFailureDialog.dismiss();
+                                            }
+                                            mConnectionFailureDialog = result;
+                                            mConnectionFailureDialog.show();
+                                        });
                                     }
                                 }));
                 }
