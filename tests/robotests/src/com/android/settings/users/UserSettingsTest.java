@@ -340,6 +340,42 @@ public class UserSettingsTest {
     }
 
     @Test
+    public void testGetNonIndexableKeys_nonAdminUser_suppressesActionButtons() {
+        ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
+        givenUsers(getSecondaryUser(true));
+
+        List<String> niks = UserSettings.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeysFromXml(
+                mContext, com.android.settings.R.xml.user_settings, false);
+
+        assertThat(niks).containsAtLeast("user_add", "supervised_user_add", "guest_add",
+                "user_settings_add_users_when_locked", "add_users_from_signin",
+                "add_guests_from_signin", "enable_guest_calling", "guest_exit", "guest_reset",
+                "remove_guest_on_exit");
+    }
+
+    @Test
+    public void testGetNonIndexableKeys_adminUser_doesNotSuppressActionButtons() {
+        ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
+        givenUsers(getAdminUser(true));
+        when(mUserManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_SECONDARY))
+                .thenReturn(true);
+        when(mUserManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_GUEST))
+                .thenReturn(true);
+
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.string.config_supervisedUserCreationPackage, "test");
+
+        List<String> niks = UserSettings.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeysFromXml(
+                mContext, com.android.settings.R.xml.user_settings, false);
+
+        assertThat(niks).doesNotContain("user_add");
+        assertThat(niks).doesNotContain("guest_add");
+        assertThat(niks).doesNotContain("supervised_user_add");
+        assertThat(niks).doesNotContain("user_settings_add_users_when_locked");
+        assertThat(niks).containsAtLeast("guest_exit", "guest_reset", "remove_guest_on_exit");
+    }
+
+    @Test
     public void testAssignDefaultPhoto_hasDefaultUserIconSize() {
         doReturn(mUserManager).when(mContext).getSystemService(Context.USER_SERVICE);
         int size = 100;
@@ -853,6 +889,23 @@ public class UserSettingsTest {
         mFragment.updateUserList();
 
         verify(mAddGuestPreference).setVisible(false);
+    }
+
+    @Test
+    public void updateUserList_userIsNotGuest_shouldHideGuestPreferences() {
+        ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
+        mUserCapabilities.mIsGuest = false;
+        givenUsers(getAdminUser(true));
+
+        mFragment.updateUserList();
+
+        verify(mFragment.mGuestCategory).setVisible(false);
+        verify(mFragment.mGuestResetPreference).setVisible(false);
+        verify(mFragment.mGuestExitPreference).setVisible(false);
+
+        List<String> niks = UserSettings.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeysFromXml(
+                mContext, com.android.settings.R.xml.user_settings, false);
+        assertThat(niks).containsAtLeast("guest_exit", "guest_reset", "remove_guest_on_exit");
     }
 
     @Test

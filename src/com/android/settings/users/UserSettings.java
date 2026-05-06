@@ -2024,14 +2024,43 @@ public class UserSettings extends SettingsPreferenceFragment
                         boolean suppressAllPage) {
                     final List<String> niks = super.getNonIndexableKeysFromXml(context, xmlResId,
                             suppressAllPage);
-                    if (TextUtils.isEmpty(context.getString(
-                            com.android.internal.R.string.config_supervisedUserCreationPackage))) {
+                    final UserCapabilities userCaps = UserCapabilities.create(context);
+
+                    // Suppress 'Add' preferences if device is not provisioned
+                    if (!WizardManagerHelper.isDeviceProvisioned(context)) {
+                        niks.add(KEY_ADD_USER);
+                        niks.add(KEY_ADD_GUEST);
                         niks.add(KEY_ADD_SUPERVISED_USER);
+                    } else {
+                        // Suppress actions that are restricted by user capabilities
+                        if (!userCaps.mCanAddUser) {
+                            niks.add(KEY_ADD_USER);
+                        }
+                        if (!userCaps.mCanAddGuest) {
+                            niks.add(KEY_ADD_GUEST);
+                        }
+                        if (!userCaps.mCanAddUser || TextUtils.isEmpty(
+                                context.getString(com.android.internal.R.string
+                                        .config_supervisedUserCreationPackage))) {
+                            niks.add(KEY_ADD_SUPERVISED_USER);
+                        }
                     }
-                    AddUserWhenLockedPreferenceController controller =
-                            new AddUserWhenLockedPreferenceController(
-                                    context, KEY_ADD_USER_WHEN_LOCKED);
-                    controller.updateNonIndexableKeys(niks);
+                    // Suppress guest-only actions if we are NOT running under a Guest profile
+                    if (!userCaps.mIsGuest) {
+                        niks.add(KEY_GUEST_EXIT);
+                        niks.add(KEY_GUEST_RESET);
+                        niks.add(KEY_REMOVE_GUEST_ON_EXIT);
+                    }
+                    // Update controller search index suppression logic
+                    new AddUserWhenLockedPreferenceController(context, KEY_ADD_USER_WHEN_LOCKED)
+                            .updateNonIndexableKeys(niks);
+                    new AddUserFromSignInPreferenceController(context, KEY_ADD_USER_FROM_SIGNIN)
+                            .updateNonIndexableKeys(niks);
+                    new AddGuestFromSignInPreferenceController(context, KEY_ADD_GUEST_FROM_SIGNIN)
+                            .updateNonIndexableKeys(niks);
+                    new GuestTelephonyPreferenceController(context, KEY_ENABLE_GUEST_TELEPHONY)
+                            .updateNonIndexableKeys(niks);
+
                     new AutoSyncDataPreferenceController(context, null /* parent */)
                             .updateNonIndexableKeys(niks);
                     new AutoSyncPersonalDataPreferenceController(context, null /* parent */)
