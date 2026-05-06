@@ -62,12 +62,12 @@ class DeviceStateSetterAggregator(private val executors: List<DeviceStateExecuto
 
         return when (validResults.size) {
             0 -> throw IllegalStateException("No valid executor found for $appFunctionType")
-            // TODO: use commented logic once we properly implement setters in catalyst, at the
-            //  moment we're always returning a dummy result from catalyst so will cause an
-            //  exception if combined with any result from AndroidApiStateSetterExecutor implemented
-            //  by OEMs.
             1 -> validResults.first()
-            2 -> validResults.first { it.currentValue != "dummyValue" }
+            // TODO b/507415733: handle multiple executors gracefully
+            2 ->
+                validResults.find { it.isSuccessful }
+                    ?: validResults.find { it.failureReason != "Unsupported value type or value" }
+                    ?: validResults.first()
             else ->
                 throw IllegalStateException(
                     "Multiple executors found for" + "$appFunctionType" + "with params $params"
