@@ -75,6 +75,12 @@ public class SatelliteSettingFooterController extends TelephonyBasePreferenceCon
 
     @Override
     public int getAvailabilityStatus(int subId) {
+        SatelliteSettingsRepository repository =
+                FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                        .getSatelliteSettingsRepository();
+        if (!repository.isSatelliteHardwareSupported()) {
+            return UNSUPPORTED_ON_DEVICE;
+        }
         return AVAILABLE_UNSEARCHABLE;
     }
 
@@ -199,6 +205,11 @@ public class SatelliteSettingFooterController extends TelephonyBasePreferenceCon
                 }
             }
         }
+
+        if (!repository.isSatelliteEntitlementSupported(mSubId)) {
+            return false;
+        }
+
         return SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId);
     }
 

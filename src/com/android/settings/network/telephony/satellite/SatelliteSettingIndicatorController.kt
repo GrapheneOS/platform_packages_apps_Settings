@@ -65,6 +65,11 @@ class SatelliteSettingIndicatorController(context: Context?, preferenceKey: Stri
     }
 
     override fun getAvailabilityStatus(subId: Int): Int {
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        if (!repository.isSatelliteHardwareSupported()) {
+            return UNSUPPORTED_ON_DEVICE
+        }
         return AVAILABLE_UNSEARCHABLE
     }
 
@@ -159,6 +164,10 @@ class SatelliteSettingIndicatorController(context: Context?, preferenceKey: Stri
                     return mIsSmsAvailable
                 }
             }
+        }
+
+        if (!repository.isSatelliteEntitlementSupported(mSubId)) {
+            return false
         }
 
         return SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)

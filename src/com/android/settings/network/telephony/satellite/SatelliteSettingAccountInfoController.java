@@ -28,6 +28,7 @@ import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
 import android.net.Uri;
 import android.telephony.TelephonyManager;
+import android.util.Log;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.StyleSpan;
@@ -101,16 +102,10 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
         SatelliteSettingsRepository repository =
                 FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
                         .getSatelliteSettingsRepository();
-        if (repository.getSatelliteNtnConnectType(mSubId)
-                == CARRIER_ROAMING_NTN_CONNECT_MANUAL
-                || (Flags.vzwAstSkyloFallback()
-                && repository.getSatelliteNtnConnectType(mSubId)
-                == CARRIER_ROAMING_NTN_CONNECT_HYBRID)) {
-            return AVAILABLE_UNSEARCHABLE;
+        if (!repository.isSatelliteHardwareSupported()) {
+            return UNSUPPORTED_ON_DEVICE;
         }
-        return repository.isSatelliteEntitlementSupported(mSubId)
-                ? AVAILABLE_UNSEARCHABLE
-                : CONDITIONALLY_UNAVAILABLE;
+        return AVAILABLE_UNSEARCHABLE;
     }
 
     private void updatePreferences() {
@@ -122,6 +117,9 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
         // Your mobile plan
         prefCategory.setTitle(mContext.getString(R.string.category_title_your_satellite_plan,
                 mSimOperatorName));
+
+        Log.d(TAG, "updatePreferences: subId=" + mSubId + ", mIsSatelliteEligible="
+            + mIsSatelliteEligible);
 
         if (mIsSatelliteEligible) {
             handleEligibleUI();
@@ -155,28 +153,42 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
 
     private void handleIneligibleUI() {
         Preference messagingPreference = mScreen.findPreference(PREF_KEY_YOUR_SATELLITE_PLAN);
-        /* Or, it will show the blocked icon with the guidance that satellite is not included
-               in user's mobile plan */
-        messagingPreference.setTitle(R.string.title_no_satellite_plan);
-        String url = FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
-                .getCarrierConfigRepository().getString(mSubId,
-                        KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING);
-        if (url != null && !url.isEmpty()) {
-            /* And, the link url provides more information via web page will be shown */
-            SpannableString spannable = new SpannableString(
-                    mContext.getString(R.string.summary_add_satellite_setting));
-            spannable.setSpan(new UnderlineSpan(), 0, spannable.length(),
-                    Spanned.SPAN_INCLUSIVE_INCLUSIVE);
-            spannable.setSpan(new StyleSpan(Typeface.BOLD), 0, spannable.length(),
-                    Spanned.SPAN_INCLUSIVE_INCLUSIVE);
-            messagingPreference.setSummary(spannable);
-            /* The link will lead users to a guide page */
-            messagingPreference.setOnPreferenceClickListener(pref -> {
-                Uri uri = Uri.parse(url);
-                Intent intent = new Intent(Intent.ACTION_VIEW, uri);
-                mContext.startActivity(intent);
-                return true;
-            });
+        if (messagingPreference == null) return;
+
+        SatelliteSettingsRepository repository =
+                FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                        .getSatelliteSettingsRepository();
+        boolean isEntitled = repository.isSatelliteEntitlementSupported(mSubId);
+
+        if (!isEntitled) {
+            Log.d(TAG, "handleIneligibleUI: subId=" + mSubId
+                + ", carrier does not support entitlement. Forcing 'Not Entitled' message.");
+            messagingPreference.setTitle(R.string.satellite_setting_summary_without_entitlement);
+            messagingPreference.setSummary(null);
+            messagingPreference.setVisible(true);
+        } else {
+            Log.d(TAG, "handleIneligibleUI: subId=" + mSubId
+                + ", carrier supports entitlement but account is ineligible.");
+            messagingPreference.setTitle(R.string.title_no_satellite_plan);
+            messagingPreference.setVisible(true);
+            String url = FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                    .getCarrierConfigRepository().getString(mSubId,
+                            KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING);
+            if (url != null && !url.isEmpty()) {
+                SpannableString spannable = new SpannableString(
+                        mContext.getString(R.string.summary_add_satellite_setting));
+                spannable.setSpan(new UnderlineSpan(), 0, spannable.length(),
+                        Spanned.SPAN_INCLUSIVE_INCLUSIVE);
+                spannable.setSpan(new StyleSpan(Typeface.BOLD), 0, spannable.length(),
+                        Spanned.SPAN_INCLUSIVE_INCLUSIVE);
+                messagingPreference.setSummary(spannable);
+                messagingPreference.setOnPreferenceClickListener(pref -> {
+                    Uri uri = Uri.parse(url);
+                    Intent intent = new Intent(Intent.ACTION_VIEW, uri);
+                    mContext.startActivity(intent);
+                    return true;
+                });
+            }
         }
 
         Drawable icon = mContext.getDrawable(R.drawable.ic_block_24px);
@@ -189,6 +201,7 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
         SatelliteSettingsRepository repository =
                 FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
                         .getSatelliteSettingsRepository();
+
         if (repository.getSatelliteNtnConnectType(mSubId)
                 == CARRIER_ROAMING_NTN_CONNECT_MANUAL) {
             return mIsSmsAvailable;
@@ -205,6 +218,11 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
                 }
             }
         }
+
+        if (!repository.isSatelliteEntitlementSupported(mSubId)) {
+            return false;
+        }
+
         return SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId);
     }
 }

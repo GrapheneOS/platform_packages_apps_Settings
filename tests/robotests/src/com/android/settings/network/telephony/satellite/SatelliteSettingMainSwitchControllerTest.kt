@@ -22,6 +22,7 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.telephony.CarrierConfigManager
+import android.telephony.satellite.SatelliteManager
 import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.preference.PreferenceManager
 import androidx.preference.PreferenceScreen
@@ -50,6 +51,7 @@ import org.mockito.junit.MockitoRule
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowContextImpl
+import java.util.Collections
 
 @RunWith(RobolectricTestRunner::class)
 class SatelliteSettingMainSwitchControllerTest {
@@ -59,6 +61,7 @@ class SatelliteSettingMainSwitchControllerTest {
 
     @Mock private lateinit var mockSatelliteToggleClient: SatelliteToggleClient
     @Mock private lateinit var mockSatelliteSettingsRepository: SatelliteSettingsRepository
+    @Mock private lateinit var mockSatelliteManagerWrapper: SatelliteCarrierSettingUtils.SatelliteManagerWrapper
 
     private lateinit var fakeFeatureFactory: FakeFeatureFactory
     private lateinit var switchPreference: MainSwitchPreference
@@ -73,6 +76,11 @@ class SatelliteSettingMainSwitchControllerTest {
         fakeFeatureFactory = FakeFeatureFactory.setupForTest()
         `when`(fakeFeatureFactory.telephonyFeatureProvider.satelliteSettingsRepository)
             .thenReturn(mockSatelliteSettingsRepository)
+        `when`(mockSatelliteSettingsRepository.isSatelliteConnectivityUiEnabled()).thenReturn(true)
+
+        SatelliteCarrierSettingUtils.sSatelliteManagerWrapper = mockSatelliteManagerWrapper
+        `when`(mockSatelliteManagerWrapper.getAttachRestrictionReasonsForCarrier(anyInt()))
+            .thenReturn(Collections.emptySet())
 
         preferenceScreen = PreferenceManager(context).createPreferenceScreen(context)
 
@@ -80,6 +88,7 @@ class SatelliteSettingMainSwitchControllerTest {
             Shadow.extract((context as android.app.Application).baseContext) as ShadowContextImpl
         val mockSystemUpdateManager = org.mockito.Mockito.mock(SystemUpdateManager::class.java)
         shadowContext.setSystemService(Context.SYSTEM_UPDATE_SERVICE, mockSystemUpdateManager)
+        `when`(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
 
         controller =
             SatelliteSettingMainSwitchController(
@@ -106,6 +115,7 @@ class SatelliteSettingMainSwitchControllerTest {
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
     fun getAvailabilityStatus_manual_isUnavailable() {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
             .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL)
         controller.init(SUB_ID, null)
@@ -123,6 +133,34 @@ class SatelliteSettingMainSwitchControllerTest {
         controller.init(SUB_ID, null)
 
         assertThat(controller.getAvailabilityStatus(SUB_ID))
+            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun getAvailabilityStatus_notEntitled_isUnavailable() {
+        `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(false)
+        `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
+            .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
+        controller.init(SUB_ID, null)
+
+        assertThat(controller.getAvailabilityStatus(SUB_ID))
+            .isEqualTo(BasePreferenceController.CONDITIONALLY_UNAVAILABLE)
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun getAvailabilityStatus_notEligible_isUnavailable() {
+        `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteManagerWrapper.getAttachRestrictionReasonsForCarrier(anyInt()))
+            .thenReturn(Collections.singleton(SatelliteManager.SATELLITE_COMMUNICATION_RESTRICTION_REASON_ENTITLEMENT))
+        `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
+            .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
+        controller.init(SUB_ID, null)
+
+        assertThat(controller.getAvailabilityStatus(SUB_ID))
             .isEqualTo(BasePreferenceController.CONDITIONALLY_UNAVAILABLE)
     }
 
@@ -130,6 +168,7 @@ class SatelliteSettingMainSwitchControllerTest {
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
     fun getAvailabilityStatus_automatic_isAvailable() {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
             .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
         controller.init(SUB_ID, null)
@@ -142,6 +181,7 @@ class SatelliteSettingMainSwitchControllerTest {
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
     fun getAvailabilityStatus_hybrid_isAvailable() {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
             .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID)
         controller.init(SUB_ID, null)
@@ -154,6 +194,7 @@ class SatelliteSettingMainSwitchControllerTest {
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
     fun updateState_requestsIsEnabled() = runTest {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
             .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
         doReturn(true).`when`(mockSatelliteToggleClient).requestIsEnabled(anyInt())
@@ -171,6 +212,7 @@ class SatelliteSettingMainSwitchControllerTest {
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
     fun requestIsEnabled_onResult_updatesStateAndPreference() = runTest {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
             .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
         doReturn(true).`when`(mockSatelliteToggleClient).requestIsEnabled(anyInt())
@@ -189,6 +231,7 @@ class SatelliteSettingMainSwitchControllerTest {
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
     fun setChecked_true_success_updatesStateAndCallsClient() = runTest {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
             .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
         doReturn(true).`when`(mockSatelliteToggleClient).requestEnabled(anyBoolean(), anyInt())
@@ -211,6 +254,7 @@ class SatelliteSettingMainSwitchControllerTest {
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
     fun setChecked_true_failure_revertsState() = runTest {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
             .thenReturn(CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
         // Initial state: Disabled
@@ -228,6 +272,26 @@ class SatelliteSettingMainSwitchControllerTest {
         // It should eventually revert to false
         assertThat(controller.isChecked).isFalse()
         verify(switchPreference, times(2)).isChecked = false // once init, once revert
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun getAvailabilityStatus_hardwareFeatureMissing_isUnsupported() {
+        `when`(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false)
+        controller.init(SUB_ID, null)
+
+        assertThat(controller.getAvailabilityStatus(SUB_ID))
+            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun getAvailabilityStatus_uiDisabled_isUnsupported() {
+        `when`(mockSatelliteSettingsRepository.isSatelliteConnectivityUiEnabled()).thenReturn(false)
+        controller.init(SUB_ID, null)
+
+        assertThat(controller.getAvailabilityStatus(SUB_ID))
+            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
     }
 
     companion object {

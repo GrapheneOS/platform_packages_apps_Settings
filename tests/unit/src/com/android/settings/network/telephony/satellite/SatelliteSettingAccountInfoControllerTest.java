@@ -25,7 +25,7 @@ import static android.telephony.CarrierConfigManager.SATELLITE_DATA_SUPPORT_BAND
 
 import static com.android.internal.telephony.flags.Flags.FLAG_VZW_AST_SKYLO_FALLBACK;
 import static com.android.settings.core.BasePreferenceController.AVAILABLE_UNSEARCHABLE;
-import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
+import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
 import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController
         .PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN;
 import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController
@@ -37,10 +37,13 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.junit.Assert.assertTrue;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
+import android.content.pm.PackageManager;
 import android.os.Looper;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -65,6 +68,8 @@ import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 
+import java.util.Collections;
+
 @RunWith(AndroidJUnit4.class)
 public class SatelliteSettingAccountInfoControllerTest {
     private static final int TEST_SUB_ID = 5;
@@ -78,7 +83,11 @@ public class SatelliteSettingAccountInfoControllerTest {
     @Mock
     private TelephonyManager mTelephonyManager;
     @Mock
+    private PackageManager mPackageManager;
+    @Mock
     private SatelliteSettingsRepository mSatelliteSettingsRepository;
+    @Mock
+    private SatelliteCarrierSettingUtils.SatelliteManagerWrapper mMockSatelliteManagerWrapper;
 
     private Context mContext;
     private SatelliteSettingAccountInfoController mController;
@@ -91,12 +100,19 @@ public class SatelliteSettingAccountInfoControllerTest {
             Looper.prepare();
         }
         mContext = spy(ApplicationProvider.getApplicationContext());
+        doReturn(mPackageManager).when(mContext).getPackageManager();
+        when(mSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true);
+
         mFakeFeatureFactory = FakeFeatureFactory.setupForTest();
         when(mFakeFeatureFactory.mTelephonyFeatureProvider.getSatelliteSettingsRepository())
                 .thenReturn(mSatelliteSettingsRepository);
         mCarrierConfigRepository = new CarrierConfigRepository(mContext);
         when(mFakeFeatureFactory.mTelephonyFeatureProvider.getCarrierConfigRepository())
                 .thenReturn(mCarrierConfigRepository);
+
+        SatelliteCarrierSettingUtils.sSatelliteManagerWrapper = mMockSatelliteManagerWrapper;
+        when(mMockSatelliteManagerWrapper.getAttachRestrictionReasonsForCarrier(anyInt()))
+                .thenReturn(Collections.emptySet());
 
         mController = new SatelliteSettingAccountInfoController(mContext,
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN);
@@ -105,7 +121,14 @@ public class SatelliteSettingAccountInfoControllerTest {
     }
 
     @Test
-    public void getAvailabilityStatus_entitlementNotSupport_returnConditionalUnavailable() {
+    public void getAvailabilityStatus_hardwareFeatureMissing_returnsUnsupported() {
+        when(mSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false);
+
+        assertThat(mController.getAvailabilityStatus(TEST_SUB_ID)).isEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_entitlementNotSupport_returnAvailableUnsearchable() {
         when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC);
         when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
@@ -115,11 +138,11 @@ public class SatelliteSettingAccountInfoControllerTest {
 
         int result = mController.getAvailabilityStatus(TEST_SUB_ID);
 
-        assertThat(result).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+        assertThat(result).isEqualTo(AVAILABLE_UNSEARCHABLE);
     }
 
     @Test
-    public void getAvailabilityStatus_entitlementIsSupported_returnConditionalUnavailable() {
+    public void getAvailabilityStatus_entitlementIsSupported_returnAvailableUnsearchable() {
         when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC);
         when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
@@ -159,6 +182,8 @@ public class SatelliteSettingAccountInfoControllerTest {
 
     @Test
     public void testSatelliteEligibility_ManualConnect_withSmsAvailable() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(true);
         when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_MANUAL);
         mController.init(TEST_SUB_ID);
@@ -170,6 +195,8 @@ public class SatelliteSettingAccountInfoControllerTest {
     @Test
     @EnableFlags(FLAG_VZW_AST_SKYLO_FALLBACK)
     public void testSatelliteEligibility_HybridConnect_withSmsAvailable() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(true);
         boolean isSmsAvailable = true;
         when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_HYBRID);
@@ -182,6 +209,8 @@ public class SatelliteSettingAccountInfoControllerTest {
     @Test
     @EnableFlags(FLAG_VZW_AST_SKYLO_FALLBACK)
     public void testSatelliteEligibility_HybridConnect_withSmsUnavailable() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(true);
         boolean isSmsAvailable = false;
         when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_HYBRID);
@@ -386,5 +415,43 @@ public class SatelliteSettingAccountInfoControllerTest {
         assertThat(preference.getTitle().toString()).isEqualTo(
                 ResourcesUtils.getResourcesString(mContext, "title_have_satellite_plan"));
         assertThat(preference.getSummary()).isEqualTo(null);
+    }
+
+    @Test
+    public void isSatelliteEligible_notEntitled_returnsFalse() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(false);
+        mController.init(TEST_SUB_ID);
+
+        assertThat(mController.isSatelliteEligible()).isFalse();
+    }
+
+    @Test
+    public void displayPreference_notEntitled_showNotEntitledState() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(false);
+        mController = new SatelliteSettingAccountInfoController(mContext,
+                PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN) {
+            @Override
+            protected boolean isSatelliteEligible() {
+                return false;
+            }
+        };
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(false, false, -1);
+        PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
+        PreferenceCategory preferenceCategory = new PreferenceCategory(mContext);
+        preferenceCategory.setKey(PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN);
+        Preference preference = new Preference(mContext);
+        preference.setKey(PREF_KEY_YOUR_SATELLITE_PLAN);
+        screen.addPreference(preferenceCategory);
+        screen.addPreference(preference);
+
+        mController.displayPreference(screen);
+
+        assertThat(preference.getTitle().toString()).isEqualTo(
+        ResourcesUtils.getResourcesString(mContext,
+            "satellite_setting_summary_without_entitlement"));
+        assertThat(preference.getSummary()).isNull();
     }
 }

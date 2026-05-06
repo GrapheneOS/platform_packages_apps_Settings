@@ -141,8 +141,12 @@ public class SatelliteAppListCategoryControllerTest {
     @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
     public void displayPreference_has4SatSupportedApps_showMaxPreference()
             throws Exception {
+        ApplicationInfo appInfo = new ApplicationInfo();
+        appInfo.packageName = "com.android.settings";
+        appInfo.nonLocalizedLabel = "Settings";
+
         when(mPackageManager.getApplicationInfoAsUser(any(), anyInt(), anyInt())).thenReturn(
-                new ApplicationInfo());
+                appInfo);
         mController = new SatelliteAppListCategoryController(mContext, KEY) {
             @Override
             protected boolean isSatelliteEligible() {

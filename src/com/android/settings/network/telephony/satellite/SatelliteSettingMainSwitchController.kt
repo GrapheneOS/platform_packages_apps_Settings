@@ -17,8 +17,10 @@
 package com.android.settings.network.telephony.satellite
 
 import android.content.Context
+import android.content.pm.PackageManager
 import android.os.PersistableBundle
 import android.telephony.CarrierConfigManager
+import android.telephony.SubscriptionManager
 import android.telephony.satellite.SatelliteManager
 import android.util.Log
 import android.widget.Toast
@@ -71,8 +73,33 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
             return CONDITIONALLY_UNAVAILABLE
         }
 
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+
+        val isHardwareSupported = repository.isSatelliteHardwareSupported()
+        val isUiEnabled = repository.isSatelliteConnectivityUiEnabled()
+        val isCarrierSupported = repository.isSatelliteAttachSupported(subId)
+
+        Log.d(
+            TAG,
+            "getAvailabilityStatus: subId=$subId, isHardwareSupported=$isHardwareSupported, " +
+              "isUiEnabled=$isUiEnabled, isCarrierSupported=$isCarrierSupported")
+
+        if (!isHardwareSupported || !isUiEnabled || !isCarrierSupported) {
+            return UNSUPPORTED_ON_DEVICE
+        }
+
+        val isLteSupported = SatelliteUtils.isLteBasedNtnSupported(subId)
+        Log.d(TAG, "getAvailabilityStatus: subId=$subId, isLteSupported=$isLteSupported")
+
+        val isEntitled = repository.isSatelliteEntitlementSupported(subId)
+        val isEligible = SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, subId)
+        if (!isEntitled || !isEligible) {
+            return CONDITIONALLY_UNAVAILABLE
+        }
+
         // Only display the toggle if LTE NTN is supported.
-        return if (SatelliteUtils.isLteBasedNtnSupported(mSubId)) {
+        return if (isLteSupported) {
             AVAILABLE
         } else {
             CONDITIONALLY_UNAVAILABLE
@@ -82,6 +109,19 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
         switchPreference = screen.findPreference(preferenceKey)
+
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        val isEntitled = repository.isSatelliteEntitlementSupported(mSubId)
+        val isSupported = repository.isSatelliteConnectivityUiEnabled() && repository.isSatelliteAttachSupported(mSubId)
+        val isEligible = SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)
+        val isManual = connectType == CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL
+        Log.d(TAG, "displayPreference: subId=$mSubId, entitled=$isEntitled, supported=$isSupported, eligible=$isEligible, manual=$isManual")
+
+        // Hide the toggle if the user is not entitled, unsupported, ineligible, or in manual mode.
+        if (!isEntitled || !isSupported || !isEligible || isManual) {
+            switchPreference?.isVisible = false
+        }
     }
 
     override fun isChecked(): Boolean {
@@ -90,12 +130,14 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
 
     override fun setChecked(isChecked: Boolean): Boolean {
         val scope = viewScope ?: return false
+        Log.d(TAG, "setChecked: User toggled switch to $isChecked for subId=$mSubId")
 
         isSatelliteEnabled = isChecked
         switchPreference?.isEnabled = false
 
         scope.launch {
             val success = satelliteToggleClient?.requestEnabled(isChecked, connectType) ?: false
+            Log.d(TAG, "setChecked: framework requestEnabled($isChecked) result: $success")
 
             switchPreference?.isEnabled = true
 
@@ -120,6 +162,21 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
 
     override fun updateState(preference: Preference) {
         super.updateState(preference)
+
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        val isEntitled = repository.isSatelliteEntitlementSupported(mSubId)
+        val isSupported = repository.isSatelliteConnectivityUiEnabled() && repository.isSatelliteAttachSupported(mSubId)
+        val isEligible = SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)
+        val isManual = connectType == CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL
+        Log.d(TAG, "updateState: subId=$mSubId, entitled=$isEntitled, supported=$isSupported, eligible=$isEligible, manual=$isManual")
+
+        // Force visibility off for the toggle if not entitled, unsupported, ineligible, or in manual mode.
+        if (!isEntitled || !isSupported || !isEligible || isManual) {
+            preference.isVisible = false
+            switchPreference?.isVisible = false
+        }
+
         if (SatelliteUtils.isLteBasedNtnSupported(mSubId)) {
             requestIsEnabled()
         }

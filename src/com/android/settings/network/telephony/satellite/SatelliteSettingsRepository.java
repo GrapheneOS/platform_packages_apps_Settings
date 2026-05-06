@@ -21,6 +21,7 @@ import static android.telephony.CarrierConfigManager.KEY_SATELLITE_ESOS_SUPPORTE
 
 import android.annotation.Nullable;
 import android.content.Context;
+import android.content.pm.PackageManager;
 import android.telephony.SubscriptionManager;
 import android.telephony.satellite.SatelliteManager;
 import android.util.Log;
@@ -50,13 +51,15 @@ public class SatelliteSettingsRepository {
     /** Refers to {@link SatelliteManager#isSatelliteAttachSupported} */
     public boolean isSatelliteAttachSupported(int subId) {
         if (!SubscriptionManager.isValidSubscriptionId(subId)) {
-            Log.d(TAG, "isSatelliteAttachSupported: isValidSubscriptionId");
             return false;
         }
         SatelliteManager sm = getSatelliteManager();
         if (sm != null) {
             try {
-                return sm.isSatelliteAttachSupported(subId);
+                boolean result = sm.isSatelliteAttachSupported(subId);
+                Log.d(TAG, "isSatelliteAttachSupported: framework returned " + result
+                        + " for subId=" + subId);
+                return result;
             } catch (IllegalStateException e) {
                 Log.e(TAG, "isSatelliteAttachSupported: IllegalStateException", e);
             } catch (IllegalArgumentException e) {
@@ -71,13 +74,17 @@ public class SatelliteSettingsRepository {
     /** Refers to {@link SatelliteManager#getSatelliteNtnConnectType} */
     public int getSatelliteNtnConnectType(int subId) {
         if (!SubscriptionManager.isValidSubscriptionId(subId)) {
-            Log.d(TAG, "getSatelliteNtnConnectType: isValidSubscriptionId");
+            Log.d(TAG, "getSatelliteNtnConnectType: isValidSubscriptionId=false for subId="
+                + subId);
             return CARRIER_ROAMING_NTN_CONNECT_UNKNOWN;
         }
         SatelliteManager sm = getSatelliteManager();
         if (sm != null) {
             try {
-                return sm.getSatelliteNtnConnectType(subId);
+                int result = sm.getSatelliteNtnConnectType(subId);
+                Log.d(TAG, "getSatelliteNtnConnectType: framework returned " + result
+                        + " for subId=" + subId);
+                return result;
             } catch (IllegalStateException e) {
                 Log.e(TAG, "getSatelliteNtnConnectType: IllegalStateException", e);
             } catch (IllegalArgumentException e) {
@@ -92,13 +99,17 @@ public class SatelliteSettingsRepository {
     /** Refers to {@link SatelliteManager#isSatelliteEntitlementSupported} */
     public boolean isSatelliteEntitlementSupported(int subId) {
         if (!SubscriptionManager.isValidSubscriptionId(subId)) {
-            Log.d(TAG, "isSatelliteEntitlementSupported: isValidSubscriptionId");
+            Log.d(TAG, "isSatelliteEntitlementSupported: isValidSubscriptionId=false for subId="
+                + subId);
             return false;
         }
         SatelliteManager sm = getSatelliteManager();
         if (sm != null) {
             try {
-                return sm.isSatelliteEntitlementSupported(subId);
+                boolean result = sm.isSatelliteEntitlementSupported(subId);
+                Log.d(TAG, "isSatelliteEntitlementSupported: framework returned " + result
+                        + " for subId=" + subId);
+                return result;
             } catch (IllegalStateException e) {
                 Log.e(TAG, "isSatelliteEntitlementSupported: IllegalStateException", e);
             } catch (IllegalArgumentException e) {
@@ -118,5 +129,22 @@ public class SatelliteSettingsRepository {
                         subId,
                         KEY_SATELLITE_ESOS_SUPPORTED_BOOL
                 );
+    }
+
+    /** Returns true if the satellite connectivity UI should be shown on this device. */
+    public boolean isSatelliteConnectivityUiEnabled() {
+        int resId = mContext.getResources().getIdentifier(
+                "config_show_satellite_connectivity_toggle", "bool", mContext.getPackageName());
+        boolean isEnabled = resId > 0 && mContext.getResources().getBoolean(resId);
+        Log.d(TAG, "isSatelliteConnectivityUiEnabled: " + isEnabled);
+        return isEnabled;
+    }
+
+    /** Returns true if the device has satellite hardware support. */
+    public boolean isSatelliteHardwareSupported() {
+        boolean res = mContext.getPackageManager().hasSystemFeature(
+                PackageManager.FEATURE_TELEPHONY_SATELLITE);
+        Log.d(TAG, "isSatelliteHardwareSupported: " + res);
+        return res;
     }
 }
