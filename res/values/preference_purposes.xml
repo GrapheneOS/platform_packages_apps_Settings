@@ -698,7 +698,10 @@
     <string name="print_service_parameter_purpose" translatable="false">The print component name</string>
     <string name="print_service_parameter_description" translatable="false">A component name pointing to a service exposed as a print service</string>
     <string name="print_switch_purpose" translatable="false">Enable or disable the print service.</string>
-    <!-- Print settings screen end -->
+    <string name="print_job_settings_purpose" translatable="false">Allows users to view and manage settings for a specific print job.</string>
+    <string name="print_job_id_description" translatable="false">The ID of the print job</string>
+    <!-- Description of what the print job ID parameter represents, specifying that it is previously created by a print service, its UUID data format, and providing an example. [CHAR LIMIT=NONE] -->
+    <string name="print_job_id_parameter_description">The unique identifier of a print job previously created by a print service, represented in UUID string format (e.g., f81d4fae-7dec-11d0-a765-00a0c91e6bf6).</string>    <!-- Print settings screen end -->
     <!-- Usb details screen start -->
     <string name="usb_details_fragment_purpose" translatable="false">Allows users to configure USB preferences, such as file transfer, tethering, and MIDI.</string>
     <string name="usb_transcode_files_purpose" translatable="false">Allows users to convert videos to AVC format during USB transfer to ensure they can be played on more media players.</string>

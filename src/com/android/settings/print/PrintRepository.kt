@@ -19,6 +19,7 @@ package com.android.settings.print
 import android.content.ComponentName
 import android.content.Context
 import android.graphics.drawable.Drawable
+import android.print.PrintJob
 import android.print.PrintManager
 import android.printservice.PrintServiceInfo
 import android.util.Log
@@ -35,7 +36,10 @@ import kotlinx.coroutines.withContext
 
 open class PrintRepository(private val context: Context) {
 
-    private val printManager = context.getSystemService(PrintManager::class.java)!!
+    private val printManager: PrintManager =
+        (context.getSystemService(PrintManager::class.java) as PrintManager)
+            .getGlobalPrintManagerForUser(context.userId)
+
     private val packageManager = context.packageManager
 
     data class PrintServiceDisplayInfo(
@@ -75,11 +79,39 @@ open class PrintRepository(private val context: Context) {
             }
         }
 
+    /**
+     * Returns a flow of the list of print services configured for display.
+     *
+     * @return A Flow emitting the latest list of [PrintServiceDisplayInfo].
+     */
     open fun printServiceDisplayInfosFlow(): Flow<List<PrintServiceDisplayInfo>> =
         printServicesFlow()
             .mapItem { printService -> printService.toPrintServiceDisplayInfo() }
             .conflate()
-            .flowOn(Dispatchers.Default)
+            .flowOn(Dispatchers.IO)
+
+    /**
+     * Returns a flow of the list of print services configured for display.
+     *
+     * @return A Flow emitting the latest list of [PrintServiceDisplayInfo].
+     */
+    open fun printJobsFlow(): Flow<List<PrintJob>> =
+        printManager
+            .printJobStateChangeFlow()
+            .map { printManager.printJobs }
+            .conflate()
+            .flowOn(Dispatchers.IO)
+
+    /**
+     * Returns a flow of the global list of active print job IDs flattened to strings.
+     *
+     * @return A Flow emitting a list of flattened print job ID strings.
+     */
+    open fun printJobIdsFlow(): Flow<List<String>> =
+        printJobsFlow()
+            .map { jobs -> jobs.mapNotNull { it.id?.flattenToString() } }
+            .conflate()
+            .flowOn(Dispatchers.IO)
 
     private fun PrintServiceInfo.toPrintServiceDisplayInfo() =
         PrintServiceDisplayInfo(
@@ -99,7 +131,7 @@ open class PrintRepository(private val context: Context) {
             .printServicesChangeFlow()
             .map { printManager.getPrintServices(PrintManager.ALL_SERVICES) }
             .conflate()
-            .flowOn(Dispatchers.Default)
+            .flowOn(Dispatchers.IO)
 
     private companion object {
         private const val TAG = "PrintRepository"
@@ -112,6 +144,16 @@ open class PrintRepository(private val context: Context) {
                     awaitClose { removePrintServicesChangeListener(listener) }
                 }
                 .conflate()
-                .flowOn(Dispatchers.Default)
+                .flowOn(Dispatchers.IO)
+
+        fun PrintManager.printJobStateChangeFlow(): Flow<Unit> =
+            callbackFlow {
+                    val listener = PrintManager.PrintJobStateChangeListener { _ -> trySend(Unit) }
+                    addPrintJobStateChangeListener(listener)
+                    trySend(Unit)
+                    awaitClose { removePrintJobStateChangeListener(listener) }
+                }
+                .conflate()
+                .flowOn(Dispatchers.IO)
     }
 }
