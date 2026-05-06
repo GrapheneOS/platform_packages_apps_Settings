@@ -79,12 +79,13 @@ class CursorFollowingPreference :
             val stringId: Int =
                 when (mode) {
                     Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CURSOR_FOLLOWING_MODE_CENTER ->
-                        R.string.accessibility_magnification_cursor_following_center
+                        R.string.accessibility_magnification_cursor_following_center_full_screen
 
                     Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CURSOR_FOLLOWING_MODE_EDGE ->
-                        R.string.accessibility_magnification_cursor_following_edge
+                        R.string.accessibility_magnification_cursor_following_edge_full_screen
 
-                    else -> R.string.accessibility_magnification_cursor_following_continuous
+                    else ->
+                        R.string.accessibility_magnification_cursor_following_continuous_full_screen
                 }
             return context.getText(stringId)
         }
@@ -148,7 +149,8 @@ class CursorFollowingPreference :
         return !context.isInSetupWizard() && isMagnificationCursorFollowingModeDialogSupported()
     }
 
-    override fun getEnabledDescription(): String = "Screen magnification must be set to 'full screen' or 'switch between full and partial screen'"
+    override fun getEnabledDescription(): String =
+        "Screen magnification must be set to 'full screen' or 'switch between full and partial screen'"
 
     override fun getEnabledStability() = PreconditionStability.UNSTABLE
 

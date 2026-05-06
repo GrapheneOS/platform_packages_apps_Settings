@@ -121,7 +121,9 @@ class CursorFollowingPreferenceTest {
 
         assertThat(preference.getSummary(context))
             .isEqualTo(
-                context.getString(R.string.accessibility_magnification_cursor_following_center)
+                context.getString(
+                    R.string.accessibility_magnification_cursor_following_center_full_screen
+                )
             )
     }
 
@@ -133,7 +135,9 @@ class CursorFollowingPreferenceTest {
 
         assertThat(preference.getSummary(context))
             .isEqualTo(
-                context.getString(R.string.accessibility_magnification_cursor_following_edge)
+                context.getString(
+                    R.string.accessibility_magnification_cursor_following_edge_full_screen
+                )
             )
     }
 
@@ -145,7 +149,9 @@ class CursorFollowingPreferenceTest {
 
         assertThat(preference.getSummary(context))
             .isEqualTo(
-                context.getString(R.string.accessibility_magnification_cursor_following_continuous)
+                context.getString(
+                    R.string.accessibility_magnification_cursor_following_continuous_full_screen
+                )
             )
     }
 

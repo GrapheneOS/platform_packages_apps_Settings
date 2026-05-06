@@ -1089,9 +1089,9 @@
     <!-- LINT.IfChange -->
     <!-- Summary for magnification cursor following modes for accessibility -->
     <string-array name="magnification_cursor_following_mode_summaries" translatable="false">
-        <item>@string/accessibility_magnification_cursor_following_continuous</item>
-        <item>@string/accessibility_magnification_cursor_following_center</item>
-        <item>@string/accessibility_magnification_cursor_following_edge</item>
+        <item>@string/accessibility_magnification_cursor_following_continuous_full_screen</item>
+        <item>@string/accessibility_magnification_cursor_following_center_full_screen</item>
+        <item>@string/accessibility_magnification_cursor_following_edge_full_screen</item>
     </string-array>
 
     <!-- Values for magnification cursor following modes for accessibility -->
