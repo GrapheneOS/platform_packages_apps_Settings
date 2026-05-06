@@ -19,7 +19,6 @@ package com.android.settings.applications.specialaccess
 import android.os.UserHandle
 import com.android.settings.R
 import com.android.settings.flags.Flags
-import com.android.settingslib.R as LibR
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -29,7 +28,7 @@ class AlarmsAndRemindersAppDetailApiFirstScreen :
     PreferencesApiScreen(
         key = KEY,
         topLevelSettingsCategory = Category.APPS,
-        purpose = LibR.string.special_access_alarms_and_reminders_app_detail_purpose,
+        purpose = R.string.special_access_alarms_and_reminders_app_detail_purpose,
     ) {
     init {
         flag { Flags.catalystMigration26q3() }
