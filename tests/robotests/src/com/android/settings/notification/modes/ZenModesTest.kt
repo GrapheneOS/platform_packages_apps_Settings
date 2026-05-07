@@ -21,6 +21,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.notification.modes.ZenModeApiScreen.Companion.PARAM_MODE_NAME
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.notification.modes.TestModeBuilder
@@ -80,7 +81,7 @@ class ZenModesTest {
         zenModesBackend.stub { on { modes } doReturn listOf(mode1, mode2) }
 
         val allPossibleParameters = runBlocking {
-            screen.getAllPossibleParameters(context).toList()
+            screen.getAllPossibleParameters(context, SettingsApiContext(context)).toList()
         }
         assertThat(allPossibleParameters).hasSize(2)
 

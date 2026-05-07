@@ -18,9 +18,9 @@ package com.android.settings.appfunctions.executors
 
 import android.content.Context
 import android.os.Bundle
-import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.PreferenceHierarchy
@@ -29,6 +29,7 @@ import com.android.settingslib.metadata.PreferenceScreenMetadata
 import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.isExposable
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.take
 import kotlinx.coroutines.flow.toList
@@ -44,6 +45,7 @@ import kotlinx.coroutines.flow.toList
 suspend fun CoroutineScope.getEnabledPreferencesHierarchy(
     config: CatalystConfig,
     context: Context,
+    apiContext: ApiContext,
     appFunctionType: DeviceStateAppFunctionType? = null,
     screenKey: String,
     removeDuplicates: Boolean = false,
@@ -58,11 +60,11 @@ suspend fun CoroutineScope.getEnabledPreferencesHierarchy(
     ) {
         return mapOf()
     }
-
+    val screenInstance = PreferenceScreenRegistry.createScreenInstanceForMetadata(context, screenKey, apiContext)
     val hierarchies =
         if (PreferenceScreenRegistry.isParameterized(context, screenKey)) {
             val paramsFlow = if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
-                PreferenceScreenRegistry.getKeyParameters(context, screenKey)
+                PreferenceScreenRegistry.getKeyParameters(context, apiContext, screenKey)
             } else {
                 PreferenceScreenRegistry.getParameters(context, screenKey)
             }

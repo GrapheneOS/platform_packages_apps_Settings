@@ -48,7 +48,9 @@ import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA
 import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA_SCREEN_KEY
 import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.PreferenceSearchIndexablesProvider
+import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.isExposable
+import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.FlagContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -145,6 +147,8 @@ open class SettingsLaunchpadActivity : Activity() {
 
         val menuKey = resolveMenuKey(screenMetadata)
 
+        val apiContext = PreferenceScreenRegistry.apiContextGenerator.invoke(applicationContext)
+
         if (screenMetadata is PreferencesApiScreen) {
             val checkScreenFlag = screenMetadata.flag?.check(FlagContext(this)) ?: true
             if (!checkScreenFlag) { // Do not launch the screen if flag is disabled.
@@ -173,7 +177,7 @@ open class SettingsLaunchpadActivity : Activity() {
                 // activity that should execute quickly, we use runBlocking. This assumes
                 // the precondition checks are fast and won't cause ANRs.
                 val screenPreconditionsCheck =
-                    runBlocking { screenMetadata.evaluatePreconditions(applicationContext) }
+                    runBlocking { screenMetadata.evaluatePreconditions(applicationContext, apiContext) }
                 if (
                     screenPreconditionsCheck != Allowed
                 ) { // Do not launch the screen if preconditions are not met.
@@ -204,7 +208,10 @@ open class SettingsLaunchpadActivity : Activity() {
         }
 
         // Does this screenMetadata define a custom launch intent?
-        val metadataIntent = screenMetadata.getLaunchIntent(this, null)
+        val metadataIntent = (screenMetadata as? PreferencesApiScreen)
+            ?.getLaunchIntent(this, apiContext, null)
+            ?: screenMetadata.getLaunchIntent(this, null)
+
         if (metadataIntent != null &&
             metadataIntent.action != PreferenceScreenMetadata.LAUNCH_SETTINGS_PAGES_ACTION
         ) {

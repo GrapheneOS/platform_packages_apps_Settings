@@ -31,6 +31,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.testutils.shadow.ShadowUserManager
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.metadata.preferencesapi.types.clearCache
 import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.google.common.truth.Truth.assertThat
@@ -135,7 +136,7 @@ class AlarmsAndRemindersPackageNameTest {
             val shadowPower: MyShadowPowerExemptionManager = Shadow.extract(powerExemptionManager)
             shadowPower.addToAllowList(104)
 
-            val options = AlarmsAndRemindersPackageName().getOptions(context)
+            val options = AlarmsAndRemindersPackageName().getOptions(context, SettingsApiContext(context))
 
             val packageNames = options.map { it.first.value }
             assertThat(packageNames).containsExactly("package1", "package2")

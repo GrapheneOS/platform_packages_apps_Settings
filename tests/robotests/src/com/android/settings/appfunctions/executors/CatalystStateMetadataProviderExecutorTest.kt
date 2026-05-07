@@ -42,8 +42,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadows.ShadowBuild
 import org.robolectric.shadows.ShadowSettings
 import androidx.fragment.app.Fragment
-import com.android.settingslib.metadata.PreferenceScreenMetadata
-import com.android.settingslib.metadata.PreferenceScreenMetadataFactory
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.graph.proto.KeyParametersProto
@@ -53,12 +51,13 @@ import com.android.settingslib.graph.proto.PreferenceValueProto
 import com.android.settingslib.graph.proto.RangeValueProto
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
-import com.android.settingslib.metadata.preferencesapi.types.ApiType
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.google.android.appfunctions.schema.common.v1.devicestate.ItemizationDetail
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.EType
+import com.android.settingslib.datastore.ApiContext
+import com.android.settingslib.testutils.GraphTestUtils.setRegistryApiContextGenerator
 
 @RunWith(RobolectricTestRunner::class)
 class CatalystStateMetadataProviderExecutorTest {
@@ -74,6 +73,9 @@ class CatalystStateMetadataProviderExecutorTest {
     fun setUp() {
         ShadowBuild.setType(Build.TYPE)
         ShadowSettings.reset()
+        setRegistryApiContextGenerator{
+                context -> GraphTestUtils.MockApiContext(context)
+        }
     }
 
 
@@ -1247,9 +1249,81 @@ class CatalystStateMetadataProviderExecutorTest {
         override val externalType = EType.String
         override fun getKey(): String = "test_enum"
         override fun getDescription(context: Context): String = "Test Enum Description"
-        override suspend fun getOptions(context: Context): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> = listOf(
+        override suspend fun getOptions(context: Context, apiContext: ApiContext): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> = listOf(
             "OPTION_1".safe() to "Option 1".safe(),
             "OPTION_2".safe() to "Option 2".safe()
         )
+    }
+
+    @Test
+    fun execute_onTwoScreensWithTwoPreferences_useTheSameWrapper() = runTest {
+        var generatorCalls = 0
+        lateinit var mockWrapper: GraphTestUtils.MockApiContext
+        setRegistryApiContextGenerator { context ->
+            generatorCalls++
+            mockWrapper = GraphTestUtils.MockApiContext(context)
+            mockWrapper
+        }
+
+        setRegistryFactories(
+            GraphTestUtils.createApiFirstScreenWithWrapper("screen_key_1", R.string.preference_purpose, "preference_key_1", "preference_key_2"),
+            GraphTestUtils.createApiFirstScreenWithWrapper("screen_key_2", R.string.preference_purpose, "preference_key_3", "preference_key_4")
+        )
+
+        val config = com.android.settings.appfunctions.CatalystConfig(
+            screenConfigs = listOf(
+                com.android.settings.appfunctions.PerScreenCatalystConfig(enabled = true, screenKey = "screen_key_1"),
+                com.android.settings.appfunctions.PerScreenCatalystConfig(enabled = true, screenKey = "screen_key_2")
+            )
+        )
+
+        val executor = CatalystStateMetadataProviderExecutor(
+            config,
+            context,
+            englishContext
+        )
+
+        executor.execute(DeviceStateAppFunctionType.GET_METADATA)
+
+        assertThat(generatorCalls).isEqualTo(1)
+        assertThat(mockWrapper.preferenceOptionsServiceCalls).isEqualTo(8)
+        assertThat(mockWrapper.parameterOptionsServiceCalls).isEqualTo(2)
+        assertThat(mockWrapper.preferencePreconditionServiceCalls).isEqualTo(16)
+        assertThat(mockWrapper.getPreconditionServiceCalls).isEqualTo(8)
+        assertThat(mockWrapper.setPreconditionServiceCalls).isEqualTo(8)
+        assertThat(mockWrapper.getExecuteServiceCalls).isEqualTo(0)
+        assertThat(mockWrapper.setExecuteServiceCalls).isEqualTo(0)
+    }
+
+    @Test
+    fun execute_onSingleScreen_useTheSameWrapper() = runTest {
+        var generatorCalls = 0
+        lateinit var mockWrapper: GraphTestUtils.MockApiContext
+        setRegistryApiContextGenerator { context ->
+            generatorCalls++
+            mockWrapper = GraphTestUtils.MockApiContext(context)
+            mockWrapper
+        }
+
+        setRegistryFactories(
+            GraphTestUtils.createApiFirstScreenWithWrapper("screen_key_1", R.string.preference_purpose, "preference_key_1", "preference_key_2")
+        )
+
+        val executor = CatalystStateMetadataProviderExecutor(
+            buildConfig("screen_key_1", emptyList()),
+            context,
+            englishContext
+        )
+
+        executor.execute(DeviceStateAppFunctionType.GET_METADATA)
+
+        assertThat(generatorCalls).isEqualTo(1)
+        assertThat(mockWrapper.preferenceOptionsServiceCalls).isEqualTo(4)
+        assertThat(mockWrapper.parameterOptionsServiceCalls).isEqualTo(1)
+        assertThat(mockWrapper.preferencePreconditionServiceCalls).isEqualTo(8)
+        assertThat(mockWrapper.getPreconditionServiceCalls).isEqualTo(4)
+        assertThat(mockWrapper.setPreconditionServiceCalls).isEqualTo(4)
+        assertThat(mockWrapper.getExecuteServiceCalls).isEqualTo(0)
+        assertThat(mockWrapper.setExecuteServiceCalls).isEqualTo(0)
     }
 }

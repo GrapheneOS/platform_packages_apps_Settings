@@ -22,6 +22,7 @@ import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager
 import com.android.settingslib.bluetooth.HapClientProfile
@@ -47,6 +48,7 @@ import org.robolectric.annotation.Config
 class ConnectedHearingDeviceAddressTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val settingsApiContext = SettingsApiContext(context)
 
     private val bluetoothDevice: BluetoothDevice = mock()
 
@@ -91,7 +93,7 @@ class ConnectedHearingDeviceAddressTest {
         hapClientProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
         hearingAidProfile.stub { on { connectedDevices } doReturn emptyList() }
 
-        val options = ConnectedHearingDeviceAddress.getOptions(context)
+        val options = ConnectedHearingDeviceAddress.getOptions(context, settingsApiContext)
 
         assertThat(options).hasSize(1)
 
@@ -107,7 +109,7 @@ class ConnectedHearingDeviceAddressTest {
         hapClientProfile.stub { on { connectedDevices } doReturn emptyList() }
         hearingAidProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
 
-        val options = ConnectedHearingDeviceAddress.getOptions(context)
+        val options = ConnectedHearingDeviceAddress.getOptions(context, settingsApiContext)
 
         assertThat(options).hasSize(1)
 
@@ -123,7 +125,7 @@ class ConnectedHearingDeviceAddressTest {
         hapClientProfile.stub { on { connectedDevices } doReturn emptyList() }
         hearingAidProfile.stub { on { connectedDevices } doReturn emptyList() }
 
-        val options = ConnectedHearingDeviceAddress.getOptions(context)
+        val options = ConnectedHearingDeviceAddress.getOptions(context, settingsApiContext)
 
         assertThat(options).isEmpty()
     }
@@ -133,7 +135,7 @@ class ConnectedHearingDeviceAddressTest {
         hapClientProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
         hearingAidProfile.stub { on { connectedDevices } doReturn listOf(bluetoothDevice) }
 
-        val options = ConnectedHearingDeviceAddress.getOptions(context)
+        val options = ConnectedHearingDeviceAddress.getOptions(context, settingsApiContext)
 
         // Options should be deduplicated (hasSize 1 instead of 2)
         assertThat(options).hasSize(1)
@@ -146,7 +148,7 @@ class ConnectedHearingDeviceAddressTest {
     fun getOptions_nameNotAvailable_returnsFallbackAddress() = runTest {
         cachedDevice.stub { on { name } doReturn null }
 
-        val options = ConnectedHearingDeviceAddress.getOptions(context)
+        val options = ConnectedHearingDeviceAddress.getOptions(context, settingsApiContext)
         val mappedName = options[0].second
 
         assertThat(mappedName).isEqualTo(TEST_ADDRESS.safe())

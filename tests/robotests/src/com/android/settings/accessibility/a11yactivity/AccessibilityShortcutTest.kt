@@ -24,6 +24,7 @@ import android.content.pm.ApplicationInfo
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
@@ -63,7 +64,10 @@ class AccessibilityShortcutTest {
         val info = createMockAccessibilityShortcutInfo(componentName)
         a11yManager.setInstalledAccessibilityShortcutListAsUser(listOf(info))
 
-        val options = AccessibilityShortcut.getOptions(context)
+        val options = AccessibilityShortcut.getOptions(
+            context,
+            SettingsApiContext(context)
+        )
 
         assertThat(options).hasSize(1)
         assertThat(options[0].first).isEqualTo(componentName.flattenToString().safe())

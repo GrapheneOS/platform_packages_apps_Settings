@@ -35,6 +35,7 @@ import com.android.settings.testutils2.Parameters
 import com.android.settings.wifi.WifiAppDataUsageScreenApi.Companion.KEY_APP_PACKAGE_NAME
 import com.android.settings.wifi.WifiAppDataUsageScreenApi.Companion.getPackageUid
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settings.api.SettingsApiContext
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -59,6 +60,7 @@ class WifiAppDataUsageScreenApiTest {
     private val mockPm = mock<PackageManager>()
     private lateinit var screen: WifiAppDataUsageScreenApi
     private lateinit var tester: ApiTester
+    private lateinit var settingsApiContext: SettingsApiContext
 
     @Before
     fun setUp() = runTest {
@@ -69,6 +71,7 @@ class WifiAppDataUsageScreenApiTest {
         }
         val factory = FakeFeatureFactory.setupForTest()
         FeatureFactory.setFactory(context, factory)
+        settingsApiContext = SettingsApiContext(context)
 
         val appInfo =
             ApplicationInfo().apply {
@@ -156,7 +159,7 @@ class WifiAppDataUsageScreenApiTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getPossibleParameters_returnsFlow() = runTest {
-        val possibleParameters = screen.getAllPossibleParameters(context).first()
+        val possibleParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
         assertThat(possibleParameters).isNotNull()
     }
 

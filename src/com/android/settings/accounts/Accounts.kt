@@ -20,6 +20,7 @@ import android.accounts.AccountManager
 import android.content.Context
 import android.os.Process
 import com.android.settings.R
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.unsafe
@@ -32,7 +33,7 @@ object Accounts : DirectFiniteOptionsType<String> {
         context.getString(R.string.accounts_as_user_type_description)
 
     // TODO(b/479499461): Add support for multiple users.
-    override suspend fun getOptions(context: Context) =
+    override suspend fun getOptions(context: Context, apiContext: ApiContext) =
         AccountManager.get(context).getAccountsAsUser(Process.myUserHandle().identifier).map {
             account ->
             account.name.unsafe() to account.name.unsafe()

@@ -32,6 +32,7 @@ import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.Parameters
+import com.android.settings.api.SettingsApiContext
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -53,6 +54,7 @@ class MobileNetworkScreenApiTest {
     private lateinit var telephonyFeatureProvider: TelephonyFeatureProvider
     private lateinit var tester: ApiTester
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val settingsApiContext = SettingsApiContext(context)
     private val subInfo1 =
         SubscriptionInfo.Builder().setId(TEST_SUB_ID).setDisplayName("test_1").build()
     private val subInfo2 =
@@ -76,7 +78,7 @@ class MobileNetworkScreenApiTest {
             on { defaultDataSubscriptionId } doReturn TEST_DEFAULT_DATA_SUB_ID
         }
         val mobileNetworkScreenApi = MobileNetworkScreenApi()
-        val allParameters = mobileNetworkScreenApi.getAllPossibleParameters(context).first()
+        val allParameters = mobileNetworkScreenApi.getAllPossibleParameters(context, settingsApiContext).first()
         mobileNetworkScreenApi.initializeParameters(allParameters)
         tester = ApiTester(mobileNetworkScreenApi)
     }

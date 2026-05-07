@@ -9,6 +9,7 @@ android_library {
     ],
     libs: [
         "BiometricsSharedLib",
+        "Settings-core",
         "SettingsLibPreference-testutils",
         "flag-junit",
     ],

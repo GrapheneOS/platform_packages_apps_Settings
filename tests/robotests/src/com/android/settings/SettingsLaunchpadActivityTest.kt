@@ -32,6 +32,7 @@ import com.android.settings.SettingsLaunchpadActivityTest.Companion.precondition
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.spa.SpaActivity
 import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.EXTRA_BINDING_SCREEN_KEY
 import com.android.settingslib.metadata.FixedArrayMap
@@ -58,6 +59,7 @@ import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import com.android.settingslib.spa.framework.util.KEY_DESTINATION
+import com.android.settingslib.testutils.GraphTestUtils
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.Flow
 import org.junit.After
@@ -271,8 +273,10 @@ class SettingsLaunchpadActivityTest {
         override fun parameters(context: Context): Flow<Bundle> =
             throw NotImplementedError("Factory only")
 
-        override fun keyParameters(context: Context): Flow<ValidatedKeyParameters> =
-            throw NotImplementedError("Factory only")
+        override fun keyParameters(
+            context: Context,
+            apiContext: ApiContext
+        ): Flow<ValidatedKeyParameters> = throw NotImplementedError("Factory only")
 
         override val parametersSchema: KeyParametersSchema
             get() = FakeDynamicSpaScreen().parametersSchema!!
@@ -284,6 +288,9 @@ class SettingsLaunchpadActivityTest {
         context = ApplicationProvider.getApplicationContext()
         clearAllStartedActivities()
         currentGrantedPermissions.clear()
+        GraphTestUtils.setRegistryApiContextGenerator { ctx: Context ->
+            GraphTestUtils.MockApiContext(ctx)
+        }
 
         // screen is enabled by default
         screenEnabled = true
@@ -972,7 +979,10 @@ class SettingsLaunchpadActivityTest {
             throw NotImplementedError("Not needed for this test")
         }
 
-        override fun keyParameters(context: Context): Flow<ValidatedKeyParameters> {
+        override fun keyParameters(
+            context: Context,
+            apiContext: ApiContext
+        ): Flow<ValidatedKeyParameters> {
             throw NotImplementedError("Not needed for this test")
         }
 

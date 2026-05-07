@@ -29,6 +29,7 @@ import android.os.PowerExemptionManager
 import android.os.UserHandle
 import com.android.settings.R
 import com.android.settings.applications.isPermissionRequested
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
@@ -58,7 +59,8 @@ internal open class AlarmsAndRemindersPackageName(private val excludeSystemApps:
     }
 
     override suspend fun getOptions(
-        context: Context
+        context: Context,
+        apiContext: ApiContext
     ): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
         val pm = context.packageManager
         val userId = UserHandle.myUserId()

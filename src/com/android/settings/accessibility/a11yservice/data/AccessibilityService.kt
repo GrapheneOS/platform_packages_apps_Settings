@@ -16,18 +16,11 @@
 
 package com.android.settings.accessibility.a11yservice.data
 
-import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Context
-import android.content.pm.ApplicationInfo
-import android.content.pm.PackageManager
-import android.content.pm.PackageManager.ApplicationInfoFlags
-import android.multiuser.Flags
 import android.os.Build
-import android.os.UserHandle
-import android.os.UserManager
 import androidx.annotation.RequiresApi
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
-import com.android.settingslib.metadata.R
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.types.EType
 import kotlinx.coroutines.flow.first
@@ -45,7 +38,7 @@ object AccessibilityService : DirectFiniteOptionsType<String> {
         "The flattened string representation of an AccessibilityService implementing an accessibility feature"
 
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
-    override suspend fun getOptions(context: Context): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
+    override suspend fun getOptions(context: Context, apiContext: ApiContext): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
       return AccessibilityRepositoryProvider.get(context)
                     .accessibilityServiceInfos
                     .first()

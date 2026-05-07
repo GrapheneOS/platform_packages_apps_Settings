@@ -41,6 +41,8 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.testutils.GraphTestUtils.setRegistryApiContextGenerator
+import org.junit.Before
 
 @RunWith(RobolectricTestRunner::class)
 class CatalystStateProviderExecutorTest {
@@ -51,6 +53,13 @@ class CatalystStateProviderExecutorTest {
             it.setLocale(Locale.ENGLISH)
         }
     )
+
+    @Before
+    fun setUp() {
+        setRegistryApiContextGenerator{
+                context -> GraphTestUtils.MockApiContext(context)
+        }
+    }
 
     @Test
     fun execute_onPersistentPreference_returnsCorrectPreferencePurpose() = runTest {
@@ -731,5 +740,73 @@ class CatalystStateProviderExecutorTest {
                 set { execute {} }
             }
         }
+    }
+
+    @Test
+    fun execute_onTwoScreensWithTwoPreferences_useTheSameWrapper() = runTest {
+        var generatorCalls = 0
+        lateinit var mockWrapper: GraphTestUtils.MockApiContext
+        setRegistryApiContextGenerator { context ->
+            generatorCalls++
+            mockWrapper = GraphTestUtils.MockApiContext(context)
+            mockWrapper
+        }
+
+        setRegistryFactories(
+            GraphTestUtils.createApiFirstScreenWithWrapper("screen_key_1", R.string.preference_purpose, "preference_key_1", "preference_key_2"),
+            GraphTestUtils.createApiFirstScreenWithWrapper("screen_key_2", R.string.preference_purpose, "preference_key_3", "preference_key_4")
+        )
+
+        val config = com.android.settings.appfunctions.CatalystConfig(
+            screenConfigs = listOf(
+                com.android.settings.appfunctions.PerScreenCatalystConfig(enabled = true, screenKey = "screen_key_1"),
+                com.android.settings.appfunctions.PerScreenCatalystConfig(enabled = true, screenKey = "screen_key_2")
+            )
+        )
+
+        val executor = CatalystStateProviderExecutor(
+            config,
+            context,
+            englishContext
+        )
+
+        executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+
+        assertThat(generatorCalls).isEqualTo(1)
+        assertThat(mockWrapper.preferencePreconditionServiceCalls).isEqualTo(8)
+        assertThat(mockWrapper.getPreconditionServiceCalls).isEqualTo(8)
+        assertThat(mockWrapper.setPreconditionServiceCalls).isEqualTo(4)
+        assertThat(mockWrapper.getExecuteServiceCalls).isEqualTo(4)
+        assertThat(mockWrapper.setExecuteServiceCalls).isEqualTo(0)
+    }
+
+    @Test
+    fun execute_onSingleScreen_useTheSameWrapper() = runTest {
+        var generatorCalls = 0
+        lateinit var mockWrapper: GraphTestUtils.MockApiContext
+        setRegistryApiContextGenerator { context ->
+            generatorCalls++
+            mockWrapper = GraphTestUtils.MockApiContext(context)
+            mockWrapper
+        }
+
+        setRegistryFactories(
+            GraphTestUtils.createApiFirstScreenWithWrapper("screen_key_1", R.string.preference_purpose, "preference_key_1", "preference_key_2")
+        )
+
+        val executor = CatalystStateProviderExecutor(
+            buildConfig("screen_key_1", emptyList()),
+            context,
+            englishContext
+        )
+
+        executor.execute(DeviceStateAppFunctionType.GET_UNCATEGORIZED)
+
+        assertThat(generatorCalls).isEqualTo(1)
+        assertThat(mockWrapper.preferencePreconditionServiceCalls).isEqualTo(4)
+        assertThat(mockWrapper.getPreconditionServiceCalls).isEqualTo(4)
+        assertThat(mockWrapper.setPreconditionServiceCalls).isEqualTo(2)
+        assertThat(mockWrapper.getExecuteServiceCalls).isEqualTo(2)
+        assertThat(mockWrapper.setExecuteServiceCalls).isEqualTo(0)
     }
 }

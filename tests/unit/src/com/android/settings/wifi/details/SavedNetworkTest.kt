@@ -24,6 +24,7 @@ import com.android.settings.wifi.factory.WifiFeatureProvider
 import com.android.settings.wifi.repository.SavedNetworkInfo
 import com.android.settings.wifi.repository.SavedNetworkRepository
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
+import com.android.settings.api.SettingsApiContext
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
@@ -37,6 +38,7 @@ import org.mockito.kotlin.stub
 class SavedNetworkTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val settingsApiContext = SettingsApiContext(context)
     private val mockSavedNetworkRepository = mock<SavedNetworkRepository>()
     private lateinit var provider: WifiFeatureProvider
     private lateinit var savedNetwork: SavedNetwork
@@ -75,7 +77,7 @@ class SavedNetworkTest {
 
     @Test
     fun getOptions_returnsMappedNetworks() = runTest {
-        val options = savedNetwork.getOptions(context)
+        val options = savedNetwork.getOptions(context, settingsApiContext)
 
         assertThat(options).hasSize(2)
         assertThat(options[0].first).isEqualTo(SafetyAnnotated.Unsafe(fakeInfo1.lookupKey))

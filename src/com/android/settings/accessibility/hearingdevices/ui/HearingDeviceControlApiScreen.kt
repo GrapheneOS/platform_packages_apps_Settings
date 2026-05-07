@@ -65,7 +65,7 @@ class HearingDeviceControlApiScreen :
     private fun getPresetController(context: Context): PresetController? =
         presetController
             ?: getProfileManager(context)?.let { pm ->
-                PresetController(pm, null).also { presetController = it }
+                PresetController(pm, null as PresetController.PresetControlCallback?).also { presetController = it }
             }
 
     init {

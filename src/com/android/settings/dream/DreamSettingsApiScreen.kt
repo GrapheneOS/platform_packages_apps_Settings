@@ -20,6 +20,7 @@ import android.content.Context
 import androidx.annotation.StringRes
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.dream.DreamBackend
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -27,7 +28,6 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
-import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 import com.android.settingslib.metadata.preferencesapi.types.FiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.types.EType
@@ -87,7 +87,7 @@ class DreamSettingsApiScreen :
     private object WhenToDreamType : FiniteOptionsType<WhenToDream, Int> {
         override val externalType: EType<Int> = EType.Int
 
-        override suspend fun getOptions(context: Context): List<Pair<SafetyAnnotated<Int>, SafetyAnnotated<String>>> {
+        override suspend fun getOptions(context: Context, apiContext: ApiContext): List<Pair<SafetyAnnotated<Int>, SafetyAnnotated<String>>> {
             val validValues = DreamUtils.getWhenToDreamOptions(context.resources).toSet()
             val posturingSupported =
                 context.resources.getBoolean(R.bool.config_posturing_supported)

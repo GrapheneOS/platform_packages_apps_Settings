@@ -20,6 +20,7 @@ import android.content.Context
 import com.android.settings.R
 import com.android.settings.bluetooth.Utils
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
@@ -39,7 +40,8 @@ open class ConnectedHearingDeviceAddress : DirectFiniteOptionsType<String> {
         context.getString(R.string.hearing_device_bluetooth_address_description)
 
     override suspend fun getOptions(
-        context: Context
+        context: Context,
+        apiContext: ApiContext
     ): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
         val bluetoothManager = Utils.getLocalBtManager(context)
         val ashaProfile = bluetoothManager?.profileManager?.hearingAidProfile

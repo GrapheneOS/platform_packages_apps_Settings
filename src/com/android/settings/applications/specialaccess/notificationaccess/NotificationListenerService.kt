@@ -26,6 +26,7 @@ import android.os.UserHandle
 import android.os.UserManager
 import androidx.annotation.RequiresApi
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.R
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.types.EType
@@ -42,7 +43,7 @@ object NotificationListenerService : DirectFiniteOptionsType<String> {
         "The flattened string representation of a NotificationListenerService"
 
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
-    override suspend fun getOptions(context: Context) =
+    override suspend fun getOptions(context: Context, apiContext: ApiContext) =
       AppsNotificationAccessScreen.loadNotificationListenerServices(context).map {
         val flattened = (it.packageName + "/" + it.name).safe()
         Pair(flattened, flattened)

@@ -22,6 +22,7 @@ import android.content.pm.PackageManager
 import android.os.Build
 import android.os.UserHandle
 import androidx.annotation.RequiresApi
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.R
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.safe
@@ -63,7 +64,8 @@ open class InstalledPackageName(
 
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
     override suspend fun getOptions(
-        context: Context
+        context: Context,
+        apiContext: ApiContext
     ): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
         val pm = context.packageManager
         val userId = UserHandle.myUserId()

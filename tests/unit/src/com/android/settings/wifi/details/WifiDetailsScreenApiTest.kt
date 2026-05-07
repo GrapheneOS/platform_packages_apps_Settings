@@ -22,6 +22,7 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
@@ -47,6 +48,7 @@ class WifiDetailsScreenApiTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     // TODO(b/494298373): Replace SavedNetworkRepository with SaveNetwork.
+    private val settingsApiContext = SettingsApiContext(context)
     private val mockSavedNetworkRepository = mock<SavedNetworkRepository>()
     private lateinit var provider: WifiFeatureProvider
     private lateinit var screen: WifiDetailsScreenApi
@@ -80,7 +82,7 @@ class WifiDetailsScreenApiTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun launchScreenExtra_parameterized_returnsCorrectExtras() = runTest {
-        val allParameters = screen.getAllPossibleParameters(context).first()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
         screen.initializeParameters(allParameters)
 
         val extras = screen.getLaunchScreenExtra(context)

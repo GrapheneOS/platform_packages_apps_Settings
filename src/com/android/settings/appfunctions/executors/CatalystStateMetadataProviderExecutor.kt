@@ -28,6 +28,7 @@ import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateMetadataProviderExecutorResult
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.PreferenceGetterFlags
 import com.android.settingslib.graph.proto.PreferenceProto
 import com.android.settingslib.graph.proto.PreferenceValueDescriptorProto
@@ -67,7 +68,6 @@ import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
-import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.supervisorScope
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
@@ -83,6 +83,8 @@ class CatalystStateMetadataProviderExecutor(
 ) : DeviceStateExecutor {
     private val perScreenConfigMap = config.screenConfigs.associateBy { it.screenKey }
     private val screenKeyList = perScreenConfigMap.keys.toList()
+
+    private val apiContext = PreferenceScreenRegistry.apiContextGenerator(context)
 
     override suspend fun execute(
         appFunctionType: DeviceStateAppFunctionType,
@@ -137,6 +139,7 @@ class CatalystStateMetadataProviderExecutor(
                                                         .createScreenInstanceForMetadata(
                                                             context,
                                                             screenKey,
+                                                            apiContext
                                                         )
                                                 val result = if (
                                                     screenMetadata != null &&
@@ -286,6 +289,7 @@ class CatalystStateMetadataProviderExecutor(
             getEnabledPreferencesHierarchy(
                 config,
                 context,
+                apiContext,
                 appFunctionType = null,
                 screenKey,
                 removeDuplicates = isParameterized,
@@ -311,13 +315,13 @@ class CatalystStateMetadataProviderExecutor(
         val types = mutableMapOf<String, ItemizationType>()
         hierarchy.values.flatten().forEach { node ->
             (node.metadata as? ApiPreference<*, *>)?.let {
-                types[it.type.toItemizationType(context).key] = it.type.toItemizationType(context)
+                types[it.type.toItemizationType(context, apiContext).key] = it.type.toItemizationType(context, apiContext)
             }
         }
         hierarchy.keys.forEach { screenMetaData ->
             screenMetaData.keyParametersSchema?.getParameters()?.values?.forEach { param ->
-                types[param.type.toItemizationType(context).key] =
-                    param.type.toItemizationType(context)
+                val itemizationType = param.type.toItemizationType(context, apiContext)
+                types[itemizationType.key] = itemizationType
             }
         }
 
@@ -340,6 +344,7 @@ class CatalystStateMetadataProviderExecutor(
                 try {
                     metadata.toProto(
                         context,
+                        apiContext,
                         Binder.getCallingPid(),
                         Binder.getCallingUid(),
                         screenMetaData,
@@ -383,8 +388,8 @@ class CatalystStateMetadataProviderExecutor(
                         metadata.getPreconditionsAsString(context),
                         metadata.setPreconditionsAsString(context),
                         metadata.setWarningAsString(context),
-                        metadata.stableAccessPreconditionFailuresAsString(context),
-                        metadata.stableSetPreconditionFailuresAsString(context),
+                        metadata.stableAccessPreconditionFailuresAsString(context, apiContext),
+                        metadata.stableSetPreconditionFailuresAsString(context, apiContext),
                     )
                     .joinToString(separator = "\n")
                     .replace("..", ".")
@@ -452,7 +457,7 @@ class CatalystStateMetadataProviderExecutor(
                         else screenMetaData.getPreferenceScreenTitle(context)?.toString() ?: "",
                         screenMetaData.getPreferencePurpose(context),
                         screenMetaData.accessPreconditionsAsString(context),
-                        screenMetaData.stableAccessPreconditionFailuresAsString(context)
+                        screenMetaData.stableAccessPreconditionFailuresAsString(context, apiContext)
                     )
                     .filter { it.isNotBlank() }
                     .joinToString(". ")
@@ -573,13 +578,16 @@ class CatalystStateMetadataProviderExecutor(
     }
 }
 
-suspend fun ApiType<*, *>.toItemizationType(context: Context): ItemizationType {
+suspend fun ApiType<*, *>.toItemizationType(
+    context: Context,
+    apiContext: ApiContext
+): ItemizationType {
     return ItemizationType(
         key = getKey(),
         hintText = getDescription(context),
         values =
             if (this is FiniteOptionsType) {
-                getOptions(context)
+                getOptions(context, apiContext)
                     .map {
                         ItemizationDetail(
                             key = extractSafety(it.first).toString(),

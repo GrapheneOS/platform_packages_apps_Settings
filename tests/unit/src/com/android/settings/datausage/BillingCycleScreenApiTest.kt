@@ -32,6 +32,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.Parameters
+import com.android.settings.api.SettingsApiContext
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
@@ -55,6 +56,7 @@ class BillingCycleScreenApiTest {
     @Mock private lateinit var mockNetworkPolicyRepository: NetworkPolicyRepository
 
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val settingsApiContext = SettingsApiContext(context)
     private lateinit var tester: ApiTester
 
     @Before
@@ -65,7 +67,7 @@ class BillingCycleScreenApiTest {
         }
 
         val billingCycleScreenApi = BillingCycleScreenApi()
-        val allParameters = billingCycleScreenApi.getAllPossibleParameters(context).first()
+        val allParameters = billingCycleScreenApi.getAllPossibleParameters(context, settingsApiContext).first()
         billingCycleScreenApi.initializeParameters(allParameters)
         tester = ApiTester(billingCycleScreenApi)
     }
