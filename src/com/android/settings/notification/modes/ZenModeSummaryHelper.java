@@ -73,10 +73,13 @@ public class ZenModeSummaryHelper {
 
     private final Context mContext;
     private final ZenHelperBackend mBackend;
+    private final boolean mSupportsDeviceEffects;
 
     public ZenModeSummaryHelper(@NonNull Context context, @NonNull ZenHelperBackend backend) {
         mContext = context;
         mBackend = backend;
+        mSupportsDeviceEffects = context.getResources().getBoolean(
+                com.android.internal.R.bool.config_supportsExtendedModesBehaviors);
     }
 
     private static final int[] ALL_PRIORITY_CATEGORIES = {
@@ -221,42 +224,44 @@ public class ZenModeSummaryHelper {
             enabledEffects.add(getBlockedEffectsSummary(zenMode));
             isFirst = false;
         }
-        ZenDeviceEffects currEffects = zenMode.getDeviceEffects();
-        if (currEffects.shouldDisplayGrayscale()) {
-            if (isFirst) {
-                enabledEffects.add(mContext.getString(R.string.mode_grayscale_title));
-            } else {
-                enabledEffects.add(mContext.getString(
-                        R.string.mode_grayscale_title_secondary_list));
+        if (mSupportsDeviceEffects) {
+            ZenDeviceEffects currEffects = zenMode.getDeviceEffects();
+            if (currEffects.shouldDisplayGrayscale()) {
+                if (isFirst) {
+                    enabledEffects.add(mContext.getString(R.string.mode_grayscale_title));
+                } else {
+                    enabledEffects.add(mContext.getString(
+                            R.string.mode_grayscale_title_secondary_list));
+                }
+                isFirst = false;
             }
-            isFirst = false;
-        }
-        if (currEffects.shouldSuppressAmbientDisplay()) {
-            if (isFirst) {
-                enabledEffects.add(mContext.getString(R.string.mode_aod_title));
-            } else {
-                enabledEffects.add(mContext.getString(
-                        R.string.mode_aod_title_secondary_list));
+            if (currEffects.shouldSuppressAmbientDisplay()) {
+                if (isFirst) {
+                    enabledEffects.add(mContext.getString(R.string.mode_aod_title));
+                } else {
+                    enabledEffects.add(mContext.getString(
+                            R.string.mode_aod_title_secondary_list));
+                }
+                isFirst = false;
             }
-            isFirst = false;
-        }
-        if (currEffects.shouldDimWallpaper()) {
-            if (isFirst) {
-                enabledEffects.add(mContext.getString(R.string.mode_wallpaper_title));
-            } else {
-                enabledEffects.add(mContext.getString(
-                        R.string.mode_wallpaper_title_secondary_list));
+            if (currEffects.shouldDimWallpaper()) {
+                if (isFirst) {
+                    enabledEffects.add(mContext.getString(R.string.mode_wallpaper_title));
+                } else {
+                    enabledEffects.add(mContext.getString(
+                            R.string.mode_wallpaper_title_secondary_list));
+                }
+                isFirst = false;
             }
-            isFirst = false;
-        }
-        if (currEffects.shouldUseNightMode()) {
-            if (isFirst) {
-                enabledEffects.add(mContext.getString(R.string.mode_dark_theme_title));
-            } else {
-                enabledEffects.add(mContext.getString(
-                        R.string.mode_dark_theme_title_secondary_list));
+            if (currEffects.shouldUseNightMode()) {
+                if (isFirst) {
+                    enabledEffects.add(mContext.getString(R.string.mode_dark_theme_title));
+                } else {
+                    enabledEffects.add(mContext.getString(
+                            R.string.mode_dark_theme_title_secondary_list));
+                }
+                isFirst = false;
             }
-            isFirst = false;
         }
 
         int numCategories = enabledEffects.size();

@@ -31,6 +31,8 @@ import com.android.settingslib.notification.modes.TestModeBuilder;
 import com.android.settingslib.notification.modes.ZenMode;
 import com.android.settingslib.notification.modes.ZenModesBackend;
 
+import com.android.settings.testutils.shadow.SettingsShadowResources;
+
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
@@ -38,10 +40,12 @@ import org.junit.runner.RunWith;
 import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
+import org.robolectric.annotation.Config;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
+@Config(shadows = SettingsShadowResources.class)
 public final class ZenModeDisplayEffectPreferenceControllerTest {
 
     private Context mContext;
@@ -55,6 +59,28 @@ public final class ZenModeDisplayEffectPreferenceControllerTest {
     public void setup() {
         MockitoAnnotations.initMocks(this);
         mContext = RuntimeEnvironment.application;
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.bool.config_supportsExtendedModesBehaviors,
+                true);
+    }
+
+    @Test
+    public void isAvailable_configOn() {
+        ZenModeDisplayEffectPreferenceController controller =
+                new ZenModeDisplayEffectPreferenceController(
+                        mContext, "effect_greyscale", mBackend);
+        assertThat(controller.isAvailable()).isTrue();
+    }
+
+    @Test
+    public void isAvailable_notIfConfigOff() {
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.bool.config_supportsExtendedModesBehaviors,
+                false);
+        ZenModeDisplayEffectPreferenceController controller =
+                new ZenModeDisplayEffectPreferenceController(
+                        mContext, "effect_greyscale", mBackend);
+        assertThat(controller.isAvailable()).isFalse();
     }
 
     @Test
