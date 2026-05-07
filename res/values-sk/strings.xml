@@ -1504,7 +1504,7 @@
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Zrušiť"</string>
     <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Chrániť SIM kartu"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Ochrana zámkou SIM karty"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Uzamknite SIM kartu"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Uzamknúť SIM kartu"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Spravované Androidom"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Nespravuje Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registrácia bola úspešná"</string>
@@ -2198,7 +2198,7 @@
     <string name="keyboard_shortcuts_helper" msgid="6934420811737731188">"Zobraziť klávesové skratky"</string>
     <string name="language_and_input_for_work_category_title" msgid="2546950919124199743">"Klávesnice a nástroje pracovného profilu"</string>
     <string name="keyboard_default_layout" msgid="5377811770620422301">"Predvolené"</string>
-    <string name="game_controller_settings_title" msgid="7088469312082579978">"Herné ovládače"</string>
+    <string name="game_controller_settings_title" msgid="7088469312082579978">"Herný ovládač"</string>
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Prispôsobte akcie spúšťané tlačidlami ovládača"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Tlačidlá"</string>
     <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Smer"</string>
@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certifikácia Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifikovaná"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Necertifikovaná"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certifikované\n\nToto zariadenie prešlo testom kompatibility s Androidom a môže bezpečne spúšťať aplikácie od Googlu a z Obchodu Play."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Toto zariadenie neprešlo testom kompatibility s Androidom a môže byť nebezpečné."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalencia zostavy"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko distribuovaná"</string>
@@ -4443,48 +4444,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odomknutý"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Keď je zavádzací program systému uzamknutý, v tomto zariadení sa dajú inštalovať iba oficiálne overené zostavy Androidu."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Keď je zavádzací program systému odomknutý, v tomto zariadení sa dajú inštalovať neoficiálne a potenciálne nebezpečné zostavy. Ak ho chcete uzamknúť, postupujte podľa pokynov výrobcu zariadenia."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Prístup k rootovaniu"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Obmedzený"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neobmedzený"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Obmedzený prístup k rootovaniu obmedzuje potenciálne poškodenie, ktoré môže malvér spôsobiť v zariadení."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neobmedzený prístup k rootovaniu vystavuje vaše zariadenie vážnym narušeniam zabezpečenia a dokonca potenciálnemu poškodeniu. Ak chcete obmedziť prístup k rootovaniu, postupujte podľa pokynov výrobcu zariadenia."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Overenie pomocou iného zariadenia"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Haš overeného zapnutia"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pravosť verzie Androidu si môžete overiť pomocou dôveryhodného druhého zariadenia."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Čo budete potrebovať"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Ďalšie zariadenie s prehliadačom"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Použite počítač, tablet alebo telefón, ktorému dôverujete."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"V druhom zariadení prejdite na webovú adresu zobrazenú na ďalšej obrazovke."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Týmto zariadením naskenujte QR kód, ktorý sa zobrazuje v druhom zariadení."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Skontrolujte, či sú informácie na oboch obrazovkách rovnaké."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Môžeme začať"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Prejdite na túto webovú adresu v druhom zariadení"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Pomocou druhého zariadenia naskenujte tento QR kód alebo zadajte webovú adresu nižšie. Postupujte podľa pokynov, potom sa sem vráťte a pokračujte."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Skontrolujte, či ste na správnej webovej adrese"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Naskenujte QR kód v druhom zariadení"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Týmto sa odošlú jedinečné informácie vášho zariadenia, nazývané identifikátory, aby ich druhé zariadenie mohlo overiť."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Odosielajú sa informácie o zariadení…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Môže to chvíľu trvať"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Overenie bolo dokončené"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Porovnajte informácie o zariadení nižšie s tými vo svojom druhom zariadení a uistite sa, že sa zhodujú."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ak sa informácie v oboch zariadeniach nezhodujú, toto zariadenie môže používať nebezpečnú verziu Androidu s bezpečnostnými rizikami."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Tento pracovný profil spravuje aplikácia:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Spravované aplikáciou <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5515,16 +5505,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Nastavte si predvoľby mobilnej siete, aby ste mohli v tomto zariadení používať viac SIM kariet"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Označte si SIM karty štítkami"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Tieto štítky sa budú zobrazovať v Nastaveniach a pri uskutočňovaní hovorov, odosielaní textových správ a používaní dát."</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Tieto štítky sa budú zobrazovať pri odosielaní textových správ, používaní dát a v Nastaveniach."</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Štítok SIM karty"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Štítok"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Vyberte, ktoré SIM používať"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Nemôžete súčasne používať dve SIM karty"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Nastavenie primárnych SIM kariet"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Vyberte, ktoré SIM karty sa majú predvolene využívať na hovory, textové správy a dáta"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Vyberte, ktoré SIM karty sa majú predvolene využívať na textové správy a dáta"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Vaše primárne SIM karty"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Hovory"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Textové správy"</string>
@@ -6017,7 +6005,7 @@
     <string name="force_swcrypto_fallback_summary" msgid="181969966310309701">"Vynútiť, aby správa kľúčov DRM používala softvérovú kryptografiu whitebox"</string>
     <string name="fingerprint_acquired_imager_dirty_udfps" msgid="7005042288289506776">"Vyčistite obrazovku okolo senzora a skúste to znova"</string>
     <string name="sim_category_converted_sim" msgid="8575548015816988908">"Skonvertovaná na eSIM. Vyberte ju a zahoďte."</string>
-    <string name="sync_across_devices_title" msgid="3447757705383089345">"Synchronizácia medzi zariadeniami"</string>
+    <string name="sync_across_devices_title" msgid="3447757705383089345">"Synchronizovať medzi zariadeniami"</string>
     <string name="device_diagnostics_title" msgid="2914523189695727897">"Diagnostika zariadenia"</string>
     <string name="audio_sharing_title" msgid="4144157137502923821">"Zdieľanie zvuku"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Zdieľať zvuk"</string>
@@ -6194,10 +6182,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Každý obchod hodnotí obsah inak. Hodnotenie aplikácie sa môže v rôznych obchodoch líšiť."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrovanie aplikácií podľa hodnotení obsahu"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limity aplikácií"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Povoliť aplikáciu"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokovaná"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtre webového obsahu"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtre webov, blokovať weby, filtre prehliadača, blokovať explicitné weby, filtrovať weby, blokovať výsledky vyhľadávania, filtrovať explicitné výsledky vyhľadávania, obmedzenia obsahu"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Weby"</string>

@@ -28,5 +28,6 @@
     <string name="user_revoke_admin_for_self_confirm_title" msgid="5661292626700927475">"¿Seguro que quieres quitarte los privilegios de administrador?"</string>
     <string name="user_remove_last_admin_message" msgid="1144142132714186560">"Eres el único administrador de este dispositivo, por lo que tu perfil de usuario no se puede eliminar. Si quieres eliminarlo, puedes asignar el rol de administrador a otro usuario o borrar todos los datos del dispositivo yendo a Sistema &gt; Opciones de restablecimiento &gt; Volver al estado de fábrica (borrar todo)."</string>
     <string name="user_revoke_last_admin_message" msgid="8342553797960950789">"Eres el único usuario administrador de este dispositivo. Si ya no quieres ser administrador, primero debes asignar ese rol a otro usuario."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Estoy listo"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Debes verificar que eres el padre"</string>
 </resources>

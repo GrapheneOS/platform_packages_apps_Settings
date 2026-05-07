@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификат од Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертифициранo"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не е сертифициранo"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Сертифициранo\n\nУредов го помина тестирањето за компатибилност со Android и може безбедно да извршува апликации од Google и од Play Store."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Уредов не го поминал тестирањето за компатибилност на Android и може да е небезбеден."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Распространетост на верзијата"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко дистрибуирани"</string>
@@ -4443,48 +4444,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Отклучен"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Додека вчитувачот на системот е заклучен, на уредов може да се инсталираат само официјални, потврдени верзии на Android."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Додека вчитувачот на системот е отклучен, на уредов може да се инсталираат неофицијални и потенцијално опасни верзии. За да го заклучите вчитувачот на системот, следете ги упатствата од производителот на уредот."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Пристап со администраторски права"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Ограничен"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Неограничен"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ограничениот пристап со администраторски права ги ограничува потенцијалните штети што злонамерниот софтвер може да му ги нанесе на уредот."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Неограничениот пристап со администраторски права го изложува вашиот уред на сериозни безбедносни пропусти, па дури и на потенцијална штета. За да го ограничите пристапот со администраторски права, следете ги инструкциите од производителот на уредот."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Потврдете со друг уред"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хаш на потврдено подигање"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Може да проверите дали вашата верзија на Android е автентична со помош на втор доверлив уред."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Што е потребно"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Друг уред со прелистувач"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Користете доверлив компјутер, таблет или телефон."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"На другиот уред, одете на URL-адресата прикажана на следниот екран."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Со овој уред, скенирајте го QR-кодот што ќе се појави на другиот уред."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Проверете дали информациите на двата екрана се идентични."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Започнуваме"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Отворете ја интернет-адресава со другиот уред"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Со другиот уред, скенирајте го QR-кодов или внесете ја интернет-адресата подолу. Следете ги инструкциите, па вратете се овде за да продолжите."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Проверете дали сте на вистинската интернет-адреса"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Скенирајте го QR-кодот на другиот уред"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Со ова се испраќаат уникатните податоци на вашиот уред, познати како идентификатори, за да може другиот уред да ги потврди."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Се испраќаат податоците за вашиот уред…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Ова може да потрае малку"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Потврдата е завршена"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Споредете ги податоците за уредот подолу со податоците на другиот уред за да се уверите дека се совпаѓаат."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ако податоците на двата уреда не се совпаѓаат, уредов можеби користи небезбедна верзија на Android со безбедносни ризици."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Со овој работен профил управува:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управувано од <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5515,16 +5505,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Одредете ги поставките за мобилната мрежа за да користите повеќе SIM-картички на уредов"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Етикетирајте ги SIM-картичките"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Ќе ги гледате етикетиве кога упатувате повици, испраќате пораки и користите мобилен интернет, како и во „Поставки“"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Ќе ги гледате етикетиве кога испраќате пораки и користите мобилен интернет, како и во „Поставки“"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Етикета на SIM-картичката"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Етикета"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Изберете SIM за користење"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Може да користите 2 SIM-картички истовремено"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Поставете примарни SIM-картички"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Изберете кои SIM-картички да се користат стандардно за повици, пораки и мобилен интернет"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Изберете кои SIM-картички да се користат стандардно за пораки и мобилен интернет"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Вашите главни SIM-картички"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Повици"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Пораки"</string>

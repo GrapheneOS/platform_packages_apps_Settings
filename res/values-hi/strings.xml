@@ -2606,7 +2606,7 @@
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"अगर \'एक्सपैंडेड\' विकल्प का इस्तेमाल करने में आपको समस्याएं आ रही हैं, तो \'स्टैंडर्ड\' विकल्प का इस्तेमाल करें."</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"फ़ोर्स इनवर्ट, रंग बदलने की सुविधा, कंट्रास्ट, स्मार्ट इनवर्ट"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"फ़ोर्स इनवर्ट, रंग बदलने की सुविधा, कंट्रास्ट, स्मार्ट इनवर्ट, ऐप्लिकेशन के हिसाब से, अपवाद, अलग-अलग ऐप्लिकेशन, ऐप्लिकेशन के लिए डार्क मोड"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ऐप्लिकेशन पर गहरे रंग वाली थीम लागू करने की सुविधा"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ऐप पर गहरे रंग वाली थीम लागू करना"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"सभी ऐप्लिकेशन पर लागू की गई गहरे रंग वाली थीम की सेटिंग"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"सभी ऐप्लिकेशन पर लागू की गई गहरे रंग वाली थीम की सेटिंग खोलें"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"ऐप्लिकेशन पर गहरे रंग वाली थीम लागू करने की सुविधा ज़्यादातर ऐप्लिकेशन को अपने-आप गहरे रंग में बदल देती है, ताकि उसमें मौजूद कॉन्टेंट आसानी से पढ़ा जा सके.\n\nऐप्लिकेशन पर गहरे रंग वाली थीम लागू करने के लिए, उस ऐप्लिकेशन का टॉगल चालू रखें. अगर कोई ऐप्लिकेशन गहरे रंग वाली थीम के साथ सही तरीके से नहीं दिख रहा है, तो ऐप्लिकेशन की थीम का इस्तेमाल करने के लिए, उसका टॉगल बंद करें."</string>
@@ -3155,11 +3155,11 @@
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"बैटरी लाइफ़ बढ़ाने के लिए, यह सुविधा अपने-आप सबसे अच्छा इंटरनेट कनेक्शन चुनती है"</string>
     <string name="cellular_security_title" msgid="5562899485544677941">"मोबाइल नेटवर्क की सुरक्षा"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"नेटवर्क टाइप, एन्क्रिप्शन, सूचनाएं कंट्रोल करने की सेटिंग"</string>
-    <string name="cellular_security_top_intro" msgid="4190908521080878539">"ये सेटिंग, पुराने या असुरक्षित नेटवर्क से आपके कॉल, मैसेज, और डेटा को सुरक्षित रखती हैं. ये नेटवर्क, आपकी निगरानी करने या डेटा चोरी करने के लिए इस्तेमाल किए जा सकते हैं."</string>
+    <string name="cellular_security_top_intro" msgid="4190908521080878539">"ये सेटिंग आपके कॉल, मैसेज, और डेटा को पुराने पड़ चुके या ऐसे नेटवर्क से सुरक्षित रखती हैं जिनमें एन्क्रिप्शन की सुविधा नहीं होती. ऐसे नेटवर्क से कनेक्ट होने पर, आपका डेटा चोरी होने या आपकी निगरानी होने का खतरा हो सकता है."</string>
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"मोबाइल नेटवर्क की सुरक्षा"</string>
     <string name="cellular_security_notifications" msgid="4619728340612184944">"सूचनाएं"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"नेटवर्क से जुड़ी सूचनाएं"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"इन मामलों में सूचना मिलेगीः डिवाइस जब किसी असुरक्षित नेटवर्क से कनेक्ट होगा या कोई नेटवर्क उसका यूनीक आईडी या सिम आईडी रिकॉर्ड करेगा"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"डिवाइस जब किसी असुरक्षित नेटवर्क से कनेक्ट होगा या कोई नेटवर्क उसका यूनीक डिवाइस आईडी या सिम आईडी रिकॉर्ड करेगा, तब आपको इसकी सूचना मिलेगी"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"नेटवर्क जनरेशन"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G नेटवर्क से सुरक्षित रखने वाली सुविधा, डिवाइस को ऐसे नेटवर्क से कनेक्ट होने से रोकती है, क्योंकि ये कम सुरक्षित होते हैं. इस वजह से कुछ जगहों पर कनेक्टिविटी खराब हो सकती है. आपातकालीन कॉल के लिए, 2G नेटवर्क हमेशा उपलब्ध होते हैं. हालांकि, ऐसा हो सकता है कि अंतरराष्ट्रीय रोमिंग के दौरान ऐसे कॉल कनेक्ट न हों."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G नेटवर्क से सुरक्षित रखने वाली सुविधा"</string>
@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect सर्टिफ़िकेशन"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"सर्टिफ़ाइड है"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"सर्टिफ़ाइड नहीं है"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"सर्टिफ़ाइड\n\nइस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास कर लिया है. इस पर Google और Play Store के ऐप्लिकेशन सुरक्षित तरीके से चलाए जा सकते हैं."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास नहीं किया है. इसलिए, यह असुरक्षित हो सकता है."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"बिल्ड कितना आम है"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ज़्यादा लोगों के साथ शेयर किए गए बिल्ड"</string>
@@ -4443,11 +4444,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक है"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"बूटलोडर लॉक होने पर, इस डिवाइस पर सिर्फ़ आधिकारिक और पुष्टि किए गए Android बिल्ड इंस्टॉल किए जा सकते हैं."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"बूटलोडर अनलॉक होने पर, इस डिवाइस पर गैर-आधिकारिक और संभावित रूप से खतरनाक बिल्ड इंस्टॉल किए जा सकते हैं. बूटलोडर को लॉक करने के लिए, डिवाइस बनाने वाली कंपनी के निर्देशों का पालन करें."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"रूट ऐक्सेस"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"पाबंदी है"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"कोई पाबंदी नहीं है"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"रूट ऐक्सेस पर पाबंदी लगाने से, मैलवेयर की वजह से डिवाइस को होने वाले संभावित नुकसान को कम किया जा सकता है."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"रूट ऐक्सेस पर कोई पाबंदी न होने की वजह से, आपके डिवाइस की सुरक्षा को खतरा हो सकता है. साथ ही, डिवाइस को नुकसान पहुंच सकता है. रूट ऐक्सेस को सीमित करने के लिए, डिवाइस बनाने वाली कंपनी के निर्देशों का पालन करें."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"किसी दूसरे डिवाइस से पुष्टि करें"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"वेरिफ़ाइड बूट हैश"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"किसी दूसरे भरोसेमंद डिवाइस का इस्तेमाल करके, इस बात की दोबारा जांच की जा सकती है कि आपके Android डिवाइस का वर्शन असली है या नहीं."</string>
@@ -4468,6 +4464,18 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"पुष्टि की प्रोसेस पूरी हो गई"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"यहां दिए गए डिवाइस की जानकारी की तुलना अपने दूसरे डिवाइस पर मौजूद जानकारी से करें, ताकि यह पक्का किया जा सके कि दोनों पर मौजूद जानकारी मेल खाती है."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"अगर दोनों डिवाइसों पर दी गई जानकारी मेल नहीं खाती है, तो हो सकता है कि इस डिवाइस पर Android का कोई असुरक्षित वर्शन इस्तेमाल किया जा रहा हो, जिससे सुरक्षा से जुड़े जोखिम पैदा हो सकते हैं."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"इस वर्क प्रोफ़ाइल को यह ऐप्लिकेशन मैनेज करता है:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> मैनेज करता है"</string>
     <string name="launch_by_default" msgid="892824422067985734">"डिफ़ॉल्ट रूप से खुले"</string>
@@ -5714,7 +5722,7 @@
     <string name="media_controls_title" msgid="403271085636252597">"मीडिया"</string>
     <string name="media_controls_resume_title" msgid="855076860336652370">"मीडिया प्लेयर को पिन करें"</string>
     <string name="media_controls_resume_description" msgid="3163482266454802097">"क्विक सेटिंग में मीडिया प्लेयर खुला रहता है, ताकि आप मीडिया को तुरंत वहीं से शुरू कर सकें जहां उसे छोड़ा था"</string>
-    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"लॉक स्क्रीन पर मीडिया दिखाने की अनुमति"</string>
+    <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"लॉक स्क्रीन पर मीडिया दिखाने की अनुमति दें"</string>
     <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"लॉक स्क्रीन पर मीडिया प्लेयर खुला रहता है, ताकि आप मीडिया को तुरंत वहीं से शुरू कर सकें जहां उसे छोड़ा था"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"मीडिया प्लेयर को छिपाएं"</string>
     <string name="media_controls_show_player" msgid="8504571042365814021">"मीडिया प्लेयर दिखाएं"</string>
@@ -6172,10 +6180,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हर स्टोर, कॉन्टेंट को अलग-अलग तरीके से रेट करता है. किसी ऐप्लिकेशन की रेटिंग, सभी स्टोर पर अलग-अलग हो सकती है."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कॉन्टेंट रेटिंग के हिसाब से ऐप्लिकेशन फ़िल्टर करें"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ऐप्लिकेशन इस्तेमाल करने की सीमाएं"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ऐप्लिकेशन को अनुमति दें"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ब्लॉक किया गया"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कॉन्टेंट के लिए फ़िल्टर"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइट फ़िल्टर, साइटें ब्लॉक करना, ब्राउज़र फ़िल्टर, अश्लील साइटें ब्लॉक करना, साइटें फ़िल्टर करना, खोज के नतीजे ब्लॉक करना, अश्लील कॉन्टेंट वाले खोज नतीजे फ़िल्टर करना, कॉन्टेंट से जुड़ी पाबंदियां"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटें"</string>

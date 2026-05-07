@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"ການຮັບຮອງ Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ຜ່ານການຮັບຮອງ"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ບໍ່ຜ່ານການຮັບຮອງ"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"ຜ່ານການຮັບຮອງ\n\nອຸປະກອນນີ້ຜ່ານການທົດສອບຄວາມເຂົ້າກັນໄດ້ກັບ Android ແລະ ສາມາດເອີ້ນໃຊ້ແອັບຈາກ Google ແລະ Play Store ໄດ້ຢ່າງປອດໄພ."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ອຸປະກອນນີ້ບໍ່ຜ່ານການທົດສອບຄວາມເຂົ້າກັນໄດ້ກັບ Android ແລະ ອາດບໍ່ປອດໄພ."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ຄວາມແຜ່ຫຼາຍຂອງ build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ມີການນຳໃຊ້ຢ່າງກວ້າງຂວາງ"</string>
@@ -4443,48 +4444,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ປົດລັອກຢູ່"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ໃນລະຫວ່າງທີ່ bootloader ລັອກຢູ່, ອຸປະກອນເຄື່ອງນີ້ຈະສາມາດຕິດຕັ້ງໄດ້ສະເພາະ build ຂອງ Android ຢ່າງເປັນທາງການທີ່ໄດ້ຮັບການຢັ້ງຢືນແລ້ວເທົ່ານັ້ນ."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ໃນລະຫວ່າງທີ່ bootloader ປົດລັອກຢູ່, ອຸປະກອນເຄື່ອງນີ້ສາມາດຕິດຕັ້ງ build ທີ່ບໍ່ເປັນທາງການ ແລະ ອາດເປັນອັນຕະລາຍໄດ້. ເພື່ອລັອກ bootloader, ໃຫ້ປະຕິບັດຕາມຄຳແນະນຳຈາກຜູ້ຜະລິດອຸປະກອນ."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"ການເຂົ້າເຖິງ root"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ຈຳກັດ"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ບໍ່ຈຳກັດ"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"ການເຂົ້າເຖິງ root ແບບຈຳກັດຈະຊ່ວຍຈຳກັດຄວາມເສຍຫາຍທີ່ອາດເກີດຂຶ້ນຈາກເມົາແວຢູ່ອຸປະກອນ."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ການເຂົ້າເຖິງ root ແບບບໍ່ຈຳກັດຈະເຮັດໃຫ້ອຸປະກອນຂອງທ່ານມີຄວາມສ່ຽງຕໍ່ການລະເມີດດ້ານຄວາມປອດໄພຢ່າງຮ້າຍແຮງ ແລະ ອາດເຮັດໃຫ້ເກີດຄວາມເສຍຫາຍໄດ້. ເພື່ອຈຳກັດການເຂົ້າເຖິງ root, ໃຫ້ປະຕິບັດຕາມຄຳແນະນຳຈາກຜູ້ຜະລິດອຸປະກອນ."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ຢັ້ງຢືນດ້ວຍອຸປະກອນເຄື່ອງອື່ນ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ແຮຊການເປີດທີ່ຢັ້ງຢືນແລ້ວ"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ທ່ານສາມາດກວດສອບຊ້ຳວ່າ Android ເວີຊັນຂອງທ່ານເປັນຂອງແທ້ຫຼືບໍ່ໂດຍໃຊ້ອຸປະກອນທີ່ເຊື່ອຖືໄດ້ອີກເຄື່ອງໜຶ່ງ."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"ສິ່ງທີ່ທ່ານຕ້ອງມີ"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ອຸປະກອນເຄື່ອງອື່ນທີ່ມີໂປຣແກຣມທ່ອງເວັບ"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ໃຊ້ຄອມພິວເຕີ, ແທັບເລັດ ຫຼື ໂທລະສັບທີ່ທ່ານເຊື່ອຖື."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"ຢູ່ອຸປະກອນເຄື່ອງອື່ນຂອງທ່ານ, ໃຫ້ເຂົ້າໄປ URL ທີ່ສະແດງໃນໜ້າຈໍຕໍ່ໄປ."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"ໂດຍການໃຊ້ອຸປະກອນນີ້, ໃຫ້ສະແກນລະຫັດ QR ທີ່ປາກົດຢູ່ອຸປະກອນອີກເຄື່ອງຂອງທ່ານ."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"ກວດສອບວ່າຂໍ້ມູນໃນທັງ 2 ໜ້າຈໍຄືກັນ."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"ຂ້ອຍພ້ອມແລ້ວ"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"ເຂົ້າເບິ່ງທີ່ຢູ່ເວັບນີ້ດ້ວຍອຸປະກອນເຄື່ອງອື່ນຂອງທ່ານ"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"ໂດຍການໃຊ້ອຸປະກອນອີກເຄື່ອງຂອງທ່ານ, ໃຫ້ສະແກນລະຫັດ QR ນີ້ ຫຼື ລະບຸທີ່ຢູ່ເວັບທາງລຸ່ມ. ເຮັດຕາມຄຳແນະນຳ, ແລ້ວກັບຄືນມາບ່ອນນີ້ເພື່ອດຳເນີນການຕໍ່."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"ກວດສອບວ່າທ່ານຢູ່ໃນທີ່ຢູ່ເວັບທີ່ຖືກຕ້ອງ"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"ສະແກນລະຫັດ QR ຢູ່ອຸປະກອນອີກເຄື່ອງຂອງທ່ານ"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"ການດຳເນີນການນີ້ຈະສົ່ງຂໍ້ມູນທີ່ບໍ່ຊ້ຳກັນຂອງອຸປະກອນຂອງທ່ານທີ່ເອີ້ນວ່າຕົວລະບຸໄປຫາອຸປະກອນອີກເຄື່ອງເພື່ອຢັ້ງຢືນ."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"ກຳລັງສົ່ງຂໍ້ມູນອຸປະກອນຂອງທ່ານ…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"ຂັ້ນຕອນນີ້ອາດໃຊ້ເວລາໄລຍະໜຶ່ງ"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"ການຢັ້ງຢືນສຳເລັດ"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ປຽບທຽບຂໍ້ມູນອຸປະກອນທາງລຸ່ມກັບຂໍ້ມູນໃນອຸປະກອນເຄື່ອງອື່ນຂອງທ່ານເພື່ອໃຫ້ໝັ້ນໃຈວ່າກົງກັນ."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ຫາກຂໍ້ມູນໃນອຸປະກອນທັງ 2 ເຄື່ອງບໍ່ກົງກັນ, ສະແດງວ່າອຸປະກອນນີ້ອາດກຳລັງໃຊ້ Android ເວີຊັນທີ່ບໍ່ປອດໄພເຊິ່ງມີຄວາມສ່ຽງດ້ານຄວາມປອດໄພ."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ໂປຣໄຟລ໌ບ່ອນເຮັດວຽກນີ້ຖືກຈັດການໂດຍ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"ຈັດ​ການ​ໂດຍ <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5515,16 +5505,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"ຕັ້ງຄ່າເຄືອຂ່າຍມືຖືຂອງທ່ານເພື່ອໃຊ້ຫຼາຍຊິມຢູ່ອຸປະກອນນີ້"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"ຕິດປ້າຍກຳກັບຊິມຂອງທ່ານ"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"ທ່ານຈະເຫັນປ້າຍກຳກັບເຫຼົ່ານີ້ເມື່ອດຳເນີນການໂທ, ສົ່ງຂໍ້ຄວາມ ແລະ ເຊື່ອມຕໍ່ອິນເຕີເນັດ, ຮວມທັງໃນການຕັ້ງຄ່າ"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"ທ່ານຈະເຫັນປ້າຍກຳກັບເຫຼົ່ານີ້ເມື່ອສົ່ງຂໍ້ຄວາມ ແລະ ເຊື່ອມຕໍ່ອິນເຕີເນັດ, ຮວມທັງໃນການຕັ້ງຄ່າ"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"ປ້າຍກຳກັບຊິມ"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"ປ້າຍກຳກັບ"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"ເລືອກຊິມທີ່ຈະໃຊ້"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"ທ່ານສາມາດໃຊ້ 2 ຊິມພ້ອມກັນໄດ້"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"ຕັ້ງຊິມຫຼັກຂອງທ່ານ"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"ເລືອກຊິມທີ່ຈະໃຊ້ເປັນຄ່າເລີ່ມຕົ້ນສຳລັບການໂທ, ສົ່ງຂໍ້ຄວາມ ແລະ ເຊື່ອມຕໍ່ອິນເຕີເນັດ"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"ເລືອກຊິມທີ່ຈະໃຊ້ເປັນຄ່າເລີ່ມຕົ້ນສຳລັບການສົ່ງຂໍ້ຄວາມ ແລະ ເຊື່ອມຕໍ່ອິນເຕີເນັດ"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"ຊິມຫຼັກຂອງທ່ານ"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"ການໂທ"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"ຂໍ້ຄວາມ"</string>

@@ -4430,7 +4430,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect certification"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Not certified"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certified\n\nThis device passed Android compatibility testing and can securely run apps from Google and the Play Store."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"This device passed Android compatibility testing and can securely run apps from Google and the Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"This device has not passed Android compatibility testing and may be unsafe."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Build prevalence"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Widely distributed"</string>
@@ -4442,11 +4442,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Unlocked"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"While the bootloader is locked, only official, verified Android builds can be installed on this device."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"While the bootloader is unlocked, unofficial and potentially dangerous builds can be installed on this device. To lock the bootloader, follow the instructions from the device manufacturer."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Root access"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restricted"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Unrestricted"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Restricted root access limits potential damage that malware can do on the device."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Unrestricted root access exposes your device to serious security breaches and even potential damage. To restrict root access, follow the instructions from the device manufacturer."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verify with another device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"You can double-check if your Android version is authentic by using a trusted second device."</string>
@@ -4467,6 +4462,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verification complete"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compare the device information below with those on your other device to make sure they match."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"If the information on both devices do not match, this device may be using an unsafe version of Android with security risks."</string>
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Error"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Failed to generate attestation certificate."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Failed to validate attestation certificate."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Failed to fetch information from the network. Check your internet connection and try again."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Server returned an unexpected response. Try again later."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Could not get verified boot hash for this device. Contact the device manufacturer for assistance."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"This work profile is managed by:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Managed by <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Open by default"</string>
@@ -6169,10 +6170,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Each store rates content differently. An app’s rating may vary across stores."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filter apps by content ratings"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App limits"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Allow app"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blocked"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

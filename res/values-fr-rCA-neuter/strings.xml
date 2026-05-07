@@ -28,6 +28,7 @@
     <string name="guest_category_title" msgid="5562663588315329152">"Invité·e (vous)"</string>
     <string name="user_remove_last_admin_message" msgid="1144142132714186560">"Vous êtes la seule personne avec un rôle d\'administration sur cet appareil, votre profil utilisateur ne peut donc pas être supprimé. Si vous souhaitez supprimer votre profil utilisateur, vous pouvez désigner un autre utilisateur comme administrateur ou effacer toutes les données de l\'appareil en accédant à Système &gt; Options de réinitialisation &gt; Effacer toutes les données (rétablir les paramètres par défaut)."</string>
     <string name="user_revoke_last_admin_message" msgid="8342553797960950789">"Vous êtes l\'unique utilisateur·trice administrateur·trice sur cet appareil. Si vous ne souhaitez plus être administrateur·trice, vous devez d\'abord désigner un autre utilisateur comme administrateur."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Allons-y"</string>
     <string name="users_summary" msgid="8473589474976307510">"Connecté·e en tant que <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
     <string name="zen_suggestion_summary" msgid="1984990920503217">"Suspendre les notifications pour garder votre concentration"</string>
     <string name="manual_mode_disallowed_summary" msgid="4243142645520152175">"Indisponible lorsque vous êtes connecté·e au réseau de <xliff:g id="CARRIER">%1$s</xliff:g>"</string>

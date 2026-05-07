@@ -1517,8 +1517,8 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN SIM diurus oleh Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Memerlukan PIN untuk menggunakan telefon"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Skrin kunci diperlukan untuk perlindungan SIM automatik, manual hanya tersedia sekarang"</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Masukkan PIN untuk hidupkan kunci SIM"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"Masukkan PIN SIM semasa anda untuk meneruskan proses"</string>
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Masukkan PIN untuk menghidupkan kunci SIM"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Masukkan PIN SIM semasa untuk meneruskan proses"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Masukkan PIN untuk mematikan kunci SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gunakan tetapan lalai pembawa"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Pilih mod perlindungan SIM"</string>
@@ -4430,7 +4430,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"pensijilan Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Diperakui"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Tidak diperakui"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Diperakui\n\nPeranti ini lulus ujian keserasian Android dan boleh menjalankan apl daripada Google dan Play Store dengan selamat."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Peranti ini lulus ujian keserasian Android dan boleh menjalankan apl daripada Google dan Play Store dengan selamat."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Peranti ini tidak lulus ujian keserasian Android dan mungkin tidak selamat."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Bina kelaziman"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Diedarkan secara meluas"</string>
@@ -4442,49 +4442,32 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Tidak berkunci"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Semasa pemuat but dikunci, hanya binaan Android rasmi yang disahkan boleh dipasang pada peranti ini."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Semasa pemuat but tidak berkunci, binaan tidak rasmi dan berkemungkinan berbahaya boleh dipasang pada peranti ini. Untuk mengunci pemuat but, ikut arahan daripada pengilang peranti."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Akses akar"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Terhad"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Tiada sekatan"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Akses akar yang dihadkan mengehadkan kemungkinan kerosakan yang boleh dilakukan oleh perisian hasad pada peranti."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Akses akar tanpa sekatan mendedahkan peranti anda kepada pelanggaran keselamatan yang serius dan juga kemungkinan kerosakan. Untuk mengehadkan akses akar, ikut arahan daripada pengilang peranti."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Sahkan dengan peranti yang lain"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Cincangan but disahkan"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
-    <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
-    <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
-    <skip />
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Anda boleh menyemak semula sama ada versi Android anda adalah asli atau tidak dengan menggunakan peranti kedua yang dipercayai."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Perkara yang anda perlukan"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Peranti lain dengan penyemak imbas"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Gunakan komputer, tablet atau telefon yang anda percayai."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Pada peranti anda yang lain, akses URL yang dipaparkan pada skrin seterusnya."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Dengan menggunakan peranti ini, imbas kod QR yang dipaparkan pada peranti anda yang lain."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Semak bahawa maklumat pada kedua-dua skrin adalah serupa."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Saya sudah bersedia"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Lawati alamat web ini dengan peranti anda yang lain"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Menggunakan peranti anda yang lain, imbas kod QR ini atau masukkan alamat web di bawah. Ikut arahan, kemudian kembali ke sini untuk meneruskan proses."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Pastikan anda berada pada alamat web yang betul"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Imbas kod QR pada peranti anda yang lain"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Tindakan ini menghantar maklumat unik peranti anda yang dikenali sebagai pengecam untuk disahkan oleh peranti lain."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Menghantar maklumat peranti anda…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Proses ini mungkin mengambil sedikit masa"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Pengesahan selesai"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Bandingkan maklumat peranti di bawah dengan maklumat pada peranti anda yang lain untuk memastikan maklumat tersebut sepadan."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Jika maklumat pada kedua-dua peranti tidak sepadan, peranti ini mungkin menggunakan versi Android yang tidak selamat dengan risiko keselamatan."</string>
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Ralat"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Gagal menjana sijil pengakusaksian."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Gagal mengesahkan sijil pengakusaksian."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Gagal mengambil maklumat daripada rangkaian. Semak sambungan Internet anda, kemudian cuba lagi."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Pelayan mengembalikan respons tidak dijangka. Cuba lagi nanti."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Gagal mendapatkan cincangan but disahkan untuk peranti ini. Hubungi pengilang peranti untuk mendapatkan bantuan."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Profil kerja ini diurus oleh:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Diurus oleh <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Buka secara lalai"</string>
@@ -5512,16 +5495,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Tetapkan pilihan rangkaian mudah alih untuk menggunakan berbilang SIM pada peranti ini"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Labelkan SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Anda akan melihat label ini semasa membuat panggilan, menghantar teks dan menggunakan data serta dalam Tetapan"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Anda akan melihat label ini semasa menghantar teks dan menggunakan data serta dalam Tetapan"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Label SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Label"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Pilih SIM untuk digunakan"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Anda boleh menggunakan 2 SIM serentak"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Tetapkan SIM utama"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Pilih SIM yang akan digunakan secara lalai untuk panggilan, teks dan data"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Pilih SIM yang akan digunakan secara lalai untuk teks dan data"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"SIM utama"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Panggilan"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Teks"</string>
@@ -6189,10 +6170,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Setiap kedai menilai kandungan secara berbeza. Rating apl mungkin berbeza-beza merentas kedai."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Tapis apl mengikut rating kandungan"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Had apl"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Benarkan apl"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Disekat"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Penapis kandungan web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Penapis laman web, Sekat laman, Penapis penyemak imbas, Sekat laman eksplisit, Tapis laman, Sekat hasil carian, Tapis hasil carian eksplisit, sekatan kandungan"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Laman web"</string>

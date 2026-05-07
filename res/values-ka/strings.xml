@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ბოლოდროინდელი აპები"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"შეტყობინებები"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"სწრაფი პარამეტრები"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"ჩანიშვნა"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"დესკტოპის ჩახედვა/ჩახედვის გაუქმება"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"აირჩიეთ მალსახმობი <xliff:g id="CORNER">%1$s</xliff:g>-ისთვის"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ქვედა მარცხენა კუთხე"</string>
@@ -4431,7 +4430,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect სერტიფიკაცია"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"სერტიფიცირებული"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"არ არის სერტიფიცირებული"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"სერტიფიცირებული\n\nამ მოწყობილობამ გაიარა Android-ის თავსებადობის ტესტირება და მასზე შესაძლებელია Google-ისა და Play Store-ის აპების უსაფრთხოდ გაშვება."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ამ მოწყობილობამ გაიარა Android-ის თავსებადობის ტესტირება და მასზე შესაძლებელია Google-ისა და Play Store-ის აპების უსაფრთხოდ გაშვება."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ამ მოწყობილობამ ვერ გაიარა Android-ის თავსებადობის ტესტირება და შეიძლება არ იყოს უსაფრთხო."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ვერსიის გავრცელება"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ფართოდ გავრცელებული"</string>
@@ -4443,11 +4442,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"განბლოკილი"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"როდესაც ჩამტვირთავი საბლოკილია, ამ მოწყობილობაზე მხოლოდ Android-ის ოფიციალური, დადასტურებული ვერსიების ინსტალაციაა შესაძლებელი."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"სანამ ჩამტვირთავი განბლოკილია, ამ მოწყობილობაზე შეიძლება დაინსტალირდეს არაოფიციალური და პოტენციურად საშიში ვერსიები. ჩამტვირთავის დასაბლოკად მიჰყევით მოწყობილობის მწარმოებლის ინსტრუქციას."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"„root წვდომა“"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"შეზღუდული"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"შეუზღუდავი"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"შეზღუდული „root წვდომა“ ზღუდავს პოტენციურ ზიანს, რომელიც მავნე პროგრამას შეუძლია მიაყენოს მოწყობილობას."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"შეუზღუდავი „root წვდომა“ თქვენს მოწყობილობას უსაფრთხოების სერიოზული დარღვევების და პოტენციური დაზიანების საფრთხის წინაშე აყენებს. „root წვდომის“ შესაზღუდად მიჰყევით მოწყობილობის მწარმოებლის ინსტრუქციას."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"დადასტურება სხვა მოწყობილობის საშუალებით"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"დადასტურებული ჩატვირთვის ჰეში"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"შეგიძლიათ გადაამოწმოთ, არის თუ არა თქვენი Android-ის ვერსია ავთენტური, ამისთვის გამოიყენეთ მეორე სანდო მოწყობილობა."</string>
@@ -4468,6 +4462,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"დადასტურება დასრულებულია"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"შეადარეთ ქვემოთ მოცემული ინფორმაცია თქვენი სხვა მოწყობილობის ინფორმაციას, რათა დარწმუნდეთ, რომ ისინი ემთხვევა."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"თუ ორივე მოწყობილობაზე ინფორმაცია არ ემთხვევა, ეს მოწყობილობა შესაძლოა იყენებდეს Android-ის დაუცველ ვერსიას, რომელიც შეიცავს უსაფრთხოების რისკებს."</string>
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"შეცდომა"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"დამოწმების სერტიფიკატის გენერირება ვერ მოხერხდა."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"დამოწმების სერტიფიკატის დადასტურება ვერ მოხერხდა."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ქსელიდან ინფორმაციის მიღება ვერ მოხერხდა. შეამოწმეთ ინტერნეტკავშირი და ცადეთ ხელახლა."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"სერვერმა დააბრუნა მოულოდნელი პასუხი. ცადეთ მოგვიანებით."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ამ მოწყობილობისთვის ჩატვირთვის დადასტურებული ჰეშის მიღება ვერ მოხერხდა. დახმარებისთვის დაუკავშირდით მოწყობილობის მწარმოებელს."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ამ სამუშაო პროფილს მართავს:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"მმართველი: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"გახსნა ნაგულისხმევად"</string>
@@ -4762,10 +4762,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"საჭიროა მშობელი"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"დახმარების თხოვნა"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ამ პარამეტრის შესაცვლელად ადამიანმა, რომელმაც დააყენა კონტროლი თქვენი მოწყობილობისთვის ან ანგარიშისთვის, უნდა შეცვალოს ის თქვენთვის."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"დაბლოკილია მშობელთა კონტროლის მიერ"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"ამ მოწყობილობაზე ეს პარამეტრი ამჟამად დაბლოკილია მშობელთა კონტროლის მიერ. ამ პარამეტრის შესაცვლელად საჭიროა, რომ ის მშობელთა კონტროლის მმართველმა შეგიცვალოთ."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"დამატებითი ინფორმაციისთვის დაუკავშირდით თქვენს IT ადმინისტრატორს"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"დაწვრილებით"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"თქვენს ადმინისტრატორს შეუძლია სამსახურის პროფილთან დაკავშირებული აპებისა და მონაცემების (მათ შორის, პარამეტრების, ნებართვების, კორპორაციული წვდომის, ქსელის აქტივობისა და თქვენი მოწყობილობის მდებარეობის ინფორმაციის) მონიტორინგი და მართვა."</string>
@@ -6172,10 +6170,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"თითოეული მაღაზია კონტენტს განსხვავებულად აფასებს. აპს შეიძლება სხვადასხვა მაღაზიაში განსხვავებული ასაკობრივი შეზღუდვა ჰქონდეს."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"აპების გაფილტვრა ასაკობრივი შეზღუდვის მიხედვით"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"აპის ლიმიტები"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"აპის დაშვება"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"დაბლოკილი"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ვებკონტენტის ფილტრები"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ვებსაიტის ფილტრები, დაბლოკილი საიტები, ბრაუზერის ფილტრები, დაბლოკილი უხამსი საიტები, გაფილტრული საიტები, დაბლოკილი ძიების შედეგები, ფილტრის უხამსი ძიების შედეგები, კონტენტის შეზღუდვები"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ვებსაიტები"</string>

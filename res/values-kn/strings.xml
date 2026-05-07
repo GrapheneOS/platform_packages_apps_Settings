@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ಇತ್ತೀಚಿನ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‍ಗಳು"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"ಟಿಪ್ಪಣಿ ಬರೆದುಕೊಳ್ಳುವಿಕೆ"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ಡೆಸ್ಕ್‌ಟಾಪ್‌ನ ಇಣುಕು ನೋಟ ನೋಡಿ/ಇಣುಕು ನೋಟವನ್ನು ರದ್ದುಮಾಡಿ"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> ಗಾಗಿ ಶಾರ್ಟ್‌ಕಟ್ ಆಯ್ಕೆಮಾಡಿ"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ಕೆಳಗಿನ-ಎಡ ಮೂಲೆ"</string>
@@ -4431,7 +4430,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect ಪ್ರಮಾಣಪತ್ರ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿದೆ"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿಲ್ಲ"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"ಪ್ರಮಾಣೀಕೃತ\n\nಈ ಸಾಧನವು Android ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿದೆ ಮತ್ತು Google ಮತ್ತು Play Store ನಿಂದ ಆ್ಯಪ್‌ಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ರನ್ ಮಾಡಬಹುದು."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ಈ ಸಾಧನವು Android ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿಲ್ಲ ಮತ್ತು ಅಸುರಕ್ಷಿತವಾಗಿರಬಹುದು."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ಪ್ರಾಬಲ್ಯತೆ ನಿರ್ಮಿಸಿ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ವ್ಯಾಪಕವಾಗಿ ವಿತರಿಸಲಾಗಿದೆ"</string>
@@ -4443,48 +4443,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ಬೂಟ್‌ಲೋಡರ್ ಲಾಕ್ ಆಗಿರುವಾಗ, ಈ ಸಾಧನದಲ್ಲಿ ಅಧಿಕೃತ, ಪರಿಶೀಲಿಸಿದ Android ಬಿಲ್ಡ್‌ಗಳನ್ನು ಮಾತ್ರ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬಹುದು."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ಬೂಟ್‌ಲೋಡರ್ ಅನ್‌ಲಾಕ್ ಆಗಿರುವಾಗ, ಅನಧಿಕೃತ ಮತ್ತು ಸಂಭಾವ್ಯ ಅಪಾಯಕಾರಿ ಬಿಲ್ಡ್‌ಗಳನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬಹುದು. ಬೂಟ್‌ಲೋಡರ್ ಅನ್ನು ಲಾಕ್ ಮಾಡಲು, ಸಾಧನ ತಯಾರಕರ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ಅನಿಯಂತ್ರಿತ"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"ನಿರ್ಬಂಧಿತ ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್ ಮಾಲ್‌ವೇರ್ ಸಾಧನದಲ್ಲಿ ಉಂಟುಮಾಡಬಹುದಾದ ಸಂಭಾವ್ಯ ಹಾನಿಯನ್ನು ಮಿತಿಗೊಳಿಸುತ್ತದೆ."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"ಅನಿಯಂತ್ರಿತ ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್ ನಿಮ್ಮ ಸಾಧನವನ್ನು ಗಂಭೀರ ಭದ್ರತಾ ದೋಷಗಳಿಗೆ ಒಡ್ಡಬಹುದು ಮತ್ತು ಹಾನಿಯನ್ನುಂಟುಮಾಡಬಹುದು. ರೂಟ್ ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ನಿರ್ಬಂಧಿಸಲು, ಸಾಧನ ತಯಾರಕರ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ಇನ್ನೊಂದು ಸಾಧನದೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ಪರಿಶೀಲಿಸಿದ ಬೂಟ್ ಹ್ಯಾಶ್"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ವಿಶ್ವಾಸಾರ್ಹ ಎರಡನೇ ಸಾಧನವನ್ನು ಬಳಸಿಕೊಂಡು ನಿಮ್ಮ Android ಆವೃತ್ತಿಯು ಅಧಿಕೃತವಾಗಿದೆಯೇ ಎಂದು ನೀವು ಡಬಲ್ ಚೆಕ್ ಮಾಡಬಹುದು."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"ನಿಮಗೆ ಏನೆಲ್ಲಾ ಅವಶ್ಯಕತೆ ಇದೆ"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ಬ್ರೌಸರ್ ಹೊಂದಿರುವ ಮತ್ತೊಂದು ಸಾಧನ"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ನೀವು ನಂಬುವ ಕಂಪ್ಯೂಟರ್, ಟ್ಯಾಬ್ಲೆಟ್ ಅಥವಾ ಫೋನ್ ಅನ್ನು ಬಳಸಿ."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"ನಿಮ್ಮ ಇತರ ಸಾಧನದಲ್ಲಿ, ಮುಂದಿನ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ತೋರಿಸಿರುವ URL ಗೆ ಹೋಗಿ."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"ಈ ಸಾಧನವನ್ನು ಬಳಸಿಕೊಂಡು, ನಿಮ್ಮ ಇತರ ಸಾಧನದಲ್ಲಿ ಗೋಚರಿಸುವ QR ಕೋಡ್ ಅನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"ಎರಡೂ ಸ್ಕ್ರೀನ್‌ಗಳಲ್ಲಿನ ಮಾಹಿತಿಯು ಒಂದೇ ಆಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"ನಾನು ಸಿದ್ಧನಾಗಿದ್ದೇನೆ"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"ನಿಮ್ಮ ಇತರ ಸಾಧನದೊಂದಿಗೆ ಈ ವೆಬ್ ವಿಳಾಸಕ್ಕೆ ಭೇಟಿ ನೀಡಿ"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"ನಿಮ್ಮ ಇತರ ಸಾಧನವನ್ನು ಬಳಸಿಕೊಂಡು, ಈ QR ಕೋಡ್ ಅನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಅಥವಾ ಕೆಳಗಿನ ವೆಬ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ. ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ, ನಂತರ ಮುಂದುವರಿಸಲು ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"ನೀವು ಸರಿಯಾದ ವೆಬ್ ವಿಳಾಸದಲ್ಲಿದ್ದೀರಿ ಎಂಬುದನ್ನು ಪರಿಶೀಲಿಸಿ"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"ನಿಮ್ಮ ಇತರ ಸಾಧನದಲ್ಲಿ QR ಕೋಡ್ ಅನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"ಇದು ಪರಿಶೀಲಿಸಲು ಇತರ ಸಾಧನಕ್ಕೆ ಐಡೆಂಟಿಫೈಯರ್‌ಗಳು ಎಂದು ಕರೆಯಲ್ಪಡುವ ನಿಮ್ಮ ಸಾಧನದ ಅನನ್ಯ ಮಾಹಿತಿಯನ್ನು ಕಳುಹಿಸುತ್ತದೆ."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"ನಿಮ್ಮ ಸಾಧನದ ಮಾಹಿತಿಯನ್ನು ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"ಇದು ಸ್ವಲ್ಪ ಸಮಯವನ್ನು ತೆಗೆದುಕೊಳ್ಳಬಹುದು"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"ದೃಢೀಕರಣವು ಪೂರ್ಣಗೊಂಡಿದೆ"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ಸಾಧನದ ಮಾಹಿತಿಯು ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಕೆಳಗಿನ ಸಾಧನದ ಮಾಹಿತಿಯನ್ನು ನಿಮ್ಮ ಇತರ ಸಾಧನದಲ್ಲಿರುವ ಮಾಹಿತಿಯೊಂದಿಗೆ ಹೋಲಿಕೆ ಮಾಡಿ."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ಎರಡೂ ಸಾಧನಗಳಲ್ಲಿನ ಮಾಹಿತಿಯು ಹೊಂದಾಣಿಕೆಯಾಗದಿದ್ದರೆ, ಈ ಸಾಧನವು ಭದ್ರತಾ ಅಪಾಯಗಳೊಂದಿಗೆ Android ನ ಅಸುರಕ್ಷಿತ ಆವೃತ್ತಿಯನ್ನು ಬಳಸುತ್ತಿರಬಹುದು."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ಈ ಉದ್ಯೋಗ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಇವರು ನಿರ್ವಹಿಸುತ್ತಿದ್ದಾರೆ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ಮೂಲಕ ನಿರ್ವಹಿಸಲಾಗಿದೆ"</string>
@@ -4780,10 +4769,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"ಪೋಷಕರ ಅಗತ್ಯವಿದೆ"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"ಸಹಾಯ ಕೇಳಿ"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ಈ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಬದಲಾಯಿಸಲು, ನಿಮ್ಮ ಸಾಧನ ಅಥವಾ ಖಾತೆಯಲ್ಲಿ ನಿಯಂತ್ರಣಗಳನ್ನು ಸೆಟಪ್ ಮಾಡುವ ವ್ಯಕ್ತಿಯು ಅದನ್ನು ನಿಮಗಾಗಿ ಬದಲಾಯಿಸಬೇಕಾಗುತ್ತದೆ."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"ಪೋಷಕ ನಿಯಂತ್ರಣಗಳು ನಿರ್ಬಂಧಿಸಿವೆ"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"ಈ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಪ್ರಸ್ತುತ ಈ ಸಾಧನದಲ್ಲಿನ ಪೋಷಕ ನಿಯಂತ್ರಣಗಳು ನಿರ್ಬಂಧಿಸಿವೆ. ಈ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಬದಲಾಯಿಸಲು, ಪೋಷಕ ನಿಯಂತ್ರಣಗಳನ್ನು ನಿರ್ವಹಿಸುವ ವ್ಯಕ್ತಿಯು ಅದನ್ನು ನಿಮಗಾಗಿ ಬದಲಾಯಿಸಬೇಕಾಗುತ್ತದೆ."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ, ನಿಮ್ಮ IT ನಿರ್ವಾಹಕರನ್ನು ಸಂಪರ್ಕಿಸಿ"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"ಇನ್ನಷ್ಟು ವಿವರಗಳು"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"ನಿಮ್ಮ ನಿರ್ವಾಹಕರು ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಅನುಮತಿಗಳು, ಕಾರ್ಪೊರೇಟ್‌ ಆ್ಯಕ್ಸೆಸ್, ನೆಟ್‌ವರ್ಕ್‌ ಚಟುವಟಿಕೆ ಮತ್ತು ಸಾಧನದ ಸ್ಥಳ ಮಾಹಿತಿಯನ್ನು ಒಳಗೊಂಡಂತೆ ನಿಮ್ಮ ಕೆಲಸದ ಪ್ರೊಫೈಲ್‌ಗೆ ಸಂಬಂಧಿಸಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಮತ್ತು ಡೇಟಾವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಬಹುದು ಮತ್ತು ನಿರ್ವಹಿಸಬಹುದು."</string>
@@ -5515,16 +5502,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"ಈ ಸಾಧನದಲ್ಲಿ ಹಲವು SIM ಗಳನ್ನು ಬಳಸಲು ನಿಮ್ಮ ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ಪ್ರಾಶಸ್ತ್ಯಗಳನ್ನು ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"ನಿಮ್ಮ SIM ಗಳನ್ನು ಲೇಬಲ್ ಮಾಡಿ"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"ಕರೆಗಳನ್ನು ಮಾಡುವಾಗ, ಪಠ್ಯ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸುವಾಗ ಮತ್ತು ಡೇಟಾ ಬಳಸುವಾಗ ಹಾಗೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನೀವು ಈ ಲೇಬಲ್‌ಗಳನ್ನು ನೋಡುತ್ತೀರಿ"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"ಪಠ್ಯ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸುವಾಗ ಮತ್ತು ಡೇಟಾ ಬಳಸುವಾಗ ಹಾಗೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನೀವು ಈ ಲೇಬಲ್‌ಗಳನ್ನು ನೋಡುತ್ತೀರಿ"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM ಲೇಬಲ್"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"ಲೇಬಲ್"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"ಯಾವ SIM ಬಳಸಬೇಕು ಎಂದು ಆರಿಸಿ"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"ನೀವು ಒಂದೇ ಬಾರಿಗೆ 2 SIM ಗಳನ್ನು ಬಳಸಬಹುದು"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"ಪ್ರಾಥಮಿಕ SIM ಗಳನ್ನು ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"ಕರೆಗಳು, ಪಠ್ಯ ಸಂದೇಶಗಳು ಮತ್ತು ಡೇಟಾಗಾಗಿ ಡೀಫಾಲ್ಟ್ ಆಗಿ ಯಾವ SIM ಗಳನ್ನು ಬಳಸಬೇಕು ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"ಪಠ್ಯ ಸಂದೇಶಗಳು ಮತ್ತು ಡೇಟಾಗಾಗಿ ಡೀಫಾಲ್ಟ್ ಆಗಿ ಯಾವ SIM ಗಳನ್ನು ಬಳಸಬೇಕು ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"ನಿಮ್ಮ ಪ್ರಾಥಮಿಕ SIM ಗಳು"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"ಕರೆಗಳು"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"ಪಠ್ಯ ಸಂದೇಶಗಳು"</string>
@@ -6193,10 +6178,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ಪ್ರತಿಯೊಂದು ಸ್ಟೋರ್, ಕಂಟೆಂಟ್ ಅನ್ನು ವಿಭಿನ್ನವಾಗಿ ರೇಟ್ ಮಾಡುತ್ತದೆ. ಆ್ಯಪ್‌ನ ರೇಟಿಂಗ್ ಸ್ಟೋರ್‌ಗಳಲ್ಲಿ ಬೇರೆ ಬೇರೆ ಇರಬಹುದು."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ಕಂಟೆಂಟ್ ರೇಟಿಂಗ್‌ಗಳ ಪ್ರಕಾರ ಆ್ಯಪ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ಆ್ಯಪ್ ಮಿತಿಗಳು"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ವೆಬ್ ಕಂಟೆಂಟ್ ಫಿಲ್ಟರ್‌ಗಳು"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ವೆಬ್‌ಸೈಟ್ ಫಿಲ್ಟರ್‌ಗಳು, ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಬ್ರೌಸರ್ ಫಿಲ್ಟರ್‌ಗಳು, ಅಶ್ಲೀಲ ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಸೈಟ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಅಶ್ಲೀಲ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಕಂಟೆಂಟ್ ನಿರ್ಬಂಧಗಳು"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ವೆಬ್‌ಸೈಟ್‌ಗಳು"</string>

@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"حالیہ ایپس"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"اطلاعات"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"فوری ترتیبات"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"نوٹ لینا"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ڈیسک ٹاپ کو پیک/ان پیک کریں"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"‫<xliff:g id="CORNER">%1$s</xliff:g> کے لیے ایک شارٹ کٹ منتخب کریں"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"نیچے دایاں کونا"</string>
@@ -4431,7 +4430,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏‫Play Protect سرٹیفیکیشن"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"مستند"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"غیر تصدیق شدہ"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"‏مصدقہ\n\nاس آلہ نے Android موافقت کی جانچ پاس کر لی ہے اور یہ Google اور Play اسٹور سے ایپس کو محفوظ طریقے سے چلا سکتا ہے۔"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏اس آلہ نے Android موافقت کی جانچ پاس نہیں کی ہے اور یہ غیر محفوظ ہو سکتا ہے۔"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"غلبہ بنائیں"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"وسیع پیمانے پر تقسیم کیا گیا"</string>
@@ -4443,11 +4443,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"غیر مقفل"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏بوٹ لوڈر مقفل ہونے کے دوران، اس آلہ پر صرف آفیشل، تصدیق شدہ Android بلڈز انسٹال کیے جا سکتے ہیں۔"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"بوٹ لوڈر غیر مقفل ہونے کے دوران، غیر سرکاری اور ممکنہ طور پر خطرناک بلڈز کو اس آلہ پر انسٹال کیا جا سکتا ہے۔ بوٹ لوڈر کو مقفل کرنے کے لیے، آلہ کے مینوفیکچرر کی ہدایات پر عمل کریں۔"</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"روٹ تک رسائی"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"ممنوع"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"پابندی کے بغیر"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"محدود کردہ روٹ رسائی اس ممکنہ نقصان کو محدود کرتی ہے جو میلوئیر آلہ پر کر سکتا ہے۔"</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"غیر پابندی شدہ روٹ تک رسائی آپ کے آلے کو سنگین سیکیورٹی کی خلاف ورزیوں اور یہاں تک کہ ممکنہ نقصان سے بھی دوچار کرتی ہے۔ روٹ تک رسائی کو محدود کرنے کے لیے، آلہ کے مینوفیکچرر کی ہدایات پر عمل کریں۔"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"کسی دوسرے آلے سے تصدیق کریں"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"تصدیق شدہ بوٹ ہیش"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏آپ ایک قابل اعتماد دوسرا آلہ استعمال کر کے دو بار چیک کر سکتے ہیں کہ آیا آپ کا Android ورژن مستند ہے۔"</string>
@@ -4468,6 +4463,18 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"توثیق مکمل ہو گئی"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ذیل میں آلہ کی معلومات کا اپنے دوسرے آلہ پر موجود معلومات سے موازنہ کریں تاکہ یہ یقینی بنایا جا سکے کہ وہ مماثل ہیں۔"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏اگر دونوں آلات پر موجود معلومات مماثل نہیں ہیں تو ہو سکتا ہے یہ آلہ سیکیورٹی خطرات کے ساتھ Android کا غیر محفوظ ورژن استعمال کر رہا ہو۔"</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"یہ دفتری پروفائل اس کے زیر انتظام ہے:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"‫<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> کے زیر انتظام ہے"</string>
     <string name="launch_by_default" msgid="892824422067985734">"بطور ڈیفالٹ کھولیں"</string>
@@ -4762,10 +4769,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"والد/والدہ درکار ہیں"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"مدد طلب کریں"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"اس ترتیب کو تبدیل کرنے کے لیے، آپ کے آلہ یا اکاؤنٹ کے لیے کنٹرولز سیٹ کرنے والے شخص کو آپ کے لیے اسے تبدیل کرنے کی ضرورت ہوگی۔"</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"پیرنٹل کنٹرولز کے ذریعے بلاک ہے"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"یہ ترتیب فی الحال اس آلہ پر پیرنٹل کنٹرولز کے ذریعے بلاک ہے۔ اس ترتیب کو تبدیل کرنے کے لیے، پیرنٹل کنٹرولز کا نظم کرنے والے شخص کو آپ کے لیے اسے تبدیل کرنے کی ضرورت ہوگی۔"</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"‏مزید معلومات کے لیے، اپنے IT منتظم سے رابطہ کریں"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"مزید تفصیلات"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"آپ کا منتظم آپ کے دفتری پروفائل سے وابستہ ایپس اور ڈیٹا، بشمول ترتیبات، اجازتیں، کارپوریٹ رسائی، نیٹ ورک کی سرگرمی اور آلہ کے مقام کی معلومات مانیٹر اور منظم کر سکتا ہے۔"</string>
@@ -6172,10 +6177,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ہر اسٹور مواد کی درجہ بندی مختلف طریقے سے کرتا ہے۔ ایپ کی درجہ بندی اسٹورز میں مختلف ہو سکتی ہے۔"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"مواد کی درجہ بندیوں کے لحاظ سے ایپس کو فلٹر کریں"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ایپ کی حدود"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ایپ کے استعمال کی اجازت دیں"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"بلاک ہے"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ویب مواد فلٹرز"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ویب سائٹ کے فلٹرز، سائٹس بلاک کریں، براؤزر فلٹرز، فُحش سائٹس بلاک کریں، سائٹس کو فلٹر کریں، تلاش کے نتائج کو بلاک کریں، فُحش تلاش کے نتائج کو فلٹر کریں، مواد کی پابندیاں"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ویب سائٹس"</string>

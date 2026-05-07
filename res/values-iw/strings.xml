@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏אישור תאימות ל-Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"מאושר"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"לא אושר"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"‏מאושר\n\nהמכשיר הזה עבר את בדיקת התאימות של Android ויכול להריץ בצורה מאובטחת אפליקציות מ-Google ומחנות Play."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏המכשיר הזה לא עבר בדיקות תאימות של Android ויכול להיות שהוא לא בטוח."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"‏שכיחות גרסת ה-build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"תפוצה רחבה"</string>
@@ -4443,11 +4444,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"פתוחה"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏כשתוכנת האתחול נעולה, המכשיר מאפשר התקנה רק של גרסאות רשמיות ומאומתות של Android."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"כשתוכנת האתחול פתוחה, המכשיר מאפשר התקנה של גרסאות לא רשמיות שעלולות להיות מסוכנות. כדי לנעול את תוכנת האתחול, צריך לפעול לפי ההוראות של יצרן המכשיר."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"‏גישת רוט (Root)"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"מוגבלת"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"ללא הגבלה"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"‏גישת רוט (Root) מוגבלת מצמצמת את הנזק הפוטנציאלי שתוכנות זדוניות יכולות לגרום במכשיר."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"‏גישת רוט (Root) ללא הגבלה חושפת את המכשיר שלך לפרצות אבטחה חמורות ואפילו לנזק. כדי להגביל גישה כזו, עליך לפעול לפי ההוראות של יצרן המכשיר."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"אימות באמצעות מכשיר אחר"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"‏הגיבוב (hash) של ההפעלה המאומתת"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏אפשר לוודא שגרסת ה-Android מקורית באמצעות מכשיר שני מהימן."</string>
@@ -4468,6 +4464,18 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"האימות הסתיים"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"משווים את פרטי המכשיר שלמטה לפרטים במכשיר השני כדי לוודא שהם זהים."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏אם הפרטים בשני המכשירים לא זהים, יכול להיות שהמכשיר הזה משתמש בגרסה לא בטוחה של Android עם סיכוני אבטחה."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"פרופיל העבודה הזה מנוהל על ידי:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"מנוהל על ידי <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"פתיחה כברירת מחדל"</string>

@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Mga kamakailang app"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Mga Notification"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Mga mabilisang setting"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Pagtatala"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"I-peek/i-unpeek ang desktop"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Pumili ng shortcut para sa <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"kaliwang sulok sa ibaba"</string>
@@ -4431,7 +4430,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certification ng Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Hindi certified"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certified\n\nPumasa ang device na ito sa pag-test sa compatibility ng Android at ligtas itong makakapagpagana ng mga app mula sa Google at sa Play Store."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Hindi nakapasa ang device na ito sa pag-test sa compatibility ng Android at posibleng hindi ito ligtas."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Pagkalaganap ng build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Malawakang ipinamahagi"</string>
@@ -4443,48 +4443,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Naka-unlock"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Habang naka-lock ang bootloader, mga opisyal at na-verify na build ng Android lang ang puwedeng i-install sa device na ito."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Habang naka-unlock ang bootloader, puwedeng mag-install ng mga hindi opisyal at posibleng mapanganib na build sa device na ito. Para i-lock ang bootloader, sundin ang mga tagubilin mula sa manufacturer ng device."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Root access"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Pinaghihigpitan"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Hindi pinaghihigpitan"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Nililimitahan ng pinaghihigpitang root access ang potensyal na pinsalang magagawa ng malware sa device."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Kapag walang limitasyon ang root access, mae-expose ang iyong device sa matitinding paglabag sa seguridad at kahit sa potensyal na pinsala. Para paghigpitan ang root access, sundin ang mga tagubilin mula sa manufacturer ng device."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"I-verify gamit ang ibang device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash ng na-verify na pag-boot"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Puwede mong i-double check kung tunay ang iyong bersyon ng Android sa pamamagitan ng paggamit ng pinagkakatiwalaang pangalawang device."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Ang mga kakailanganin mo"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Isa pang device na may browser"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Gumamit ng computer, tablet, o teleponong pinagkakatiwalaan mo."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Sa iba mong device, pumunta sa URL na ipinapakita sa susunod na screen."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Gamit ang device na ito, i-scan ang QR code na lalabas sa iyong ibang device."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Tingnan kung magkapareho ang impormasyon sa parehong screen."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Handa na ako"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Pumunta sa web address na ito gamit ang iba mo pang device"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Gamit ang iyong ibang device, i-scan ang QR code na ito o ilagay ang web address sa ibaba. Sundin ang mga tagubilin, pagkatapos ay bumalik dito para magpatuloy."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Tingnan kung nasa tamang address sa web ka"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"I-scan ang QR code sa iyong ibang device"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Ipinapadala nito ang natatanging impormasyon ng iyong device na kilala bilang mga identifier para ma-verify ng kabilang device."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Ipinapadala ang impormasyon ng iyong device…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Posible itong abutin nang ilang sandali"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Tapos na ang pag-verify"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Ihambing ang impormasyon ng device sa ibaba sa impormasyon ng isa mo pang device para matiyak na magkatugma ang mga ito."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Kung hindi tumutugma ang impormasyon sa parehong device, posibleng gumagamit ang device na ito ng hindi ligtas na bersyon ng Android na may mga panganib sa seguridad."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ang profile sa trabahong ito ay pinapamahalaan ng:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Pinapamahalaan ng <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -4780,10 +4769,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Kinakailangan ang magulang"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Humingi ng tulong"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Para baguhin ang setting na ito, kailangang baguhin ito ng taong nag-set up ng mga kontrol para sa iyong device o account para sa iyo."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Na-block ng parental controls"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Kasalukuyang naka-block ang setting na ito ng parental controls sa device na ito. Para baguhin ang setting na ito, kailangang baguhin ito ng taong namamahala sa parental controls para sa iyo."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Para sa higit pang impormasyon, makipag-ugnayan sa inyong IT admin"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Higit pang mga detalye"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Masusubaybayan at mapamamahalaan ng iyong admin ang mga app at data na nauugnay sa iyong profile sa trabaho, kabilang ang mga setting, pahintulot, access ng kumpanya, aktibidad ng network, at impormasyon ng lokasyon ng device."</string>
@@ -5515,16 +5502,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Itakda ang iyong mga preference sa mobile network para makagamit ng maraming SIM sa device na ito"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Lagyan ng label ang mga SIM mo"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Makikita mo ang mga label na ito kapag tumatawag, nagpapadala ng mga text, at gumagamit ng data, at sa Mga Setting"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Makikita mo ang mga label na ito kapag nagpapadala ng mga text, at gumagamit ng data, at sa Mga Setting"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Label ng SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Label"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Pumili ng mga gagamiting SIM"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Puwede kang gumamit ng 2 SIM nang sabay"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Itakda ang mga pangunahing SIM"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Piliin kung aling mga SIM ang gagamitin bilang default para sa mga tawag, text, at data"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Piliin kung aling mga SIM ang gagamitin bilang default para sa mga text, at data"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Iyong mga pangunahing SIM"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Mga Tawag"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Mga Text"</string>
@@ -6192,10 +6177,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Iba ang rating ng bawat store sa content. Posibleng mag-iba-iba ang rating ng isang app sa iba\'t ibang store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"I-filter ang mga app ayon sa mga rating ng content"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Mga limitasyon ng app"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Payagan ang app"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Naka-block"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Mga filter ng content sa web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Mga filter ng website, I-block ang mga site, Mga filter ng browser, I-block ang mga explicit na site, I-filter ang mga site, I-block ang mga resulta ng paghahanap, I-filter ang mga explicit na resulta ng paghahanap, mga paghihigpit sa content"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Mga Website"</string>

@@ -4433,7 +4433,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificació de Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"No certificada"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificada\n\nAquest dispositiu ha superat les proves de compatibilitat d\'Android i pot executar aplicacions de Google i de Play Store de manera segura."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Aquest dispositiu no ha superat les proves de compatibilitat d\'Android i és possible que no sigui segur."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalença de la compilació"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribució àmplia"</string>
@@ -4445,48 +4446,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloquejat"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Mentre el bootloader estigui bloquejat, només es podran instal·lar en aquest dispositiu compilacions d\'Android oficials i verificades."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Mentre el bootloader estigui desbloquejat, es podran instal·lar en aquest dispositiu compilacions no oficials i potencialment perilloses. Per bloquejar el bootloader, segueix les instruccions del fabricant del dispositiu."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Accés arrel"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restringit"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sense restriccions"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"L\'accés arrel restringit limita els danys possibles que el programari maliciós pot causar al dispositiu."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"L\'accés arrel sense restriccions exposa el dispositiu a violacions greus de la seguretat i, fins i tot, a possibles danys. Per restringir l\'accés arrel, segueix les instruccions del fabricant del dispositiu."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica amb un altre dispositiu"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valor resum d\'inici verificat"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pots comprovar si la versió d\'Android és autèntica utilitzant un segon dispositiu de confiança."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Què necessites"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Un altre dispositiu amb un navegador"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Utilitza un ordinador, una tauleta o un telèfon de confiança."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"A l\'altre dispositiu, ves a l\'URL que es mostra a la pantalla següent."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Amb aquest dispositiu, escaneja el codi QR que es mostra a l\'altre dispositiu."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Comprova que la informació de les dues pantalles sigui idèntica."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Ja estic a punt"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Visita aquesta adreça web amb l\'altre dispositiu"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Amb l\'altre dispositiu, escaneja aquest codi QR o introdueix l\'adreça web que hi ha a continuació. Segueix les instruccions i, a continuació, torna aquí per continuar."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Comprova que visitis l\'adreça web correcta"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Escaneja el codi QR a l\'altre dispositiu"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Aquesta acció envia la informació única del dispositiu, coneguda com a identificadors, perquè l\'altre dispositiu la verifiqui."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"S\'està enviant la informació del dispositiu…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Aquest procés pot tardar una estona"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"S\'ha completat la verificació"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compara la informació del dispositiu que hi ha a continuació amb la de l\'altre dispositiu per assegurar-te que coincideixin."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Si la informació d\'ambdós dispositius no coincideix, és possible que aquest dispositiu utilitzi una versió d\'Android no segura amb riscos de seguretat."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"L\'administrador d\'aquest perfil de treball és:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gestionat per <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5517,16 +5507,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Defineix les teves preferències de xarxa mòbil per utilitzar diverses SIM en aquest dispositiu"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Etiqueta les teves SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Veuràs aquestes etiquetes quan facis trucades, enviïs missatges de text i utilitzis dades, i a Configuració"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Veuràs aquestes etiquetes quan enviïs missatges de text i utilitzis dades, i a Configuració"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Etiqueta de la SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etiqueta"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Tria quines SIM vols utilitzar"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Pots utilitzar 2 SIM alhora"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Defineix les SIM principals"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Tria quines SIM vols utilitzar de manera predeterminada per fer trucades, enviar missatges de text i utilitzar dades"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Tria quines SIM vols utilitzar de manera predeterminada per enviar missatges de text i utilitzar dades"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Les teves SIM principals"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Trucades"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Missatges de text"</string>
@@ -6194,10 +6182,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada botiga classifica el contingut de manera diferent. La classificació d\'una aplicació pot variar segons la botiga."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtra les aplicacions per classificacions del contingut"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límits d\'aplicacions"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permet l\'aplicació"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloquejada"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtres de contingut web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtres de llocs web, bloqueig de llocs web, filtres del navegador, bloqueig de llocs web explícits, filtració de llocs web, bloqueig de resultats de cerca, filtració de resultats de cerca explícits, restriccions de contingut"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Llocs web"</string>

@@ -4431,7 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"certificação do Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Não certificada"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificado\n\nEste dispositivo passou nos testes de compatibilidade com o Android e pode executar apps da Google e da Play Store de forma segura."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Este dispositivo passou nos testes de compatibilidade com o Android e pode executar apps da Google e da Play Store de forma segura."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo não passou nos testes de compatibilidade do Android e pode ser inseguro."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalência da compilação"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuída"</string>
@@ -4443,11 +4443,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Enquanto o carregador de arranque estiver bloqueado, só é possível instalar compilações oficiais e validadas do Android neste dispositivo."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Enquanto o carregador de arranque estiver desbloqueado, é possível instalar compilações não oficiais e potencialmente perigosas neste dispositivo. Para bloquear o carregador de arranque, siga as instruções do fabricante do dispositivo."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Acesso root"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restrito"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sem restrições"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"O acesso root restrito limita os potenciais danos que o software malicioso pode causar no dispositivo."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"O acesso root sem restrições expõe o seu dispositivo a violações de segurança graves e até a potenciais danos. Para restringir o acesso root, siga as instruções do fabricante do dispositivo."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Faça a validação com outro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash do arranque validado"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pode verificar se a sua versão do Android é autêntica através de um segundo dispositivo fidedigno."</string>
@@ -4468,6 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Validação concluída"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compare as informações do dispositivo abaixo com as do seu outro dispositivo para se certificar de que correspondem."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Se as informações em ambos os dispositivos não corresponderem, este dispositivo pode estar a usar uma versão insegura do Android com riscos de segurança."</string>
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Erro"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Falha ao gerar o certificado de atestado."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Falha ao validar o certificado de atestado."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Falha ao obter informações da rede. Verifique a ligação à Internet e tente novamente."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"O servidor devolveu uma resposta inesperada. Tente mais tarde."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Não foi possível obter o hash do Arranque validado para este dispositivo. Contacte o fabricante do dispositivo para obter assistência."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Este perfil de trabalho é gerido por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gerido por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Abrir por predefinição"</string>
@@ -5012,7 +5013,7 @@
     <string name="emergency_dashboard_summary" msgid="401033951074039302">"Urgência SOS, informações médicas, alertas"</string>
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"Navegação por gestos"</string>
     <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Para aceder à página inicial, deslize para cima a partir da parte inferior do ecrã. Para mudar de app, deslize para cima a partir da parte inferior do ecrã sem soltar e, em seguida, solte. Para retroceder, deslize a partir da extremidade esquerda ou direita do ecrã."</string>
-    <string name="legacy_navigation_title" msgid="7877402855994423727">"Navegação com 3 botões"</string>
+    <string name="legacy_navigation_title" msgid="7877402855994423727">"Navegação com 3nbsp;botões"</string>
     <string name="legacy_navigation_summary" msgid="5905301067778326433">"Retroceda, aceda à página inicial e mude de app com os botões na parte inferior do ecrã."</string>
     <string name="nav_tutorial_button_description" msgid="7195363082216233970">"Iniciar tutorial da navegação por gestos."</string>
     <string name="keywords_system_navigation" msgid="3131782378486554934">"navegação no sistema, navegação com 2 botões, navegação com 3 botões, navegação por gestos, deslizar rapidamente"</string>
@@ -6172,10 +6173,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada loja classifica o conteúdo de forma diferente. A classificação de uma app pode variar consoante a loja."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtre apps por classificações de conteúdo"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites de apps"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permitir app"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloqueada"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de conteúdo da Web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de Websites, bloquear sites, filtros do navegador, bloquear sites explícitos, filtrar sites, bloquear resultados da pesquisa, filtrar resultados da pesquisa explícitos, restrições de conteúdo"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
