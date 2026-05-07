@@ -50,6 +50,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
@@ -308,7 +309,10 @@ internal fun AllowedAutomatableAppListItem(
     val label = appRepository.produceLabel(app).value
     Box(
         modifier =
-            Modifier.fillMaxWidth().clip(shape).background(MaterialTheme.colorScheme.surfaceBright)
+            Modifier.fillMaxWidth()
+                .clip(shape)
+                .background(MaterialTheme.colorScheme.surfaceBright)
+                .semantics(mergeDescendants = true) {}
     ) {
         Preference(
             object : PreferenceModel {
