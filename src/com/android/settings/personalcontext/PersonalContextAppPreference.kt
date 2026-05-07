@@ -27,6 +27,7 @@ import com.android.settings.utils.HsuUtils
 import com.android.settingslib.spa.framework.compose.OverridableFlow
 import com.android.settingslib.spa.widget.preference.SwitchPreference
 import com.android.settingslib.spa.widget.preference.SwitchPreferenceModel
+import com.android.settingslib.spaprivileged.framework.common.asUser
 import com.android.settingslib.spaprivileged.model.app.userHandle
 import kotlinx.coroutines.flow.flow
 
@@ -59,7 +60,7 @@ class PersonalContextPresenter(context: Context, app: ApplicationInfo) {
     // installed for the current user.
     private val appUserContext =
         if (android.multiuser.Flags.hsuAppManagement() && HsuUtils.isHsuApp(context, app)) {
-            context.createContextAsUser(app.userHandle, 0)
+            context.asUser(app.userHandle)
         } else {
             context
         }

@@ -89,11 +89,13 @@ fun HibernationSwitchPreference(
     })
 }
 
-private class HibernationSwitchPresenter(context: Context, private val app: ApplicationInfo) {
+private class HibernationSwitchPresenter(private val context: Context, private val app: ApplicationInfo) {
     private val appOpsManager = context.appOpsManager
-    private val permissionControllerManager =
+    // Lazy initialization prevents crash when the package is missing on User 0 in HSUM.
+    private val permissionControllerManager by lazy {
         context.asUser(app.userHandle).permissionControllerManager
-    private val appHibernationManager = context.appHibernationManager
+    }
+    private val appHibernationManager by lazy { context.appHibernationManager }
     private val executor = Dispatchers.IO.asExecutor()
 
     fun isAvailable() =

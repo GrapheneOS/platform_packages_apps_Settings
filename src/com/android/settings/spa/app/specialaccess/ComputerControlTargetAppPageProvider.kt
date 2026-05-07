@@ -67,6 +67,7 @@ import com.android.settingslib.spa.framework.util.formatString
 import com.android.settingslib.spa.widget.preference.Preference
 import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spa.widget.scaffold.SettingsScaffold
+import com.android.settingslib.spaprivileged.framework.common.asUser
 import com.android.settingslib.spaprivileged.model.app.AppEntry
 import com.android.settingslib.spaprivileged.model.app.AppListModel
 import com.android.settingslib.spaprivileged.model.app.PackageManagers
@@ -327,7 +328,7 @@ class ComputerControlTargetAppListModel(
         appListFlow: Flow<List<ApplicationInfo>>,
     ): Flow<List<ComputerControlAgentRecord>> =
         combine(userIdFlow, appListFlow, refreshFlow) { userId, appList, _ ->
-                val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
+                val userContext = context.asUser(UserHandle.of(userId))
                 val defaultAssistantPackage =
                     if (assistantRoleRequirement) {
                         roleManager.getRoleHoldersAsUser(

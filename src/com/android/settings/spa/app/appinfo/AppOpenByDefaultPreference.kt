@@ -61,7 +61,10 @@ private class AppOpenByDefaultPresenter(
     private val context: Context,
     private val app: ApplicationInfo,
 ) {
-    private val domainVerificationManager = context.asUser(app.userHandle).domainVerificationManager
+    // Lazy initialization prevents crash when the package is missing on User 0 in HSUM.
+    private val domainVerificationManager by lazy {
+        context.asUser(app.userHandle).domainVerificationManager
+    }
 
     fun isAvailable() =
         !app.isInstantApp && !AppUtils.isBrowserApp(context, app.packageName, app.userId)
