@@ -62,6 +62,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
+import com.android.internal.telephony.flags.Flags;
 import com.android.internal.util.ArrayUtils;
 import com.android.settings.R;
 import com.android.settings.Utils;
@@ -812,5 +813,41 @@ public class MobileNetworkUtils {
         } else {
             onSuccess.run();
         }
+    }
+
+    /**
+     * Checks whether the current cellular network or modem supports security algorithm.
+     *
+     * @param context used to check permissions or system features.
+     * @param telephonyManager instance used to query network and hardware capabilities.
+     * @return {@code true} if the security algorithm is supported by the hardware and current
+     *         network, {@code false} otherwise.
+     */
+    public static boolean isCellularSecurityAlgorithmSupported(@NonNull Context context,
+            @NonNull TelephonyManager telephonyManager) {
+        if (!Flags.keyEnableCellularSecurityApi()) {
+            return false;
+        }
+        // Check there are valid SIM cards which can be displayed to the user, otherwise this
+        // settings should not be shown.
+        SubscriptionManager subscriptionManager = context.getSystemService(
+                SubscriptionManager.class);
+
+        final List<SubscriptionInfo> subInfos =
+                SubscriptionUtil.getActiveSubscriptions(subscriptionManager);
+        if (subInfos == null || subInfos.isEmpty()) {
+            return false;
+        }
+        // Checking for hardware support, i.e. IRadio AIDL version must be >= 2.2
+        try {
+            // Must call both APIs, as we can't use the combined toggle if both aren't available
+            telephonyManager.isNullCipherNotificationsEnabled();
+            telephonyManager.isCellularIdentifierDisclosureNotificationsEnabled();
+        } catch (UnsupportedOperationException e) {
+            Log.i(TAG, "Cellular security notifications are unsupported, hiding divider: "
+                    + e.getMessage());
+            return false;
+        }
+        return true;
     }
 }

@@ -25,6 +25,7 @@ import static com.android.settings.network.telephony.networkchange.NetworkProtec
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.anyInt;
@@ -539,6 +540,7 @@ public final class Enable2gPreferenceControllerTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
     public void updateState_simNameAsSummary() {
         when2gIsDisabledByAdmin(false);
         String simName = "SIM1";
@@ -557,7 +559,28 @@ public final class Enable2gPreferenceControllerTest {
     }
 
     @Test
-    public void updateState_simNameAsSummary_2gPreferenceDisableByAdmin() {
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void updateState_emptySummary() {
+        when2gIsDisabledByAdmin(false);
+        String simName = "SIM1";
+        SubscriptionInfo subscriptionInfo = new SubscriptionInfo.Builder()
+                .setId(SUB_ID)
+                .setDisplayName(simName)
+                .build();
+        List<SubscriptionInfo> subInfos = new ArrayList();
+        subInfos.add(subscriptionInfo);
+        when(mSubscriptionManager.getAllSubscriptionInfoList()).thenReturn(subInfos);
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subInfos);
+        mController.init(mFragment, SUB_ID, true);
+
+        mController.updateState((Preference) mPreference);
+
+        assertNull(mPreference.getSummary());
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_KEY_ENABLE_CELLULAR_SECURITY_API)
+    public void updateState_emptySummary_2gPreferenceDisableByAdmin() {
         when2gIsDisabledByAdmin(true);
         String simName = "SIM1";
         SubscriptionInfo subscriptionInfo = new SubscriptionInfo.Builder()
@@ -567,11 +590,12 @@ public final class Enable2gPreferenceControllerTest {
         List<SubscriptionInfo> subInfos = new ArrayList();
         subInfos.add(subscriptionInfo);
         when(mSubscriptionManager.getAllSubscriptionInfoList()).thenReturn(subInfos);
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subInfos);
         mController.init(mFragment, SUB_ID, true);
 
         mController.updateState((Preference) mPreference);
 
-        assertThat(mPreference.getSummary().toString()).isEqualTo(simName);
+        assertNull(mPreference.getSummary());
     }
 
     @Test

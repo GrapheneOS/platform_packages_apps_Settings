@@ -23,6 +23,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.safetycenter.SafetyCenterManager;
 import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import android.util.Log;
@@ -80,10 +81,12 @@ public class CellularSecurityPreferenceController extends BasePreferenceControll
             return CONDITIONALLY_UNAVAILABLE;
         }
 
-        // Check there are valid SIM cards which can be displayed to the user, otherwise this
+        // Check there are active SIM cards which can be displayed to the user, otherwise this
         // settings should not be shown.
-        List<SubscriptionInfo> availableSubs = SubscriptionUtil.getAvailableSubscriptions(mContext);
-        if (availableSubs.isEmpty()) {
+        SubscriptionManager subscriptionManager =
+                mContext.getSystemService(SubscriptionManager.class);
+        final List<SubscriptionInfo> subInfos = subscriptionManager.getActiveSubscriptionInfoList();
+        if (subInfos == null || subInfos.isEmpty()) {
             return CONDITIONALLY_UNAVAILABLE;
         }
 
