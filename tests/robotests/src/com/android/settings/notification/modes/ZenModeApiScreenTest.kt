@@ -23,15 +23,15 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
-import android.service.notification.ZenModeConfig.MANUAL_RULE_ID
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags
-import com.android.settings.notification.modes.ZenModeApiScreen.Companion.MODE_NAME
+import com.android.settings.notification.modes.ZenModeApiScreen.Companion.PARAM_MODE_NAME
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.MissingPermissionException
 import com.android.settings.testutils2.Parameters
+import com.android.settingslib.notification.modes.TestModeBuilder
 import com.android.settingslib.notification.modes.ZenMode
 import com.android.settingslib.notification.modes.ZenModesBackend
 import com.google.common.truth.Truth.assertThat
@@ -43,6 +43,7 @@ import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 import org.robolectric.Shadows.shadowOf
 
 @RunWith(AndroidJUnit4::class)
@@ -59,18 +60,16 @@ class ZenModeApiScreenTest {
     fun setUp() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         ZenModesBackend.setInstance(zenModesBackend)
-        val dndMode =
-            mock<ZenMode> {
-                on { name } doReturn DND_MODE_NAME
-                on { id } doReturn MANUAL_RULE_ID
-            }
+        val dndMode = TestModeBuilder.MANUAL_DND
         val bedtimeMode =
-            mock<ZenMode> {
-                on { name } doReturn BEDTIME_MODE_NAME
-                on { id } doReturn "bedtime_mode_id"
-            }
+            TestModeBuilder().setId("bedtime_mode_id").setName(BEDTIME_MODE_NAME).build()
         zenModesBackend.stub { on { modes } doReturn listOf(dndMode, bedtimeMode) }
-        tester.initializeScreenParameters(Parameters(MODE_NAME to DND_MODE_NAME))
+        tester.initializeScreenParameters(Parameters(PARAM_MODE_NAME to DND_MODE_NAME))
+    }
+
+    private fun setupBackendAndParameters(mode: ZenMode) {
+        zenModesBackend.stub { on { modes } doReturn listOf(mode) }
+        tester.initializeScreenParameters(Parameters(PARAM_MODE_NAME to mode.name))
     }
 
     @Test
@@ -92,7 +91,7 @@ class ZenModeApiScreenTest {
 
     @Test
     fun getRadioPreference_passBedtimeModeName_throwsFailedPreconditionException() {
-        tester.initializeScreenParameters(Parameters(MODE_NAME to BEDTIME_MODE_NAME))
+        tester.initializeScreenParameters(Parameters(PARAM_MODE_NAME to BEDTIME_MODE_NAME))
 
         assertFailsWith<FailedPreconditionException> {
             tester.get<DurationType>(ZenModeApiScreen.RADIO_SELECTOR_KEY)
@@ -182,7 +181,7 @@ class ZenModeApiScreenTest {
 
     @Test
     fun setRadioPreference_passBedtimeModeName_throwsFailedPreconditionException() {
-        tester.initializeScreenParameters(Parameters(MODE_NAME to BEDTIME_MODE_NAME))
+        tester.initializeScreenParameters(Parameters(PARAM_MODE_NAME to BEDTIME_MODE_NAME))
 
         assertFailsWith<FailedPreconditionException> {
             tester.set(ZenModeApiScreen.RADIO_SELECTOR_KEY, DurationType.FOREVER.asApiValue)
@@ -235,6 +234,87 @@ class ZenModeApiScreenTest {
 
         assertThat(Settings.Secure.getInt(context.contentResolver, Settings.Secure.ZEN_DURATION))
             .isEqualTo(ZenModeApiScreen.COUNTDOWN_6_HRS)
+    }
+
+    @Test
+    fun getIsActive_true() {
+        val mode =
+            TestModeBuilder()
+                .setName(BEDTIME_MODE_NAME)
+                .setId("bedtime_mode_id")
+                .setActive(true)
+                .build()
+        setupBackendAndParameters(mode)
+        assertThat(tester.get<Boolean>(ZenModeApiScreen.PREF_KEY_IS_ACTIVE)).isTrue()
+    }
+
+    @Test
+    fun getIsActive_false() {
+        val mode =
+            TestModeBuilder()
+                .setName(BEDTIME_MODE_NAME)
+                .setId("bedtime_mode_id")
+                .setActive(false)
+                .build()
+        setupBackendAndParameters(mode)
+        assertThat(tester.get<Boolean>(ZenModeApiScreen.PREF_KEY_IS_ACTIVE)).isFalse()
+    }
+
+    @Test
+    fun setIsActive_true_activates() {
+        val mode =
+            TestModeBuilder()
+                .setName(BEDTIME_MODE_NAME)
+                .setId("bedtime_mode_id")
+                .setActive(false)
+                .setManualInvocationAllowed(true)
+                .build()
+        setupBackendAndParameters(mode)
+        tester.set(ZenModeApiScreen.PREF_KEY_IS_ACTIVE, true)
+        verify(zenModesBackend).activateMode(mode, null)
+    }
+
+    @Test
+    fun setIsActive_false_deactivates() {
+        val mode =
+            TestModeBuilder()
+                .setName(BEDTIME_MODE_NAME)
+                .setId("bedtime_mode_id")
+                .setActive(true)
+                .build()
+        setupBackendAndParameters(mode)
+        tester.set(ZenModeApiScreen.PREF_KEY_IS_ACTIVE, false)
+        verify(zenModesBackend).deactivateMode(mode)
+    }
+
+    @Test
+    fun setIsActive_true_notAllowed_throwsException() {
+        val mode =
+            TestModeBuilder()
+                .setName(BEDTIME_MODE_NAME)
+                .setId("bedtime_mode_id")
+                .setActive(false)
+                .setManualInvocationAllowed(false)
+                .build()
+        setupBackendAndParameters(mode)
+        assertFailsWith<FailedPreconditionException> {
+            tester.set(ZenModeApiScreen.PREF_KEY_IS_ACTIVE, true)
+        }
+    }
+
+    @Test
+    fun setIsActive_true_disabled_throwsException() {
+        val mode =
+            TestModeBuilder()
+                .setName(BEDTIME_MODE_NAME)
+                .setId("bedtime_mode_id")
+                .setActive(false)
+                .setEnabled(false)
+                .build()
+        setupBackendAndParameters(mode)
+        assertFailsWith<FailedPreconditionException> {
+            tester.set(ZenModeApiScreen.PREF_KEY_IS_ACTIVE, true)
+        }
     }
 
     companion object {

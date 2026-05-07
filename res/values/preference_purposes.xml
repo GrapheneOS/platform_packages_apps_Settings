@@ -560,11 +560,8 @@
     <string name="top_level_connected_devices_purpose" translatable="false">Allows users to manage and configure connections to other devices, including Bluetooth pairing, USB settings, and various connection protocols such as NFC and Android Auto.</string>
     <string name="top_level_emergency_purpose" translatable="false">Allows users to manage safety and emergency settings, including medical info, emergency contacts, SOS triggers, and various emergency alerts.</string>
     <string name="top_level_priority_modes_purpose" translatable="false">Allows users to manage and create Modes that control how notifications and other distractions are handled during specific activities or times of day.</string>
-    <string name="zen_mode_screen_purpose" translatable="false">Allows users to manage and customize a specific mode (including Do Not Disturb, Bedtime, Driving, etc.) , including its name, icon, people, apps, display settings, and automatic activation triggers.</string>
     <string name="zen_mode_screen_parameter_purpose" translatable="false">The mode to be managed.</string>
     <string name="zen_mode_type_description" translatable="false">The name of the mode on the device.</string>
-    <string name="mode_manual_duration_purpose" translatable="false">(Only supported in Do Not Disturb mode) The specific duration for Do Not Disturb mode to be active.</string>
-    <string name="mode_manual_duration_enum_description" translatable="false">Options for the duration</string>
     <string name="active_supervision_apps_group_purpose" translatable="false">active_supervision_apps_group</string>
     <string name="aoc_footer_purpose" translatable="false">aoc_footer</string>
     <string name="available_supervision_apps_group_purpose" translatable="false">available_supervision_apps_group</string>
@@ -833,6 +830,45 @@
 
     <!-- Modes -->
     <string name="modes_new_custom_purpose" translatable="false">Allows users to create new custom Modes (to control interruptions such as notifications in a similar way to built-in modes such as Do Not Disturb, Bedtime, etc). They can be set to trigger on a fixed weekly schedule or by calendar events.</string>
+
+    <!-- Modes > [Mode] -->
+    <string name="zen_mode_screen_purpose" translatable="false">Allows users to manage and customize a specific mode (including Do Not Disturb, Bedtime, Driving, etc.), including its name, icon, people, apps, display settings, and automatic activation triggers.</string>
+    <string name="zen_mode_is_active_purpose" translatable="false">Whether the mode is currently active. When active, a mode\'s interruption filters and other effects are being applied.</string>
+    <string name="mode_manual_duration_purpose" translatable="false">(Only supported in Do Not Disturb mode) The specific duration for Do Not Disturb mode to be active.</string>
+    <string name="mode_manual_duration_enum_description" translatable="false">Options for the duration</string>
+
+    <!-- Modes > [Mode] > People that can interrupt > Calls -->
+    <string name="zen_mode_calls_screen_purpose" translatable="false">Allows users to configure which calls, if any, are allowed to break through while the mode is active.</string>
+    <string name="zen_mode_allowed_calls_purpose" translatable="false">Which callers (e.g. only contacts, anyone, etc) are allowed to break through while the mode is active.</string>
+    <string name="zen_mode_repeat_callers_purpose" translatable="false">Whether repeat callers (i.e. the same person calling again within a time window) are allowed to break through while the mode is active.</string>
+
+    <!-- Modes > [Mode] > People that can interrupt > Messages -->
+    <string name="zen_mode_messages_screen_purpose" translatable="false">Allows users to configure which messages, if any, are allowed to break through while the mode is active.</string>
+
+    <!-- Modes > [Mode] > Apps that can interrupt -->
+    <string name="zen_mode_apps_screen_purpose" translatable="false">Allows users to configure which apps and notification channels are allowed to break through while the mode is active.</string>
+
+    <!-- Modes > [Mode] > Alarms and other interruptions -->
+    <string name="zen_mode_other_screen_purpose" translatable="false">Allows users to configure what interruptions (e.g. alarms, media sounds, etc.) are allowed while the mode is active.</string>
+    <string name="zen_mode_category_alarm_purpose" translatable="false">Whether alarm sounds are allowed while the mode is active.</string>
+    <string name="zen_mode_category_media_purpose" translatable="false">Whether media sounds (e.g. games, music and video playback, etc.) are allowed while the mode is active.</string>
+    <string name="zen_mode_category_system_purpose" translatable="false">Whether system sounds (e.g. touch sounds from the keyboard and buttons) are allowed while the mode is active.</string>
+    <string name="zen_mode_category_reminders_purpose" translatable="false">Whether interruptions from reminder notifications are allowed while the mode is active.</string>
+    <string name="zen_mode_category_events_purpose" translatable="false">Whether interruptions from calendar event notifications are allowed while the mode is active.</string>
+
+    <!-- Modes > [Mode] > Display Settings -->
+    <string name="zen_mode_display_screen_purpose" translatable="false">Allows users to configure what device effects (e.g. suppress always-on display, force dark theme, etc.) are applied while the mode is active.</string>
+    <string name="zen_mode_effect_grayscale_purpose" translatable="false">Whether the screen content will be displayed in grayscale instead of full color while the mode is active.</string>
+    <string name="zen_mode_effect_keep_screen_dark_purpose" translatable="false">Whether the always-on display will be temporarily suppressed while the mode is active.</string>
+    <string name="zen_mode_effect_dim_wallpaper_purpose" translatable="false">Whether the launcher and lock-screen wallpapers will be dimmed while the mode is active.</string>
+    <string name="zen_mode_effect_dark_theme_purpose" translatable="false">Whether the device will use Dark Theme while the mode is active.</string>
+
+    <!-- Modes > [Mode] > Display Settings > Display options for filtered notifications -->
+    <string name="zen_mode_notif_vis_screen_purpose" translatable="false">Allows users to configure what happens to notifications that do NOT break through the mode\'s filter. For example, whether they should pop-in when they arrive, be shown in the notification shade at all, etc.</string>
+    <string name="zen_mode_visual_effect_do_not_turn_on_screen" translatable="false">Whether filtered notifications are prevented from turning on the screen when it is off.</string>
+    <string name="zen_mode_visual_effect_do_not_wake" translatable="false">Whether filtered notifications are prevented from waking the device when the screen is off.</string>
+    <string name="zen_mode_visual_effect_hide_in_list" translatable="false">Whether filtered notifications are hidden in the notification list, when the user opens the shade.</string>
+    <string name="zen_mode_visual_effect_do_not_pop_up" translatable="false">Whether filtered notifications are prevented from \"popping up\" when the device is in use.</string>
 
     <!-- Stylus -->
     <string name="api_stylus_screen_purpose" translatable="false">Allows configuring behavior and viewing details for a specific connected stylus, including enabling handwriting in text fields and managing physical button presses.</string>
