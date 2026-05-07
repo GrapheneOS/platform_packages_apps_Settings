@@ -22,6 +22,7 @@ import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssista
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.getLocalSourceState;
 
 import android.bluetooth.BluetoothDevice;
+import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastAssistant;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.content.Context;
@@ -46,6 +47,7 @@ import com.android.settingslib.widget.LayoutPreference;
 
 import java.util.concurrent.Executor;
 import java.util.concurrent.Executors;
+import java.util.Objects;
 
 import javax.annotation.Nullable;
 
@@ -88,10 +90,10 @@ public class AudioStreamHeaderController extends BasePreferenceController
                     super.onReceiveStateChanged(sink, sourceId, state);
                     var localSourceState = getLocalSourceState(state);
                     if (localSourceState == STREAMING) {
-                        updateSummary();
+                        updateSummary(state);
                     } else if (mHysteresisModeFixAvailable && localSourceState == PAUSED) {
                         // if source paused, only update the summary
-                        updateSummary();
+                        updateSummary(state);
                     }
                 }
             };
@@ -151,12 +153,31 @@ public class AudioStreamHeaderController extends BasePreferenceController
     }
 
     private void updateSummary() {
+        updateSummary(null);
+    }
+
+    private void updateSummary(@Nullable BluetoothLeBroadcastReceiveState state) {
         var unused =
                 ThreadUtils.postOnBackgroundThread(
                         () -> {
-                            var sourceState = mAudioStreamsHelper.getConnectedBroadcastIdAndState(
-                                    mHysteresisModeFixAvailable).get(mBroadcastId);
-                            var latestSummary = getLatestSummary(sourceState);
+                            var sourceState = state != null
+                                    ? getLocalSourceState(state)
+                                    : mAudioStreamsHelper.getConnectedBroadcastIdAndState(
+                                            mHysteresisModeFixAvailable).get(mBroadcastId);
+
+                            String programInfo = null;
+                            if (state != null) {
+                                programInfo = state.getSubgroupMetadata().stream()
+                                        .map(BluetoothLeAudioContentMetadata::getProgramInfo)
+                                        .filter(i -> i != null && !i.isEmpty())
+                                        .findFirst()
+                                        .orElse(null);
+                            }
+                            if (programInfo == null) {
+                                programInfo = mAudioStreamsHelper.getProgramInfo(mBroadcastId);
+                            }
+
+                            var latestSummary = getLatestSummary(sourceState, programInfo);
                             ThreadUtils.postOnMainThread(
                                     () -> {
                                         if (mHeaderController != null) {
@@ -187,14 +208,19 @@ public class AudioStreamHeaderController extends BasePreferenceController
         mBroadcastId = broadcastId;
     }
 
-    private String getLatestSummary(@Nullable LocalBluetoothLeBroadcastSourceState state) {
+    private String getLatestSummary(
+            @Nullable LocalBluetoothLeBroadcastSourceState state,
+            @Nullable String programInfo) {
         if (state == null) {
             return AUDIO_STREAM_HEADER_NOT_LISTENING_SUMMARY;
         }
-        if (mHysteresisModeFixAvailable) {
-            return state == STREAMING
-                    ? mContext.getString(AUDIO_STREAM_HEADER_LISTENING_NOW_SUMMARY)
-                    : mContext.getString(AUDIO_STREAM_HEADER_PRESENT_NOW_SUMMARY);
+
+        if (mHysteresisModeFixAvailable && state != STREAMING) {
+            return mContext.getString(AUDIO_STREAM_HEADER_PRESENT_NOW_SUMMARY);
+        }
+
+        if (programInfo != null && !Objects.equals(programInfo, mBroadcastName)) {
+            return programInfo;
         }
         return mContext.getString(AUDIO_STREAM_HEADER_LISTENING_NOW_SUMMARY);
     }

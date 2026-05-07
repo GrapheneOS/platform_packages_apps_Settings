@@ -81,6 +81,11 @@ public class ShadowAudioStreamsHelper {
     }
 
     @Implementation
+    public String getProgramInfo(int broadcastId) {
+        return sMockHelper.getProgramInfo(broadcastId);
+    }
+
+    @Implementation
     public Map<BluetoothDevice, List<BluetoothLeBroadcastReceiveState>> getAllSourcesByDevice() {
         return sMockHelper.getAllSourcesByDevice();
     }

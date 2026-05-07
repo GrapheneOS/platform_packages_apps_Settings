@@ -114,6 +114,33 @@ public class SourceAddedStateTest {
     }
 
     @Test
+    public void testGetDynamicSummary_hasProgramInfo_returnsProgramInfo() {
+        when(mHelper.getProgramInfo(BROADCAST_ID)).thenReturn("Program Info Test");
+
+        CharSequence summary = mInstance.getDynamicSummary(mPreference, mHelper);
+
+        assertThat(summary.toString()).isEqualTo("Program Info Test");
+    }
+
+    @Test
+    public void testGetDynamicSummary_programInfoEqualsBroadcastName_returnsNull() {
+        when(mHelper.getProgramInfo(BROADCAST_ID)).thenReturn(BROADCAST_TITLE);
+
+        CharSequence summary = mInstance.getDynamicSummary(mPreference, mHelper);
+
+        assertThat(summary).isNull();
+    }
+
+    @Test
+    public void testGetDynamicSummary_noProgramInfo_returnsNull() {
+        when(mHelper.getProgramInfo(BROADCAST_ID)).thenReturn(null);
+
+        CharSequence summary = mInstance.getDynamicSummary(mPreference, mHelper);
+
+        assertThat(summary).isNull();
+    }
+
+    @Test
     public void testPerformAction_doesNotStartService() {
         mInstance.setAudioStreamsRepositoryForTesting(mRepository);
         BluetoothLeBroadcastMetadata mockMetadata = mock(BluetoothLeBroadcastMetadata.class);

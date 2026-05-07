@@ -188,6 +188,32 @@ public class AudioStreamsHelper {
                 .collect(toMap(Function.identity(), mLeBroadcastAssistant::getAllSources));
     }
 
+    /** Retrieves the program info for a specific broadcast ID. */
+    @Nullable
+    public String getProgramInfo(int broadcastId) {
+        if (mLeBroadcastAssistant == null) {
+            return null;
+        }
+        List<BluetoothDevice> devices =
+                getConnectedBluetoothDevices(mBluetoothManager, /* inSharingOnly= */ true);
+        for (BluetoothDevice device : devices) {
+            for (BluetoothLeBroadcastReceiveState state :
+                    mLeBroadcastAssistant.getAllSources(device)) {
+                if (state.getBroadcastId() == broadcastId) {
+                    String programInfo = state.getSubgroupMetadata().stream()
+                            .map(BluetoothLeAudioContentMetadata::getProgramInfo)
+                            .filter(i -> !Strings.isNullOrEmpty(i))
+                            .findFirst()
+                            .orElse(null);
+                    if (programInfo != null) {
+                        return programInfo;
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
     /** Retrieves LocalBluetoothLeBroadcastAssistant. */
     @Nullable
     public LocalBluetoothLeBroadcastAssistant getLeBroadcastAssistant() {
