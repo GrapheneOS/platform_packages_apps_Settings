@@ -4193,6 +4193,18 @@
                        android:value="@string/menu_key_apps"/>
         </activity>
 
+        <activity-alias android:name="PeripheralCustomizationAppDetailIntent"
+            android:exported="true"
+            android:targetActivity=".spa.SpaAppBridgeActivity">
+            <intent-filter>
+                <action android:name="android.settings.MANAGE_PERIPHERAL_CUSTOMIZATION" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="package" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.spa.DESTINATION"
+                android:value="TogglePermissionAppInfoPage/PeripheralCustomization"/>
+        </activity-alias>
+
         <activity
             android:name="Settings$PictureInPictureSettingsActivity"
             android:exported="true"
