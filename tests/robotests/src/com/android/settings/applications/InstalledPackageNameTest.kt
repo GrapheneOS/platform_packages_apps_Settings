@@ -29,8 +29,8 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.types.clearCache
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.clearCache
 import com.android.settingslib.preference.PreferenceFragment
 import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.google.common.truth.Truth.assertThat
@@ -62,9 +62,10 @@ class InstalledPackageNameTest {
 
     @Before
     fun setUp() {
-        context = spy(ApplicationProvider.getApplicationContext()) {
-            on { packageManager } doReturn packageManager
-        }
+        context =
+            spy(ApplicationProvider.getApplicationContext()) {
+                on { packageManager } doReturn packageManager
+            }
         val userManager = context.getSystemService(UserManager::class.java)!!
         shadowUserManager = Shadow.extract(userManager)
         clearCache()
@@ -80,24 +81,32 @@ class InstalledPackageNameTest {
 
     @Test
     fun whenNoParametersAreGiven_returnsKeyWithNoPermissionsAndNonSystemApps() {
-        assertThat(InstalledPackageName.getKey()).isEqualTo("InstalledPackageName:no-permissions:non-system")
+        assertThat(InstalledPackageName.getKey())
+            .isEqualTo("InstalledPackageName:no-permissions:non-system")
     }
 
     @Test
     fun whenExcludeSystemIsFalse_returnsKeyWithNoPermissionsAndAllApps() {
-        assertThat(InstalledPackageName(excludeSystemApps = false).getKey()).isEqualTo("InstalledPackageName:no-permissions:all")
+        assertThat(InstalledPackageName(excludeSystemApps = false).getKey())
+            .isEqualTo("InstalledPackageName:no-permissions:all")
     }
 
     @Test
     fun whenExcludeSystemIsTrueAndPermissionsAreGiven_returnsKeyWithCorrectPermissionsAndAllApps() {
         assertThat(
-            InstalledPackageName(
-                heldPermissions = arrayOf(
-                    Manifest.permission.READ_SYSTEM_PREFERENCES,
-                    Manifest.permission.WRITE_SETTINGS
-                ), excludeSystemApps = true
-            ).getKey()
-        ).isEqualTo("InstalledPackageName:android.permission.READ_SYSTEM_PREFERENCES,android.permission.WRITE_SETTINGS:non-system")
+                InstalledPackageName(
+                        heldPermissions =
+                            arrayOf(
+                                Manifest.permission.READ_SYSTEM_PREFERENCES,
+                                Manifest.permission.WRITE_SETTINGS,
+                            ),
+                        excludeSystemApps = true,
+                    )
+                    .getKey()
+            )
+            .isEqualTo(
+                "InstalledPackageName:android.permission.READ_SYSTEM_PREFERENCES,android.permission.WRITE_SETTINGS:non-system"
+            )
     }
 
     @Test
@@ -118,12 +127,8 @@ class InstalledPackageNameTest {
             }
 
         packageManager.stub {
-            on {
-                getInstalledApplicationsAsUser(
-                    any<ApplicationInfoFlags>(),
-                    anyInt()
-                )
-            } doReturn listOf(buildAppInfo("a.b.package1"), buildAppInfo("a.d.package2"))
+            on { getInstalledApplicationsAsUser(any<ApplicationInfoFlags>(), anyInt()) } doReturn
+                listOf(buildAppInfo("a.b.package1"), buildAppInfo("a.d.package2"))
         }
 
         val allPossibleParameters = runBlocking {
@@ -149,35 +154,32 @@ class InstalledPackageNameTest {
                 ) {
                 init {
                     parameters {
-                        parameter("package", R.string.parameter_purpose, true, InstalledPackageName(heldPermissions = PERM))
+                        parameter(
+                            "package",
+                            R.string.parameter_purpose,
+                            true,
+                            InstalledPackageName(heldPermissions = PERM),
+                        )
                     }
                 }
             }
 
         packageManager.stub {
+            on { getInstalledApplicationsAsUser(any<ApplicationInfoFlags>(), anyInt()) } doReturn
+                listOf(buildAppInfo("a.b.package1"), buildAppInfo("a.d.package2"))
             on {
-                getInstalledApplicationsAsUser(
-                    any<ApplicationInfoFlags>(),
-                    anyInt()
+                getInstalledPackagesAsUser(any<PackageManager.PackageInfoFlags>(), anyInt())
+            } doReturn
+                listOf(
+                    PackageInfo().apply {
+                        packageName = "a.b.package1"
+                        requestedPermissions = null
+                    },
+                    PackageInfo().apply {
+                        packageName = "a.d.package2"
+                        requestedPermissions = PERM
+                    },
                 )
-            } doReturn listOf(buildAppInfo("a.b.package1"), buildAppInfo("a.d.package2"))
-            on {
-                getPackageInfo(
-                    ("a.b.package1"),
-                    PackageManager.GET_PERMISSIONS
-                )
-            } doReturn PackageInfo().apply {
-                requestedPermissions = null
-            }
-            on {
-                getPackageInfo(
-                    ("a.d.package2"),
-                    PackageManager.GET_PERMISSIONS
-                )
-            } doReturn PackageInfo().apply {
-                requestedPermissions = PERM
-            }
-
         }
 
         val allPossibleParameters = runBlocking {
@@ -187,8 +189,7 @@ class InstalledPackageNameTest {
             allPossibleParameters.flatMap { it.values.entries }.map { it.key to it.value }
 
         allPossibleParameters.forEach { assertThat(it.values).hasSize(1) }
-        assertThat(possibleParameterPairs)
-            .containsExactly("package" to "a.d.package2")
+        assertThat(possibleParameterPairs).containsExactly("package" to "a.d.package2")
     }
 
     private fun buildAppInfo(packageNameString: String): ApplicationInfo =
