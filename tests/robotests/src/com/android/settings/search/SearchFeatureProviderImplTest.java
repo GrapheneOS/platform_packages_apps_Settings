@@ -30,6 +30,7 @@ import android.widget.Toolbar;
 import androidx.fragment.app.FragmentActivity;
 
 import com.android.settings.R;
+import com.android.settings.SettingsActivity;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils;
 import com.android.settings.testutils.shadow.ShadowRuleController;
@@ -139,6 +140,31 @@ public class SearchFeatureProviderImplTest {
 
         assertThat(ShadowRuleController.getAddedRules()).hasSize(4);
         clickToolbarAndVerifySearchLaunch(toolbar);
+    }
+
+    @Test
+    @Config(shadows = {ShadowActivityEmbeddingUtils.class})
+    public void searchResultTrampoline_searchInPrimaryPaneEnabled_startsActivityWithCorrectFlags() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
+        setupSearchIntentResolveInfo();
+        // Create incoming Intent simulating a search result click from the Search UI.
+        final Intent launchIntent = new Intent("android.intent.action.MAIN")
+                .setClassName(mActivity.getPackageName(),
+                        "com.android.settings.search.SearchResultTrampoline")
+                .putExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT, "FragmentName");
+
+        // Trigger onCreate() via the Robolectric Activity controller to perform intent routing.
+        final SearchResultTrampoline trampoline =
+                Robolectric.buildActivity(SearchResultTrampoline.class, launchIntent)
+                        .create()
+                        .get();
+
+        // Retrieve the outgoing Intent and verify target flags are attached.
+        final Intent actualStartedIntent = Shadows.shadowOf(trampoline).getNextStartedActivity();
+        assertThat(actualStartedIntent).isNotNull();
+        assertThat(actualStartedIntent.getBooleanExtra(
+                SettingsActivity.EXTRA_IS_SECOND_LAYER_PAGE, false)).isTrue();
     }
 
     @Test
