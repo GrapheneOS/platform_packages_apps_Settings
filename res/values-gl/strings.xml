@@ -3155,10 +3155,10 @@
     <string name="adaptive_connectivity_wifi_switch_summary" msgid="827122572213043364">"Manterase a conectividade cando non haxa conexión wifi ou esta sexa deficiente. Pódense aplicar cargos polo uso de datos."</string>
     <string name="adaptive_connectivity_mobile_network_switch_title" msgid="1852172801040818123">"Optimizar rede para a duración da batería"</string>
     <string name="adaptive_connectivity_mobile_network_switch_summary" msgid="8336459750352233615">"Selecciónase automaticamente a mellor conexión de rede para aumentar a duración da batería."</string>
-    <string name="cellular_security_title" msgid="5562899485544677941">"Seguranza das redes de telefonía móbil"</string>
+    <string name="cellular_security_title" msgid="5562899485544677941">"Seguranza das redes móbiles"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"Tipo de rede, encriptación, controis de notificacións"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Estas opcións de configuración axudan a protexer as túas chamadas, mensaxes e datos nas redes desactualizadas ou non encriptadas que te poden expoñer ao roubo ou vixilancia de datos."</string>
-    <string name="cellular_security_settings_title" msgid="7779141923670352595">"Seguranza das redes de telefonía móbil"</string>
+    <string name="cellular_security_settings_title" msgid="7779141923670352595">"Seguranza das redes móbiles"</string>
     <string name="cellular_security_notifications" msgid="4619728340612184944">"Notificacións"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notificacións de rede"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Recibe unha notificación cando o teu dispositivo se conecte a unha rede non encriptada ou cando unha rede rexistre o código exclusivo do teu dispositivo ou SIM"</string>
@@ -4433,7 +4433,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificación de Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificado"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certificado"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificado\n\nEste dispositivo superou as probas de compatibilidade con Android e pode executar de forma segura as aplicacións de Google e de Play Store."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo non superou as probas de compatibilidade de Android e pode non ser seguro."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalencia da compilación"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuída"</string>
@@ -4445,48 +4446,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Cando o cargador de arranque está bloqueado, só se poden instalar neste dispositivo versións de Android oficiais e verificadas."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Cando o cargador de arranque está desbloqueado, pódense instalar compilacións non oficiais e potencialmente perigosas neste dispositivo. Para bloquear o cargador, sigue as instrucións do fabricante do dispositivo."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Acceso raíz"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restrinxido"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sen restricións"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"O acceso raíz restrinxido limita os posibles danos que o software malicioso pode causar no dispositivo."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"O acceso raíz sen restricións expón o teu dispositivo a graves violacións de seguranza e mesmo a posibles danos. Para limitar este tipo de acceso, sigue as instrucións do fabricante do dispositivo."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificar con outro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash de arranque verificado"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Podes comprobar se a túa versión de Android é auténtica usando un segundo dispositivo de confianza."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Requisitos"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Outro dispositivo cun navegador"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Usa un ordenador, tableta ou teléfono de confianza."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"No outro dispositivo, vai ao URL que se mostra na seguinte pantalla."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Escanea con este dispositivo o código QR que aparece no outro."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Comproba se a información que aparece nas dúas pantallas é idéntica."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Adiante"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Acceder a este enderezo web co teu outro dispositivo"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"No outro dispositivo, escanea este código QR ou escribe o enderezo web que aparece abaixo. Sigue as instrucións e volve aquí para continuar."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Comproba que estás no enderezo web correcto"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Escanear o código QR no novo dispositivo"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Enviarase a información única do teu dispositivo (os identificadores) para que o outro aparello a verifique."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Enviando información do teu dispositivo…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Este proceso pode tardar uns intres"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Completar a verificación"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compara a información do dispositivo que aparece abaixo coa do outro para asegurarte de que coincidan."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Se a información de ambos os dispositivos non coincide, é posible que este estea usando unha versión de Android non segura, cos riscos de seguranza que iso implicaría."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Este perfil de traballo está xestionado por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Xestionado por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5517,16 +5507,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Establece as preferencias de rede de telefonía móbil para usar varias SIM neste dispositivo"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Etiquetar as SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Verás estas etiquetas cando fagas chamadas, envíes mensaxes de texto, uses datos e accedas a Configuración"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Verás estas etiquetas cando envíes mensaxes de texto, uses datos e accedas á configuración"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Etiqueta da SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etiqueta"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Seleccionar que SIM se usarán"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Podes utilizar dúas SIM á vez"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Configurar as SIM principais"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Selecciona as SIM que queres usar de forma predeterminada para as chamadas, as mensaxes de texto e os datos"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Selecciona as SIM que queres usar de forma predeterminada para as mensaxes de texto e os datos"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"As túas SIM principais"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Chamadas"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Mensaxes de texto"</string>

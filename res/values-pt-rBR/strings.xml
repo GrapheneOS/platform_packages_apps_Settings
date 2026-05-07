@@ -1484,7 +1484,7 @@
     <string name="short_summary_font_size" msgid="8444689613442419978">"Aumente ou diminua o texto"</string>
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Opções de tamanho"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Opções de estilo"</string>
-    <string name="sim_lock_settings" msgid="7331982427303002613">"Configurações de bloqueio do chip"</string>
+    <string name="sim_lock_settings" msgid="7331982427303002613">"Config. de bloqueio do chip"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Bloqueio do chip"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear chip"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Alterar PIN do chip"</string>
@@ -2277,7 +2277,7 @@
     <string name="gesture_button_next" msgid="695288092704187356">"Avançar"</string>
     <string name="gesture_button_restart" msgid="1895850891992530133">"Reiniciar"</string>
     <string name="gesture_button_done" msgid="6387900351203032188">"Concluído"</string>
-    <string name="action_corner_title" msgid="7411160165577367757">"Personalizar os atalhos de canto"</string>
+    <string name="action_corner_title" msgid="7411160165577367757">"Person. atalhos de canto"</string>
     <string name="action_corner_summary" msgid="695618538930535335">"Use cursores para navegar pelo sistema"</string>
     <string name="action_corner_intro" msgid="2170609118659718140">"Escolha a seguir as áreas para personalizar os atalhos de canto"</string>
     <string name="action_corner_bottom_left_title" msgid="2857258272736432174">"Canto inferior esquerdo"</string>
@@ -2606,7 +2606,7 @@
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Se você tiver problemas com o tema escuro no modo Estendido, use o modo Padrão."</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"forçar inversão, inversão de cores, contraste, inversão inteligente"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"forçar inversão, inversão de cores, contraste, inversão inteligente, por app, exceções, apps individuais, modo escuro para apps"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema escuro: modo Estendido"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Tema escuro estendido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Configurações do tema escuro ampliado"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Abrir configurações do tema escuro estendido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"O Tema Escuro Estendido escurece automaticamente mais apps para melhorar a leitura.\n\nAtive o botão do app para usar esse recurso. Se o aplicativo ficar estranho, desative essa opção para usar o tema próprio dele."</string>
@@ -3161,7 +3161,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notificações de rede"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Receber uma notificação quando seu dispositivo se conectar a uma rede não criptografada ou quando uma rede registrar o ID do seu dispositivo ou do chip"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Gerações das redes móveis"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"A proteção evita redes 2G, que são menos seguras. Isso pode limitar a conectividade em alguns lugares. O 2G sempre é permitido para chamadas de emergência, mas as ligações podem não ser completadas se você estiver em roaming internacional."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"A proteção contra 2G evita o uso dessas redes, que são menos seguras. Isso pode limitar a conectividade em alguns lugares. O 2G sempre é permitido para chamadas de emergência, mas pode não funcionar em roaming internacional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Proteção contra rede 2G"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Criptografia"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Gerações de redes"</string>
@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificação do Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificado"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Não certificado"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificado\n\nEste dispositivo passou no teste de compatibilidade do Android e pode executar apps do Google e da Play Store com segurança."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo não passou no teste de compatibilidade do Android e pode não ser seguro."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalência do build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuído"</string>
@@ -4443,48 +4444,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Com o carregador de inicialização bloqueado, só é possível instalar builds oficiais e verificados do Android neste dispositivo."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Com o carregador de inicialização desbloqueado, é possível instalar builds não oficiais que podem ser perigosos neste dispositivo. Para bloquear o carregador de inicialização, siga as instruções do fabricante do aparelho."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Acesso root"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restrito"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Irrestrito"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"O acesso root restrito limita os danos que o malware pode causar no dispositivo."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"O acesso root irrestrito expõe seu dispositivo a graves violações de segurança e até a possíveis danos. Para restringir o acesso root, siga as instruções do fabricante do aparelho."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificar com outro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash da Inicialização Verificada"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Você pode verificar se a versão do Android é autêntica usando outro dispositivo confiável."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"O que é necessário"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Outro dispositivo com navegador"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Use um computador, tablet ou smartphone de confiança."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"No outro dispositivo, acesse o URL mostrado na próxima tela."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Use este dispositivo para ler o QR code que aparece no outro."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Verifique se as informações nas duas telas são idênticas."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Tudo pronto"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Acesse este endereço da web com seu outro dispositivo"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"No outro dispositivo, leia este QR code ou insira o endereço da web abaixo. Siga as instruções e volte aqui para continuar."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Verifique se você está no endereço da web correto"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Leia o QR code no outro dispositivo"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Isso envia as informações exclusivas do seu dispositivo, conhecidas como identificadores, para o outro dispositivo verificar."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Enviando as informações do seu dispositivo…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Isso pode levar alguns instantes"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificação concluída"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Verifique se as informações do dispositivo abaixo correspondem às do outro dispositivo."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Se as informações nos dois dispositivos não forem iguais, este dispositivo pode estar usando uma versão não segura do Android, com riscos."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"O perfil de trabalho é gerenciado por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gerenciado por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5515,16 +5505,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Defina suas preferências de rede móvel para usar vários chips neste dispositivo"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Identifique seus chips"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Os nomes que você escolher vão aparecer nas Configurações e ao fazer ligações, enviar mensagens de texto e usar dados"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Esses rótulos vão aparecer nas configurações e ao enviar mensagens de texto e usar dados"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Rótulo do chip"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Rótulo"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Selecione quais chips usar"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Você pode usar dois chips ao mesmo tempo"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Defina seus chips principais"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Escolha quais chips usar por padrão para fazer ligações, enviar mensagens de texto e usar dados"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Escolha quais chips usar por padrão para enviar mensagens de texto e usar dados"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Seus principais chips"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Ligações"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Mensagens de texto"</string>

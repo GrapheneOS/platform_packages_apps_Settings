@@ -1484,7 +1484,7 @@
     <string name="short_summary_font_size" msgid="8444689613442419978">"Увећајте или умањите текст"</string>
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Опције величине"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Опције стила"</string>
-    <string name="sim_lock_settings" msgid="7331982427303002613">"Подешавања закључавања SIM-а"</string>
+    <string name="sim_lock_settings" msgid="7331982427303002613">"Подешавања закључ. SIM-а"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Закључавање SIM-а"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Закључај SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Промени PIN за SIM"</string>
@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификат Play заштите"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертификовано"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Није сертификовано"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Сертификовано\n\nОвај уређај је прошао тестирање компатибилности са Android-ом и може безбедно да покреће апликације са Google-а и из Play продавнице."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Овај уређај није прошао тест компатибилности за Android и можда није безбедан."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Заступљеност верзије"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко дистрибуирана"</string>
@@ -4443,11 +4444,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Откључан"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Док је покретачки програм закључан, на овај уређај могу да се инсталирају само званичне и верификоване Android верзије."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Док је покретачки програм откључан, на овај уређај могу да се инсталирају незваничне и потенцијално опасне верзије. Да бисте закључали покретачки програм, пратите упутства произвођача уређаја."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Приступ основном нивоу"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Ограничен"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Неограничен"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ограничен приступ основном нивоу смањује потенцијалну штету коју малвер може да нанесе уређају."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Неограничен приступ основном нивоу излаже уређај озбиљним безбедносним пропустима, па чак и потенцијалном оштећењу. Да бисте ограничили приступ основном нивоу, пратите упутства произвођача уређаја."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Верификујте помоћу другог уређаја"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш верификованог покретања"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Аутентичност верзије Android-а можете додатно да проверите помоћу другог поузданог уређаја."</string>
@@ -4468,6 +4464,18 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Верификација је завршена"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Упоредите податке о уређају у наставку са подацима на другом уређају да бисте се уверили да су исти."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ако се подаци на уређајима не подударају, овај уређај можда користи небезбедну верзију Android-а која носи безбедносне ризике."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Овим пословним профилом управља:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управља <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Подразумевано отварај"</string>
@@ -6173,10 +6181,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Свака продавница оцењује садржај на различит начин. Оцена апликације може да се разликује у различитим продавницама."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтрирајте апликације према оценама садржаја"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничења апликација"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволи апликацију"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Блокирана"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтери веб-садржаја"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"филтери веб-сајтова, блокирање сајтова, филтери прегледача, блокирање експлицитних сајтова, филтрирање сајтова, блокирање резултата претраге, филтрирање експлицитних резултата претраге, ограничења садржаја"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сајтови"</string>

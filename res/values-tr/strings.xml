@@ -3160,7 +3160,7 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobil ağ güvenliği"</string>
     <string name="cellular_security_notifications" msgid="4619728340612184944">"Bildirimler"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Ağ bildirimleri"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Cihazınız, şifrelenmemiş ağa bağlandığında veya bir ağ, benzersiz cihaz ya da SIM kimliğinizi kaydettiğinde bildirim alın"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Cihazınız şifrelenmemiş ağa bağlandığında veya bir ağ, benzersiz cihaz ya da SIM kimliğinizi kaydettiğinde bildirim alın"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Ağ oluşturma"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G ağ koruması, güvenliği düşük olan 2G ağlarını kullanmaz. Bu durum, bazı yerlerde bağlantıyı sınırlandırabilir. Acil durum aramaları için 2G\'ye her zaman izin verilir ancak uluslararası dolaşımdayken aramalar bağlanmayabilir."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ağ koruması"</string>
@@ -4366,7 +4366,7 @@
     <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"<xliff:g id="MODE_NAME">%1$s</xliff:g> kapatılsın mı?"</string>
     <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"Bu mod devre dışıyken hiçbir zaman açılmaz"</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"Devre dışı bırak"</string>
-    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g> modu açılsın mı?"</string>
+    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g> açılsın mı?"</string>
     <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"Bu mod, belirlenen ayarlar doğrultusunda otomatik olarak açılabilir"</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"Etkinleştir"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"Düzenli olarak belirli zamanlarda etkinleşen bir mod ayarlayın"</string>
@@ -4432,7 +4432,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Google Play Protect sertifikası"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikalı"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifika yok"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Sertifikalı\n\nBu cihaz, Android uyumluluk testini geçti ve Google ile Google Play Store\'daki uygulamaları güvenli bir şekilde çalıştırabilir."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Bu cihaz, Android uyumluluk testini geçmedi ve güvenli olmayabilir."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Görülme sıklığını artırın"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Yaygın"</string>
@@ -4444,48 +4445,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Kilitli değil"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Bootloader kilitliyken bu cihaza yalnızca resmi ve doğrulanmış Android derlemeleri yüklenebilir."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Bootloader\'ın kilidi açıkken bu cihaza resmi olmayan ve potansiyel olarak tehlikeli derlemeler yüklenebilir. Bootloader\'ı kilitlemek için cihaz üreticisinin talimatlarını uygulayın."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Kök erişimi"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Kısıtlanmış"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Kısıtlanmamış"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Kısıtlanmış kök erişimi, kötü amaçlı yazılımların cihazda verebileceği potansiyel zararı sınırlandırır."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Kısıtlanmamış kök erişimi, cihazınızı ciddi güvenlik ihlallerine ve hatta olası hasarlara karşı savunmasız bırakır. Kök erişimini kısıtlamak için cihaz üreticisinin talimatlarını uygulayın."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Başka bir cihazla doğrulayın"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Doğrulanmış başlatma karması"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Güvenilir ikinci bir cihaz kullanarak Android sürümünüzün orijinal olup olmadığını doğrulayabilirsiniz."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"İhtiyacınız olanlar"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Tarayıcısı olan başka bir cihaz"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Güvendiğiniz bir bilgisayar, tablet veya telefon kullanın."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Diğer cihazınızda bir sonraki ekranda gösterilen URL\'ye gidin."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Bu cihazı kullanarak diğer cihazınızda görünen QR kodunu tarayın."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Her iki ekrandaki bilgilerin aynı olduğundan emin olun."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Hazırım"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Diğer cihazınızla bu web adresini ziyaret edin"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Diğer cihazınızı kullanarak bu QR kodunu tarayın veya aşağıdaki web adresini girin. Talimatları uygulayın ve ardından devam etmek için buraya geri dönün."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Doğru web adresinde olduğunuzdan emin olun"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Diğer cihazınızdaki QR kodunu tarayın"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Bu işlem, diğer cihazın doğrulayabilmesi için cihazınızın tanımlayıcılar olarak bilinen benzersiz bilgilerini gönderir."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Cihaz bilgileriniz gönderiliyor…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Bu işlem birkaç dakika sürebilir"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Doğrulama tamamlandı"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Aşağıdaki cihaz bilgilerini diğer cihazınızdaki bilgilerle karşılaştırarak eşleştiğinden emin olun."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Her iki cihazdaki bilgiler eşleşmiyorsa bu cihaz, güvenlik riskleri içeren güvenli olmayan bir Android sürümü kullanıyor olabilir."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Bu iş profili şunun tarafından yönetiliyor:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> tarafından yönetiliyor"</string>
@@ -5516,16 +5506,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Mobil ağ tercihlerinizi, bu cihazda birden fazla SIM kullanacak şekilde ayarlayın"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"SIM\'lerinizi etiketleyin"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Telefon ederken, mesaj gönderirken, verileri kullanırken ve Ayarlar\'da bu etiketleri göreceksiniz"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Mesaj gönderirken, verileri kullanırken ve Ayarlar\'da bu etiketleri göreceksiniz"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM etiketi"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etiket"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Kullanılacak SIM\'leri seçin"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Aynı anda 2 SIM kullanabilirsiniz"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Birincil SIM\'lerinizi belirleyin"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Aramalar, mesajlar ve veriler için varsayılan olarak kullanılacak SIM\'leri seçin"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Mesajlar ve veriler için varsayılan olarak kullanılacak SIM\'leri seçin"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Birincil SIM\'leriniz"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Aramalar"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Kısa mesajlar"</string>

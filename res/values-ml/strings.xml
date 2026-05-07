@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"അടുത്തിടെ ഉപയോഗിച്ച ആപ്പുകൾ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"അറിയിപ്പുകൾ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ദ്രുത ക്രമീകരണം"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"കുറിപ്പ് രേഖപ്പെടുത്തൽ"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ഡെസ്ക്ടോപ്പ് പീക്ക് ചെയ്യുക/പീക്ക് ചെയ്തത് മാറ്റുക"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> എന്നതിനുള്ള കുറുക്കുവഴി തിരഞ്ഞെടുക്കുക"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"താഴെ ഇടത് മൂല"</string>
@@ -4431,7 +4430,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect സർട്ടിഫിക്കേഷൻ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"സാക്ഷ്യപ്പെടുത്തിയത്"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"അംഗീകൃതമല്ല"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"സാക്ഷ്യപ്പെടുത്തിയത്\n\nഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായി, Google-ൽ നിന്നും Play Store-ൽ നിന്നുമുള്ള ആപ്പുകൾ സുരക്ഷിതമായി റൺ ചെയ്യാനാകും."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായിട്ടില്ല, ഇത് സുരക്ഷിതമായിരിക്കില്ല."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"സ്വീകാര്യത വർദ്ധിപ്പിക്കുക"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"വ്യാപകമായി വിതരണം ചെയ്തത്"</string>
@@ -4443,11 +4443,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"അൺലോക്ക് ചെയ്തിരിക്കുന്നു"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ബൂട്ട് ലോഡർ ലോക്ക് ചെയ്തിരിക്കുമ്പോൾ, ഔദ്യോഗികവും പരിശോധിച്ചുറപ്പിച്ചതുമായ Android ബിൽഡുകൾ മാത്രമേ ഈ ഉപകരണത്തിൽ ഇൻസ്റ്റാൾ ചെയ്യാനാകൂ."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ബൂട്ട് ലോഡർ അൺലോക്ക് ചെയ്തിരിക്കുമ്പോൾ, അനൗദ്യോഗികവും അപകടകരമാകാൻ സാധ്യതയുള്ളതുമായ ബിൽഡുകൾ ഈ ഉപകരണത്തിൽ ഇൻസ്റ്റാൾ ചെയ്യാനാകും. ബൂട്ട് ലോഡർ ലോക്ക് ചെയ്യാൻ, ഉപകരണ നിർമ്മാതാവിൽ നിന്നുള്ള നിർദ്ദേശങ്ങൾ പാലിക്കുക."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"റൂട്ട് ആക്‌സസ്"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"നിയന്ത്രിതം"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"നിയന്ത്രണമില്ലാത്തത്"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"നിയന്ത്രിത റൂട്ട് ആക്‌സസ്, മാൽവെയറിന് ഉപകരണത്തിൽ വരുത്താൻ കഴിയുന്ന നാശനഷ്ടങ്ങൾ പരിമിതപ്പെടുത്തുന്നു."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"നിയന്ത്രണമില്ലാത്ത റൂട്ട് ആക്‌സസ് നിങ്ങളുടെ ഉപകരണത്തെ ഗുരുതരമായ സുരക്ഷാ ലംഘനങ്ങൾക്കും കേടുപാടുകൾക്കും വിധേയമാക്കുന്നു. റൂട്ട് ആക്‌സസ് നിയന്ത്രിക്കാൻ, ഉപകരണ നിർമ്മാതാവിൽ നിന്നുള്ള നിർദ്ദേശങ്ങൾ പാലിക്കുക."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"മറ്റൊരു ഉപകരണം ഉപയോഗിച്ച് പരിശോധിച്ചുറപ്പിക്കുക"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് ഹാഷ്"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിച്ച് നിങ്ങളുടെ Android പതിപ്പ് ആധികാരികമാണോ എന്ന് നിങ്ങൾക്ക് വീണ്ടും പരിശോധിക്കാം."</string>
@@ -4468,6 +4463,18 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"പരിശോധിച്ചുറപ്പിച്ചു"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"താഴെയുള്ള ഉപകരണ വിവരങ്ങൾ നിങ്ങളുടെ മറ്റേ ഉപകരണത്തിലെ വിവരങ്ങളുമായി പൊരുത്തപ്പെടുന്നുണ്ടെന്ന് ഉറപ്പാക്കാൻ അവ താരതമ്യം ചെയ്യുക."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"രണ്ട് ഉപകരണങ്ങളിലെയും വിവരങ്ങൾ പൊരുത്തപ്പെടുന്നില്ലെങ്കിൽ, ഈ ഉപകരണം സുരക്ഷാ അപകടസാധ്യതകളുള്ള, സുരക്ഷിതമല്ലാത്ത Android-പതിപ്പായിരിക്കാം ഉപയോഗിക്കുന്നത്."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ഈ ഔദ്യോഗിക പ്രൊഫൈൽ നിയന്ത്രിക്കുന്നത്:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> നിയന്ത്രിക്കുന്നു"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ഡിഫോൾട്ടായി തുറക്കുക"</string>
@@ -4762,10 +4769,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"രക്ഷിതാവ് ആവശ്യമാണ്"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"സഹായം അഭ്യർത്ഥിക്കുക"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ഈ ക്രമീകരണം മാറ്റാൻ, നിങ്ങളുടെ ഉപകരണത്തിനോ അക്കൗണ്ടിനോ ആയി നിയന്ത്രണങ്ങൾ സജ്ജീകരിച്ച വ്യക്തി അത് നിങ്ങൾക്കായി മാറ്റേണ്ടതുണ്ട്."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"രക്ഷാകർതൃ നിയന്ത്രണങ്ങൾ അനുസരിച്ച് ബ്ലോക്ക് ചെയ്തു"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"ഈ ക്രമീകരണം നിലവിൽ ഈ ഉപകരണത്തിലെ രക്ഷാകർതൃ നിയന്ത്രണങ്ങൾ ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു. ഈ ക്രമീകരണം മാറ്റാൻ, രക്ഷാകർതൃ നിയന്ത്രണങ്ങൾ മാനേജ് ചെയ്യുന്ന വ്യക്തി അത് നിങ്ങൾക്കായി മാറ്റേണ്ടതുണ്ട്."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"കൂടുതൽ വിവരങ്ങൾക്ക്, നിങ്ങളുടെ ഐടി അഡ്‌മിനെ ബന്ധപ്പെടുക"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"കൂടുതൽ‍ വിശദാംശങ്ങൾ"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"ക്രമീകരണവും അനുമതികളും കോർപ്പറേറ്റ് ആക്‌സസ്സും നെറ്റ്‌വർക്ക് ആക്‌റ്റിവിറ്റിയും ഉപകരണത്തിന്റെ ലൊക്കേഷൻ വിവരങ്ങളും ഉൾപ്പെടെ, നിങ്ങളുടെ ഔദ്യോഗിക പ്രൊഫൈലുമായി ബന്ധപ്പെട്ട ആപ്‌സും ഡാറ്റയും നിരീക്ഷിക്കാനും മാനേജുചെയ്യാനും അഡ്‌മിന് കഴിയും."</string>
@@ -6172,10 +6177,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ഓരോ സ്റ്റോറും ഉള്ളടക്കം വ്യത്യസ്തമായി റേറ്റ് ചെയ്യുന്നു. ആപ്പിന്റെ റേറ്റിംഗ്, സ്റ്റോറുകളിൽ ഉടനീളം വ്യത്യാസപ്പെടാം."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ഉള്ളടക്ക റേറ്റിംഗുകൾ അനുസരിച്ച് ആപ്പുകൾ ഫിൽട്ടർ ചെയ്യുക"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ആപ്പ് പരിധികൾ"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ആപ്പ് അനുവദിക്കുക"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ബ്ലോക്ക് ചെയ്‌തിരിക്കുന്നു"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"വെബ് ഉള്ളടക്ക ഫിൽട്ടറുകൾ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"വെബ്സൈറ്റ് ഫിൽട്ടറുകൾ, സൈറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, ബ്രൗസർ ഫിൽട്ടറുകൾ, പ്രായപൂർത്തിയായവർക്കുള്ള സെെറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, സൈറ്റുകൾ ഫിൽട്ടർ ചെയ്യൽ, തിരയൽ ഫിൽട്ടറുകൾ ബ്ലോക്ക് ചെയ്യൽ, പ്രായപൂർത്തിയായവർക്കുള്ള തിരയൽ ഫലങ്ങൾ ഫിൽട്ടർ ചെയ്യൽ, ഉള്ളടക്ക നിയന്ത്രണങ്ങൾ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"വെബ്സൈറ്റുകൾ"</string>

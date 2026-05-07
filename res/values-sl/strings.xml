@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Nedavne aplikacije"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Obvestila"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Hitre nastavitve"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Ustvarjanje zapiskov"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Vklop/izklop ogleda namizja"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Izberite bližnjico za <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"spodnji levi kot"</string>
@@ -4431,7 +4430,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Potrdilo za Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Potrjena"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ni potrjena"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Potrjena\n\nTa naprava je uspešno opravila preizkus združljivosti z Androidom in lahko varno izvaja aplikacije iz Googla in Trgovine Play."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Ta naprava ni uspešno opravila preizkusa združljivosti z Androidom in morda ni varna."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Razširjenost različice"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko razširjena"</string>
@@ -4443,48 +4443,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odklenjeno"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Ko je zagonski nalagalnik zaklenjen, je v tej napravi mogoče namestiti samo uradne, preverjene različice Androida."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Ko je zagonski nalagalnik odklenjen, je v tej napravi mogoče namestiti neuradne in potencialno nevarne različice. Če želite zakleniti zagonski nalagalnik, upoštevajte navodila proizvajalca naprave."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Skrbniški dostop"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Omejen"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Neomejen"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Omejen skrbniški dostop omejuje morebitno škodo, ki jo zlonamerna programska oprema lahko povzroči v napravi."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Neomejen skrbniški dostop napravo izpostavlja resnim varnostnim vdorom in celo morebitnim poškodbam. Če želite omejiti skrbniški dostop, upoštevajte navodila proizvajalca naprave."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Preverjanje z drugo napravo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Zgoščena vrednost preverjanja ob zagonu"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Če želite preveriti, ali je različica Androida pristna, lahko uporabite zaupanja vredno drugo napravo."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Kaj potrebujete"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Druga naprava z brskalnikom"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Uporabite računalnik, tablični računalnik ali telefon, ki mu zaupate."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"V drugi napravi odprite URL, ki bo prikazan na naslednjem zaslonu."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"S to napravo optično preberite kodo QR, ki je prikazana v drugi napravi."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Preverite, ali so podatki na obeh zaslonih enaki."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Pripravljen/-a sem"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"V drugi napravi obiščite ta spletni naslov"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Z drugo napravo optično preberite to kodo QR ali spodaj vnesite spletni naslov. Upoštevajte navodila in se nato vrnite sem za nadaljevanje."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Preverite, ali ste na pravem spletnem naslovu"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Optično preberite kodo QR v drugi napravi"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"S tem se pošljejo enolični podatki naprave, znani kot identifikatorji, ki jih druga naprava preveri."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Pošiljanje podatkov o napravi …"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"To lahko traja nekaj trenutkov."</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Preverjanje je dokončano"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Spodnje podatke o napravi primerjajte s podatki v drugi napravi, da se prepričate, da se ujemajo."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Če se podatki v obeh napravah ne ujemajo, ta naprava morda uporablja različico Androida, ki ni varna in predstavlja varnostna tveganja."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ta delovni profil upravlja:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Upravlja: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -4780,10 +4769,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Potrebuješ starša"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Prosi za pomoč"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Če želiš spremeniti to nastavitev, jo mora spremeniti oseba, ki je nastavila nadzor za tvojo napravo ali račun."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Blokirano s starševskim nadzorom"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"To nastavitev trenutno blokira starševski nadzor v tej napravi. Če želiš spremeniti to nastavitev, jo mora spremeniti oseba, ki upravlja starševski nadzor."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Za več informacij se obrnite na skrbnika za IT."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Več podrobnosti"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Skrbnik lahko nadzira in upravlja aplikacije ter podatke, povezane s tem delovnim profilom, vključno z nastavitvami, dovoljenji, dostopom za podjetje, omrežno dejavnostjo in podatki o lokaciji naprave."</string>
@@ -5515,16 +5502,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Izberite nastavitev mobilnega omrežja, ki omogoča uporabo več kartic SIM v tej napravi."</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Dodajanje oznak karticam SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Te oznake bodo prikazane med klici, pošiljanjem sporočil SMS in prenosom podatkov ter v nastavitvah."</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Te oznake bodo prikazane med pošiljanjem sporočil in prenosom podatkov v mobilnem omrežju ter v nastavitvah."</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Oznaka kartice SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Oznaka"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Izbira kartic SIM za uporabo"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Uporabljate lahko dve kartici SIM hkrati."</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Nastavitev glavnih kartic SIM"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Izberite, katere kartice SIM naj bodo privzeto uporabljene za klice, sporočila in prenos podatkov."</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Izberite, katere kartice SIM naj bodo privzeto uporabljene za sporočila in prenos podatkov v mobilnem omrežju"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Vaše glavne kartice SIM"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Klici"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Sporočila SMS"</string>
@@ -5708,7 +5693,7 @@
     <string name="lockscreen_privacy_controls_summary" msgid="7522918441738915364">"Na zaklenjenem zaslonu"</string>
     <string name="lockscreen_trivial_controls_setting_toggle" msgid="2174300719855112358">"Uporabi kontrolnike naprave"</string>
     <string name="lockscreen_trivial_disabled_controls_summary" msgid="7593626010580689155">"Za uporabo najprej vklopite »Prikaži kontrolnike naprave«."</string>
-    <string name="lockscreen_double_line_clock_summary" msgid="4109235686687860393">"Velikost ure se spremeni glede na vsebino zaklenjenega zaslona."</string>
+    <string name="lockscreen_double_line_clock_summary" msgid="4109235686687860393">"Velikost ure se spremeni glede na vsebino zaklenjenega zaslona"</string>
     <string name="lockscreen_double_line_clock_setting_toggle" msgid="802271087416091548">"Dinamična ura"</string>
     <string name="lockscreen_quick_affordances_title" msgid="8615741551327565793">"Bližnjice"</string>
     <plurals name="lockscreen_quick_affordances_summary" formatted="false" msgid="4225396036524703997">
@@ -5890,7 +5875,7 @@
     <string name="dream_complications_toggle_title" msgid="4273232303027449163">"Prikaz dodatnih informacij"</string>
     <string name="dream_complications_toggle_summary" msgid="8088911054987524904">"Prikaz stvari, kot je ura, vreme ali drugi podatki, na ohranjevalniku zaslona"</string>
     <string name="dream_home_controls_toggle_title" msgid="706799741564479248">"Prikaz kontrolnikov za dom"</string>
-    <string name="dream_home_controls_toggle_summary" msgid="4102519907917430579">"Prikaz gumba za kontrolnike za dom na ohranjevalniku zaslona."</string>
+    <string name="dream_home_controls_toggle_summary" msgid="4102519907917430579">"Prikaz gumba za kontrolnike za dom na ohranjevalniku zaslona"</string>
     <string name="dream_more_settings_category" msgid="3119192146760773748">"Več nastavitev"</string>
     <string name="dream_setup_title" msgid="2458303874255396142">"Izbira ohranjevalnika zaslona"</string>
     <string name="customize_button_title" msgid="1110284655990203359">"Prilagodi"</string>

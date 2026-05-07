@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"កម្មវិធី​ថ្មីៗ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"ការ​ជូនដំណឹង"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ការកំណត់​រហ័ស"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"ការកត់ត្រា"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"បង្ហាញ/លាក់កុំព្យូទ័រ"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"ជ្រើសរើសផ្លូវកាត់សម្រាប់<xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ជ្រុង​ខាងក្រោម​ផ្នែក​ខាង​ឆ្វេង"</string>
@@ -2600,15 +2599,15 @@
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"ទម្រង់រចនាងងឹតស្តង់ដា"</string>
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"បើកទម្រង់រចនាងងឹតសម្រាប់ឧបករណ៍ និងកម្មវិធីរបស់អ្នកដែលស្គាល់ទម្រង់រចនាងងឹត"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"បន្ថែម"</string>
-    <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"បានពង្រីកទម្រង់រចនាងងឹត"</string>
+    <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"ទម្រង់រចនាងងឹតបន្ថែម"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"កម្មវិធី​នីមួយៗ"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"ប្រើទម្រង់រចនាងងឹតដោយស្វ័យប្រវត្តិលើកម្មវិធីភាគច្រើនដែលមិនស្គាល់វា ដែលជួយធ្វើឱ្យភាពងាយស្រួលប្រសើរឡើង"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"ប្រសិនបើអ្នកជួបបញ្ហាពាក់ព័ន្ធនឹងជម្រើស \"បន្ថែម\" សូមប្រើជម្រើស \"ស្តង់ដា\"។"</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"បង្ខំឱ្យបញ្ច្រាស, ការបញ្ច្រាស​ពណ៌, កម្រិតរំលេចពណ៌, ការបញ្ច្រាសឆ្លាតវៃ"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"បង្ខំឱ្យបញ្ច្រាស, ការបញ្ច្រាស​ពណ៌, កម្រិតរំលេចពណ៌, ការបញ្ច្រាសឆ្លាតវៃ, សម្រាប់កម្មវិធីនីមួយៗ, ករណីលើកលែង, កម្មវិធីដាច់ដោយឡែក, មុខងារងងឹតសម្រាប់កម្មវិធី"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ទម្រង់រចនាងងឹតពង្រីក"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ការកំណត់ទម្រង់រចនាងងឹតពង្រីក"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"បើកការកំណត់ទម្រង់រចនាងងឹតពង្រីក"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"ទម្រង់រចនាងងឹតបន្ថែម"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"ការកំណត់ទម្រង់រចនាងងឹតបន្ថែម"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"បើកការកំណត់ទម្រង់រចនាងងឹតបន្ថែម"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"ទម្រង់រចនាងងឹតបន្ថែមធ្វើឱ្យកម្មវិធីកាន់តែច្រើនងងឹតដោយស្វ័យប្រវត្តិ ដើម្បីឱ្យកាន់តែងាយអាន។\n\nរក្សាប៊ូតុងបិទ/បើករបស់កម្មវិធីឱ្យបើក ដើម្បីប្រើទម្រង់រចនាងងឹតបន្ថែម។ ប្រសិនបើកម្មវិធីមើលទៅមិនត្រឹមត្រូវទេ សូមបិទប៊ូតុងបិទ/បើករបស់កម្មវិធី ដើម្បីប្រើទម្រង់រចនារបស់កម្មវិធីផ្ទាល់។"</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"លុប​រូបភាព​មាន​ចលនា"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"កាត់បន្ថយចលនានៅលើអេក្រង់"</string>
@@ -4431,7 +4430,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"វិញ្ញាបនបត្រ Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"មានការបញ្ជាក់"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"មិនមានការបញ្ជាក់"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"មានការបញ្ជាក់\n\nឧបករណ៍នេះបានឆ្លងកាត់ការធ្វើតេស្តភាពត្រូវគ្នានឹង Android និងអាចដំណើរការកម្មវិធីពី Google និង Play Store ដោយសុវត្ថិភាព។"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ឧបករណ៍នេះមិនបានឆ្លងកាត់ការធ្វើតេស្តភាពត្រូវគ្នានឹង Android និងអាចគ្មានសុវត្ថិភាព។"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ភាពទូទៅនៃកំណែបង្កើត"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"បានចែកចាយយ៉ាងទូលំទូលាយ"</string>
@@ -4443,48 +4443,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"បានដោះសោ"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"នៅពេលកម្មវិធីដំណើរការប្រព័ន្ធត្រូវបានចាក់សោ មានតែកំណែបង្កើត Android ដែលបានផ្ទៀងផ្ទាត់ជាផ្លូវការប៉ុណ្ណោះ ទើបអាចដំឡើងនៅលើឧបករណ៍នេះបាន។"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"នៅពេល​កម្មវិធីដំណើរការប្រព័ន្ធត្រូវបានដោះសោ នោះអាចដំឡើងកំណែបង្កើតមិនផ្លូវការ និងដែលអាចមានគ្រោះថ្នាក់នៅលើឧបករណ៍នេះ។ ដើម្បីចាក់សោកម្មវិធីដំណើរការប្រព័ន្ធ សូមអនុវត្តតាមការណែនាំពីក្រុមហ៊ុនផលិតឧបករណ៍។"</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"សិទ្ធិចូលប្រើកំពូល"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"បានដាក់កំហិត"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"គ្មានការដាក់​កំហិត"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"សិទ្ធិចូលប្រើកំពូល​ដែលមានការដាក់កំហិត​កាត់បន្ថយ​ការខូចខាត​ដែលកម្មវិធីគ្រោះថ្នាក់​អាចបង្កឡើង​នៅលើ​ឧបករណ៍។"</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"សិទ្ធិចូលប្រើកំពូលដែលគ្មានការដាក់កំហិតធ្វើឱ្យឧបករណ៍របស់អ្នកប្រឈមនឹងការរំលោភបំពានផ្នែកសុវត្ថិភាពធ្ងន់ធរ និងថែមទាំងអាចបង្កការខូចខាតទៀតផង។ ដើម្បីដាក់កំហិតលើសិទ្ធិចូលប្រើកំពូល សូមអនុវត្តតាមការណែនាំពីក្រុមហ៊ុនផលិតឧបករណ៍។"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ផ្ទៀងផ្ទាត់ដោយប្រើឧបករណ៍មួយទៀត"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"កូដតំណាងការចាប់ផ្ដើម​ដែលមាន​ការផ្ទៀងផ្ទាត់"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"អ្នកអាចផ្ទៀងផ្ទាត់ឡើងវិញថាតើកំណែ Android របស់អ្នកមានលក្ខណៈពិតឬអត់ ដោយប្រើឧបករណ៍ទីពីរដែលទុកចិត្ត។"</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"អ្វី​ដែល​អ្នក​ត្រូវ​ការ"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ឧបករណ៍មួយទៀតដែលមានកម្មវិធីរុករកតាមអ៊ីនធឺណិត"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ប្រើកុំព្យូទ័រ ថេប្លេត ឬទូរសព្ទដែលអ្នកទុកចិត្ត។"</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"នៅលើឧបករណ៍មួយទៀតរបស់អ្នក សូមចូលទៅកាន់ URL ដែលបង្ហាញនៅលើអេក្រង់បន្ទាប់។"</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"ដោយប្រើឧបករណ៍នេះ សូមស្កេនកូដ QR ដែលបង្ហាញនៅលើឧបករណ៍មួយទៀតរបស់អ្នក។"</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"ពិនិត្យមើលថា ព័ត៌មាននៅលើអេក្រង់ទាំងពីរគឺដូចគ្នា។"</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"ខ្ញុំ​ត្រៀម​រួចរាល់​ហើយ"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"ចូលទៅកាន់អាសយដ្ឋានទំព័រនេះដោយប្រើឧបករណ៍មួយទៀតរបស់អ្នក"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"ដោយប្រើឧបករណ៍មួយទៀតរបស់អ្នក សូមស្កេនកូដ QR នេះ ឬបញ្ចូលអាសយដ្ឋានទំព័រខាងក្រោម។ អនុវត្តតាមការណែនាំ រួចត្រឡប់មកទីនេះវិញ ដើម្បីបន្ត។"</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"ពិនិត្យមើលថាអ្នកកំពុងស្ថិតនៅលើអាសយដ្ឋានទំព័រដែលត្រឹមត្រូវ"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"ស្កេន​កូដ QR នៅ​លើ​ឧបករណ៍​មួយទៀត​របស់​អ្នក"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"ការធ្វើបែបនេះផ្ញើព័ត៌មានប្លែកពីគេរបស់ឧបករណ៍អ្នកដែលហៅថាលេខកូដសម្គាល់ ឱ្យឧបករណ៍មួយទៀតផ្ទៀងផ្ទាត់។"</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"កំពុងផ្ញើព័ត៌មានឧបករណ៍របស់អ្នក…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"ដំណើរការនេះអាច​ចំណាយ​ពេលបន្តិច"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"ការផ្ទៀងផ្ទាត់ចប់ហើយ"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ប្រៀបធៀបព័ត៌មានឧបករណ៍ខាងក្រោមជាមួយព័ត៌មាននៅលើឧបករណ៍មួយទៀតរបស់អ្នក ដើម្បីប្រាកដថាព័ត៌មានទាំងនោះត្រូវគ្នា។"</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ប្រសិនបើព័ត៌មាននៅលើឧបករណ៍ទាំងពីរមិនត្រូវគ្នាទេ ឧបករណ៍នេះអាចកំពុងប្រើកំណែ Android គ្មានសុវត្ថិភាពដែលមានហានិភ័យសុវត្ថិភាព។"</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"កម្រងព័ត៌មានការងារនេះត្រូវបានគ្រប់គ្រងដោយ៖"</string>
     <string name="managing_admin" msgid="2633920317425356619">"គ្រប់គ្រងដោយ <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -4780,10 +4769,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"ត្រូវយល់ព្រម​ពីមាតាបិតា"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"ស្នើសុំ​ជំនួយ"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ដើម្បីផ្លាស់ប្ដូរការកំណត់នេះ បុគ្គលដែលបានរៀបចំការគ្រប់គ្រងសម្រាប់ឧបករណ៍ ឬគណនីរបស់អ្នកនឹងត្រូវផ្លាស់ប្ដូរវាសម្រាប់អ្នក។"</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"បានទប់ស្កាត់ដោយការគ្រប់គ្រងដោយមាតាបិតា"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"បច្ចុប្បន្ន ការកំណត់នេះត្រូវបានទប់ស្កាត់ដោយការគ្រប់គ្រងដោយមាតាបិតានៅលើឧបករណ៍នេះ។ ដើម្បីផ្លាស់ប្ដូរការកំណត់នេះ បុគ្គលដែលចាត់ចែងការគ្រប់គ្រងដោយមាតាបិតានឹងត្រូវផ្លាស់ប្ដូរវាសម្រាប់អ្នក។"</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"ដើម្បីទទួលបានព័ត៌មានបន្ថែម សូមទាក់ទងទៅអ្នកគ្រប់គ្រង​ផ្នែកព័ត៌មានវិទ្យារបស់អ្នក"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"ព័ត៌មានលម្អិតបន្ថែម"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"អ្នកគ្រប់គ្រង​របស់អ្នក​អាច​តាមដាន និងគ្រប់គ្រងកម្មវិធី និងទិន្នន័យដែលពាក់ព័ន្ធជាមួយកម្រង​ព័ត៌មាន​ការងារ​របស់អ្នក ដោយរាប់បញ្ចូលទាំងការកំណត់ ការអនុញ្ញាត ការចូលលក្ខណៈក្រុមហ៊ុន សកម្មភាពបណ្តាញ និងព័ត៌មានអំពីទីតាំងរបស់ឧបករណ៍នេះផងដែរ។"</string>
@@ -5515,16 +5502,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"កំណត់ចំណូលចិត្តបណ្ដាញ​ទូរសព្ទ​ចល័តរបស់អ្នក ដើម្បីប្រើស៊ីមច្រើននៅលើឧបករណ៍នេះ"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"ដាក់ស្លាកស៊ីមរបស់អ្នក"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"អ្នកនឹងមើលឃើញស្លាកទាំងនេះ នៅពេលធ្វើការហៅទូរសព្ទ ផ្ញើសារជាអក្សរ និងប្រើទិន្នន័យ និងនៅក្នុងការកំណត់"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"អ្នកនឹងមើលឃើញស្លាកទាំងនេះ នៅពេលផ្ញើសារជាអក្សរ និងប្រើទិន្នន័យ និងនៅក្នុង \"ការកំណត់\""</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"ស្លាកស៊ីម"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"ស្លាក"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"ជ្រើសរើសស៊ីមដែលត្រូវប្រើ"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"អ្នកអាចប្រើ​ស៊ីមបាន 2 ក្នុងពេលតែមួយ"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"កំណត់ស៊ីមចម្បងរបស់អ្នក"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"ជ្រើសរើសស៊ីមដែលត្រូវប្រើតាមលំនាំដើមសម្រាប់ការហៅទូរសព្ទ សារជាអក្សរ និងទិន្នន័យ"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"ជ្រើសរើសស៊ីមដែលត្រូវប្រើតាមលំនាំដើមសម្រាប់សារជាអក្សរ និងទិន្នន័យ"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"ស៊ីមចម្បងរបស់អ្នក"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"ការហៅទូរសព្ទ"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"សារ​ជាអក្សរ"</string>

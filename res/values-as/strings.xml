@@ -4430,7 +4430,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protectৰ প্ৰমাণপত্ৰ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"প্ৰমাণীকৃত"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"প্ৰমাণীকৃত নহয়"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"প্ৰমাণীকৃত\n\nএই ডিভাইচটোৱে Androidৰ সুসংগত পৰীক্ষা পাছ কৰিছে আৰু ই Google আৰু Play Storeৰ পৰা এপ্‌সমূহ সুৰক্ষিতভাৱে চলাব পাৰে।"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"এই ডিভাইচটোৱে Androidৰ সমিলতা পৰীক্ষা পাছ কৰা নাই আৰু এইটো অসুৰক্ষিত হ’ব পাৰে।"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"বিল্ডৰ প্ৰচলন"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ব্যাপকভাৱে বিতৰণ কৰা"</string>
@@ -4442,11 +4443,6 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"আনলক কৰা আছে"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"বুটল’ডাৰ লক হৈ থকাৰ সময়ত, কেৱল আনুষ্ঠানিক, সত্যাপিত Android বিল্ডসমূহহে এই ডিভাইচটোত ইনষ্টল কৰিব পাৰি।"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"বুটল’ডাৰ আনলক হৈ থকাৰ সময়ত, এই ডিভাইচটোত অনানুষ্ঠানিক আৰু সম্ভাব্যৰূপে বিপজ্জনক বিল্ডসমূহ ইনষ্টল কৰা হ’ব পাৰে। বুটল’ডাৰ লক কৰিবলৈ, ডিভাইচ নিৰ্মাতাৰ নিৰ্দেশাৱলী অনুসৰণ কৰক।"</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"ৰুট এক্সেছ"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"সীমিত"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"অসীমিত"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"সীমিত ৰুট এক্সেছে ডিভাইচটোত মালৱেৰে কৰিব পৰা সম্ভাব্য ক্ষতি সীমিত কৰে।"</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"অসীমিত ৰুট এক্সেছে আপোনাৰ ডিভাইচক গুৰুতৰ সুৰক্ষা উলংঘন আৰু আনকি সম্ভাব্য ক্ষতিৰ সন্মুখীন কৰে। ৰুট এক্সেছ সীমিত কৰিবলৈ, ডিভাইচ নিৰ্মাতাৰ নিৰ্দেশাৱলী অনুসৰণ কৰক।"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"অন্য এটা ডিভাইচৰ জৰিয়তে সত্যাপন কৰক"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"নিৰাপদ বুটৰ হেশ্ব"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"আপুনি এটা বিশ্বাসযোগ্য দ্বিতীয় ডিভাইচ ব্যৱহাৰ কৰি আপোনাৰ Androidৰ সংস্কৰণটো প্ৰকৃত হয়নে নহয় সেয়া পুনৰ পৰীক্ষা কৰিব পাৰে।"</string>
@@ -4467,6 +4463,18 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"সত্যাপন সম্পূৰ্ণ হৈছে"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"তলত দিয়া ডিভাইচৰ তথ্যখিনি আপোনাৰ আনটো ডিভাইচৰ তথ্যৰ সৈতে তুলনা কৰক যাতে সেইসমূহৰ মিলা বুলি নিশ্চিত কৰিব পাৰি।"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"যদি দুয়োটা ডিভাইচৰ তথ্যখিনি নিমিলে, তেন্তে এই ডিভাইচটোৱে সুৰক্ষা সম্পৰ্কীয় বিপদাশংকা থকা Androidৰ এটা অসুৰক্ষিত সংস্কৰণ ব্যৱহাৰ কৰি থাকিব পাৰে।"</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"এই কৰ্মস্থানৰ প্ৰ’ফাইলটো পৰিচালনা কৰিছে:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> দ্ৱাৰা পৰিচালিত"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ডিফ’ল্ট অনুযায়ী খোলক"</string>
@@ -6169,10 +6177,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"প্ৰতিটো ষ্ট’ৰে সমলক ভিন্ন ধৰণে মূল্যায়ন কৰে। এটা এপৰ মূল্যাংকন ষ্ট’ৰ অনুসৰি ভিন্ন হ’ব পাৰে।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"সমলৰ মূল্যাংকন অনুসৰি এপ্‌সমূহ ফিল্টাৰ কৰক"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"এপৰ সীমা"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"এপ্‌টোক অনুমতি দিয়ক"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"অৱৰোধিত"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ৱেব সমলৰ ফিল্টাৰ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ৱেবছাইটৰ ফিল্টাৰ, ছাইট অৱৰোধ কৰক, ব্ৰাউজাৰৰ ফিল্টাৰ, অশ্লীল ছাইট অৱৰোধ কৰক, ছাইট ফিল্টাৰ কৰক, সন্ধানৰ ফলাফল অৱৰোধ কৰক, অশ্লীল সন্ধানৰ ফলাফল ফিল্টাৰ কৰক, সমলৰ সীমাবদ্ধতা"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ৱেবছাইট"</string>

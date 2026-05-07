@@ -2609,7 +2609,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Udvidet Mørkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Udvidede indstillinger for Mørkt tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Åbn de udvidede indstillinger for Mørkt tema"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Udvidet Mørkt tema gør automatisk flere apps mørkere for at forbedre læsbarheden.\n\nSørg for, at kontakten for en app er slået til for at bruge udvidet mørkt tema. Hvis en app ikke ser helt rigtig ud, skal du slå dens kontakt fra for at bruge appens eget tema."</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Udvidet Mørkt tema gør automatisk flere apps mørkere for at forbedre læsbarheden.\n\nSørg for, at kontakten for en app er slået til for at bruge Udvidet Mørkt tema. Hvis en app ikke ser helt rigtig ud, skal du slå dens kontakt fra for at bruge appens eget tema."</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Fjern animationer"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Begrænser bevægelse på skærmen"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Blinkende tekstmarkør"</string>
@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-certificering"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificeret"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ikke certificeret"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certificeret\n\nDenne enhed har bestået test af Android-kompatibilitet og kan køre apps fra Google og Play Butik på en sikker måde."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Denne enhed har ikke bestået test af Android-kompatibilitet og er muligvis ikke sikker."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Opbyg udbredelse"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Bredt distribueret"</string>
@@ -4443,48 +4444,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Låst op"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Når bootloaderen er låst, kan der kun installeres officielle, verificerede Android-builds på denne enhed."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Når bootloaderen er låst op, kan der installeres uofficielle og potentielt farlige builds på denne enhed. Følg vejledningen fra enhedsproducenten for at låse bootloaderen."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Rodadgang"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Begrænset"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Ubegrænset"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"Ved begrænset rodadgang begrænses den potentielle skade, som malware kan forårsage på enheden."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Ubegrænset rodadgang gør din enhed sårbar over for alvorlige sikkerhedsbrud og endda potentiel skade. Følg vejledningen fra enhedsproducenten for at begrænse rodadgang."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificer med en anden enhed"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-værdi for verificeret opstart"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kan dobbelttjekke, om din Android-version er autentisk, ved at bruge en anden enhed, du har tillid til."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Det skal du bruge"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"En anden enhed med en browser"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Brug en computer, tablet eller telefon, du har tillid til."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"På din anden enhed skal du gå til den webadresse, der vises på den næste skærm."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Brug denne enhed til at scanne den QR-kode, der vises på din anden enhed."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Tjek, at oplysningerne på begge skærme er identiske."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Jeg er klar"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Gå til denne webadresse med din anden enhed"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Brug din anden enhed til at scanne denne QR-kode eller angive webadressen nedenfor. Følg vejledningen, og vend derefter tilbage hertil for at fortsætte."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Tjek, at du er på den rigtige webadresse"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Scan QR-koden på din anden enhed"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Dette sender din enheds unikke oplysninger, der kaldes id\'er, til den anden enhed, så den kan verificere dem."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Sender dine enhedsoplysninger…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Dette kan tage et øjeblik"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificeringen er gennemført"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Sammenlign enhedsoplysningerne nedenfor med oplysningerne på din anden enhed for at sikre, at de stemmer overens."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Hvis oplysningerne på de respektive enheder ikke stemmer overens, bruger denne enhed muligvis en usikker version af Android, som udgør en sikkerhedsrisiko."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Denne arbejdsprofil administreres af:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administreret af <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5515,16 +5505,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Angiv dine præferencer for mobilnetværket for at bruge flere SIM-kort på denne enhed"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Navngiv dine SIM-kort"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Du kan se disse etiketter, når du foretager opkald, sender beskeder, bruger data og under Indstillinger"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Du kan se disse etiketter, når du sender beskeder, bruger data og under Indstillinger"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Etiket på SIM-kort"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Etiket"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Vælg, hvilke SIM-kort du vil bruge"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Du kan bruge 2 SIM-kort ad gangen"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Angiv dine primære SIM-kort"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Vælg, hvilke SIM-kort der skal bruges som standard i forbindelse med opkald, beskeder og data"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Vælg, hvilke SIM-kort der skal bruges som standard i forbindelse med opkald, beskeder og data"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Dine primære SIM-kort"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Opkald"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Beskeder"</string>
@@ -6192,10 +6180,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Hver butik klassificerer indhold forskelligt. En apps klassificering kan variere fra butik til butik."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrér apps efter indholdsklassificeringer"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Appgrænser"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tillad appen"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokeret"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Indholdsfiltre til webindhold"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefiltre, blokere websites, browserfiltre, blokere eksplicitte websites, filtrere websites, blokere søgeresultater, filtrere eksplicitte søgeresultater, indholdsbegrænsninger"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

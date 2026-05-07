@@ -28,5 +28,6 @@
     <string name="user_revoke_admin_for_self_confirm_title" msgid="5661292626700927475">"¿Seguro que quieres quitarte los privilegios de administradora?"</string>
     <string name="user_remove_last_admin_message" msgid="1144142132714186560">"Eres la única administradora de este dispositivo, por lo que tu perfil de usuaria no se puede eliminar. Si quieres eliminarlo, puedes asignar el rol de administración a otro/a usuario/a o borrar todos los datos del dispositivo yendo a Sistema &gt; Opciones de restablecimiento &gt; Volver al estado de fábrica (borrar todo)."</string>
     <string name="user_revoke_last_admin_message" msgid="8342553797960950789">"Solo tú tienes acceso de administrador de este dispositivo. Si ya no quieres ser administradora, primero debes asignar ese rol a otro usuario."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Estoy lista"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Debes verificar que eres la madre"</string>
 </resources>

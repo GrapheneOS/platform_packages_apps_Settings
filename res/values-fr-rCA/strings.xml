@@ -1809,7 +1809,7 @@
     <string name="location_scanning_bluetooth_always_scanning_description" msgid="5362988856388462841">"Autorisez les applis et les services à rechercher les appareils à proximité en tout temps, même lorsque le Bluetooth est désactivé. Cette autorisation peut permettre, par exemple, d\'améliorer les fonctionnalités et les services basés sur la localisation."</string>
     <string name="location_services_preference_title" msgid="604317859531782159">"Services de localisation"</string>
     <string name="location_services_screen_title" msgid="5640002489976602476">"Services de localisation"</string>
-    <string name="location_time_zone_detection_toggle_title" msgid="720338048522014712">"Utiliser la localisation pour le fuseau horaire"</string>
+    <string name="location_time_zone_detection_toggle_title" msgid="720338048522014712">"Utiliser la position pour le fuseau horaire"</string>
     <string name="location_time_zone_detection_status_title" msgid="8903495354385600423">"Fuseau horaire : définition automatique impossible"</string>
     <string name="location_time_zone_detection_status_summary_degraded_by_settings" msgid="6198939835335841106"></string>
     <string name="location_time_zone_detection_status_summary_blocked_by_settings" msgid="5276280770344278768">"La position ou les services de localisation sont désactivés"</string>
@@ -1824,7 +1824,7 @@
     <string name="location_time_zone_detection_not_applicable" msgid="6757964612836952714">"La détection du fuseau horaire basée sur la position est désactivée"</string>
     <string name="location_time_zone_detection_not_supported" msgid="3251181656388306501">"La détection du fuseau horaire basée sur la position n\'est pas prise en charge"</string>
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Les modifications de la détection du fuseau horaire basée sur la position ne sont pas autorisées"</string>
-    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Si la localisation de votre appareil est disponible, elle peut être utilisée pour définir votre fuseau horaire"</string>
+    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Si la position de votre appareil est disponible, elle peut être utilisée pour définir votre fuseau horaire"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notifications"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Recevez une notification lorsque votre heure change automatiquement"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Changement de fuseau horaire"</string>
@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certification Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifiée"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certifiée"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"Certifiée\n\nCet appareil a réussi les tests de compatibilité Android et peut exécuter en toute sécurité des applis de Google et de la boutique Play Store."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Cet appareil n\'a pas passé les tests de compatibilité d\'Android et peut être dangereux."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prévalence de la version"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Largement distribuée"</string>
@@ -4443,48 +4444,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Déverrouillé"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Lorsque le programme d\'amorçage est verrouillé, seules les versions Android officielles et vérifiées peuvent être installées sur cet appareil."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Tant que le programme d\'amorçage est déverrouillé, des versions non officielles et potentiellement dangereuses peuvent être installées sur cet appareil. Pour verrouiller le programme d\'amorçage, suivez les instructions du fabricant de l\'appareil."</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Accès racine"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"Restreint"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"Sans restriction"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"L\'accès racine restreint limite les dommages potentiels que les logiciels malveillants peuvent causer sur l\'appareil."</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"Un accès racine sans restriction expose votre appareil à de graves violations de sécurité et même à des dommages potentiels. Pour restreindre l\'accès racine, suivez les instructions du fabricant de l\'appareil."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Effectuer la vérification avec un autre appareil"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hachage du Démarrage vérifié"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Vous pouvez vérifier si votre version d\'Android est authentique en utilisant un deuxième appareil de confiance."</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Ce dont vous aurez besoin"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Un autre appareil avec un navigateur"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Utilisez un ordinateur, une tablette ou un téléphone de confiance."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Sur votre autre appareil, accédez à l\'URL affichée à l\'écran suivant."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"À l\'aide de cet appareil, balayez le code QR qui s\'affiche sur votre autre appareil."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Vérifiez que les informations affichées sur les deux écrans sont identiques."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Allons-y"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Visiter cette adresse Web avec votre autre appareil"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"À l\'aide de votre autre appareil, balayez ce code QR ou entrez l\'adresse Web ci-dessous. Suivez les instructions, puis revenez ici pour continuer."</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Vérifiez que vous êtes bien sur la bonne page Web"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Balayer le code QR sur votre autre appareil"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Cela envoie les informations uniques de votre appareil, appelées identifiants, à l\'autre appareil pour qu\'il puisse les vérifier."</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Envoi des informations de votre appareil en cours…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Cette opération peut prendre quelques instants"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"Vérification terminée"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Comparez les informations sur l\'appareil ci-dessous avec celles de votre autre appareil pour vous assurer qu\'elles correspondent."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Si les informations sur les deux appareils ne correspondent pas, il se peut que cet appareil utilise une version non sécurisée d\'Android présentant des risques de sécurité."</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Le profil professionnel est géré par :"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Géré par <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
@@ -5515,16 +5505,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"Configurez les préférences de votre réseau cellulaire pour utiliser plusieurs cartes SIM sur cet appareil"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"Étiqueter vos cartes SIM"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"Vous verrez ces étiquettes lors des appels, de l\'envoi de messages texte et de l\'utilisation des données, ainsi que dans Paramètres"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"Vous verrez ces étiquettes lors de l\'envoi de messages texte et de l\'utilisation des données, ainsi que dans Paramètres"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"Étiquette de la carte SIM"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"Étiquette"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"Choix de cartes SIM à utiliser"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"Vous pouvez utiliser deux cartes SIM simultanément"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"Config. cartes SIM principales"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"Choisissez les cartes SIM à utiliser par défaut pour les appels, les messages texte et les données"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Choisissez les cartes SIM à utiliser par défaut pour les messages texte et les données"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Vos cartes SIM principales"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Appels"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Messages texte"</string>
@@ -5887,8 +5875,8 @@
     <string name="dream_picker_category" msgid="7726447836872744867">"Choisir un écran de veille"</string>
     <string name="dream_complications_toggle_title" msgid="4273232303027449163">"Afficher d\'autres informations"</string>
     <string name="dream_complications_toggle_summary" msgid="8088911054987524904">"Affichez l\'heure, la météo ou d\'autres renseignements sur l\'écran de veille"</string>
-    <string name="dream_home_controls_toggle_title" msgid="706799741564479248">"Afficher la domotique"</string>
-    <string name="dream_home_controls_toggle_summary" msgid="4102519907917430579">"Affichez le bouton Domotique sur l\'écran de veille"</string>
+    <string name="dream_home_controls_toggle_title" msgid="706799741564479248">"Afficher les commandes domotiques"</string>
+    <string name="dream_home_controls_toggle_summary" msgid="4102519907917430579">"Affichez le bouton des commandes domotiques sur l\'écran de veille"</string>
     <string name="dream_more_settings_category" msgid="3119192146760773748">"Plus de paramètres"</string>
     <string name="dream_setup_title" msgid="2458303874255396142">"Choisir votre écran de veille"</string>
     <string name="customize_button_title" msgid="1110284655990203359">"Personnaliser"</string>
@@ -6024,7 +6012,7 @@
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Appareils de diffusion multimédia actifs"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio des appels"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Lecture sur <xliff:g id="DEVICE_NAME">%1$s</xliff:g> uniquement"</string>
-    <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"Tester l\'audio"</string>
+    <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"Faire jouer un son test"</string>
     <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Tous les auditeurs devraient l\'entendre"</string>
     <string name="audio_sharing_stream_settings_title" msgid="1374391898689242036">"Paramètres du flux audio"</string>
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Nom"</string>

@@ -2606,7 +2606,7 @@
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"使用擴展選項時如遇到問題，請改用標準選項。"</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"強制反轉, 色彩反轉, 對比度, 智能反轉"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"強制反轉, 色彩反轉, 對比度, 智能反轉, 每個應用程式, 例外情況, 個別應用程式, 應用程式的深色模式"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"擴展深色主題"</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"擴展版深色主題"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"擴展深色主題設定"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"開啟擴展深色主題設定"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"「擴展版深色主題」會自動將更多應用程式變暗，以便查閱內容。\n\n請切換開啟應用程式並保持開啟，以使用「擴展版深色主題」。如果應用程式顯示不正確，請切換關閉以使用應用程式本身的主題。"</string>
@@ -4431,7 +4431,8 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect 認證"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已認證"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未認證"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2169594511233090723">"已認證\n\n此裝置已通過 Android 兼容性測試，可安全執行 Google 和「Play 商店」的應用程式。"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"此裝置未通過 Android 兼容性測試，可能不安全。"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"版本普及度"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"已廣泛發佈"</string>
@@ -4443,48 +4444,37 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解鎖"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"啟動程式鎖定後，此裝置只能安裝官方驗證的 Android 版本。"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"啟動程式解鎖後，此裝置便可安裝非官方且可能危險的版本。如要鎖定啟動程式，請按照裝置製造商的指示操作。"</string>
-    <string name="abt_root_access_title" msgid="5289174575393438219">"Root 存取權"</string>
-    <string name="abt_root_access_summary_positive" msgid="4080676913725258617">"受限制"</string>
-    <string name="abt_root_access_summary_negative" msgid="7089713295401981237">"無限制"</string>
-    <string name="abt_root_access_summary_explanation_positive" msgid="8784825189840392668">"限制 Root 存取權可減少惡意軟件對裝置造成的潛在損害。"</string>
-    <string name="abt_root_access_summary_explanation_negative" msgid="2644856499897496953">"無限制的 Root 存取權會令裝置面臨嚴重的安全漏洞，甚至可能遭受損害。如要限制 Root 存取權，請按照裝置製造商的指示操作。"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"使用另一部裝置驗證"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"驗證開機雜湊"</string>
-    <!-- no translation found for abt_verify_another_device_subtitle (4917305770310174363) -->
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"你可以使用信任的第二部裝置查核 Android 版本是否為正版。"</string>
+    <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"所需提供的資料"</string>
+    <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"另一部有瀏覽器的裝置"</string>
+    <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"使用你信任的電腦、平板電腦或手機。"</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"在另一部裝置上，前往下一個畫面顯示的網址。"</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"使用此裝置掃瞄另一部裝置上顯示的二維碼。"</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"請檢查兩個畫面上的資料是否相同。"</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"我準備好了"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"請使用另一部裝置瀏覽此網址"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"請使用另一部裝置掃瞄此二維碼碼或輸入以下網址。請按照指示操作，然後返回這裡繼續。"</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"請檢查你是否在正確的網址"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"在另一部裝置上掃瞄二維碼"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"此操作會將裝置的專屬資料 (稱為識別碼) 傳送給另一部裝置以供驗證。"</string>
+    <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"正在傳送裝置資訊…"</string>
+    <string name="abt_verify_step4_desc" msgid="7217059002475749516">"請稍候片刻"</string>
+    <string name="abt_verify_step5_title" msgid="4209086122992188715">"驗證已完成"</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"請比較以下裝置資訊與另一部裝置的資訊，確保兩者相符。"</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"如果兩部裝置上的資訊不相符，此裝置可能正在使用不安全的 Android 版本，並有安全風險。"</string>
+    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
     <skip />
-    <!-- no translation found for abt_verify_what_you_need_title (7554819279301572890) -->
+    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_title (8106501528927899445) -->
+    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
     <skip />
-    <!-- no translation found for abt_verify_another_device_item_desc (1906966748376066084) -->
+    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_1 (619582762402998519) -->
+    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
     <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_2 (4793392724346629168) -->
-    <skip />
-    <!-- no translation found for abt_verify_how_it_works_step_3 (5038801709136714964) -->
-    <skip />
-    <!-- no translation found for abt_verify_im_ready_button (1454778680779453535) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_title (4720092395808221954) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_subtitle (4412685660925386347) -->
-    <skip />
-    <!-- no translation found for abt_verify_step2_warning (5163842912854893503) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_title (8416263387112336330) -->
-    <skip />
-    <!-- no translation found for abt_verify_step3_subtitle (5741400315417369405) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_subtitle (7996558028539263528) -->
-    <skip />
-    <!-- no translation found for abt_verify_step4_desc (7217059002475749516) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_title (4209086122992188715) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_subtitle (7414579666375012995) -->
-    <skip />
-    <!-- no translation found for abt_verify_step5_warning (1581838528529360138) -->
+    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
     <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"這個工作設定檔由以下應用程式管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>管理"</string>
@@ -5515,16 +5505,14 @@
     <string name="sim_onboarding_dialog_starting_msg" msgid="8450391476631265209">"如要在此裝置上使用多張 SIM 卡，請設定偏好的流動網絡"</string>
     <string name="sim_onboarding_label_sim_title" msgid="273162565849288273">"為 SIM 卡加上標籤"</string>
     <string name="sim_onboarding_label_sim_msg" msgid="5105859235219529056">"撥打電話、傳送短訊及使用數據和「設定」頁面時，你會看到這些標籤"</string>
-    <!-- no translation found for sim_onboarding_label_sim_msg_no_call (2508977731732108255) -->
-    <skip />
+    <string name="sim_onboarding_label_sim_msg_no_call" msgid="2508977731732108255">"傳送短訊及使用數據和「設定」頁面時，你會看到這些標籤"</string>
     <string name="sim_onboarding_label_sim_dialog_title" msgid="5839073125605286120">"SIM 卡標籤"</string>
     <string name="sim_onboarding_label_sim_dialog_label" msgid="9020433985426525185">"標籤"</string>
     <string name="sim_onboarding_select_sim_title" msgid="5895262188167744055">"選取要使用的 SIM 卡"</string>
     <string name="sim_onboarding_select_sim_msg" msgid="5638859405391915048">"你可同時使用兩張 SIM 卡"</string>
     <string name="sim_onboarding_primary_sim_title" msgid="2793090401371135675">"設定主要 SIM 卡"</string>
     <string name="sim_onboarding_primary_sim_msg" msgid="5484656671490558032">"選擇用於通話、發短訊和數據上網的預設 SIM 卡"</string>
-    <!-- no translation found for sim_onboarding_primary_sim_msg_no_call (6029535254047950858) -->
-    <skip />
+    <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"選擇用於發短訊和數據上網的預設 SIM 卡"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"主要 SIM 卡"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"通話"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"短訊"</string>
