@@ -36,7 +36,7 @@ import com.google.common.util.concurrent.ListenableFuture;
 import java.util.concurrent.Callable;
 
 /**
- * ViewModel for managing the multi-step flow of changing a manual SIM PIN. Survives configuration
+ * ViewModel for managing the multistep flow of changing a manual SIM PIN. Survives configuration
  * changes to ensure PIN entry and background tasks aren't lost.
  */
 public class ChangeSimPinViewModel extends AndroidViewModel {
@@ -60,23 +60,26 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
     @Nullable private String mNewPin;
     private int mSubId;
 
-    private final MutableLiveData<Event<DialogRequest>> mDialogRequest = new MutableLiveData<>();
-    private final MutableLiveData<Event<PinResult>> mPinChangeResult = new MutableLiveData<>();
-    private final MutableLiveData<Event<Boolean>> mCancelEvent = new MutableLiveData<>();
+    private final MutableLiveData<SimPinViewModelEvent<DialogRequest>> mDialogRequest =
+            new MutableLiveData<>();
+    private final MutableLiveData<SimPinViewModelEvent<PinResult>> mPinChangeResult =
+            new MutableLiveData<>();
+    private final MutableLiveData<SimPinViewModelEvent<Boolean>> mCancelEvent =
+            new MutableLiveData<>();
 
     public ChangeSimPinViewModel(@NonNull Application application) {
         super(application);
     }
 
-    public LiveData<Event<DialogRequest>> getDialogRequest() {
+    public LiveData<SimPinViewModelEvent<DialogRequest>> getDialogRequest() {
         return mDialogRequest;
     }
 
-    public LiveData<Event<PinResult>> getPinChangeResult() {
+    public LiveData<SimPinViewModelEvent<PinResult>> getPinChangeResult() {
         return mPinChangeResult;
     }
 
-    public LiveData<Event<Boolean>> getCancelEvent() {
+    public LiveData<SimPinViewModelEvent<Boolean>> getCancelEvent() {
         return mCancelEvent;
     }
 
@@ -86,30 +89,34 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
         mState = State.ENTER_CURRENT_PIN;
         mCurrentPin = null;
         mNewPin = null;
-        mDialogRequest.setValue(new Event<>(new DialogRequest(mState, ErrorType.NONE, 0)));
+        mDialogRequest.setValue(
+                new SimPinViewModelEvent<>(new DialogRequest(mState, ErrorType.NONE, 0)));
     }
 
     /** Called by the DialogFragment when the user presses OK. */
-    public void handlePinEntered(String pin) {
+    public void handlePinEntered(@Nullable String pin) {
         boolean isPinValid = AutoManagedSimPinHelper.isPinValid(pin);
         if (!isPinValid) {
             mDialogRequest.setValue(
-                    new Event<>(new DialogRequest(mState, ErrorType.INVALID_FORMAT, 0)));
+                    new SimPinViewModelEvent<>(
+                            new DialogRequest(mState, ErrorType.INVALID_FORMAT, 0)));
             return;
         }
 
         if (mState == State.ENTER_CURRENT_PIN) {
             mCurrentPin = pin;
             mState = State.ENTER_NEW_PIN;
-            mDialogRequest.setValue(new Event<>(new DialogRequest(mState, ErrorType.NONE, 0)));
+            mDialogRequest.setValue(
+                    new SimPinViewModelEvent<>(new DialogRequest(mState, ErrorType.NONE, 0)));
         } else if (mState == State.ENTER_NEW_PIN) {
             mNewPin = pin;
             mState = State.CONFIRM_NEW_PIN;
-            mDialogRequest.setValue(new Event<>(new DialogRequest(mState, ErrorType.NONE, 0)));
+            mDialogRequest.setValue(
+                    new SimPinViewModelEvent<>(new DialogRequest(mState, ErrorType.NONE, 0)));
         } else if (mState == State.CONFIRM_NEW_PIN) {
             if (mNewPin == null || !mNewPin.equals(pin)) {
                 mDialogRequest.setValue(
-                        new Event<>(
+                        new SimPinViewModelEvent<>(
                                 new DialogRequest(State.CONFIRM_NEW_PIN, ErrorType.MISMATCH, 0)));
             } else {
                 tryChangeSimPin();
@@ -120,7 +127,7 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
     /** Called by the DialogFragment when the user presses Cancel. */
     public void handleEntryCancelled() {
         resetState();
-        mCancelEvent.setValue(new Event<>(true));
+        mCancelEvent.setValue(new SimPinViewModelEvent<>(true));
     }
 
     private void resetState() {
@@ -150,13 +157,13 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
                     public void onSuccess(PinResult result) {
                         if (result.getResult() != PinResult.PIN_RESULT_TYPE_SUCCESS) {
                             mDialogRequest.setValue(
-                                    new Event<>(
+                                    new SimPinViewModelEvent<>(
                                             new DialogRequest(
                                                     State.ENTER_CURRENT_PIN,
                                                     ErrorType.INCORRECT_PIN,
                                                     result.getAttemptsRemaining())));
                         } else {
-                            mPinChangeResult.setValue(new Event<>(result));
+                            mPinChangeResult.setValue(new SimPinViewModelEvent<>(result));
                         }
                         resetState();
                     }
@@ -180,34 +187,6 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
             this.state = state;
             this.errorType = errorType;
             this.attemptsRemaining = attemptsRemaining;
-        }
-    }
-
-    /**
-     * Used as a wrapper for data that is exposed via a LiveData that represents an event.
-     *
-     * @param <T> type of the object the event contains
-     */
-    public static class Event<T> {
-        private boolean mHasBeenHandled = false;
-        private final T mContent;
-
-        public Event(T content) {
-            if (content == null) {
-                throw new IllegalArgumentException("null values in Event are not allowed.");
-            }
-            mContent = content;
-        }
-
-        /** Returns the content and prevents its use again. */
-        @Nullable
-        public T getContentIfNotHandled() {
-            if (mHasBeenHandled) {
-                return null;
-            } else {
-                mHasBeenHandled = true;
-                return mContent;
-            }
         }
     }
 }

@@ -72,7 +72,6 @@ public class AutomaticSimProtectionModePreferenceControllerTest extends
 
     private SelectorWithWidgetPreference mPreference;
 
-
     @Before
     public void setUp() {
         super.setUp();
@@ -92,6 +91,8 @@ public class AutomaticSimProtectionModePreferenceControllerTest extends
         mController = new AutomaticSimProtectionModePreferenceController(mContext,
                 PREFERENCE_KEY, mAutoManagedSimPinHelper);
         mController.init(0, mParent);
+        mController.obtainViewModel();
+        mController.setupObservers(mParent);
         mController.displayPreference(mScreen);
     }
 
@@ -199,11 +200,11 @@ public class AutomaticSimProtectionModePreferenceControllerTest extends
         verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(captor.capture());
 
         BiometricPrompt.AuthenticationCallback cb = captor.getValue();
-        cb.onAuthenticationFailed();
+        cb.onAuthenticationError(0, "error");
 
         ShadowLooper.idleMainLooper();
         assertThat(ShadowAlertDialogCompat.getLatestAlertDialog()).isNull();
-        assertThat(mPreference.isCheckBox()).isFalse();
+        assertThat(mPreference.isChecked()).isFalse();
     }
 
     private AlertDialog getLatestAlertDialog() {
