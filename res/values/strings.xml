@@ -626,8 +626,6 @@
     <string name="title_regional_pref_footer">If an app doesn’t support regional preferences, the app will use its default locale settings.</string>
     <!-- Description for text in regional preference footer. [CHAR LIMIT=NONE] -->
     <string name="desc_regional_pref_footer_learn_more">Learn more about language preferences.</string>
-    <!-- Support link for the regional preference page. [CHAR LIMIT=NONE]-->
-    <string name="regional_pref_footer_learn_more_link" translatable="false">https://support.google.com/android?p=regional_preferences</string>
     <!-- The title of metric for preference of measurement system. [CHAR LIMIT=50] -->
     <string name="metric_measurement_system">Metric</string>
     <!-- The title of the measurement system used in the US, for example temperature is in Fahrenheit, and wind speed is mph. [CHAR LIMIT=50] -->
