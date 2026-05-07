@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2024 The Android Open Source Project
+ * Copyright (C) 2026 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -21,6 +21,7 @@ import android.content.Context
 import android.content.pm.ResolveInfo
 import android.content.pm.ServiceInfo
 import android.graphics.drawable.Drawable
+import android.print.PrintJob
 import android.print.PrintManager
 import android.printservice.PrintServiceInfo
 import androidx.test.core.app.ApplicationProvider
@@ -48,14 +49,20 @@ class PrintRepositoryTest {
             /* advancedPrintOptionsActivityName = */ "",
         )
 
+    private val mockPrintJob = mock<PrintJob>()
+
     private val mockPrintManager =
         mock<PrintManager> {
             on { getPrintServices(PrintManager.ALL_SERVICES) } doReturn listOf(printServiceInfo)
+            on { printJobs } doReturn listOf(mockPrintJob)
+            on { getGlobalPrintManagerForUser(any()) } doReturn it
         }
 
     private val context: Context =
         spy(ApplicationProvider.getApplicationContext()) {
             on { getSystemService(PrintManager::class.java) } doReturn mockPrintManager
+            on { getSystemService(Context.PRINT_SERVICE) } doReturn mockPrintManager
+            on { userId } doReturn 0
         }
 
     private val repository = PrintRepository(context)
@@ -100,6 +107,15 @@ class PrintRepositoryTest {
             repository.printServiceDisplayInfosFlow().firstWithTimeoutOrNull()!!.single()
 
         assertThat(displayInfo.componentName).isEqualTo("$PACKAGE_NAME/$SERVICE_NAME")
+    }
+
+    @Test
+    fun printJobsFlow_returnsPrintJobs() {
+        runBlocking {
+            val printJobs = repository.printJobsFlow().firstWithTimeoutOrNull()!!
+
+            assertThat(printJobs).containsExactly(mockPrintJob)
+        }
     }
 
     @Test

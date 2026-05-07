@@ -198,6 +198,7 @@ import com.android.settings.notification.modes.ZenModeApiScreen
 import com.android.settings.notification.modes.ZenModeNewCustomApiScreen
 import com.android.settings.notification.modes.ZenModesListApiScreen
 import com.android.settings.notification.modes.ZenModesListScreen
+import com.android.settings.print.PrintJobScreenApi
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
 import com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen
@@ -793,6 +794,7 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = UserDetailsSettingsScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PrintSettingsApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PrintServiceApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = PrintJobScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = UsbDetailsApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = UnrestrictedDataAccessApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = SafetyCenterApiScreen.KEY),
