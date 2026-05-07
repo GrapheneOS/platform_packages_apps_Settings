@@ -75,7 +75,7 @@ class NumberingSystemLocaleListApiFirstScreen :
             }
         }
 
-        preconditions(R.string.numbering_system_screen_preconditions) {
+        precondition(R.string.numbering_system_screen_preconditions) {
             if (getNumberingSystemLocales(context).isNotEmpty()) {
                 Allowed
             } else {

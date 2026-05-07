@@ -48,7 +48,7 @@ class PowerMenuSettingsScreenApi() :
     init {
         flag { catalystMigration26q2() }
 
-        preconditions(R.string.long_press_power_category_precondition) {
+        precondition(R.string.long_press_power_category_precondition) {
             if (PowerMenuSettingsUtils.isLongPressPowerSettingAvailable(context)) {
                 Allowed
             } else {
@@ -105,7 +105,8 @@ class PowerMenuSettingsScreenApi() :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            preconditions(R.string.long_press_power_sensitivity_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.long_press_power_sensitivity_precondition) {
                 when {
                     !PowerMenuSettingsUtils.isLongPressPowerForAssistantEnabled(context) -> {
                         InvalidPreference(

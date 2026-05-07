@@ -85,7 +85,8 @@ class UserDetailsSettingsScreenApi :
                 extras.putInt(UserDetailsSettings.EXTRA_USER_ID, inputUserId)
             }
         }
-        preconditions(R.string.user_details_settings_precondition) {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition(R.string.user_details_settings_precondition) {
             if (
                 !(UserHandle.MU_ENABLED &&
                     UserManager.supportsMultipleUsers() &&
@@ -108,7 +109,8 @@ class UserDetailsSettingsScreenApi :
             type = AnyBoolean,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
-            preconditions(R.string.user_details_enable_calling_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.user_details_enable_calling_precondition) {
                 val userManager = context.getSystemService(UserManager::class.java)
                 val paramUserId = Integer.parseInt(parameters[PARAM_TARGET_USER_ID])
                 val paramUserInfo = userManager.getUserInfo(paramUserId)
@@ -168,7 +170,8 @@ class UserDetailsSettingsScreenApi :
             type = AnyBoolean,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
-            preconditions(R.string.user_details_grant_admin_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.user_details_grant_admin_precondition) {
                 val userManager = context.getSystemService(UserManager::class.java)
                 val paramUserId = Integer.parseInt(parameters[PARAM_TARGET_USER_ID])
                 val paramUserInfo = userManager.getUserInfo(paramUserId)

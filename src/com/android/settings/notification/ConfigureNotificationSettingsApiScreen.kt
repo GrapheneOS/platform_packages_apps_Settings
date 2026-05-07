@@ -50,7 +50,7 @@ class ConfigureNotificationSettingsApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            preconditions(R.string.silent_icons_toggle_precondition) {
+            precondition(R.string.silent_icons_toggle_precondition) {
                 val userManager = context.getSystemService(UserManager::class.java)
                 if (userManager?.isGuestUser == true) {
                     DisabledForUser(R.string.silent_icons_toggle_unsupported_guest_user)
@@ -97,7 +97,7 @@ class ConfigureNotificationSettingsApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            preconditions(R.string.notification_badging_precondition) {
+            precondition(R.string.notification_badging_precondition) {
                 val supported =
                     context.resources.getBoolean(
                         com.android.internal.R.bool.config_notificationBadging
@@ -133,7 +133,7 @@ class ConfigureNotificationSettingsApiScreen :
 
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 
-            preconditions(R.string.notification_assistant_precondition) {
+            precondition(R.string.notification_assistant_precondition) {
                 val defaultNAS = notificationBackend.defaultNotificationAssistant
                 if (defaultNAS != null) Allowed
                 else DisabledByDeviceConfiguration(R.string.notification_assistant_unsupported)

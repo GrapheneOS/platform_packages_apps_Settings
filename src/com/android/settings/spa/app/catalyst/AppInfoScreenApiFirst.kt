@@ -126,7 +126,8 @@ class AppInfoScreenApiFirst :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            preconditions(
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(
                 "App hibernation must be available on the device and the app must not be archived."
             ) {
                 val isFeatureEnabled =
@@ -137,20 +138,20 @@ class AppInfoScreenApiFirst :
                     )
 
                 if (!isFeatureEnabled)
-                    return@preconditions Custom(
+                    return@precondition Custom(
                         "App hibernation is not available on this device",
                         stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                     )
 
                 val appInfo =
                     getCachedAppInfo(context, parameters.getRequired(PARAM_PACKAGE), context.userId)
-                        ?: return@preconditions Custom(
+                        ?: return@precondition Custom(
                             R.string.installed_app_detail_manage_app_unused_precondition_null_app,
                             stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                         )
 
                 if (appInfo.isArchived)
-                    return@preconditions Custom(
+                    return@precondition Custom(
                         "The app is archived",
                         stability = PreconditionStability.UNSTABLE,
                     )
@@ -174,10 +175,11 @@ class AppInfoScreenApiFirst :
             }
 
             set {
-                preconditions("The app must not be a critical system app.") {
+                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+                precondition("The app must not be a critical system app.") {
                     val appInfo =
                         getCachedAppInfo(context, parameters.getRequired(PARAM_PACKAGE), userId)
-                            ?: return@preconditions Custom(
+                            ?: return@precondition Custom(
                                 R.string
                                     .installed_app_detail_manage_app_unused_precondition_null_app,
                                 stability = PreconditionStability.UNSTABLE,

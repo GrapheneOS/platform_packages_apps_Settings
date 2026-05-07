@@ -57,7 +57,7 @@ class ResolutionRefreshRateApiScreen :
             }
         }
 
-        preconditions(R.string.external_display_connected_preconditions) {
+        precondition(R.string.external_display_connected_preconditions) {
             val displayManager = context.getSystemService(DisplayManager::class.java)
             val displayInjector = ConnectedDisplayInjector(context)
 

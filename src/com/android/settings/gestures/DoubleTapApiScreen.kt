@@ -41,7 +41,7 @@ class DoubleTapApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.double_tap_screen_preconditions) {
+        precondition(R.string.double_tap_screen_preconditions) {
             if (AmbientDisplayConfiguration(context).doubleTapSensorAvailable()) {
                 Allowed
             } else {

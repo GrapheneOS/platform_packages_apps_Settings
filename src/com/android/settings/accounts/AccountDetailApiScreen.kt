@@ -76,7 +76,8 @@ class AccountDetailApiScreen :
             }
         }
 
-        preconditions(R.string.account_detail_screen_preconditions) {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition(R.string.account_detail_screen_preconditions) {
             val userManager: UserManager =
                 context.getSystemService(UserManager::class.java)
                     ?: error("UserManager is not available.")

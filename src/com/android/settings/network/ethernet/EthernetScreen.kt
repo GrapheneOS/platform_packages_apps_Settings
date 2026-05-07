@@ -37,7 +37,7 @@ class EthernetScreen :
     init {
         flag { Flags.catalystMigration26q3() && ConnectivityFlags.ethernetSettings() }
 
-        preconditions("The device must have an active Ethernet interface.") {
+        precondition("The device must have an active Ethernet interface.") {
             val ethernetTracker = EthernetTrackerImpl.getInstance(context)
             if (ethernetTracker.availableInterfaces.isEmpty()) {
                 HardwareUnsupported("No Ethernet interface detected")

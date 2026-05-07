@@ -117,7 +117,7 @@ class DreamSettingsApiScreen :
             type = WhenToDreamType,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.when_to_dream_preconditions) {
+            precondition(R.string.when_to_dream_preconditions) {
                 if (context.resources.getBoolean(
                         com.android.internal.R.bool.config_dreamsShowWhenToDreamSetting)
                 ) {
@@ -147,7 +147,8 @@ class DreamSettingsApiScreen :
         ) {
             flag { android.os.Flags.lowLightDreamBehavior() }
 
-            preconditions(R.string.low_light_mode_preconditions) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.low_light_mode_preconditions) {
                 if (android.os.Flags.lowLightDreamBehavior() &&
                     !DreamUtils.getLowLightBehaviors(context.resources).isEmpty()) {
                     Allowed

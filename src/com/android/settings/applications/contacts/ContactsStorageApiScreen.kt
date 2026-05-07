@@ -35,7 +35,8 @@ class ContactsStorageApiScreen :
     ) {
     init {        // TODO(b/464954587): Add preference migration for the screen.
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.contacts_storage_screen_preconditions) {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition(R.string.contacts_storage_screen_preconditions) {
             if (ContactsStoragePreferenceController.isContactsStorageAvailable(context)) {
                 Allowed
             } else if (!ContactsStoragePreferenceController.newDefaultAccountApiEnabled()) {

@@ -43,7 +43,8 @@ class WifiDataUsageScreenApi :
     init {
         flag { Flags.catalystMigration26q2() }
 
-        preconditions(R.string.wifi_data_usage_screen_preconditions) {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition(R.string.wifi_data_usage_screen_preconditions) {
             if (repository.isAvailable) Allowed
             else if (!repository.hasFeatureWifi) {
                 Log.w(TAG, "Wifi Data Usage Screen is unavailable!")

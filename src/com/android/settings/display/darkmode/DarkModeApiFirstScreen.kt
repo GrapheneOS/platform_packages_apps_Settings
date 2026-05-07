@@ -103,7 +103,7 @@ class DarkModeApiFirstScreen :
             tags(MUSTPASS_SET)
             permissions(Manifest.permission.MODIFY_DAY_NIGHT_MODE)
 
-            preconditions(R.string.dark_theme_custom_time_precondition) {
+            precondition(R.string.dark_theme_custom_time_precondition) {
                 val uiModeManager = context.getSystemService(UiModeManager::class.java)
                 if (
                     uiModeManager?.nightMode == UiModeManager.MODE_NIGHT_CUSTOM &&
@@ -128,7 +128,7 @@ class DarkModeApiFirstScreen :
             }
 
             set {
-                preconditions(R.string.dark_theme_power_saver_precondition) {
+                precondition(R.string.dark_theme_power_saver_precondition) {
                     if (!context.isPowerSaveMode()) {
                         Allowed
                     } else {
@@ -154,7 +154,7 @@ class DarkModeApiFirstScreen :
             tags(MUSTPASS_SET)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             permissions(Manifest.permission.MODIFY_DAY_NIGHT_MODE)
-            preconditions(R.string.dark_theme_custom_time_precondition) {
+            precondition(R.string.dark_theme_custom_time_precondition) {
                 val uiModeManager = context.getSystemService(UiModeManager::class.java)
                 if (
                     uiModeManager?.nightMode == UiModeManager.MODE_NIGHT_CUSTOM &&
@@ -179,7 +179,7 @@ class DarkModeApiFirstScreen :
             }
 
             set {
-                preconditions(R.string.dark_theme_power_saver_precondition) {
+                precondition(R.string.dark_theme_power_saver_precondition) {
                     if (!context.isPowerSaveMode()) {
                         Allowed
                     } else {

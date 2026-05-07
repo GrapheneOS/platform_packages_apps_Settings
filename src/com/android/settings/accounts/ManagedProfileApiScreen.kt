@@ -41,7 +41,7 @@ class ManagedProfileApiScreen :
 
         tags(UI_ONLY_PREFERENCE)
 
-        preconditions(R.string.managed_profile_settings_screen_preconditions) {
+        precondition(R.string.managed_profile_settings_screen_preconditions) {
             // TODO (b/469050075): Wait for HasWorkProfile preconditions finished and update code.
             if (Utils.isNewTabNeeded(context)) {
                 Allowed

@@ -36,7 +36,7 @@ class GestureSettingsApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.gesture_settings_screen_preconditions) {
+        precondition(R.string.gesture_settings_screen_preconditions) {
             if (GesturesSettingPreferenceController.isSpecificControllersAvailable(context, null)) {
                 Allowed
             } else {

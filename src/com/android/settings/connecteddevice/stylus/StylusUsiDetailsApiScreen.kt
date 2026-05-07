@@ -94,7 +94,7 @@ class StylusUsiDetailsApiScreen :
             type = AnyBoolean,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.stylus_handwriting_precondition) {
+            precondition(R.string.stylus_handwriting_precondition) {
                 val imm = context.getSystemService(InputMethodManager::class.java)
                 val inputMethod = imm?.currentInputMethodInfo
 

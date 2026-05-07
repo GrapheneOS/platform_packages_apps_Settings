@@ -55,7 +55,8 @@ class UserSettingsScreenApi :
     init {
         flag { Flags.catalystMigration26q2() }
 
-        preconditions(R.string.user_settings_precondition) {
+        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+        precondition(R.string.user_settings_precondition) {
             if (
                 UserHandle.MU_ENABLED &&
                     UserManager.supportsMultipleUsers() &&
@@ -77,7 +78,8 @@ class UserSettingsScreenApi :
             permissions(anyOf(MANAGE_USERS, CREATE_USERS, QUERY_USERS))
             // TODO(b/476520565): Tidy this section when the improved way of defining user
             //  restrictions is added.
-            preconditions(R.string.user_settings_main_switch_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.user_settings_main_switch_precondition) {
                 val userManager = context.getSystemService(UserManager::class.java)
                 if (
                     !context.resources.getBoolean(
@@ -95,7 +97,8 @@ class UserSettingsScreenApi :
             get { execute { UserCapabilities.create(context).mUserSwitcherEnabled } }
 
             set {
-                preconditions(R.string.user_settings_main_switch_set_precondition) {
+                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+                precondition(R.string.user_settings_main_switch_set_precondition) {
                     val userCaps = UserCapabilities.create(context)
                     if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
                         if (
@@ -149,7 +152,7 @@ class UserSettingsScreenApi :
 
             set {
                 permissions(MANAGE_USERS)
-                preconditions(R.string.user_settings_edit_name_precondition) {
+                precondition(R.string.user_settings_edit_name_precondition) {
                     val userManager = context.getSystemService(UserManager::class.java)
                     if (userManager.isGuestUser || userManager.isProfile) {
                         Custom(R.string.user_settings_edit_name_restricted, stability = PreconditionStability.UNSTABLE)
@@ -170,7 +173,8 @@ class UserSettingsScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
 
-            preconditions(R.string.user_settings_remove_guest_on_exit_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.user_settings_remove_guest_on_exit_precondition) {
                 val userManager = context.getSystemService(UserManager::class.java)
                 if (
                     UserManager.isGuestUserAlwaysEphemeral() ||
@@ -213,7 +217,8 @@ class UserSettingsScreenApi :
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 
             permissions(MANAGE_USERS)
-            preconditions(R.string.user_settings_enable_guest_calling_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.user_settings_enable_guest_calling_precondition) {
                 val userManager = context.getSystemService(UserManager::class.java)
                 if (!context.packageManager.hasSystemFeature(PackageManager.FEATURE_TELEPHONY)) {
                     HardwareUnsupported(R.string.user_settings_guest_telephony_config_unsupported)
@@ -251,7 +256,8 @@ class UserSettingsScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            preconditions(R.string.user_settings_add_users_from_lockscreen_precondition) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.user_settings_add_users_from_lockscreen_precondition) {
                 val userManager = context.getSystemService(UserManager::class.java)
                 val userCaps = UserCapabilities.create(context)
                 if (userCaps.mDisallowAddUser) {

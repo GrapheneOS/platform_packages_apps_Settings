@@ -37,7 +37,7 @@ class UserAspectRatioAppsApiScreen :
     init {
         flag { Flags.catalystMigration26q2() }
 
-        preconditions(R.string.user_aspect_ratio_apps_screen_preconditions) {
+        precondition(R.string.user_aspect_ratio_apps_screen_preconditions) {
             if (!UserAspectRatioManager.isFeatureEnabled(context)) {
                 Custom(
                     R.string.user_aspect_ratio_screen_unavailable,

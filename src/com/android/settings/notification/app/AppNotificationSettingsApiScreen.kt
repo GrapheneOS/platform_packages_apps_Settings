@@ -87,7 +87,7 @@ class AppNotificationSettingsApiScreen :
             purpose = R.string.app_notifications_dot,
             type = AnyBoolean,
         ) {
-            preconditions(R.string.notification_badging_precondition) {
+            precondition(R.string.notification_badging_precondition) {
                 val supported =
                     context.resources.getBoolean(
                         com.android.internal.R.bool.config_notificationBadging

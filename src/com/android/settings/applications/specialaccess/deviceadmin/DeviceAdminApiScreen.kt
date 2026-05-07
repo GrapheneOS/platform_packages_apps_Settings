@@ -35,7 +35,7 @@ class DeviceAdminApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.device_admin_settings_screen_preconditions) {
+        precondition(R.string.device_admin_settings_screen_preconditions) {
             if (context.resources.getBoolean(R.bool.config_show_manage_device_admin)) {
                 Allowed
             } else {

@@ -39,7 +39,7 @@ class SafetyCenterApiScreen :
 
         tags(APP_FUNCTION_UNCATEGORIZED)
 
-        preconditions(R.string.safety_center_screen_preconditions) {
+        precondition(R.string.safety_center_screen_preconditions) {
             when {
                 SafetyCenterManagerWrapper.get().isEnabled(context) -> Allowed
                 else ->

@@ -53,7 +53,7 @@ class PowerUsageAdvancedApiScreen :
 
         tags(APP_FUNCTION_BATTERY)
 
-        preconditions(R.string.battery_usage_screen_preconditions) {
+        precondition(R.string.battery_usage_screen_preconditions) {
             if (featureFactory.powerUsageFeatureProvider.isBatteryUsageEnabled()) {
                 Allowed
             } else {

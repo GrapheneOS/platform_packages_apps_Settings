@@ -43,7 +43,7 @@ class TapScreenGestureApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.tap_screen_gesture_preconditions) {
+        precondition(R.string.tap_screen_gesture_preconditions) {
             if (AmbientDisplayConfiguration(context).tapSensorAvailable()) {
                 Allowed
             } else {

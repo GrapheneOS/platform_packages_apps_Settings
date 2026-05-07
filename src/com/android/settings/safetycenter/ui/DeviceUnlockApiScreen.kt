@@ -37,7 +37,7 @@ class DeviceUnlockApiScreen :
     init {
         flag { Flags.catalystMigration26q2() && Flags.enableSafetyCenterNewUi() }
 
-        preconditions(R.string.device_unlock_subpage_screen_preconditions) {
+        precondition(R.string.device_unlock_subpage_screen_preconditions) {
             if (
                 SafetyCenterSubpageRegistry.isSubpageAvailable(
                     context,

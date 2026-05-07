@@ -154,7 +154,7 @@ class ApiTesterTest {
                 purpose = 0,
                 type = AnyString,
             ) {
-                preconditions(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
+                precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
                 get { execute { "Hello" } }
                 set { execute {} }
             }
@@ -164,7 +164,7 @@ class ApiTesterTest {
                 type = AnyString,
             ) {
                 get {
-                    preconditions(0) {
+                    precondition(0) {
                         HardwareUnsupported(R.string.hardware_unsupported_exception)
                     }
                     execute { "Hello" }
@@ -178,7 +178,7 @@ class ApiTesterTest {
             ) {
                 get { execute { "Hello" } }
                 set {
-                    preconditions(0) {
+                    precondition(0) {
                         HardwareUnsupported(R.string.hardware_unsupported_exception)
                     }
                     execute {}
@@ -189,7 +189,7 @@ class ApiTesterTest {
                 purpose = 0,
                 type = AnyString,
             ) {
-                preconditions(0) { RegionalRestriction(R.string.hardware_unsupported_exception) }
+                precondition(0) { RegionalRestriction(R.string.hardware_unsupported_exception) }
                 get { execute { "Hello" } }
                 set { execute {} }
             }
@@ -198,7 +198,7 @@ class ApiTesterTest {
                 purpose = 0,
                 type = AnyString,
             ) {
-                preconditions(0) { DisabledForUser("Disabled for user") }
+                precondition(0) { DisabledForUser("Disabled for user") }
                 get { execute { "Hello" } }
                 set { execute {} }
             }
@@ -207,7 +207,7 @@ class ApiTesterTest {
                 purpose = 0,
                 type = AnyString,
             ) {
-                preconditions(0) {
+                precondition(0) {
                     DisabledByDeviceConfiguration("Disabled by device configuration")
                 }
                 get { execute { "Hello" } }
@@ -226,7 +226,7 @@ class ApiTesterTest {
                 var theValue = "Hello"
                 get { execute { theValue } }
                 set {
-                    valuePreconditions(0) { value ->
+                    valuePrecondition(0) { value ->
                         if (value == "a")
                             Custom(
                                 R.string.custom_exception,
@@ -297,7 +297,7 @@ class ApiTesterTest {
         ) {
         init {
             flag { Flags.catalystMigration26q2() }
-            preconditions(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
+            precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
             preference(key = "main_pref", purpose = 0, type = AnyString) {
                 get { execute { "Hello" } }
                 set { execute {} }
@@ -339,7 +339,7 @@ class ApiTesterTest {
                 purpose = 0,
                 type = AnyString,
             ) {
-                preconditions(R.string.parameterized_precondition) {
+                precondition(R.string.parameterized_precondition) {
                     if (parameters["package"] == "parameter1") {
                         Allowed
                     } else
@@ -428,7 +428,7 @@ class ApiTesterTest {
                         },
                 )
             }
-            preconditions(R.string.parameterized_precondition) {
+            precondition(R.string.parameterized_precondition) {
                 if (parameters["package"] == "parameter1") Allowed
                 else HardwareUnsupported(R.string.hardware_unsupported_exception)
             }

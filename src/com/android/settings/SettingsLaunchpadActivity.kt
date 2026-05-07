@@ -48,9 +48,7 @@ import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA
 import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA_SCREEN_KEY
 import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.PreferenceSearchIndexablesProvider
-import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.isExposable
-import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.FlagContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -93,7 +91,7 @@ open class SettingsLaunchpadActivity : Activity() {
 
             processIntentAndLaunch()
         } catch (e: Exception) {
-            Log.e(TAG, "Error in SettingsLaunchpadActivity", e)
+            Log.e(TAG, "Error in SettingsLaunchpadActivity#onCreate", e)
         } finally {
             finish()
         }
@@ -170,23 +168,17 @@ open class SettingsLaunchpadActivity : Activity() {
                 }
             }
 
-            val opContext =
-                ApiOperationContext(
-                    context = this@SettingsLaunchpadActivity.applicationContext,
-                    parameters = screenMetadata.keyParameters ?: ValidatedKeyParameters.EMPTY,
-                )
-
             try {
                 // Precondition checks are suspend functions. Since this is a trampoline
                 // activity that should execute quickly, we use runBlocking. This assumes
                 // the precondition checks are fast and won't cause ANRs.
                 val screenPreconditionsCheck =
-                    runBlocking { screenMetadata.screenPreconditions?.check(opContext) } ?: Allowed
+                    runBlocking { screenMetadata.evaluatePreconditions(applicationContext) }
                 if (
                     screenPreconditionsCheck != Allowed
                 ) { // Do not launch the screen if preconditions are not met.
                     val reason =
-                        (screenPreconditionsCheck as Disallowed).getReason(opContext.context)
+                        (screenPreconditionsCheck as Disallowed).getReason(this@SettingsLaunchpadActivity)
                     Log.w(
                         TAG,
                         "Screen preconditions not met for key '$screenKey' with reason: $reason. Aborting launch.",

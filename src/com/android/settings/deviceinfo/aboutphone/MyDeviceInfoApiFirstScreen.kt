@@ -64,7 +64,8 @@ class MyDeviceInfoApiFirstScreen :
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
             tags(MUSTPASS)
-            preconditions(R.string.device_name_preconditions) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.device_name_preconditions) {
                 if (!context.resources.getBoolean(R.bool.config_show_device_name)) {
                     HardwareUnsupported(R.string.device_name_not_available)
                 } else if (Utils.isGuestUser(context)) {
@@ -81,7 +82,7 @@ class MyDeviceInfoApiFirstScreen :
                     Permissions.allOf(WRITE_SECURE_SETTINGS, BLUETOOTH_ADMIN, BLUETOOTH_CONNECT) and
                         Permissions.anyOf(OVERRIDE_WIFI_CONFIG, NETWORK_SETTINGS)
                 )
-                valuePreconditions(
+                valuePrecondition(
                     "Valid device name is required. A valid name is any non-whitespace string between 1 and 16 characters."
                 ) { value ->
                     val validator = WifiDeviceNameTextValidator()

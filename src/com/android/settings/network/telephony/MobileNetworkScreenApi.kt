@@ -96,7 +96,7 @@ class MobileNetworkScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            preconditions(R.string.data_roaming_switch_preconditions) {
+            precondition(R.string.data_roaming_switch_preconditions) {
                 val subId =
                     keyParameters?.get(Settings.EXTRA_SUB_ID)?.toInt()
                         ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
@@ -119,7 +119,8 @@ class MobileNetworkScreenApi :
             }
 
             set {
-                preconditions(R.string.data_roaming_switch_availability_preconditions) {
+                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+                precondition(R.string.data_roaming_switch_availability_preconditions) {
                     val enforcedAdmin =
                         RestrictedLockUtilsInternal.checkIfRestrictionEnforced(
                             context,
@@ -127,7 +128,7 @@ class MobileNetworkScreenApi :
                             UserHandle.myUserId(),
                         )
                     if (enforcedAdmin != null) {
-                        return@preconditions EnterpriseRestriction(
+                        return@precondition EnterpriseRestriction(
                             R.string.user_settings_restricted_by_work_policy
                         )
                     }
@@ -163,7 +164,8 @@ class MobileNetworkScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            preconditions(R.string.auto_data_switching_preconditions) {
+            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
+            precondition(R.string.auto_data_switching_preconditions) {
                 val subId =
                     keyParameters?.get(Settings.EXTRA_SUB_ID)?.toInt()
                         ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID

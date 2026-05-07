@@ -74,7 +74,7 @@ class ZenModeApiScreen :
             type = CustomEnum(DurationType::class, R.string.mode_manual_duration_enum_description),
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.mode_manual_duration_precondition) {
+            precondition(R.string.mode_manual_duration_precondition) {
                 val modeName = keyParameters?.getRequired(MODE_NAME)
                 if (getModes().any { it.name == modeName && it.id == MANUAL_RULE_ID }) {
                     Allowed

@@ -51,7 +51,7 @@ class AutoBrightnessApiScreen :
             Flags.catalystMigration26q2()
         }
 
-        preconditions(R.string.auto_brightness_preconditions) {
+        precondition(R.string.auto_brightness_preconditions) {
             if (context.autoBrightnessAvailabilityStatus == AVAILABLE) {
                 Allowed
             } else {
@@ -76,7 +76,7 @@ class AutoBrightnessApiScreen :
             }
             set {
                 permissions(WRITE_SETTINGS)
-                preconditions(R.string.auto_brightness_preconditions) {
+                precondition(R.string.auto_brightness_preconditions) {
                     if (
                         UserManager.get(context)
                             .hasBaseUserRestriction(

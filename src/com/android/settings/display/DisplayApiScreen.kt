@@ -53,7 +53,7 @@ class DisplayApiScreen :
         // we'll add other preferences.
         tags(UI_ONLY_PREFERENCE)
 
-        preconditions(R.string.display_settings_screen_preconditions) {
+        precondition(R.string.display_settings_screen_preconditions) {
             if (context.resources.getBoolean(R.bool.config_show_top_level_display)) {
                 Allowed
             } else {
@@ -67,7 +67,7 @@ class DisplayApiScreen :
             type = PercentageInt,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.brightness_level_preconditions) {
+            precondition(R.string.brightness_level_preconditions) {
                 if (context.isBrightnessLevelSettingsAvailable) {
                     Allowed
                 } else {

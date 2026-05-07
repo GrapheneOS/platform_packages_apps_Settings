@@ -52,7 +52,7 @@ class SpatialAudioApiScreen :
 
         tags(APP_FUNCTION_NOTIFICATIONS)
 
-        preconditions(R.string.spatial_audio_screen_preconditions) {
+        precondition(R.string.spatial_audio_screen_preconditions) {
             if (context.isSpatializerAvailable()) {
                 Allowed
             } else {
@@ -73,7 +73,7 @@ class SpatialAudioApiScreen :
                 )
             }
 
-            preconditions(R.string.spatial_audio_phone_speaker_preconditions) {
+            precondition(R.string.spatial_audio_phone_speaker_preconditions) {
                 if (context.spatializer?.isAvailableForDevice(speaker) == true) {
                     Allowed
                 } else {
@@ -113,7 +113,7 @@ class SpatialAudioApiScreen :
                 )
             }
 
-            preconditions(R.string.spatial_audio_wired_headphones_preconditions) {
+            precondition(R.string.spatial_audio_wired_headphones_preconditions) {
                 if (context.spatializer?.isAvailableForDevice(wiredHeadphones) == true) {
                     Allowed
                 } else {

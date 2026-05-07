@@ -46,7 +46,7 @@ class HdrBrightnessApiScreen :
             Flags.catalystMigration26q2()
         }
 
-        preconditions(R.string.hdr_brightness_screen_preconditions) {
+        precondition(R.string.hdr_brightness_screen_preconditions) {
             if (HdrBrightnessUtils.getAvailabilityStatus(context) == AVAILABLE) {
                 Allowed
             } else {
@@ -80,7 +80,7 @@ class HdrBrightnessApiScreen :
             type = PercentageInt,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
-            preconditions(R.string.hdr_brightness_boost_level_preconditions) {
+            precondition(R.string.hdr_brightness_boost_level_preconditions) {
                 if (context.isHdrBrightnessEnabled()) {
                     Allowed
                 } else {

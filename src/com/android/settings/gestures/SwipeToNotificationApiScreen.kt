@@ -38,7 +38,7 @@ class SwipeToNotificationApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        preconditions(R.string.gesture_swipe_down_fingerprint_screen_preconditions) {
+        precondition(R.string.gesture_swipe_down_fingerprint_screen_preconditions) {
             if (SwipeToNotificationPreferenceController.isAvailable(context)) {
                 Allowed
             } else {
