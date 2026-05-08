@@ -36,7 +36,6 @@ import android.view.View.VISIBLE
 import android.view.ViewGroup
 import android.view.ViewManager
 import android.widget.FrameLayout
-import androidx.preference.PreferenceViewHolder
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.core.view.MotionEventBuilder
 import com.android.settings.R
@@ -54,12 +53,10 @@ import org.robolectric.Shadows.shadowOf
 class DisplayTopologyPreferenceTest {
     val context = ApplicationProvider.getApplicationContext<Context>()
     val injector = TestInjector(context)
-    val preference = DisplayTopologyPreference(context, injector)
-    val rootView = View.inflate(context, preference.layoutResource, /* root= */ null)
-    val holder = PreferenceViewHolder.createInstanceForTests(rootView)
+    val preference = DisplayTopologyPreferenceView(context, injector)
 
     init {
-        preference.onBindViewHolder(holder)
+        preference.onAttachedToWindow()
         preference.controller.topologyHint.disableAnimation()
     }
 
@@ -231,7 +228,6 @@ class DisplayTopologyPreferenceTest {
         preference.controller.paneContent.left = 0
         preference.controller.paneContent.right = 640
 
-        preference.onAttached()
         preference.controller.refreshPane()
         shadowOf(Looper.getMainLooper()).idle()
     }
@@ -313,7 +309,6 @@ class DisplayTopologyPreferenceTest {
 
     @Test
     fun disabledTopology() {
-        preference.onAttached()
         preference.controller.refreshPane()
 
         assertThat(preference.controller.paneContent.childCount).isEqualTo(0)
