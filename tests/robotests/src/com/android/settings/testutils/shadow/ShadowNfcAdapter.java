@@ -27,6 +27,9 @@ import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 import org.robolectric.annotation.Resetter;
 
+import java.util.HashMap;
+import java.util.Map;
+
 /**
  * Shadow of {@link NfcAdapter}.
  */
@@ -106,5 +109,19 @@ public class ShadowNfcAdapter extends org.robolectric.shadows.ShadowNfcAdapter {
     @Implementation
     protected boolean isTagIntentAppPreferenceSupported() {
         return mIsTagIntentAppPreferenceSupported;
+    }
+
+    private Map<String, Boolean> mTagIntentAppPreference = new HashMap<>();
+
+    /**
+     * Sets the tag intent app preference for user.
+     */
+    public void setTagIntentAppPreferenceForUser(int userId, Map<String, Boolean> pref) {
+        mTagIntentAppPreference = pref;
+    }
+
+    @Implementation
+    protected Map<String, Boolean> getTagIntentAppPreferenceForUser(int userId) {
+        return mTagIntentAppPreference;
     }
 }
