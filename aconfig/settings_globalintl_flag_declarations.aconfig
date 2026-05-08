@@ -9,13 +9,6 @@ flag {
 }
 
 flag {
-    name: "locale_notification_enabled"
-    namespace: "globalintl"
-    description: "Feature flag for locale notification"
-    bug: "301380610"
-}
-
-flag {
     name: "accessibility_appearance_settings_backup_enabled"
     namespace: "globalintl"
     description: "Feature flag for B&R accessibility appearance settings"

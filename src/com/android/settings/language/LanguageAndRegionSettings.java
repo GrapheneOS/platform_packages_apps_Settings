@@ -18,7 +18,6 @@ package com.android.settings.language;
 
 import static android.os.UserManager.DISALLOW_CONFIG_LOCALE;
 
-import static com.android.settings.flags.Flags.localeNotificationEnabled;
 import static com.android.settings.localepicker.AppLocalePickerActivity.EXTRA_APP_LOCALE;
 import static com.android.settings.localepicker.LocaleDialogFragment.ARG_DIALOG_TYPE;
 import static com.android.settings.localepicker.LocaleDialogFragment.ARG_MENU_ITEM_ID;
@@ -330,8 +329,7 @@ public class LanguageAndRegionSettings extends RestrictedDashboardFragment {
         String dialogType = intent.getStringExtra(EXTRA_SYSTEM_LOCALE_DIALOG_TYPE);
         String localeTag = intent.getStringExtra(EXTRA_APP_LOCALE);
         String callingPackage = getActivity().getCallingPackage();
-        if (!localeNotificationEnabled()
-                || !getContext().getPackageName().equals(callingPackage)
+        if (!getContext().getPackageName().equals(callingPackage)
                 || !isValidDialogType(dialogType)
                 || !isValidLocale(localeTag)
                 || LocaleUtils.isLanguageInSystemLocale(localeTag)) {
