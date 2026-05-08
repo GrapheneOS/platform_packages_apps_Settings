@@ -37,6 +37,7 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.loader.app.LoaderManager;
 import androidx.loader.content.Loader;
+import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -69,6 +70,7 @@ public class PowerUsageAdvanced extends PowerUsageBase {
     private static final String TAG = "PowerUsageAdvanced";
     private static final String KEY_REFRESH_TYPE = "refresh_type";
     private static final String KEY_BATTERY_CHART = "battery_chart";
+    private static final String KEY_BATTERY_ADVANCE_INFO = "battery_advance_info_category";
 
     @VisibleForTesting
     BatteryHistoryPreference mHistPref;
@@ -77,8 +79,9 @@ public class PowerUsageAdvanced extends PowerUsageBase {
     final BatteryLevelDataLoaderCallbacks mBatteryLevelDataLoaderCallbacks =
             new BatteryLevelDataLoaderCallbacks();
 
+    private PreferenceGroup mBatteryAdvanceInfoPreferenceGroup;
     private boolean mIsChartDataLoaded = false;
-    private long mStartTimestamp;
+    private long mStartTimestampMs;
 
     private final ExecutorService mExecutor = Executors.newSingleThreadExecutor();
     private final Handler mHandler = new Handler(Looper.getMainLooper());
@@ -115,7 +118,9 @@ public class PowerUsageAdvanced extends PowerUsageBase {
     public void onCreate(Bundle icicle) {
         super.onCreate(icicle);
         mHistPref = findPreference(KEY_BATTERY_CHART);
-        setBatteryChartPreferenceController();
+        mBatteryAdvanceInfoPreferenceGroup = findPreference(KEY_BATTERY_ADVANCE_INFO);
+        updateBatteryAdvanceInfoVisibility();
+        updateBatteryChartPreferenceController();
         AsyncTask.execute(() -> {
             if (getContext() != null) {
                 BootBroadcastReceiver.invokeJobRecheck(getContext());
@@ -164,7 +169,7 @@ public class PowerUsageAdvanced extends PowerUsageBase {
     @Override
     public void onStart() {
         super.onStart();
-        mStartTimestamp = System.currentTimeMillis();
+        mStartTimestampMs = System.currentTimeMillis();
     }
 
     @Override
@@ -200,7 +205,11 @@ public class PowerUsageAdvanced extends PowerUsageBase {
                 FeatureFactory.getFeatureFactory().getPowerUsageFeatureProvider();
         mBatteryAdvanceInfoController =
                 powerUsageFeatureProvider.getBatteryAdvanceInfoController(
-                        context, getSettingsLifecycle(), /* fragment= */ this);
+                        context,
+                        getSettingsLifecycle(),
+                        /* fragment= */ this,
+                        this::showBatterySlotChart);
+        updateBatteryAdvanceInfoVisibility();
 
         controllers.add(mBatteryTipsController);
         controllers.add(mBatteryChartPreferenceController);
@@ -209,7 +218,7 @@ public class PowerUsageAdvanced extends PowerUsageBase {
         if (mBatteryAdvanceInfoController != null) {
                 controllers.add(mBatteryAdvanceInfoController);
         }
-        setBatteryChartPreferenceController();
+        updateBatteryChartPreferenceController();
         mBatteryChartPreferenceController.setOnSelectedIndexUpdatedListener(
                 this::onSelectedSlotDataUpdated);
 
@@ -244,32 +253,30 @@ public class PowerUsageAdvanced extends PowerUsageBase {
 
     @VisibleForTesting
     void onBatteryLevelDataUpdate(BatteryLevelData batteryLevelData) {
-        Map<Long, BatteryDiffData> batteryDiffDataMap = null;
         synchronized (mCallbackLock) {
             if (!isFragmentReady()) {
                 Log.w(TAG, "onBatteryLevelDataUpdate: fragment not ready");
                 return;
             }
             mBatteryLevelData = Optional.ofNullable(batteryLevelData);
-            if (mBatteryDiffDataMapCache != null && mBatteryDiffDataMapCache.isPresent()) {
-                batteryDiffDataMap = mBatteryDiffDataMapCache.get();
-                mBatteryDiffDataMapCache = null;
+        }
+
+        if (mBatteryAdvanceInfoController != null) {
+            mBatteryAdvanceInfoController.updateBatteryChartLayoutStatus(/* onInitialized= */ true);
+            if (mBatteryAdvanceInfoController.isAllLayoutLoaded()) {
+                mBatteryAdvanceInfoController.onBatteryChartRefreshed();
+            } else {
+                Log.d(TAG, "Battery chart has been delayed due to advance info");
+                return;
             }
         }
 
-        if (mBatteryChartPreferenceController != null) {
-            mBatteryChartPreferenceController.onBatteryLevelDataUpdate(batteryLevelData);
-            Log.d(
-                    TAG,
-                    String.format(
-                            "Battery chart shows in %d millis",
-                            System.currentTimeMillis() - mStartTimestamp));
-        }
-
-        if (batteryDiffDataMap != null) {
-            onBatteryDiffDataMapUpdate(batteryDiffDataMap);
-            Log.d(TAG, "Restart onBatteryDiffDataMapUpdate with cache");
-        }
+        showBatterySlotChart();
+        Log.d(
+                TAG,
+                String.format(
+                        "BatteryUsage chart shows in %d millis",
+                        System.currentTimeMillis() - mStartTimestampMs));
     }
 
     @VisibleForTesting
@@ -307,6 +314,27 @@ public class PowerUsageAdvanced extends PowerUsageBase {
 
     @VisibleForTesting boolean isFragmentReady() {
         return isVisible() || isResumed();
+    }
+
+    private void showBatterySlotChart() {
+        if (mBatteryAdvanceInfoController == null || mBatteryLevelData == null) {
+            return;
+        }
+
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
+                mBatteryLevelData.orElse(null));
+
+        Map<Long, BatteryDiffData> batteryDiffDataMap = null;
+        synchronized (mCallbackLock) {
+            if (mBatteryDiffDataMapCache != null && mBatteryDiffDataMapCache.isPresent()) {
+                batteryDiffDataMap = mBatteryDiffDataMapCache.get();
+                mBatteryDiffDataMapCache = null;
+            }
+        }
+        if (batteryDiffDataMap != null) {
+            onBatteryDiffDataMapUpdate(batteryDiffDataMap);
+            Log.d(TAG, "Restart onBatteryDiffDataMapUpdate with cache");
+        }
     }
 
     private void onSelectedSlotDataUpdated(int slotUpdateSource) {
@@ -349,7 +377,7 @@ public class PowerUsageAdvanced extends PowerUsageBase {
                 TAG,
                 String.format(
                         "Battery usage list shows in %d millis, slot update source %d",
-                        System.currentTimeMillis() - mStartTimestamp,
+                        System.currentTimeMillis() - mStartTimestampMs,
                         slotUpdateSource));
     }
 
@@ -498,9 +526,15 @@ public class PowerUsageAdvanced extends PowerUsageBase {
         return null;
     }
 
-    private void setBatteryChartPreferenceController() {
+    private void updateBatteryChartPreferenceController() {
         if (mHistPref != null && mBatteryChartPreferenceController != null) {
             mHistPref.setChartPreferenceController(mBatteryChartPreferenceController);
+        }
+    }
+
+    private void updateBatteryAdvanceInfoVisibility() {
+        if (mBatteryAdvanceInfoPreferenceGroup != null && mBatteryAdvanceInfoController == null) {
+            mBatteryAdvanceInfoPreferenceGroup.setVisible(false);
         }
     }
 

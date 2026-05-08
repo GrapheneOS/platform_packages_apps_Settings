@@ -192,7 +192,8 @@ public class PowerUsageFeatureProviderImpl implements PowerUsageFeatureProvider 
     public BatteryAdvanceInfoController getBatteryAdvanceInfoController(
             Context context,
             Lifecycle lifecycle,
-            InstrumentedPreferenceFragment fragment) {
+            InstrumentedPreferenceFragment fragment,
+            BatteryAdvanceInfoController.BatteryAdvanceInfoCallback callback) {
         return null;
     }
 
