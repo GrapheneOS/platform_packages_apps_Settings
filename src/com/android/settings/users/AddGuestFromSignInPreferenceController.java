@@ -62,8 +62,11 @@ public class AddGuestFromSignInPreferenceController extends TogglePreferenceCont
 
     @Override
     public boolean isChecked() {
+        // Force the toggle  to appear unchecked because guest creation is disallowed when adding
+        // users is disabled.
         return !mUserManager.hasUserRestrictionForUser(
-                UserManager.DISALLOW_ADD_GUEST, UserHandle.SYSTEM);
+                        UserManager.DISALLOW_ADD_GUEST, UserHandle.SYSTEM)
+                && !isAddUserDisabledForAnyUser();
     }
 
     @Override
@@ -77,6 +80,8 @@ public class AddGuestFromSignInPreferenceController extends TogglePreferenceCont
     public void updateState(Preference preference) {
         super.updateState(preference);
         mUserCaps.updateAddUserCapabilities(mContext);
+        // Disable the toggle because guest creation is disallowed when adding users is disabled.
+        preference.setEnabled(!isAddUserDisabledForAnyUser());
     }
 
     @Override
@@ -84,4 +89,19 @@ public class AddGuestFromSignInPreferenceController extends TogglePreferenceCont
         return R.string.menu_key_system;
     }
 
+    /** Checks if the system user or any secondary user has the DISALLOW_ADD_USER restriction. */
+    private boolean isAddUserDisabledForAnyUser() {
+        return mUserManager.hasUserRestriction(UserManager.DISALLOW_ADD_USER, UserHandle.SYSTEM)
+                || (android.os.Flags.loginAddUserEnforcement()
+                        && mUserManager.getAliveUsers().stream()
+                                .filter(
+                                        user ->
+                                                UserManager.USER_TYPE_FULL_SECONDARY.equals(
+                                                        user.userType))
+                                .anyMatch(
+                                        user ->
+                                                mUserManager.hasUserRestriction(
+                                                        UserManager.DISALLOW_ADD_USER,
+                                                        user.getUserHandle())));
+    }
 }

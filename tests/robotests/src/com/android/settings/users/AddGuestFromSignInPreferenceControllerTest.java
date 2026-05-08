@@ -16,11 +16,11 @@
 package com.android.settings.users;
 
 import static android.os.Flags.FLAG_DISALLOW_ADD_GUEST;
+import static android.os.Flags.FLAG_LOGIN_ADD_USER_ENFORCEMENT;
 
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
@@ -53,6 +53,7 @@ public class AddGuestFromSignInPreferenceControllerTest {
     private PreferenceScreen mScreen;
     private ShadowUserManager mUserManager;
     private AddGuestFromSignInPreferenceController mController;
+    private RestrictedSwitchPreference mPreference;
 
     @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
@@ -63,6 +64,9 @@ public class AddGuestFromSignInPreferenceControllerTest {
         mUserManager = ShadowUserManager.getShadow();
         mController = new AddGuestFromSignInPreferenceController(mContext, "fake_key");
         mUserManager.setSupportsMultipleUsers(true);
+        mPreference = new RestrictedSwitchPreference(mContext);
+        mPreference.setKey(mController.getPreferenceKey());
+        when(mScreen.findPreference(mController.getPreferenceKey())).thenReturn(mPreference);
         SettingsShadowResources.overrideResource(
                 com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen, true);
     }
@@ -77,28 +81,23 @@ public class AddGuestFromSignInPreferenceControllerTest {
     @EnableFlags(FLAG_DISALLOW_ADD_GUEST)
     public void displayPref_admin_shouldDisplayPreference() {
         mUserManager.setIsAdminUser(true);
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
-        when(preference.getKey()).thenReturn(mController.getPreferenceKey());
-        when(mScreen.findPreference(mController.getPreferenceKey())).thenReturn(preference);
 
-        mController.updateState(preference);
+        mController.updateState(mPreference);
         mController.displayPreference(mScreen);
 
-        verify(preference).setVisible(true);
+        assertThat(mPreference.isVisible()).isTrue();
+        assertThat(mPreference.isEnabled()).isTrue();
     }
 
     @Test
     @EnableFlags(FLAG_DISALLOW_ADD_GUEST)
     public void displayPref_notAdmin_shouldNotDisplayPreference() {
         mUserManager.setIsAdminUser(false);
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
-        when(preference.getKey()).thenReturn(mController.getPreferenceKey());
-        when(mScreen.findPreference(mController.getPreferenceKey())).thenReturn(preference);
 
-        mController.updateState(preference);
+        mController.updateState(mPreference);
         mController.displayPreference(mScreen);
 
-        verify(preference).setVisible(false);
+        assertThat(mPreference.isVisible()).isFalse();
     }
 
     @Test
@@ -106,55 +105,77 @@ public class AddGuestFromSignInPreferenceControllerTest {
     public void displayPref_admin_noLoginScreen_shouldNotDisplayPreference() {
         SettingsShadowResources.overrideResource(
                 com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen, false);
-        mUserManager.setIsAdminUser(false);
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
-        when(preference.getKey()).thenReturn(mController.getPreferenceKey());
-        when(mScreen.findPreference(mController.getPreferenceKey())).thenReturn(preference);
+        mUserManager.setIsAdminUser(true);
 
-        mController.updateState(preference);
+        mController.updateState(mPreference);
         mController.displayPreference(mScreen);
 
-        verify(preference).setVisible(false);
+        assertThat(mPreference.isVisible()).isFalse();
     }
 
     @Test
     @DisableFlags(FLAG_DISALLOW_ADD_GUEST)
     public void displayPref_admin_flagDisabled_shouldNotDisplayPreference() {
         mUserManager.setIsAdminUser(true);
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
-        when(preference.getKey()).thenReturn(mController.getPreferenceKey());
-        when(mScreen.findPreference(mController.getPreferenceKey())).thenReturn(preference);
 
-        mController.updateState(preference);
+        mController.updateState(mPreference);
         mController.displayPreference(mScreen);
 
-        verify(preference).setVisible(false);
+        assertThat(mPreference.isVisible()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(FLAG_DISALLOW_ADD_GUEST)
+    public void displayPref_admin_addUserRestricted_shouldDisablePreference() {
+        mUserManager.setIsAdminUser(true);
+        mUserManager.setUserRestriction(UserHandle.SYSTEM, UserManager.DISALLOW_ADD_USER, true);
+
+        mController.updateState(mPreference);
+        mController.displayPreference(mScreen);
+
+        assertThat(mPreference.isVisible()).isTrue();
+        assertThat(mPreference.isEnabled()).isFalse();
+        assertThat(mPreference.isChecked()).isFalse();
+    }
+
+    @Test
+    @EnableFlags({FLAG_DISALLOW_ADD_GUEST, FLAG_LOGIN_ADD_USER_ENFORCEMENT})
+    public void displayPref_admin_secondaryUserRestricted_shouldDisablePreference() {
+        mUserManager.setIsAdminUser(true);
+        android.content.pm.UserInfo user = new android.content.pm.UserInfo(10, "secondary", 0);
+        user.userType = UserManager.USER_TYPE_FULL_SECONDARY;
+        mUserManager.addAliveUser(user);
+        mUserManager.setUserRestriction(user.getUserHandle(), UserManager.DISALLOW_ADD_USER, true);
+
+        mController.updateState(mPreference);
+        mController.displayPreference(mScreen);
+
+        assertThat(mPreference.isVisible()).isTrue();
+        assertThat(mPreference.isEnabled()).isFalse();
+        assertThat(mPreference.isChecked()).isFalse();
     }
 
     @Test
     public void updateState_preferenceSetCheckedWithNoGuestRestriction() {
         mUserManager.setUserRestriction(UserHandle.SYSTEM, UserManager.DISALLOW_ADD_GUEST, false);
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
 
-        mController.updateState(preference);
+        mController.updateState(mPreference);
 
-        verify(preference).setChecked(true);
+        assertThat(mPreference.isChecked()).isTrue();
     }
 
     @Test
     public void updateState_preferenceSetUncheckedWithGuestRestriction() {
         mUserManager.setUserRestriction(UserHandle.SYSTEM, UserManager.DISALLOW_ADD_GUEST, true);
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
 
-        mController.updateState(preference);
+        mController.updateState(mPreference);
 
-        verify(preference).setChecked(false);
+        assertThat(mPreference.isChecked()).isFalse();
     }
 
     @Test
     public void onPreferenceChange_noGuestRestrictionWhenPreferenceChecked() {
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
-        mController.onPreferenceChange(preference, true);
+        mController.onPreferenceChange(mPreference, true);
 
         final UserManager userManager = mContext.getSystemService(UserManager.class);
         assertThat(
@@ -164,8 +185,7 @@ public class AddGuestFromSignInPreferenceControllerTest {
 
     @Test
     public void onPreferenceChange_hasGuestRestrictionWhenPreferenceNotChecked() {
-        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
-        mController.onPreferenceChange(preference, false);
+        mController.onPreferenceChange(mPreference, false);
 
         final UserManager userManager = mContext.getSystemService(UserManager.class);
         assertThat(
