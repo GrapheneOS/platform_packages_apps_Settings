@@ -37,7 +37,7 @@ public class BubbleLinkPreferenceController extends NotificationPreferenceContro
         if (!super.isAvailable()) {
             return false;
         }
-        return BubbleHelper.isEnabledSystemWide(mContext);
+        return BubbleHelper.isEnabledUserWide(mContext);
     }
 
     @Override
