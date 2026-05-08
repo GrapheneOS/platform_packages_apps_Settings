@@ -21,6 +21,7 @@ import android.app.Dialog
 import android.app.settings.SettingsEnums
 import android.content.ComponentName
 import android.content.Context
+import android.content.DialogInterface
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
@@ -69,26 +70,14 @@ class AccessibilityServiceWarningDialogFragment : InstrumentedDialogFragment() {
         val allowListener =
             object : View.OnClickListener {
                 override fun onClick(v: View?) {
-                    setFragmentResult(
-                        requestKey,
-                        Bundle().apply {
-                            putString(RESULT_STATUS, RESULT_STATUS_ALLOW)
-                            putInt(RESULT_DIALOG_CONTEXT, source)
-                        },
-                    )
+                    sendResult(RESULT_STATUS_ALLOW)
                     dismiss()
                 }
             }
         val denyListener =
             object : View.OnClickListener {
                 override fun onClick(v: View?) {
-                    setFragmentResult(
-                        requestKey,
-                        Bundle().apply {
-                            putString(RESULT_STATUS, RESULT_STATUS_DENY)
-                            putInt(RESULT_DIALOG_CONTEXT, source)
-                        },
-                    )
+                    sendResult(RESULT_STATUS_DENY)
                     dismiss()
                 }
             }
@@ -190,8 +179,23 @@ class AccessibilityServiceWarningDialogFragment : InstrumentedDialogFragment() {
         return alertDialog
     }
 
+    override fun onCancel(dialog: DialogInterface) {
+        super.onCancel(dialog)
+        sendResult(RESULT_STATUS_DENY)
+    }
+
     override fun getMetricsCategory(): Int {
         return SettingsEnums.DIALOG_ACCESSIBILITY_SERVICE_ENABLE
+    }
+
+    private fun sendResult(status: String) {
+        setFragmentResult(
+            requestKey,
+            Bundle().apply {
+                putString(RESULT_STATUS, status)
+                putInt(RESULT_DIALOG_CONTEXT, source)
+            },
+        )
     }
 
     private fun uninstallAccessibilityService() {
