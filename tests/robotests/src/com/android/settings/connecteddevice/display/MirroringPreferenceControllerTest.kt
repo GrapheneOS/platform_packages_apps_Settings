@@ -16,11 +16,13 @@
 
 package com.android.settings.connecteddevice.display
 
+import android.platform.test.annotations.EnableFlags
 import android.provider.Settings
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE
 import com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE
+import com.android.server.display.feature.flags.Flags.FLAG_ENABLE_DISPLAY_CONTENT_MODE_MANAGEMENT
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
@@ -64,18 +66,21 @@ class MirroringPreferenceControllerTest : ExternalDisplayTestBase() {
     }
 
     @Test
+    @EnableFlags(FLAG_ENABLE_DISPLAY_CONTENT_MODE_MANAGEMENT)
     fun isChecked_settingIsOn_returnsTrue() {
         Settings.Secure.putInt(mContext.contentResolver, MIRROR_SETTING, 1)
         assertThat(controller.isChecked).isTrue()
     }
 
     @Test
+    @EnableFlags(FLAG_ENABLE_DISPLAY_CONTENT_MODE_MANAGEMENT)
     fun isChecked_settingIsOff_returnsFalse() {
         Settings.Secure.putInt(mContext.contentResolver, MIRROR_SETTING, 0)
         assertThat(controller.isChecked).isFalse()
     }
 
     @Test
+    @EnableFlags(FLAG_ENABLE_DISPLAY_CONTENT_MODE_MANAGEMENT)
     fun setChecked_setsValueToSettings() {
         controller.setChecked(true)
         assertThat(Settings.Secure.getInt(mContext.contentResolver, MIRROR_SETTING)).isEqualTo(1)

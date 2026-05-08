@@ -32,6 +32,7 @@ import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
 import androidx.preference.TwoStatePreference;
 
+import com.android.server.display.feature.flags.Flags;
 import com.android.settings.R;
 import com.android.settings.core.PreferenceControllerMixin;
 import com.android.settings.development.DevelopmentSettingsDashboardFragment;
@@ -109,7 +110,8 @@ public class DesktopExperiencePreferenceController extends DeveloperOptionsPrefe
     }
 
     private boolean shouldDisableToggle() {
-        return mDesktopState.isDeviceEligibleForDesktopMode();
+        return Flags.enableDisplayContentModeManagement()
+                && mDesktopState.isDeviceEligibleForDesktopMode();
     }
 
     @Override
