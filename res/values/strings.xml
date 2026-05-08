@@ -8986,7 +8986,7 @@
     <string name="keywords_change_nfc_tag_apps_state">nfc, tag, reader</string>
 
     <!-- List of synonyms for keyboard vibration settings search [CHAR LIMIT=NONE] -->
-    <string name="keywords_keyboard_vibration">keyboard, haptics, vibrate, typing</string>
+    <string name="keywords_keyboard_vibration">keyboard, haptics, vibrate, typing, feedback</string>
 
     <!-- Search keyword for external display settings [CHAR LIMIT=NONE] -->
     <string name="keywords_external_display_settings">external display, connected display, extended display, second display, built-in display, arrange displays, mirror, display size, rotation, resolution, refresh rate</string>
