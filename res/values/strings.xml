@@ -877,10 +877,6 @@
     <string name="location_settings_footer_location_off_no_telephony">
         Location access is off for apps and services.
     </string>
-    <!-- Location settings footer link to support page [CHAR LIMIT=NONE] -->
-    <string name="location_settings_footer_learn_more_link" translatable="false">
-        https://support.google.com/android/answer/3467281
-    </string>
     <!-- Location settings footer link content description [CHAR LIMIT=NONE] -->
     <string name="location_settings_footer_learn_more_content_description">
         Learn more about Location settings
