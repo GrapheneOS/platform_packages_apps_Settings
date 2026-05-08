@@ -23,6 +23,7 @@ import com.android.settings.appfunctions.executors.DeviceStateExecutorResult
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateResponse
 import com.google.android.appfunctions.schema.common.v1.devicestate.PerScreenDeviceStates
 import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 
 /**
@@ -52,19 +53,12 @@ class DeviceStateProviderAggregator(private val executors: List<DeviceStateExecu
         appFunctionType: DeviceStateAppFunctionType,
         params: GenericDocument,
         deviceLocale: String,
-    ): DeviceStateResponse {
-        val executorResults = coroutineScope {
-            executors
-                .map { executor ->
-                    async { executor.execute(appFunctionType) as DeviceStateProviderExecutorResult }
-                }
-                .map { it.await() }
-        }
-
-        val allStates = executorResults.flatMap { it.states }
-        val allHintText = executorResults.mapNotNull { it.hintText }.joinToString(separator = "\n")
-
-        return DeviceStateResponse(perScreenDeviceStates = allStates, deviceLocale = deviceLocale)
+    ): DeviceStateResponse = coroutineScope {
+        executors
+            .map { async { it.execute(appFunctionType) as DeviceStateProviderExecutorResult } }
+            .awaitAll()
+            .flatMap { it.states }
+            .let { DeviceStateResponse(perScreenDeviceStates = it, deviceLocale = deviceLocale) }
     }
 }
 
