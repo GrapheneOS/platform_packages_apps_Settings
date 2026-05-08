@@ -23,7 +23,6 @@ import com.android.settings.R
 import com.android.settings.Settings.AccessibilitySettingsActivity
 import com.android.settings.accessibility.textreading.ui.TextReadingScreenOnAccessibility
 import com.android.settings.core.PreferenceScreenMixin
-import com.android.settings.flags.Flags
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
@@ -75,8 +74,6 @@ open class AccessibilityScreen :
         get() = R.string.menu_key_accessibility
 
     override fun getMetricsCategory() = SettingsEnums.ACCESSIBILITY
-
-    override fun isFlagEnabled(context: Context): Boolean = Flags.catalystAccessibilityScreen()
 
     override fun hasCompleteHierarchy() = false
 
