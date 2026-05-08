@@ -59,145 +59,154 @@ import platform.test.screenshot.matchers.PixelPerfectMatcher
 
 class Injector(step: FingerprintNavigationStep.UiStep) {
 
-  var enrollFlow = Default
-  var fingerprintSensor =
-    FingerprintSensorPropertiesInternal(
-        0 /* sensorId */,
-        SensorProperties.STRENGTH_STRONG,
-        5 /* maxEnrollmentsPerUser */,
-        listOf<ComponentInfoInternal>(),
-        FingerprintSensorProperties.TYPE_REAR,
-        false /* halControlsIllumination */,
-        true /* resetLockoutRequiresHardwareAuthToken */,
-        listOf<SensorLocationInternal>(SensorLocationInternal.DEFAULT),
-      )
-      .toFingerprintSensor()
+    var enrollFlow = Default
+    var fingerprintSensor =
+        FingerprintSensorPropertiesInternal(
+                0 /* sensorId */,
+                SensorProperties.STRENGTH_STRONG,
+                5 /* maxEnrollmentsPerUser */,
+                listOf<ComponentInfoInternal>(),
+                FingerprintSensorProperties.TYPE_REAR,
+                false /* halControlsIllumination */,
+                true /* resetLockoutRequiresHardwareAuthToken */,
+                listOf<SensorLocationInternal>(SensorLocationInternal.DEFAULT),
+            )
+            .toFingerprintSensor()
 
-  var accessibilityInteractor =
-    object : AccessibilityInteractor {
-      override fun isEnabledFlow(scope: CoroutineScope): Flow<Boolean> = flowOf(true)
-      override val isEnabled: Boolean
-        get() = true
-      override fun announce(clazz: Class<*>, announcement: CharSequence?) {}
-       override fun interrupt() {}
-    }
+    var accessibilityInteractor =
+        object : AccessibilityInteractor {
+            override fun isEnabledFlow(scope: CoroutineScope): Flow<Boolean> = flowOf(true)
 
-  var foldStateInteractor =
-    object : FoldStateInteractor {
-      private val _foldState = MutableStateFlow(false)
-      override val isFolded: Flow<Boolean> = _foldState.asStateFlow()
+            override val isEnabled: Boolean
+                get() = true
 
-      override fun onConfigurationChange(newConfig: Configuration) {
-        _foldState.update { false }
-      }
-    }
+            override fun announce(clazz: Class<*>, announcement: CharSequence?) {}
 
-  var orientationInteractor =
-    object : OrientationInteractor {
-      override val orientation: Flow<Int> = flowOf(Configuration.ORIENTATION_LANDSCAPE)
-      override val rotation: Flow<Int> = flowOf(Surface.ROTATION_0)
-      override val rotationFromDefault: Flow<Int> = rotation
-
-      override fun getRotationFromDefault(rotation: Int): Int = rotation
-      override val orientationChanged: Flow<Orientation> = flowOf(Orientation.Portrait)
-    }
-  var gatekeeperViewModel = FingerprintGatekeeperViewModel(fingerprintManagerInteractor)
-
-  val flowViewModel = FingerprintFlowViewModel()
-
-  var navigationViewModel = FingerprintNavigationViewModel(fingerprintManagerInteractor)
-  var fingerprintViewModel =
-    FingerprintEnrollIntroViewModel(
-      navigationViewModel,
-      flowViewModel,
-      fingerprintManagerInteractor,
-    )
-
-  var fingerprintScrollViewModel = FingerprintScrollViewModel()
-  var backgroundViewModel = BackgroundViewModel()
-
-  var fingerprintEnrollViewModel =
-    FingerprintEnrollViewModel(
-      gatekeeperViewModel,
-      navigationViewModel,
-      fingerprintManagerInteractor,
-      fingerprintManagerInteractor,
-    )
-
-  var fingerprintEnrollEnrollingViewModel =
-    FingerprintEnrollEnrollingViewModel(fingerprintEnrollViewModel, backgroundViewModel)
-
-  var rfpsIconTouchViewModel = RFPSIconTouchViewModel()
-  var rfpsViewModel =
-    RFPSViewModel(
-      fingerprintEnrollEnrollingViewModel,
-      navigationViewModel,
-      orientationInteractor,
-      fingerprintManagerInteractor,
-    )
-
-  val fingerprintEnrollConfirmationViewModel =
-    FingerprintEnrollConfirmationViewModel(navigationViewModel, fingerprintManagerInteractor)
-
-  var fingerprintFindSensorViewModel =
-    FingerprintEnrollFindSensorViewModel(
-      navigationViewModel,
-      fingerprintEnrollViewModel,
-      gatekeeperViewModel,
-      backgroundViewModel,
-      flowViewModel,
-      accessibilityInteractor,
-      foldStateInteractor,
-      orientationInteractor,
-      fingerprintManagerInteractor,
-    )
-
-  val factory =
-    object : ViewModelProvider.Factory {
-      @Suppress("UNCHECKED_CAST")
-      override fun <T : ViewModel> create(modelClass: Class<T>): T {
-        return when (modelClass) {
-          FingerprintEnrollIntroViewModel::class.java -> fingerprintViewModel
-          FingerprintScrollViewModel::class.java -> fingerprintScrollViewModel
-          FingerprintNavigationViewModel::class.java -> navigationViewModel
-          FingerprintGatekeeperViewModel::class.java -> gatekeeperViewModel
-          FingerprintEnrollFindSensorViewModel::class.java -> fingerprintFindSensorViewModel
-          FingerprintEnrollViewModel::class.java -> fingerprintEnrollViewModel
-          RFPSViewModel::class.java -> rfpsViewModel
-          BackgroundViewModel::class.java -> backgroundViewModel
-          RFPSIconTouchViewModel::class.java -> rfpsIconTouchViewModel
-          FingerprintEnrollEnrollingViewModel::class.java -> fingerprintEnrollEnrollingViewModel
-          FingerprintEnrollConfirmationViewModel::class.java ->
-            fingerprintEnrollConfirmationViewModel
-          else -> null
+            override fun interrupt() {}
         }
-          as T
-      }
+
+    var foldStateInteractor =
+        object : FoldStateInteractor {
+            private val _foldState = MutableStateFlow(false)
+            override val isFolded: Flow<Boolean> = _foldState.asStateFlow()
+
+            override fun onConfigurationChange(newConfig: Configuration) {
+                _foldState.update { false }
+            }
+        }
+
+    var orientationInteractor =
+        object : OrientationInteractor {
+            override val orientation: Flow<Int> = flowOf(Configuration.ORIENTATION_LANDSCAPE)
+            override val rotation: Flow<Int> = flowOf(Surface.ROTATION_0)
+            override val rotationFromDefault: Flow<Int> = rotation
+
+            override fun getRotationFromDefault(rotation: Int): Int = rotation
+
+            override val orientationChanged: Flow<Orientation> = flowOf(Orientation.Portrait)
+        }
+    var gatekeeperViewModel = FingerprintGatekeeperViewModel(fingerprintManagerInteractor)
+
+    val flowViewModel = FingerprintFlowViewModel()
+
+    var navigationViewModel = FingerprintNavigationViewModel(fingerprintManagerInteractor)
+    var fingerprintViewModel =
+        FingerprintEnrollIntroViewModel(
+            navigationViewModel,
+            flowViewModel,
+            fingerprintManagerInteractor,
+        )
+
+    var fingerprintScrollViewModel = FingerprintScrollViewModel()
+    var backgroundViewModel = BackgroundViewModel()
+
+    var fingerprintEnrollViewModel =
+        FingerprintEnrollViewModel(
+            gatekeeperViewModel,
+            navigationViewModel,
+            fingerprintManagerInteractor,
+            fingerprintManagerInteractor,
+        )
+
+    var fingerprintEnrollEnrollingViewModel =
+        FingerprintEnrollEnrollingViewModel(fingerprintEnrollViewModel, backgroundViewModel)
+
+    var rfpsIconTouchViewModel = RFPSIconTouchViewModel()
+    var rfpsViewModel =
+        RFPSViewModel(
+            fingerprintEnrollEnrollingViewModel,
+            navigationViewModel,
+            orientationInteractor,
+            fingerprintManagerInteractor,
+        )
+
+    val fingerprintEnrollConfirmationViewModel =
+        FingerprintEnrollConfirmationViewModel(navigationViewModel, fingerprintManagerInteractor)
+
+    var fingerprintFindSensorViewModel =
+        FingerprintEnrollFindSensorViewModel(
+            navigationViewModel,
+            fingerprintEnrollViewModel,
+            gatekeeperViewModel,
+            backgroundViewModel,
+            flowViewModel,
+            accessibilityInteractor,
+            foldStateInteractor,
+            orientationInteractor,
+            fingerprintManagerInteractor,
+        )
+
+    val factory =
+        object : ViewModelProvider.Factory {
+            @Suppress("UNCHECKED_CAST")
+            override fun <T : ViewModel> create(modelClass: Class<T>): T {
+                return when (modelClass) {
+                    FingerprintEnrollIntroViewModel::class.java -> fingerprintViewModel
+                    FingerprintScrollViewModel::class.java -> fingerprintScrollViewModel
+                    FingerprintNavigationViewModel::class.java -> navigationViewModel
+                    FingerprintGatekeeperViewModel::class.java -> gatekeeperViewModel
+                    FingerprintEnrollFindSensorViewModel::class.java ->
+                        fingerprintFindSensorViewModel
+                    FingerprintEnrollViewModel::class.java -> fingerprintEnrollViewModel
+                    RFPSViewModel::class.java -> rfpsViewModel
+                    BackgroundViewModel::class.java -> backgroundViewModel
+                    RFPSIconTouchViewModel::class.java -> rfpsIconTouchViewModel
+                    FingerprintEnrollEnrollingViewModel::class.java ->
+                        fingerprintEnrollEnrollingViewModel
+                    FingerprintEnrollConfirmationViewModel::class.java ->
+                        fingerprintEnrollConfirmationViewModel
+                    else -> null
+                }
+                    as T
+            }
+        }
+
+    init {
+        fingerprintEnrollViewModel.sensorTypeCached = fingerprintSensor.sensorType
+        gatekeeperViewModel.onConfirmDevice(true, 100L)
+        navigationViewModel.updateFingerprintFlow(enrollFlow)
+        navigationViewModel.hasConfirmedDeviceCredential(true)
+        flowViewModel.updateFlowType(enrollFlow)
     }
 
-  init {
-    fingerprintEnrollViewModel.sensorTypeCached = fingerprintSensor.sensorType
-    gatekeeperViewModel.onConfirmDevice(true, 100L)
-    navigationViewModel.updateFingerprintFlow(enrollFlow)
-    navigationViewModel.hasConfirmedDeviceCredential(true)
-    flowViewModel.updateFlowType(enrollFlow)
-  }
+    companion object {
+        private val Phone =
+            DisplaySpec("phone", naturalWidth = 1080, naturalHeight = 2340, densityDpi = 420)
+        private const val screenshotPath = "/settings_screenshots"
+        val fingerprintManagerInteractor = FakeFingerprintManagerInteractor()
 
-  companion object {
-    private val Phone = DisplaySpec("phone", width = 1080, height = 2340, densityDpi = 420)
-    private const val screenshotPath = "/settings_screenshots"
-    val fingerprintManagerInteractor = FakeFingerprintManagerInteractor()
-
-    fun BiometricFragmentScreenShotRule() =
-      FragmentScreenshotTestRule(
-        DeviceEmulationSpec.forDisplays(Phone).first(),
-        GoldenPathManager(
-          InstrumentationRegistry.getInstrumentation().context,
-          InstrumentationRegistry.getInstrumentation().targetContext.filesDir.absolutePath +
-            screenshotPath,
-        ),
-        PixelPerfectMatcher(),
-        true,
-      )
-  }
+        fun BiometricFragmentScreenShotRule() =
+            FragmentScreenshotTestRule(
+                DeviceEmulationSpec.forDisplays(Phone).first(),
+                GoldenPathManager(
+                    InstrumentationRegistry.getInstrumentation().context,
+                    InstrumentationRegistry.getInstrumentation()
+                        .targetContext
+                        .filesDir
+                        .absolutePath + screenshotPath,
+                ),
+                PixelPerfectMatcher(),
+                true,
+            )
+    }
 }
