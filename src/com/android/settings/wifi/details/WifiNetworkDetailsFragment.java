@@ -242,6 +242,7 @@ public class WifiNetworkDetailsFragment extends RestrictedDashboardFragment impl
             item.setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS);
             if (WifiUtils.isWifiMultiuserEnabled()
                     && !mWifiDetailPreferenceController2.canModifyNetwork()) {
+                item.setEnabled(false);
                 item.setTooltipText(
                         getContext().getString(R.string.edit_wifi_network_non_owner_message));
             }
