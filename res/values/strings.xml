@@ -8472,8 +8472,6 @@
     <string name="help_url_apps_and_notifications" translatable="false"></string>
     <string name="help_url_night_display" translatable="false"></string>
     <string name="help_url_dark_theme" translatable="false"></string>
-    <!-- Help URL, Expanded Dark Theme [DO NOT TRANSLATE] -->
-    <string name="help_url_dark_theme_link" translatable="false"></string>
     <string name="help_url_screen_saver" translatable="false"></string>
     <string name="help_url_pickup_gesture" translatable="false"></string>
     <string name="help_url_storage_dashboard" translatable="false"></string>
@@ -8483,15 +8481,6 @@
     <string name="help_url_screen_pinning" translatable="false"></string>
     <string name="help_url_user_and_account_dashboard" translatable="false"></string>
     <string name="help_url_accessibility_shortcut" translatable="false"></string>
-    <string name="help_url_magnification" translatable="false"></string>
-    <string name="help_url_color_correction" translatable="false"></string>
-    <string name="help_url_autoclick" translatable="false"></string>
-    <!-- Help URL, Accessibility caption preferences [DO NOT TRANSLATE] -->
-    <string name="help_url_caption" translatable="false"></string>
-    <!-- Help URL, Accessibility Timeout [DO NOT TRANSLATE] -->
-    <string name="help_url_timeout" translatable="false"></string>
-    <!-- Help URL, Accessibility Color Inversion [DO NOT TRANSLATE] -->
-    <string name="help_url_color_inversion" translatable="false"></string>
     <!-- Help URL, Accessibility Flash Notification [DO NOT TRANSLATE] -->
     <string name="help_url_flash_notifications" translatable="false"></string>
     <string name="help_url_system_dashboard" translatable="false"></string>
