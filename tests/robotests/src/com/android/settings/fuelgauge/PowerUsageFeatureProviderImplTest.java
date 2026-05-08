@@ -169,7 +169,10 @@ public class PowerUsageFeatureProviderImplTest {
     public void getBatteryAdvanceInfoController_returnNull() {
         BatteryAdvanceInfoController controller =
                 mPowerFeatureProvider.getBatteryAdvanceInfoController(
-                        mContext, /* lifecycle= */ null, /* fragment= */ null);
+                        mContext,
+                        /* lifecycle= */ null,
+                        /* fragment= */ null,
+                        /* callback= */ null);
 
         assertThat(controller).isNull();
     }

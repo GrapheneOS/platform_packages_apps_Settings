@@ -133,7 +133,10 @@ public interface PowerUsageFeatureProvider {
     /** Returns the battery advance info controller */
     @Nullable
     BatteryAdvanceInfoController getBatteryAdvanceInfoController(
-            Context context, Lifecycle lifecycle, InstrumentedPreferenceFragment fragment);
+            Context context,
+            Lifecycle lifecycle,
+            InstrumentedPreferenceFragment fragment,
+            BatteryAdvanceInfoController.BatteryAdvanceInfoCallback callback);
 
     /** Checks whether smart battery feature is supported in this device */
     boolean isSmartBatterySupported();

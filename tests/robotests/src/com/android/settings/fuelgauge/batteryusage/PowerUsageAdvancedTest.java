@@ -106,7 +106,7 @@ public final class PowerUsageAdvancedTest {
     @Test
     public void createPreferenceControllers_containsBatteryAdvanceInfoController() {
         when(mFeatureFactory.powerUsageFeatureProvider
-                .getBatteryAdvanceInfoController(any(), any(), any()))
+                .getBatteryAdvanceInfoController(any(), any(), any(), any()))
                 .thenReturn(mBatteryAdvanceInfoController);
         List<AbstractPreferenceController> controllers =
                 mPowerUsageAdvanced.createPreferenceControllers(mContext);
@@ -162,12 +162,11 @@ public final class PowerUsageAdvancedTest {
         mPowerUsageAdvanced.onBatteryLevelDataUpdate(levelCache);
         ShadowLooper.idleMainLooper();
         assertThat(mPowerUsageAdvanced.mBatteryLevelData.get()).isEqualTo(levelCache);
-        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache).isNull();
-        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNotNull();
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache.get()).isEqualTo(mapCache);
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNull();
 
         order.verify(mPowerUsageAdvanced).onBatteryDiffDataMapUpdate(any());
         order.verify(mPowerUsageAdvanced).onBatteryLevelDataUpdate(any());
-        order.verify(mPowerUsageAdvanced).onBatteryDiffDataMapUpdate(any());
     }
 
     @Test

@@ -24,6 +24,13 @@ open class BatteryAdvanceInfoController(
     val context: Context
 ) : BasePreferenceController(context, PREFERENCE_KEY) {
 
+    /**
+     * Callback interface for when the advance info is initialized.
+     */
+    interface BatteryAdvanceInfoCallback {
+        fun onInitialized()
+    }
+
     override fun getAvailabilityStatus() = CONDITIONALLY_UNAVAILABLE
 
     /**
@@ -39,6 +46,23 @@ open class BatteryAdvanceInfoController(
         selectedDailyIndex: Int,
         slotUpdateSource: Int,
         description: String?) {}
+
+    /**
+     * Notify the controller that the battery chart is refreshed.
+     */
+    open fun onBatteryChartRefreshed() {}
+
+    /**
+     * Update the battery chart layout status.
+     */
+    open fun updateBatteryChartLayoutStatus(onInitialized: Boolean) {}
+
+    /**
+     * Check if all layouts are loaded.
+     *
+     * @return true when all layouts are loaded.
+     */
+    open fun isAllLayoutLoaded() : Boolean = true
 
     private companion object {
         const val PREFERENCE_KEY = "battery_advance_info_category"

@@ -226,7 +226,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
         mOnSelectedIndexUpdatedListener = listener;
     }
 
-    void onBatteryLevelDataUpdate(final BatteryLevelData batteryLevelData) {
+    void onBatteryLevelDataUpdate(@Nullable final BatteryLevelData batteryLevelData) {
         Log.d(TAG, "onBatteryLevelDataUpdate: " + batteryLevelData);
         mMetricsFeatureProvider.action(
                 mPrefContext,
