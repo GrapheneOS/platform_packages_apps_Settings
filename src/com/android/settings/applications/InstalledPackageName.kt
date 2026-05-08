@@ -23,11 +23,11 @@ import android.os.Build
 import android.os.UserHandle
 import androidx.annotation.RequiresApi
 import com.android.settingslib.metadata.R
+import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
+import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.types.EType
-import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.unsafe
-import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.spaprivileged.model.app.AppListRepository
 import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 
@@ -45,7 +45,7 @@ import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 // callers.
 open class InstalledPackageName(
     private val heldPermissions: Array<String>? = null,
-    private val excludeSystemApps: Boolean = true
+    private val excludeSystemApps: Boolean = true,
 ) : DirectFiniteOptionsType<String> {
 
     override val externalType: EType<String> = EType.String
@@ -62,36 +62,38 @@ open class InstalledPackageName(
     }
 
     @RequiresApi(Build.VERSION_CODES.TIRAMISU)
-    override suspend fun getOptions(context: Context): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
+    override suspend fun getOptions(
+        context: Context
+    ): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
         val pm = context.packageManager
+        val userId = UserHandle.myUserId()
         val repository: AppListRepository = AppListRepositoryImpl(context)
 
-        var appList: List<ApplicationInfo> = repository.loadAndMaybeExcludeSystemApps(
-            UserHandle.myUserId(),
-            this.excludeSystemApps
-        )
+        var appList: List<ApplicationInfo> =
+            repository.loadAndMaybeExcludeSystemApps(userId, this.excludeSystemApps)
 
         if (heldPermissions != null) {
-            appList = appList.filter { appInfo ->
-                try {
-                    val packageInfo =
-                        pm.getPackageInfo(appInfo.packageName, PackageManager.GET_PERMISSIONS)
+            val packageInfoMap =
+                pm.getInstalledPackagesAsUser(
+                        PackageManager.PackageInfoFlags.of(PackageManager.GET_PERMISSIONS.toLong()),
+                        userId,
+                    )
+                    .associateBy { it.packageName }
+
+            appList =
+                appList.filter { appInfo ->
+                    val packageInfo = packageInfoMap[appInfo.packageName] ?: return@filter false
                     packageInfo.requestedPermissions?.let { requestedPermissions ->
                         heldPermissions.all { requiredPerm ->
-                            requestedPermissions.contains(
-                                requiredPerm
-                            )
+                            requestedPermissions.contains(requiredPerm)
                         }
                     } ?: false
-                } catch (_: PackageManager.NameNotFoundException) {
-                    false
                 }
-            }
         }
 
         return appList.map { appInfo ->
-            appInfo.packageName.safe() to (appInfo.loadLabel(pm)?.toString()?.unsafe()
-                ?: appInfo.packageName.safe())
+            appInfo.packageName.safe() to
+                (appInfo.loadLabel(pm)?.toString()?.unsafe() ?: appInfo.packageName.safe())
         }
     }
 
