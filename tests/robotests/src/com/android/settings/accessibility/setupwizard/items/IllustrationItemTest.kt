@@ -119,6 +119,9 @@ class IllustrationItemTest {
     @Test
     fun onBindView_isLottieAnimationButNoDescription_setsDefaultContentDescription() {
         val imageUri = Uri.parse("content://test/lottie.json")
+        val contentResolver = shadowOf(context.contentResolver)
+        val validLottieJson = "{}".toByteArray()
+        contentResolver.registerInputStream(imageUri, ByteArrayInputStream(validLottieJson))
         val rootView =
             setupMockLottieAnimationView<AnimationDrawable>(
                 context,
@@ -140,6 +143,9 @@ class IllustrationItemTest {
     @Test
     fun onBindView_updatesAccessibilityActions() {
         val imageUri = Uri.parse("content://test/lottie.json")
+        val contentResolver = shadowOf(context.contentResolver)
+        val validLottieJson = "{}".toByteArray()
+        contentResolver.registerInputStream(imageUri, ByteArrayInputStream(validLottieJson))
         val rootView =
             setupMockLottieAnimationView<AnimationDrawable>(
                 context,
@@ -291,6 +297,9 @@ class IllustrationItemTest {
     @Test
     fun handleImageWithAnimation_withLottieRes_setsIsLottieAnimationTrue() {
         val imageUri = Uri.parse("content://test/lottie.json")
+        val contentResolver = shadowOf(context.contentResolver)
+        val validLottieJson = "{}".toByteArray()
+        contentResolver.registerInputStream(imageUri, ByteArrayInputStream(validLottieJson))
         val rootView =
             setupMockLottieAnimationView<AnimationDrawable>(
                 context,
