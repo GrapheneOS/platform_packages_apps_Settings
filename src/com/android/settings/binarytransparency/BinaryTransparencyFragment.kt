@@ -31,8 +31,6 @@ import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInf
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settingslib.widget.FooterPreference
 import com.google.gson.Gson
-import java.net.HttpURLConnection
-import java.net.URL
 import java.security.cert.X509Certificate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -52,10 +50,8 @@ class BinaryTransparencyFragment() : DashboardFragment() {
     override fun onAttach(context: Context) {
         super.onAttach(context)
 
-        lifecycleScope.launch {
-            setFooterPreference()
-            generateAndValidateKeyAttestationCertificate()
-        }
+        lifecycleScope.launch { setFooterPreference() }
+        lifecycleScope.launch { generateAndValidateKeyAttestationCertificate() }
     }
 
     private suspend fun setFooterPreference() {
@@ -165,16 +161,19 @@ class BinaryTransparencyFragment() : DashboardFragment() {
                 expandableInformation[CERTIFIED_BUILD_KEY] =
                     mapping["certifiedBuild"] == "APPROVED_BUILD"
             }
+        } else {
+            Log.e(TAG, "Server returned empty response")
+            showAlertDialogAndTerminateActivity(
+                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_network_error,
+            )
+            return emptyMap()
         }
 
         return buildInformation
     }
 
-    private suspend fun getBuildInformationFromNetwork(vbmetaDigest: String?): String {
-        if (vbmetaDigest == null) {
-            Log.e(TAG, "vbmetaDigest is null")
-            return ""
-        }
+    private fun getBuildInformationFromNetwork(vbmetaDigest: String): String {
         val url =
             Uri.parse(BINARY_TRANSPARENCY_API_URL)
                 .buildUpon()
@@ -182,25 +181,7 @@ class BinaryTransparencyFragment() : DashboardFragment() {
                 .appendPath(vbmetaDigest)
                 .build()
         Log.i(TAG, "url: $url")
-        return readFromNetwork(url.toString())
-    }
-
-    private suspend fun readFromNetwork(url: String): String {
-        val connection = URL(url).openConnection() as HttpURLConnection
-        connection.connectTimeout = 2000
-        connection.readTimeout = 2000
-        connection.requestMethod = "GET"
-        connection.connect()
-        return if (connection.responseCode == HttpURLConnection.HTTP_OK) {
-            connection.inputStream.bufferedReader().use { it.readText() }
-        } else {
-            Log.e(TAG, "Service failed to return OK, response code: ${connection.responseCode}")
-            showAlertDialogAndTerminateActivity(
-                R.string.abt_error_dialog_title,
-                R.string.abt_error_dialog_server_error,
-            )
-            ""
-        }
+        return NetworkUtils.readFromNetwork(url.toString())
     }
 
     private suspend fun displayBuildInformation(
@@ -256,7 +237,6 @@ class BinaryTransparencyFragment() : DashboardFragment() {
 
     companion object {
         private const val TAG = "BinaryTransparencyFragment"
-        private const val VERIFIER_WEB_SERVICE_URL = ""
         private const val BINARY_TRANSPARENCY_API_URL =
             "https://androidbinarytransparency.googleapis.com"
         private const val BINARY_TRANSPARENCY_API_PATH = "v1:fetchBuildInformation/vbmeta"
