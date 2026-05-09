@@ -93,6 +93,15 @@ class LongPressTimeoutPreferenceTest {
     }
 
     @Test
+    fun getSummary_withUnknownValue_returnsNull() {
+        setTimeout(999) // Unknown value
+
+        val summary = preference.getSummary(context)
+
+        assertThat(summary).isNull()
+    }
+
+    @Test
     fun valueType() {
         assertThat(preference.valueType).isEqualTo(Int::class.javaObjectType)
     }

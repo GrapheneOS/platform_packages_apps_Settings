@@ -28,8 +28,8 @@ import com.android.settingslib.metadata.DiscreteIntValue
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
-import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.preference.PreferenceBinding
 
 /**
@@ -91,7 +91,7 @@ class LongPressTimeoutPreference(context: Context) :
 
     override fun getSummary(context: Context): CharSequence? {
         val timeoutValue = storage(context).getInt(KEY) ?: DEFAULT_LONG_PRESS_TIMEOUT
-        val summaryResId = timeOutValueToTitleResId[timeoutValue] ?: 0
+        val summaryResId = timeOutValueToTitleResId[timeoutValue] ?: return null
         return context.getString(summaryResId)
     }
 
