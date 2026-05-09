@@ -465,8 +465,11 @@ class ConfirmSupervisionCredentialsActivityTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
-    fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResultCode() {
+    @DisableFlags(
+        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    fun onCreate_noSupervisingCredential_legacySessionController_multipleApprovalMethods_showsChooserAndHandlesResultCode() {
         setupDefaultMocks(isDeviceSecure = false)
         val resolveInfo1 =
             createApprovalResolveInfo("com.example.approval", "ApprovalActivity1", "method B")
@@ -526,7 +529,124 @@ class ConfirmSupervisionCredentialsActivityTest {
     @Test
     @EnableFlags(
         Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    @DisableFlags(Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA)
+    fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResultCode() {
+        setupDefaultMocks(isDeviceSecure = false)
+        val resolveInfo1 =
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity1", "method B")
+        val resolveInfo2 =
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity2", "method A")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(resolveInfo1, resolveInfo2))
+
+        mActivityController.setup()
+
+        assertThat(mActivity.isFinishing).isFalse()
+        val dialog = mActivity.supportFragmentManager.findFragmentByTag("ApprovalMethodChooser")
+        assertThat(dialog).isInstanceOf(ApprovalMethodChooserDialogFragment::class.java)
+        assertThat(dialog?.isAdded).isTrue()
+
+        // Verify the options are sorted alphabetically by label.
+        val container =
+            dialog?.view?.findViewById<LinearLayout>(R.id.supervision_approval_methods_container)
+        assertThat(container?.childCount).isEqualTo(2)
+
+        val firstItemLabel =
+            container?.getChildAt(0)?.findViewById<TextView>(R.id.supervision_approval_method_label)
+        val secondItemLabel =
+            container?.getChildAt(1)?.findViewById<TextView>(R.id.supervision_approval_method_label)
+
+        assertThat(firstItemLabel?.text).isEqualTo("method A")
+        assertThat(secondItemLabel?.text).isEqualTo("method B")
+
+        // Verify that a successful result is forwarded correctly.
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        val resultBundle =
+            Bundle().apply {
+                putInt(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_CODE,
+                    Activity.RESULT_OK,
+                )
+                putParcelable(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_DATA,
+                    resultData,
+                )
+            }
+        setupDashboardAsRunningTask()
+        mActivity.supportFragmentManager.setFragmentResult(
+            ApprovalMethodChooserDialogFragment.REQUEST_KEY_APPROVAL_RESULT,
+            resultBundle,
+        )
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNull()
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
         Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
+    )
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onCreate_noSupervisingCredential_legacySession_multipleApprovalMethods_showsChooserAndHandlesResultCodeAndData() {
+        setupDefaultMocks(isDeviceSecure = false)
+        val resolveInfo1 =
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity1", "method 1")
+        val resolveInfo2 =
+            createApprovalResolveInfo("com.example.approval", "ApprovalActivity2", "method 2")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(resolveInfo1, resolveInfo2))
+
+        mActivityController.setup()
+
+        assertThat(mActivity.isFinishing).isFalse()
+        val dialog = mActivity.supportFragmentManager.findFragmentByTag("ApprovalMethodChooser")
+        assertThat(dialog).isInstanceOf(ApprovalMethodChooserDialogFragment::class.java)
+        assertThat(dialog?.isAdded).isTrue()
+
+        val extraKey = "result_extra_key"
+        val extraValue = "result_extra_value"
+        val resultData = Intent().apply { putExtra(extraKey, extraValue) }
+        val resultBundle =
+            Bundle().apply {
+                putInt(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_CODE,
+                    Activity.RESULT_OK,
+                )
+                putParcelable(
+                    ApprovalMethodChooserDialogFragment.BUNDLE_KEY_RESULT_DATA,
+                    resultData,
+                )
+            }
+        setupDashboardAsRunningTask()
+        mActivity.supportFragmentManager.setFragmentResult(
+            ApprovalMethodChooserDialogFragment.REQUEST_KEY_APPROVAL_RESULT,
+            resultBundle,
+        )
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+        assertThat(shadowActivity.resultIntent).isNotNull()
+        assertThat(shadowActivity.resultIntent.getStringExtra(extraKey)).isEqualTo(extraValue)
+        assertThat(SupervisionAuthController.getInstance(context).isSessionActive(mActivity.taskId))
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_FORWARD_ALTERNATIVE_APPROVAL_ACTIVITIES_RESULT_DATA,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
     )
     fun onCreate_noSupervisingCredential_multipleApprovalMethods_showsChooserAndHandlesResultCodeAndData() {
         setupDefaultMocks(isDeviceSecure = false)
@@ -568,7 +688,10 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
         assertThat(shadowActivity.resultIntent).isNotNull()
         assertThat(shadowActivity.resultIntent.getStringExtra(extraKey)).isEqualTo(extraValue)
-        assertThat(SupervisionAuthController.getInstance(context).isSessionActive(mActivity.taskId))
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
             .isTrue()
     }
 
@@ -807,10 +930,11 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(fallbackOptions).isNotNull()
         assertThat(fallbackOptions).hasSize(1)
 
-        val forgotPinOption = fallbackOptions.find {
-            it.getText().toString() ==
-                mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
-        }
+        val forgotPinOption =
+            fallbackOptions.find {
+                it.getText().toString() ==
+                    mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
+            }
         assertThat(forgotPinOption).isNotNull()
         assertThat(forgotPinOption!!.getIconType()).isEqualTo(BiometricManager.ICON_TYPE_ACCOUNT)
 
@@ -841,10 +965,11 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(fallbackOptions).isNotNull()
         assertThat(fallbackOptions).hasSize(1)
 
-        val forgotPinOption = fallbackOptions.find {
-            it.getText().toString() ==
-                mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
-        }
+        val forgotPinOption =
+            fallbackOptions.find {
+                it.getText().toString() ==
+                    mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
+            }
         assertThat(forgotPinOption).isNotNull()
         assertThat(forgotPinOption!!.getIconType()).isEqualTo(BiometricManager.ICON_TYPE_RESET)
 
