@@ -317,7 +317,7 @@ public class PowerUsageAdvanced extends PowerUsageBase {
     }
 
     private void showBatterySlotChart() {
-        if (mBatteryAdvanceInfoController == null || mBatteryLevelData == null) {
+        if (mBatteryChartPreferenceController == null || mBatteryLevelData == null) {
             return;
         }
 
