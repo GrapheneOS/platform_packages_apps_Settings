@@ -18,10 +18,31 @@
     <!-- Help article URL for private DNS -->
     <string name="help_uri_private_dns" translatable="false" product="default"></string>
     <string name="help_uri_private_dns" translatable="false" product="desktop">https://support.google.com/android?p=laptop_advanced_network</string>
+    <!-- Help article URL for a11y color correction [DO NOT TRANSLATE] -->
+    <string name="help_url_color_correction" translatable="false" product="default"></string>
+    <string name="help_url_color_correction" translatable="false" product="desktop">https://support.google.com/android?p=laptop_color_correction</string>
+    <!-- Help URL, Accessibility Color Inversion [DO NOT TRANSLATE] -->
+    <string name="help_url_color_inversion" translatable="false" product="default"></string>
+    <string name="help_url_color_inversion" translatable="false" product="desktop">https://support.google.com/android?p=laptop_color_inversion</string>
+    <!-- Help URL, Expanded Dark Theme [DO NOT TRANSLATE] -->
+    <string name="help_url_dark_theme_link" translatable="false" product="default"></string>
+    <string name="help_url_dark_theme_link" translatable="false" product="desktop">https://support.google.com/android?p=laptop_dark_theme</string>
+    <!-- Help URL, Accessibility magnification [DO NOT TRANSLATE] -->
+    <string name="help_url_magnification" translatable="false" product="default"></string>
+    <string name="help_url_magnification" translatable="false" product="desktop">https://support.google.com/android?p=laptop_magnification</string>
+    <!-- Help URL, Accessibility Timeout [DO NOT TRANSLATE] -->
+    <string name="help_url_timeout" translatable="false" product="default"></string>
+    <string name="help_url_timeout" translatable="false" product="desktop">https://support.google.com/android?p=laptop_timing_controls</string>
+    <!-- Help URL, Accessibility autoclick [DO NOT TRANSLATE] -->
+    <string name="help_url_autoclick" translatable="false" product="default"></string>
+    <string name="help_url_autoclick" translatable="false" product="desktop">https://support.google.com/android?p=laptop_autoclick</string>
+    <!-- Help URL, Accessibility caption preferences [DO NOT TRANSLATE] -->
+    <string name="help_url_caption" translatable="false" product="default"></string>
+    <string name="help_url_caption" translatable="false" product="desktop">https://support.google.com/android?p=laptop_caption_preferences</string>
+
     <!-- Support link for the regional preference page. [CHAR LIMIT=NONE]-->
     <string name="regional_pref_footer_learn_more_link" translatable="false" product="default">https://support.google.com/android?p=regional_preferences</string>
     <string name="regional_pref_footer_learn_more_link" translatable="false" product="desktop">https://support.google.com/android?p=laptop_language</string>
-
     <!-- Location settings footer link to support page [CHAR LIMIT=NONE] -->
     <string name="location_settings_footer_learn_more_link" translatable="false" product="default">https://support.google.com/android/answer/3467281</string>
     <string name="location_settings_footer_learn_more_link" translatable="false" product="desktop">https://support.google.com/android?p=laptop_location</string>
