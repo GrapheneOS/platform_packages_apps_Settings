@@ -26,6 +26,8 @@ import android.icu.text.ListFormatter
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.data.AccessibilityRepository
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
@@ -73,10 +75,69 @@ class AccessibilityShortcutUtilsTest {
     }
 
     @Test
+    fun getTitlesForShortcutTargets_magnificationFeature_returnsSpecificTitle() {
+        val feature = MAGNIFICATION_COMPONENT_NAME.flattenToString()
+        val expectedTitle =
+            context.getString(R.string.accessibility_screen_magnification_shortcut_title)
+
+        val result = AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, setOf(feature))
+
+        assertThat(result.first).isEqualTo(expectedTitle)
+        assertThat(result.second).isNull()
+    }
+
+    @Test
+    fun getTitlesForShortcutTargets_multipleTargetsIncludingMagnification_returnsCorrectSubtitle() {
+        val feature1 = MAGNIFICATION_COMPONENT_NAME.flattenToString()
+        val expectedLabel1 = context.getString(R.string.accessibility_screen_magnification_title)
+
+        val feature2 = COLOR_INVERSION_COMPONENT_NAME.flattenToString()
+        val expectedLabel2 =
+            context.getString(R.string.accessibility_display_inversion_preference_title)
+
+        val result =
+            AccessibilityShortcutUtils.getTitlesForShortcutTargets(
+                context,
+                setOf(feature1, feature2),
+            )
+
+        val expectedSubtitle =
+            context.getString(
+                R.string.accessibility_shortcut_edit_screen_prompt,
+                ListFormatter.getInstance().format(listOf(expectedLabel1, expectedLabel2)),
+            )
+        assertThat(result.first)
+            .isEqualTo(context.getString(R.string.accessibility_shortcut_edit_screen_title))
+        assertThat(result.second).isEqualTo(expectedSubtitle)
+    }
+
+    @Test
     fun getTitlesForShortcutTargets_frameworkFeature_returnsCorrectTitle() {
         val feature = COLOR_INVERSION_COMPONENT_NAME.flattenToString()
-        val expectedLabel =
-            context.getString(R.string.accessibility_display_inversion_preference_title)
+        val expectedTitle =
+            context.getString(R.string.accessibility_display_inversion_shortcut_title)
+
+        val result = AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, setOf(feature))
+
+        assertThat(result.first).isEqualTo(expectedTitle)
+        assertThat(result.second).isNull()
+    }
+
+    @Test
+    fun getTitlesForShortcutTargets_daltonizerFeature_returnsSpecificTitle() {
+        val feature = DALTONIZER_COMPONENT_NAME.flattenToString()
+        val expectedTitle = context.getString(R.string.accessibility_daltonizer_shortcut_title)
+
+        val result = AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, setOf(feature))
+
+        assertThat(result.first).isEqualTo(expectedTitle)
+        assertThat(result.second).isNull()
+    }
+
+    @Test
+    fun getTitlesForShortcutTargets_a11yServiceFeature_returnCorrectTitle() {
+        val feature = A11Y_SERVICE_COMPONENT.flattenToString()
+        val expectedLabel = A11Y_SERVICE_COMPONENT.shortClassName
 
         val result = AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, setOf(feature))
 
@@ -86,9 +147,9 @@ class AccessibilityShortcutUtilsTest {
     }
 
     @Test
-    fun getTitlesForShortcutTargets_a11yServiceFeature_returnCorrectTitle() {
-        val feature = A11Y_SERVICE_COMPONENT.flattenToString()
-        val expectedLabel = A11Y_SERVICE_COMPONENT.shortClassName
+    fun getTitlesForShortcutTargets_a11yActivityFeature_returnCorrectTitle() {
+        val feature = A11Y_ACTIVITY_COMPONENT.flattenToString()
+        val expectedLabel = DEFAULT_LABEL
 
         val result = AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, setOf(feature))
 

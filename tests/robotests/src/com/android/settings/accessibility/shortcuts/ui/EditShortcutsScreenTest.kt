@@ -33,8 +33,8 @@ import com.android.settings.R
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.extensions.getFeatureName
 import com.android.settings.accessibility.extensions.toParameterString
+import com.android.settings.accessibility.shortcuts.AccessibilityShortcutUtils
 import com.android.settings.accessibility.shortcuts.EditShortcutsPreferenceFragment
-import com.android.settings.accessibility.shortcuts.ui.EditShortcutsScreen.Companion.FEATURE_SHORTCUT_TITLE_MAP
 import com.android.settings.testutils.AccessibilityTestUtils
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.android.settingslib.metadata.CatalystFlagProvider
@@ -116,7 +116,7 @@ class EditShortcutsScreenTest {
         // store in the internal class that can't be accessed with the parameterized test where its
         // initialized before the Robolectric test environment are setup. Hence it can't access
         // internal hidden fields. You'll see NoClassDefFoundError.
-        for (entry in FEATURE_SHORTCUT_TITLE_MAP) {
+        for (entry in AccessibilityShortcutUtils.FRAMEWORK_FEATURE_SHORTCUT_TITLE_MAP) {
             assertEditShortcutScreenTitleForSingleFeature(
                 target = entry.key,
                 expectedTitle = appContext.getString(entry.value),
