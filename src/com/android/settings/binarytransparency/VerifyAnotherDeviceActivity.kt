@@ -17,7 +17,7 @@
 package com.android.settings.binarytransparency
 
 import android.os.Bundle
-import android.util.Log
+import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.SetupWizardUtils
@@ -25,6 +25,14 @@ import com.google.android.setupdesign.util.ThemeHelper
 
 /** Activity for verifying the device with another device. */
 class VerifyAnotherDeviceActivity : FragmentActivity() {
+
+    enum class Step {
+        PRE_REQS,
+        SHOW_WEB_ADDRESS,
+        SCAN_QR_CODE,
+        PROCESSING,
+        RESULT,
+    }
 
     var scannedInformation: String = ""
     var buildInformation: Map<AttestationUtils.AttestedBuildInformation, String?> = emptyMap()
@@ -39,7 +47,7 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
         super.onCreate(savedInstanceState)
 
         if (savedInstanceState == null) {
-            val fragment = VerifyAnotherDeviceStep1Fragment()
+            val fragment = createFragment(Step.PRE_REQS)
             supportFragmentManager
                 .beginTransaction()
                 .replace(android.R.id.content, fragment)
@@ -47,34 +55,26 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
         }
     }
 
-    fun showStep(step: Int) {
-        val fragment =
-            when (step) {
-                PRE_REQS -> VerifyAnotherDeviceStep1Fragment()
-                SHOW_WEB_ADDRESS -> VerifyAnotherDeviceStep2Fragment()
-                SCAN_QR_CODE -> VerifyAnotherDeviceStep3Fragment()
-                PROCESSING -> VerifyAnotherDeviceStep4Fragment()
-                RESULT -> VerifyAnotherDeviceStep5Fragment()
-                else -> {
-                    Log.e(TAG, "Unknown step: $step")
-                    finish()
-                    return
-                }
-            }
+    fun showStep(step: Step) {
         supportFragmentManager
             .beginTransaction()
-            .replace(android.R.id.content, fragment)
+            .replace(android.R.id.content, createFragment(step))
             .addToBackStack(null)
             .commit()
     }
 
+    fun createFragment(step: Step): Fragment {
+        return when (step) {
+            Step.PRE_REQS -> VerifyAnotherDeviceStep1Fragment()
+            Step.SHOW_WEB_ADDRESS -> VerifyAnotherDeviceStep2Fragment()
+            Step.SCAN_QR_CODE -> VerifyAnotherDeviceStep3Fragment()
+            Step.PROCESSING -> VerifyAnotherDeviceStep4Fragment()
+            Step.RESULT -> VerifyAnotherDeviceStep5Fragment()
+        }
+    }
+
     companion object {
         private const val TAG = "VerifyAnotherDeviceActivity"
-        const val PRE_REQS = 1
-        const val SHOW_WEB_ADDRESS = 2
-        const val SCAN_QR_CODE = 3
-        const val PROCESSING = 4
-        const val RESULT = 5
 
         // TODO(b/480983004) - Update the URL to the prod URL once it is available.
         const val WEB_APP_URL = "https://abt-webapp-186767687372.us-west1.run.app"

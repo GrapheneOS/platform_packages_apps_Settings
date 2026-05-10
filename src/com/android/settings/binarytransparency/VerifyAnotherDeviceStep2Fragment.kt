@@ -24,6 +24,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.fragment.app.Fragment
 import com.android.settings.R
+import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
 import com.android.settingslib.qrcode.QrCodeGenerator
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
@@ -65,9 +66,7 @@ class VerifyAnotherDeviceStep2Fragment : Fragment() {
             FooterButton.Builder(requireContext())
                 .setText(R.string.storage_wizard_slow_v2_continue)
                 .setListener {
-                    (activity as? VerifyAnotherDeviceActivity)?.showStep(
-                        VerifyAnotherDeviceActivity.SCAN_QR_CODE
-                    )
+                    (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.SCAN_QR_CODE)
                 }
                 .setButtonType(FooterButton.ButtonType.NEXT)
                 .setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Primary)
