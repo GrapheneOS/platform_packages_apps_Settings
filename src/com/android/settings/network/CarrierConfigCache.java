@@ -98,7 +98,6 @@ public class CarrierConfigCache {
      *
      * @param context  The Context this is associated with.
      * @param instance of {@link CarrierConfigCache} object.
-     * @hide
      */
     @TestApi
     @VisibleForTesting
