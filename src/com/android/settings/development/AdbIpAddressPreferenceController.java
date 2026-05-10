@@ -18,33 +18,32 @@ package com.android.settings.development;
 
 import android.content.Context;
 import android.debug.IAdbManager;
+import android.icu.text.MessageFormat;
 import android.net.ConnectivityManager;
-import android.net.LinkAddress;
-import android.net.LinkProperties;
 import android.net.wifi.WifiManager;
-import android.os.Build;
-import android.os.RemoteException;
 import android.os.ServiceManager;
-import android.os.SystemProperties;
-import android.text.TextUtils;
-import android.util.Log;
 
 import androidx.preference.Preference;
+import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settingslib.R;
 import com.android.settingslib.core.lifecycle.Lifecycle;
+import com.android.settingslib.development.AdbUtils;
 import com.android.settingslib.deviceinfo.AbstractConnectivityPreferenceController;
+import com.android.settingslib.widget.ExpandablePreference;
 
-import java.net.Inet4Address;
-import java.net.InetAddress;
-import java.util.Iterator;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
 /**
  * Controller for the ip address preference in the Wireless debugging
  * fragment.
  */
 public class AdbIpAddressPreferenceController extends AbstractConnectivityPreferenceController {
-    private static final String TAG = "AdbIpAddrPrefCtrl";
+    private static final String TAG = AdbIpAddressPreferenceController.class.getSimpleName();
 
     private static final String[] CONNECTIVITY_INTENTS = {
             ConnectivityManager.CONNECTIVITY_ACTION,
@@ -52,9 +51,8 @@ public class AdbIpAddressPreferenceController extends AbstractConnectivityPrefer
             WifiManager.NETWORK_STATE_CHANGED_ACTION,
     };
 
-    private static final String PREF_KEY = "adb_ip_addr_pref";
-    private Preference mAdbIpAddrPref;
-    private int mPort;
+    private static final String PREF_KEY = "adb_device_addr_category";
+    private PreferenceCategory mDeviceAddressesCategory;
     private final ConnectivityManager mCM;
     private IAdbManager mAdbManager;
 
@@ -78,7 +76,7 @@ public class AdbIpAddressPreferenceController extends AbstractConnectivityPrefer
     @Override
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
-        mAdbIpAddrPref = screen.findPreference(PREF_KEY);
+        mDeviceAddressesCategory = screen.findPreference(PREF_KEY);
         updateConnectivity();
     }
 
@@ -93,79 +91,73 @@ public class AdbIpAddressPreferenceController extends AbstractConnectivityPrefer
         return CONNECTIVITY_INTENTS;
     }
 
-    protected int getPort() {
-        try {
-            return mAdbManager.getAdbWirelessPort();
-        } catch (RemoteException e) {
-            Log.e(TAG, "Unable to get the adbwifi port");
-        }
-        return 0;
-    }
-
-    public String getIpv4Address() {
-        // ARC specific - from here
-        // Get the host's Wi-Fi IP address instead of guest's IP.
-        if (Build.IS_ARC) {
-            final String[] addrs =
-                    SystemProperties.get("vendor.arc.net.ipv4.host_wifi_address").split(",");
-            // ADB over Wi-Fi uses the first available available network configuration.
-            if (addrs.length > 0) {
-                return addrs[0];
-            }
-        }
-        // ARC specific - till here.
-        return getDefaultIpAddresses(mCM);
+    List<AdbUtils.AdbWirelessAddressInfo> getDeviceAddressesInfo() {
+        return AdbUtils.getDeviceAddressesInfo(mAdbManager,
+                mCM.getLinkProperties(mCM.getActiveNetwork()));
     }
 
     @Override
     protected void updateConnectivity() {
-        String ipAddress = getIpv4Address();
-        int port = getPort();
-        if (!AdbWirelessDebuggingPreferenceController.isWifiConnected(mContext)) {
-            mAdbIpAddrPref.setSummary(mContext.getString(
-                    com.android.settingslib.R.string.adb_wireless_unavailable_disconnected
-            ));
-        } else if (port <= 0) {
-            mAdbIpAddrPref.setSummary(mContext.getString(
-                    com.android.settingslib.R.string.adb_wireless_unavailable_not_allowed
-            ));
-        } else {
-            mAdbIpAddrPref.setSummary(TextUtils.formatSimple("%s:%d", ipAddress, port));
+        if (mDeviceAddressesCategory == null) {
+            return;
         }
+        mDeviceAddressesCategory.removeAll();
+        List<AdbUtils.AdbWirelessAddressInfo> addressesInfo = getDeviceAddressesInfo();
+        int port = AdbUtils.getAdbWirelessPort(mAdbManager);
+
+        if (!AdbWirelessDebuggingPreferenceController.isWifiConnected(mContext)
+                || addressesInfo.isEmpty()) {
+            addUnavailablePreference(
+                    R.string.adb_wireless_unavailable_disconnected);
+            return;
+        }
+
+        if (port <= 0) {
+            addUnavailablePreference(
+                    R.string.adb_wireless_unavailable_not_allowed);
+            return;
+        }
+
+        if (addressesInfo.size() == 1) {
+            addAddressPreference(mDeviceAddressesCategory, addressesInfo.get(0), port);
+            return;
+        }
+
+        addCollapsibleAddressList(addressesInfo, port);
     }
 
-    /**
-     * Returns the default link's IP addresses, if any, taking into account IPv4 and IPv6 style
-     * addresses.
-     * @param cm ConnectivityManager
-     * @return the formatted and newline-separated IP addresses, or null if none.
-     */
-    private static String getDefaultIpAddresses(ConnectivityManager cm) {
-        LinkProperties prop = cm.getLinkProperties(cm.getActiveNetwork());
-        return formatIpAddresses(prop);
+    private void addUnavailablePreference(int messageId) {
+        Preference pref = new Preference(mContext);
+        pref.setTitle(messageId);
+        mDeviceAddressesCategory.addPreference(pref);
     }
 
-    private static String formatIpAddresses(LinkProperties prop) {
-        if (prop == null) {
-            return null;
-        }
+    private void addAddressPreference(PreferenceGroup preferenceGroup,
+            AdbUtils.AdbWirelessAddressInfo info, int port) {
+        Preference pref = new Preference(mContext);
+        pref.setTitle(AdbUtils.getAddressTypeTitle(info.type));
+        pref.setSummary(AdbUtils.formatAddressAndPort(info.address, port));
+        pref.setCopyingEnabled(true);
+        preferenceGroup.addPreference(pref);
+    }
 
-        Iterator<LinkAddress> iter = prop.getAllLinkAddresses().iterator();
-        // If there are no entries, return null
-        if (!iter.hasNext()) {
-            return null;
-        }
+    private void addCollapsibleAddressList(List<AdbUtils.AdbWirelessAddressInfo> addressesInfo,
+            int port) {
+        ExpandablePreference expandablePreference = new ExpandablePreference(mContext);
+        expandablePreference.setTitle(R.string.adb_wireless_device_addresses_title);
+        String firstAddressWithPort = AdbUtils.formatAddressAndPort(
+                addressesInfo.get(0).address, port);
+        Map<String, Object> arguments = new HashMap<>();
+        arguments.put("count", addressesInfo.size() - 1);
+        arguments.put("first_address", firstAddressWithPort);
+        expandablePreference.setSummary(MessageFormat.format(mContext.getString(
+                        R.string.adb_wireless_device_addresses_summary_more),
+                        arguments));
 
-        // Concatenate all available addresses, newline separated
-        StringBuilder addresses = new StringBuilder();
-        while (iter.hasNext()) {
-            InetAddress addr = iter.next().getAddress();
-            if (addr instanceof Inet4Address) {
-                // adb only supports ipv4 at the moment
-                addresses.append(addr.getHostAddress());
-                break;
-            }
+        mDeviceAddressesCategory.addPreference(expandablePreference);
+
+        for (AdbUtils.AdbWirelessAddressInfo info : addressesInfo) {
+            addAddressPreference(expandablePreference, info, port);
         }
-        return addresses.toString();
     }
 }

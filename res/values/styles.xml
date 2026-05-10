@@ -241,6 +241,10 @@
         <item name="android:textColor">@color/materialColorOnSurface</item>
     </style>
 
+    <style name="adb_wireless_address_label" parent="adb_wireless_item_label">
+        <item name="android:textSize">18sp</item>
+    </style>
+
     <style name="adb_wireless_section">
         <item name="android:orientation">vertical</item>
     </style>

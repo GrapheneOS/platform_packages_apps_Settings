@@ -46,6 +46,7 @@ import com.android.settings.widget.MainSwitchBarController;
 import com.android.settings.widget.SettingsMainSwitchBar;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.core.lifecycle.Lifecycle;
+import com.android.settingslib.development.AdbUtils;
 import com.android.settingslib.development.DevelopmentSettingsEnabler;
 import com.android.settingslib.search.SearchIndexable;
 import com.android.settingslib.widget.FooterPreference;
@@ -81,7 +82,7 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
 
     // UI components
     private static final String PREF_KEY_ADB_DEVICE_NAME = "adb_device_name_pref";
-    private static final String PREF_KEY_ADB_IP_ADDR = "adb_ip_addr_pref";
+    private static final String PREF_KEY_ADB_DEVICE_ADDR = "adb_device_addr_category";
     private static final String PREF_KEY_PAIRING_METHODS_CATEGORY = "adb_pairing_methods_category";
     private static final String PREF_KEY_ADB_CODE_PAIRING = "adb_pair_method_code_pref";
     private static final String PREF_KEY_PAIRED_DEVICES_CATEGORY = "adb_paired_devices_category";
@@ -92,7 +93,7 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
             new PairingCodeDialogListener();
     private AdbWirelessDebuggingEnabler mWifiDebuggingEnabler;
     private Preference mDeviceNamePreference;
-    private Preference mIpAddrPreference;
+    private PreferenceCategory mDeviceAddressCategory;
     private PreferenceCategory mPairingMethodsCategory;
     private Preference mCodePairingPreference;
     private PreferenceCategory mPairedDevicesCategory;
@@ -120,7 +121,7 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
                 mPairingMethodsCategory.setEnabled(status == AdbManager.WIRELESS_STATUS_CONNECTED);
                 if (status == AdbManager.WIRELESS_STATUS_CONNECTED
                         || status == AdbManager.WIRELESS_STATUS_DISCONNECTED) {
-                    sAdbIpAddressPreferenceController.updateState(mIpAddrPreference);
+                    sAdbIpAddressPreferenceController.updateState(mDeviceAddressCategory);
                 }
             } else if (AdbManager.WIRELESS_DEBUG_PAIRING_RESULT_ACTION.equals(action)) {
                 Integer res = intent.getIntExtra(
@@ -143,9 +144,11 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
                 } else if (res.equals(AdbManager.WIRELESS_STATUS_CONNECTED)) {
                     int port = intent.getIntExtra(AdbManager.WIRELESS_DEBUG_PORT_EXTRA, 0);
                     Log.i(TAG, "Got pairing code port=" + port);
-                    String ipAddr = sAdbIpAddressPreferenceController.getIpv4Address() + ":" + port;
+                    List<AdbUtils.AdbWirelessAddressInfo> addressesInfo =
+                            sAdbIpAddressPreferenceController.getDeviceAddressesInfo();
                     if (mPairingCodeDialog != null) {
-                        mPairingCodeDialog.getController().setIpAddr(ipAddr);
+                        mPairingCodeDialog.getController().setDeviceAddresses(
+                                addressesInfo, port);
                     }
                 }
             }
@@ -195,8 +198,8 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
     private void addPreferences() {
         mDeviceNamePreference =
             (Preference) findPreference(PREF_KEY_ADB_DEVICE_NAME);
-        mIpAddrPreference =
-            (Preference) findPreference(PREF_KEY_ADB_IP_ADDR);
+        mDeviceAddressCategory =
+            (PreferenceCategory) findPreference(PREF_KEY_ADB_DEVICE_ADDR);
         mPairingMethodsCategory =
                 (PreferenceCategory) findPreference(PREF_KEY_PAIRING_METHODS_CATEGORY);
         mCodePairingPreference =
@@ -338,15 +341,11 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
         if (mAdbManager == null) {
             return;
         }
-        try {
-            fetchAndUpdatePairedDevices();
-            mConnectionPort = mAdbManager.getAdbWirelessPort();
-            Log.i(TAG, "updateUI(): connect_port=" + mConnectionPort);
-            mPairingMethodsCategory.setEnabled(mConnectionPort > 0);
-        } catch (RemoteException e) {
-            Log.e(TAG, "Unable to request the adb wireless port");
-        }
-        sAdbIpAddressPreferenceController.updateState(mIpAddrPreference);
+        fetchAndUpdatePairedDevices();
+        mConnectionPort = AdbUtils.getAdbWirelessPort(mAdbManager);
+        Log.i(TAG, "updateUI(): connect_port=" + mConnectionPort);
+        mPairingMethodsCategory.setEnabled(mConnectionPort > 0);
+        sAdbIpAddressPreferenceController.updateState(mDeviceAddressCategory);
     }
 
     private void fetchAndUpdatePairedDevices() {
@@ -368,7 +367,7 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
 
     private void showOffMessage() {
         mDeviceNamePreference.setVisible(false);
-        mIpAddrPreference.setVisible(false);
+        mDeviceAddressCategory.setVisible(false);
         mPairingMethodsCategory.setVisible(false);
         mPairedDevicesCategory.setVisible(false);
         mFooterCategory.setVisible(true);
@@ -376,7 +375,7 @@ public class AdbWirelessDebuggingFragment extends DashboardFragment
 
     private void showDebuggingPreferences() {
         mDeviceNamePreference.setVisible(true);
-        mIpAddrPreference.setVisible(true);
+        mDeviceAddressCategory.setVisible(true);
         mPairingMethodsCategory.setVisible(true);
         mPairedDevicesCategory.setVisible(true);
         mFooterCategory.setVisible(false);
