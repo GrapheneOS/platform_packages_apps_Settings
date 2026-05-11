@@ -672,7 +672,8 @@ public class FaceEnrollIntroduction extends BiometricEnrollIntroduction {
                 .setTitle(R.string.security_settings_face_enroll_intro_timeout_dialog_title)
                 .setMessage(R.string.security_settings_face_enroll_intro_timeout_dialog_message)
                 .setCancelable(false)
-                .setPositiveButton(R.string.security_settings_face_enroll_dialog_ok,
+                .setPositiveButton(
+                        R.string.security_settings_face_enroll_intro_timeout_dialog_action,
                         (dialog, which) -> {
                             dialog.dismiss();
                         })

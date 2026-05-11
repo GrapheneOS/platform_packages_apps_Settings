@@ -1436,10 +1436,10 @@
     <!-- Confirmation dialog message shown when users with system accessibility features enabled try to start the non-accessibility version of enrollment [CHAR LIMIT=150] -->
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop">If accessibility unlocking with face is turned off, some setup steps may not work properly with TalkBack.</string>
 
-    <!-- Dialog message for dialog which shows when the Face HAL is not responding. [CHAR LIMIT=45] -->
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default">Can\'t set up Face Unlock</string>
-    <!-- Dialog message for dialog which shows when the Face HAL is not responding. [CHAR LIMIT=65] -->
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop">Can\'t set up unlocking with face</string>
+    <!-- Dialog title for dialog which shows when face cannot be enrolled due to timeout or missing key. [CHAR LIMIT=45] -->
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default">Can\u2019t set up Face Unlock yet</string>
+    <!-- Dialog title for dialog which shows when face cannot be enrolled due to timeout or missing key. [CHAR LIMIT=65] -->
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop">Can\u2019t set up unlocking with face yet</string>
     <!-- Settings suggestion title text for re-enrolling a face. [CHAR LIMIT=50] -->
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default">Improve Face Unlock performance</string>
     <!-- Settings suggestion title text for re-enrolling a face. [CHAR LIMIT=50] -->
