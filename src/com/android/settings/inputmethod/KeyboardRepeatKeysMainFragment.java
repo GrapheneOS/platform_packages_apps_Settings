@@ -42,6 +42,7 @@ import com.android.settingslib.widget.SliderPreference;
 
 import java.util.List;
 
+// LINT.IfChange
 public class KeyboardRepeatKeysMainFragment extends DashboardFragment
         implements InputManager.InputDeviceListener {
     private static final String TAG = "RepeatKeysMainFragment";
@@ -168,3 +169,4 @@ public class KeyboardRepeatKeysMainFragment extends DashboardFragment
                 }
             };
 }
+// LINT.ThenChange(KeyboardRepeatKeysApiScreen.kt)
