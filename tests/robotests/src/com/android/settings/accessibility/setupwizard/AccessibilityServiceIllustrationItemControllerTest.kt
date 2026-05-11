@@ -23,9 +23,11 @@ import android.graphics.drawable.AnimationDrawable
 import android.net.Uri
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -39,8 +41,9 @@ import org.robolectric.shadows.ShadowLooper
 /** Tests for [AccessibilityServiceIllustrationItemController]. */
 @RunWith(RobolectricTestRunner::class)
 class AccessibilityServiceIllustrationItemControllerTest {
+
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val illustrationItem: IllustrationItem = IllustrationItem()
+    private val illustrationItem = IllustrationItem()
     private val a11yManager: ShadowAccessibilityManager =
         Shadow.extract(context.getSystemService(AccessibilityManager::class.java))
 
@@ -56,6 +59,11 @@ class AccessibilityServiceIllustrationItemControllerTest {
         a11yManager.setInstalledAccessibilityServiceList(listOf(serviceInfo))
         controller =
             AccessibilityServiceIllustrationItemController(context, serviceInfo, illustrationItem)
+    }
+
+    @After
+    fun tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
     @Test
