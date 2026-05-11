@@ -22,9 +22,11 @@ import android.content.Context
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.setupwizard.items.FooterItem
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -55,6 +57,11 @@ class AccessibilityServiceFooterItemControllerTest {
             }
         a11yManager.setInstalledAccessibilityServiceList(listOf(serviceInfo))
         controller = AccessibilityServiceFooterItemController(context, serviceInfo, item)
+    }
+
+    @After
+    fun tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
     @Test

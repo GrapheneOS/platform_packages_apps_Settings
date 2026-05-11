@@ -62,6 +62,7 @@ class AccessibilitySetupWizardFragmentTest {
 
     @Before
     fun setUp() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting()
         SettingsShadowResources.overrideResource(
             com.android.internal.R.string.config_defaultAccessibilityService,
             TEST_SCREEN_READER,
