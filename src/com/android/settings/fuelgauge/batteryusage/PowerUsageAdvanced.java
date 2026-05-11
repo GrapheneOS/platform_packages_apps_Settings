@@ -266,6 +266,9 @@ public class PowerUsageAdvanced extends PowerUsageBase {
             if (mBatteryAdvanceInfoController.isAllLayoutLoaded()) {
                 mBatteryAdvanceInfoController.onBatteryChartRefreshed();
             } else {
+                mMetricsFeatureProvider.action(
+                        getContext(),
+                        SettingsEnums.ACTION_BATTERY_USAGE_CHART_ON_HOLD);
                 Log.d(TAG, "Battery chart has been delayed due to advance info");
                 return;
             }
