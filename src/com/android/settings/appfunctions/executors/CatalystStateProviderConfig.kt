@@ -159,6 +159,8 @@ import com.android.settings.gestures.SwipeToNotificationApiScreen
 import com.android.settings.gestures.SystemNavigationGestureScreen
 import com.android.settings.gestures.SystemNavigationGestureSettingsApiScreen
 import com.android.settings.gestures.TapScreenGestureApiScreen
+import com.android.settings.input.gamecontroller.GameControllerApiScreen
+import com.android.settings.input.gamecontroller.GameControllerListApiScreen
 import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
 import com.android.settings.inputmethod.KeyboardRepeatKeysApiScreen
 import com.android.settings.inputmethod.KeyboardSettingsApiScreen
@@ -968,4 +970,6 @@ private fun getCatalystScreenConfigs() =
             screenKey = BinaryTransparencyFragmentApiScreen.KEY,
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonNavigationSettingsApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = GameControllerApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = GameControllerListApiScreen.KEY),
     )
