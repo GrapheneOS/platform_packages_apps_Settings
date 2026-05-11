@@ -15,11 +15,13 @@ package com.android.settings.display;
 
 import static android.content.Intent.ACTION_SHOW_BRIGHTNESS_DIALOG;
 import static android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH;
+import static android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_WINDOW_TOKEN;
 
 
 import static com.android.systemui.shared.Flags.brightnessDialogOnSystemUser;
 import static com.android.systemui.shared.Flags.brightnessSystemUiDialog;
 
+import android.app.Activity;
 import android.app.ActivityOptions;
 import android.content.ContentResolver;
 import android.content.Context;
@@ -28,6 +30,7 @@ import android.database.ContentObserver;
 import android.hardware.display.DisplayManager;
 import android.hardware.display.DisplayManager.DisplayListener;
 import android.net.Uri;
+import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Process;
@@ -154,6 +157,10 @@ public class BrightnessLevelPreferenceController extends BasePreferenceControlle
         intent.putExtra(SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE,
                 SettingsTransitionHelper.TransitionType.TRANSITION_NONE);
         intent.putExtra(EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH, true);
+        final Bundle tokenBundle = new Bundle();
+        tokenBundle.putBinder(EXTRA_BRIGHTNESS_DIALOG_WINDOW_TOKEN,
+                ((Activity) mContext).getWindow().getDecorView().getWindowToken());
+        intent.putExtras(tokenBundle);
 
         // Start activity in the same task and pass fade animations
         final ActivityOptions options = ActivityOptions.makeCustomAnimation(mContext,

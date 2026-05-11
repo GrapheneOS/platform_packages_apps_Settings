@@ -15,14 +15,17 @@
  */
 package com.android.settings.display
 
+import android.app.Activity
 import android.app.ActivityOptions
 import android.app.settings.SettingsEnums.ACTION_BRIGHTNESS_LEVEL
 import android.content.Context
 import android.content.Intent
 import android.content.Intent.ACTION_SHOW_BRIGHTNESS_DIALOG
 import android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH
+import android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_WINDOW_TOKEN
 import android.hardware.display.DisplayManager
 import android.hardware.display.DisplayManager.DisplayListener
+import android.os.Bundle
 import android.os.UserHandle
 import android.os.UserManager
 import android.provider.Settings.System
@@ -112,6 +115,14 @@ class BrightnessLevelPreference :
                 SettingsTransitionHelper.TransitionType.TRANSITION_NONE,
             )
             .putExtra(EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH, true)
+            .putExtras(
+                Bundle().apply {
+                    putBinder(
+                        EXTRA_BRIGHTNESS_DIALOG_WINDOW_TOKEN,
+                        (context as? Activity)?.window?.decorView?.windowToken,
+                    )
+                }
+            )
 
     override fun createWidget(context: Context) = RestrictedPreference(context)
 
