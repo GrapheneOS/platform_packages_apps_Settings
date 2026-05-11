@@ -20,7 +20,6 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyLong;
-import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.clearInvocations;
 import static org.mockito.Mockito.doReturn;
@@ -31,16 +30,19 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.BroadcastReceiver;
+import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
+import android.database.ContentObserver;
+import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
+import android.provider.Settings;
 import android.service.dreams.DreamService;
 import android.service.dreams.Flags;
-import android.widget.CompoundButton;
 
 import androidx.fragment.app.FragmentActivity;
 import androidx.preference.Preference;
@@ -52,8 +54,8 @@ import com.android.settings.R;
 import com.android.settings.testutils.shadow.ShadowFragment;
 import com.android.settingslib.dream.DreamBackend;
 import com.android.settingslib.dream.DreamBackend.WhenToDream;
-import com.android.settingslib.widget.MainSwitchPreference;
 
+import org.junit.After;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -63,7 +65,6 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.android.controller.ActivityController;
-import org.junit.After;
 import org.robolectric.annotation.Config;
 import org.robolectric.util.ReflectionHelpers;
 
@@ -108,8 +109,6 @@ public class DreamSettingsTest {
             R.string.screensaver_settings_summary_never
     };
 
-    @Mock
-    private MainSwitchPreference mMainSwitchPreference;
     @Mock
     private Preference mDreamPickerPref;
     @Mock
@@ -473,7 +472,10 @@ public class DreamSettingsTest {
         verify(mHomeControllerTogglePref).setEnabled(false);
         verify(mDreamPickerController).addCallback(mDreamPickerCallbackCaptor.capture());
 
-        when(mMainSwitchPreference.isChecked()).thenReturn(true);
+        final DreamBackend mockBackend = mock(DreamBackend.class);
+        when(mockBackend.isEnabled()).thenReturn(true);
+        ReflectionHelpers.setStaticField(DreamBackend.class, "sInstance", mockBackend);
+
         activeDream.dreamCategory = DreamService.DREAM_CATEGORY_DEFAULT;
         mDreamPickerCallbackCaptor.getValue().onActiveDreamChanged();
         verify(mHomeControllerTogglePref).setEnabled(true);
@@ -538,44 +540,31 @@ public class DreamSettingsTest {
     }
 
     @Test
-    public void lowLightModeToggle_disabledWhenMainSwitchDisabled() {
+    public void lowLightModeToggle_respondsToContentObserver() {
         MockitoAnnotations.initMocks(this);
 
         final Context context = ApplicationProvider.getApplicationContext();
         final DreamSettings dreamSettings = prepareDreamSettings(context);
 
-        final DreamBackend.DreamInfo activeDream = new DreamBackend.DreamInfo();
-        activeDream.dreamCategory = DreamService.DREAM_CATEGORY_DEFAULT;
-        when(mDreamPickerController.getActiveDreamInfo()).thenReturn(activeDream);
+        final DreamBackend mockBackend = mock(DreamBackend.class);
+        ReflectionHelpers.setStaticField(DreamBackend.class, "sInstance", mockBackend);
 
         dreamSettings.onAttach(context);
         dreamSettings.onCreate(Bundle.EMPTY);
         reset(mLowLightModeTogglePref);
 
-        // DreamSettings ignores the button, but we need something to pass into onCheckedChanged.
-        final CompoundButton mockButton = mock(CompoundButton.class);
-        dreamSettings.onCheckedChanged(mockButton, false);
+        // Get the observer
+        final ContentObserver observer = ReflectionHelpers.getField(dreamSettings,
+                "mSettingsObserver");
+
+        // Simulate disable
+        when(mockBackend.isEnabled()).thenReturn(false);
+        observer.onChange(false);
         verify(mLowLightModeTogglePref).setEnabled(false);
-    }
 
-    @Test
-    public void lowLightModeToggle_enabledWhenMainSwitchEnabled() {
-        MockitoAnnotations.initMocks(this);
-
-        final Context context = ApplicationProvider.getApplicationContext();
-        final DreamSettings dreamSettings = prepareDreamSettings(context);
-
-        final DreamBackend.DreamInfo activeDream = new DreamBackend.DreamInfo();
-        activeDream.dreamCategory = DreamService.DREAM_CATEGORY_DEFAULT;
-        when(mDreamPickerController.getActiveDreamInfo()).thenReturn(activeDream);
-
-        dreamSettings.onAttach(context);
-        dreamSettings.onCreate(Bundle.EMPTY);
-        reset(mLowLightModeTogglePref);
-
-        // DreamSettings ignores the button, but we need something to pass into onCheckedChanged.
-        final CompoundButton mockButton = mock(CompoundButton.class);
-        dreamSettings.onCheckedChanged(mockButton, true);
+        // Simulate enable
+        when(mockBackend.isEnabled()).thenReturn(true);
+        observer.onChange(false);
         verify(mLowLightModeTogglePref).setEnabled(true);
     }
 
@@ -663,6 +652,28 @@ public class DreamSettingsTest {
         verify(mDreamPickerController).refreshDreamsList();
     }
 
+    @Test
+    public void contentObserverRegisteredAndUnregistered() {
+        MockitoAnnotations.initMocks(this);
+
+        final Context context = spy(ApplicationProvider.getApplicationContext());
+        final ContentResolver contentResolver = mock(ContentResolver.class);
+        when(context.getContentResolver()).thenReturn(contentResolver);
+
+        final DreamSettings dreamSettings = prepareDreamSettings(context);
+
+        dreamSettings.onAttach(context);
+        dreamSettings.onCreate(Bundle.EMPTY);
+
+        final ArgumentCaptor<ContentObserver> captor =
+                ArgumentCaptor.forClass(ContentObserver.class);
+        final Uri uri = Settings.Secure.getUriFor(Settings.Secure.SCREENSAVER_ENABLED);
+        verify(contentResolver).registerContentObserver(eq(uri), eq(false), captor.capture());
+
+        dreamSettings.onDestroy();
+        verify(contentResolver).unregisterContentObserver(captor.getValue());
+    }
+
     private DreamSettings prepareDreamSettings(Context context) {
         final TestDreamSettings dreamSettings = new TestDreamSettings(context);
         final Bundle extras = new Bundle();
@@ -684,8 +695,6 @@ public class DreamSettingsTest {
                 .thenReturn(LowLightModePreferenceController.PREF_KEY);
         when(mLowLightModePreferenceController.getPreferenceKey())
                 .thenReturn(LowLightModePreferenceController.PREF_KEY);
-        dreamSettings.addPreference(
-                DreamMainSwitchPreferenceController.MAIN_SWITCH_PREF_KEY, mMainSwitchPreference);
         dreamSettings.addPreference(DreamPickerController.PREF_KEY, mDreamPickerPref);
         dreamSettings.addPreference(DreamComplicationPreferenceController.PREF_KEY,
                 mComplicationsTogglePref);
