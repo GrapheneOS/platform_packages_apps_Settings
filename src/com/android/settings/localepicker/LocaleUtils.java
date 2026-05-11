@@ -16,8 +16,6 @@
 
 package com.android.settings.localepicker;
 
-import static com.android.settings.flags.Flags.localeNotificationEnabled;
-
 import android.app.LocaleManager;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
@@ -150,10 +148,6 @@ public class LocaleUtils {
 
     private static void broadcastAppLocaleChange(Context context, LocaleStore.LocaleInfo localeInfo,
             String packageName) {
-        if (!localeNotificationEnabled()) {
-            Log.w(TAG, "Locale notification is not enabled");
-            return;
-        }
         if (localeInfo.isAppCurrentLocale()) {
             return;
         }

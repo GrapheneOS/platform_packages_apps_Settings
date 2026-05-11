@@ -62,7 +62,6 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.internal.app.LocaleStore;
 import com.android.settings.R;
-import com.android.settings.flags.Flags;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowActivityManager;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
@@ -375,7 +374,6 @@ public class LocaleListEditorTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void showDiallogForAddedLocale_showConfirmDialog() {
         initIntentAndResourceForLocaleDialog();
         mLocaleListEditor.onViewStateRestored(null);
@@ -385,7 +383,6 @@ public class LocaleListEditorTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void showDiallogForAddedLocale_clickAdd() {
         initIntentAndResourceForLocaleDialog();
         mLocaleListEditor.onViewStateRestored(null);
@@ -401,7 +398,6 @@ public class LocaleListEditorTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void showDiallogForAddedLocale_clickCancel() {
         initIntentAndResourceForLocaleDialog();
         mLocaleListEditor.onViewStateRestored(null);
@@ -418,7 +414,6 @@ public class LocaleListEditorTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void showDiallogForAddedLocale_invalidLocale_noDialog() {
         Intent intent = new Intent("ACTION")
                 .putExtra(EXTRA_APP_LOCALE, "ab-CD") // invalid locale
@@ -432,7 +427,6 @@ public class LocaleListEditorTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void showDiallogForAddedLocale_noDialogType_noDialog() {
         Intent intent = new Intent("ACTION")
                 .putExtra(EXTRA_APP_LOCALE, "ja-JP");
@@ -446,7 +440,6 @@ public class LocaleListEditorTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void showDiallogForAddedLocale_inSystemLocale_noDialog() {
         LocaleList.setDefault(LocaleList.forLanguageTags("en-US,ar-AE-u-nu-arab"));
         Intent intent = new Intent("ACTION")
