@@ -14727,6 +14727,8 @@
     <string name="bluetooth_details_audio_device_type_carkit">Car</string>
     <!-- The audio device type corresponding to other device type [CHAR LIMIT=none] -->
     <string name="bluetooth_details_audio_device_type_other">Other</string>
+    <!-- The audio device type corresponding to watch [CHAR LIMIT=none] -->
+    <string name="bluetooth_details_audio_device_type_watch">Watch</string>
 
     <!-- Developer Settings: Title for network bandwidth ingress rate limit [CHAR LIMIT=none] -->
     <string name="ingress_rate_limit_title">Network download rate limit</string>
