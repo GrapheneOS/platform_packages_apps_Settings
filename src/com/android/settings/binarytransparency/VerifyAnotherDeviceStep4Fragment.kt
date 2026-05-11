@@ -27,13 +27,10 @@ import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
 import com.android.settings.R
 import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInformation
+import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
-import java.io.OutputStreamWriter
-import java.net.HttpURLConnection
-import java.net.URL
-import java.security.cert.X509Certificate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -44,7 +41,7 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
     private val handler = Handler(Looper.getMainLooper())
     private val navigateToResult = Runnable {
         if (isAdded) {
-            (activity as? VerifyAnotherDeviceActivity)?.showStep(VerifyAnotherDeviceActivity.RESULT)
+            (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.RESULT)
         }
     }
 
@@ -95,14 +92,14 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             val buildInfo =
                 withContext(Dispatchers.IO) {
                     val certs = AttestationUtils.generateAttestationCertificate(challengeBytes)
-                    Log.i(TAG, "certs size: ${certs?.size}")
-                    if (certs == null) {
+                    Log.i(TAG, "certs size: ${certs.size}")
+                    if (certs.isEmpty()) {
                         Log.e(TAG, "Failed to generate attestation certificate")
                         return@withContext emptyMap<AttestedBuildInformation, String?>()
                     }
 
                     // 4. Post the attestation certificate to the web app with session id
-                    postAttestationToWebApp(sessionId, certs)
+                    NetworkUtils.postAttestationToWebApp(sessionId, certs)
 
                     // 5. Take the information from the attestation certificate and pass it to the
                     // next step
@@ -111,27 +108,6 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
 
             activity.buildInformation = buildInfo
             handler.post(navigateToResult)
-        }
-    }
-
-    private suspend fun postAttestationToWebApp(sessionId: String, certs: List<X509Certificate>) {
-        try {
-            val certsBase64 = certs.map { AttestationUtils.toPemString(it) }.joinToString("\n")
-            val url = URL("${VerifyAnotherDeviceActivity.WEB_APP_URL}/session/$sessionId")
-            val connection = url.openConnection() as HttpURLConnection
-            connection.requestMethod = "POST"
-            connection.doOutput = true
-            connection.setRequestProperty("Content-Type", "application/x-pem-file")
-
-            OutputStreamWriter(connection.outputStream).use { it.write(certsBase64) }
-
-            if (connection.responseCode == HttpURLConnection.HTTP_OK) {
-                Log.i(TAG, "Successfully posted attestation to web app")
-            } else {
-                Log.e(TAG, "Failed to post attestation, response code: ${connection.responseCode}")
-            }
-        } catch (e: Exception) {
-            Log.e(TAG, "Error posting attestation to web app", e)
         }
     }
 

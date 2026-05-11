@@ -28,6 +28,7 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.fragment.app.Fragment
 import com.android.settings.R
+import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
 import com.android.settingslib.qrcode.QrCamera
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
@@ -119,7 +120,7 @@ class VerifyAnotherDeviceStep3Fragment :
         activity?.runOnUiThread {
             val verifierActivity = activity as? VerifyAnotherDeviceActivity
             verifierActivity?.scannedInformation = qrCode
-            verifierActivity?.showStep(VerifyAnotherDeviceActivity.PROCESSING)
+            verifierActivity?.showStep(Step.PROCESSING)
         }
     }
 

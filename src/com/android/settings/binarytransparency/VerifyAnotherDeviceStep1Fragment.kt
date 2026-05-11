@@ -16,13 +16,13 @@
 
 package com.android.settings.binarytransparency
 
-import android.app.settings.SettingsEnums
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import com.android.settings.R
+import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
@@ -48,9 +48,7 @@ class VerifyAnotherDeviceStep1Fragment : Fragment() {
             FooterButton.Builder(requireContext())
                 .setText(R.string.abt_verify_im_ready_button)
                 .setListener {
-                    (activity as? VerifyAnotherDeviceActivity)?.showStep(
-                        VerifyAnotherDeviceActivity.SHOW_WEB_ADDRESS
-                    )
+                    (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.SHOW_WEB_ADDRESS)
                 }
                 .setButtonType(FooterButton.ButtonType.NEXT)
                 .setTheme(com.google.android.setupdesign.R.style.SudGlifButton_Primary)
