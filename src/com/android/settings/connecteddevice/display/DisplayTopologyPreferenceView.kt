@@ -18,6 +18,7 @@ package com.android.settings.connecteddevice.display
 
 import android.content.Context
 import android.view.LayoutInflater
+import androidx.annotation.VisibleForTesting
 import com.android.settings.R
 
 /** View representation to manage display topology arrangement */
@@ -27,7 +28,8 @@ open class DisplayTopologyPreferenceView(
     private val initialSelectedDisplayId: Int? = injector.displayTopology?.primaryDisplayId,
 ) : FocusAwareFrameLayout(uiContext) {
 
-    private val controller =
+    @VisibleForTesting
+    internal val controller =
         DisplayTopologyPreferenceController(uiContext, injector.context, injector)
 
     init {
@@ -35,7 +37,7 @@ open class DisplayTopologyPreferenceView(
             .inflate(R.layout.display_topology_preference, this, /* attachToRoot= */ true)
     }
 
-    override fun onAttachedToWindow() {
+    public override fun onAttachedToWindow() {
         super.onAttachedToWindow()
 
         controller.bindViews(
