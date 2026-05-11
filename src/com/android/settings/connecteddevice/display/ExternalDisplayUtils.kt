@@ -18,13 +18,23 @@ package com.android.settings.connecteddevice.display
 
 import android.content.Context
 import android.provider.Settings
+import android.window.DesktopExperienceFlags
+
 import com.android.internal.annotations.VisibleForTesting
 
 @VisibleForTesting const val MIRROR_SETTING = Settings.Secure.MIRROR_BUILT_IN_DISPLAY
 
 fun isDisplayInMirroringMode(context: Context) =
-    0 != Settings.Secure.getInt(context.contentResolver, MIRROR_SETTING, 0)
+    if (DesktopExperienceFlags.ENABLE_DISPLAY_CONTENT_MODE_MANAGEMENT.isTrue) {
+        0 != Settings.Secure.getInt(context.contentResolver, MIRROR_SETTING, 0)
+    } else {
+        0 == Settings.Global.getInt(
+            context.contentResolver,
+            Settings.Global.DEVELOPMENT_FORCE_DESKTOP_MODE_ON_EXTERNAL_DISPLAYS, 0)
+    }
 
 fun setDisplayMirroringMode(context: Context, isChecked: Boolean) {
-    Settings.Secure.putInt(context.contentResolver, MIRROR_SETTING, if (isChecked) 1 else 0)
+    if (DesktopExperienceFlags.ENABLE_DISPLAY_CONTENT_MODE_MANAGEMENT.isTrue) {
+        Settings.Secure.putInt(context.contentResolver, MIRROR_SETTING, if (isChecked) 1 else 0)
+    }
 }
