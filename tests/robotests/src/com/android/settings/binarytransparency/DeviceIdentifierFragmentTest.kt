@@ -19,20 +19,19 @@ package com.android.settings.binarytransparency
 import android.app.settings.SettingsEnums
 import android.content.Context
 import android.os.Bundle
-import android.os.Looper
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
-import androidx.test.ext.junit.runners.AndroidJUnit4
-import androidx.test.platform.app.InstrumentationRegistry
 import com.android.settings.R
+import com.android.settings.binarytransparency.DeviceIdentifierFragment.DeviceIdentifier
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
 
-@RunWith(AndroidJUnit4::class)
+@RunWith(RobolectricTestRunner::class)
 class DeviceIdentifierFragmentTest {
 
     private lateinit var fragment: DeviceIdentifierFragment
@@ -41,13 +40,8 @@ class DeviceIdentifierFragmentTest {
 
     @Before
     fun setUp() {
-        if (Looper.myLooper() == null) {
-            Looper.prepare()
-        }
         preferenceManager = PreferenceManager(context)
-        InstrumentationRegistry.getInstrumentation().runOnMainSync {
-            fragment = DeviceIdentifierFragment()
-        }
+        fragment = DeviceIdentifierFragment()
     }
 
     @Test
@@ -57,40 +51,31 @@ class DeviceIdentifierFragmentTest {
 
     @Test
     fun enumValues_checkRepresentationAndTitleResId() {
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation)
-            .isEqualTo("model")
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.MODEL.titleResId)
-            .isEqualTo(R.string.model_info)
+        assertThat(DeviceIdentifier.MODEL.representation).isEqualTo("model")
+        assertThat(context.getString(DeviceIdentifier.MODEL.titleResId))
+            .isEqualTo(context.getString(R.string.model_info))
 
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.representation)
-            .isEqualTo("build_number")
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.titleResId)
-            .isEqualTo(R.string.build_number)
+        assertThat(DeviceIdentifier.BUILD_NUMBER.representation).isEqualTo("build_number")
+        assertThat(context.getString(DeviceIdentifier.BUILD_NUMBER.titleResId))
+            .isEqualTo(context.getString(R.string.build_number))
 
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.BOOT_HASH.representation)
-            .isEqualTo("verified_boot_hash")
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.BOOT_HASH.titleResId)
-            .isEqualTo(R.string.abt_device_information_verified_boot_hash)
+        assertThat(DeviceIdentifier.BOOT_HASH.representation).isEqualTo("verified_boot_hash")
+        assertThat(context.getString(DeviceIdentifier.BOOT_HASH.titleResId))
+            .isEqualTo(context.getString(R.string.abt_device_information_verified_boot_hash))
 
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.IMEI.representation).isEqualTo("imei")
-        assertThat(DeviceIdentifierFragment.DeviceIdentifier.IMEI.titleResId)
-            .isEqualTo(R.string.status_imei)
+        assertThat(DeviceIdentifier.IMEI.representation).isEqualTo("imei")
+        assertThat(context.getString(DeviceIdentifier.IMEI.titleResId))
+            .isEqualTo(context.getString(R.string.status_imei))
     }
 
     @Test
     fun preferenceScreen_population_addsExpectedPreferences() {
         val bundle =
             Bundle().apply {
-                putString(DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation, "Pixel 9")
-                putString(
-                    DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.representation,
-                    "AP123",
-                )
-                putString(
-                    DeviceIdentifierFragment.DeviceIdentifier.BOOT_HASH.representation,
-                    "abcdef",
-                )
-                putString(DeviceIdentifierFragment.DeviceIdentifier.IMEI.representation, "0123456")
+                putString(DeviceIdentifier.MODEL.representation, "Pixel 9")
+                putString(DeviceIdentifier.BUILD_NUMBER.representation, "AP123")
+                putString(DeviceIdentifier.BOOT_HASH.representation, "abcdef")
+                putString(DeviceIdentifier.IMEI.representation, "0123456")
             }
 
         val screen = preferenceManager.createPreferenceScreen(context)
