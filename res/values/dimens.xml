@@ -48,8 +48,8 @@
     <dimen name="notification_importance_description_text">14sp</dimen>
 
     <!-- Padding for importance selection buttons in notification settings -->
-    <dimen name="notification_2025_importance_button_padding_vertical">12dp</dimen>
-    <dimen name="notification_2025_importance_button_padding_horizontal">16dp</dimen>
+    <dimen name="notification_importance_button_padding_vertical">12dp</dimen>
+    <dimen name="notification_importance_button_padding_horizontal">16dp</dimen>
 
     <dimen name="bubble_preference_button_padding">14dp</dimen>
 

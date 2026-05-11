@@ -58,7 +58,7 @@ public class ImportancePreferenceTest {
     @Test
     public void createNewPreference_shouldSetLayout() {
         final ImportancePreference preference = new ImportancePreference(mContext);
-        int layoutId = R.layout.notification_2025_importance_preference;
+        int layoutId = R.layout.notification_importance_preference;
         assertThat(preference.getLayoutResource()).isEqualTo(layoutId);
     }
 
