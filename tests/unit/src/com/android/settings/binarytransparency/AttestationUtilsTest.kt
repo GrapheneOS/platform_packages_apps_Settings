@@ -17,8 +17,11 @@ package com.android.settings.binarytransparency
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.google.common.truth.Truth.assertThat
+import java.security.cert.X509Certificate
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.Mockito.mock
+import org.mockito.Mockito.`when`
 
 @RunWith(AndroidJUnit4::class)
 class AttestationUtilsTest {
@@ -28,5 +31,17 @@ class AttestationUtilsTest {
         val result = AttestationUtils.extractBuildInformation(emptyList())
 
         assertThat(result).isEmpty()
+    }
+
+    @Test
+    fun toPemString_validCert_returnsCorrectPemFormat() {
+        val mockCert = mock(X509Certificate::class.java)
+        `when`(mockCert.encoded).thenReturn("test_bytes".toByteArray())
+
+        val pem = AttestationUtils.toPemString(mockCert)
+
+        assertThat(pem).startsWith("-----BEGIN CERTIFICATE-----")
+        assertThat(pem).endsWith("-----END CERTIFICATE-----")
+        assertThat(pem).contains("dGVzdF9ieXRlcw==")
     }
 }

@@ -39,7 +39,7 @@ import java.time.Instant
 
 /** Utility class for attestation certificate generation and validation. */
 object AttestationUtils {
-    const val TAG = "AttestationUtils"
+    const val TAG = "BinaryTransparencyAttestationUtils"
     const val KEYSTORE_ALIAS = "verifier-attestation-key"
 
     val prodAnchors by lazy {
@@ -109,10 +109,7 @@ object AttestationUtils {
      * @param challenge The challenge to be used for validating the certificate.
      * @return True if the certificate chain is valid, false otherwise.
      */
-    suspend fun validateCertificateChain(
-        certList: List<X509Certificate>,
-        challenge: ByteArray,
-    ): Boolean {
+    fun validateCertificateChain(certList: List<X509Certificate>, challenge: ByteArray): Boolean {
         if (certList.isEmpty()) {
             Log.e(TAG, "Attestation certificate is null")
             return false
@@ -174,7 +171,7 @@ object AttestationUtils {
             .uppercase()
     }
 
-    internal fun toPemString(cert: X509Certificate): String? {
+    fun toPemString(cert: X509Certificate): String? {
         try {
             val startHeader = "-----BEGIN CERTIFICATE-----"
             val endHeader = "-----END CERTIFICATE-----"
