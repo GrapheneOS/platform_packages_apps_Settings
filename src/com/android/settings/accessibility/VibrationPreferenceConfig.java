@@ -23,6 +23,7 @@ import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.content.res.Resources;
 import android.database.ContentObserver;
 import android.media.AudioManager;
 import android.net.Uri;
@@ -37,6 +38,7 @@ import androidx.annotation.Nullable;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
+import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.core.AbstractPreferenceController;
 
 /**
@@ -69,8 +71,34 @@ public abstract class VibrationPreferenceConfig {
     /** Play a vibration effect with intensity just selected by the user. */
     public static void playVibrationPreview(Vibrator vibrator,
             @VibrationAttributes.Usage int vibrationUsage) {
-        vibrator.vibrate(PREVIEW_VIBRATION_EFFECT,
+        vibrator.vibrate(getPreviewVibrationEffect(vibrator, vibrationUsage),
                 createPreviewVibrationAttributes(vibrationUsage));
+    }
+
+    private static VibrationEffect getPreviewVibrationEffect(Vibrator vibrator,
+            @VibrationAttributes.Usage int vibrationUsage) {
+        if (vibrationUsage == VibrationAttributes.USAGE_IME_FEEDBACK
+                && vibrator.areAllPrimitivesSupported(
+                        VibrationEffect.Composition.PRIMITIVE_CLICK)) {
+            float keyboardDefaultAmplitude = getKeyboardDefaultAmplitude();
+            if (keyboardDefaultAmplitude > 0 && keyboardDefaultAmplitude <= 1) {
+                return VibrationEffect.startComposition()
+                        .addPrimitive(VibrationEffect.Composition.PRIMITIVE_CLICK,
+                                keyboardDefaultAmplitude)
+                        .compose();
+            }
+        }
+        return PREVIEW_VIBRATION_EFFECT;
+    }
+
+    private static float getKeyboardDefaultAmplitude() {
+        try {
+            Context context = FeatureFactory.getFeatureFactory().getAppContext();
+            return context.getResources().getFloat(
+                    com.android.internal.R.dimen.config_keyboardHapticFeedbackFixedAmplitude);
+        } catch (Exception e) {
+            return -1f;
+        }
     }
 
     public VibrationPreferenceConfig(Context context, String settingKey,
@@ -127,7 +155,9 @@ public abstract class VibrationPreferenceConfig {
 
     /** Play a vibration effect with intensity just selected by the user. */
     public void playVibrationPreview() {
-        mVibrator.vibrate(PREVIEW_VIBRATION_EFFECT, mPreviewVibrationAttributes);
+        mVibrator.vibrate(getPreviewVibrationEffect(mVibrator,
+                        mPreviewVibrationAttributes.getUsage()),
+                mPreviewVibrationAttributes);
     }
 
     private boolean isRingerModeSilent() {
