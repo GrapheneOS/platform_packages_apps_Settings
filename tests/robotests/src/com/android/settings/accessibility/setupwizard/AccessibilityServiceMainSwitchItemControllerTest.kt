@@ -20,6 +20,7 @@ import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.ComponentName
 import android.content.Context
 import android.provider.Settings
+import android.view.View
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
@@ -86,7 +87,7 @@ class AccessibilityServiceMainSwitchItemControllerTest {
         activityScenarioRule.scenario.onActivity { activity ->
             controller =
                 AccessibilityServiceMainSwitchItemController(
-                    context,
+                    activity,
                     serviceInfo,
                     mainSwitchItem,
                     activity.supportFragmentManager,
@@ -137,24 +138,26 @@ class AccessibilityServiceMainSwitchItemControllerTest {
     }
 
     @Test
-    fun onItemSelected_warningNotRequired_togglesSwitchState() {
+    fun interceptorTriggered_warningNotRequired_togglesSwitchState() {
         a11yManager.setAccessibilityServiceWarningExempted(TEST_COMPONENT_NAME)
         activityScenarioRule.scenario.onActivity { activity ->
             mainSwitchItem.isChecked = false
+            controller.bindData(mainSwitchItem)
 
-            controller.onItemSelected(activity)
+            mainSwitchItem.onClick(View(context))
 
             verify(mockDataStore).setBoolean(eq(UseServicePreference.KEY), eq(true))
         }
     }
 
     @Test
-    fun onItemSelected_warningRequired_showsWarningDialog() {
+    fun interceptorTriggered_warningRequired_showsWarningDialog() {
         a11yManager.removeAccessibilityServiceWarningExempted(TEST_COMPONENT_NAME)
         activityScenarioRule.scenario.onActivity { activity ->
             mainSwitchItem.isChecked = false
+            controller.bindData(mainSwitchItem)
 
-            controller.onItemSelected(activity)
+            mainSwitchItem.onClick(View(context))
             ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
 
             verify(mockDataStore, never()).setBoolean(any(), any())
@@ -167,11 +170,13 @@ class AccessibilityServiceMainSwitchItemControllerTest {
     }
 
     @Test
-    fun onItemSelected_toOff_showsDisableDialog() {
+    fun interceptorTriggered_toOff_showsDisableDialog() {
+        mockDataStore.stub { on { getBoolean(eq(UseServicePreference.KEY)) } doReturn true }
         activityScenarioRule.scenario.onActivity { activity ->
             mainSwitchItem.isChecked = true
+            controller.bindData(mainSwitchItem)
 
-            controller.onItemSelected(activity)
+            mainSwitchItem.onClick(View(context))
             ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
 
             verify(mockDataStore, never()).setBoolean(any(), any())

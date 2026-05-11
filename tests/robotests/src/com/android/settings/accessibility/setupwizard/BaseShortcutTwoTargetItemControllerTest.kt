@@ -18,6 +18,7 @@ package com.android.settings.accessibility.setupwizard
 
 import android.content.ComponentName
 import android.content.Context
+import android.view.View
 import androidx.fragment.app.FragmentManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
@@ -80,7 +81,7 @@ class BaseShortcutTwoTargetItemControllerTest {
         activityScenarioRule.scenario.onActivity { activity ->
             controller =
                 TestController(
-                    context,
+                    activity,
                     item,
                     metadata,
                     mockDataStore,
@@ -177,11 +178,12 @@ class BaseShortcutTwoTargetItemControllerTest {
     }
 
     @Test
-    fun onItemSelected_navigatesToEditShortcutSettings() {
+    fun interceptorTriggered_callsOnItemSelected() {
         activityScenarioRule.scenario.onActivity { activity ->
             activity.setContentView(R.layout.accessibility_suw_activity)
+            controller.bindData(item)
 
-            controller.onItemSelected(activity)
+            item.onClick(View(context))
             ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
 
             val fragment = activity.supportFragmentManager.findFragmentById(R.id.fragment_container)

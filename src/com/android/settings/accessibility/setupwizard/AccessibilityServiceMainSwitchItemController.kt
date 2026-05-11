@@ -75,6 +75,13 @@ class AccessibilityServiceMainSwitchItemController(
             item.title = getTitle(context)
             item.isChecked = useServiceMetadataDataStore.getBoolean(key) ?: false
         }
+
+        item.setOnItemClickInterceptor {
+            (context as? FragmentActivity)?.let { activity ->
+                toggleService(activity)
+                true
+            } ?: false
+        }
     }
 
     override fun onStart() {
@@ -96,7 +103,7 @@ class AccessibilityServiceMainSwitchItemController(
         }
     }
 
-    override fun onItemSelected(activity: FragmentActivity) {
+    private fun toggleService(activity: FragmentActivity) {
         val newValue = !targetItem.isChecked
         if (newValue) {
             if (serviceInfo.isServiceWarningRequired(context)) {

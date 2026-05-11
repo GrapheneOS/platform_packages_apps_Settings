@@ -17,7 +17,6 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
-import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.colorinversion.ui.FooterPreference
 import com.android.settings.accessibility.setupwizard.items.FooterItem
 
@@ -34,6 +33,4 @@ class ColorInversionFooterItemController(private val context: Context, item: Foo
         item.summary = title
         item.contentDescription = colorInversionFooterMetadata.getContentDescription(intro, title)
     }
-
-    override fun onItemSelected(activity: FragmentActivity) {}
 }

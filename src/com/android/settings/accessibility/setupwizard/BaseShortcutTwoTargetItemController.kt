@@ -63,6 +63,12 @@ abstract class BaseShortcutTwoTargetItemController(
         item.isChecked = dataStore.getBoolean(key) ?: false
 
         item.setOnCheckedChangeListener { _, isChecked -> onToggleClicked(isChecked) }
+        item.setOnItemClickInterceptor {
+            (context as? FragmentActivity)?.let { activity ->
+                onSettingsClicked(activity)
+                true
+            } ?: false
+        }
     }
 
     override fun onStart() {
@@ -79,10 +85,6 @@ abstract class BaseShortcutTwoTargetItemController(
             dataStore.removeObserver(key, it)
             shortcutObserver = null
         }
-    }
-
-    override fun onItemSelected(activity: FragmentActivity) {
-        onSettingsClicked(activity)
     }
 
     fun writeToDataStore(enabled: Boolean) {

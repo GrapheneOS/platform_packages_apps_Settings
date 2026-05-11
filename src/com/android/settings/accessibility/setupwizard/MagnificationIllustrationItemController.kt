@@ -17,7 +17,6 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
-import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.screenmagnification.ui.MagnificationIllustrationPreference
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem
@@ -39,6 +38,4 @@ class MagnificationIllustrationItemController(
         }
         item.contentDescription = magnificationIllustrationMetadata.getContentDescription(context)
     }
-
-    override fun onItemSelected(activity: FragmentActivity) {}
 }
