@@ -235,7 +235,7 @@ open class SelectedDisplayPreferenceFragment(
             selectedDisplayPreference
                 .findPreference<ListPreference>(PrefInfo.DISPLAY_ROTATION.key)
                 ?.let { updateRotationPreference(it, display) }
-            if (com.android.window.flags.Flags.enableUserPreferredHdrMode()) {
+            if (ConnectedDisplayInjector.isUserPreferredHdrModeEnabled()) {
                 selectedDisplayPreference
                     .findPreference<SwitchPreferenceCompat>(PrefInfo.DISPLAY_HDR_PREFERENCE.key)
                     ?.let { updateHdrPreference(it, display) }
