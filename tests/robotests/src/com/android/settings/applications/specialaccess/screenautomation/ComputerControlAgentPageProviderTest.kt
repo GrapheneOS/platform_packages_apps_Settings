@@ -24,9 +24,6 @@ import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
-import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
@@ -47,7 +44,6 @@ import org.mockito.kotlin.whenever
 class ComputerControlAgentPageProviderTest {
 
     @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
-    @get:Rule val setFlagsRule = SetFlagsRule()
 
     @Mock private lateinit var appOpsManager: AppOpsManager
     @Mock private lateinit var virtualDeviceManager: VirtualDeviceManager
@@ -88,64 +84,6 @@ class ComputerControlAgentPageProviderTest {
     }
 
     @Test
-    @DisableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
-    fun getSummary_perAppConsentDisabled_modeAllowed_returnsAlwaysAllowedString() {
-        val app = mockApp("test.app", 123, hasPermission = true)
-        whenever(
-                appOpsManager.checkOpNoThrow(
-                    AppOpsManager.OP_COMPUTER_CONTROL,
-                    app.uid,
-                    app.packageName,
-                )
-            )
-            .thenReturn(AppOpsManager.MODE_ALLOWED)
-
-        val summary = listModel.getSummary(context, app)
-
-        assertThat(summary)
-            .isEqualTo(context.getString(R.string.computer_control_automation_always_allow))
-    }
-
-    @Test
-    @DisableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
-    fun getSummary_perAppConsentDisabled_modeIgnored_returnsDontAllowString() {
-        val app = mockApp("test.app", 123, hasPermission = true)
-        whenever(
-                appOpsManager.checkOpNoThrow(
-                    AppOpsManager.OP_COMPUTER_CONTROL,
-                    app.uid,
-                    app.packageName,
-                )
-            )
-            .thenReturn(AppOpsManager.MODE_IGNORED)
-
-        val summary = listModel.getSummary(context, app)
-
-        assertThat(summary)
-            .isEqualTo(context.getString(R.string.computer_control_automation_dont_allow))
-    }
-
-    @Test
-    @DisableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
-    fun getSummary_perAppConsentDisabled_modeDefault_returnsAskString() {
-        val app = mockApp("test.app", 123, hasPermission = true)
-        whenever(
-                appOpsManager.checkOpNoThrow(
-                    AppOpsManager.OP_COMPUTER_CONTROL,
-                    app.uid,
-                    app.packageName,
-                )
-            )
-            .thenReturn(AppOpsManager.MODE_DEFAULT)
-
-        val summary = listModel.getSummary(context, app)
-
-        assertThat(summary)
-            .isEqualTo(context.getString(R.string.computer_control_automation_ask_every_time))
-    }
-
-    @Test
-    @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
     fun getSummary_perAppConsentEnabled_noAppsAllowed_returnsNoAppsAllowedString() {
         val app = mockApp("test.app", 123, hasPermission = true)
         whenever(consentManager.getUserConsents(app.uid, app.packageName)).thenReturn(emptyMap())
@@ -157,7 +95,6 @@ class ComputerControlAgentPageProviderTest {
     }
 
     @Test
-    @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
     fun getSummary_perAppConsentEnabled_oneAppAllowed_returnsOneAppAllowedString() {
         val app = mockApp("test.app", 123, hasPermission = true)
         whenever(consentManager.getUserConsents(app.uid, app.packageName))
@@ -169,7 +106,6 @@ class ComputerControlAgentPageProviderTest {
     }
 
     @Test
-    @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_PER_APP_CONSENT)
     fun getSummary_perAppConsentEnabled_multipleAppsAllowed_returnsCountString() {
         val app = mockApp("test.app", 123, hasPermission = true)
         whenever(consentManager.getUserConsents(app.uid, app.packageName))

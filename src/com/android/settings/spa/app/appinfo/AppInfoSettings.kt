@@ -22,7 +22,6 @@ import android.content.pm.ApplicationInfo
 import android.os.Build
 import android.os.Bundle
 import android.os.UserHandle
-import android.os.UserManager
 import android.util.FeatureFlagUtils
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -143,7 +142,9 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
 
         // In Headless System User Mode, non-admin users are restricted from controlling HSU apps
         // to prevent system-wide impact. Block access to the App Info page for these users.
-        if (android.multiuser.Flags.hsuAppManagement() && !HsuUtils.canControlHsuApp(context, app)) {
+        if (
+            android.multiuser.Flags.hsuAppManagement() && !HsuUtils.canControlHsuApp(context, app)
+        ) {
             val activity = context as? Activity
             activity?.finish()
             return@RegularScaffold
@@ -192,13 +193,10 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
                 )
             }
         }
-            
+
         Category(title = stringResource(R.string.ai_assist_category)) {
             PersonalContextAppPreference(app)
-            if (
-                android.companion.virtualdevice.flags.Flags.computerControlAccess() &&
-                    android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent()
-            ) {
+            if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
                 ComputerControlTargetAppPageProvider.InfoPageEntryItem(app)
             }
         }
