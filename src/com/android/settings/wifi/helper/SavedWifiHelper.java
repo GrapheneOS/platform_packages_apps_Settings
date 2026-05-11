@@ -73,7 +73,6 @@ public class SavedWifiHelper extends WifiTrackerBase {
      *
      * @param context  The Context this is associated with.
      * @param instance of {@link SavedWifiHelper} object.
-     * @hide
      */
     @TestApi
     @VisibleForTesting
