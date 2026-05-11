@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Naujausios programos"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Pranešimai"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Spartieji nustatymai"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Užrašų kūrimas"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Žvilgtelėti į staliniams kompiuteriams skirtą versiją ir (arba) atitraukti žvilgsnį"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Pasirinkite „<xliff:g id="CORNER">%1$s</xliff:g>“ šaukinį"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"apatinis kairysis kampas"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"teksto dydis, didelis spaudinys, didelis šriftas, didelis tekstas, sutrikusio regėjimo asmuo, padaryti tekstą didesnį, šrifto didinimo priemonė, šrifto padidinimas"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"visada įjungta ekrano užsklanda, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, žyma, skaitytuvas"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"klaviatūra, lietimo technologija, vibruoti, rašymas"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"išorinis ekranas, prijungtas ekranas, išplėstas ekranas, antrasis ekranas, įtaisytas ekranas, išdėstyti ekranus, dubliuoti, pateikties dydis, pasukimas, skyra, kadrų dažnis"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"žymeklis, teksto žymeklis, teksto žymeklis, žymeklis, mirksėjimas, mirksėjimo intervalas, mirksėjimo dažnis, animacija, sumažinti animaciją, pašalinti animaciją"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Garsumas ir vibravimas"</string>
@@ -4770,10 +4770,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Reikalingas vienas iš tėvų"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Paprašyk pagalbos"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Šį nustatymą už jus turi pakeisti asmuo, kuris nustatė jūsų įrenginio ar paskyros valdiklius."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Užblokuota naudojant tėvų kontrolę"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Šis nustatymas šiuo metu užblokuotas naudojant tėvų kontrolę šiame įrenginyje. Šį nustatymą už jus turi pakeisti asmuo, kuris tvarko tėvų kontrolę."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Jei reikia daugiau informacijos, susisiekite su IT administratoriumi"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Daugiau išsamios informacijos"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administratorius gali stebėti ir tvarkyti su jūsų darbo profiliu susietas programas ir duomenis, įskaitant nustatymus, leidimus, prieigą prie įmonės duomenų, tinklo veiklą ir įrenginio vietovės informaciją."</string>
@@ -6183,10 +6181,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Kiekviena parduotuvė skirtingai vertina turinį. Programos įvertinimas gali skirtis skirtingose parduotuvėse."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtruokite programas pagal turinio įvertinimus"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Programų apribojimai"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Leisti programą"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Užblokuota"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Žiniatinklio turinio filtrai"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Svetainių filtrai, blokuojamos svetainės, naršyklės filtrai, blokuoti nepadoraus turinio svetaines, filtruoti svetaines, blokuoti paieškos rezultatus, filtruoti nepadoraus turinio paieškos rezultatus, turinio apribojimai"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Svetainės"</string>

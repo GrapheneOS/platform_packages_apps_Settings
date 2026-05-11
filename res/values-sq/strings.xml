@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Aplikacionet e fundit"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Njoftimet"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Cilësimet e shpejta"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Mbajtja e shënimeve"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Shfaq/fshih desktopin"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Zgjidh një shkurtore për <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"këndi i poshtëm majtas"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"madhësia e tekstit, shkronja të mëdha, fonti i madh, teksti i madh, shikim i dobët, bëje tekstin më të madh, zmadhuesi i fontit, zmadhimi i fontit"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"shfaqja e ambientit gjithmonë aktive, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, etiketë, lexues"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"tastierë, prekje, dridhje, shkrim"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ekran i jashtëm, ekran i lidhur, ekran shtesë, ekran i dytë, ekran i integruar, rregullo ekranet, pasqyro, madhësia e ekranit, rrotullimi, rezolucioni, shpejtësia e rifreskimit"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"kursor, kursor teksti, pulsim, intervali i pulsimit, shpejtësia e pulsimit, animacion, redukto animacionin, hiq animacionin"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volumi dhe dridhja"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certifikimi i Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifikuar"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nuk është certifikuar"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Kjo pajisje e ka kaluar testimin e përputhshmërisë me Android dhe mund të ekzekutojë në mënyrë të sigurt aplikacione nga Google dhe \"Dyqani i Play\"."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Kjo pajisje nuk e ka kaluar testimin e përputhshmërisë me Android dhe mund të jetë e pasigurt."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Përhapja e ndërtimit"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"I shpërndarë gjerësisht"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifikimi përfundoi"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Krahaso informacionet e pajisjes më poshtë me ato në pajisjen tjetër për t\'u siguruar që përputhen."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Nëse informacionet në të dyja pajisjet nuk përputhen, kjo pajisje mund të jetë duke përdorur një version të pasigurt të Android me rreziqe sigurie."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Gabim"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Gjenerimi i certifikatës së vërtetimit dështoi."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Verifikimi i certifikatës së vërtetimit dështoi."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Marrja e informacioneve nga rrjeti dështoi. Kontrollo lidhjen e internetit dhe provo përsëri."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Serveri ktheu një përgjigje të papritur. Provo përsëri më vonë."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Hash-i i ndezjes së verifikuar nuk mund të merrej për këtë pajisje. Kontakto me prodhuesin e pajisjes për ndihmë."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ky profil pune menaxhohet nga:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"I menaxhuar nga <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Hap me parazgjedhje"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Nevojitet prindi"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Kërko ndihmë"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Për ta ndryshuar këtë cilësim, personi që ka konfiguruar kontrollet për pajisjen ose llogarinë tënde do të duhet ta ndryshojë atë për ty."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Bllokuar nga kontrollet prindërore"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Ky cilësim është bllokuar aktualisht nga kontrollet prindërore në këtë pajisje. Për ta ndryshuar këtë cilësim, personi që menaxhon kontrollet prindërore do të duhet ta ndryshojë atë për ty."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Për më shumë informacione, kontakto me administratorin e teknologjisë së informacionit"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Më shumë detaje"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administratori yt mund të monitorojë dhe të menaxhojë aplikacionet dhe të dhënat e lidhura me profilin tënd të punës, duke përfshirë cilësimet, lejet, qasjen e korporatës, aktivitetin e rrjetit dhe informacionet e vendndodhjes së pajisjes."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Çdo dyqan i vlerëson ndryshe përmbajtjet. Vlerësimi i një aplikacioni mund të ndryshojë në dyqane të ndryshme."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtro aplikacionet sipas vlerësimeve të përmbajtjeve"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Kufijtë e aplikacioneve"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Lejo aplikacionin"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bllokuar"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtrat e përmbajtjeve të uebit"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtrat e uebsajteve, blloko sajtet, filtrat e shfletuesit, blloko sajtet e papërshtatshme, filtro sajtet, blloko rezultatet e kërkimit, filtro rezultatet e papërshtatshme të kërkimit, kufizimet e përmbajtjes"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Uebsajtet"</string>

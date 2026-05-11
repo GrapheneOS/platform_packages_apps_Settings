@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ടെക്‌സ്റ്റ് വലുപ്പം, വലിയ പ്രിന്റ്, വലിയ ഫോണ്ട്, വലിയ ടെക്‌സ്റ്റ്, കുറഞ്ഞ കാഴ്ച, ടെക്‌സ്റ്റ് കൂടുതൽ വലുതാക്കുക, ഫോണ്ട് വലുതാക്കൽ, ഫോണ്ടിന്റെ വലുപ്പം കൂട്ടൽ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"എപ്പോഴും ഓണായിരിക്കുന്ന ആമ്പിയന്റ് ഡിസ്പ്ലേ, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ടാഗ്, റീഡർ"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"കീബോർഡ്, ഹാപ്റ്റിക്‌സ്, വൈബ്രേറ്റ് ചെയ്യൽ, ടൈപ്പിംഗ്"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ബാഹ്യ ഡിസ്പ്ലേ, കണക്റ്റ് ചെയ്‌ത ഡിസ്പ്ലേ, വിപുലീകരിച്ച ഡിസ്പ്ലേ, രണ്ടാമത്തെ ഡിസ്പ്ലേ, ബിൽറ്റ്-ഇൻ ഡിസ്പ്ലേ, ഡിസ്പ്ലേകൾ ക്രമീകരിക്കുക, മിറർ, ഡിസ്പ്ലേ വലുപ്പം, റൊട്ടേഷൻ, റെസല്യൂഷൻ, റീഫ്രഷ് തോത്"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"കാരറ്റ്, ടെക്സ്റ്റ് കാരറ്റ്, ടെക്സ്റ്റ് കഴ്‌സർ, കഴ്‌സർ, ബ്ലിങ്കിംഗ്, ബ്ലിങ്ക് ഇടവേള, ബ്ലിങ്ക് നിരക്ക്, ആനിമേഷൻ, ആനിമേഷൻ കുറയ്‌ക്കുക, ആനിമേഷൻ നീക്കം ചെയ്യുക"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ശബ്ദവും വൈബ്രേഷനും"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect സർട്ടിഫിക്കേഷൻ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"സാക്ഷ്യപ്പെടുത്തിയത്"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"അംഗീകൃതമല്ല"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായി, Google-ൽ നിന്നും Play Store-ൽ നിന്നുമുള്ള ആപ്പുകൾ സുരക്ഷിതമായി റൺ ചെയ്യാനാകും."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായിട്ടില്ല, ഇത് സുരക്ഷിതമായിരിക്കില്ല."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"സ്വീകാര്യത വർദ്ധിപ്പിക്കുക"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"വ്യാപകമായി വിതരണം ചെയ്തത്"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"പരിശോധിച്ചുറപ്പിച്ചു"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"താഴെയുള്ള ഉപകരണ വിവരങ്ങൾ നിങ്ങളുടെ മറ്റേ ഉപകരണത്തിലെ വിവരങ്ങളുമായി പൊരുത്തപ്പെടുന്നുണ്ടെന്ന് ഉറപ്പാക്കാൻ അവ താരതമ്യം ചെയ്യുക."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"രണ്ട് ഉപകരണങ്ങളിലെയും വിവരങ്ങൾ പൊരുത്തപ്പെടുന്നില്ലെങ്കിൽ, ഈ ഉപകരണം സുരക്ഷാ അപകടസാധ്യതകളുള്ള, സുരക്ഷിതമല്ലാത്ത Android-പതിപ്പായിരിക്കാം ഉപയോഗിക്കുന്നത്."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"പിശക്"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"അറ്റസ്റ്റേഷൻ സർട്ടിഫിക്കറ്റ് ജനറേറ്റ് ചെയ്യാനായില്ല."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"അറ്റസ്റ്റേഷൻ സർട്ടിഫിക്കറ്റ് സാധൂകരിക്കാനായില്ല."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"നെറ്റ്‌വർക്കിൽ നിന്ന് വിവരങ്ങൾ ലഭ്യമാക്കാനായില്ല. നിങ്ങളുടെ ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"സെർവർ അപ്രതീക്ഷിതമായ പ്രതികരണം നൽകി. പിന്നീട് വീണ്ടും ശ്രമിക്കുക."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ഈ ഉപകരണത്തിന്റെ പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് ഹാഷ് നേടാനായില്ല. സഹായത്തിന് ഉപകരണ നിർമ്മാതാവിനെ ബന്ധപ്പെടുക."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ഈ ഔദ്യോഗിക പ്രൊഫൈൽ നിയന്ത്രിക്കുന്നത്:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> നിയന്ത്രിക്കുന്നു"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ഡിഫോൾട്ടായി തുറക്കുക"</string>

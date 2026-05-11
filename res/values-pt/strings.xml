@@ -1889,7 +1889,7 @@
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Esqueceu seu PIN?"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Seu padrão confirma sua identidade"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Seu PIN confirma sua identidade."</string>
-    <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Sua senha confirma sua identidade"</string>
+    <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Para isso, digite sua senha"</string>
     <string name="lockpassword_confirm_your_pattern_generic_profile" msgid="2552062474449423029">"Seu padrão de trabalho confirma sua identidade"</string>
     <string name="lockpassword_confirm_your_pin_generic_profile" msgid="6556640367641079244">"Seu PIN de trabalho confirma sua identidade"</string>
     <string name="lockpassword_confirm_your_password_generic_profile" msgid="5700270644291633820">"Sua senha do trabalho confirma sua identidade"</string>
@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Apps recentes"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificações"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Configurações Rápidas"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Anotações"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Mostrar/ocultar área de trabalho"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Escolha um atalho para o <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"canto inferior esquerdo"</string>
@@ -3161,7 +3160,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notificações de rede"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Receber uma notificação quando seu dispositivo se conectar a uma rede não criptografada ou quando uma rede registrar o ID do seu dispositivo ou do chip"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Gerações das redes móveis"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"A proteção contra 2G evita o uso dessas redes, que são menos seguras. Isso pode limitar a conectividade em alguns lugares. O 2G sempre é permitido para chamadas de emergência, mas pode não funcionar em roaming internacional."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"A proteção contra as vulnerabilidades do 2G evita o uso dessas redes, que são menos seguras. Isso pode limitar a conectividade em alguns lugares. O 2G sempre é permitido para chamadas de emergência, mas pode não funcionar em roaming internacional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Proteção contra rede 2G"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Criptografia"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Gerações de redes"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"tamanho do texto, letras grandes, fonte grande, texto grande, baixa visão, aumentar texto, ampliador de fonte, aumento de fonte"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"tela ambiente sempre ativada, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, etiqueta, leitor"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"teclado, retorno tátil, vibração, digitação"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"tela externa, tela conectada, tela estendida, segunda tela, tela integrada, organizar telas, espelhar, tamanho de exibição, rotação, resolução, taxa de atualização"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"cursor de texto, cursor, intermitência, intervalo de intermitência, taxa de intermitência do cursor, animação, reduzir animação, remover animação"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume e vibração"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificação do Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificado"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Não certificado"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Este dispositivo passou no teste de compatibilidade do Android e pode executar apps do Google e da Play Store com segurança."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo não passou no teste de compatibilidade do Android e pode não ser seguro."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalência do build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuído"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificação concluída"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Verifique se as informações do dispositivo abaixo correspondem às do outro dispositivo."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Se as informações nos dois dispositivos não forem iguais, este dispositivo pode estar usando uma versão não segura do Android, com riscos."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Erro"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Falha ao gerar o certificado de atestação."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Falha ao validar o certificado de atestação."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Falha ao buscar informações da rede. Confira sua conexão de internet e tente de novo."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"O servidor retornou uma resposta inesperada. Tente de novo mais tarde."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Não foi possível encontrar o hash de Inicialização Verificada para este dispositivo. Entre em contato com o fabricante para receber ajuda."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"O perfil de trabalho é gerenciado por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gerenciado por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Abrir por padrão"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Consentimento necessário"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Pedir ajuda"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Para mudar essa configuração, a pessoa que configurou os controles no seu dispositivo ou conta precisa fazer isso por você."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Ação bloqueada pelos Controles da Família"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"No momento, esta configuração está bloqueada pelos Controles da Família neste dispositivo. Para fazer alterações, a pessoa que gerencia os Controles da Família precisa mudar isso por você."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Para mais informações, entre em contato com a equipe de TI"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Mais detalhes"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Seu administrador pode monitorar e gerenciar apps e dados associados ao seu perfil de trabalho, incluindo configurações, permissões, acesso corporativo, atividade de rede e informações de local do dispositivo."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada loja categoriza o conteúdo de maneira diferente. A classificação de um app pode variar."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrar apps por classificação do conteúdo"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites para apps"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permitir app"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloqueado"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de conteúdo da Web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de sites, Bloquear sites, Filtros do navegador, Bloquear sites explícitos, Filtrar sites, Bloquear resultados de pesquisa, Filtrar resultados de pesquisa com linguagem explícita, restrições de conteúdo"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Sites"</string>

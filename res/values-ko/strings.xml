@@ -2130,8 +2130,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> 앱에서 지원하는 이 맞춤법 검사기를 사용하면 비밀번호 및 신용카드 번호와 같은 개인 정보를 비롯하여 입력한 모든 텍스트가 수집될 수 있습니다. 사용하시겠습니까?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"설정"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"언어"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"키보드 전환기 버튼 표시"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"입력란이 선택되면 탐색 메뉴에 키보드 전환기 버튼이 표시되도록 허용합니다."</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"키보드 전환 버튼 표시"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"입력란이 선택되면 탐색 메뉴에 키보드 전환 버튼이 표시되도록 허용합니다."</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"키보드 앱"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>의 언어 및 앱 설정"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"최근 앱"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"알림"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"빠른 설정"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"메모 작성"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"데스크톱 보기/숨기기"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>의 바로가기를 선택하세요"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"왼쪽 하단"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"텍스트 크기, 큰 글자, 큰 글꼴, 큰 텍스트, 저시력, 텍스트 크게, 텍스트 확대, 글꼴 확대"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"화면 보호 모드 상시 사용 설정(AOD)"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, 태그, 리더"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"키보드, 햅틱, 진동, 입력"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"외부 디스플레이, 연결된 디스플레이, 확장 디스플레이, 두 번째 디스플레이, 내장 디스플레이, 디스플레이 정렬, 미러링, 디스플레이 크기, 회전, 해상도, 화면 재생 빈도"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"캐럿, 텍스트 캐럿, 텍스트 커서, 커서, 깜박임, 깜박임 간격, 깜박임 속도, 애니메이션, 애니메이션 줄이기, 애니메이션 삭제"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"볼륨 및 진동"</string>
@@ -4365,7 +4365,7 @@
     <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"<xliff:g id="MODE_NAME">%1$s</xliff:g> 모드를 사용 중지하시겠습니까?"</string>
     <string name="zen_mode_confirm_disable_message" msgid="2703882646066764140">"사용 중지하는 경우 이 모드가 시작되지 않습니다."</string>
     <string name="zen_mode_action_disable" msgid="3552921561331044881">"사용 중지"</string>
-    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g> 모드를 사용 설정하시겠습니까?"</string>
+    <string name="zen_mode_confirm_enable_mode_title" msgid="6020902148457106017">"<xliff:g id="MODE_NAME">%1$s</xliff:g>를 사용 설정하시겠습니까?"</string>
     <string name="zen_mode_confirm_enable_message" msgid="8707142927858064775">"해당 설정에 따라 이 모드가 자동으로 시작될 수 있습니다."</string>
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"사용"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"규칙적인 일정을 따르는 모드를 설정합니다."</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 프로텍트 인증"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"인증됨"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"인증되지 않음"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"이 기기는 Android 호환성 테스트를 통과했으며, Google 및 Play 스토어의 앱을 안전하게 실행할 수 있습니다."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"이 기기는 Android 호환성 테스트를 통과하지 않았으며 안전하지 않을 수 있습니다."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"빌드 보급 현황"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"널리 배포됨"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"인증 완료"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"아래의 기기 정보를 다른 기기의 정보와 비교하여 일치하는지 확인하세요"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"두 기기의 정보가 일치하지 않으면 이 기기에서 보안 위험이 있는 안전하지 않은 버전의 Android를 사용하고 있는 것일 수 있습니다."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"오류"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"증명 인증서를 생성할 수 없습니다."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"증명 인증서를 검증할 수 없습니다."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"네트워크에서 정보를 가져올 수 없습니다. 인터넷 연결을 확인하고 다시 시도해 보세요."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"서버에서 예상치 못한 응답을 반환했습니다. 나중에 다시 시도해 주세요."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"이 기기의 자체 검사 부팅 해시를 가져올 수 없습니다. 기기 제조업체에 문의하여 지원을 받으세요."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"다음에서 이 직장 프로필을 관리합니다."</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>에서 관리"</string>
     <string name="launch_by_default" msgid="892824422067985734">"기본적으로 열기"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"부모 동의 필요"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"도움 요청"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"이 설정을 변경하려면 기기 또는 계정의 자녀 보호 기능을 설정한 사용자가 설정을 변경해야 합니다."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"자녀 보호 기능에 의해 차단되었습니다"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"현재 이 기기에서는 자녀 보호 기능으로 이 설정이 차단되어 있습니다. 이 설정을 변경하려면 자녀 보호 기능을 관리하는 사용자가 변경해야 합니다."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"자세한 내용은 IT 관리자에게 문의하세요"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"세부정보 더보기"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"관리자는 설정, 권한, 기업 액세스, 네트워크 활동, 기기의 위치 정보 등 직장 프로필과 연결된 데이터와 앱을 모니터링하고 관리할 수 있습니다."</string>
@@ -5990,7 +5981,7 @@
     <string name="grammatical_gender_title" msgid="8584242850477270828">"문법적 성별"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"문법적 성별 선택"</string>
     <string name="content_protection_preference_title" msgid="5069260032659193074">"사기성 앱 검사"</string>
-    <string name="content_protection_preference_summary" msgid="2252393849408445391">"앱 활동에서 피싱 확인"</string>
+    <string name="content_protection_preference_summary" msgid="2252393849408445391">"앱 활동에서 피싱 시도 확인"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"사기성 앱 검사 사용"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"직장용 사기성 앱 검사 사용"</string>
     <string name="content_protection_preference_subpage_summary" msgid="3595621220981703364"></string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"스토어마다 콘텐츠를 다르게 평가합니다. 앱의 등급은 스토어마다 다를 수 있습니다"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"콘텐츠 등급별로 앱 필터링"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"앱 제한"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"차단됨"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"웹 콘텐츠 필터"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"웹사이트 필터, 사이트 차단, 브라우저 필터, 선정적인 사이트 차단, 사이트 필터링, 검색 결과 차단, 선정적인 검색 결과 필터링, 콘텐츠 제한"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"웹사이트"</string>

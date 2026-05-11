@@ -3770,7 +3770,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ટેક્સ્ટનું કદ, મોટી પ્રિન્ટ, મોટા ફૉન્ટ, મોટી ટેક્સ્ટ, ઓછું વિઝન, ટેક્સ્ટને મોટી બનાવો, ફૉન્ટ મોટા બનાવનાર, ફૉન્ટની વૃદ્ધિ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"હંમેશાં ચાલુ રહેતું ઍમ્બિઅન્ટ ડિસ્પ્લે, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ટૅગ, રીડર"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"કીબોર્ડ, હેપ્ટિક, વાઇબ્રેટ, ટાઇપિંગ"</string>
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"કીબોર્ડ, હેપ્ટિક, વાઇબ્રેટ, ટાઇપિંગ, પ્રતિસાદ"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"બાહ્ય ડિસ્પ્લે, કનેક્ટેડ ડિસ્પ્લે, વધારેલું ડિસ્પ્લે, બીજું ડિસ્પ્લે, બિલ્ટ-ઇન ડિસ્પ્લે, ડિસ્પ્લે ગોઠવો, મિરર, ડિસ્પ્લે સાઇઝ, રોટેશન, રિઝોલ્યુશન, રિફ્રેશ થવાનો રેટ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"કૅરેટ, ટેક્સ્ટ કૅરેટ, ટેક્સ્ટ કર્સર, કર્સર, બ્લિંક થવું, બ્લિંક થવાનો અંતરાલ, બ્લિંક રેટ, ઍનિમેશન, ઍનિમેશન ઘટાડો, ઍનિમેશન કાઢી નાખો"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"વૉલ્યૂમ અને વાઇબ્રેશન"</string>
@@ -4430,8 +4430,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect પ્રમાણીકરણ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"પ્રમાણિત"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"પ્રમાણિત નથી"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"આ ડિવાઇસ Androidના સુસંગતતા સંબંધિત પરીક્ષણમાં પાસ થયું છે અને તે Google તથા Play Storeની ઍપ સુરક્ષિત રીતે ચલાવી શકે છે."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"આ ડિવાઇસ Androidના સુસંગતતા સંબંધિત પરીક્ષણમાં પાસ થયું નથી અને તે અસલામત હોઈ શકે છે."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"બિલ્ડની વ્યાપકતા"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"વ્યાપક રીતે વિતરિત"</string>
@@ -4463,18 +4462,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ચકાસણી પૂર્ણ થઈ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"નીચે આપેલી ડિવાઇસની માહિતીની સરખામણી તમારા અન્ય ડિવાઇસ પરની માહિતી સાથે કરો, જેથી તે મેળ ખાતી હોવાની ખાતરી કરી શકાય."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"જો બન્ને ડિવાઇસ પરની માહિતી મેળ ખાતી ન હોય, તો આ ડિવાઇસ સુરક્ષા જોખમો સાથે Androidનું અસલામત વર્ઝન ઉપયોગમાં લઈ રહ્યું હોઈ શકે છે."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"ભૂલ"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"પ્રમાણન સર્ટિફિકેટ જનરેટ કરવામાં નિષ્ફળ રહ્યાં."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"પ્રમાણન સર્ટિફિકેટને માન્ય કરવામાં નિષ્ફળ રહ્યાં."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"નેટવર્કમાંથી માહિતી મેળવવામાં નિષ્ફળ રહ્યાં. તમારું ઇન્ટરનેટ કનેક્શન ચેક કરો અને ફરી પ્રયાસ કરો."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"સર્વર તરફથી અનપેક્ષિત પ્રતિસાદ મળ્યો. થોડા સમય પછી ફરી પ્રયાસ કરો."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"આ ડિવાઇસ માટે ચકાસાયેલો બૂટઅપ હૅશ મેળવી શકાયો નથી. મદદ માટે ડિવાઇસના નિર્માતાનો સંપર્ક કરો."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"આ ઑફિસની પ્રોફાઇલ આમના દ્વારા મેનેજ થાય છે:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> દ્વારા મેનેજ થયેલું"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ડિફૉલ્ટ તરીકે ખોલો"</string>

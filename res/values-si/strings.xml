@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"මෑත යෙදුම්"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"දැනුම්දීම්"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ක්ෂණික සැකසීම්"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"සටහන් කර ගැනීම"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ඩෙස්ක්ටොපය එබී බැලීම/එබී නොබැලීම"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> සඳහා කෙටිමඟක් තෝරා ගන්න"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"පහළ-වම් කෙළවර"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"පෙළ ප්‍රමාණය, විශාල මුද්‍රණය, විශාල අකුරු, විශාල පෙළ, අඩු දෘශ්‍යතාව, පෙළ වඩා විශාල කරන්න, අකුරු වඩා විශාල කරන්න, අකුරු විශාල කිරීම"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"හැම විට ම ක්‍රියාත්මක හාත්පස සංදර්ශකය, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC ලේබලය, කියවනය"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"යතුරු පුවරුව, ස්පර්ශ, කම්පනය, ටයිප් කිරීම"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"බාහිර සංදර්ශකය, සම්බන්ධිත සංදර්ශකය, දිගු කළ සංදර්ශකය, දෙවන සංදර්ශකය, ආවේණික සංදර්ශකය, සංදර්ශක සැකසීම, දර්පණය, සංදර්ශක තරම, කරකැවීම, විභේදනය, නැවුම් කිරීමේ අනුපාතය"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"කැරට්, පෙළ කැරට්, පෙළ කර්සරය, කර්සරය, දැල්වීම, දැල්වීම් පරතරය, දැල්වීම් අනුපාතය, සජීවීකරණය, සජීවීකරණය අඩු කිරීම, සජීවීකරණය ඉවත් කිරීම"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"හඬ පරිමාව සහ කම්පනය"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play ආරක්ෂාව සහතික කිරීම"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"සහතිකලත්"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"සහතික කර නැත"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"මෙම උපාංගය Android ගැළපුම් පරීක්ෂණය සමත් වූ අතර Google සහ Play Store වෙතින් යෙදුම් ආරක්ෂිතව ධාවනය කළ හැක."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"මෙම උපාංගය Android ගැළපුම් පරීක්ෂාව සමත් වී නැති අතර අනාරක්ෂිත විය හැක."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"පැතිරීම ගොඩනඟන්න"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"පුළුල් ලෙස බෙදා හරිනු ලැබේ"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"සත්‍යාපනය සම්පූර්ණයි"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ඒවා ගැළපෙන බව සහතික කර ගැනීමට පහත උපාංග තොරතුරු ඔබේ අනෙක් උපාංගයේ ඇති ඒවා සමග සසඳන්න."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"උපාංග දෙකෙහිම තොරතුරු නොගැළපේ නම්, මෙම උපාංගය ආරක්ෂක අවදානම් සහිත Android හි අනාරක්ෂිත අනුවාදයක් භාවිතා කළ හැක."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"දෝෂය"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"සහතික කිරීමේ සහතිකය ජනනය කිරීමට අසමත් විය."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"සහතික කිරීමේ සහතිකය වලංගු කිරීමට අසමත් විය."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ජාලයෙන් තොරතුරු ලබා ගැනීමට අසමත් විය. ඔබේ අන්තර්ජාල සබැඳුම පරීක්ෂා කර නැවත උත්සාහ කරන්න."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"සේවාදායකය අනපේක්ෂිත ප්‍රතිචාරයක් ආපසු ලබා දුන්නේ ය. පසුව නැවත උත්සාහ කරන්න."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"මෙම උපාංගය සඳහා සත්‍යාපිත ඇරඹුම් හැෂ් ලබා ගත නොහැකි විය. උදවු සඳහා උපාංග නිෂ්පාදකයා සම්බන්ධ කර ගන්න."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"මෙම කාර්යාල පැතිකඩ කළමනාකරණය කරන්නේ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> විසින් කළමනාකරණය කරන ලදී"</string>
     <string name="launch_by_default" msgid="892824422067985734">"පෙරනිමියෙන් විවෘත කරන්න"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"මාපියකු අවශ්‍යයි"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"උදවු ඉල්ලන්න"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"මෙම සැකසුම වෙනස් කිරීමට, ඔබේ උපාංගය හෝ ගිණුම සඳහා පාලන සකසන පුද්ගලයා එය ඔබ වෙනුවෙන් වෙනස් කිරීමට අවශ්‍ය වේ."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"මාපිය පාලන මගින් අවහිර කර ඇත"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"මෙම සැකසීම දැනට මෙම උපාංගයෙහි මාපිය පාලන මගින් අවහිර කර ඇත. මෙම සැකසීම වෙනස් කිරීමට, මාපිය පාලන කළමනාකරණය කරන පුද්ගලයා එය ඔබ වෙනුවෙන් වෙනස් කිරීමට අවශ්‍ය වනු ඇත."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"වැඩි විස්තර සඳහා, ඔබේ IT පරිපාලක අමතන්න"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"වැඩි විස්තර"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"සැකසීම්, අවසර, සංස්ථාපිත ප්‍රවේශය, ජාල ක්‍රියාකාරකම, සහ උපාංගයේ ස්ථාන තොරතුරු ඇතුළුව, ඔබේ කාර්යාල පැතිකඩ සමඟ සම්බන්ධිත යෙදුම් සහ දත්ත නිරීක්ෂණය කිරීමට සහ කළමනාකරණය කිරීමට ඔබේ පරිපාලකට හැකිය."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"එක් එක් වෙළඳසැල අන්තර්ගතය වෙනස් ලෙස ශ්‍රේණිගත කරයි. යෙදුමක ශ්‍රේණිගත කිරීම වෙළඳසැල් හරහා වෙනස් විය හැක."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"අන්තර්ගත ශ්‍රේණිගත කිරීම් අනුව යෙදුම් පෙරහන් කරන්න"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"යෙදුම් සීමාවන්"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"යෙදුමට ඉඩ දෙන්න"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"අවහිර කර ඇත"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"වෙබ් අන්තර්ගත පෙරහන්"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"වෙබ් අඩවි පෙරහන්, අඩවි අවහිර කරන්න, බ්‍රව්සර් පෙරහන්, අසභ්‍ය අඩවි අවහිර කරන්න, අඩවි පෙරහන් කරන්න, සෙවුම් ප්‍රතිඵල අවහිර කරන්න, අසභ්‍ය සෙවුම් ප්‍රතිඵල පෙරහන් කරන්න, අන්තර්ගත සීමා කිරීම්"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"වෙබ් අඩවි"</string>

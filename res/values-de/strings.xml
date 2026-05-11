@@ -1831,7 +1831,7 @@
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Benachrichtigung erhalten, wenn die Zeitzone automatisch aktualisiert wird"</string>
     <string name="keywords_time_notification_category" msgid="2835103450233237372">"Benachrichtigung, Zeit, Uhrzeit, Zone, Zeitzone"</string>
     <string name="time_zone_offset_change_notification_toggle_title" msgid="1193662496430013157">"Geplante Zeitumstellung"</string>
-    <string name="time_zone_offset_change_notification_toggle_summary" msgid="5968024653460815774">"Du erhältst eine Benachrichtigung bei einer geplanten Zeitumstellung, z. B. bei der Umstellung auf die Sommerzeit"</string>
+    <string name="time_zone_offset_change_notification_toggle_summary" msgid="5968024653460815774">"Benachrichtigung bei einer geplanten Zeitumstellung erhalten, z. B. bei der Umstellung auf die Sommerzeit"</string>
     <string name="keywords_time_zone_offset_change_notification_category" msgid="8387079903065649221">"Sommerzeit, Sommerzeitumstellung, Zeitumstellung, geplante Zeitumstellung"</string>
     <string name="footer_time_zone_offset_change_next_change" msgid="8084602449443278109">"Nächste Änderung"</string>
     <string name="footer_time_zone_offset_change_no_next_change" msgid="3377219282350130919">"Keine geplanten Änderungen"</string>
@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Zuletzt aktive Apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Benachrichtigungen"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Schnelleinstellungen"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Notizen"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Desktop ein-/ausblenden"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Kurzbefehl für <xliff:g id="CORNER">%1$s</xliff:g> auswählen"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"linke untere Ecke"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"Textgröße, Großdruck, Großschrift, großer Text, eingeschränktes Sehvermögen, Text vergrößern, Textvergrößerung"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"immer aktiver Bildschirmschoner, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, Tag, Lesegerät"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"Tastatur, Haptik, Vibration, Eingabe"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"externes Display, verbundenes Display, erweitertes Display, zweites Display, integriertes Display, Displays anordnen, spiegeln, Displaygröße, Ausrichtung, Auflösung, Aktualisierungsrate"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"Caret, Textcursor, Cursor, blinken, Blinkintervall, Blinkgeschwindigkeit, Animation, Animation reduzieren, Animation entfernen"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Lautstärke und Vibration"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-Zertifizierung"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Zertifiziert"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nicht zertifiziert"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Dieses Gerät hat die Android-Kompatibilitätsprüfung bestanden und kann Apps von Google und aus dem Google Play Store sicher ausführen."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Dieses Gerät hat die Android-Kompatibilitätsprüfung nicht bestanden und ist möglicherweise unsicher."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Build-Verbreitung"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Weit verbreitet"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Überprüfung abgeschlossen"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Vergleiche die Geräteinformationen unten mit denen auf deinem anderen Gerät, um sicherzustellen, dass sie übereinstimmen."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Wenn die Informationen auf beiden Geräten nicht übereinstimmen, verwendet dieses Gerät möglicherweise eine unsichere Android-Version mit Sicherheitsrisiken."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Fehler"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Attestierungszertifikat konnte nicht generiert werden."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Attestierungszertifikat konnte nicht validiert werden."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Informationen konnten nicht aus dem Netzwerk abgerufen werden. Prüfe deine Internetverbindung und versuche es noch einmal."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Der Server hat eine unerwartete Antwort zurückgegeben. Versuche es später noch einmal."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Der Hash des Bootmodus mit Verifikation konnte für dieses Gerät nicht abgerufen werden. Wende dich für weitere Hilfe an den Gerätehersteller."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Dieses Arbeitsprofil wird verwaltet von:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Verwaltet von <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Standardmäßig öffnen"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Elternerlaubnis erforderlich"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Um Hilfe bitten"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Wenn du diese Einstellung ändern möchtest, muss die Person, die die Einstellungen für dein Gerät oder Konto festgelegt hat, die Änderung für dich vornehmen."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Durch Jugendschutzeinstellungen blockiert"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Diese Einstellung ist derzeit durch die Jugendschutzeinstellungen auf diesem Gerät blockiert. Sie kann nur von der Person geändert werden, die die Jugendschutzeinstellungen verwalten darf."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Wenn du mehr wissen möchtest, wende dich an deinen IT-Administrator"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Weitere Details"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Dein Administrator kann die mit deinem Arbeitsprofil verbundenen Apps und Daten überwachen und verwalten, einschließlich der Einstellungen, Berechtigungen, Zugriffe auf Unternehmensinhalte, Netzwerkaktivitäten und Standortdaten des Geräts."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Jeder App-Shop stuft Inhalte anders ein. Die Einstufung einer App kann daher je nach App-Shop unterschiedlich sein."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Apps nach Altersfreigabe filtern"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-Limits"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App zulassen"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blockiert"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filter für Webinhalte"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefilter, Websites blockieren, Browserfilter, Anstößige Websites blockieren, Websites filtern, Suchergebnisse blockieren, Anstößige Suchergebnisse filtern, Inhaltsbeschränkungen"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

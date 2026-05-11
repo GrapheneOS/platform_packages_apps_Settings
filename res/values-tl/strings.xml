@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"laki ng text, malaking print, malaking font, malaking text, malabong paningin, palakihin ang text, pampalaki ng font, pagpapalaki ng font"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"palaging naka-on na ambient display, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, reader"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"keyboard, haptics, pag-vibrate, pag-type"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"external na display, nakakonektang display, naka-extend na display, pangalawang display, naka-built in na display, ayusin ang mga display, i-mirror, laki ng display, rotation, resolution, rate ng pag-refresh"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"caret, caret ng text, cursor ng text, cursor, nagbi-blink, interval ng pag-blink, rate ng pag-blink, animation, bawasan ang animation, alisin ang animation"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume at pag-vibrate"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certification ng Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Hindi certified"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Pumasa ang device na ito sa pag-test sa compatibility ng Android at ligtas itong makakapagpagana ng mga app mula sa Google at sa Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Hindi nakapasa ang device na ito sa pag-test sa compatibility ng Android at posibleng hindi ito ligtas."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Pagkalaganap ng build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Malawakang ipinamahagi"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Tapos na ang pag-verify"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Ihambing ang impormasyon ng device sa ibaba sa impormasyon ng isa mo pang device para matiyak na magkatugma ang mga ito."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Kung hindi tumutugma ang impormasyon sa parehong device, posibleng gumagamit ang device na ito ng hindi ligtas na bersyon ng Android na may mga panganib sa seguridad."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Error"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Hindi nakabuo ng certificate sa pagpapatunay."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Hindi na-validate ang certificate sa pagpapatunay."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Hindi nakuha ang impormasyon mula sa network. Suriin ang iyong koneksyon sa internet at subukan ulit."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Nagbalik ang server ng hindi inaasahang sagot. Subukan ulit sa ibang pagkakataon."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Hindi makuha ang hash ng na-verify na pag-boot para sa device na ito. Makipag-ugnayan sa manufacturer ng device para sa tulong."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ang profile sa trabahong ito ay pinapamahalaan ng:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Pinapamahalaan ng <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Buksan bilang default"</string>

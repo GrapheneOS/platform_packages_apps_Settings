@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Programu za karibuni"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Arifa"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Mipangilio ya haraka"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Kuandika madokezo"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Kuchungulia/kuacha kuchungulia eneokazi"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Chagua njia ya mkato ya <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"kona ya chini kushoto"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ukubwa wa maandishi, chapa kubwa, fonti kubwa, maandishi makubwa, uwezo mdogo wa kuona, ongeza ukubwa wa maandishi, kikuza fonti, kuongeza ukubwa wa fonti"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"onyesho tulivu lisilozimwa kamwe, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tagi, kisomaji"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"kibodi, miguso, mtetemo, kuandika"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"skrini ya nje, skrini iliyounganishwa, skrini nyingi, skrini ya pili, skrini iliyojumuishwa, panga skrini, kioo, ukubwa wa skrini, mzunguko, ubora, kiwango cha kuonyesha upya"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"kareti, kareti ya maandishi, kiteuzi cha maandishi, kiteuzi, kumweka, muda wa kumweka, mara za kumweka, uhuishaji, kupunguza uhuishaji, kuondoa uhuishaji"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Kiwango cha sauti na mtetemo"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Cheti cha Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Umethibitishwa"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Haujathibitishwa"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Kifaa hiki kilifaulu jaribio la uoanifu wa Android na kinaweza kutekeleza programu zinazotoka Google na Duka la Google Play kwa usalama."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Kifaa hiki hakijafaulu jaribio la uoanifu wa Android na huenda si salama."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Ueneaji wa muundo"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Imesambazwa kote"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Imemaliza kuthibitisha"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Linganisha maelezo ya kifaa yaliyo hapa chini na yaliyo kwenye kifaa chako kingine ili uhakikishe kuwa yanalingana."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ikiwa maelezo kwenye vifaa vyote viwili hayalingani, huenda kifaa hiki kinatumia toleo la Android lisilo salama lenye hatari za kiusalama."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Hitilafu"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Imeshindwa kutayarisha cheti cha uthibitishaji."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Imeshindwa kuthibitisha cheti cha uthibitishaji."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Imeshindwa kupata maelezo kutoka kwenye mtandao. Angalia muunganisho wako wa intaneti kisha ujaribu tena."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Seva imerejesha jibu lisilotarajiwa. Jaribu tena baadaye."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Imeshindwa kupata msimbo wa uthibitishaji wa uanzishaji wa kifaa hiki. Wasiliana na mtengenezaji wa kifaa ili upate usaidizi."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Wasifu huu wa kazini unasimamiwa na:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Inasimamiwa na <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Fungua moja kwa moja"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Mzazi anahitajika"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Omba usaidizi"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Ili ubadilishe mipangilio hii, mtu aliyeweka vidhibiti kwenye kifaa au akaunti yako atahitaji kukubadilishia."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Yamezuiwa na vidhibiti vya wazazi"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Kwa sasa mipangilio hii imezuiwa na vidhibiti vya wazazi kwenye kifaa hiki. Mtu anayesimamia vidhibiti vya wazazi atahitaji kukubadilishia ili ubadilishe mipangilio hii."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Ili upate maelezo zaidi, wasiliana na Msimamizi wako wa TEHAMA"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Maelezo zaidi"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Msimamizi wako anaweza kufuatilia na kudhibiti programu na data zinazohusiana na wasifu wako wa kazini, ikiwa ni pamoja na mipangilio, ruhusa, ufikiaji wa shirika, shughuli za mtandao na maelezo ya mahali kilipo kifaa."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Kila duka hukadiria maudhui kwa njia tofauti. Ukadiriaji wa programu unaweza kutofautiana kwenye maduka mbalimbali."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Chuja programu kulingana na daraja za maudhui"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Vikomo vya muda wa kutumia"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Ruhusu programu"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Imezuiwa"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Vichujio vya maudhui ya wavuti"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Vichujio vya tovuti, Zuia tovuti, Vichujio vya kivinjari, Zuia tovuti chafu, Chuja tovuti, Zuia matokeo ya utafutaji, Chuja matokeo ya utafutaji yenye lugha chafu, vizuizi vya maudhui"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Tovuti"</string>

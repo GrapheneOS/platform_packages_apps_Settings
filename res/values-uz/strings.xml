@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Oxirgi ilovalar"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Bildirishnomalar"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Tezkor sozlamalar"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Qayd olish"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Desktopni chiqarish/berkitish"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> uchun yorliqni tanlang"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"pastki chap burchak"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"matn oʻlchami, katta bosma, katta yozuv, katta matn, zaif koʻrish, matnni kattalashtirish, yozuvni kattalashtirish, katta yozuv"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"doim yoniq ambient display, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, teg, rider"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"klaviatura, haptik, tebranish, yozish"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"tashqi displey, ulangan displey, kengaytirilgan displey, ikkinchi displey, ichki displey, displeylarni tartiblash, aks ettirish, displey oʻlchami, burish, aniqlik darajasi, yangilanish chastotasi"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"faol kursor, matn faol kursori, matn kursori, kursor, miltillash, miltillash intervali, miltillash tezligi, animatsiya, animatsiyani kamaytirish, animatsiyani olib tashlash"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Tovush balandligi va tebranish"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect sertifikati"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikatlangan"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifikatlanmagan"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Bu qurilma Android muvofiqlik sinovidan oʻtgan va Google va Play Market ilovalarini xavfsiz ishga tushirishi mumkin."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Bu qurilma Android muvofiqlik sinovidan oʻtmagan va xavfli boʻlishi mumkin."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Tarqalishni oshirish"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Keng tarqalgan"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Tasdiqlash yakunlandi"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Quyidagi qurilma maʼlumotlarini boshqa qurilmangizdagisi bilan solishtiring va ular bir xilligiga ishonch hosil qiling."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Agar ikkala qurilmadagi maʼlumotlar bir-biriga mos kelmasa, ushbu qurilmada xavfsizlikka tahdid soluvchi ishonchsiz Android versiyasi oʻrnatilgan boʻlishi mumkin."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Xato"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Tasdiqlash sertifikati yaratilmadi."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Tasdiqlash sertifikati tasdiqlanmadi."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Tarmoqdan axborot olinmadi. Internet aloqasini tekshiring va qaytadan urining."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Server kutilmagan javob qaytardi. Keyinroq qayta urining."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Bu qurilma uchun tasdiqlangan yuklash heshini olish imkonsiz. Yordam uchun qurilma ishlab chiqaruvchisiga murojaat qiling."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Bu ish profili quyidagi tomonidan boshqariladi:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> tomonidan boshqariladi"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Birlamchi sifatida ochish"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Ota-ona zarur"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Yordam soʻrash"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Bu sozlamani oʻzgartirish uchun qurilmangiz yoki hisobingiz uchun parametrlarni sozlagan kishi uni siz uchun oʻzgartirishi kerak."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Ota-ona nazorati tomonidan bloklangan"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Bu sozlama hozirda bu qurilmadagi ota-ona nazorati tomonidan bloklangan. Bu sozlamani oʻzgartirish uchun ota-ona nazoratini boshqaradigan shaxs uni siz uchun oʻzgartirishi kerak."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Batafsil axborot olish uchun administratoringizga murojaat qiling"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Qo‘shimcha tafsilotlar"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administratoringiz ishchi profilingiz bilan bog‘liq ilova va ma’lumotlarni, jumladan, sozlamalar, ruxsatnomalar, korporativ kirish huquqi, tarmoqdagi faollik va qurilmaning joylashuvi haqidagi ma’lumotlarni kuzatishi va boshqarishi mumkin."</string>

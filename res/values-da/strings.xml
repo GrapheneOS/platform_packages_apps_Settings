@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Seneste apps"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notifikationer"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Kvikmenu"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Notetagning"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Vis/skjul skrivebordet"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Vælg en genvej til <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"nederste venstre hjørne"</string>
@@ -3652,7 +3651,7 @@
     <string name="account_dashboard_default_summary" msgid="7976899924144356939">"Forslag til login og autofyld"</string>
     <string name="app_default_dashboard_title" msgid="4071015747629103216">"Standardapps"</string>
     <string name="cloned_apps_dashboard_title" msgid="5542076801222950921">"Klonede apps"</string>
-    <string name="desc_cloned_apps_intro_text" msgid="1369621522882622476">"Opret en anden forekomst af appen, så du kan bruge to konti på samme tid."</string>
+    <string name="desc_cloned_apps_intro_text" msgid="1369621522882622476">"Opret en anden instans af appen, så du kan bruge to konti på samme tid."</string>
     <string name="desc_cloneable_app_list_text" msgid="3354586725814708688">"Apps, der kan klones."</string>
     <string name="cloned_apps_summary" msgid="8805362440770795709">"<xliff:g id="CLONED_APPS_COUNT">%1$s</xliff:g> er klonet, <xliff:g id="ALLOWED_APPS_COUNT">%2$d</xliff:g> kan klones"</string>
     <string name="delete_all_app_clones" msgid="3489053361980624999">"Slet alle appkloner"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"tekststørrelse, stor skrifttype, store bogstaver, stor skrifttype, stor tekst, nedsat syn, gør teksten større, større skrifttype, forstørrelse af skrifttype"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"altid aktiv låseskærm, AOD (always on ambient display)"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, læser"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"tastatur, haptisk teknologi, vibrer, indtastning"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ekstern skærm, forbundet skærm, udvidet skærm, anden skærm, indbygget skærm, organiser skærme, spejl, skærmstørrelse, rotation, opløsning, opdateringshastighed"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"markør, tekstmarkør, skrivemarkør, indtastningsmarkør, blinkende, blinkinterval, blinkrate, animation, reducer animation, fjern animation"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Lydstyrke og vibration"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-certificering"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificeret"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ikke certificeret"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Denne enhed har bestået test af Android-kompatibilitet og kan køre apps fra Google og Play Butik på en sikker måde."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Denne enhed har ikke bestået test af Android-kompatibilitet og er muligvis ikke sikker."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Opbyg udbredelse"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Bredt distribueret"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificeringen er gennemført"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Sammenlign enhedsoplysningerne nedenfor med oplysningerne på din anden enhed for at sikre, at de stemmer overens."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Hvis oplysningerne på de respektive enheder ikke stemmer overens, bruger denne enhed muligvis en usikker version af Android, som udgør en sikkerhedsrisiko."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Fejl"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Attestationscertifikatet kunne ikke genereres."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Attestationscertifikatet kunne ikke valideres."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Oplysningerne kunne ikke hentes fra netværket. Tjek din internetforbindelse, og prøv igen."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Serveren returnerede et uventet svar. Prøv igen senere."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Der kunne ikke hentes en hash-værdi for verificeret opstart til denne enhed. Kontakt enhedsproducenten for at få hjælp."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Denne arbejdsprofil administreres af:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administreret af <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Åbn som standard"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Dette kræver en forælder"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Bed om hjælp"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Hvis du vil ændre denne indstilling, skal den person, der har konfigureret indstillingerne for din enhed eller konto, ændre den for dig."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Blokeret af børnesikring"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Denne indstilling er i øjeblikket blokeret af børnesikring på denne enhed. Hvis du vil ændre denne indstilling, skal den person, der administrerer børnesikring, ændre den for dig."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Få flere oplysninger ved at kontakte din it-administrator."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Flere oplysninger"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Din administrator kan overvåge og administrere apps og data, der er knyttet til din arbejdsprofil, herunder indstillinger, tilladelser, virksomhedsadgang, netværksaktivitet og enhedens lokationsoplysninger."</string>

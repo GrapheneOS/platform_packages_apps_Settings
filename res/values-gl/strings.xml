@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Aplicacións recentes"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificacións"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Configuración rápida"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Toma de notas"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Mostrar ou ocultar escritorio"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Escoller un atallo para a <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"esquina inferior esquerda"</string>
@@ -3773,7 +3772,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"tamaño do texto, letra grande, tipo de letra grande, texto grande, visión reducida, agrandar texto, función para aumentar o tamaño da letra, aumento do tamaño da letra"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"pantalla en suspensión sempre acendida, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, etiqueta, lector"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"teclado, tecnoloxía háptica, vibrar, escribir"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"pantalla externa, pantalla conectada, pantalla ampliada, segunda pantalla, pantalla integrada, organizar pantallas, replicar, tamaño da pantalla, rotación, resolución, frecuencia de actualización"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"cursor, cursor de texto, pestanexo, intervalo de escintileo, velocidade de escintileo, animación, reducir animación, quitar animación"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume e vibración"</string>
@@ -4433,8 +4433,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificación de Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificado"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certificado"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Este dispositivo superou as probas de compatibilidade con Android e pode executar de forma segura as aplicacións de Google e de Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo non superou as probas de compatibilidade de Android e pode non ser seguro."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalencia da compilación"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuída"</string>
@@ -4466,18 +4465,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Completar a verificación"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compara a información do dispositivo que aparece abaixo coa do outro para asegurarte de que coincidan."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Se a información de ambos os dispositivos non coincide, é posible que este estea usando unha versión de Android non segura, cos riscos de seguranza que iso implicaría."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Produciuse un erro"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Produciuse un erro ao xerar o certificado de atestación."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Produciuse un erro ao validar o certificado de atestación."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Produciuse un erro ao obter información da rede. Comproba a conexión a Internet e téntao de novo."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"O servidor mostrou unha resposta inesperada. Téntao de novo máis tarde."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Non se puido obter o hash de arranque verificado deste dispositivo. Ponte en contacto co fabricante para obter asistencia."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Este perfil de traballo está xestionado por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Xestionado por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Abrir de forma predeterminada"</string>
@@ -4772,10 +4765,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Cómpre consentimento parental"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Pedir axuda"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Para cambiar esta opción de configuración, a persoa que configurou os controis para o teu dispositivo ou conta terá que cambiala por ti."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Acción bloqueada polos controis parentais"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Esta opción de configuración está bloqueada polos controis parentais neste dispositivo. Se queres cambiar este axuste, terás que pedirllo á persoa que che xestiona os controis parentais."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Para obter máis información, contacta co teu administrador de TI"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Máis detalles"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"O teu administrador pode supervisar e xestionar as aplicacións e os datos asociados ao teu perfil de traballo, mesmo os permisos, a configuración, o acceso corporativo, a actividade da rede e a información de localización do dispositivo."</string>
@@ -6182,10 +6173,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada tenda clasifica o contido de forma diferente. A valoración dunha aplicación pode variar dunha tenda a outra."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtra as aplicacións segundo a clasificación de contido"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límites nas aplicacións"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permitir aplicación"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloqueada"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de contido web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de sitios web, Bloquear sitios, Filtros do navegador, Bloquear sitios con contido explícito, Filtrar sitios, Bloquear resultados de busca, Filtrar resultados de busca explícitos, Restricións de contido"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Sitios web"</string>

@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ٹیکسٹ کا سائز، بڑا پرنٹ، بڑا فونٹ، بڑا ٹیکسٹ، کم وژن، ٹیکسٹ کو بڑا کرنا، فونٹ کو بڑا کرنے والا ٹول، فونٹ بڑا کرنا"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"‏ہمیشہ آن ایمبیئنٹ ڈسپلے، AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"‏nfc، ٹیگ، ریڈر"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"کی بورڈ، ہیپٹکس، وائبریٹ، ٹائپنگ"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"بیرونی ڈسپلے، منسلک ڈسپلے، توسیعی ڈسپلے، دوسرا ڈسپلے، بلٹ ان ڈسپلے، ڈسپلیز کی ترتیب دیں، دو طرفہ مطابقت پذیر بنانا، ڈسپلے کا سائز، گردش، ریزولیوشن، ریفریش ریٹ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"کیرٹ، ٹیکسٹ کیرٹ، ٹیکسٹ کرسر، کرسر، بلنکنگ، بلنک وقفہ، بلنک ریٹ، اینیمیشن، اینیمیشن کو کم کریں، اینیمیشن کو ہٹائیں"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"والیوم اور وائبریشن"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏‫Play Protect سرٹیفیکیشن"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"مستند"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"غیر تصدیق شدہ"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"‏یہ آلہ Android موافقت کی جانچ میں کامیاب رہا ہے اور یہ Google اور Play اسٹور کی ایپس کو محفوظ طریقے سے چلا سکتا ہے۔"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏اس آلہ نے Android موافقت کی جانچ پاس نہیں کی ہے اور یہ غیر محفوظ ہو سکتا ہے۔"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"غلبہ بنائیں"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"وسیع پیمانے پر تقسیم کیا گیا"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"توثیق مکمل ہو گئی"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ذیل میں آلہ کی معلومات کا اپنے دوسرے آلہ پر موجود معلومات سے موازنہ کریں تاکہ یہ یقینی بنایا جا سکے کہ وہ مماثل ہیں۔"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏اگر دونوں آلات پر موجود معلومات مماثل نہیں ہیں تو ہو سکتا ہے یہ آلہ سیکیورٹی خطرات کے ساتھ Android کا غیر محفوظ ورژن استعمال کر رہا ہو۔"</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"خرابی"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"تصدیق کا سرٹیفکیٹ تخلیق کرنے میں ناکام۔"</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"تصدیقی سرٹیفکیٹ کی توثیق کرنے میں ناکام۔"</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"نیٹ ورک سے معلومات حاصل کرنے میں ناکام۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔"</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"سرور نے ایک غیر متوقع جواب دیا۔ بعد میں دوبارہ کوشش کریں۔"</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"اس آلہ کے لیے تصدیق شدہ بوٹ ہیش حاصل نہیں ہو سکا۔ مدد کے لیے آلہ کے مینوفیکچرر سے رابطہ کریں۔"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"یہ دفتری پروفائل اس کے زیر انتظام ہے:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"‫<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> کے زیر انتظام ہے"</string>
     <string name="launch_by_default" msgid="892824422067985734">"بطور ڈیفالٹ کھولیں"</string>
@@ -5828,9 +5822,9 @@
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"‏آپ اسے ترتیبات میں آف کر سکتے ہیں، لیکن 2G کم محفوظ ہے اور آپ کے ڈیٹا کو خطرے میں ڈال سکتا ہے"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"ترتیبات"</string>
     <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"‏‫2G نیٹ ورک کی کمزوریوں سے تحفظ آف ہے"</string>
-    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"‏آپ اسے دوبارہ آن کر سکتے ہیں، لیکن ایمرجنسی کالز منسلک نہیں ہو سکتی ہیں۔ ہو سکتا ہے آپ کا کیریئر 2G کے بغیر ایمرجنسی کالنگ کو سپورٹ نہ کرے۔"</string>
+    <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"‏آپ اسے دوبارہ آن کر سکتے ہیں، لیکن ممکن ہے ایمرجنسی کالز منسلک نہ ہوں۔ ہو سکتا ہے آپ کا کیریئر 2G کے بغیر ایمرجنسی کالنگ کو سپورٹ نہ کرے۔"</string>
     <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"‏‫2G نیٹ ورک کی کمزوریوں سے تحفظ کو آن کریں؟"</string>
-    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"‏آپ اسے دوبارہ آن کر سکتے ہیں، لیکن ایمرجنسی کالز منسلک نہیں ہو سکتی ہیں۔ ہو سکتا ہے آپ کا کیریئر 2G کے بغیر ایمرجنسی کالنگ کو سپورٹ نہ کرے۔"</string>
+    <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"‏آپ اسے دوبارہ آن کر سکتے ہیں، لیکن ممکن ہے ایمرجنسی کالز منسلک نہ ہوں۔ ہو سکتا ہے آپ کا کیریئر 2G کے بغیر ایمرجنسی کالنگ کو سپورٹ نہ کرے۔"</string>
     <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"ہو سکتا ہے آپ ایمرجنسی کالز نہ کر سکیں"</string>
     <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"آن کریں"</string>
     <string name="app_info_all_services_label" msgid="1487070364839071105">"تمام سروسز"</string>

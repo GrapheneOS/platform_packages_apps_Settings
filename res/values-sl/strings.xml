@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"velikost besedila, velika pisava, velike črke, veliko besedilo, slabovidnost, povečaj besedilo, povečevalnik pisave, povečanje pisave"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"stalno vklopljen ambientalni ohranjevalnik zaslona, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, oznaka, bralnik"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"tipkovnica, tipna tehnologija, vibriranje, tipkanje"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"zunanji zaslon, povezan zaslon, razširjen zaslon, drugi zaslon, vgrajeni zaslon, razporeditev zaslonov, zrcaljenje, velikost prikaza, sukanje, ločljivost, hitrost osveževanja"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"kazalka, kazalka besedila, kazalec besedila, kazalec, utripanje, interval utripanja, hitrost utripanja, animacija, zmanjšanje števila sličic animacije, odstranitev animacije"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Glasnost in vibriranje"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Potrdilo za Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Potrjena"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ni potrjena"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Ta naprava je uspešno opravila preizkus združljivosti z Androidom in lahko varno izvaja aplikacije iz Googla in Trgovine Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Ta naprava ni uspešno opravila preizkusa združljivosti z Androidom in morda ni varna."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Razširjenost različice"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko razširjena"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Preverjanje je dokončano"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Spodnje podatke o napravi primerjajte s podatki v drugi napravi, da se prepričate, da se ujemajo."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Če se podatki v obeh napravah ne ujemajo, ta naprava morda uporablja različico Androida, ki ni varna in predstavlja varnostna tveganja."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Napaka"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Generiranje potrdila o potrditvi ni uspelo."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Preverjanje veljavnosti potrdila o potrditvi ni uspelo."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Pridobivanje podatkov iz omrežja ni uspelo. Preverite internetno povezavo in poskusite znova."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Strežnik je vrnil nepričakovan odgovor. Poskusite znova pozneje."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Zgoščene vrednosti preverjanja ob zagonu za to napravo ni bilo mogoče pridobiti. Za pomoč se obrnite na proizvajalca naprave."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ta delovni profil upravlja:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Upravlja: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Privzeto odpiranje"</string>
@@ -6179,10 +6173,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Vsaka trgovina vsebino ocenjuje drugače. Kategorija vsebine aplikacije se lahko razlikuje med trgovinami."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtriranje aplikacij po kategorijah vsebine"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Omejitve uporabe aplikacij"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dovoli aplikacijo"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokirano"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtri spletne vsebine"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"filtri spletnih mest, blokiranje spletnih mest, filtri v brskalniku, blokiranje eksplicitnih spletnih mest, filtriranje spletnih mest, blokiranje rezultatov iskanja, filtriranje eksplicitnih rezultatov iskanja, omejitve vsebine"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Spletna mesta"</string>

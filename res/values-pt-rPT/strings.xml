@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Apps recentes"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificações"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Definições rápidas"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Tomar notas"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Ver/ocultar ambiente de trabalho"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Escolha um atalho para o <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"canto inferior esquerdo"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"tamanho do texto, formato·grande, tipo de letra grande, texto grande, visão reduzida, aumentar o texto, aumentar o tipo de letra, aumento do tipo de letra"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ecrã ambiente sempre ativado, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, etiqueta, leitor"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"teclado, funcionalidade tátil, vibrar, escrita"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ecrã externo, ecrã ligado, ecrã alargado, segundo ecrã, ecrã integrado, organizar ecrãs, espelhar, tamanho da visualização, rotação, resolução, taxa de atualização"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"cursor, cursor de texto, intermitente, intervalo de intermitência, taxa de intermitência, animação, reduzir animação, remover animação"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume e vibração"</string>
@@ -4763,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"São necessários os pais"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Pede ajuda"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Para alterar esta definição, a pessoa que configurou os controlos para o teu dispositivo ou conta tem de a alterar por ti."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Bloqueado pelos controlos parentais"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Esta definição está atualmente bloqueada pelos controlos parentais neste dispositivo. Para alterar esta definição, a pessoa que gere os controlos parentais tem de a alterar por ti."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Para mais informações, contacte o administrador de TI"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Mais detalhes"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"O gestor pode monitorizar e gerir as aplicações e os dados associados ao seu perfil de trabalho, incluindo as definições, as autorizações, o acesso empresarial, a atividade da rede e as informações de localização do dispositivo."</string>

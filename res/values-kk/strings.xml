@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"мәтін өлшемі, үлкен жазу, үлкен қаріп, үлкен мәтін, нашар көру қабілеті, мәтінді ұлғайту, қаріпті ұлғайту"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"әрдайым скринсейверде, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, белгі, оқу құралы"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"пернетақта, хептика, діріл, теру"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"сыртқы дисплей, байланысқан дисплей, жайылған дисплей, екінші дисплей, орнатылған дисплей, дисплейлерді реттеу, қайталау, экрандағы элементтердің өлшемі, бұру, ажыратымдылық, жаңарту жиілігі"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"мәтіндік курсор, мәтін курсоры, курсор, жыпылықтау, жыпылықтау аралығы, жыпылықтау жиілігі, анимация, анимацияны азайту, анимацияны өшіру"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Дыбыс деңгейі және діріл"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect сертификаты"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертификатталды"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Сертификаты жоқ"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Бұл құрылғы Android үйлесімділік сынағынан өтті және Google мен Play Store-дағы қолданбаларды қауіпсіз түрде іске қоса алады."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Бұл құрылғы Android үйлесімділік сынағынан өтпеді, ол қауіпті болуы мүмкін."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Құраманың таралуы"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Кеңінен таратылған."</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Растау аяқталды"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Төмендегі құрылғы туралы ақпаратты басқа құрылғыдағы ақпаратпен салыстырып, олардың сәйкес келетініне көз жеткізіңіз."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Екі құрылғыдағы ақпарат сәйкес келмесе, бұл құрылғы қауіпсіздікке қатер төндіретін Android жүйесінің қауіпті нұсқасын пайдаланып жатқан болуы мүмкін."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Қате"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Аттестация сертификаты жасалмады."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Аттестация сертификаты расталмады."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Желіден ақпарат алынбады. Интернет байланысын тексеріп, әрекетті қайталап көріңіз."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Сервер күтпеген жауап қайтарды. Кейінірек қайталап көріңіз."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Бұл құрылғының расталған жүктеу хешін алу мүмкін болмады. Көмек алу үшін құрылғы өндірушісіне хабарласыңыз."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Бұл жұмыс профилін басқаратын:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> арқылы басқарылады"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Әдепкідей ашу"</string>
@@ -5827,9 +5821,9 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"2G желісінен қорғау функциясы қосулы"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Мұны \"Параметрлер\" бөлімінен өшіре аласыз. Бірақ 2G желісінің қауіпсіздігі төмен болғандықтан, дерегіңізге қауіп төнуі мүмкін."</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Параметрлер"</string>
-    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G желісін қорғау функциясы өшірулі"</string>
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"2G желісінен қорғау функциясы өшірулі"</string>
     <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Оны қайта қосуға болады, бірақ құтқару қызметіне қоңырау шалынбауы мүмкін. Операторыңыз 2G желісінсіз құтқару қызметіне қоңырау шалуға қолдау көрсетпеуі мүмкін."</string>
-    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G желісін қорғау функциясын қосу керек пе?"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"2G желісінен қорғау функциясын қосу керек пе?"</string>
     <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Оны қайта қосуға болады, бірақ құтқару қызметіне қоңырау шалынбауы мүмкін. Операторыңыз 2G желісінсіз құтқару қызметіне қоңырау шалуға қолдау көрсетпеуі мүмкін."</string>
     <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Құтқару қызметіне қоңырау шала алмауыңыз мүмкін."</string>
     <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Қосу"</string>

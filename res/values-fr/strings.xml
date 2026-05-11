@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Applis récentes"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notifications"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Réglages rapides"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Prise de note"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Afficher/Masquer le bureau"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Sélectionnez un raccourci pour le <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"coin inférieur gauche"</string>
@@ -2602,7 +2601,7 @@
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Étendu"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Thème sombre étendu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Applis individuelles"</string>
-    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Applique automatiquement le thème sombre à la plupart des applis qui ne le proposent pas, afin d\'améliorer l\'accessibilité."</string>
+    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Applique automatiquement le thème sombre à la plupart des applis qui ne le proposent pas, afin d\'améliorer l\'accessibilité"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"En cas de problème avec l\'option étendue, utilisez l\'option standard."</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"forcer l\'inversion, inversion des couleurs, contraste, inversion intelligente"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"forcer l\'inversion, inversion des couleurs, contraste, inversion intelligente, par appli, exceptions, applis individuelles, mode sombre pour les applis"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"taille du texte, gros caractères, grande police, gros texte, vision basse, agrandir le texte, agrandisseur de police, agrandissement de la police"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"Mode Always-on affichage ambiant, mode Always-on"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, tag, lecteur"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"clavier, technologies haptiques, vibrer, saisie"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"écran externe, écran connecté, écran étendu, deuxième écran, écran intégré, organiser les écrans, dupliquer, taille de l\'écran, rotation, résolution, fréquence d\'actualisation"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"curseur, curseur de texte, curseur de saisie, clignotement, intervalle de clignotement, fréquence de clignotement, animation, réduire l\'animation, supprimer l\'animation"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume et vibreur"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certification Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifié"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certifié"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Cet appareil a réussi les tests de compatibilité Android et peut exécuter de manière sécurisée les applis de Google et du Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Cet appareil n\'a pas réussi les tests de compatibilité Android et peut présenter un risque."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prévalence du build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Largement distribué"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Validation terminée"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Comparez les informations de l\'appareil ci-dessous avec celles de votre autre appareil pour vous assurer qu\'elles correspondent."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Si les informations affichées sur les deux appareils ne correspondent pas, cet appareil utilise peut-être une version d\'Android non sécurisée qui présente des risques pour la sécurité."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Erreur"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Échec de la génération du certificat d\'attestation."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Échec de la validation du certificat d\'attestation."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Échec de la récupération des informations depuis le réseau. Vérifiez votre connexion Internet, puis réessayez."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Le serveur a renvoyé une réponse inattendue. Réessayez plus tard."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Impossible d\'obtenir le hachage de démarrage validé pour cet appareil. Contactez le fabricant de l\'appareil pour obtenir de l\'aide."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ce profil professionnel est géré par :"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Géré par <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ouvrir par défaut"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Parent requis"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Demander de l\'aide"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Seule la personne qui a configuré le contrôle parental sur ton appareil ou ton compte pourra modifier ce paramètre pour toi."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Bloqué par le contrôle parental"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Ce paramètre est actuellement bloqué par le contrôle parental sur cet appareil. Pour modifier ce paramètre, la personne qui gère le contrôle parental devra le faire pour vous."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Pour en savoir plus, contactez votre administrateur informatique"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Plus d\'informations"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Votre administrateur peut contrôler et gérer les applications et les données associées à votre profil professionnel, y compris les paramètres, les autorisations, l\'accès aux contenus de l\'entreprise, l\'activité réseau et les informations de localisation de l\'appareil."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Chaque magasin d\'applications évalue le contenu différemment. La note d\'une appli peut varier selon les magasins d\'applications."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrer les applis par classification du contenu"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites pour les applications"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Autoriser l\'application"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloquée"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtres de contenu Web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtres de sites Web, bloquer les sites, filtres de navigateur, bloquer les sites au contenu explicite, filtrer les sites, bloquer les résultats de recherche, filtrer les résultats de recherche au contenu explicite, restrictions de contenu"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Sites Web"</string>

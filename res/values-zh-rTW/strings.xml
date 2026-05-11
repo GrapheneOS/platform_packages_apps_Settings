@@ -2156,7 +2156,7 @@
     <string name="slow_keys" msgid="2891452895499690837">"延遲感應鍵"</string>
     <string name="slow_keys_summary" msgid="3852534180402969185">"變更按住按鍵多久後才會觸發動作"</string>
     <string name="sticky_keys" msgid="7317317044898161747">"相黏鍵"</string>
-    <string name="sticky_keys_summary" msgid="1844953803625480623">"一次按下快速鍵中的一個按鍵，而非同時按住多個按鍵"</string>
+    <string name="sticky_keys_summary" msgid="1844953803625480623">"依序按下單一按鍵，即可進行快速操作，不必同時按住"</string>
     <string name="mouse_keys" msgid="6237254627808525540">"滑鼠按鍵"</string>
     <string name="mouse_keys_main_title" msgid="3570638931365221460">"啟用滑鼠按鍵"</string>
     <string name="accessibility_mouse_keys_shortcut_title" msgid="7621635104533584115">"滑鼠按鍵快速鍵"</string>
@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"最近使用的應用程式"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"快速設定"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"做筆記"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"查看/隱藏桌面"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"選擇<xliff:g id="CORNER">%1$s</xliff:g>的捷徑"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下角"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"文字大小, 大字, 大字型, 大型文字, 低視能, 放大文字, 放大字型, 使用大字型"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"一律開啟微光螢幕, 螢幕長亮模式"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, 標記, 感應器"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"鍵盤、觸覺回饋、震動、輸入"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"外接螢幕, 已連接的螢幕, 延伸螢幕, 第二個螢幕, 內建螢幕, 排列螢幕, 鏡像, 顯示大小, 旋轉, 解析度, 刷新率"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"插入點, 文字插入點, 文字游標, 游標, 閃爍, 閃爍間隔, 閃爍頻率, 動畫, 減少動畫, 移除動畫"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"音量和震動"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 安全防護認證"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已認證"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未通過認證"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"這部裝置通過 Android 相容性測試，可安全執行 Google 和 Play 商店的應用程式。"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"這部裝置未通過 Android 相容性測試，可能不安全。"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"版本普及程度"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"常見"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"驗證完成"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"比對下方的裝置資訊與另一部裝置上的資訊，確認兩者相符。"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"如果兩部裝置的資訊不一致，表示這部裝置使用的 Android 版本可能不安全，且存在安全性風險。"</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"錯誤"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"無法產生驗證憑證。"</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"無法驗證認證憑證。"</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"無法從網路擷取資訊，請檢查網際網路連線，然後再試一次。"</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"伺服器傳回非預期的回應，請稍後再試。"</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"無法取得這部裝置的驗證開機程序雜湊，請向裝置製造商尋求協助。"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"這個工作資料夾是由下列應用程式管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由 <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> 管理"</string>
     <string name="launch_by_default" msgid="892824422067985734">"預設開啟"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"必須由家長操作"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"請求協助"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"只有原先在裝置或帳戶上設定監護功能的使用者，才能替你變更這項設定。"</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"由家長監護功能封鎖"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"這部裝置的家長監護功能目前已封鎖這項設定。如要變更，必須請家長監護功能管理者協助。"</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"詳情請洽 IT 管理員"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"其他詳細資訊"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"你的管理員可以監控及管理與你的工作資料夾相關聯的應用程式和資料，包括設定、權限、公司系統權限、網路活動，以及裝置的位置資訊。"</string>
@@ -5721,7 +5712,7 @@
     <string name="disable_screen_share_protections_for_apps_and_notifications_summary" msgid="5379583403909210858">"在接下來的螢幕分享工作階段中，關閉敏感應用程式內容的系統保護功能"</string>
     <string name="media_controls_title" msgid="403271085636252597">"媒體"</string>
     <string name="media_controls_resume_title" msgid="855076860336652370">"固定媒體播放器"</string>
-    <string name="media_controls_resume_description" msgid="3163482266454802097">"快速設定中的媒體播放器會保持開啟狀態，以便快速恢復播放"</string>
+    <string name="media_controls_resume_description" msgid="3163482266454802097">"媒體播放器會在快速設定中保持開啟狀態，以便快速恢復播放"</string>
     <string name="media_controls_lockscreen_title" msgid="2188311721857512510">"在螢幕鎖定畫面上顯示媒體"</string>
     <string name="media_controls_lockscreen_description" msgid="3320333660404439510">"媒體播放器會在螢幕鎖定畫面上保持開啟狀態，以便快速恢復播放"</string>
     <string name="media_controls_hide_player" msgid="2751439192580884015">"隱藏播放器"</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"各商店的內容分級標準不同，因此應用程式在不同商店的內容分級可能有差異。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"依內容分級篩選應用程式"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"應用程式使用限制"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允許應用程式"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"已封鎖"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"網路內容篩選器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"網站篩選器, 封鎖網站, 瀏覽器篩選器, 封鎖露骨內容網站, 篩選網站, 封鎖搜尋結果, 篩選露骨搜尋結果, 內容限制"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"網站"</string>
