@@ -196,7 +196,8 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"孩子的手機有可能會意外解鎖，例如有人讓他們的手指觸碰到手機。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"孩子的平板電腦有可能會意外解鎖。舉例來說，有心人士可以讓孩子用手指觸碰，藉此解鎖平板電腦。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"孩子的裝置有可能會意外解鎖。舉例來說，有心人士可以讓孩子用手指觸碰，藉此解鎖裝置。"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="8309101436391515400">"孩子的裝置有可能會意外解鎖。舉例來說，有心人士可以讓孩子用手指觸碰，藉此解鎖裝置。"</string>
+    <!-- no translation found for security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5 (3290957139576559580) -->
+    <skip />
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"指紋可用於解鎖平板電腦或驗證身分，以便執行特定操作，例如登入應用程式"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"指紋可用於解鎖裝置或驗證身分，以便執行特定操作，例如登入應用程式"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"指紋可用於解鎖手機或驗證身分，以便執行特定操作，例如登入應用程式"</string>
@@ -810,8 +811,8 @@
     <string name="lockpassword_choose_your_pin_header_for_face" product="desktop" msgid="2581974088529231135">"如要使用人臉解鎖，請設定 PIN 碼"</string>
     <string name="identity_check_issue_card_summary" product="default" msgid="4376934098421152876">"「身分驗證」可防止他人擅自使用你的應用程式，使用指紋或人臉解鎖的應用程式皆可使用此功能。"</string>
     <string name="identity_check_issue_card_summary" product="desktop" msgid="5618480959570778444">"「身分驗證」可防止他人擅自使用你的應用程式，使用人臉或指紋解鎖的應用程式皆可使用此功能。"</string>
-    <string name="identity_check_promo_card_summary" product="default" msgid="7603823818908679600">"最新消息：\n"<ul><li>"「身分驗證」可保護所有使用指紋或人臉解鎖的應用程式"</li>\n<li>"「身分驗證」日後會逐步新增更多驗證方式，保護裝置上的應用程式。"<a href="https://support.google.com/android?p=identity_check">"進一步瞭解啟動保護機制的場合與時機"</a></li></ul></string>
-    <string name="identity_check_promo_card_summary" product="desktop" msgid="1541590147680628039">"最新消息：\n"<ul><li>"「身分驗證」可保護所有使用人臉或指紋解鎖的應用程式。"</li>\n<li>"「身分驗證」日後會逐步新增更多驗證方式，保護裝置上的應用程式。"<a href="https://support.google.com/android?p=identity_check">"進一步瞭解啟動保護機制的場合與時機"</a></li></ul></string>
+    <string name="identity_check_promo_card_summary" product="default" msgid="7603823818908679600">"最新消息：\n"<ul><li>"「身分驗證」可保護所有使用指紋或人臉解鎖的應用程式"</li>\n<li>"「身分驗證」日後會逐步新增更多驗證方式，保護裝置上的應用程式。"<a href="https://support.google.com/android?p=identity_check">"進一步瞭解保護機制的啟動時機與地點"</a></li></ul></string>
+    <string name="identity_check_promo_card_summary" product="desktop" msgid="1541590147680628039">"最新消息：\n"<ul><li>"「身分驗證」可保護所有使用人臉或指紋解鎖的應用程式。"</li>\n<li>"「身分驗證」日後會逐步新增更多驗證方式，保護裝置上的應用程式。"<a href="https://support.google.com/android?p=identity_check">"進一步瞭解保護機制的啟動時機與地點"</a></li></ul></string>
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"「身分驗證」可防止他人擅自使用你的應用程式，使用指紋或人臉解鎖的應用程式皆可使用此功能。"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"「身分驗證」可防止他人擅自使用你的應用程式，使用人臉或指紋解鎖的應用程式皆可使用此功能。"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"檔案傳輸"</string>
