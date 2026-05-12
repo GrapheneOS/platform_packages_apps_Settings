@@ -42,7 +42,9 @@ class KeyboardRepeatKeysApiScreen :
     init {
         flag { SettingsFlags.catalystMigration26q3() }
 
-        precondition(R.string.keyboard_repeat_keys_precondition) {
+        // TODO(b/464955993): Extract precondition into a first-class precondition and use here and
+        // in screens with the same physical keyboard requirement.
+        precondition(R.string.physical_keyboard_precondition) {
             if (PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty()) {
                 Allowed
             } else {

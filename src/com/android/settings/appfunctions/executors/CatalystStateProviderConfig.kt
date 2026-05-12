@@ -165,6 +165,7 @@ import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
 import com.android.settings.inputmethod.KeyboardRepeatKeysApiScreen
 import com.android.settings.inputmethod.KeyboardSettingsApiScreen
 import com.android.settings.inputmethod.MouseKeysApiScreen
+import com.android.settings.inputmethod.PhysicalKeyboardApiScreen
 import com.android.settings.inputmethod.SpellCheckerApiScreen
 import com.android.settings.inputmethod.UserDictionaryListApiScreen
 import com.android.settings.language.LanguageAndRegionApiFirstScreen
@@ -972,4 +973,5 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonNavigationSettingsApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = GameControllerApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = GameControllerListApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = PhysicalKeyboardApiScreen.KEY),
     )

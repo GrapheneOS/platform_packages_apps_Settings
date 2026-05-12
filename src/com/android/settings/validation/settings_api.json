@@ -1037,6 +1037,16 @@
       ]
     },
     {
+      "screenKey": "physical_keyboard_settings",
+      "purpose": "Allows users to manage settings specific to connected physical hardware keyboards, such as keyboard layouts and shortcuts.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Physical keyboard must be attached."
+      ]
+    },
+    {
       "screenKey": "pickup_gesture_screen",
       "purpose": "Allows the user to toggle the feature that automatically wakes the screen or activates the ambient display when the device is physically lifted",
       "parameters": [],
