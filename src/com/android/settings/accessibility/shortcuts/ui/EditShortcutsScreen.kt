@@ -21,19 +21,10 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.fragment.app.Fragment
-import com.android.internal.accessibility.AccessibilityShortcutController.ACCESSIBILITY_HEARING_AIDS_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.AUTOCLICK_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.MOUSE_KEYS_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.ONE_HANDED_COMPONENT_NAME
-import com.android.internal.accessibility.AccessibilityShortcutController.REDUCE_BRIGHT_COLORS_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.PreferredShortcuts
 import com.android.settings.accessibility.extensions.toParameterStringArray
-import com.android.settings.accessibility.shared.utils.getA11yActivityFeatureName
-import com.android.settings.accessibility.shared.utils.getA11yServiceFeatureName
+import com.android.settings.accessibility.shortcuts.AccessibilityShortcutUtils
 import com.android.settings.accessibility.shortcuts.EditShortcutsPreferenceFragment
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
@@ -92,40 +83,8 @@ private constructor(
 
     constructor(keyParameters: ValidatedKeyParameters) : this(null, keyParameters)
 
-    override fun getScreenTitle(context: Context): CharSequence? {
-        if (shortcutTargets.size == 1) {
-            val target = shortcutTargets.first()
-            return getFrameworkFeatureShortcutTitle(context, target)
-                ?: getA11yServiceShortcutTitle(context, target)
-                ?: getA11yActivityShortcutTitle(context, target)
-        }
-        return context.getString(R.string.accessibility_shortcut_edit_screen_title)
-    }
-
-    private fun getFrameworkFeatureShortcutTitle(
-        context: Context,
-        featureComponentName: String,
-    ): CharSequence? {
-        return FEATURE_SHORTCUT_TITLE_MAP[featureComponentName]?.let { context.getString(it) }
-    }
-
-    private fun getA11yServiceShortcutTitle(
-        context: Context,
-        a11yServiceComponentName: String,
-    ): CharSequence? {
-        val a11yServiceLabel =
-            getA11yServiceFeatureName(context, a11yServiceComponentName) ?: return null
-        return context.getString(R.string.accessibility_shortcut_title, a11yServiceLabel)
-    }
-
-    private fun getA11yActivityShortcutTitle(
-        context: Context,
-        a11yActivityComponentName: String,
-    ): CharSequence? {
-        val a11yActivityLabel =
-            getA11yActivityFeatureName(context, a11yActivityComponentName) ?: return null
-        return context.getString(R.string.accessibility_shortcut_title, a11yActivityLabel)
-    }
+    override fun getScreenTitle(context: Context): CharSequence? =
+        AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, shortcutTargets).first
 
     override val highlightMenuKey: Int
         get() = R.string.menu_key_accessibility
@@ -212,25 +171,5 @@ private constructor(
             // TODO(b/440383851): understand whether we should provide parameters to any caller
             return emptyFlow()
         }
-
-        val FEATURE_SHORTCUT_TITLE_MAP: Map<String, Int> =
-            mapOf(
-                ACCESSIBILITY_HEARING_AIDS_COMPONENT_NAME.flattenToString() to
-                    R.string.accessibility_hearing_device_shortcut_title,
-                COLOR_INVERSION_COMPONENT_NAME.flattenToString() to
-                    R.string.accessibility_display_inversion_shortcut_title,
-                DALTONIZER_COMPONENT_NAME.flattenToString() to
-                    R.string.accessibility_daltonizer_shortcut_title,
-                MAGNIFICATION_CONTROLLER_NAME to
-                    R.string.accessibility_screen_magnification_shortcut_title,
-                ONE_HANDED_COMPONENT_NAME.flattenToString() to
-                    R.string.one_handed_mode_shortcut_title,
-                REDUCE_BRIGHT_COLORS_COMPONENT_NAME.flattenToString() to
-                    R.string.reduce_bright_colors_shortcut_title,
-                AUTOCLICK_COMPONENT_NAME.flattenToString() to
-                    R.string.accessibility_autoclick_shortcut_title,
-                MOUSE_KEYS_COMPONENT_NAME.flattenToString() to
-                    R.string.accessibility_mouse_keys_shortcut_title,
-            )
     }
 }

@@ -19,14 +19,40 @@ package com.android.settings.accessibility.shortcuts
 import android.content.Context
 import android.icu.text.ListFormatter
 import android.util.Log
+import com.android.internal.accessibility.AccessibilityShortcutController.ACCESSIBILITY_HEARING_AIDS_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.AUTOCLICK_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.MOUSE_KEYS_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.ONE_HANDED_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.REDUCE_BRIGHT_COLORS_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.shared.utils.getAccessibilityFeatureName
 
 /** Utility methods for accessibility shortcuts. */
 object AccessibilityShortcutUtils {
     private const val TAG = "AccessibilityShortcutUtils"
+
+    internal val FRAMEWORK_FEATURE_SHORTCUT_TITLE_MAP: Map<String, Int> =
+        mapOf(
+            ACCESSIBILITY_HEARING_AIDS_COMPONENT_NAME.flattenToString() to
+                R.string.accessibility_hearing_device_shortcut_title,
+            COLOR_INVERSION_COMPONENT_NAME.flattenToString() to
+                R.string.accessibility_display_inversion_shortcut_title,
+            DALTONIZER_COMPONENT_NAME.flattenToString() to
+                R.string.accessibility_daltonizer_shortcut_title,
+            MAGNIFICATION_CONTROLLER_NAME to
+                R.string.accessibility_screen_magnification_shortcut_title,
+            ONE_HANDED_COMPONENT_NAME.flattenToString() to R.string.one_handed_mode_shortcut_title,
+            REDUCE_BRIGHT_COLORS_COMPONENT_NAME.flattenToString() to
+                R.string.reduce_bright_colors_shortcut_title,
+            AUTOCLICK_COMPONENT_NAME.flattenToString() to
+                R.string.accessibility_autoclick_shortcut_title,
+            MOUSE_KEYS_COMPONENT_NAME.flattenToString() to
+                R.string.accessibility_mouse_keys_shortcut_title,
+        )
 
     /**
      * Generates a title & subtitle pair describing the features whose shortcuts are being edited.
@@ -44,29 +70,24 @@ object AccessibilityShortcutUtils {
         shortcutTargets: Set<String>,
     ): Pair<String, String?> {
         val mappedShortcutTargets = getMappedShortcutTargets(shortcutTargets)
-
-        val featureLabels =
-            mappedShortcutTargets.map { target ->
-                getAccessibilityFeatureName(context, target)?.toString()
-                    ?: run {
-                        Log.e(TAG, "Shortcut target does not have a label: $target")
-                        target
-                    }
-            }
-
         val resources = context.resources
         return when {
-            featureLabels.isEmpty() -> {
+            mappedShortcutTargets.isEmpty() -> {
                 Log.e(TAG, "Found no labels for any shortcut targets.")
                 Pair(resources.getString(R.string.accessibility_shortcut_edit_screen_title), null)
             }
-            featureLabels.size == 1 -> {
-                Pair(
-                    resources.getString(R.string.accessibility_shortcut_title, featureLabels[0]),
-                    null,
-                )
+            mappedShortcutTargets.size == 1 -> {
+                val target = mappedShortcutTargets[0]
+                val title =
+                    FRAMEWORK_FEATURE_SHORTCUT_TITLE_MAP[target]?.let { context.getString(it) }
+                        ?: resources.getString(
+                            R.string.accessibility_shortcut_title,
+                            getFeatureLabel(context, target),
+                        )
+                Pair(title, null)
             }
             else -> {
+                val featureLabels = mappedShortcutTargets.map { getFeatureLabel(context, it) }
                 Pair(
                     resources.getString(R.string.accessibility_shortcut_edit_screen_title),
                     resources.getString(
@@ -77,6 +98,10 @@ object AccessibilityShortcutUtils {
             }
         }
     }
+
+    private fun getFeatureLabel(context: Context, target: String): String =
+        getAccessibilityFeatureName(context, target)?.toString()
+            ?: target.also { Log.e(TAG, "Shortcut target does not have a label: $target") }
 
     /**
      * Maps a list of shortcut target strings, converting MAGNIFICATION_COMPONENT_NAME to
