@@ -22,7 +22,9 @@
     android:layout_height="wrap_content"
     android:baselineAligned="false"
     android:orientation="vertical"
-    android:filterTouchesWhenObscured="true">
+    android:filterTouchesWhenObscured="true"
+    android:focusable="true"
+    android:clickable="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -59,7 +61,9 @@
             android:id="@+id/sud_items_check_box"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_gravity="top" />
+            android:layout_gravity="top"
+            android:focusable="false"
+            android:clickable="false" />
 
     </LinearLayout>
 
