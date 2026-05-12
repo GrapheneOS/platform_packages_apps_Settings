@@ -9,13 +9,6 @@ flag {
 }
 
 flag {
-    name: "accessibility_appearance_settings_backup_enabled"
-    namespace: "globalintl"
-    description: "Feature flag for B&R accessibility appearance settings"
-    bug: "341210043"
-}
-
-flag {
     name: "regional_preferences_api_enabled"
     namespace: "globalintl"
     description: "Feature flag for regional preferences APIs"

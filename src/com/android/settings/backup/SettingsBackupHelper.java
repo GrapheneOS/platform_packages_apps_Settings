@@ -57,12 +57,10 @@ public class SettingsBackupHelper extends BackupAgentHelper {
                     getSoundBackupHelper(this, this.getBackupRestoreEventLogger()));
         }
 
-        if (Flags.accessibilityAppearanceSettingsBackupEnabled()) {
-            if (onboardingFeatureProvider != null) {
-                addHelper(ACCESSIBILITY_APPEARANCE_BACKUP_HELPER,
-                        onboardingFeatureProvider.getAccessibilityAppearanceBackupHelper(
-                            this, this.getBackupRestoreEventLogger()));
-            }
+        if (onboardingFeatureProvider != null) {
+            addHelper(ACCESSIBILITY_APPEARANCE_BACKUP_HELPER,
+                    onboardingFeatureProvider.getAccessibilityAppearanceBackupHelper(
+                        this, this.getBackupRestoreEventLogger()));
         }
 
         if (Flags.movementSettingsBackupEnabled()) {
