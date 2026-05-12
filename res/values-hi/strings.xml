@@ -365,7 +365,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"स्क्रीन टाइमआउट के बाद लॉक होने की सुविधा"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"टाइम आउट के बाद <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"टाइम आउट के तुरंत बाद, अगर <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> ने लॉक न कर रखा हो"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> बाद, लेकिन <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> चालू रहने पर नहीं"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> बाद लॉक हो जाए. हालांकि, <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> चालू रहने पर न हो"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"लॉक स्क्रीन पर टेक्स्ट जोड़ें"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"कोई नहीं"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"उदाहरण, जो का Android."</string>
@@ -1943,7 +1943,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"प्रोफ़ाइल पैटर्न दिखे"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"छूने पर कंपन (वाइब्रेशन) करें"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"पावर बटन से तुरंत लॉक होने की सुविधा"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"बस <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> चालू रहने पर नहीं"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"हालांकि, <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> चालू रहने पर न हो"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"अनलॉक आकार सेट करें"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"अनलॉक आकार बदलें"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"अनलॉक आकार कैसे आरेखित करें"</string>
@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"हाल ही में इस्तेमाल किए गए ऐप्लिकेशन"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"सूचनाएं"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"क्विक सेटिंग"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"नोट बनाएं"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"डेस्कटॉप की मुख्य स्क्रीन दिखाएं/छिपाएं"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> के लिए कोई शॉर्टकट चुनें"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"सबसे नीचे बाईं ओर"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"टेक्स्ट का साइज़, बड़ा प्रिंट, बड़ा फ़ॉन्ट, बड़ा टेक्स्ट, कम दृष्टि, टेक्स्ट बड़ा करना, फ़ॉन्ट बड़ा करने वाला टूल, फ़ॉन्ट बड़ा करना"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"हमेशा चालू रहने वाला ऐंबियंट डिसप्ले, एओडी"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"एनएफ़सी, टैग, रीडर"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"कीबोर्ड, हैप्टिक, वाइब्रेट, टाइपिंग"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"बाहरी डिसप्ले, कनेक्टेड डिसप्ले, एक्सटेंडेड डिसप्ले, दूसरा डिसप्ले, पहले से मौजूद डिसप्ले, डिसप्ले व्यवस्थित करना, स्क्रीन शेयर करना, डिसप्ले साइज़, रोटेशन, रिज़ॉल्यूशन, रीफ़्रेश रेट"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"कैरेट, टेक्स्ट कैरेट, टेक्स्ट कर्सर, कर्सर, ब्लिंक करना, ब्लिंक इंटरवल, ब्लिंक रेट, ऐनिमेशन, ऐनिमेशन कम करना, ऐनिमेशन हटाना"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"वॉल्यूम और वाइब्रेशन"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect सर्टिफ़िकेशन"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"सर्टिफ़ाइड है"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"सर्टिफ़ाइड नहीं है"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास कर लिया है. इस पर Google और Play Store के ऐप्लिकेशन सुरक्षित तरीके से चलाए जा सकते हैं."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास नहीं किया है. इसलिए, यह असुरक्षित हो सकता है."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"बिल्ड कितना आम है"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ज़्यादा लोगों के साथ शेयर किए गए बिल्ड"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"पुष्टि की प्रोसेस पूरी हो गई"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"यहां दिए गए डिवाइस की जानकारी की तुलना अपने दूसरे डिवाइस पर मौजूद जानकारी से करें, ताकि यह पक्का किया जा सके कि दोनों पर मौजूद जानकारी मेल खाती है."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"अगर दोनों डिवाइसों पर दी गई जानकारी मेल नहीं खाती है, तो हो सकता है कि इस डिवाइस पर Android का कोई असुरक्षित वर्शन इस्तेमाल किया जा रहा हो, जिससे सुरक्षा से जुड़े जोखिम पैदा हो सकते हैं."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"गड़बड़ी"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"प्रमाणित करने वाला सर्टिफ़िकेट जनरेट नहीं किया जा सका."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"प्रमाणित करने वाले सर्टिफ़िकेट की पुष्टि नहीं की जा सकी."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"नेटवर्क से जानकारी फ़ेच नहीं की जा सकी. अपने इंटरनेट कनेक्शन की जांच करें और फिर से कोशिश करें."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"सर्वर से अनचाहा जवाब मिला. कुछ देर बाद कोशिश करें."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"इस डिवाइस के लिए, वेरिफ़ाइड बूट हैश नहीं मिला. मदद पाने के लिए, डिवाइस बनाने वाली कंपनी से संपर्क करें."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"इस वर्क प्रोफ़ाइल को यह ऐप्लिकेशन मैनेज करता है:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> मैनेज करता है"</string>
     <string name="launch_by_default" msgid="892824422067985734">"डिफ़ॉल्ट रूप से खुले"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"माता-पिता की अनुमति ज़रूरी है"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"सेटिंग बदलने के लिए अनुरोध करें"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"आपके डिवाइस या खाते के लिए कंट्रोल सेट अप करने वाला व्यक्ति ही, आपके लिए इस सेटिंग को बदल सकता है."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"माता-पिता के कंट्रोल की वजह से ब्लॉक किया गया"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"इस डिवाइस पर, माता-पिता के कंट्रोल की वजह से यह सेटिंग अभी ब्लॉक है. इसे बदलने के लिए, माता-पिता के कंट्रोल की सुविधा को मैनेज करने वाले व्यक्ति को आपके लिए इसे बदलना होगा."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"ज़्यादा जानकारी के लिए, अपने आईटी एडमिन से संपर्क करें"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"ज़्यादा जानकारी"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"आपका एडमिन आपकी वर्क प्रोफ़ाइल से जुड़े ऐप और डेटा की निगरानी और उनका प्रबंधन कर सकता है, जिनमें सेटिंग, अनुमतियां, कॉर्पोरेट पहुंच, नेटवर्क गतिविधि और डिवाइस के जगह की जानकारी शामिल हैं."</string>

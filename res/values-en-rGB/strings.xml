@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"text size, large print, large font, large text, low vision, make text bigger, font enlarger, font enlargement"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"always on ambient display, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, reader"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"keyboard, haptics, vibrate, typing"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"external display, connected display, extended display, second display, built-in display, arrange displays, mirror, display size, rotation, resolution, refresh rate"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"caret, text caret, text cursor, cursor, blinking, blink interval, blink rate, animation, reduce animation, remove animation"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume and vibration"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect certification"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Not certified"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"This device has passed Android compatibility testing and can securely run apps from Google and the Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"This device has not passed Android compatibility testing and may be unsafe."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Build prevalence"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Widely distributed"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verification complete"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compare the device information below with those on your other device to make sure that they match."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"If the information on both devices does not match, this device may be using an unsafe version of Android with security risks."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Error"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Failed to generate attestation certificate."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Failed to validate attestation certificate."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Failed to fetch information from the network. Please check your Internet connection and try again."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Server returned an unexpected response. Please try again later."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Could not get Verified Boot hash for this device. Contact the device manufacturer for assistance."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"This work profile is managed by:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Managed by <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Open by default"</string>

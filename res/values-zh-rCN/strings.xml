@@ -2130,8 +2130,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"此拼写检查工具可能会收集您键入的所有文字，包括密码和信用卡号等个人数据。它源自应用“<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>”。要使用此拼写检查工具吗？"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"设置"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"语言"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"显示键盘开关键"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"允许在选择输入字段时，在导航栏中显示键盘开关按钮"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"显示键盘切换键"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"选中输入框时，允许在导航栏中显示键盘切换按钮。"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"键盘应用"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的语言和应用设置"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"最近用过的应用"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"快捷设置"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"记事"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"显示/隐藏桌面"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"选择<xliff:g id="CORNER">%1$s</xliff:g>的快捷方式"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下角"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"文字大小, 大字版, 大字体, 大文字, 低视力, 放大文字, 字体放大工具, 字体放大, text size, large print, large font, large text, low vision, make text bigger, font enlarger, font enlargement"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"氛围屏保始终保持开启状态, AOD, always on ambient display, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, 标签, tag, 读取器, reader"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"键盘, 触感反馈, 振动, 输入, keyboard, haptics, vibrate, typing"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"外接显示器, 已连接的显示器, 扩展显示器, 第二个显示器, 内置显示器, 排列显示器, 镜像, 显示器大小, 旋转, 分辨率, 刷新率, 外接显示屏, 已连接的显示屏, 扩展显示屏, 第二个显示屏, 内置显示屏, 排列显示屏 显示屏大小, external display, connected display, extended display, second display, built-in display, arrange displays, mirror, display size, rotation, resolution, refresh rate"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"插入点, 文本插入点, 文本光标, 光标, 闪烁, 闪烁间隔, 闪烁速率, 动画, 减少动画, 移除动画"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"音量和振动"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 保护机制认证"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已认证"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未经认证"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"此设备已通过 Android 兼容性测试，可以安全地运行 Google 和 Play 商店的应用。"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"此设备未通过 Android 兼容性测试，可能不安全。"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"版本普及程度"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"广泛分发"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"验证完成"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"将下面的设备信息与另一部设备上的信息进行比较，确保两者一致。"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"如果两部设备上的信息不一致，则此设备可能使用的是不安全的 Android 版本，存在安全风险。"</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"错误"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"无法生成证明证书。"</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"无法验证证明证书。"</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"无法从网络中提取信息。请检查网络连接，然后重试。"</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"服务器返回了非预期响应，请稍后重试。"</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"无法获取此设备的启动时验证哈希值，请与设备制造商联系以寻求帮助。"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"此工作资料由以下应用管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由“<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>”管理"</string>
     <string name="launch_by_default" msgid="892824422067985734">"默认打开"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"需要家长同意"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"请求帮助"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"只有为您的设备或账号设置控制功能的人才能更改此设置。"</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"已被家长控制功能屏蔽"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"此设置目前已被此设备上的家长控制功能屏蔽。只有管理家长控制功能的用户才能为您更改此设置。"</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"如需了解详情，请与您的 IT 管理员联系"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"更多详情"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"您的管理员可以监控和管理与您的工作资料相关的应用和数据（其中包括设置、权限、企业权限、网络活动和设备的位置信息）。"</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"不同应用商店对内容的分级标准各不相同。同一应用在不同商店的分级可能存在差异。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"按内容分级过滤应用"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"应用使用时限"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允许应用"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"已屏蔽"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"网络内容过滤器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"网站过滤器, 屏蔽网站, 浏览器过滤器, 屏蔽含露骨内容的网站, 过滤网站, 屏蔽搜索结果, 过滤含露骨内容的搜索结果, 内容限制, Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"网站"</string>

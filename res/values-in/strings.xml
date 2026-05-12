@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Aplikasi terbaru"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notifikasi"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Setelan cepat"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Buat catatan"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Tampilkan/sembunyikan desktop"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Pilih pintasan untuk <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"pojok kiri bawah"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ukuran teks, hasil cetak besar, font besar, teks besar, gangguan penglihatan, buat teks lebih besar, pembesar font, pembesaran font"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"tampilan standby selalu aktif, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, pembaca"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"keyboard, haptik, getar, mengetik"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"layar eksternal, layar terhubung, layar diperluas, layar kedua, layar bawaan, atur layar, cermin, ukuran tampilan, rotasi, resolusi, kecepatan refresh"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"tanda sisipan, tanda sisipan teks, kursor teks, kursor, berkedip, interval kedipan, kecepatan kedipan, animasi, kurangi animasi, hapus animasi"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume dan getaran"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Sertifikasi Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Bersertifikasi"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Tidak bersertifikasi"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Perangkat ini lulus pengujian kompatibilitas Android dan dapat menjalankan aplikasi dari Google dan Google Play Store dengan aman."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Perangkat ini belum lulus uji kompatibilitas Android dan mungkin tidak aman."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalensi build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Didistribusikan secara luas"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifikasi selesai"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Bandingkan informasi perangkat di bawah dengan informasi di perangkat Anda yang lain untuk memastikan keduanya cocok."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Jika informasi di kedua perangkat tidak cocok, perangkat ini mungkin menggunakan versi Android yang tidak aman dengan risiko keamanan."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Error"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Gagal membuat sertifikat pengesahan."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Gagal memvalidasi sertifikat pengesahan."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Gagal mengambil informasi dari jaringan. Periksa koneksi internet Anda, lalu coba lagi."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Server memberikan respons tidak terduga. Coba lagi nanti."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Tidak dapat memperoleh hash booting terverifikasi untuk perangkat ini. Hubungi produsen perangkat untuk mendapatkan bantuan."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Profil kerja ini dikelola oleh:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Dikelola oleh <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Buka secara default"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Diperlukan izin orang tua"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Minta bantuan"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Untuk mengubah setelan ini, orang yang menyiapkan kontrol untuk perangkat atau akun Anda harus mengubahnya untuk Anda."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Diblokir oleh kontrol orang tua"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Setelan ini saat ini diblokir oleh kontrol orang tua di perangkat ini. Untuk mengubah setelan ini, orang yang mengelola kontrol orang tua harus mengubahnya untukmu."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Untuk mengetahui info lebih lanjut, hubungi admin IT"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Detail selengkapnya"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Admin dapat memantau serta mengelola aplikasi dan data yang terkait dengan profil kerja, termasuk setelan, izin, akses perusahaan, aktivitas jaringan, dan informasi lokasi perangkat."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Setiap app store memberi rating konten secara berbeda. Rating aplikasi dapat bervariasi di berbagai app store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filter aplikasi menurut rating konten"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Batas waktu aplikasi"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Izinkan aplikasi"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Diblokir"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filter konten web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filter situs, Blokir situs, Filter browser, Blokir situs vulgar, Filter situs, Blokir hasil penelusuran, Filter hasil penelusuran vulgar, pembatasan konten"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Situs"</string>

@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Senaste apparna"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Aviseringar"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Snabbinställningar"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Anteckna"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Visa/dölj skrivbordet"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Välj en genväg för <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"nedre vänstra hörnet"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"textstorlek, stora tecken, stor font, stor text, nedsatt syn, göra texten större, teckenförstoring, förstora font"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"aktiv låsskärm alltid på, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, etikett, läsare"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"tangentbord, haptik, vibrera, skriva"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"extern skärm, ansluten skärm, utökad skärm, andra skärm, inbyggd skärm, ordna skärmar, spegla, visningsstorlek, rotation, upplösning, uppdateringsfrekvens"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"textmarkör, markör, blinkande, blinkintervall, blinkhastighet, animering, minska animering, ta bort animering"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volym och vibration"</string>
@@ -3814,7 +3814,7 @@
     <string name="sound_audio_category_title" msgid="3445871661303518618">"Ljud"</string>
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"Systemljud och vibrationer"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"Ljud för jobbprofil"</string>
-    <string name="live_caption_title" msgid="8617086825712756983">"Live Caption"</string>
+    <string name="live_caption_title" msgid="8617086825712756983">"Livetextning"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"Få textning av samtal, videor och annan media"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"På/Få textning av samtal, videor och annan media"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"Av/Få textning av samtal, videor och annan media"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certifiering för Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifierad"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Inte certifierad"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Den här enheten klarade Androids kompatibilitetstest och kan köra appar från Google och Play Butik på ett säkert sätt."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Den här enheten klarade inte Androids kompatibilitetstest och kan vara osäker."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Versionens distributionsutsträckning"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Brett distribuerad"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifieringen är klar"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Jämför enhetsinformationen nedan med informationen på din andra enhet för att se till att de stämmer överens."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Om informationen på de två enheterna inte stämmer överens kan den här enheten använda en osäker version av Android som innebär säkerhetsrisker."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Fel"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Det gick inte att generera attesteringscertifikatet."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Det gick inte att validera attesteringscertifikatet."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Det gick inte att hämta information från nätverket. Kontrollera internetanslutningen och försök igen."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Servern returnerade ett oväntat svar. Försök igen senare."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Det gick inte att hämta ett hashvärde för verifierad uppstart för den här enheten. Kontakta enhetens tillverkare om du behöver hjälp."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Den här jobbprofilen hanteras av:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Hanteras av <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Öppna som standard"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Förälder behövs"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Be om hjälp"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Om du vill ändra den här inställningen måste personen som ställde in kontrollerna för enheten eller kontot ändra den åt dig."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Blockeras av föräldrakontroller"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Den här inställningen blockeras för närvarande av föräldrakontroller på den här enheten. Om du vill ändra den här inställningen måste personen som hanterar föräldrakontrollerna ändra den åt dig."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Kontakta IT-administratören för mer information"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Mer information"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Administratören kan övervaka och hantera appar och data som är kopplade till den här jobbprofilen, bland annat inställningar, behörigheter, företagsåtkomst, nätverksaktivitet och enhetens platsuppgifter."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Varje butik klassificerar innehåll på olika sätt. En apps betyg kan variera mellan olika butiker."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrera appar efter innehållsklassificering"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Appgränser"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tillåt appen"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blockerad"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webbinnehållsfilter"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Webbplatsfilter, blockera webbplatser, webbläsarfilter, blockera explicita webbplatser, filtrera webbplatser, blockera sökresultat, filtrera explicita sökresultat, innehållsbegränsningar"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Webbplatser"</string>

@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ტექსტის ზომა, დიდი ასოები, დიდი შრიფტი, დიდი ზომის ტექსტი, მხედველობადაქვეითებული, ტექსტის გადიდება, შრიფტის გამადიდებელი, შრიფტის გადიდება"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ყოველთვის ჩართული ემბიენტური ეკრანი, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, ტეგი, მკითხველი"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"კლავიატურა, ჰაპტიკა, ვიბრაცია, აკრეფა"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"გარე ეკრანი, დაკავშირებული ეკრანი, გაფართოებული ეკრანი, მეორე ეკრანი, ჩაშენებული ეკრანი, ეკრანების განლაგება, არეკვლა, ეკრანის ზომა, შეტრიალება, გარჩევადობა, განახლების სიხშირე"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"კურსორი, ტექსტის შეყვანის წერტილი, ტექსტის კურსორი, კურსორი, ციმციმი, ციმციმის ინტერვალი, ციმციმის სიხშირე, ანიმაცია, ანიმაციის შემცირება, ანიმაციის ამოშლა"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ხმა და ვიბრაცია"</string>

@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"టెక్స్ట్ సైజ్, పెద్ద ప్రింట్, పెద్ద ఫాంట్, పెద్ద టెక్స్ట్, తక్కువ విజన్, టెక్స్ట్‌ను పెద్దగా చేయి, ఫాంట్ పెద్దగా చేసేది, పెద్ద ఫాంట్"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ఎల్లప్పుడూ యాంబియెంట్ డిస్‌ప్లేలో, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, ట్యాగ్, రీడర్"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"కీబోర్డ్, స్పర్శ ప్రతిస్పందన టెక్నాలజీ, వైబ్రేట్, టైపింగ్"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"బాహ్య డిస్‌ప్లే, కనెక్ట్ చేయబడిన డిస్‌ప్లే, విస్తరించిన డిస్‌ప్లే, రెండవ డిస్‌ప్లే, బిల్ట్-ఇన్ డిస్‌ప్లే, డిస్‌ప్లేలను అమర్చడం, మిర్రర్, డిస్‌ప్లే సైజ్, రొటేషన్, రిజల్యూషన్, రిఫ్రెష్ రేటు"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"కేరెట్, టెక్స్ట్ కేరెట్, టెక్స్ట్ కర్సర్, కర్సర్, బ్లింకింగ్, బ్లింక్ ఇంటర్‌వెల్, బ్లింక్ రేట్, యానిమేషన్, యానిమేషన్‌ను తగ్గించండి, యానిమేషన్‌ను తీసివేయండి"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"వాల్యూమ్, వైబ్రేషన్"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect సర్టిఫికేషన్"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"సర్టిఫై అయింది"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"సర్టిఫై చేయబడలేదు"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ అయింది, కాబట్టి ఇది, Google, ఇంకా Play Store నుండి యాప్‌లను సురక్షితంగా రన్ చేయగలదు."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ కాలేదు, కాబట్టి ఇది సురక్షితం కాకపోవచ్చు."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"బిల్డ్ ప్రాచుర్యం"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"విస్తృతంగా డిస్ట్రిబ్యూట్ అయింది"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"వెరిఫికేషన్ పూర్తయింది"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"దిగువున ఉన్న డివైజ్ సమాచారాన్ని మీ ఇతర డివైజ్‌లోని సమాచారంతో పోల్చి, అవి రెండూ మ్యాచ్ అయ్యేటట్లు చూసుకోండి."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"రెండు డివైజ్‌లలోని సమాచారం మ్యాచ్ అవ్వకపోతే, ఈ డివైజ్ భద్రతాపరమైన రిస్క్‌లు ఉన్న సురక్షితం కాని Android వెర్షన్‌ను ఉపయోగిస్తుండవచ్చు."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"ఎర్రర్"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"అటెస్టేషన్ సర్టిఫికెట్‌ను జెనరేట్ చేయడం విఫలమైంది."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"అటెస్టేషన్ సర్టిఫికెట్‌ను వ్యాలిడేట్ చేయడం విఫలమైంది."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"నెట్‌వర్క్ నుండి సమాచారాన్ని పొందడం విఫలమైంది. మీ ఇంటర్నెట్ కనెక్షన్‌ను చెక్ చేసి, మళ్లీ ట్రై చేయండి."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"సర్వర్ ఊహించని ప్రతిస్పందనను అందించింది. తర్వాత మళ్లీ ట్రై చేయండి."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ఈ డివైజ్ విషయంలో వెరిఫై అయిన బూట్ హ్యాష్‌ను పొందడం సాధ్యపడలేదు. సహాయం కోసం డివైజ్ తయారీదారును సంప్రదించండి."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ఈ వర్క్ ప్రొఫైల్‌ను మేనేజ్ చేస్తున్నది:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"మేనేజ్ చేస్తున్నది: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ఆటోమేటిక్‌గా తెరవండి"</string>

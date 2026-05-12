@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Саяхан ашигласан аппууд"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Мэдэгдэл"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Шуурхай тохиргоо"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Тэмдэглэл хөтлөх"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Компьютерийн дэлгэцийг түр харуулах/түр харуулахыг болих"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>-д товчлол сонгох"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"Зүүн доод булан"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"текстийн хэмжээ, том хэвлэл, том фонт, том текст, сул хараа, текстийг илүү том болгох, фонт томруулагч, фонт томруулалт"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"дэлгэц амраагчид үргэлж, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, шошго, уншигч"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"гар, хүртэхүй, чичиргээ, шивэх"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"гаднын дэлгэц, холбогдсон дэлгэц, дэлгэсэн дэлгэц, хоёрдогч дэлгэц, бүрэлдэхүүн дэлгэц, дэлгэц эгнүүлэх, тусгал үүсгэх, үзүүлэх хэмжээ, эргүүлэх, нягтрал, сэргээх хурд"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"оруулгын тэмдэг, текстийн оруулгын тэмдэг, текстийн курсор, курсор, анивчих, анивчих интервал, анивчих хурд, хөдөлгөөнт зураг, хөдөлгөөнт зургийг багасгах, хөдөлгөөнт зургийг хасах"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Дууны түвшин, чичиргээ"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Хамгаалалтын сертификат"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Баталгаажсан"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Баталгаажаагүй"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Энэ төхөөрөмж Android-н тохиромжтой байдлын шалгалтыг давсан бөгөөд Google болон Google Play Store-н аппуудыг аюулгүй ажиллуулах боломжтой."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Энэ төхөөрөмж Android-н тохиромжтой байдлын шалгалтад тэнцээгүй бөгөөд аюултай байж болзошгүй."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Хийцийн тархалт"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Өргөн тархсан"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Баталгаажуулж дууслаа"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Доорх төхөөрөмжийн мэдээллийг нөгөө төхөөрөмж дээрх мэдээлэлтэй харьцуулж таарч байгаа эсэхийг нягтална уу."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Хэрэв хоёр төхөөрөмж дээрх мэдээлэл зөрж байвал энэ төхөөрөмж Android-н аюулгүй байдлын эрсдэлтэй, баталгаагүй хувилбар ашиглаж байж болзошгүй."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Алдаа"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Баталгаажуулалтын сертификат үүсгэж чадсангүй."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Баталгаажуулалтын сертификатыг баталгаажуулж чадсангүй."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Сүлжээнээс мэдээлэл дуудаж чадсангүй. Интернэт холболтоо шалгаад, дахин оролдоно уу."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Сервер тооцоолоогүй хариу буцаасан. Дараа дахин оролдоно уу."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Энэ төхөөрөмжийн verified boot-н хэшийг авч чадсангүй. Тусламж авах бол төхөөрөмж үйлдвэрлэгчтэй холбогдоно уу."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Энэ ажлын профайлыг удирдагч нь:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>-аар удирдана"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Өгөгдмөлөөр нээх"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Эцэг эх шаардлагатай"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Тусламж хүсэх"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Энэ тохиргоог өөрчлөхийн тулд таны төхөөрөмж, бүртгэлд хяналт тохируулсан хүн танд зориулж үүнийг өөрчлөх шаардлагатай."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Эцэг эхийн хяналтаар блоклосон"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"Одоогоор энэ тохиргоог уг төхөөрөмж дээрх эцэг эхийн хяналтаар блоклосон. Энэ тохиргоог өөрчлөхийн тулд эцэг эхийн хяналтыг удирддаг хүн таны өмнөөс үүнийг өөрчлөх шаардлагатай."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Дэлгэрэнгүй мэдээлэл авах бол IT админтайгаа холбогдоно уу"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Илүү дэлгэрэнгүй"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"Тохиргоо, зөвшөөрөл, байгууллагын хандалт, сүлжээний үйл ажиллагаа болон төхөөрөмжийн байршлын мэдээлэл зэрэг таны ажлын профайлтай холбоотой апп, өгөгдлийг таны админ удирдаж, хянах боломжтой."</string>

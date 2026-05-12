@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"التطبيقات المستخدَمة مؤخرًا"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"الإشعارات"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"الإعدادات السريعة"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"تدوين الملاحظات"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"إظهار سطح المكتب أو إخفاؤه"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"يُرجى اختيار اختصار  <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"الزاوية السفلية اليمنى"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"حجم النص، طباعة كبيرة، خط كبير، نص كبير، ضعف في النظر، تكبير النص، أداة تكبير الخط، تكبير الخط"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"‏عرض دائم لشاشة الاستراحة، AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"‏قارئ، علامة، nfc"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"لوحة المفاتيح، تقنية اللمس، الاهتزاز، الكتابة"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"شاشة خارجية، شاشة متصلة، شاشة ممتدة، شاشة ثانية، شاشة مدمَجة، ترتيب الشاشات، نسخ مطابق، حجم الشاشة، تدوير، درجة الدقة، معدّل التحديث"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"علامة الإقحام، علامة إقحام النص، مؤشر النص، المؤشر، وميض، فاصل الوميض، معدّل الوميض، صورة متحركة، تقليل الصور المتحركة، إزالة الصور المتحركة"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"مستوى الصوت والاهتزاز"</string>
@@ -4351,7 +4351,7 @@
     <string name="zen_mode_summary_always" msgid="722093064250082317">"تغيير إلى المقاطعة دائمًا"</string>
     <string name="zen_mode_rename_title" msgid="8146882272966214558">"تعديل الوضع"</string>
     <string name="zen_mode_new_custom_title" msgid="7513785385574267851">"إنشاء وضع"</string>
-    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"وضع مخصّص"</string>
+    <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"الوضع المخصّص"</string>
     <string name="zen_mode_edit_name_hint" msgid="4584652062167540536">"اسم الوضع"</string>
     <string name="zen_mode_edit_name_empty_error" msgid="5788063278827188275">"يجب عدم ترك حقل اسم الوضع فارغًا"</string>
     <string name="zen_mode_edit_choose_icon_title" msgid="6452801577128788362">"يُرجى اختيار رمز"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏شهادة \"Play للحماية\""</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"معتمَد"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"غير معتمَد"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"‏اجتاز هذا الجهاز اختبارات التوافق مع Android ويمكنه تشغيل التطبيقات من Google و\"متجر Google Play\" بأمان."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏لم يجتز هذا الجهاز اختبار التوافق مع Android وقد يكون غير آمن."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"انتشار الإصدار"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"موزَّع على نطاق واسع"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"اكتملت عملية التحقق"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"يُرجى مقارنة معلومات الجهاز أدناه مع تلك المتوفّرة على جهازك الآخر للتأكّد من تطابقها."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏قد يشير عدم تطابق المعلومات على الجهازَين إلى أنّ هذا الجهاز يستخدم إصدارًا غير آمن من Android يتضمّن مخاطر أمنية."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"خطأ"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"تعذَّر إنشاء شهادة المصادقة."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"تعذَّر التحقّق من صحة شهادة المصادقة."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"تعذّر استرجاع المعلومات من الشبكة. يُرجى التحقّق من الاتصال بالإنترنت ثم إعادة المحاولة."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"عرَض الخادم ردًّا غير متوقّع. يُرجى إعادة المحاولة لاحقًا."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"تعذَّر الحصول على رمز التجزئة لميزة \"التشغيل المتحقّق منه\" على هذا الجهاز. يُرجى التواصل مع الشركة المصنّعة للجهاز من أجل الحصول على المساعدة."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"تتم إدارة ملف العمل هذا بواسطة:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"يديرها <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"الفتح تلقائيًا"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"موافقة أحد الوالدين مطلوبة"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"طلب المساعدة"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"لا يمكن تغيير هذا الإعداد إلا من قِبل المستخدم الذي ضبط أدوات رقابة الأهل لجهازك أو حسابك."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"هذا الإجراء محظور من خلال أدوات رقابة الأهل"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"تم حظر هذا الإعداد حاليًا من خلال أدوات رقابة الأهل على هذا الجهاز. لا يمكن تغيير هذا الإعداد إلا من قِبل المستخدم الذي يدير أدوات رقابة الأهل."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"لمزيد من المعلومات، يمكنك التواصل مع مشرف تكنولوجيا المعلومات."</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"مزيد من التفاصيل"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"يمكن للمشرف مراقبة التطبيقات والبيانات المرتبطة بملفات العمل وإدارتها، بما في ذلك الإعدادات والأذونات والدخول إلى المؤسسة ونشاط الشبكة ومعلومات موقع الجهاز."</string>

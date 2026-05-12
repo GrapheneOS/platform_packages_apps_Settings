@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ទំហំអក្សរ ទំហំអក្សរធំ ពុម្ពអក្សរធំ អក្សរធំ ខ្សោយភ្នែក ធ្វើឱ្យអក្សរកាន់តែធំ កម្មវិធីពង្រីកពុម្ពអក្សរ ការពង្រីកពុម្ពអក្សរ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"បើកអេក្រង់សម្ងំជានិច្ច, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, ស្លាក, កម្មវិធីអាន"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"ក្ដារចុច, ប្រតិកម្មប៉ះ, ញ័រ, ការវាយបញ្ចូល"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ផ្ទាំងអេក្រង់ក្រៅ, ផ្ទាំងអេក្រង់ដែលបានភ្ជាប់, ផ្ទាំងអេក្រង់បន្ថែម, ផ្ទាំងអេក្រង់ទីពីរ, ផ្ទាំងអេក្រង់ដែលភ្ជាប់មកជាមួយ, តម្រៀបផ្ទាំងអេក្រង់, បញ្ចាំង, ទំហំ​បង្ហាញ, ការបង្វិល, កម្រិតគុណភាព, អត្រាផ្ទុក​ឡើងវិញ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"សញ្ញាបញ្ចូល, សញ្ញាបញ្ចូលអក្សរ, ទស្សន៍ទ្រនិចអក្សរ, ទស្សន៍ទ្រនិច, លោតភ្លឹបភ្លែត, ចន្លោះពេលលោតភ្លឹបភ្លែត, អត្រាលោតភ្លឹបភ្លែត, រូបមានចលនា, កាត់បន្ថយរូបមានចលនា, ដករូបមានចលនាចេញ"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"កម្រិត​សំឡេង និង​ការញ័រ"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"វិញ្ញាបនបត្រ Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"មានការបញ្ជាក់"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"មិនមានការបញ្ជាក់"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ឧបករណ៍នេះបានឆ្លងកាត់ការធ្វើតេស្តភាពត្រូវគ្នានឹង Android និងអាចដំណើរការកម្មវិធីពី Google និង Play Store ដោយសុវត្ថិភាព។"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ឧបករណ៍នេះមិនបានឆ្លងកាត់ការធ្វើតេស្តភាពត្រូវគ្នានឹង Android និងអាចគ្មានសុវត្ថិភាព។"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ភាពទូទៅនៃកំណែបង្កើត"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"បានចែកចាយយ៉ាងទូលំទូលាយ"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ការផ្ទៀងផ្ទាត់ចប់ហើយ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ប្រៀបធៀបព័ត៌មានឧបករណ៍ខាងក្រោមជាមួយព័ត៌មាននៅលើឧបករណ៍មួយទៀតរបស់អ្នក ដើម្បីប្រាកដថាព័ត៌មានទាំងនោះត្រូវគ្នា។"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ប្រសិនបើព័ត៌មាននៅលើឧបករណ៍ទាំងពីរមិនត្រូវគ្នាទេ ឧបករណ៍នេះអាចកំពុងប្រើកំណែ Android គ្មានសុវត្ថិភាពដែលមានហានិភ័យសុវត្ថិភាព។"</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"បញ្ហា"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"មិនអាចបង្កើតវិញ្ញាបនបត្របញ្ជាក់បានទេ។"</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"មិនអាចបញ្ជាក់ភាពត្រឹមត្រូវនៃវិញ្ញាបនបត្របញ្ជាក់បានទេ។"</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"មិនអាចទាញយកព័ត៌មានពីបណ្ដាញបានទេ។ សូមពិនិត្យមើល​ការតភ្ជាប់អ៊ីនធឺណិត​របស់អ្នក រួចព្យាយាម​ម្ដងទៀត។"</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"ម៉ាស៊ីនមេបានផ្ញើត្រឡប់វិញនូវការឆ្លើយតប​ដែលខុសពីការរំពឹងទុក។ សូមព្យាយាម​ម្តងទៀត​នៅពេលក្រោយ។"</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"មិនអាចយកកូដតំណាងការ​ចាប់ផ្ដើម​ដែលមាន​ការផ្ទៀងផ្ទាត់សម្រាប់ឧបករណ៍នេះបានទេ។ សូមទាក់ទងទៅក្រុមហ៊ុនផលិតឧបករណ៍ ដើម្បីទទួលបានជំនួយ។"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"កម្រងព័ត៌មានការងារនេះត្រូវបានគ្រប់គ្រងដោយ៖"</string>
     <string name="managing_admin" msgid="2633920317425356619">"គ្រប់គ្រងដោយ <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"បើកតាមលំនាំដើម"</string>
@@ -6177,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ហាងនីមួយៗវាយតម្លៃខ្លឹមសារខុសៗគ្នា។ ការវាយតម្លៃរបស់កម្មវិធីអាចខុសៗគ្នាទៅតាមហាង។"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ត្រងកម្មវិធីតាមការធ្វើចំណាត់ថ្នាក់ខ្លឹមសារ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"រយៈពេលកំណត់ក្នុងការប្រើប្រាស់កម្មវិធី"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"អនុញ្ញាត​កម្មវិធី"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"បាន​ទប់ស្កាត់"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"តម្រងខ្លឹមសារលើបណ្ដាញ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"តម្រងគេហទំព័រ, ទប់ស្កាត់គេហទំព័រ, តម្រងកម្មវិធីរុករកតាមអ៊ីនធឺណិត, ទប់ស្កាត់គេហទំព័រស្ដែងជ្រុល, ត្រងគេហទំព័រ, ទប់ស្កាត់លទ្ធផលស្វែងរក, ត្រងលទ្ធផលស្វែងរកស្ដែងជ្រុល, ការរឹតបន្តឹង​ខ្លឹមសារ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"គេហទំព័រ"</string>

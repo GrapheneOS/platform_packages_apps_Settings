@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"சமீபத்திய ஆப்ஸ்"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"அறிவிப்புகள்"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"விரைவு அமைப்புகள்"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"குறிப்பெடுத்தல்"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"டெஸ்க்டாப்பைக் காட்டுதல்/மறைத்தல்"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>க்கு ஷார்ட்கட்டைத் தேர்வுசெய்யுங்கள்"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"கீழ் இடது மூலை"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"உரை அளவு, பெரிய அச்சு, பெரிய எழுத்து, பெரிய உரை, குறைந்த பார்வைத்திறன், உரையைப் பெரிதாக்குதல், எழுத்துப் பெரிதாக்கி, எழுத்தைப் பெரிதாக்குவது"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"எப்போதும் ஆம்பியன்ட் டிஸ்பிளேயில், AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, குறி, ரீடர்"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"கீபோர்டு, ஹாப்டிக்ஸ், அதிர்வு, டைப் செய்தல்"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"வெளிப்புற டிஸ்ப்ளே, இணைக்கப்பட்ட டிஸ்ப்ளே, விரிவுபடுத்தப்பட்ட டிஸ்ப்ளே, இரண்டாம் டிஸ்ப்ளே, உள்ளமைக்கப்பட்ட டிஸ்ப்ளே, டிஸ்ப்ளேக்களை ஒழுங்குபடுத்துதல், பிரதிபலித்தல், டிஸ்ப்ளே அளவு, சுழற்சி, தெளிவுத்திறன், புதுப்பிக்கும் விகிதம்"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"கர்சர், வார்த்தை கர்சர், வார்த்தை கர்சர், கர்சர், ஒளிர்தல், ஒளிர்தல் இடைவெளி, ஒளிர்தல் விகிதம், அனிமேஷன், அனிமேஷனைக் குறைத்தல், அனிமேஷனை அகற்றுதல்"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ஒலியளவும் அதிர்வும்"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect சான்றிதழ்"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"சான்றளிக்கப்பட்டது"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"சான்றளிக்கப்படவில்லை"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"இந்தச் சாதனம் Android இணக்கத்தன்மைப் பரிசோதனையில் தேர்ச்சிபெற்றுள்ளது, இதனால் Google மற்றும் Play Storeரில் இருந்து ஆப்ஸைப் பாதுகாப்பாக இயக்க முடியும்."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"இந்தச் சாதனம் Android இணக்கத்தன்மைப் பரிசோதனையில் தேர்ச்சிபெறவில்லை, இது பாதுகாப்பற்றதாக இருக்கக்கூடும்."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"பதிப்பின் பயன்பாட்டு நிலை"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"அதிகம் விநியோகிக்கப்பட்டது"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"சரிபார்ப்பை நிறைவுசெய்யுங்கள்"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"கீழுள்ள சாதனத் தகவல்கள் உங்கள் மற்றொரு சாதனத்தில் காட்டப்படும் தகவல்களுடன் பொருந்துவதை ஒப்பிட்டுப் பார்த்து உறுதிசெய்துகொள்ளுங்கள்."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"இரண்டு சாதனங்களிலும் உள்ள தகவல்கள் பொருந்தவில்லை என்றால், இந்தச் சாதனம் பாதுகாப்பு அபாயங்கள் உள்ள பாதுகாப்பற்ற Android பதிப்பைப் பயன்படுத்திக் கொண்டிருக்கக்கூடும்."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"பிழை"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"சான்றொப்பச் சான்றிதழை உருவாக்க முடியவில்லை."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"சான்றொப்பச் சான்றிதழைச் சரிபார்க்க முடியவில்லை."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"நெட்வொர்க்கில் இருந்து தகவல்களைப் பெற முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"சேவையகம் எதிர்பார்க்காத பதிலை வழங்கியுள்ளது. பிறகு மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"இந்தச் சாதனத்திற்கு, சரிபார்க்கப்பட்ட தொடக்கத்திற்கான ஹேஷைப் பெற முடியவில்லை. உதவிக்குச் சாதன உற்பத்தியாளரைத் தொடர்புகொள்ளவும்."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"இந்தப் பணிக் கணக்கை நிர்வகிப்பது:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"நிர்வகிப்பது: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"இயல்பாகத் திறத்தல்"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"பெற்றோர் ஒப்புதல் தேவை"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"உதவி பெறுங்கள்"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"இந்த அமைப்பை மாற்ற, உங்கள் சாதனத்திற்கோ கணக்கிற்கோ கட்டுப்பாடுகளை அமைக்கும் நபர் இதை உங்களுக்காக மாற்ற வேண்டும்."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"பெற்றோர் கட்டுப்பாடுகள் தடுத்துள்ளது"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"இந்தச் சாதனத்தில் பெற்றோர் கட்டுப்பாடுகள் இந்த அமைப்பைத் தற்போது தடுத்துள்ளது. இந்த அமைப்பை மாற்ற, பெற்றோர் கட்டுப்பாடுகளை நிர்வகிப்பவர் உங்களுக்காக இதை மாற்ற வேண்டும்."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"கூடுதல் தகவல்களுக்கு உங்கள் IT நிர்வாகியைத் தொடர்புகொள்ளுங்கள்"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"மேலும் விவரங்கள்"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"உங்கள் நிர்வாகியால் அமைப்புகள், அனுமதிகள், கார்ப்பரேட் அணுகல், நெட்வொர்க் செயல்பாடு, சாதனத்தின் இருப்பிடத் தகவல் உட்பட உங்கள் பணி விவரத்துடன் தொடர்புடைய பயன்பாடுகளையும் தரவையும் கண்காணிக்கவும் நிர்வகிக்கவும் முடியும்."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ஒவ்வொரு ஸ்டோரும் உள்ளடக்கத்திற்கு வெவ்வேறு விதமாக மதிப்பீடு வழங்கும். ஆப்ஸின் மதிப்பீடு ஸ்டோர்களுக்கு ஏற்ப மாறுபடலாம்."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"உள்ளடக்கத்திற்கான தகுந்த வயதின்படி ஆப்ஸை ஃபில்டர் செய்யலாம்"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ஆப்ஸ் வரம்புகள்"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ஆப்ஸை அனுமதித்தல்"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"தடுக்கப்பட்டுள்ளது"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"இணைய உள்ளடக்க ஃபில்டர்கள்"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"இணையதள ஃபில்டர்கள், தளங்களைத் தடுத்தல், பிரவுசர் ஃபில்டர்கள், வெளிப்படையான தளங்களைத் தடுத்தல், தளங்களை ஃபில்டர் செய்தல், தேடல் முடிவுகளைத் தடுத்தல், வெளிப்படையான தேடல் முடிவுகளை ஃபில்டர் செய்தல், உள்ளடக்கக் கட்டுப்பாடுகள்"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"இணையதளங்கள்"</string>

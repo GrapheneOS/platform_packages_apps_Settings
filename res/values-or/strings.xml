@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ବର୍ତ୍ତମାନର ଆପ୍ସ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"ବିଜ୍ଞପ୍ତି"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"କ୍ୱିକ ସେଟିଂସ"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"ନୋଟ-ନେବା"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ଡେସ୍କଟପକୁ ପିକ/ଅନପିକ କରନ୍ତୁ"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g> ପାଇଁ ଏକ ସର୍ଟକଟ ବାଛନ୍ତୁ"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ନିମ୍ନ-ବାମପଟ କୋଣ"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ଟେକ୍ସଟର ଆକାର, ବଡ଼ ପ୍ରିଣ୍ଟ, ବଡ଼ ଫଣ୍ଟ, ବଡ଼ ଟେକ୍ସଟ୍, କମ୍ ଦେଖାଯାଉଥିବା, ଟେକ୍ସଟ୍ ଆହୁରି ବଡ଼ କରନ୍ତୁ, ଫଣ୍ଟର ଆକାର ବଡ଼ କରୁଥିବା ଟୁଲ୍, ଫଣ୍ଟର ଆକାର ବଡ଼ କରିବା"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ସର୍ବଦା ଚାଲୁ ଆମ୍ବିଏଣ୍ଟ ଡିସପ୍ଲେ, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ଟାଗ, ରିଡର"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"କୀବୋର୍ଡ, ହାପଟିକ୍ସ, ଭାଇବ୍ରେଟ, ଟାଇପିଂ"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ଏକ୍ସଟର୍ନଲ ଡିସପ୍ଲେ, କନେକ୍ଟ ହୋଇଥିବା ଡିସପ୍ଲେ, ବିସ୍ତାରିତ ଡିସପ୍ଲେ, ଦ୍ଵିତୀୟ ଡିସପ୍ଲେ, ବିଲ୍ଟ-ଇନ ଡିସପ୍ଲେ, ଆରେଞ୍ଜ ଡିସପ୍ଲେ, ମିରର, ଡିସପ୍ଲେ ସାଇଜ, ରୋଟେସନ, ରିଜୋଲ୍ୟୁସନ, ରିଫ୍ରେସ ରେଟ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"କେରେଟ, ଟେକ୍ସଟ କେରେଟ, ଟେକ୍ସଟ କର୍ସର, କର୍ସର, ବ୍ଲିଙ୍କିଂ, ବ୍ଲିଙ୍କ ବ୍ୟବଧାନ, ବ୍ଲିଙ୍କ ରେଟ, ଆନିମେସନ, ଆନିମେସନ ହ୍ରାସ କରିବା, ଆନିମେସନ କାଢ଼ି ଦେବା"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ଭଲ୍ୟୁମ ଏବଂ ଭାଇବ୍ରେସନ"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect ସାର୍ଟିଫିକେସନ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ସାର୍ଟିଫାଏ କରାଯାଇଛି"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ସାର୍ଟିଫାଏ କରାଯାଇନାହିଁ"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ଏହି ଡିଭାଇସ Android କମ୍ପାଟିବିଲିଟୀ ଟେଷ୍ଟିଂରେ ପାସ କରିଛି ଏବଂ Google ଓ Google Play Storeରୁ ଆପ୍ସକୁ ସୁରକ୍ଷିତ ଭାବେ ଚଲାଇପାରିବ।"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ଏହି ଡିଭାଇସ Android କମ୍ପାଟିବିଲିଟୀ ଟେଷ୍ଟିଂ ପାସ କରିନାହିଁ ଏବଂ ଏହା ଅସୁରକ୍ଷିତ ହୋଇପାରେ।"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ପ୍ରାଧାନ୍ୟ ତିଆରି କରନ୍ତୁ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ବ୍ୟାପକ ଭାବେ ଡିଷ୍ଟ୍ରିବ୍ୟୁଟ କରାଯାଇଛି"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ଯାଞ୍ଚକରଣ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ନିମ୍ନରେ ଥିବା ଡିଭାଇସ ସୂଚନାକୁ ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସରେ ଥିବା ସୂଚନା ସହ ତୁଳନା କରି ସେଗୁଡ଼ିକ ମେଳ ହେଉଥିବା ସୁନିଶ୍ଚିତ କରନ୍ତୁ।"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ଯଦି ଉଭୟ ଡିଭାଇସରେ ଥିବା ସୂଚନା ମେଳ ହେଉନାହିଁ, ତେବେ ଏହି ଡିଭାଇସ ସିକ୍ୟୁରିଟି ବିପଦଗୁଡ଼ିକ ସହିତ Androidର ଏକ ଅସୁରକ୍ଷିତ ଭର୍ସନ ବ୍ୟବହାର କରୁଥାଇପାରେ।"</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"ତ୍ରୁଟି"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"ଆଟେଷ୍ଟେସନ ସାର୍ଟିଫିକେଟ ଜେନେରେଟ କରିବାରେ ବିଫଳ ହୋଇଛି।"</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"ଆଟେଷ୍ଟେସନ ସାର୍ଟିଫିକେଟକୁ ବୈଧ କରିବାରେ ବିଫଳ ହୋଇଛି।"</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ନେଟୱାର୍କରୁ ସୂଚନା ଫେଚ କରିବାରେ ବିଫଳ ହୋଇଛି। ଆପଣଙ୍କ ଇଣ୍ଟର୍ନେଟ କନେକ୍ସନ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"ସର୍ଭର ଏକ ଅପ୍ରତ୍ୟାଶିତ ଉତ୍ତର ଫେରସ୍ତ କରିଛି। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ଏହି ଡିଭାଇସ ପାଇଁ ଯାଞ୍ଚ କରାଯାଇଥିବା ବୁଟ ହେସ ମିଳିପାରିଲା ନାହିଁ। ସହାୟତା ପାଇଁ ଡିଭାଇସ ନିର୍ମାତାଙ୍କ ସହ କଣ୍ଟାକ୍ଟ କରନ୍ତୁ।"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ଏହି ୱାର୍କ ପ୍ରୋଫାଇଲ ଏହାଙ୍କ ଦ୍ୱାରା ପରିଚାଳିତ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ଦ୍ୱାରା ପରିଚାଳିତ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ଡିଫଲ୍ଟ ଭାବେ ଖୋଲନ୍ତୁ"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"ବାପାମାଙ୍କ ଅନୁମତି ଆବଶ୍ୟକ"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"ସହାୟତା ପାଇଁ ଅନୁରୋଧ କରନ୍ତୁ"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ଏହି ସେଟିଂ ପରିବର୍ତ୍ତନ କରିବାକୁ, ଆପଣଙ୍କ ଡିଭାଇସ କିମ୍ବା ଆକାଉଣ୍ଟ ପାଇଁ ନିୟନ୍ତ୍ରଣ ସେଟ ଅପ କରିଥିବା ବ୍ୟକ୍ତିଙ୍କୁ ଆପଣଙ୍କ ପାଇଁ ଏହାକୁ ପରିବର୍ତ୍ତନ କରିବା ଆବଶ୍ୟକ।"</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"ବାପାମାଙ୍କ ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକ ଦ୍ୱାରା ବ୍ଲକ କରାଯାଇଛି"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"ଏହି ସେଟିଂକୁ ବର୍ତ୍ତମାନ ଏହି ଡିଭାଇସରେ ବାପାମାଙ୍କ ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକ ଦ୍ୱାରା ବ୍ଲକ କରାଯାଇଛି। ଏହି ସେଟିଂ ପରିବର୍ତ୍ତନ କରିବାକୁ, ବାପାମାଙ୍କ ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକୁ ପରିଚାଳନା କରୁଥିବା ବ୍ୟକ୍ତିଙ୍କୁ ଆପଣଙ୍କ ପାଇଁ ଏହାକୁ ପରିବର୍ତ୍ତନ କରିବାକୁ ହେବ।"</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"ଅଧିକ ସୂଚନା ପାଇଁ ଆପଣଙ୍କ IT ଆଡମିନଙ୍କ ସହ କଣ୍ଟାକ୍ଟ କରନ୍ତୁ"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"ଅଧିକ ବିବରଣୀ"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"ସେଟିଂସ, ଅନୁମତି, କର୍ପୋରେଟ୍‌ ଆକ୍ସେସ, ନେଟୱାର୍କ କାର୍ଯ୍ୟକଳାପ ଓ ଡିଭାଇସର ଲୋକେସନ ସୂଚନା ସମେତ ଆପଣଙ୍କର କାର୍ଯ୍ୟ ପ୍ରୋଫାଇଲ ସହ ଜଡ଼ିତ ଥିବା ଆପ୍ସ ଓ ଡାଟାକୁ ଆପଣଙ୍କ ଆଡମିନ ତଦାରଖ ଓ ପରିଚାଳନା କରିପାରିବେ।"</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ପ୍ରତ୍ୟେକ ଷ୍ଟୋର ବିଷୟବସ୍ତୁକୁ ଭିନ୍ନ ଭାବରେ ରେଟିଂ ଦିଏ। ଗୋଟିଏ ଆପର ରେଟିଂ ସମଗ୍ର ଷ୍ଟୋରରେ ଭିନ୍ନ ହୋଇପାରେ।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ବିଷୟବସ୍ତୁ ରେଟିଂ ଅନୁସାରେ ଆପ୍ସକୁ ଫିଲ୍ଟର କରନ୍ତୁ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ଆପର ସୀମା"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ବ୍ଲକ କରାଯାଇଛି"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ୱେବ ବିଷୟବସ୍ତୁ ଫିଲ୍ଟର"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ୱେବସାଇଟ ଫିଲ୍ଟର, ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ବ୍ରାଉଜର ଫିଲ୍ଟର, ଏକ୍ସପ୍ଲିସିଟ ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ସାଇଟଗୁଡ଼ିକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ବ୍ଲକ କରନ୍ତୁ, ଏକ୍ସପ୍ଲିସିଟ ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ବିଷୟବସ୍ତୁ ପ୍ରତିବନ୍ଧକ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ୱେବସାଇଟ"</string>

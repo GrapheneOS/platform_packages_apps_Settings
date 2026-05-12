@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"памер тэксту, вялікі шрыфт, буйны шрыфт, павялічаны тэкст, слабы зрок, павялічыць тэкст, праграма для павелічэння шрыфту, павелічэнне шрыфту"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"заўсёды ўключаная экранная застаўка"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, цэтлік, тэрмінал"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"клавіятура, тактыльны водгук, вібрацыя, увод тэксту"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"знешні дысплэй, падключаны дысплэй, дадатковы дысплэй, другі дысплэй, убудаваны дысплэй, упарадкаваць дысплэі, дубліраваць, памер элементаў, паварот, раздзяляльнасць, частата абнаўлення"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"курсор, тэкставы курсор, міргаць, інтэрвал міргання, частата міргання, анімацыя, паменшыць анімацыю, выдаліць анімацыю"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Гучнасць і вібрацыя"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертыфікацыя Play Абароны"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертыфікавана"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не сертыфікавана"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Гэта прылада прайшла тэсціраванне на сумяшчальнасць з Android. На ёй можна бяспечна запускаць праграмы ад Google і з Крамы Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Гэта прылада не праходзіла тэсціраванне на сумяшчальнасць з Android і можа быць небяспечнай."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Распаўсюджанасць зборкі"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Шырока распаўсюджаная"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Спраўджанне завершана"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Параўнайце паказаную ніжэй інфармацыю пра прыладу з інфармацыяй на другой прыладзе, каб пераканацца, што яны супадаюць."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Калі інфармацыя на абедзвюх прыладах не супадае, магчыма, на гэтай прыладзе выкарыстоўваецца небяспечная версія Android, якая нясе пагрозу бяспецы."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Памылка"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Не ўдалося згенерыраваць сертыфікат пацвярджэння."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Не ўдалося спраўдзіць сертыфікат пацвярджэння."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Не ўдалося атрымаць інфармацыю ад сеткі. Праверце падключэнне да інтэрнэту і паўтарыце спробу."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Сервер вярнуў нечаканы адказ. Паўтарыце спробу пазней."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Не ўдалося атрымаць хэш спраўджанай загрузкі для гэтай прылады. Звярніцеся па дапамогу да вытворцы прылады."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Гэты працоўны профіль знаходзіцца пад кіраваннем:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Пад кіраваннем <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Адкрываць стандартна"</string>

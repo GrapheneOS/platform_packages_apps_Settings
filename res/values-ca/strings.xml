@@ -818,7 +818,7 @@
     <string name="unlock_footer_high_complexity_requested" msgid="4471274783909915352">"<xliff:g id="APP_NAME">%1$s</xliff:g> recomana que el PIN o la contrasenya siguin segurs; si no ho són, és possible que no funcioni correctament"</string>
     <string name="unlock_footer_medium_complexity_requested" msgid="5515870066751600640">"<xliff:g id="APP_NAME">%1$s</xliff:g> recomana que estableixis un PIN o contrasenya nous; si no ho fas, és possible que no funcioni correctament"</string>
     <string name="unlock_footer_low_complexity_requested" msgid="2517656037576567971">"<xliff:g id="APP_NAME">%1$s</xliff:g> recomana que estableixis un patró, PIN o contrasenya nous; si no ho fas, és possible que no funcioni correctament"</string>
-    <string name="unlock_footer_none_complexity_requested" msgid="8534900170428140529">"<xliff:g id="APP_NAME">%1$s</xliff:g> recomana que estableixis un bloqueig de pantalla nou"</string>
+    <string name="unlock_footer_none_complexity_requested" msgid="8534900170428140529">"<xliff:g id="APP_NAME">%1$s</xliff:g> recomana un nou bloqueig de pantalla"</string>
     <string name="lock_failed_attempts_before_wipe" msgid="6874652886647631418">"Torna-ho a provar. Intent <xliff:g id="CURRENT_ATTEMPTS">%1$d</xliff:g> de <xliff:g id="TOTAL_ATTEMPTS">%2$d</xliff:g>."</string>
     <string name="lock_last_attempt_before_wipe_warning_title" msgid="7450322567217745999">"Se suprimiran les teves dades"</string>
     <string name="lock_last_pattern_attempt_before_wipe_device" msgid="5816668400104558952">"Si tornes a introduir un patró incorrecte, se suprimiran les dades del dispositiu"</string>
@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"Aplicacions recents"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"Notificacions"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"Configuració ràpida"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"Presa de notes"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"Mostra/Amaga l\'escriptori"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"Tria una drecera per a l’<xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"extrem inferior esquerre"</string>
@@ -3163,8 +3162,8 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notificacions de la xarxa"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Rep notificacions quan el dispositiu es connecti a una xarxa no encriptada o quan una xarxa registri l\'identificador únic del dispositiu o de la SIM"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="2892850064192939887">"Generació de xarxes"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protecció contra xarxes 2G evita les xarxes 2G, que són menys segures. Això pot limitar la connectivitat en alguns llocs. El 2G sempre es permet per a les trucades d\'emergència, però és possible que no es connectin si utilitzes la itinerància internacional."</string>
-    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protecció contra xarxes 2G"</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protecció de xarxes 2G evita les xarxes 2G, que són menys segures. Això pot limitar la connectivitat en alguns llocs. El 2G sempre es permet per a les trucades d\'emergència, però és possible que no es connectin si utilitzes la itinerància internacional."</string>
+    <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protecció de xarxes 2G"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Encriptació"</string>
     <string name="cellular_security_network_generations_title" msgid="2343026988833783854">"Generacions de xarxes"</string>
     <string name="cellular_security_network_generations_summary" msgid="139087814553929402">"Pots configurar cada targeta SIM instal·lada perquè es connecti només a xarxes que admetin 3G, 4G i 5G. La SIM no es connectarà a xarxes 2G antigues i no segures. Aquesta opció de configuració pot limitar la teva connectivitat en cas que l\'única xarxa disponible sigui 2G. En cas d\'emergència, es pot utilitzar 2G."</string>
@@ -3773,7 +3772,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"mida del text, impressió gran, lletra gran, text gran, poca visió, fer el text més gran, ampliador de font, ampliació de font"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"pantalla ambient sempre activa, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, etiqueta, lector"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"teclat, tecnologia hàptica, vibrar, escriure"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"pantalla externa, pantalla connectada, pantalla ampliada, segona pantalla, pantalla integrada, organitzar pantalles, duplicar, mida de visualització, rotació, resolució, freqüència d\'actualització"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"cursor de text, cursor, parpelleig, interval de parpelleig, freqüència de parpelleig, animació, reduir l\'animació, suprimir l\'animació"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volum i vibració"</string>
@@ -4433,8 +4433,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificació de Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"No certificada"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Aquest dispositiu ha superat les proves de compatibilitat d\'Android i pot executar aplicacions de Google i de Play Store de manera segura."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Aquest dispositiu no ha superat les proves de compatibilitat d\'Android i és possible que no sigui segur."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalença de la compilació"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribució àmplia"</string>
@@ -4466,18 +4465,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"S\'ha completat la verificació"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compara la informació del dispositiu que hi ha a continuació amb la de l\'altre dispositiu per assegurar-te que coincideixin."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Si la informació d\'ambdós dispositius no coincideix, és possible que aquest dispositiu utilitzi una versió d\'Android no segura amb riscos de seguretat."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Error"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"No s\'ha pogut generar el certificat d\'atestació."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"No s\'ha pogut validar el certificat d\'atestació."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"No s\'ha pogut recollir la informació de la xarxa. Comprova la connexió a Internet i torna-ho a provar."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"El servidor ha tornat una resposta inesperada. Torna-ho a provar més tard."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"No s\'ha pogut obtenir el valor resum d\'inici verificat per a aquest dispositiu. Posa\'t en contacte amb el fabricant del dispositiu per obtenir assistència."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"L\'administrador d\'aquest perfil de treball és:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gestionat per <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Obre de manera predeterminada"</string>
@@ -4772,10 +4765,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"Es necessita el pare o la mare"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"Demana ajuda"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"Per canviar aquesta opció de configuració, la persona que ha configurat els controls per al teu dispositiu o compte l\'haurà de canviar per tu."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"Bloquejat pels controls parentals"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"En aquest moment, aquesta opció de configuració està bloquejada pels controls parentals en aquest dispositiu. Per canviar-la, demana-ho a la persona que gestiona els controls parentals."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"Per a més informació, contacta amb el teu administrador de TI"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"Més informació"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"L\'administrador pot supervisar i gestionar les aplicacions i les dades associades al teu perfil de treball, com ara la configuració, els permisos, l\'accés corporatiu, l\'activitat de xarxa i la informació d\'ubicació del dispositiu."</string>
@@ -5820,7 +5811,7 @@
     <string name="smart_forwarding_input_mdn_dialog_title" msgid="7542216086697868415">"Introdueix un número de telèfon"</string>
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"Falta el número de telèfon."</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"D\'acord"</string>
-    <string name="enable_2g_title" msgid="5657132300321750181">"Protecció contra xarxes 2G"</string>
+    <string name="enable_2g_title" msgid="5657132300321750181">"Protecció de xarxes 2G"</string>
     <string name="enable_2g_summary" msgid="6194875539424151678">"Evita les xarxes 2G, que són menys segures. Això pot limitar la connectivitat en alguns llocs. El 2G sempre es permet per a les trucades d\'emergència, però és possible que no es connectin si utilitzes la itinerància internacional."</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> necessita una connexió 2G disponible"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"Permet només xarxes encriptades"</string>
@@ -5828,13 +5819,13 @@
     <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"Vols desactivar la protecció de xarxes 2G?"</string>
     <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"Les xarxes 2G són menys segures i, si ho desactives, les trucades, els missatges i les dades seran vulnerables a robatoris"</string>
     <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"Desactiva"</string>
-    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"Protecció contra xarxes 2G"</string>
+    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"Protecció de xarxes 2G"</string>
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"La protecció de xarxes 2G està activada"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Pots desactivar-ho a Configuració, però les xarxes 2G són menys segures i poden posar les teves dades en risc"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Configuració"</string>
-    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"La protecció contra xarxes 2G està desactivada"</string>
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"La protecció de xarxes 2G està desactivada"</string>
     <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Pots tornar a activar-la, però és possible que les trucades d\'emergència no es connectin. Pot ser que el teu operador no admeti les trucades d\'emergència sense 2G."</string>
-    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Vols activar la protecció contra xarxes 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Vols activar la protecció de xarxes 2G?"</string>
     <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Pots tornar a activar-la, però és possible que les trucades d\'emergència no es connectin. Pot ser que el teu operador no admeti les trucades d\'emergència sense 2G."</string>
     <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Pot ser que no puguis fer trucades d\'emergència"</string>
     <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Activa"</string>

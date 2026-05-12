@@ -3770,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ಪಠ್ಯ ಗಾತ್ರ, ದೊಡ್ಡ ಪ್ರಿಂಟ್, ದೊಡ್ಡ ಫಾಂಟ್, ದೊಡ್ಡ ಪಠ್ಯ, ಕಡಿಮೆ ವಿಷನ್‌, ಪಠ್ಯವನ್ನು ದೊಡ್ಡದಾಗಿಸಿ, ಫಾಂಟ್ ಹಿಗ್ಗಿಸುವಿಕೆ, ಫಾಂಟ್ ಹಿಗ್ಗುವಿಕೆ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ಯಾವಾಗಲೂ ಆನ್ ಇರುವ ಆ್ಯಂಬಿಯೆಂಟ್ ಡಿಸ್‌ಪ್ಲೇ, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ಟ್ಯಾಗ್, ರೀಡರ್"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"ಕೀಬೋರ್ಡ್, ಹ್ಯಾಪ್ಟಿಕ್ಸ್, ವೈಬ್ರೇಟ್, ಟೈಪಿಂಗ್"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ಬಾಹ್ಯ ಡಿಸ್‌ಪ್ಲೇ, ಕನೆಕ್ಟ್ ಆಗಿರುವ ಡಿಸ್‌ಪ್ಲೇ, ವಿಸ್ತೃತ ಡಿಸ್‌ಪ್ಲೇ, ಎರಡನೇ ಡಿಸ್‌ಪ್ಲೇ, ಬಿಲ್ಟ್-ಇನ್ ಡಿಸ್‌ಪ್ಲೇ, ಡಿಸ್‌ಪ್ಲೇಗಳನ್ನು ಜೋಡಿಸಿ, ಕನ್ನಡಿ, ಡಿಸ್‌ಪ್ಲೇ ಗಾತ್ರ, ತಿರುಗುವಿಕೆ, ರೆಸಲ್ಯೂಶನ್, ರಿಫ್ರೆಶ್ ರೇಟ್"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"caret, ಪಠ್ಯದ caret, ಪಠ್ಯದ ಕರ್ಸರ್, ಕರ್ಸರ್, ಬ್ಲಿಂಕಿಂಗ್, ಬ್ಲಿಂಕ್ ಇಂಟರ್‌ವಲ್, ಬ್ಲಿಂಕ್ ದರ, ಆ್ಯನಿಮೇಶನ್, ಆ್ಯನಿಮೇಶನ್ ಕಡಿಮೆ ಮಾಡಿ, ಆ್ಯನಿಮೇಶನ್ ತೆಗೆದುಹಾಕಿ"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ವಾಲ್ಯೂಮ್ ಮತ್ತು ವೈಬ್ರೇಷನ್‌"</string>
@@ -4430,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect ಪ್ರಮಾಣಪತ್ರ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿದೆ"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿಲ್ಲ"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ಈ ಸಾಧನವು Android ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿದೆ ಮತ್ತು Google ಮತ್ತು Play Store ನಿಂದ ಆ್ಯಪ್‌ಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ರನ್ ಮಾಡಬಹುದು."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ಈ ಸಾಧನವು Android ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿಲ್ಲ ಮತ್ತು ಅಸುರಕ್ಷಿತವಾಗಿರಬಹುದು."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ಪ್ರಾಬಲ್ಯತೆ ನಿರ್ಮಿಸಿ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ವ್ಯಾಪಕವಾಗಿ ವಿತರಿಸಲಾಗಿದೆ"</string>
@@ -4463,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ದೃಢೀಕರಣವು ಪೂರ್ಣಗೊಂಡಿದೆ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ಸಾಧನದ ಮಾಹಿತಿಯು ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಕೆಳಗಿನ ಸಾಧನದ ಮಾಹಿತಿಯನ್ನು ನಿಮ್ಮ ಇತರ ಸಾಧನದಲ್ಲಿರುವ ಮಾಹಿತಿಯೊಂದಿಗೆ ಹೋಲಿಕೆ ಮಾಡಿ."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ಎರಡೂ ಸಾಧನಗಳಲ್ಲಿನ ಮಾಹಿತಿಯು ಹೊಂದಾಣಿಕೆಯಾಗದಿದ್ದರೆ, ಈ ಸಾಧನವು ಭದ್ರತಾ ಅಪಾಯಗಳೊಂದಿಗೆ Android ನ ಅಸುರಕ್ಷಿತ ಆವೃತ್ತಿಯನ್ನು ಬಳಸುತ್ತಿರಬಹುದು."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"ದೋಷ"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"ದೃಢೀಕರಣ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಜನರೇಟ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"ದೃಢೀಕರಣ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಮೌಲ್ಯೀಕರಿಸಲು ವಿಫಲವಾಗಿದೆ."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಲು ವಿಫಲವಾಗಿದೆ. ನಿಮ್ಮ ಇಂಟರ್‌ನೆಟ್ ಕನೆಕ್ಷನ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"ಸರ್ವರ್ ಅನಿರೀಕ್ಷಿತ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ನೀಡಿದೆ. ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ಈ ಸಾಧನಕ್ಕಾಗಿ ಪರಿಶೀಲಿಸಿದ ಬೂಟ್ ಹ್ಯಾಶ್ ಅನ್ನು ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಸಹಾಯಕ್ಕಾಗಿ ಸಾಧನ ತಯಾರಕರನ್ನು ಸಂಪರ್ಕಿಸಿ."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ಈ ಉದ್ಯೋಗ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಇವರು ನಿರ್ವಹಿಸುತ್ತಿದ್ದಾರೆ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ಮೂಲಕ ನಿರ್ವಹಿಸಲಾಗಿದೆ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ಡೀಫಾಲ್ಟ್ ಪ್ರಕಾರ ತೆರೆಯಿರಿ"</string>

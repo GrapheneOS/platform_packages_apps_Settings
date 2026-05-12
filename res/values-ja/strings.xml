@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"最近使ったアプリ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"通知"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"クイック設定"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"メモ"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"デスクトップの表示 / 非表示"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"<xliff:g id="CORNER">%1$s</xliff:g>のショートカットを選択してください"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"左下の角"</string>
@@ -3771,7 +3770,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"テキスト サイズ, 大きい 活字, 大きい フォント, 大きい テキスト, ロー ビジョン, 切り替え テキスト 大きく, フォント 大きく, フォント 拡大"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"常時オンのアンビエント表示, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, タグ, リーダー"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"キーボード, ハプティクス, バイブレーション, 入力"</string>
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"キーボード, ハプティクス, バイブレーション, 入力, フィードバック"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"外部ディスプレイ, 接続済みのディスプレイ, 拡張ディスプレイ, 2 台目のディスプレイ, 内蔵ディスプレイ, ディスプレイの配置, ミラーリング, 表示サイズ, 回転, 解像度, リフレッシュ レート"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"キャレット, テキスト キャレット, テキスト カーソル, カーソル, 点滅, 点滅間隔, 点滅速度, アニメーション, アニメーションを減らす, アニメーションを削除"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"音量とバイブレーション"</string>
@@ -4431,8 +4430,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play プロテクト認定"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"認定済み"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未認定"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"このデバイスは Android 互換性テストに合格しており、Google と Google Play ストアのアプリを安全に実行できます。"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"このデバイスは Android 互換性テストに合格していないため、安全でない可能性があります。"</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ビルドの普及率"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"幅広く配信されている"</string>
@@ -4464,18 +4462,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"確認の完了"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"下記のデバイス情報と、もう一方のデバイス上の情報を比較して、一致していることを確認してください。"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"両方のデバイスの情報が一致しない場合、このデバイスはセキュリティ上のリスクがある安全でないバージョンの Android を使用している恐れがあります。"</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"エラー"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"構成証明書を生成できませんでした。"</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"構成証明書を検証できませんでした。"</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ネットワークから情報を取得できませんでした。インターネット接続を確認してもう一度お試しください。"</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"サーバーから予期しない応答が返されました。しばらくしてからもう一度お試しください。"</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"このデバイスの確認付きブートのハッシュを取得できませんでした。詳しくは、デバイスのメーカーにお問い合わせください。"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"この仕事用プロファイルを管理するアプリ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>によって管理されています"</string>
     <string name="launch_by_default" msgid="892824422067985734">"デフォルトで開く"</string>
@@ -4770,10 +4762,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"保護者の同意が必要です"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"助けを求める"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"この設定は、デバイスまたはアカウントの使用制限を設定した人に変更してもらう必要があります。"</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"保護者による使用制限でブロックされています"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"この設定は現在、このデバイスの保護者による使用制限によってブロックされています。この設定は、保護者による使用制限を管理している人に変更してもらう必要があります。"</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"詳しくは、IT 管理者にお問い合わせください"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"詳細"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"管理者は、設定、権限、コーポレート アクセス、ネットワーク アクティビティ、デバイスの位置情報など、ユーザーの仕事用プロファイルに関連付けられたアプリやデータの監視、管理を行えます。"</string>
@@ -6181,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"コンテンツのレーティングはストアによって異なります。アプリのレーティングもストアによって異なることがあります。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"コンテンツのレーティングでアプリをフィルタします"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"アプリの制限"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"アプリを許可"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ブロック中"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ウェブ コンテンツ フィルタ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ウェブサイト フィルタ, サイトのブロック, ブラウザ フィルタ, 露骨な表現を含むサイトのブロック, サイトのフィルタ, 検索結果のブロック, 露骨な表現を含む検索結果のフィルタ, コンテンツの制限"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ウェブサイト"</string>

@@ -2289,8 +2289,7 @@
     <string name="action_corner_action_recent_apps" msgid="7450480676812648813">"ແອັບຫຼ້າສຸດ"</string>
     <string name="action_corner_action_notifications" msgid="3779353356349774469">"ການແຈ້ງເຕືອນ"</string>
     <string name="action_corner_action_quick_settings" msgid="4660901117283653069">"ການຕັ້ງຄ່າດ່ວນ"</string>
-    <!-- no translation found for action_corner_action_note_title (7462485609736555141) -->
-    <skip />
+    <string name="action_corner_action_note_title" msgid="7462485609736555141">"ການຈົດບັນທຶກ"</string>
     <string name="action_corner_action_peek_title" msgid="4305093703546498134">"ເບິ່ງ/ເຊື່ອງເດັສທັອບ"</string>
     <string name="action_corner_action_dialog_title" msgid="8253240813317885237">"ເລືອກທາງລັດສຳລັບ <xliff:g id="CORNER">%1$s</xliff:g>"</string>
     <string name="action_corner_bottom_left_name" msgid="9193788067022476544">"ມຸມຊ້າຍລຸ່ມ"</string>
@@ -3771,7 +3770,8 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ຂະໜາດໜ້າຈໍ, ພິມຂະໜາດໃຫຍ່, ຟອນຂະໜາດໃຫຍ່, ຂໍ້ຄວາມຂະໜາດໃຫຍ່, ເບິ່ງເຫັນຍາກ, ເຮັດໃຫ້ຂໍ້ຄວາມໃຫຍ່ຂຶ້ນ, ຕົວຂະຫຍາຍຟອນ, ການຂະຫຍາຍຟອນ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ເປີດການສະແດງພາບພັກໜ້າຈໍໄວ້ຕະຫຼອດ, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ແທັກ, ຕົວອ່ານ"</string>
-    <string name="keywords_keyboard_vibration" msgid="5870649353180725920">"ແປ້ນພິມ, ການສຳຜັດ, ສັ່ນເຕືອນ, ການພິມ"</string>
+    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
+    <skip />
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ຈໍສະແດງຜົນພາຍນອກ, ຈໍສະແດງຜົນທີ່ເຊື່ອມຕໍ່, ຈໍສະແດງຜົນທີ່ຂະຫຍາຍ, ຈໍສະແດງຜົນທີສອງ, ຈໍສະແດງຜົນໃນຕົວ, ຈັດຮຽງຈໍສະແດງຜົນ, ສະທ້ອນ, ຂະໜາດຂອງການສະແດງຜົນ, ການໝຸນ, ຄວາມລະອຽດ, ອັດຕາການຣີເຟຣຊ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"ເຄື່ອງໝາຍກຸບ, ເຄື່ອງໝາຍກຸບຂໍ້ຄວາມ, ເຄີເຊີຂໍ້ຄວາມ, ເຄີເຊີ, ການກະພິບ, ໄລຍະຫ່າງການກະພິບ, ອັດຕາການກະພິບ, ພາບເຄື່ອນໄຫວ, ຫຼຸດພາບເຄື່ອນໄຫວ, ລຶບພາບເຄື່ອນໄຫວອອກ"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ລະດັບສຽງ ແລະ ການສັ່ນເຕືອນ"</string>
@@ -4431,8 +4431,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"ການຮັບຮອງ Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ຜ່ານການຮັບຮອງ"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ບໍ່ຜ່ານການຮັບຮອງ"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ອຸປະກອນນີ້ຜ່ານການທົດສອບຄວາມເຂົ້າກັນໄດ້ກັບ Android ແລະ ສາມາດໃຊ້ແອັບຈາກ Google ແລະ Play Store ໄດ້ຢ່າງປອດໄພ."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ອຸປະກອນນີ້ບໍ່ຜ່ານການທົດສອບຄວາມເຂົ້າກັນໄດ້ກັບ Android ແລະ ອາດບໍ່ປອດໄພ."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ຄວາມແຜ່ຫຼາຍຂອງ build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ມີການນຳໃຊ້ຢ່າງກວ້າງຂວາງ"</string>
@@ -4464,18 +4463,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ການຢັ້ງຢືນສຳເລັດ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ປຽບທຽບຂໍ້ມູນອຸປະກອນທາງລຸ່ມກັບຂໍ້ມູນໃນອຸປະກອນເຄື່ອງອື່ນຂອງທ່ານເພື່ອໃຫ້ໝັ້ນໃຈວ່າກົງກັນ."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ຫາກຂໍ້ມູນໃນອຸປະກອນທັງ 2 ເຄື່ອງບໍ່ກົງກັນ, ສະແດງວ່າອຸປະກອນນີ້ອາດກຳລັງໃຊ້ Android ເວີຊັນທີ່ບໍ່ປອດໄພເຊິ່ງມີຄວາມສ່ຽງດ້ານຄວາມປອດໄພ."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"ຜິດພາດ"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"ສ້າງໃບຮັບຮອງການຮັບຮອງບໍ່ສຳເລັດ."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"ກວດສອບໃບຮັບຮອງການຮັບຮອງບໍ່ສຳເລັດ."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ດຶງຂໍ້ມູນຈາກເຄືອຂ່າຍບໍ່ສຳເລັດ. ກະລຸນາກວດສອບການເຊື່ອມຕໍ່ອິນເຕີເນັດຂອງທ່ານແລ້ວລອງໃໝ່."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"ເຊີບເວີສົ່ງການຕອບກັບທີ່ບໍ່ຄາດຄິດ. ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ບໍ່ສາມາດຮັບແຮຊການບູດທີ່ຢັ້ງຢືນແລ້ວສຳລັບອຸປະກອນນີ້ໄດ້. ກະລຸນາຕິດຕໍ່ຜູ້ຜະລິດອຸປະກອນເພື່ອຂໍຄວາມຊ່ວຍເຫຼືອ."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ໂປຣໄຟລ໌ບ່ອນເຮັດວຽກນີ້ຖືກຈັດການໂດຍ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"ຈັດ​ການ​ໂດຍ <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ເປີດ​ຕາມ​ມາດ​ຕະ​ຖານ"</string>
@@ -4770,10 +4763,8 @@
     <string name="disabled_by_policy_title_biometric_parental_consent" msgid="2463673997797134678">"ຕ້ອງໃຫ້ພໍ່ແມ່ຕັ້ງຄ່າ"</string>
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"ຂໍຄວາມຊ່ວຍເຫຼືອ"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"ເພື່ອປ່ຽນການຕັ້ງຄ່ານີ້, ຜູ້ທີ່ຕັ້ງຄ່າການຄວບຄຸມສຳລັບອຸປະກອນ ຫຼື ບັນຊີຂອງທ່ານຈະຕ້ອງເປັນຜູ້ປ່ຽນໃຫ້ກັບທ່ານ."</string>
-    <!-- no translation found for disabled_by_policy_title_other_user_supervision (7738547013330849897) -->
-    <skip />
-    <!-- no translation found for disabled_by_policy_content_other_user_supervision (6292402850213256149) -->
-    <skip />
+    <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"ການຄວບຄຸມຂອງພໍ່ແມ່ບລັອກໄວ້"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"ປັດຈຸບັນການຕັ້ງຄ່ານີ້ຖືກບລັອກໂດຍການຄວບຄຸມຂອງພໍ່ແມ່ຢູ່ອຸປະກອນນີ້. ເພື່ອປ່ຽນການຕັ້ງຄ່ານີ້, ຜູ້ທີ່ຈັດການການຄວບຄຸມຂອງພໍ່ແມ່ຈະຕ້ອງເປັນຜູ້ປ່ຽນໃຫ້ກັບທ່ານ."</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"ສຳລັບຂໍ້ມູນເພີ່ມເຕີມ, ກະລຸນາຕິດຕໍ່ຜູ້ເບິ່ງແຍງໄອທີຂອງທ່ານ"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"ລາຍລະອຽດເພີ່ມເຕີມ"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"ຜູ້ເບິ່ງແຍງລະບົບຂອງທ່ານສາມາດຕິດຕາມ ແລະ ຈັດການແອັບ ແລະ ຂໍ້ມູນທີ່ເຊື່ອມໂຍງກັບໂປຣໄຟລ໌ບ່ອນເຮັດວຽກຂອງທ່ານໄດ້ ເຊິ່ງຮວມເຖິງການຕັ້ງຄ່າ, ການອະນຸຍາດ, ການເຂົ້າເຖິງອົງກອນ, ການເຄື່ອນໄຫວເຄືອຂ່າຍ ແລະ ຂໍ້ມູນສະຖານທີ່ຂອງອຸປະກອນ."</string>
@@ -6180,10 +6171,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ຮ້ານຄ້າແຕ່ລະແຫ່ງໃຫ້ຄະແນນເນື້ອຫາແຕກຕ່າງກັນ. ການຈັດປະເພດຂອງແອັບຈຶ່ງອາດແຕກຕ່າງກັນໄປໃນແຕ່ລະຮ້ານຄ້າ."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ກັ່ນຕອງແອັບຕາມການຈັດປະເພດເນື້ອຫາ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ຂີດຈຳກັດແອັບ"</string>
-    <!-- no translation found for supervision_app_limit_editor_allow_switch_title (132965818506032374) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_blocked_app_summary (754495133017438815) -->
-    <skip />
+    <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ອະນຸຍາດແອັບ"</string>
+    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ຖືກບລັອກ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ຕົວກັ່ນຕອງເນື້ອຫາເວັບ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ຕົວກັ່ນຕອງເວັບໄຊ, ບລັອກເວັບໄຊ, ຕົວກັ່ນຕອງໂປຣແກຣມທ່ອງເວັບ, ບລັອກເວັບໄຊທີ່ອາດບໍ່ເໝາະສົມ, ກັ່ນຕອງເວັບໄຊ, ບລັອກຜົນການຊອກຫາ, ກັ່ນຕອງຜົນການຊອກຫາທີ່ອາດບໍ່ເໝາະສົມ, ການຈຳກັດເນື້ອຫາ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ເວັບໄຊ"</string>
