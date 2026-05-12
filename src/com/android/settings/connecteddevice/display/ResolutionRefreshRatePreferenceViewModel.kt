@@ -18,6 +18,7 @@ package com.android.settings.connecteddevice.display
 
 import android.app.Application
 import android.graphics.Point
+import android.hardware.display.DisplayManager
 import android.os.Build
 import android.os.SystemProperties
 import android.util.DisplayMetrics
@@ -217,10 +218,13 @@ constructor(
         currentActivePhysicalHeight = currentActiveMode.physicalHeight
         val supportedModes = display.supportedModes
         allowedModes =
-            supportedModes.filter { isAllowed(it, supportedModes) }.associateBy { it.modeId }
-        // Active mode might not be part of supported modes, but might have previously been set by
-        // the system and should still be displayed
-        allowedModes += (currentActiveMode.modeId to currentActiveMode)
+            (supportedModes.filter { isAllowed(it, supportedModes) } +
+                    // Active mode might not be part of supported modes, but might have previously
+                    // been set by the system and should still be displayed
+                    currentActiveMode)
+                .distinctBy { it.modeId }
+                .let { filterModesByHdrPreference(it, currentActiveMode) }
+                .associateBy { it.modeId }
 
         logInfo("Currently selected display mode: $currentActiveMode")
         val resolutionGroups =
@@ -305,6 +309,55 @@ constructor(
         }
 
         return true
+    }
+
+    private fun filterModesByHdrPreference(
+        filteredModes: List<Mode>,
+        activeMode: Mode,
+    ): List<Mode> {
+        if (!ConnectedDisplayInjector.isUserPreferredHdrModeEnabled()) return filteredModes
+
+        val hdrPreference = injector.getUserHdrPreference(displayId)
+        val hdrModes = filteredModes.filter { it.supportedHdrTypes.isNotEmpty() }
+
+        return filteredModes.filter { mode ->
+            if (mode.modeId == activeMode.modeId) {
+                return@filter true
+            }
+            // If the activeMode was initially set to differ with HDR preference (e.g. activeMode
+            // supports HDR even though SDR preference is set), then the `activeMode` should be
+            // respected, and we ignore its counterpart mode.
+            if (
+                mode.hasSameResolutionAs(activeMode) &&
+                    mode.refreshRate == activeMode.refreshRate &&
+                    mode.modeId != activeMode.modeId
+            ) {
+                return@filter false
+            }
+
+            if (hdrPreference == DisplayManager.HDR_PREFERENCE_SDR_ONLY) {
+                // Note on mode coverage: If HDR-mode splitting is on, HDR-supported modes will
+                // always have the SDR counterpart and will still provide full mode change coverage.
+                if (mode.supportedHdrTypes.isNotEmpty()) {
+                    return@filter false
+                }
+            } else if (hdrPreference == DisplayManager.HDR_PREFERENCE_HDR_ALLOWED) {
+                if (mode.supportedHdrTypes.isEmpty()) {
+                    // If this is an SDR mode, check if there's an HDR alternative for the same
+                    // res/refresh rate
+                    val hasHdrAlternative =
+                        hdrModes.any {
+                            it.modeId != mode.modeId &&
+                                it.hasSameResolutionAs(mode) &&
+                                it.refreshRate == mode.refreshRate
+                        }
+                    if (hasHdrAlternative) {
+                        return@filter false
+                    }
+                }
+            }
+            true
+        }
     }
 
     private fun loadFilterConfiguration() {

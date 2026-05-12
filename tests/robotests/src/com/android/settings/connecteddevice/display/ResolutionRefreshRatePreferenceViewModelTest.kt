@@ -17,6 +17,7 @@
 package com.android.settings.connecteddevice.display
 
 import android.app.Application
+import android.hardware.display.DisplayManager
 import android.os.Looper
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -32,6 +33,7 @@ import com.android.settings.connecteddevice.display.ResolutionRefreshRatePrefere
 import com.android.settings.connecteddevice.display.ResolutionRefreshRatePreferenceViewModel.ResolutionItem
 import com.android.settings.connecteddevice.display.ResolutionRefreshRatePreferenceViewModel.UiState
 import com.android.settings.testutils.InstantTaskExecutorRule
+import com.android.window.flags.Flags.FLAG_ENABLE_USER_PREFERRED_HDR_MODE
 import com.google.common.truth.Truth.assertThat
 import java.time.Duration
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -172,6 +174,78 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
 
         val allResolutions = state.topResolutionItems + state.moreResolutionItems
         assertThat(allResolutions).contains(ResolutionItem(width, height))
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
+    fun init_withHdrPreferenceSdrOnly_filtersOutHdrModes() {
+        setupDisplayWithHdrModes()
+        whenever(mMockedInjector.getUserHdrPreference(EXTERNAL_DISPLAY_ID))
+            .thenReturn(DisplayManager.HDR_PREFERENCE_SDR_ONLY)
+
+        setupViewModel()
+        val state = viewModel.uiState.value!!
+
+        val allResolutions = state.topResolutionItems + state.moreResolutionItems
+        assertThat(allResolutions).contains(ResolutionItem(1280, 720))
+
+        viewModel.onResolutionSelected(ResolutionItem(1280, 720))
+        val refreshRates = viewModel.uiState.value!!.refreshRateItems
+        // Should only have 60Hz (SDR - ID 1) and 30Hz (SDR - ID 3). HDR 60Hz (ID 2) is filtered.
+        assertThat(refreshRates.map { it.modeId }).containsExactly(1, 3)
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
+    fun init_withHdrPreferenceHdrAllowed_filtersOutSdrDuplicateModes() {
+        setupDisplayWithHdrModes()
+        whenever(mMockedInjector.getUserHdrPreference(EXTERNAL_DISPLAY_ID))
+            .thenReturn(DisplayManager.HDR_PREFERENCE_HDR_ALLOWED)
+
+        setupViewModel()
+        val state = viewModel.uiState.value!!
+
+        val allResolutions = state.topResolutionItems + state.moreResolutionItems
+        assertThat(allResolutions).contains(ResolutionItem(1280, 720))
+
+        viewModel.onResolutionSelected(ResolutionItem(1280, 720))
+        val refreshRates = viewModel.uiState.value!!.refreshRateItems
+        // Should have 60Hz (HDR - ID 2) and 30Hz (SDR - ID 3). SDR 60Hz (ID 1) is filtered.
+        assertThat(refreshRates.map { it.modeId }).containsExactly(2, 3)
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_USER_PREFERRED_HDR_MODE)
+    fun init_withHdrPreferenceSdrOnly_keepsActiveHdrMode() {
+        val hdrActiveMode = Mode(0, 1920, 1080, 60f, 60f, floatArrayOf(), intArrayOf(1))
+        val sdrAlternative = Mode(1, 1920, 1080, 60f, 60f, floatArrayOf(), intArrayOf())
+        val supportedModes = listOf(hdrActiveMode, sdrAlternative)
+
+        val display =
+            DisplayDevice(
+                EXTERNAL_DISPLAY_ID,
+                "local:hdr",
+                "HDR Display",
+                hdrActiveMode,
+                supportedModes,
+                isEnabled = DisplayIsEnabled.YES,
+                isConnectedDisplay = true,
+                rotation = 0,
+                isHdrSupported = true,
+            )
+        updateDisplaysAndTopology(listOf(display))
+
+        whenever(mMockedInjector.getUserHdrPreference(EXTERNAL_DISPLAY_ID))
+            .thenReturn(DisplayManager.HDR_PREFERENCE_SDR_ONLY)
+
+        setupViewModel()
+        val state = viewModel.uiState.value!!
+
+        // Active mode (ID 0) should be preserved even if it's HDR and preference is SDR_ONLY
+        assertThat(state.currentActiveMode.modeId).isEqualTo(0)
+        // Verify that SDR - 60Hz (ID 1) is filtered out as the HDR counterpart is the active mode.
+        assertThat(state.refreshRateItems.map { it.modeId }).contains(0)
+        assertThat(state.refreshRateItems.map { it.modeId }).doesNotContain(1)
     }
 
     @Test
@@ -571,5 +645,27 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
         val state = viewModel.uiState.value!!
         assertThat(state.pendingMode.modeId).isEqualTo(convergedMode.modeId)
         assertThat(state.refreshRateItems.map { it.modeId }).contains(4)
+    }
+
+    private fun setupDisplayWithHdrModes(displayId: Int = EXTERNAL_DISPLAY_ID) {
+        val activeMode = Mode(0, 1920, 1080, 60f, 60f, floatArrayOf(), intArrayOf())
+        val sdrMode60 = Mode(1, 1280, 720, 60f, 60f, floatArrayOf(), intArrayOf())
+        val hdrMode60 = Mode(2, 1280, 720, 60f, 60f, floatArrayOf(), intArrayOf(1))
+        val sdrMode30 = Mode(3, 1280, 720, 30f, 30f, floatArrayOf(), intArrayOf())
+        val supportedModes = listOf(activeMode, sdrMode60, hdrMode60, sdrMode30)
+
+        val display =
+            DisplayDevice(
+                displayId,
+                "local:hdr",
+                "HDR Display",
+                activeMode,
+                supportedModes,
+                isEnabled = DisplayIsEnabled.YES,
+                isConnectedDisplay = true,
+                rotation = 0,
+                isHdrSupported = true,
+            )
+        updateDisplaysAndTopology(listOf(display))
     }
 }
