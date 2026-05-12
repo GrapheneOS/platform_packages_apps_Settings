@@ -5737,6 +5737,12 @@
     <string name="accessibility_magnification_cursor_following_center">Move screen keeping mouse at center of screen</string>
     <!-- Option title of cursor following edge mode in the mode selection dialog. [CHAR LIMIT=none] -->
     <string name="accessibility_magnification_cursor_following_edge">Move screen when mouse touches edges of screen</string>
+    <!-- Summary of cursor following continuous mode in the preference summary. [CHAR LIMIT=none] -->
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen">Move screen continuously as mouse moves when using full-screen magnification</string>
+    <!-- Summary of cursor following center mode in the preference summary. [CHAR LIMIT=none] -->
+    <string name="accessibility_magnification_cursor_following_center_full_screen">Move screen keeping mouse at center of screen when using full-screen magnification</string>
+    <!-- Summary of cursor following edge mode in the preference summary. [CHAR LIMIT=none] -->
+    <string name="accessibility_magnification_cursor_following_edge_full_screen">Move screen when mouse touches edges of screen when using full-screen magnification</string>
     <!-- Title for accessibility follow typing preference for magnification. [CHAR LIMIT=35] -->
     <string name="accessibility_screen_magnification_follow_typing_title">Follow typing</string>
     <!-- Summary for accessibility follow typing preference for magnification. [CHAR LIMIT=none] -->
