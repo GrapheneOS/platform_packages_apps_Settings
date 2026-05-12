@@ -211,4 +211,5 @@
     <string name="game_controller_precondition" translatable="false">Game controller must be connected.</string>
     <string name="game_controller_unsupported" translatable="false">Game controller settings are not supported without a connected game controller.</string>
     <string name="physical_keyboard_settings_unsupported" translatable="false">Physical keyboard settings are not supported without a physical keyboard.</string>
+    <string name="physical_keyboard_layout_picker_unsupported" translatable="false">Physical keyboard layout picker is not supported without a physical keyboard.</string>
 </resources>

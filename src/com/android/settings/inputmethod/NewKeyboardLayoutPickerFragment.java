@@ -38,6 +38,7 @@ import com.android.settings.R;
 import com.android.settings.activityembedding.ActivityEmbeddingUtils;
 
 //TODO: b/316243168 - [Physical Keyboard Setting] Refactor NewKeyboardLayoutPickerFragment
+// LINT.IfChange
 public class NewKeyboardLayoutPickerFragment extends Fragment {
     private static final int DEFAULT_KEYBOARD_PREVIEW_WIDTH = 1630;
     private static final int DEFAULT_KEYBOARD_PREVIEW_HEIGHT = 540;
@@ -109,3 +110,4 @@ public class NewKeyboardLayoutPickerFragment extends Fragment {
                 ? R.layout.keyboard_layout_picker_one_pane_land : R.layout.keyboard_layout_picker;
     }
 }
+// LINT.ThenChange(NewKeyboardLayoutPickerApiScreen.kt)

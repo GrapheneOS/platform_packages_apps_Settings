@@ -1027,4 +1027,7 @@
     <string name="game_controller_screen_purpose" translatable="false">Allows users to customize button and axis remapping for connected game controllers.</string>
     <string name="game_controller_list_screen_purpose" translatable="false">Allows users to view a list of connected game controllers and select one to configure its settings.</string>
     <string name="physical_keyboard_screen_purpose" translatable="false">Allows users to manage settings specific to connected physical hardware keyboards, such as keyboard layouts and shortcuts.</string>
+    <string name="keyboard_layout_picker_device_descriptor_param_purpose" translatable="false">Which physical keyboard to select the layout for.</string>
+    <string name="keyboard_layout_picker_device_descriptor_param_description" translatable="false">The unique descriptor string identifying the physical keyboard device.</string>
+    <string name="keyboard_layout_picker_screen_purpose" translatable="false">Allows users to select and configure the keyboard layout (such as QWERTY, Dvorak) for a connected physical keyboard.</string>
 </resources>
