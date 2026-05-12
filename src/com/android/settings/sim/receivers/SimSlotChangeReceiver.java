@@ -108,6 +108,10 @@ public class SimSlotChangeReceiver extends BroadcastReceiver {
     // Checks whether the SIM slot state is valid for slot change event.
     private static boolean isSimSlotStateValid(Context context) {
         final TelephonyManager telMgr = context.getSystemService(TelephonyManager.class);
+        if (telMgr.getRadioPowerState() == TelephonyManager.RADIO_POWER_UNAVAILABLE) {
+            Log.i(TAG, "Radio power is UNAVAILABLE. Drop transient slot event.");
+            return false;
+        }
         UiccSlotInfo[] slotInfos = telMgr.getUiccSlotsInfo();
         if (slotInfos == null) {
             Log.e(TAG, "slotInfos is null. Unable to get slot infos.");
