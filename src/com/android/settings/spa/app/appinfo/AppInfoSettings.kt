@@ -181,6 +181,13 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             }
         }
 
+        Category(title = stringResource(R.string.ai_assist_category)) {
+            PersonalContextAppPreference(app)
+            if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
+                ComputerControlTargetAppPageProvider.InfoPageEntryItem(app)
+            }
+        }
+
         Category(title = stringResource(R.string.unused_apps_category)) {
             HibernationSwitchPreference(app, isHibernationSwitchEnabledStateFlow)
         }
@@ -191,13 +198,6 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
                     app,
                     isContinueAcrossDevicesSwitchEnabledStateFlow,
                 )
-            }
-        }
-
-        Category(title = stringResource(R.string.ai_assist_category)) {
-            PersonalContextAppPreference(app)
-            if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
-                ComputerControlTargetAppPageProvider.InfoPageEntryItem(app)
             }
         }
 

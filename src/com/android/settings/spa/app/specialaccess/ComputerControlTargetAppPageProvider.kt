@@ -50,7 +50,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavType
@@ -161,18 +160,18 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
                             style = MaterialTheme.typography.titleLargeEmphasized,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
-                        Text(
-                            text =
-                                stringResource(
-                                    R.string.computer_control_automation_target_list_header,
-                                    appLabel,
-                                ),
-                            style = MaterialTheme.typography.titleMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(vertical = SettingsSpace.extraSmall2),
-                            textAlign = TextAlign.Center,
-                        )
                     }
+                    Spacer(Modifier.height(SettingsSpace.extraSmall6))
+                    Text(
+                        text =
+                            stringResource(
+                                R.string.computer_control_automation_target_list_header,
+                                appLabel,
+                            ),
+                        style = MaterialTheme.typography.titleSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(modifier = Modifier.height(SettingsSpace.small4))
                 }
             }
 
@@ -364,12 +363,22 @@ class ComputerControlTargetAppListModel(
     override fun getSummary(option: Int, record: ComputerControlAgentRecord): (() -> CharSequence) {
         val summary =
             if (perAppConsentV2Enabled) {
-                when (record.userConsent) {
-                    ComputerControlConsentManager.ALLOWED ->
-                        stringResource(R.string.computer_control_automation_always_allowed)
-                    ComputerControlConsentManager.NOT_ALLOWED ->
-                        stringResource(R.string.computer_control_automation_never_allowed)
-                    else -> stringResource(R.string.computer_control_automation_ask_every_time)
+                val consentSummary =
+                    when (record.userConsent) {
+                        ComputerControlConsentManager.ALLOWED ->
+                            stringResource(R.string.computer_control_automation_always_allowed)
+                        ComputerControlConsentManager.NOT_ALLOWED ->
+                            stringResource(R.string.computer_control_automation_never_allowed)
+                        else -> stringResource(R.string.computer_control_automation_ask_every_time)
+                    }
+                if (record.isDefaultAssistant) {
+                    val defaultAssistantSummary =
+                        stringResource(
+                            R.string.computer_control_automation_default_digital_assistant
+                        )
+                    "$defaultAssistantSummary\n$consentSummary"
+                } else {
+                    consentSummary
                 }
             } else if (record.isDefaultAssistant) {
                 stringResource(R.string.computer_control_automation_default_digital_assistant)

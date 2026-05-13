@@ -11575,7 +11575,7 @@
     <!-- Accessibility text for the more options menu button in computer control agent settings [CHAR LIMIT=45] -->
     <string name="computer_control_automation_more_options">More options</string>
     <!-- Label for resetting all per-app consents for a computer control agent [CHAR LIMIT=45] -->
-    <string name="computer_control_automation_reset_all_apps">Reset all apps</string>
+    <string name="computer_control_automation_reset_all_apps">Clear app list</string>
     <!-- Category title for apps that are always allowed for computer control [CHAR LIMIT=45] -->
     <string name="computer_control_automation_always_allowed">Always allowed</string>
     <!-- Category title for apps that are not allowed for computer control [CHAR LIMIT=45] -->

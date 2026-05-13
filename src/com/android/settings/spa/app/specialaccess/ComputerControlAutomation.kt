@@ -248,7 +248,7 @@ internal fun AssistantRequirementCard(appLabel: String, modifier: Modifier = Mod
                     R.string.computer_control_automation_banner_to_change_assistant_title,
                     appLabel,
                 ),
-            style = MaterialTheme.typography.titleLarge,
+            style = MaterialTheme.typography.titleLargeEmphasized,
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.padding(SettingsDimension.paddingTiny),
         )
