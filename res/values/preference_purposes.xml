@@ -928,4 +928,10 @@
     <string name="manage_storage_screen_purpose" translatable="false">Allows the user to enable and configure the Storage manager to automatically free up device space by removing photos and videos that have already been backed up to the cloud.</string>
     <string name="files_browse_purpose" translatable="false">Allows the user to browse, search, and manage files stored on the device across different categories like images, videos, and downloads to help identify and remove content to free up storage space.</string>
     <string name="device_finders_subpage_screen_purpose" translatable="false">Provides options and settings for device finding services, allowing the user to locate, lock, or erase a lost device.</string>
+    <string name="mouse_keys_screen_purpose" translatable="false">Allows users to manage mouse keys settings, enabling them to control the mouse pointer using the physical keyboard.</string>
+    <string name="mouse_keys_main_switch_purpose" translatable="false">Controls whether the mouse keys feature is enabled, allowing the mouse pointer to be moved using the physical keyboard.</string>
+    <string name="mouse_keys_shortcut_preference_purpose" translatable="false">Controls whether the accessibility shortcut is enabled for quickly toggling the mouse keys feature.</string>
+    <string name="mouse_keys_acceleration_slider_purpose" translatable="false">Controls the acceleration of the mouse pointer when moved using the physical keyboard.</string>
+    <string name="mouse_keys_max_speed_slider_purpose" translatable="false">Controls the maximum speed of the mouse pointer when moved using the physical keyboard.</string>
+    <string name="mouse_keys_use_primary_keys_preference_purpose" translatable="false">Controls whether the primary keys (letters and numbers) on the physical keyboard can be used to control the mouse pointer.</string>
 </resources>
