@@ -50,7 +50,13 @@ class AccessibilityServiceItemControllerTest {
     private val item = RestrictedItem(appContext, null)
     private val serviceDataFlow = MutableStateFlow<ServiceData?>(null)
     private val controller: AccessibilityServiceItemController =
-        AccessibilityServiceItemController(appContext, item, TEST_COMPONENT_NAME, serviceDataFlow)
+        object :
+            AccessibilityServiceItemController(
+                appContext,
+                item,
+                TEST_COMPONENT_NAME,
+                serviceDataFlow,
+            ) {}
 
     @After
     fun cleanUp() {
@@ -128,6 +134,8 @@ class AccessibilityServiceItemControllerTest {
                 .isEqualTo(testComponentName)
             assertThat(args?.getString(AccessibilityServiceSetupWizardFragment.ARG_DESCRIPTION))
                 .isEqualTo(TEST_SUMMARY)
+            assertThat(args?.getInt(AccessibilityServiceSetupWizardFragment.ARG_METRICS_CATEGORY))
+                .isEqualTo(controller.metricsCategory)
         }
     }
 

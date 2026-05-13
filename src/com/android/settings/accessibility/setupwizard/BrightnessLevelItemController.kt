@@ -28,15 +28,15 @@ import com.android.settingslib.datastore.KeyedObserver
 class BrightnessLevelItemController(
     private val context: Context,
     item: RestrictedItem,
-    private val brightnessLevelDataStore: KeyValueStore =
-        BrightnessLevelPreference().storage(context),
+    private val metadata: BrightnessLevelPreference = BrightnessLevelPreference(),
+    private val brightnessLevelDataStore: KeyValueStore = metadata.storage(context),
 ) : RestrictedItemController<RestrictedItem>(item) {
 
-    private val brightnessLevelMetadata: BrightnessLevelPreference = BrightnessLevelPreference()
+    private val key = metadata.key
     private var brightnessObserver: KeyedObserver<String>? = null
 
     override fun bindData(item: RestrictedItem) {
-        item.summary = brightnessLevelMetadata.getSummary(context)
+        item.summary = metadata.getSummary(context)
     }
 
     override fun onStart() {
@@ -44,11 +44,7 @@ class BrightnessLevelItemController(
         val observer = KeyedObserver<String> { _, _ -> bindData(targetItem) }
         brightnessObserver = observer
 
-        brightnessLevelDataStore.addObserver(
-            BrightnessLevelPreference.KEY,
-            observer,
-            context.mainExecutor,
-        )
+        brightnessLevelDataStore.addObserver(key, observer, context.mainExecutor)
 
         // Hide this option if restricted. Following the guidance in b/384620216.
         targetItem.isVisible = !targetItem.isRestricted
@@ -56,13 +52,14 @@ class BrightnessLevelItemController(
 
     override fun onStop() {
         brightnessObserver?.let {
-            brightnessLevelDataStore.removeObserver(BrightnessLevelPreference.KEY, it)
+            brightnessLevelDataStore.removeObserver(key, it)
             brightnessObserver = null
         }
     }
 
     override fun onAction(activity: FragmentActivity) {
-        brightnessLevelMetadata.intent(context)?.let { intent ->
+        logItemClick(activity)
+        metadata.intent(context)?.let { intent ->
             val options =
                 ActivityOptions.makeCustomAnimation(
                     context,

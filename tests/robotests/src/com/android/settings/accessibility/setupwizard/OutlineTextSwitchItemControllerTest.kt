@@ -48,7 +48,11 @@ class OutlineTextSwitchItemControllerTest {
     private val mockDataStore = mock<KeyValueStore>()
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val controller: OutlineTextSwitchItemController by lazy {
-        OutlineTextSwitchItemController(context, mockSwitchItem, mockDataStore)
+        OutlineTextSwitchItemController(
+            context,
+            mockSwitchItem,
+            outlineTextDataStore = mockDataStore,
+        )
     }
 
     @Test

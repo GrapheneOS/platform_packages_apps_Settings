@@ -28,6 +28,7 @@ import com.android.settings.accessibility.extensions.isServiceWarningRequired
 import com.android.settings.accessibility.setupwizard.items.MainSwitchItem
 import com.android.settings.accessibility.shared.dialogs.AccessibilityServiceWarningDialogFragment
 import com.android.settings.accessibility.shared.dialogs.DisableAccessibilityServiceDialogFragment
+import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 
@@ -37,10 +38,14 @@ class AccessibilityServiceMainSwitchItemController(
     item: MainSwitchItem,
     private val fragmentManager: FragmentManager,
     private val lifecycleOwner: LifecycleOwner,
+    override val metricsCategory: Int =
+        featureFactory.accessibilityPageIdFeatureProvider.getCategory(serviceInfo.componentName),
     private val useServiceMetadata: UseServicePreference =
-        UseServicePreference(context, serviceInfo, sourceMetricsCategory = 0),
+        UseServicePreference(context, serviceInfo, metricsCategory),
     private val useServiceMetadataDataStore: KeyValueStore = useServiceMetadata.storage(context),
 ) : BaseItemController<MainSwitchItem>(item) {
+
+    private val key = useServiceMetadata.key
 
     private var useServiceObserver: KeyedObserver<String>? = null
 
@@ -68,8 +73,7 @@ class AccessibilityServiceMainSwitchItemController(
         with(useServiceMetadata) {
             item.isVisible = isAvailable(context)
             item.title = getTitle(context)
-            item.isChecked =
-                useServiceMetadataDataStore.getBoolean(UseServicePreference.KEY) ?: false
+            item.isChecked = useServiceMetadataDataStore.getBoolean(key) ?: false
         }
     }
 
@@ -82,16 +86,12 @@ class AccessibilityServiceMainSwitchItemController(
         val observer = KeyedObserver<String> { _, _ -> bindData(targetItem) }
         useServiceObserver = observer
 
-        useServiceMetadataDataStore.addObserver(
-            UseServicePreference.KEY,
-            observer,
-            context.mainExecutor,
-        )
+        useServiceMetadataDataStore.addObserver(key, observer, context.mainExecutor)
     }
 
     override fun onStop() {
         useServiceObserver?.let {
-            useServiceMetadataDataStore.removeObserver(UseServicePreference.KEY, it)
+            useServiceMetadataDataStore.removeObserver(key, it)
             useServiceObserver = null
         }
     }
@@ -118,8 +118,9 @@ class AccessibilityServiceMainSwitchItemController(
     }
 
     private fun updateDataStore(value: Boolean) {
-        if (useServiceMetadataDataStore.getBoolean(UseServicePreference.KEY) != value) {
-            useServiceMetadataDataStore.setBoolean(UseServicePreference.KEY, value)
+        if (useServiceMetadataDataStore.getBoolean(key) != value) {
+            logItemValueChanged(key = key, value = if (value) 1 else 0)
+            useServiceMetadataDataStore.setBoolean(key, value)
         }
     }
 

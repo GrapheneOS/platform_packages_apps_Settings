@@ -33,7 +33,6 @@ import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.accessibility.extensions.isServiceWarningRequired
 import com.android.settings.accessibility.setupwizard.items.TwoTargetItem
 import com.android.settings.accessibility.shared.dialogs.AccessibilityServiceWarningDialogFragment
-import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.datastore.KeyValueStore
 
 /**
@@ -151,11 +150,8 @@ class AccessibilityServiceShortcutTwoTargetItemController(
             serviceInfo: AccessibilityServiceInfo,
             fragmentManager: FragmentManager,
             lifecycleOwner: LifecycleOwner,
+            metricsCategory: Int,
         ): AccessibilityServiceShortcutTwoTargetItemController {
-            val metricsCategory =
-                featureFactory.accessibilityPageIdFeatureProvider.getCategory(
-                    serviceInfo.componentName
-                )
             val metadata =
                 A11yServiceShortcutPreference(
                     context,

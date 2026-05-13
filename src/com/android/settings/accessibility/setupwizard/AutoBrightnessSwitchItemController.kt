@@ -27,13 +27,15 @@ import com.android.settingslib.datastore.KeyedObserver
 class AutoBrightnessSwitchItemController(
     private val context: Context,
     item: RestrictedSwitchItem,
-    private val autoBrightnessDataStore: KeyValueStore = AutoBrightnessScreen().storage(context),
+    private val metadata: AutoBrightnessScreen = AutoBrightnessScreen(),
+    private val autoBrightnessDataStore: KeyValueStore = metadata.storage(context),
 ) : RestrictedItemController<RestrictedSwitchItem>(item) {
 
+    private val key = metadata.key
     private var autoBrightnessObserver: KeyedObserver<String>? = null
 
     override fun bindData(item: RestrictedSwitchItem) {
-        item.isChecked = autoBrightnessDataStore.getBoolean(AutoBrightnessScreen.KEY) ?: false
+        item.isChecked = autoBrightnessDataStore.getBoolean(key) ?: false
         item.setOnCheckedChangeListener { _, isChecked -> updateDataStore(isChecked) }
     }
 
@@ -42,11 +44,7 @@ class AutoBrightnessSwitchItemController(
         val observer = KeyedObserver<String> { _, _ -> bindData(targetItem) }
         autoBrightnessObserver = observer
 
-        autoBrightnessDataStore.addObserver(
-            AutoBrightnessScreen.KEY,
-            observer,
-            context.mainExecutor,
-        )
+        autoBrightnessDataStore.addObserver(key, observer, context.mainExecutor)
 
         // Hide this option if restricted. Following the guidance in b/384620216.
         targetItem.isVisible = !targetItem.isRestricted
@@ -54,7 +52,7 @@ class AutoBrightnessSwitchItemController(
 
     override fun onStop() {
         autoBrightnessObserver?.let {
-            autoBrightnessDataStore.removeObserver(AutoBrightnessScreen.KEY, it)
+            autoBrightnessDataStore.removeObserver(key, it)
             autoBrightnessObserver = null
         }
     }
@@ -64,6 +62,10 @@ class AutoBrightnessSwitchItemController(
     }
 
     private fun updateDataStore(value: Boolean) {
-        autoBrightnessDataStore.setBoolean(AutoBrightnessScreen.KEY, value)
+        if (autoBrightnessDataStore.getBoolean(key) == value) {
+            return
+        }
+        logItemValueChanged(key = key, value = if (value) 1 else 0)
+        autoBrightnessDataStore.setBoolean(key, value)
     }
 }

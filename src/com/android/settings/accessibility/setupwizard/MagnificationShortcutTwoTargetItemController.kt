@@ -52,7 +52,7 @@ class MagnificationShortcutTwoTargetItemController(
                     title = R.string.accessibility_screen_magnification_shortcut_title,
                     componentName = MAGNIFICATION_COMPONENT_NAME,
                     featureName = R.string.accessibility_screen_magnification_title,
-                    metricsCategory = SettingsEnums.ACCESSIBILITY_TOGGLE_SCREEN_MAGNIFICATION,
+                    metricsCategory = SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SCREEN_MAGNIFICATION,
                 )
             return MagnificationShortcutTwoTargetItemController(
                 context,

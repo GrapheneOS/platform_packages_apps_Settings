@@ -33,7 +33,7 @@ import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch
 
 /** A controller that manages a Setup Wizard item representing a specific Accessibility Service. */
-class AccessibilityServiceItemController(
+abstract class AccessibilityServiceItemController(
     private val context: Context,
     targetItem: RestrictedItem,
     private val serviceComponentString: String,
@@ -68,12 +68,14 @@ class AccessibilityServiceItemController(
     }
 
     override fun onAction(activity: FragmentActivity) {
+        logItemClick(activity)
         componentName?.let {
             AccessibilityServiceSetupWizardFragment.show(
                 fragmentManager = activity.supportFragmentManager,
                 containerId = R.id.fragment_container,
                 componentName = it,
                 description = targetItem.summary.toString(),
+                metricsCategory = metricsCategory,
             )
         }
     }
