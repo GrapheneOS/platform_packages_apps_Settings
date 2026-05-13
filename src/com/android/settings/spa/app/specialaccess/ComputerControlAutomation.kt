@@ -64,6 +64,7 @@ import com.android.settingslib.spa.framework.theme.SettingsSpace
 import com.android.settingslib.spa.widget.preference.Preference
 import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spaprivileged.framework.common.appOpsManager
+import com.android.settingslib.spaprivileged.framework.common.asUser
 import com.android.settingslib.spaprivileged.model.app.AppOps
 import com.android.settingslib.spaprivileged.model.app.AppRecord
 import com.android.settingslib.spaprivileged.model.app.PackageManagers
@@ -166,7 +167,7 @@ internal fun getAgentsWithConsentForTarget(
     context: Context,
     targetApp: ApplicationInfo,
 ): Map<ApplicationInfo, Int> {
-    val userContext = context.createContextAsUser(UserHandle.of(targetApp.userId), 0)
+    val userContext = context.asUser(UserHandle.of(targetApp.userId))
     val permission = android.Manifest.permission.ACCESS_COMPUTER_CONTROL
     val agents =
         userContext.packageManager.getInstalledApplications(0).filter {

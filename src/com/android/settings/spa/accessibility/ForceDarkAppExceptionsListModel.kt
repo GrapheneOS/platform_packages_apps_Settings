@@ -36,6 +36,7 @@ import com.android.settingslib.spa.framework.theme.SettingsDimension
 import com.android.settingslib.spa.lifecycle.collectAsCallbackWithLifecycle
 import com.android.settingslib.spa.search.SearchablePage
 import com.android.settingslib.spa.widget.ui.SettingsIntro
+import com.android.settingslib.spaprivileged.framework.common.asUser
 import com.android.settingslib.spaprivileged.model.app.AppEntry
 import com.android.settingslib.spaprivileged.model.app.AppListModel
 import com.android.settingslib.spaprivileged.model.app.AppRecord
@@ -135,7 +136,7 @@ class ForceDarkAppExceptionsListModel(private val context: Context) :
 
     // Helper to get UsageStatsManager for a specific userId
     private fun getUserUsageStatsManager(userId: Int): UsageStatsManager {
-        val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
+        val userContext = context.asUser(UserHandle.of(userId))
         return userContext.getSystemService(Context.USAGE_STATS_SERVICE) as UsageStatsManager
     }
 
