@@ -2,3 +2,6 @@ jtomljanovic@google.com
 elliotsisteron@google.com
 deweytyl@google.com
 simonjw@google.com
+
+# App Lock
+per-file *AppLock* = file:platform/frameworks/base:/core/java/android/content/pm/APP_LOCK_OWNERS

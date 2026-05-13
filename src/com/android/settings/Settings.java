@@ -64,6 +64,7 @@ import com.android.settings.network.MobileNetworkIntentConverter;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.safetycenter.SafetyCenterManagerWrapper;
 import com.android.settings.safetycenter.SafetyCenterUtils;
+import com.android.settings.safetycenter.ui.AppLockPreferenceController;
 import com.android.settings.safetycenter.ui.PrivacyControlsFragment;
 import com.android.settings.safetycenter.ui.SafetyCenterSessionUtils;
 import com.android.settings.safetycenter.ui.SafetyCenterSubpageRegistry;
@@ -329,6 +330,18 @@ public class Settings extends SettingsActivity {
     }
     public static class PrivacyControlsActivity extends SettingsActivity { /* empty */ }
     public static class PrivacySettingsActivity extends SettingsActivity { /* empty */ }
+    public static class AppLockSettingsActivity extends SettingsActivity {
+        private static final String TAG = "AppLockSettingsActivity";
+
+        @Override
+        public void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+            if (!AppLockPreferenceController.isAvailable(this)) {
+                Log.e(TAG, "App Lock is not available, finishing");
+                finish();
+            }
+        }
+    }
     public static class FactoryResetActivity extends SettingsActivity {
         @Override
         protected void onCreate(Bundle savedState) {
