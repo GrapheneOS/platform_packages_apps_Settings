@@ -47,6 +47,7 @@ import androidx.preference.PreferenceScreen;
 import androidx.preference.SwitchPreferenceCompat;
 
 import com.android.settings.flags.Flags;
+import com.android.settings.wifi.WifiTestUtils;
 import com.android.wifitrackerlib.WifiEntry;
 
 import org.junit.Before;
@@ -165,7 +166,7 @@ public class WifiAutoConnectPreferenceController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void displayPreference_NetworkOwned() {
-        when(mUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mUserManager, 3, 0);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
 
         // Stub getCreatorUserId to return the CURRENT user
@@ -179,7 +180,7 @@ public class WifiAutoConnectPreferenceController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void displayPreference_NetworkNotOwned() {
-        when(mUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mUserManager, 3, 0);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
 
         // Stub getCreatorUserId to return a DIFFERENT user
@@ -193,7 +194,7 @@ public class WifiAutoConnectPreferenceController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void displayPreference_NetworkNotOwned_SingleUser() {
-        when(mUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mUserManager, 1, 0);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
 
         // Stub getCreatorUserId to return a DIFFERENT user

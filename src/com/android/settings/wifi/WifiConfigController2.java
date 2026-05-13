@@ -33,7 +33,6 @@ import android.net.wifi.WifiEnterpriseConfig;
 import android.net.wifi.WifiEnterpriseConfig.Eap;
 import android.net.wifi.WifiEnterpriseConfig.Phase2;
 import android.net.wifi.WifiManager;
-import android.os.UserManager;
 import android.security.keystore.KeyProperties;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
@@ -287,7 +286,7 @@ public class WifiConfigController2 implements TextWatcher,
         mContext = mConfigUi.getContext();
         mWifiManager = wifiManager;
         mAndroidKeystoreAliasLoader = androidKeystoreAliasLoader;
-        mIsMultiUser = mContext.getSystemService(UserManager.class).getUserCount() > 1;
+        mIsMultiUser = WifiUtils.hasMultipleNonProfileUsers(mContext);
         if (mWifiEntry != null) {
             mIsNetworkEditable = WifiUtils.isNetworkEditable(mWifiEntry, mContext);
         }

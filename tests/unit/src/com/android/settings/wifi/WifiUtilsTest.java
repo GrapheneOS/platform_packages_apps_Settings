@@ -22,6 +22,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
+import android.content.pm.UserInfo;
 import android.content.res.Resources;
 import android.net.TetheringManager;
 import android.net.wifi.SoftApConfiguration;
@@ -49,6 +50,9 @@ import org.mockito.Mock;
 import org.mockito.Spy;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
+
+import java.util.ArrayList;
+import java.util.List;
 
 @RunWith(AndroidJUnit4.class)
 public class WifiUtilsTest {
@@ -86,6 +90,25 @@ public class WifiUtilsTest {
         when(mContext.getSystemService(TetheringManager.class)).thenReturn(mTetheringManager);
         when(mTetheringManager.getTetherableWifiRegexs()).thenReturn(WIFI_REGEXS);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
+    }
+
+    private void createMockUsers(int userCount, int profileCount) {
+        List<UserInfo> users = new ArrayList<>();
+
+        for (int i = 0; i < userCount; i++) {
+            UserInfo user = mock(UserInfo.class);
+            when(user.isProfile()).thenReturn(false);
+            users.add(user);
+        }
+
+        for (int i = 0; i < profileCount; i++) {
+            UserInfo profile = mock(UserInfo.class);
+            when(profile.isProfile()).thenReturn(true);
+            users.add(profile);
+        }
+
+        when(mUserManager.getAliveUsers()).thenReturn(users);
+        when(mUserManager.getUserCount()).thenReturn(userCount + profileCount);
     }
 
     @Test
@@ -230,7 +253,7 @@ public class WifiUtilsTest {
     @Test
     @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void isCurrentUserNetworkOwner_singleUser() {
-        when(mUserManager.getUserCount()).thenReturn(1);
+        createMockUsers(1, 0);
 
         assertThat(WifiUtils.isCurrentUserNetworkOwner(mWifiEntry, mContext)).isTrue();
     }
@@ -239,7 +262,7 @@ public class WifiUtilsTest {
     @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void isCurrentUserNetworkOwner_multipleUsers_notOwnedNetwork() {
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isCurrentUserNetworkOwner(mWifiEntry, mContext)).isFalse();
     }
@@ -248,7 +271,7 @@ public class WifiUtilsTest {
     @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void isCurrentUserNetworkOwner_multipleUsers_ownedNetwork() {
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isCurrentUserNetworkOwner(mWifiEntry, mContext)).isTrue();
     }
@@ -263,7 +286,7 @@ public class WifiUtilsTest {
     @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void isNetworkEditable_ownedNetwork() {
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
         when(mWifiEntry.isModifiableByOtherUsers()).thenReturn(false);
 
         assertThat(WifiUtils.isNetworkEditable(mWifiEntry, mContext)).isTrue();
@@ -273,7 +296,7 @@ public class WifiUtilsTest {
     @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void isNetworkEditable_notOwnedNetwork_networkModifiable() {
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
         when(mWifiEntry.isModifiableByOtherUsers()).thenReturn(true);
 
         assertThat(WifiUtils.isNetworkEditable(mWifiEntry, mContext)).isTrue();
@@ -283,7 +306,7 @@ public class WifiUtilsTest {
     @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void isNetworkEditable_notOwnedNetwork_networkNotModifiable() {
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
         when(mWifiEntry.isModifiableByOtherUsers()).thenReturn(false);
 
         assertThat(WifiUtils.isNetworkEditable(mWifiEntry, mContext)).isFalse();
@@ -293,7 +316,7 @@ public class WifiUtilsTest {
     @RequiresFlagsEnabled(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void isNetworkEditable_guestUser_notOwnedNetwork_networkModifiable() {
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
         when(mWifiEntry.isModifiableByOtherUsers()).thenReturn(true);
         when(mUserManager.isGuestUser()).thenReturn(true);
 
@@ -324,7 +347,7 @@ public class WifiUtilsTest {
     public void isSharedFieldEditable_ownedNetwork() {
         when(mUserManager.isGuestUser()).thenReturn(false);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isSharedFieldEditable(mWifiEntry, mContext)).isTrue();
     }
@@ -334,7 +357,7 @@ public class WifiUtilsTest {
     public void isSharedFieldEditable_notOwnedNetwork() {
         when(mUserManager.isGuestUser()).thenReturn(false);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isSharedFieldEditable(mWifiEntry, mContext)).isFalse();
     }
@@ -359,7 +382,7 @@ public class WifiUtilsTest {
     public void isNetworkShareable_canShare_notOwnedNetwork() {
         when(mWifiEntry.canShare()).thenReturn(true);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isNetworkShareable(mWifiEntry, mContext)).isFalse();
     }
@@ -370,7 +393,7 @@ public class WifiUtilsTest {
         when(mWifiEntry.canShare()).thenReturn(true);
         when(mUserManager.isGuestUser()).thenReturn(false);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isNetworkShareable(mWifiEntry, mContext)).isTrue();
     }
@@ -381,7 +404,7 @@ public class WifiUtilsTest {
         when(mWifiEntry.canShare()).thenReturn(true);
         when(mUserManager.isGuestUser()).thenReturn(true);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isNetworkShareable(mWifiEntry, mContext)).isFalse();
     }
@@ -406,7 +429,7 @@ public class WifiUtilsTest {
     public void isNetworkForgettable_canForget_ownedNetwork() {
         when(mWifiEntry.canForget()).thenReturn(true);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isNetworkForgettable(mWifiEntry, mContext)).isTrue();
     }
@@ -416,7 +439,7 @@ public class WifiUtilsTest {
     public void isNetworkForgettable_canForget_notOwnedNetwork() {
         when(mWifiEntry.canForget()).thenReturn(true);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
 
         assertThat(WifiUtils.isNetworkForgettable(mWifiEntry, mContext)).isFalse();
     }
@@ -426,9 +449,41 @@ public class WifiUtilsTest {
     public void isNetworkForgettable_canForget_notOwnedNetwork_adminUser() {
         when(mWifiEntry.canForget()).thenReturn(true);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        createMockUsers(2, 0);
         when(mUserManager.isAdminUser()).thenReturn(true);
 
         assertThat(WifiUtils.isNetworkForgettable(mWifiEntry, mContext)).isTrue();
+    }
+
+    @Test
+    public void hasMultipleNonProfileUsers_userManagerIsNull_returnsFalse() {
+        when(mContext.getSystemService(UserManager.class)).thenReturn(null);
+
+        assertThat(WifiUtils.hasMultipleNonProfileUsers(mContext)).isFalse();
+    }
+
+    @Test
+    public void hasMultipleNonProfileUsers_aliveUsersIsNull_returnsFalse() {
+        when(mUserManager.getAliveUsers()).thenReturn(null);
+
+        assertThat(WifiUtils.hasMultipleNonProfileUsers(mContext)).isFalse();
+    }
+
+    @Test
+    public void hasMultipleNonProfileUsers_singleUser_returnsFalse() {
+        createMockUsers(1, 0);
+        assertThat(WifiUtils.hasMultipleNonProfileUsers(mContext)).isFalse();
+    }
+
+    @Test
+    public void hasMultipleNonProfileUsers_oneFullUserOneProfile_returnsFalse() {
+        createMockUsers(1, 1);
+        assertThat(WifiUtils.hasMultipleNonProfileUsers(mContext)).isFalse();
+    }
+
+    @Test
+    public void hasMultipleNonProfileUsers_multipleFullUsers_returnsTrue() {
+        createMockUsers(2, 0);
+        assertThat(WifiUtils.hasMultipleNonProfileUsers(mContext)).isTrue();
     }
 }

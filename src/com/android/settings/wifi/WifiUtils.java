@@ -23,6 +23,7 @@ import android.content.ComponentName;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.pm.PackageManager;
+import android.content.pm.UserInfo;
 import android.net.NetworkCapabilities;
 import android.net.TetheringManager;
 import android.net.wifi.ScanResult;
@@ -49,6 +50,7 @@ import com.android.settings.Utils;
 import com.android.wifitrackerlib.WifiEntry;
 
 import java.nio.charset.StandardCharsets;
+import java.util.List;
 
 /** A utility class for Wi-Fi functions. */
 public class WifiUtils extends com.android.settingslib.wifi.WifiUtils {
@@ -368,6 +370,32 @@ public class WifiUtils extends com.android.settingslib.wifi.WifiUtils {
     }
 
     /**
+     * Checks if there is more than one non-profile user on the device.
+     *
+     * @param context Context of caller
+     * @return true if there is more than one non-profile user.
+     */
+    public static boolean hasMultipleNonProfileUsers(Context context) {
+        UserManager userManager = context.getSystemService(UserManager.class);
+        if (userManager == null) {
+            return false;
+        }
+
+        List<UserInfo> aliveUsers = userManager.getAliveUsers();
+        if (aliveUsers == null) {
+            return false;
+        }
+
+        int count = 0;
+        for (UserInfo user : aliveUsers) {
+            if (!user.isProfile()) {
+                count++;
+            }
+        }
+        return count > 1;
+    }
+
+    /**
      * Checks if the network is owned by the current user of the settings app or
      * if the userCount is one.
      *
@@ -383,12 +411,10 @@ public class WifiUtils extends com.android.settingslib.wifi.WifiUtils {
             return true;
         }
 
-        UserManager userManager = context.getSystemService(UserManager.class);
-        int userCount = userManager.getUserCount();
         int currentUserId = Process.myUserHandle().getIdentifier();
         int creatorUserId = config.getCreatorUserId();
 
-        return (userCount == 1) || (currentUserId == creatorUserId);
+        return !hasMultipleNonProfileUsers(context) || (currentUserId == creatorUserId);
     }
 
     /**

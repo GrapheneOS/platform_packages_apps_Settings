@@ -41,6 +41,7 @@ import android.widget.LinearLayout;
 import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.flags.Flags;
+import com.android.settings.wifi.WifiTestUtils;
 import com.android.settingslib.R;
 import com.android.settingslib.wifi.WifiUtils;
 import com.android.wifitrackerlib.HotspotNetworkEntry;
@@ -322,7 +323,7 @@ public class WifiEntryPreferenceTest {
         mMockWifiConfig.shared = true;
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mMockWifiConfig);
         when(mMockWifiEntry.getHelpUriString()).thenReturn(null);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         LinearLayout endIcons = new LinearLayout(mContext);
 
         mPref.updateEndIcons(endIcons);
@@ -342,7 +343,7 @@ public class WifiEntryPreferenceTest {
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mMockWifiConfig);
         when(mMockWifiEntry.getHelpUriString()).thenReturn(null);
         when(mMockWifiEntry.getSecurity()).thenReturn(WifiEntry.SECURITY_PSK);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         LinearLayout endIcons = new LinearLayout(mContext);
 
         mPref.updateEndIcons(endIcons);
@@ -365,7 +366,7 @@ public class WifiEntryPreferenceTest {
         mMockWifiConfig.shared = true;
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mMockWifiConfig);
         when(mMockWifiEntry.getHelpUriString()).thenReturn(null);
-        when(mMockUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mMockUserManager, 1, 1);
         LinearLayout endIcons = new LinearLayout(mContext);
 
         mPref.updateEndIcons(endIcons);
@@ -379,7 +380,7 @@ public class WifiEntryPreferenceTest {
         mMockWifiConfig.shared = false;
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mMockWifiConfig);
         when(mMockWifiEntry.getHelpUriString()).thenReturn(null);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 1);
         LinearLayout endIcons = new LinearLayout(mContext);
 
         mPref.updateEndIcons(endIcons);

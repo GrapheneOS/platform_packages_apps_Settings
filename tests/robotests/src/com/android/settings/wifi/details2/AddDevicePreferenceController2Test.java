@@ -37,6 +37,7 @@ import androidx.preference.Preference;
 
 import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowWifiDppUtils;
+import com.android.settings.wifi.WifiTestUtils;
 import com.android.wifitrackerlib.WifiEntry;
 
 import org.junit.After;
@@ -145,7 +146,7 @@ public class AddDevicePreferenceController2Test {
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void updateState_NetworkNotOwned_SingleUser() {
         when(mWifiEntry.canShare()).thenReturn(true);
-        when(mUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mUserManager, 1, 0);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
 
@@ -158,7 +159,7 @@ public class AddDevicePreferenceController2Test {
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void updateState_NetworkOwned() {
         when(mWifiEntry.canShare()).thenReturn(true);
-        when(mUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mUserManager, 3, 0);
         when(mUserManager.isGuestUser()).thenReturn(false);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
@@ -172,7 +173,7 @@ public class AddDevicePreferenceController2Test {
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void updateState_NetworkNotOwned() {
         when(mWifiEntry.canShare()).thenReturn(true);
-        when(mUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mUserManager, 3, 0);
         when(mUserManager.isGuestUser()).thenReturn(false);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
@@ -186,7 +187,7 @@ public class AddDevicePreferenceController2Test {
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void updateState_GuestUser() {
         when(mWifiEntry.canShare()).thenReturn(true);
-        when(mUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mUserManager, 3, 0);
         when(mUserManager.isGuestUser()).thenReturn(true);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
         when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
