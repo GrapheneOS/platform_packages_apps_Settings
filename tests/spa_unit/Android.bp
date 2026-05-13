@@ -32,6 +32,7 @@ android_test {
     static_libs: [
         "Settings-core",
         "SpaLibTestUtils",
+        "aconfig_settingslib_flags_java_lib",
         "androidx.compose.runtime_runtime",
         "androidx.test.ext.junit",
         "androidx.test.runner",
