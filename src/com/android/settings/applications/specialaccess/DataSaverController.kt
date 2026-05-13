@@ -26,6 +26,7 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
+import com.android.settings.datausage.DataUsageUtils
 import com.android.settingslib.spa.framework.util.formatString
 import com.android.settingslib.spaprivileged.model.app.AppListRepository
 import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
@@ -50,6 +51,11 @@ class DataSaverController(context: Context, key: String) : BasePreferenceControl
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
         preference = screen.findPreference(preferenceKey)!!
+        if (DataUsageUtils.hasMobileData(mContext)) {
+            preference.setTitle(R.string.unrestricted_data_saver)
+        } else {
+            preference.setTitle(R.string.unrestricted_data_saver_wifi_only)
+        }
     }
 
     override fun onViewCreated(viewLifecycleOwner: LifecycleOwner) {

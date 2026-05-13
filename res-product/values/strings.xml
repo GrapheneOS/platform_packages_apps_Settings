@@ -1603,4 +1603,8 @@
          select what the USB connection for this device should be used for. This choice
          is for transferring files via MTP. -->
     <string name="usb_use_file_transfers" product="desktop">File transfer</string>
+
+    <!-- Button that leads to list of apps with unrestricted data access [CHAR LIMIT=60] -->
+    <string name="unrestricted_data_saver" product="default">Unrestricted mobile data</string>
+    <string name="unrestricted_data_saver" product="desktop">Unrestricted mobile and metered Wi-Fi data</string>
 </resources>

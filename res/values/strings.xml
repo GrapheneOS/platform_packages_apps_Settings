@@ -11991,8 +11991,8 @@
 
     <!-- Description of number of apps allowed to ignore Data Saver [CHAR LIMIT=NONE] -->
     <string name="data_saver_unrestricted_summary">{count, plural,
-        =1      {1 app allowed to use unrestricted mobile data when Data Saver is on}
-        other   {# apps allowed to use unrestricted mobile data when Data Saver is on}
+        =1      {1 app allowed to use unrestricted data when Data Saver is on}
+        other   {# apps allowed to use unrestricted data when Data Saver is on}
         }</string>
 
     <!-- Data usage title text [CHAR LIMIT=30] -->
@@ -12046,8 +12046,8 @@
     <!-- Name of Data Saver screens [CHAR LIMIT=30] -->
     <string name="data_saver_title">Data Saver</string>
 
-    <!-- Button that leads to list of apps with unrestricted mobile data access [CHAR LIMIT=60] -->
-    <string name="unrestricted_data_saver">Unrestricted mobile data</string>
+    <!-- Button that leads to list of apps with unrestricted metered Wi-Fi data access for Wi-Fi only devices [CHAR LIMIT=60] -->
+    <string name="unrestricted_data_saver_wifi_only">Unrestricted metered Wi-Fi data</string>
 
     <!-- Description of message shown when app is blocklisted for background data access [CHAR LIMIT=NONE] -->
     <string name="restrict_background_blocklisted">Background data is turned off</string>
