@@ -50,60 +50,57 @@ class HearingDevicesFooterPreference(
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
 
+        if (!preference.isVisible) {
+            return
+        }
+
         val footerPreference = preference as FooterPreference
         footerPreference.isSelectable = false
 
-        val aboutTts = context.getString(introductionTitle)
-        val summaryTts = context.getString(getSummaryResId(true))
-        footerPreference.contentDescription = "$aboutTts\n$summaryTts"
+        val summaryTts = getSummary(context, isTts = true)
+        if (summaryTts != null) {
+            val aboutTts = context.getString(introductionTitle)
+            footerPreference.contentDescription = "$aboutTts\n$summaryTts"
+        }
     }
 
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun getTitle(context: Context): CharSequence? {
-        val resId = getSummaryResId(false)
-        return if (resId != 0) {
-            // We use HTML tag inside footer string, so it is better to load from HTML to have
-            // better HTML tag support.
-            Html.fromHtml(
-                context.getString(resId),
-                Html.FROM_HTML_MODE_COMPACT,
-                /* imageGetter= */ null,
-                /* tagHandler= */ null,
-            )
-        } else {
-            // Return an empty string if no specific hearing device profiles (ASHA or HAP) are
-            // supported on this device.
-            ""
+        if (!isAvailable(context)) {
+            return null
         }
+
+        val summary = getSummary(context, isTts = false) ?: return null
+
+        return Html.fromHtml(
+            summary,
+            Html.FROM_HTML_MODE_COMPACT,
+            /* imageGetter= */ null,
+            /* tagHandler= */ null,
+        )
     }
 
-    private fun getSummaryResId(isTts: Boolean): Int {
+    private fun getSummary(context: Context, isTts: Boolean): String? {
         val isAshaProfileSupported = helper.isAshaProfileSupported()
         val isHapClientProfileSupported = helper.isHapClientProfileSupported()
-        val (htmlResId, ttsResId) =
+        val resId =
             when {
                 isAshaProfileSupported && isHapClientProfileSupported ->
-                    Pair(
-                        R.string.accessibility_hearing_device_footer_summary,
-                        R.string.accessibility_hearing_device_footer_summary_tts,
-                    )
+                    if (isTts) R.string.accessibility_hearing_device_footer_summary_tts
+                    else R.string.accessibility_hearing_device_footer_summary
 
                 isAshaProfileSupported ->
-                    Pair(
-                        R.string.accessibility_hearing_device_footer_asha_only_summary,
-                        R.string.accessibility_hearing_device_footer_asha_only_summary_tts,
-                    )
+                    if (isTts) R.string.accessibility_hearing_device_footer_asha_only_summary_tts
+                    else R.string.accessibility_hearing_device_footer_asha_only_summary
 
                 isHapClientProfileSupported ->
-                    Pair(
-                        R.string.accessibility_hearing_device_footer_hap_only_summary,
-                        R.string.accessibility_hearing_device_footer_hap_only_summary_tts,
-                    )
+                    if (isTts) R.string.accessibility_hearing_device_footer_hap_only_summary_tts
+                    else R.string.accessibility_hearing_device_footer_hap_only_summary
 
-                else -> Pair(0, 0)
+                else -> null
             }
-        return if (isTts) ttsResId else htmlResId
+        return resId?.let { context.getString(it) }
     }
 
     override val availabilityDescription = UI_ONLY_PREFERENCE

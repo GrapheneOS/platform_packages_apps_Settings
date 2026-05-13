@@ -55,6 +55,7 @@ class HearingDevicesFooterPreferenceTest {
     @Test
     fun getTitle_ashaHapSupported_titleCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn true
         }
@@ -73,6 +74,7 @@ class HearingDevicesFooterPreferenceTest {
     @Test
     fun getTitle_ashaSupported_titleCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn false
         }
@@ -93,6 +95,7 @@ class HearingDevicesFooterPreferenceTest {
     @Test
     fun getTitle_hapSupported_titleCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn false
             on { isHapClientProfileSupported } doReturn true
         }
@@ -111,18 +114,20 @@ class HearingDevicesFooterPreferenceTest {
     }
 
     @Test
-    fun getTitle_noneSupported_titleEmpty() {
+    fun getTitle_noneSupported_titleNull() {
         helper.stub {
+            on { isHearingAidSupported } doReturn false
             on { isAshaProfileSupported } doReturn false
             on { isHapClientProfileSupported } doReturn false
         }
 
-        assertThat(preference.getTitle(context).toString()).isEmpty()
+        assertThat(preference.getTitle(context)).isNull()
     }
 
     @Test
     fun bind_ashaHapSupported_contentDescriptionCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn true
         }
@@ -132,12 +137,14 @@ class HearingDevicesFooterPreferenceTest {
         val aboutTitle = context.getString(R.string.accessibility_hearing_device_about_title)
         val expectedResId = R.string.accessibility_hearing_device_footer_summary_tts
         val expectedString = "$aboutTitle\n${context.getString(expectedResId)}"
+
         assertThat(footerPreference.contentDescription).isEqualTo(expectedString)
     }
 
     @Test
     fun bind_ashaSupported_contentDescriptionCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn false
         }
@@ -153,6 +160,7 @@ class HearingDevicesFooterPreferenceTest {
     @Test
     fun bind_hapSupported_contentDescriptionCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn false
             on { isHapClientProfileSupported } doReturn true
         }
@@ -163,5 +171,19 @@ class HearingDevicesFooterPreferenceTest {
         val expectedResId = R.string.accessibility_hearing_device_footer_hap_only_summary_tts
         val expectedString = "$aboutTitle\n${context.getString(expectedResId)}"
         assertThat(footerPreference.contentDescription).isEqualTo(expectedString)
+    }
+
+    @Test
+    fun bind_noneSupported_contentDescriptionNull() {
+        helper.stub {
+            on { isHearingAidSupported } doReturn false
+            on { isAshaProfileSupported } doReturn false
+            on { isHapClientProfileSupported } doReturn false
+        }
+
+        val footerPreference =
+            preference.createAndBindWidget<AccessibilityFooterPreference>(context)
+
+        assertThat(footerPreference.contentDescription).isNull()
     }
 }
