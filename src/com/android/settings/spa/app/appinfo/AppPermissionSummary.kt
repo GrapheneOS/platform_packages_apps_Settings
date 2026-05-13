@@ -23,6 +23,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import com.android.settings.R
+import com.android.settings.utils.HsuUtils
 import com.android.settingslib.applications.PermissionsSummaryHelper
 import com.android.settingslib.spa.framework.util.formatString
 import com.android.settingslib.spaprivileged.framework.common.asUser
@@ -57,6 +58,12 @@ class AppPermissionSummaryRepository(
         .flowOn(Dispatchers.Default)
 
     private suspend fun getPermissionSummary() = suspendCancellableCoroutine { continuation ->
+        // Skip permission summary for HSU apps.
+        if (HsuUtils.isHsuApp(context, app)) {
+            continuation.resume(AppPermissionSummaryState(summary = "", enabled = true))
+            return@suspendCancellableCoroutine
+        }
+
         PermissionsSummaryHelper.getPermissionSummary(
             userContext,
             app.packageName,
