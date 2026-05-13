@@ -43,6 +43,7 @@ import com.android.settings.password.ChooseLockGeneric
 import com.android.settings.password.ChooseLockPassword
 import com.android.settings.supervision.ApprovalMethodChooserDialogFragment
 import com.android.settings.supervision.shared.supervisingUserHandle
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.supervision.SupervisionIntentProvider
 import com.android.settingslib.supervision.SupervisionLog
 
@@ -62,6 +63,7 @@ class SupervisionPinRecoveryActivity : FragmentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
 
         val actionType = intent.action
         when (actionType) {

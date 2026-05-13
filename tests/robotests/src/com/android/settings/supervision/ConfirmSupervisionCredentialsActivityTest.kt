@@ -40,6 +40,7 @@ import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.test.core.app.ApplicationProvider
@@ -104,6 +105,16 @@ class ConfirmSupervisionCredentialsActivityTest {
         )
         whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
             .thenReturn(emptyList())
+    }
+
+    @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        setupDefaultMocks()
+        mActivityController.setup()
+
+        val windowFlags = mActivity.window.attributes.privateFlags
+        assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
     }
 
     @Test
@@ -1231,7 +1242,7 @@ class ConfirmSupervisionCredentialsActivityTest {
         // Act: Simulate authentication error
         mActivity.mAuthenticationCallback.onAuthenticationError(
             android.hardware.biometrics.BiometricPrompt.BIOMETRIC_ERROR_CANCELED,
-            "Canceled"
+            "Canceled",
         )
 
         // Assert: Activity finishes with RESULT_CANCELED
@@ -1257,13 +1268,15 @@ class ConfirmSupervisionCredentialsActivityTest {
     fun onCreate_withSavedInstanceState_restoresStateAndBypassesPrompt() {
         // Arrange
         setupDefaultMocks()
-        val savedInstanceState = Bundle().apply {
-            putBoolean(ConfirmSupervisionCredentialsActivity.KEY_PROFILE_STARTED, true)
-            putBoolean(ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN, true)
-        }
+        val savedInstanceState =
+            Bundle().apply {
+                putBoolean(ConfirmSupervisionCredentialsActivity.KEY_PROFILE_STARTED, true)
+                putBoolean(ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN, true)
+            }
 
         // Act: Create activity with savedInstanceState
-        mActivityController.create(savedInstanceState)
+        mActivityController
+            .create(savedInstanceState)
             .start()
             .restoreInstanceState(savedInstanceState)
             .resume()
@@ -1283,7 +1296,8 @@ class ConfirmSupervisionCredentialsActivityTest {
         // Ensure profile is marked as started
         mActivity.mProfileStarted = true
 
-        // Change the mock to return no users, so supervisingUserHandle() returns null during onDestroy
+        // Change the mock to return no users, so supervisingUserHandle() returns null during
+        // onDestroy
         mockUserManager.stub { on { users } doReturn emptyList() }
 
         // Act: Finish and destroy the activity

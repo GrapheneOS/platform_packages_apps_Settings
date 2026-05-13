@@ -52,6 +52,7 @@ import com.android.settings.supervision.shared.isSupervisingCredentialSet
 import com.android.settings.supervision.shared.supervisingUserHandle
 import com.android.settingslib.HelpUtils
 import com.android.settingslib.collapsingtoolbar.R.drawable.settingslib_expressive_icon_back as EXPRESSIVE_BACK_ICON
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.supervision.SupervisionLog
 import com.android.settingslib.widget.SettingsThemeHelper
 import com.google.android.setupcompat.template.FooterBarMixin
@@ -99,8 +100,9 @@ class SetupSupervisionActivity : FragmentActivity() {
 
     private var mIsEnablingSupervision = false
 
-    public override fun onCreate(savedInstanceState: Bundle?) {
+    override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
 
         if (savedInstanceState != null) {
             mIsEnablingSupervision =

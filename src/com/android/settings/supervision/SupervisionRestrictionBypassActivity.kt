@@ -30,6 +30,7 @@ import android.util.Log
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.fragment.app.FragmentActivity
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.supervision.SupervisionLog.TAG
 
 class SupervisionRestrictionBypassActivity : FragmentActivity() {
@@ -58,8 +59,10 @@ class SupervisionRestrictionBypassActivity : FragmentActivity() {
                             this@SupervisionRestrictionBypassActivity
                         )
                     sessionsRepository.startSession(taskId, restriction)
-                    // By default, DISALLOW_GRANT_ADMIN prevents supervised users from elevating other
-                    // users to admin status. However, when DISALLOW_ADD_USER is temporarily lifted to
+                    // By default, DISALLOW_GRANT_ADMIN prevents supervised users from elevating
+                    // other
+                    // users to admin status. However, when DISALLOW_ADD_USER is temporarily lifted
+                    // to
                     // allow new user creation, both restrictions must be lifted to let the creator
                     // configure the new user's admin privilege level during the setup flow.
                     if (restriction == UserManager.DISALLOW_ADD_USER) {
@@ -112,6 +115,7 @@ class SupervisionRestrictionBypassActivity : FragmentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
 
         restriction =
             intent.getStringExtra(Settings.EXTRA_SUPERVISION_RESTRICTION)?.takeIf {

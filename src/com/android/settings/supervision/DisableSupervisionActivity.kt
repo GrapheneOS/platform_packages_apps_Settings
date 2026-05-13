@@ -20,6 +20,7 @@ import android.app.role.RoleManager
 import android.app.role.RoleManager.ROLE_SUPERVISION
 import android.app.supervision.SupervisionManager
 import android.app.supervision.flags.Flags
+import android.content.Intent
 import android.os.Bundle
 import android.os.UserManager
 import android.util.Log
@@ -31,6 +32,7 @@ import com.android.settings.supervision.shared.deleteSupervisionData
 import com.android.settings.supervision.shared.isSupervisionPackageProfileOwner
 import com.android.settings.supervision.shared.supervisionRoleHolders
 import com.android.settings.supervision.shared.systemSupervisionPackageName
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.supervision.SupervisionLog.TAG
 import kotlin.coroutines.suspendCoroutine
 import kotlinx.coroutines.launch
@@ -46,7 +48,14 @@ class DisableSupervisionActivity : FragmentActivity() {
 
     public override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
         Log.d(TAG, "onCreate for DisableSupervisionActivity")
+
+        if ((intent.flags and Intent.FLAG_ACTIVITY_NEW_TASK) != 0) {
+            Log.w(TAG, "Cannot start activity in a new task")
+            setResultAndFinish(RESULT_CANCELED)
+            return
+        }
 
         val supervisionApps = supervisionRoleHolders
         if (!isCallingPackageAllowed(supervisionApps)) {
@@ -108,8 +117,10 @@ class DisableSupervisionActivity : FragmentActivity() {
         if (callingPackage == null) {
             return false
         }
-        if (callingPackage == systemSupervisionPackageName ||
-            supervisionApps.contains(callingPackage)) {
+        if (
+            callingPackage == systemSupervisionPackageName ||
+                supervisionApps.contains(callingPackage)
+        ) {
             return true
         }
 

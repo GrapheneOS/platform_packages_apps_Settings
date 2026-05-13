@@ -42,6 +42,7 @@ import com.android.settings.supervision.EnableSupervisionDialogFragment.Companio
 import com.android.settings.supervision.EnableSupervisionDialogFragment.Companion.DIALOG_NEGATIVE_BUTTON_CLICKED
 import com.android.settings.supervision.EnableSupervisionDialogFragment.Companion.DIALOG_POSITIVE_BUTTON_CLICKED
 import com.android.settings.supervision.shared.systemSupervisionPackageName
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.supervision.SupervisionLog.TAG
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
@@ -77,6 +78,14 @@ class EnableSupervisionActivity : FragmentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
+
+        if ((intent.flags and Intent.FLAG_ACTIVITY_NEW_TASK) != 0) {
+            Log.w(TAG, "Cannot start activity in a new task")
+            setResult(RESULT_CANCELED)
+            finish()
+            return
+        }
 
         if (Flags.enableSupervisionSettingsUiUpdates()) {
             supervisionManager = getSystemService(SupervisionManager::class.java)
@@ -283,20 +292,7 @@ class EnableSupervisionActivity : FragmentActivity() {
         if (savedInstanceState == null) {
             setFragmentResultListeners()
 
-            val message =
-                if (Flags.enableSupervisionSettingsUiUpdates()) {
-                    null
-                } else {
-                    getIntent().getCharSequenceExtra(EXTRA_SUPERVISION_DIALOG_EXPLANATION)
-                }
-            val appName =
-                if (Flags.enableSupervisionSettingsUiUpdates()) {
-                    null
-                } else {
-                    getIntent().getCharSequenceExtra(EXTRA_SUPERVISION_APP_NAME)
-                }
-
-            val dialog = EnableSupervisionDialogFragment.newInstance(message, appName)
+            val dialog = EnableSupervisionDialogFragment.newInstance()
             dialog.show(supportFragmentManager, "enable_supervision_dialog")
         }
     }
@@ -356,15 +352,6 @@ class EnableSupervisionActivity : FragmentActivity() {
     }
 
     companion object {
-        /**
-         * Message provided by the supervision app to be displayed as the dialog's first paragraph
-         */
-        const val EXTRA_SUPERVISION_DIALOG_EXPLANATION = "supervision_dialog_explanation"
-        /**
-         * The name of the app proposing to supervise the device. This is used in the dialog's
-         * supervision warning paragraph.
-         */
-        const val EXTRA_SUPERVISION_APP_NAME = "supervision_app_name"
         /**
          * This config is temporary and intentionally not exposed as a system API and must be
          * accessed by name.
