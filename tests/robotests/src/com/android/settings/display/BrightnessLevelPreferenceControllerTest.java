@@ -23,7 +23,9 @@ import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_U
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
@@ -39,6 +41,10 @@ import android.content.Intent;
 import android.hardware.display.DisplayManager;
 import android.hardware.display.DisplayManagerGlobal;
 import android.os.PowerManager;
+import android.os.UserHandle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings.System;
 import android.view.Display;
 import android.view.DisplayInfo;
@@ -53,8 +59,10 @@ import com.android.settings.testutils.shadow.ShadowDisplayManager;
 import com.android.settingslib.transition.SettingsTransitionHelper;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.Robolectric;
@@ -62,7 +70,6 @@ import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
-import org.robolectric.shadows.ShadowActivity;
 import org.robolectric.shadows.ShadowContentResolver;
 
 /**
@@ -72,6 +79,9 @@ import org.robolectric.shadows.ShadowContentResolver;
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowDisplayManager.class})
 public class BrightnessLevelPreferenceControllerTest {
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     @Mock
     private PowerManager mPowerManager;
     @Mock
@@ -201,19 +211,42 @@ public class BrightnessLevelPreferenceControllerTest {
     }
 
     @Test
-    public void handlePreferenceTreeClick_transitionTypeNone_shouldPassToNextActivity() {
-        final Activity activity = Robolectric.setupActivity(Activity.class);
+    @DisableFlags(com.android.systemui.shared.Flags.FLAG_BRIGHTNESS_SYSTEM_UI_DIALOG)
+    public void handlePreferenceTreeClick_flagDisabled_shouldStartActivityAsUser() {
+        final Activity activity = spy(Robolectric.setupActivity(Activity.class));
         final BrightnessLevelPreferenceController controller =
                 new BrightnessLevelPreferenceController(activity, null);
-        final ShadowActivity shadowActivity = shadowOf(activity);
 
         String preferenceKey = mContext.getString(R.string.preference_key_brightness_level);
         when(mPreference.getKey()).thenReturn(preferenceKey);
 
         controller.handlePreferenceTreeClick(mPreference);
 
-        final Intent intent = shadowActivity.getNextStartedActivity();
-        assertThat(intent.getIntExtra(SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE, 0))
+        ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        verify(activity).startActivityAsUser(intentCaptor.capture(), any(), eq(UserHandle.SYSTEM));
+        assertThat(intentCaptor.getValue().getIntExtra(
+                SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE, 0))
+                .isEqualTo(SettingsTransitionHelper.TransitionType.TRANSITION_NONE);
+    }
+
+    @Test
+    @EnableFlags(com.android.systemui.shared.Flags.FLAG_BRIGHTNESS_SYSTEM_UI_DIALOG)
+    public void handlePreferenceTreeClick_flagEnabled_shouldSendBroadcast() {
+        final Activity activity = spy(Robolectric.setupActivity(Activity.class));
+        final BrightnessLevelPreferenceController controller =
+                new BrightnessLevelPreferenceController(activity, null);
+
+        String preferenceKey = mContext.getString(R.string.preference_key_brightness_level);
+        when(mPreference.getKey()).thenReturn(preferenceKey);
+
+        controller.handlePreferenceTreeClick(mPreference);
+
+        ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        verify(activity).sendBroadcastAsUser(intentCaptor.capture(), eq(UserHandle.SYSTEM));
+        assertThat(intentCaptor.getValue().getAction())
+                .isEqualTo(Intent.ACTION_SHOW_BRIGHTNESS_DIALOG);
+        assertThat(intentCaptor.getValue().getIntExtra(
+                SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE, 0))
                 .isEqualTo(SettingsTransitionHelper.TransitionType.TRANSITION_NONE);
     }
 }
