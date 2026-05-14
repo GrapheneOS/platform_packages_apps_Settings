@@ -313,20 +313,22 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             return CONDITIONALLY_UNAVAILABLE;
         }
 
+        SubscriptionInfo subInfo = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
+        boolean isEmbeddedSim = subInfo != null && subInfo.isEmbedded();
+
         boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
 
         // Manual PIN management only available: Show this preference as available but not
         // the other one.
         if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY)
-                && (!Flags.enableAutoSimPinUi() || !isAutoPinAllowed)) {
+                && (!Flags.enableAutoSimPinUi() || !isAutoPinAllowed || isEmbeddedSim)) {
             return AVAILABLE;
         }
 
         // Automatic PIN management as well as manual PIN management: Show this preference as
         // available but not the other one.
         if (getPreferenceKey().startsWith(AUTO_PIN_KEY)
-                && Flags.enableAutoSimPinUi()
-                && isAutoPinAllowed) {
+                && Flags.enableAutoSimPinUi() && isAutoPinAllowed && !isEmbeddedSim) {
             return AVAILABLE;
         }
 
