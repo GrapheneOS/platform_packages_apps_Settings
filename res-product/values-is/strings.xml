@@ -196,8 +196,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"Sími barnsins kann að opnast án þess að það hafi verið ætlun þess, t.d. ef einhver heldur símanum að fingri þess."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"Spjaldtölva barnsins gæti opnast án þess að það hafi verið ætlunin, t.d. ef einhver heldur spjaldtölvunni að fingri barnsins."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"Tæki barnsins gæti opnast án þess að það hafi verið ætlunin, t.d. ef einhver heldur tækinu að fingri barnsins."</string>
-    <!-- no translation found for security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5 (3290957139576559580) -->
-    <skip />
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"Tæki barnsins gæti opnast án þess að það hafi verið ætlunin, t.d. ef fingur er settur á skynjarann.\n\nBestur árangur er tryggður með því að tryggja að fingrafaraskynjarinn sé hreinn."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"Notaðu fingrafarið til að taka spjaldtölvuna úr lás eða staðfesta hver þú ert, eins og þegar þú skráir þig inn í forrit"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"Notaðu fingrafarið til að taka tækið úr lás eða staðfesta hver þú ert, eins og þegar þú skráir þig inn í forrit"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"Notaðu fingrafarið til að taka símann úr lás eða staðfesta hver þú ert, eins og þegar þú skráir þig inn í forrit"</string>
@@ -739,8 +738,10 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Settu upp opnun með andlitskenni"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Ef slökkt er á andlitskenni fyrir aðgengi er ekki víst að öll uppsetningarskref virki sem skyldi með TalkBack."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Ef slökkt er á opnun með andlitskenni fyrir aðgengi er ekki víst að öll uppsetningarskref virki sem skyldi með TalkBack."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"Ekki er hægt að setja upp andlitskenni"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"Ekki er hægt að setja upp opnun með andlitskenni"</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
+    <skip />
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Gerðu andlitskenni enn betra"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Gerðu opnun með andlitskenni enn betri"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Settu upp andlitskenni aftur"</string>

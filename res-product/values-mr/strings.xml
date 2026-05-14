@@ -196,8 +196,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"एखाद्या व्यक्तीने तुमच्या लहान मुलाच्या बोटावर त्यांचा फोन धरल्यास, त्यांना तो अनलॉक करायचा नसतानादेखील तो अनलॉक होऊ शकतो."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"एखाद्या व्यक्तीने तुमच्या लहान मुलाच्या बोटावर त्यांचा टॅबलेट धरल्यास, त्यांना तो अनलॉक करायचा नसतानादेखील अनलॉक होऊ शकतो."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"एखाद्या व्यक्तीने तुमच्या लहान मुलाच्या बोटावर त्यांचे डिव्हाइस धरल्यास, त्यांना ते अनलॉक करायचे नसतानादेखील अनलॉक होऊ शकते."</string>
-    <!-- no translation found for security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5 (3290957139576559580) -->
-    <skip />
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"एखाद्या व्यक्तीने तुमच्या लहान मुलाचे बोट त्यांच्या सेन्सरवर ठेवल्यास, त्यांना तो अनलॉक करायचा नसतानादेखील अनलॉक केले जाऊ शकतो.\n\nसर्वोत्कृष्ट परिणामांसाठी, फिंगरप्रिंट सेन्सर स्वच्छ आणि कचरामुक्त असल्याची खात्री करा."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"तुम्ही ॲप्समध्ये साइन इन करणे यासारख्या गोष्टी करता, तेव्हा तुमचा टॅबलेट अनलॉक करण्यासाठी अथवा हे तुम्हीच आहात याची पडताळणी करण्यासाठी तुमची फिंगरप्रिंट वापरा"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"तुम्ही अ‍ॅप्समध्ये साइन इन करणे यासारख्या गोष्टी करता, तेव्हा तुमचे डिव्हाइस अनलॉक करण्यासाठी किंवा हे तुम्हीच आहात याची पडताळणी करण्यासाठी तुमची फिंगरप्रिंट वापरा"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"तुम्ही ॲप्समध्ये साइन इन करणे यासारख्या गोष्टी करता, तेव्हा तुमचा फोन अनलॉक करण्यासाठी किंवा हे तुम्हीच आहात याची पडताळणी करण्यासाठी तुमची फिंगरप्रिंट वापरा"</string>
@@ -739,8 +738,10 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"चेहऱ्यासह अनलॉक करणे सेट करा"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"अ‍ॅक्सेसिबिलिटी फेस अनलॉक बंद केले असल्यास, सेट करण्याच्या काही पायऱ्या कदाचित TalkBack सह योग्यरीत्या काम करणार नाहीत."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"चेहरा वापरून अ‍ॅक्सेसिबिलिटी अनलॉक करणे बंद केले असल्यास, सेटअपच्या काही पायऱ्या TalkBack सह योग्यरीत्या काम करणार नाहीत."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"फेस अनलॉक सेट करू शकत नाही"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"चेहरा वापरून अनलॉक करणे सेट करू शकत नाही"</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
+    <skip />
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"फेस अनलॉक च्या परफॉर्मन्समध्ये सुधारणा करा"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"चेहऱ्याच्या मदतीने अनलॉक करण्याच्या परफॉर्मन्समध्ये सुधारणा करा"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"फेस अनलॉक पुन्हा सेट करा"</string>

@@ -738,8 +738,10 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"မျက်နှာဖြင့်လော့ခ်ဖွင့်ခြင်း စနစ်ထည့်သွင်းပါ"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"အများသုံးနိုင်သည့် မျက်နှာပြလော့ခ်ဖွင့်ခြင်းကို ပိတ်ထားပါက အချို့သော စနစ်ထည့်သွင်းခြင်းများသည် TalkBack နှင့် အဆင်ပြေစွာ အလုပ်မလုပ်နိုင်ပါ။"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"အများသုံးနိုင်သော မျက်နှာဖြင့်လော့ခ်ဖွင့်ခြင်းကို ပိတ်ထားပါက အချို့သော စနစ်ထည့်သွင်းခြင်းများသည် TalkBack နှင့် အဆင်ပြေစွာ အလုပ်မလုပ်နိုင်ပါ။"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"မျက်နှာပြလော့ခ်ဖွင့်ခြင်း စနစ်ထည့်သွင်း၍မရပါ"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"မျက်နှာဖြင့်လော့ခ်ဖွင့်ခြင်း စနစ်ထည့်သွင်း၍ မရပါ"</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
+    <skip />
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"မျက်နှာပြလော့ခ်ဖွင့်ခြင်း စွမ်းဆောင်ရည်မြှင့်ပါ"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"မျက်နှာဖြင့်လော့ခ်ဖွင့်ခြင်း စွမ်းဆောင်ရည်မြှင့်ပါ"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"မျက်နှာပြလော့ခ်ဖွင့်ခြင်း ထပ်မံထည့်သွင်းပါ"</string>

@@ -196,8 +196,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"আপনার সন্তান না চাইলেও তার ফোন আনলক হয়ে যেতে পারে, যেমন যদি কেউ তার আঙুলটি ফিঙ্গারপ্রিন্টের নির্দিষ্ট জায়গায় ধরে।"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"আপনার সন্তান না চাইলেও তার ট্যাবলেট আনলক হয়ে যেতে পারে, যেমন যদি কেউ তার আঙুলটি ফিঙ্গারপ্রিন্টের নির্দিষ্ট জায়গায় ধরে।"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"আপনার সন্তান না চাইলেও তার ডিভাইস আনলক হয়ে যেতে পারে, যেমন যদি কেউ তার আঙুলটি ফিঙ্গারপ্রিন্টের নির্দিষ্ট জায়গায় ধরে।"</string>
-    <!-- no translation found for security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5 (3290957139576559580) -->
-    <skip />
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"আপনার সন্তান না চাইলেও তার ডিভাইস আনলক হয়ে যেতে পারে, যেমন যদি কেউ তার আঙুলটি সেন্সরের নির্দিষ্ট জায়গায় রাখে।\n\nসবচেয়ে সেরা ফলাফল পেতে, ফিঙ্গারপ্রিন্ট সেন্সর পরিষ্কার ও ধুলো-বালি মুক্ত আছে কিনা তা নিশ্চিত করুন।"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"আপনার ট্যাবলেট আনলক করতে অথবা ব্যবহারকারী ব্যক্তি যে আপনিই তা যাচাই করাতে ফিঙ্গারপ্রিন্ট ব্যবহার করুন, যেমন, অ্যাপে সাইন-ইন করার সময় করে থাকেন"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"আপনার ডিভাইস আনলক করতে অথবা ব্যবহারকারী ব্যক্তি যে আপনিই তা যাচাই করাতে ফিঙ্গারপ্রিন্ট ব্যবহার করুন, যেমন, অ্যাপে সাইন-ইন করার সময় করে থাকেন"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"আপনার ফোন আনলক করতে অথবা ব্যবহারকারী ব্যক্তি যে আপনিই তা যাচাই করাতে ফিঙ্গারপ্রিন্ট ব্যবহার করুন, যেমন, অ্যাপে সাইন-ইন করার সময় করে থাকেন"</string>
@@ -739,8 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"ফেস দিয়ে আনলক করার সুবিধা সেট-আপ করুন"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"অ্যাক্সেসিবিলিটি ফেস আনলক বন্ধ থাকলে, সেট আপের কিছু ধাপ \'টকব্যাক\' ফিচারে সঠিকভাবে কাজ নাও করতে পারে।"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"অ্যাক্সেসিবিলিটি মোডে ফেস দিয়ে আনলক করার সুবিধা বন্ধ থাকলে, সেট আপের কিছু ধাপ \'টকব্যাক\' ফিচারে সঠিকভাবে কাজ নাও করতে পারে।"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"ফেস আনলক করার সুবিধা সেট-আপ করা যাচ্ছে না"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"ফেস দিয়ে আনলক করার সুবিধা সেট-আপ করা যাচ্ছে না"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"ফেস আনলক এখনও সেট-আপ করা যায়নি"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"ফেস দিয়ে আনলক করার সুবিধা এখনও সেট-আপ করা যায়নি"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"\'ফেস আনলক\'-এর পারফর্ম্যান্স আরও উন্নত করুন"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"ফেস পারফর্ম্যান্সের মাধ্যমে আনলক করাকে উন্নত করুন"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"ফেস আনলক আবার সেট আপ করুন"</string>
