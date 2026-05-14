@@ -35,11 +35,15 @@ class AppLimitEditorViewModel(
     private val _appItem = MutableStateFlow<AppItemData?>(null)
     val appItem: StateFlow<AppItemData?> = _appItem.asStateFlow()
 
-    init {
-        viewModelScope.launch { _appItem.value = repository.getAppData(packageName, policy) }
-    }
-
     var updatedPolicy: PackageUsagePolicy? = null
+    var canBeDisabled: Boolean = true
+
+    init {
+        viewModelScope.launch {
+            canBeDisabled = repository.canBeDisabled(packageName)
+            _appItem.value = repository.getAppData(packageName, policy)
+        }
+    }
 
     fun updateBlockingPolicy(isBlocked: Boolean) {
         val originalAppItem = appItem.value ?: return

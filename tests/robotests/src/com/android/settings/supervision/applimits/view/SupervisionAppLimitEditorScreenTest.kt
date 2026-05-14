@@ -314,12 +314,36 @@ class SupervisionAppLimitEditorScreenTest {
         assertThat(viewModel.updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_BLOCKED)
     }
 
+    @Test
+    fun onCreate_disablesSwitch_whenForceEnabled() {
+        mockInstalledApps(
+            testPackageName,
+            ColorDrawable(Color.RED),
+            testLabel,
+            canBeDisabled = false,
+        )
+        val switchPreference = SwitchPreferenceCompat(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(switchPreference.isEnabled).isFalse()
+    }
+
     private fun mockInstalledApps(
         packageName: String,
         icon: Drawable,
         appName: String,
         policy: PackageUsagePolicy? =
             PackageUsagePolicy.Builder(packageName, PackageUsagePolicy.TYPE_ALLOWED).build(),
+        canBeDisabled: Boolean = true,
     ) {
         val app =
             AppItemData(
@@ -331,6 +355,7 @@ class SupervisionAppLimitEditorScreenTest {
             )
         mockRepository.stub {
             onBlocking { getAppData(eq(testPackageName), anyOrNull()) } doReturn app
+            onBlocking { canBeDisabled(eq(testPackageName)) } doReturn canBeDisabled
         }
     }
 }

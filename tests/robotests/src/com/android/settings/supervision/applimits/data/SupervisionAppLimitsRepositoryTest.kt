@@ -16,6 +16,8 @@
 
 package com.android.settings.supervision.applimits.data
 
+import android.app.admin.DevicePolicyManager
+import android.content.res.Resources
 import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.SupervisionManager
 import android.content.Context
@@ -25,7 +27,9 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
+import android.os.UserManager
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.testutils.FakeFeatureFactory
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.runBlocking
 import org.junit.Before
@@ -43,14 +47,24 @@ class SupervisionAppLimitsRepositoryTest {
     private val mockContext = mock<Context>()
     private val mockPackageManager = mock<PackageManager>()
     private val mockSupervisionManager = mock<SupervisionManager>()
+    private val mockResources = mock<Resources>()
+    private val mockUserManager = mock<UserManager>()
+    private val mockDevicePolicyManager = mock<DevicePolicyManager>()
 
     private lateinit var repository: SupervisionAppLimitsRepositoryImpl
+    private lateinit var featureFactory: FakeFeatureFactory
 
     @Before
     fun setUp() {
+        featureFactory = FakeFeatureFactory.setupForTest()
         whenever(mockContext.packageManager).thenReturn(mockPackageManager)
+        whenever(mockContext.resources).thenReturn(mockResources)
         whenever(mockContext.getSystemService(SupervisionManager::class.java))
             .thenReturn(mockSupervisionManager)
+        whenever(mockContext.getSystemService(UserManager::class.java))
+            .thenReturn(mockUserManager)
+        whenever(mockContext.getSystemService(DevicePolicyManager::class.java))
+            .thenReturn(mockDevicePolicyManager)
 
         repository = SupervisionAppLimitsRepositoryImpl(mockContext)
     }
@@ -202,6 +216,168 @@ class SupervisionAppLimitsRepositoryTest {
             val appData = repository.getAppData(packageName, null)
 
             assertThat(appData).isNull()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_packageInKeepEnabledPackages_returnsFalse() {
+        runBlocking {
+            val packageName = "com.example.keepenabled"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(setOf(packageName))
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isFalse()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_packageIsUnsuspendable_returnsFalse() {
+        runBlocking {
+            val packageName = "com.example.unsuspendable"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(arrayOf(packageName))
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isFalse()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_packageNotInKeepEnabledPackagesAndUnsuspendable_returnsTrue() {
+        runBlocking {
+            val packageName = "com.example.notforceenabled"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            val mockAppInfo = mock<ApplicationInfo>()
+            whenever(mockPackageManager.getApplicationInfo(eq(packageName), any<Int>()))
+                .thenReturn(mockAppInfo)
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isTrue()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_packageNotFound_returnsTrue() {
+        runBlocking {
+            val packageName = "com.example.notfound"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            whenever(mockPackageManager.getApplicationInfo(eq(packageName), any<Int>()))
+                .thenThrow(PackageManager.NameNotFoundException())
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isTrue()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_isSignedWithPlatformKey_returnsFalse() {
+        runBlocking {
+            val packageName = "com.example.platformapp"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            val mockAppInfo = mock<ApplicationInfo>()
+            whenever(mockAppInfo.isSignedWithPlatformKey).thenReturn(true)
+            whenever(mockPackageManager.getApplicationInfo(eq(packageName), any<Int>()))
+                .thenReturn(mockAppInfo)
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isFalse()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_isResourceOverlay_returnsFalse() {
+        runBlocking {
+            val packageName = "com.example.overlay"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            val mockAppInfo = mock<ApplicationInfo>()
+            whenever(mockAppInfo.isResourceOverlay).thenReturn(true)
+            whenever(mockPackageManager.getApplicationInfo(eq(packageName), any<Int>()))
+                .thenReturn(mockAppInfo)
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isFalse()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_isHomeApp_returnsFalse() {
+        runBlocking {
+            val packageName = "com.example.home"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            val mockAppInfo = mock<ApplicationInfo>()
+            whenever(mockPackageManager.getApplicationInfo(eq(packageName), any<Int>()))
+                .thenReturn(mockAppInfo)
+
+            whenever(mockPackageManager.getHomeActivities(any())).thenAnswer { invocation ->
+                @Suppress("UNCHECKED_CAST")
+                val list = invocation.arguments[0] as MutableList<ResolveInfo>
+                list.add(createResolveInfo(packageName))
+                null
+            }
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isFalse()
+        }
+    }
+
+    @Test
+    fun canBeDisabled_isDisallowControl_returnsFalse() {
+        runBlocking {
+            val packageName = "com.example.disallowcontrol"
+            whenever(featureFactory.applicationFeatureProvider.keepEnabledPackages)
+                .thenReturn(emptySet<String>())
+            whenever(mockPackageManager.getUnsuspendablePackages(arrayOf(packageName)))
+                .thenReturn(emptyArray())
+
+            val mockAppInfo = mock<ApplicationInfo>()
+            mockAppInfo.packageName = packageName
+            mockAppInfo.uid = 1000
+            whenever(mockPackageManager.getApplicationInfo(eq(packageName), any<Int>()))
+                .thenReturn(mockAppInfo)
+
+            whenever(
+                    mockUserManager.hasBaseUserRestriction(
+                        eq(UserManager.DISALLOW_APPS_CONTROL),
+                        any(),
+                    )
+                )
+                .thenReturn(true)
+
+            val canBeDisabled = repository.canBeDisabled(packageName)
+
+            assertThat(canBeDisabled).isFalse()
         }
     }
 

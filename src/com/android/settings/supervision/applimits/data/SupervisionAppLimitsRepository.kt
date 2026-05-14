@@ -16,12 +16,20 @@
 
 package com.android.settings.supervision.applimits.data
 
+import android.app.ActivityManager
+import android.app.admin.DevicePolicyManager
 import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.SupervisionManager
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.content.pm.ResolveInfo
+import android.os.UserHandle
+import android.os.UserManager
 import android.util.Log
+import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.Utils as SettingsLibUtils
 import com.android.settingslib.supervision.SupervisionLog.TAG
 import java.time.Instant
 import kotlinx.coroutines.Dispatchers
@@ -42,6 +50,9 @@ interface SupervisionAppLimitsRepository {
 
     /** Returns app data for a specific package name and policy. */
     suspend fun getAppData(packageName: String, policy: PackageUsagePolicy?): AppItemData?
+
+    /** Returns true if the package can be disabled/blocked by parental controls. */
+    suspend fun canBeDisabled(packageName: String): Boolean
 }
 
 class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
@@ -106,6 +117,86 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                 Log.e(TAG, "Error getting app info for package: $packageName", e)
                 null
             }
+        }
+
+    override suspend fun canBeDisabled(packageName: String): Boolean =
+        withContext(Dispatchers.IO) {
+            val appFeatureProvider = FeatureFactory.featureFactory.applicationFeatureProvider
+            val keepEnabledPackages = appFeatureProvider.keepEnabledPackages
+            val unsuspendablePackages =
+                context.packageManager.getUnsuspendablePackages(arrayOf(packageName))
+            if (
+                (keepEnabledPackages as? Set<String>)?.contains(packageName) == true ||
+                    unsuspendablePackages.contains(packageName)
+            ) {
+                return@withContext false
+            }
+
+            try {
+                val appInfo = context.packageManager.getApplicationInfo(packageName, 0)
+                // Prevent disabling of apps signed with the system certificate.
+                if (appInfo.isSignedWithPlatformKey) return@withContext false
+                if (appInfo.isResourceOverlay) return@withContext false
+                if (packageName in getHomePackages(context)) return@withContext false
+                if (
+                    SettingsLibUtils.isEssentialPackage(
+                        context.resources,
+                        context.packageManager,
+                        packageName,
+                    )
+                )
+                    return@withContext false
+                if (isDisallowControl(context, appInfo)) return@withContext false
+            } catch (e: Exception) {
+                Log.e(TAG, "Error getting app info for package: $packageName", e)
+            }
+
+            true
+        }
+
+    private fun getHomePackages(context: Context): Set<String> {
+        val homePackages = mutableSetOf<String>()
+        val homeActivities = ArrayList<ResolveInfo>()
+        val packageManager = context.packageManager
+        packageManager.getHomeActivities(homeActivities)
+        homeActivities
+            .mapNotNull { it.activityInfo }
+            .forEach { activityInfo ->
+                homePackages.add(activityInfo.packageName)
+                // Include any Home app proxies.
+                activityInfo.metaData
+                    ?.getString(ActivityManager.META_HOME_ALTERNATE)
+                    ?.takeIf { signaturesMatch(packageManager, it, activityInfo.packageName) }
+                    ?.let { homePackages.add(it) }
+            }
+        return homePackages
+    }
+
+    private fun signaturesMatch(
+        packageManager: PackageManager,
+        packageName1: String,
+        packageName2: String,
+    ): Boolean =
+        try {
+            packageManager.checkSignatures(packageName1, packageName2) >=
+                PackageManager.SIGNATURE_MATCH
+        } catch (e: Exception) {
+            false
+        }
+
+    private fun isDisallowControl(context: Context, app: ApplicationInfo): Boolean =
+        when {
+            SettingsLibUtils.isDeviceProvisioningPackage(context.resources, app.packageName) -> true
+            context
+                .getSystemService(DevicePolicyManager::class.java)
+                ?.isUninstallInQueue(app.packageName) == true -> true
+            else ->
+                context
+                    .getSystemService(UserManager::class.java)
+                    ?.hasBaseUserRestriction(
+                        UserManager.DISALLOW_APPS_CONTROL,
+                        UserHandle.getUserHandleForUid(app.uid),
+                    ) == true
         }
 
     companion object {
