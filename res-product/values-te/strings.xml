@@ -196,8 +196,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"కొంతమంది వారి వేలిని పట్టుకొని దాని దగ్గరకు తీసుకొచ్చినట్లు, మీ చిన్నారి ఫోన్‌ను ఉద్దేశం లేకపోయినప్పటికీ అన్‌లాక్ చేసే అవకాశం ఉండవచ్చు."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"కొంతమంది వారి వేలిని పట్టుకొని దాని దగ్గరకు తీసుకొచ్చినట్లు, మీ చిన్నారి టాబ్లెట్‌ను ఉద్దేశం లేకపోయినప్పటికీ అన్‌లాక్ చేసే అవకాశం ఉండవచ్చు."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"మీ పిల్లల డివైజ్‌ను వాళ్ళు అనుకోకుండానే అన్‌లాక్ చేయవచ్చు. ఉదాహరణకు, ఎవరైనా వాళ్ళ వేలిని డివైజ్ మీద ఉంచినప్పుడు ఇలా జరగవచ్చు."</string>
-    <!-- no translation found for security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5 (3290957139576559580) -->
-    <skip />
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"మీ చిన్నారి డివైజ్‌ను వారు పొరపాటున అన్‌లాక్ చేయవచ్చు. ఉదాహరణకు, ఎవరైనా వాళ్లు వేలిని సెన్సార్ మీద ఉంచినప్పుడు ఇలా జరగవచ్చు.\n\nఉత్తమ ఫలితాల కోసం, ఫింగర్‌వేలిముద్ర సెన్సర్ శుభ్రంగా, ఎలాంటి దుమ్ము లేకుండా ఉండేలా చూసుకోండి."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"మీ టాబ్లెట్‌ను అన్‌లాక్ చేయడానికి గానీ లేదా మీరు యాప్‌లకు సైన్ ఇన్ చేసినప్పుడు ఇది మీరేనని వెరిఫై చేయడానికి మీ వేలిముద్రను ఉపయోగించండి"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"మీ డివైజ్‌ను అన్‌లాక్ చేయడానికి లేదా మీరు యాప్‌లకు సైన్ ఇన్ చేసినప్పుడు ఇది మీరేనని వెరిఫై చేయడానికి మీ వేలిముద్రను ఉపయోగించండి"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"మీ ఫోన్‌ను అన్‌లాక్ చేయడానికి గానీ లేదా మీరు యాప్‌లకు సైన్ ఇన్ చేసినప్పుడు ఇది మీరేనని వెరిఫై చేయడానికి మీ వేలిముద్రను ఉపయోగించండి"</string>
@@ -739,8 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"ఫేస్‌తో అన్‌లాక్ చేయడాన్ని సెటప్ చేయండి"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"యాక్సెసిబిలిటీ ఫేస్ అన్‌లాక్‌ను ఆఫ్ చేసినట్లైతే, కొన్ని సెటప్ దశలు TalkBackతో సరిగా పని చేయకపోవచ్చు."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"ఫేస్‌తో యాక్సెసిబిలిటీ అన్‌లాకింగ్ ఆఫ్ చేయబడితే, కొన్ని సెటప్ దశలు TalkBackతో సరిగా పని చేయకపోవచ్చు."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"ఫేస్ అన్‌లాక్‌ను సెటప్ చేయడం సాధ్యపడటం లేదు"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"ఫేస్‌తో అన్‌లాకింగ్‌ను సెటప్ చేయడం సాధ్యపడలేదు"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"ఫేస్ అన్‌లాక్‌ను ఇప్పుడు సెటప్ చేయడం వీలుపడదు"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"ఫేస్‌తో అన్‌లాకింగ్‌ను సెటప్ చేయడం సాధ్యపడదు"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"ఫేస్ అన్‌లాక్ పనితీరును మెరుగుపరుచుకోండి"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"ఫేస్ అన్‌లాక్ పనితీరును మెరుగుపరచండి"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"ఫేస్ అన్‌లాక్‌ను మళ్లీ సెటప్ చేయండి"</string>

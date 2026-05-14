@@ -196,8 +196,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"Telefón vášho dieťaťa sa dá odomknúť aj náhodne, napríklad keď naň niekto priloží prst."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"Tablet vášho dieťaťa sa dá odomknúť aj náhodne, napríklad keď naň niekto priloží prst dieťaťa."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"Zariadenie vášho dieťaťa sa dá odomknúť aj náhodne, napríklad keď naň niekto priloží prst dieťaťa."</string>
-    <!-- no translation found for security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5 (3290957139576559580) -->
-    <skip />
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"Zariadenie vášho dieťaťa sa môže odomknúť aj náhodne, napríklad keď na jeho senzor niekdo priloží prst.\n\nAk chcete dosiahnuť najlepšie výsledky, uistite sa, že senzor odtlačkov prstov je čistý a bez nečistôt."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"Odtlačkom prsta môžete odomknúť tablet alebo overiť svoju totožnosť, napríklad pri prihlasovaní do nejakej aplikácie"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"Odomykajte zariadenie alebo overujte svoju totožnosť odtlačkom prsta, napríklad pri prihlasovaní do aplikácií"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"Odomykajte telefón alebo overujte svoju totožnosť odtlačkom prsta, napríklad pri prihlasovaní do aplikácií"</string>
@@ -739,8 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Nastavte odomykanie tvárou"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Ak je zjednodušené odomknutie tvárou vypnuté, niektoré kroky nastavenia nemusia v aplikácii TalkBack fungovať správne."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Ak je zjednodušené odomykanie tvárou vypnuté, niektoré kroky nastavenia nemusia v aplikácii TalkBack fungovať správne."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"Nemôžete nastaviť odomknutie tvárou?"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"Odomknutie tvárou sa nedá nastaviť"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"Zatiaľ sa nedá nastaviť odomknutie tvárou"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"Zatiaľ sa nedá nastaviť odomykanie tvárou"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Zlepšite výkonnosť odomknutia tvárou"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Zlepšite odomykanie pomocou výkonnosti rozpoznávania tváre"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Znova nastavte odomknutie tvárou"</string>

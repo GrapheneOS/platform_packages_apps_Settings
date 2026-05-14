@@ -196,8 +196,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"თქვენი ბავშვის ტელეფონის განბლოკვა მაშინაც შესაძლებელია, როცა ამის განზრახვა არ გაქვთ, მაგალითად, თუ ვინმე მასზე თითს მიგაჭერინებთ."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"თქვენი ბავშვის ტაბლეტის განბლოკვა მაშინაც შესაძლებელია, როცა ამის განზრახვა არ გაქვთ, მაგალითად, თუ ვინმე მასზე თითს მიგაჭერინებთ."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"თქვენი ბავშვის მოწყობილობის განბლოკვა მაშინაც შესაძლებელია, როცა ამის განზრახვა არ გაქვთ, მაგალითად, თუ ვინმე მასზე თითს მიგაჭერინებთ."</string>
-    <!-- no translation found for security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5 (3290957139576559580) -->
-    <skip />
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"თქვენი ბავშვის მოწყობილობის განბლოკვა მაშინაც შესაძლებელია, როცა ამის განზრახვა არ აქვს, მაგალითად, თუ ვინმე სენსორზე თითს მიაჭერინებს.\n\nსაუკეთესო შედეგისთვის დარწმუნდით, რომ თითის ანაბეჭდის სენსორი სუფთაა და მასზე არ არის ნამსხვრევები."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"გამოიყენეთ თქვენი თითის ანაბეჭდი ტაბლეტის განსაბლოკად ან თქვენი ვინაობის დასადასტურებლად, როგორც ამას, მაგალითად, აპებში შესვლისას აკეთებთ"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"გამოიყენეთ თქვენი თითის ანაბეჭდი მოწყობილობის განსაბლოკად ან თქვენი ვინაობის დასადასტურებლად, როგორც ამას, მაგალითად, აპებში შესვლისას აკეთებთ"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"გამოიყენეთ თქვენი თითის ანაბეჭდი ტელეფონის განსაბლოკად ან თქვენი ვინაობის დასადასტურებლად, როგორც ამას, მაგალითად, აპებში შესვლისას აკეთებთ"</string>
@@ -739,8 +738,10 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"სახით განბლოკვის დაყენება"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"თუ მარტივი წვდომისთვის სახით განბლოკვა გამორთულია, დაყენების ზოგიერთმა ეტაპმა TalkBack-ში შესაძლოა გამართულად არ იმუშაოს."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"თუ მარტივი წვდომისთვის სახით განბლოკვა გამორთულია, დაყენების ზოგიერთმა ეტაპმა TalkBack-ში შესაძლოა გამართულად არ იმუშაოს."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"სახით განბლოკვის დაყენება შეუძლებელია"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"სახით განბლოკვის დაყენება შეუძლებელია"</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
+    <skip />
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"გააუმჯობესეთ სახით განბლოკვის ეფექტურობა"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"გააუმჯობესეთ სახით განბლოკვის ეფექტურობა"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"ხელახლა დააყენეთ სახით განბლოკვა"</string>

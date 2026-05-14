@@ -738,8 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"चेहरे से अनलॉक करने की सुविधा सेट अप करें"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"अगर सुलभता सेटिंग में फ़ेस अनलॉक की सुविधा बंद है, तो हो सकता है कि सेटअप के कुछ चरण, TalkBack के साथ ठीक से काम न करें."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"अगर सुलभता सेटिंग में चेहरे से अनलॉक करने की सुविधा बंद है, तो हो सकता है कि सेटअप के कुछ चरण, TalkBack के साथ ठीक से काम न करें."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="5745003455521734580">"फ़ेस अनलॉक की सुविधा सेट अप नहीं की जा सकी"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="3376165761884832052">"चेहरे से अनलॉक करने की सुविधा सेट अप नहीं की जा सकी"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"फ़ेस अनलॉक की सुविधा सेट अप नहीं की जा सकती"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"चेहरे से अनलॉक करने की सुविधा सेट अप नहीं की जा सकती"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"फ़ेस अनलॉक की सुविधा को बेहतर बनाएं"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"चेहरे से अनलॉक करने की सुविधा को बेहतर बनाएं"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"फ़ेस अनलॉक की सुविधा फिर से सेट अप करें"</string>
