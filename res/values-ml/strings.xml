@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"ഒഴിവാക്കുക"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"നിങ്ങൾ പരമാവധി മുഖങ്ങൾ ചേർത്തിരിക്കുന്നു"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"കൂടുതൽ മുഖങ്ങൾ ചേർക്കാനാവില്ല"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"നിങ്ങൾ ഇന്റർനെറ്റിലേക്ക് കണക്റ്റ് ചെയ്തിട്ടില്ല. തിരികെ പോയി ഇന്റർനെറ്റിലേക്ക് കണക്റ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പിന്നീട് ക്രമീകരണത്തിൽ ഇത് സജ്ജീകരിക്കുക."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"ആരംഭിക്കാൻ, നിങ്ങൾ ഇന്റർനെറ്റിലേക്ക് കണക്റ്റ് ചെയ്തിട്ടുണ്ടെന്ന് ഉറപ്പാക്കുക, അതുവഴി നിങ്ങൾക്ക് ആവശ്യമായ അപ്ഡേറ്റ് ഡൗൺലോഡ് ചെയ്യാനാകും. നിങ്ങൾക്ക് ഇത് പിന്നീട് ക്രമീകരണത്തിലും സജ്ജീകരിക്കാം."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"വീണ്ടും ശ്രമിക്കുക"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"എൻറോൾമെന്റ് പൂർത്തിയായിട്ടില്ല"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ശരി"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"ഫെയ്‌സ് എൻറോൾമെന്റിന്റെ സമയ പരിധി കഴിഞ്ഞു. വീണ്ടും ശ്രമിക്കുക."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"ബന്ധം നീക്കം ചെയ്യുക"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ആപ്പ് വിച്‌ഛേദിക്കണോ?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ആപ്പ് ഇനി നിങ്ങളുടെ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> എന്നതിലേക്ക് കണക്‌റ്റ് ചെയ്യില്ല"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"പരീക്ഷണം. ഓഡിയോ മെച്ചപ്പെടുത്തുന്നു."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"പരീക്ഷണം. ഓഡിയോ മെച്ചപ്പെടുത്തുന്നു."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ബാറ്ററി"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ബാറ്ററി ചാർജ് ചെയ്യുന്നു"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ജോടിയാക്കൽ മോഡിൽ വച്ച് വീണ്ടും കണക്റ്റ് ചെയ്യാൻ ശ്രമിക്കുക.\n\nഈ ഉപകരണം സമീപത്തല്ലെങ്കിൽ, നിങ്ങൾ ഒന്നും ചെയ്യേണ്ടതില്ല."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"ലൊക്കേഷൻ ഉപയോഗിച്ചുള്ള സമയമേഖല കണ്ടെത്തലിൽ മാറ്റങ്ങൾ അനുവദനീയമല്ല"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"നിങ്ങളുടെ ഉപകരണ ലൊക്കേഷൻ ലഭ്യമാണെങ്കിൽ, സമയമേഖല സജ്ജീകരിക്കാൻ അത് ഉപയോഗിച്ചേക്കാം"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"അറിയിപ്പുകൾ"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"പൊതുവായത്"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"നിങ്ങളുടെ സമയം സ്വയമേവ മാറുമ്പോൾ അറിയിപ്പ് നേടുക"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"സമയമേഖലയിലെ മാറ്റം"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"നിങ്ങളുടെ സമയമേഖല സ്വയമേവ അപ്‌ഡേറ്റ് ചെയ്യുമ്പോൾ അറിയിപ്പ് നേടുക"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"മൗസ് നീക്കുന്നതിന് അനുസരിച്ച് സ്‌ക്രീൻ തുടർച്ചയായി നീക്കുക"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"സ്‌ക്രീനിന്റെ മധ്യഭാഗത്ത് മൗസ് പോയിന്റ് ചെയ്‌ത് സ്‌ക്രീൻ നീക്കുക"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"മൗസ് സ്‌ക്രീനിന്റെ അരികുകളിൽ എത്തുമ്പോൾ സ്‌ക്രീൻ നീക്കുക"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ടൈപ്പ് ചെയ്യുന്നതിനൊപ്പം നീങ്ങുക"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"നിങ്ങൾ ടെെപ്പ് ചെയ്യുന്നതിനനുസരിച്ച് മാഗ്‌നിഫയർ ടെക്‌സ്‌റ്റിനെ പിന്തുടരുന്നു"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"കീബോർഡ് ഫോക്കസ് പിന്തുടരുക"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ടെക്‌സ്റ്റ് വലുപ്പം, വലിയ പ്രിന്റ്, വലിയ ഫോണ്ട്, വലിയ ടെക്‌സ്റ്റ്, കുറഞ്ഞ കാഴ്ച, ടെക്‌സ്റ്റ് കൂടുതൽ വലുതാക്കുക, ഫോണ്ട് വലുതാക്കൽ, ഫോണ്ടിന്റെ വലുപ്പം കൂട്ടൽ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"എപ്പോഴും ഓണായിരിക്കുന്ന ആമ്പിയന്റ് ഡിസ്പ്ലേ, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ടാഗ്, റീഡർ"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"കീബോർഡ്, ഹാപ്റ്റിക്‌സ്, വൈബ്രേറ്റ് ചെയ്യൽ, ടൈപ്പിംഗ്, ഫീഡ്ബാക്ക്"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ബാഹ്യ ഡിസ്പ്ലേ, കണക്റ്റ് ചെയ്‌ത ഡിസ്പ്ലേ, വിപുലീകരിച്ച ഡിസ്പ്ലേ, രണ്ടാമത്തെ ഡിസ്പ്ലേ, ബിൽറ്റ്-ഇൻ ഡിസ്പ്ലേ, ഡിസ്പ്ലേകൾ ക്രമീകരിക്കുക, മിറർ, ഡിസ്പ്ലേ വലുപ്പം, റൊട്ടേഷൻ, റെസല്യൂഷൻ, റീഫ്രഷ് തോത്"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"കാരറ്റ്, ടെക്സ്റ്റ് കാരറ്റ്, ടെക്സ്റ്റ് കഴ്‌സർ, കഴ്‌സർ, ബ്ലിങ്കിംഗ്, ബ്ലിങ്ക് ഇടവേള, ബ്ലിങ്ക് നിരക്ക്, ആനിമേഷൻ, ആനിമേഷൻ കുറയ്‌ക്കുക, ആനിമേഷൻ നീക്കം ചെയ്യുക"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ശബ്ദവും വൈബ്രേഷനും"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ഇല്ലാതാക്കുക"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"പേരുമാറ്റുക"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ഇല്ലാതാക്കുക"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" മോഡ് ഇല്ലാതാക്കണോ?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"എഡിറ്റ് ചെയുക"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"ഷെഡ്യൂളുകൾ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"ഷെഡ്യൂള്‍‌"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"ഹിയറിംഗ് ഡിവൈസ്"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"കാർ"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"മറ്റുള്ളവ"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"കാണുക"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ഇന്റർനെറ്റ് കണക്റ്റിവിറ്റി നൽകുന്ന എല്ലാ നെറ്റ്‌വർക്കുകൾക്കും ബാധകമായ നെറ്റ്‌വർക്ക് ബാൻഡ്‌വിഡ്‌ത് ഇൻഗ്രസ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക"</string>

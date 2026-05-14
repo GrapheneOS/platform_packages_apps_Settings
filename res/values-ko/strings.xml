@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"건너뛰기"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"이미 최대 개수의 얼굴을 추가했습니다."</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"얼굴을 추가할 수 없습니다."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"인터넷에 연결되어 있지 않습니다. 뒤로 돌아가서 인터넷에 연결하거나 나중에 설정에서 설정하세요."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"시작하려면 필수 업데이트를 다운로드할 수 있도록 인터넷에 연결되어 있는지 확인하세요. 나중에 설정에서 설정할 수도 있습니다."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"다시 시도"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"등록이 완료되지 않았습니다"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"확인"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"얼굴 파일 등록 제한 시간에 도달했습니다. 다시 시도하세요."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"연결 삭제"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"앱 연결을 해제할까요?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> 앱이 더 이상 <xliff:g id="DEVICE_NAME">%2$s</xliff:g>에 연결되지 않습니다."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"실험 단계이며 오디오 음질을 개선합니다."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"실험 단계이며 오디오 음질을 개선합니다."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"배터리"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"배터리, 충전 중"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> 기기를 페어링 모드로 설정하고 다시 연결을 시도하세요.\n\n기기가 근처에 없다면 아무런 조치도 취할 필요가 없습니다."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"위치 시간대 감지 변경이 허용되지 않습니다."</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"기기 위치를 사용할 수 있는 경우 시간대를 설정하는 데 기기 위치가 사용될 수도 있습니다."</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"알림"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"일반"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"시간이 자동으로 변경되면 알림을 받습니다."</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"시간대 변경"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"시간대가 자동으로 업데이트되면 알림을 받습니다."</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"마우스 움직임에 따라 계속 화면이 이동합니다."</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"마우스를 화면 중앙에 유지한 상태로 화면 움직이기"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"마우스로 화면 가장자리를 터치할 경우 화면 움직이기"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"입력 따라가기"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"텍스트를 입력하는 동안 돋보기가 같이 이동합니다."</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"키보드 포커스 따라가기"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"텍스트 크기, 큰 글자, 큰 글꼴, 큰 텍스트, 저시력, 텍스트 크게, 텍스트 확대, 글꼴 확대"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"화면 보호 모드 상시 사용 설정(AOD)"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, 태그, 리더"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"키보드, 햅틱, 진동, 입력, 피드백"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"외부 디스플레이, 연결된 디스플레이, 확장 디스플레이, 두 번째 디스플레이, 내장 디스플레이, 디스플레이 정렬, 미러링, 디스플레이 크기, 회전, 해상도, 화면 재생 빈도"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"캐럿, 텍스트 캐럿, 텍스트 커서, 커서, 깜박임, 깜박임 간격, 깜박임 속도, 애니메이션, 애니메이션 줄이기, 애니메이션 삭제"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"볼륨 및 진동"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"삭제"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"이름 변경"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"삭제"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\'<xliff:g id="MODE">%1$s</xliff:g>\' 모드를 삭제하시겠습니까?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"수정"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"예약"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"예약"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"청각 보조 기기"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"자동차"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"기타"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"워치"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"네트워크 다운로드 속도 제한"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"인터넷 연결을 제공하는 모든 네트워크에 적용할 네트워크 대역폭 인그레스 속도 제한을 설정합니다."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"네트워크 다운로드 속도 제한 설정"</string>

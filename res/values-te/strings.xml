@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"స్కిప్ చేయండి"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"మీరు గరిష్ట సంఖ్యలో ముఖాలను జోడించారు"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"మరిన్ని ముఖాలను జోడించడం సాధ్యపడదు"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"మీరు ఇంటర్నెట్‌కు కనెక్ట్ కాలేదు. వెనుకకు వెళ్లి ఇంటర్నెట్‌కు కనెక్ట్ చేయండి లేదా సెట్టింగ్‌లలోకి వెళ్లి దీన్ని తర్వాత ఎప్పుడైనా సెటప్ చేయండి."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"ప్రారంభించడానికి, అవసరమైన అప్‌డేట్‌ను డౌన్‌లోడ్ చేసుకోవడానికి మీరు ఇంటర్నెట్‌కు కనెక్ట్ అయ్యి ఉండేలా చూడండి. మీరు దీన్ని తర్వాత సెట్టింగ్‌లలో కూడా సెటప్ చేయవచ్చు."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"మళ్లీ ట్రై చేయండి"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"ఎన్‌రోల్‌మెంట్ పూర్తి కాలేదు"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"సరే"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"ముఖ నమోదు, సమయ పరిమితిని చేరుకుంది. మళ్లీ ట్రై చేయండి."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"అనుబంధాన్ని తీసివేయండి"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"యాప్‌ను డిస్‌కనెక్ట్ చేయాలా?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> యాప్ ఇకపై మీ <xliff:g id="DEVICE_NAME">%2$s</xliff:g>కు కనెక్ట్ అవ్వదు"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"ప్రయోగం. ఆడియో క్వాలిటీని బాగుచేస్తుంది."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ప్రయోగం. ఆడియో క్వాలిటీని బాగుచేస్తుంది."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"బ్యాటరీ"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"బ్యాటరీ, ఛార్జ్ అవుతోంది"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌ను పెయిరింగ్ మోడ్‌లో ఉంచి, మళ్లీ కనెక్ట్ చేయడానికి ట్రై చేయండి.\n\nఈ డివైజ్ సమీపంలో లేకపోతే, మీరు ఏమీ చేయనవసరం లేదు."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"లొకేషన్ టైమ్ జోన్ గుర్తింపు మార్పులు అనుమతించబడవు"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"మీ డివైజ్‌ లొకేషన్ అందుబాటులో ఉంటే గనుక, దాన్ని మీ టైమ్ జోన్‌ను సెట్ చేయడానికి ఉపయోగించే అవకాశం ఉంది"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"నోటిఫికేషన్‌లు"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"సాధారణం"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"మీ సమయం ఆటోమేటిక్‌గా మారినప్పుడు నోటిఫికేషన్ పొందండి"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"టైమ్ జోన్‌ మారినప్పుడు నోటిఫికేషన్"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"మీ టైమ్ జోన్ ఆటోమేటిక్‌గా అప్‌డేట్ అయినప్పుడు నోటిఫికేషన్ వస్తుంది"</string>
@@ -2133,7 +2135,7 @@
     <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"కీబోర్డ్ స్విచ్ కీని చూపండి"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ఇన్‌పుట్ ఫీల్డ్‌ను ఎంచుకున్నప్పుడు నావిగేషన్ బార్‌లో కీబోర్డ్ స్విచ్చర్ బటన్‌ను చూపడానికి అనుమతించండి"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"కీబోర్డ్ యాప్‌లు"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన భాష, యాప్ సెట్టింగ్‌లు"</string>
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన లాంగ్వేజ్ &amp; యాప్ సెట్టింగ్‌లు"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"అందుబాటులో ఉన్న కీబోర్డ్ యాప్‌లు"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"ఆప్షన్‌లు"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"మౌస్ కదలికతో పాటు నిరంతరంగా స్క్రీన్‌ను జరుపుతుంది"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"మౌస్‌ను స్క్రీన్ సెంటర్‌లో ఉంచి స్క్రీన్‌ను జరుపుతుంది"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"స్క్రీన్ అంచులను మౌస్ తాకినప్పుడు స్క్రీన్‌ను జరుపుతుంది"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"టైపింగ్ ప్రాధాన్యతను ఫాలో అవ్వండి"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"మీరు టైప్ చేస్తున్నప్పుడు మ్యాగ్నిఫయర్, టెక్స్ట్‌ను ఫాలో అవుతుంది"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"కీబోర్డ్ ఫోకస్‌ను ఫాలో అవ్వండి"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"టెక్స్ట్ సైజ్, పెద్ద ప్రింట్, పెద్ద ఫాంట్, పెద్ద టెక్స్ట్, తక్కువ విజన్, టెక్స్ట్‌ను పెద్దగా చేయి, ఫాంట్ పెద్దగా చేసేది, పెద్ద ఫాంట్"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ఎల్లప్పుడూ యాంబియెంట్ డిస్‌ప్లేలో, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, ట్యాగ్, రీడర్"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"కీబోర్డ్, స్పర్శ ప్రతిస్పందన టెక్నాలజీ, వైబ్రేట్, టైపింగ్, ఫీడ్‌బ్యాక్"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"బాహ్య డిస్‌ప్లే, కనెక్ట్ చేయబడిన డిస్‌ప్లే, విస్తరించిన డిస్‌ప్లే, రెండవ డిస్‌ప్లే, బిల్ట్-ఇన్ డిస్‌ప్లే, డిస్‌ప్లేలను అమర్చడం, మిర్రర్, డిస్‌ప్లే సైజ్, రొటేషన్, రిజల్యూషన్, రిఫ్రెష్ రేటు"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"కేరెట్, టెక్స్ట్ కేరెట్, టెక్స్ట్ కర్సర్, కర్సర్, బ్లింకింగ్, బ్లింక్ ఇంటర్‌వెల్, బ్లింక్ రేట్, యానిమేషన్, యానిమేషన్‌ను తగ్గించండి, యానిమేషన్‌ను తీసివేయండి"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"వాల్యూమ్, వైబ్రేషన్"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"తొలగించండి"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"పేరు మార్చండి"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"తొలగించండి"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" మోడ్‌ను తొలగించాలా?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ఎడిట్"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"షెడ్యూళ్లు"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"షెడ్యూల్"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"వినికిడి డివైజ్"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"కారు"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ఇతరం"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"వాచ్"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"నెట్‌వర్క్ డౌన్‌లోడ్ రేట్ పరిమితి"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"నెట్‌వర్క్ బ్యాండ్‌విడ్త్ యొక్క ఎంటర్‌ రేట్ లిమిట్‌ను కాన్ఫిగర్ చేయండి. ఇంటర్నెట్ కనెక్టివిటీని అందించే అన్ని నెట్‌వర్క్‌లకు ఈ పరిమితి వర్తిస్తుంది."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"నెట్‌వర్క్ డౌన్‌లోడ్ రేట్ పరిమితిని కాన్ఫిగర్ చేయండి"</string>

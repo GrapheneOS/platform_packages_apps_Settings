@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Jäta vahele"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Olete lisanud maksimaalse arvu nägusid"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Rohkem nägusid ei saa lisada"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Teil puudub internetiühendus. Minge tagasi ja looge ühendus internetiga või seadistage see hiljem seadetes."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Registreerimist ei lõpetatud"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Näo registreerimisaeg lõppes. Proovige uuesti."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Seo lahti"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Kas katkestada rakenduse ühendus?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Rakendus <xliff:g id="APP_NAME">%1$s</xliff:g> ei loo enam teie seadmega <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ühendust"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Katseline. Parandab helikvaliteeti."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Katseline. Parandab helikvaliteeti."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Aku"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Aku laadimine"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Aktiveerige seadmes <xliff:g id="DEVICE_NAME">%1$s</xliff:g> sidumisrežiim ja proovige uuesti ühendada.\n\nKui seade ei asu läheduses, ei pea te midagi tegema."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Asukohapõhise ajavööndi tuvastamise muudatused pole lubatud"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Kui teie seadme asukoht on saadaval, võidakse seda kasutada teie ajavööndi seadistamiseks"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Märguanded"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Saate märguande, kui teie kellaaeg automaatselt muutub."</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Ajavööndi muutus"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Saate ajavööndi automaatse värskendamise korral märguande"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Liiguta ekraanikuva pidevalt hiirekursori liikumise järgi"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Liiguta ekraanikuva, hoides hiirekursorit kuva keskel"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Liiguta ekraanikuva, kui hiirekursor puudutab kuva serva"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Järgnemine teksti sisestamisele"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Luup liigub teksti sisestamisel tekstiga kaasa"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Klaviatuuri fookuse jälgimine"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"teksti suurus, suur tekst, suur font, halb nähtavus, teksti suuremaks muutmine, fondi suurendaja, fondi suurendamine"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"alati sisse lülitatud taustakuva, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, kiip, lugeja"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"klaviatuur, värintagasiside, vibreerimine, sisestamine, tagasiside"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"väline ekraan, ühendatud ekraan, laiendatud ekraan, teine ekraan, sisseehitatud ekraan, ekraanide korraldamine, peegeldamine, kuvamissuurus, pööramine, eraldusvõime, värskendussagedus"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"sisestusmärk, tekstisisestusmärk, tekstikursor, kursor, vilkumine, vilkumisintervall, vilkumissagedus, animatsioon, animatsiooni vähendamine, animatsiooni eemaldamine"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Helitugevus ja vibreerimine"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Kustuta"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Nimeta ümber"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Kustuta"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Kas kustutada režiim „<xliff:g id="MODE">%1$s</xliff:g>“?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Muuda"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Ajakavad"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Ajakava"</string>
@@ -4450,13 +4461,13 @@
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Teine brauseriga seade"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Kasutage arvutit, tahvelarvutit või telefoni, mida usaldate."</string>
     <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Avage oma teises seadmes järgmisel kuval kuvatav URL."</string>
-    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Skannige seadmes QR-kood, mis kuvatakse teie teises seadmes."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Kasutage seda seadet ning skannige QR-kood, mis kuvatakse teie teises seadmes."</string>
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Kontrollige, kas teave mõlemal ekraanil on identne."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Olen valmis"</string>
-    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Veebiaadressi oma teise seadmega külastamine"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Külastage oma teise seadmega seda veebiaadressi"</string>
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Skannige oma teise seadmega see QR-kood või sisestage allpool olev veebiaadress. Järgige juhiseid ja naaske jätkamiseks siia."</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Kontrollige, kas olete õigel veebiaadressil."</string>
-    <string name="abt_verify_step3_title" msgid="8416263387112336330">"QR-koodi teises seadmes skannimine"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Skannige oma teises seadmes kuvatav QR-kood"</string>
     <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"See saadab teie seadme kordumatut teavet, mida nimetatakse identifikaatoriteks, teisele seadmele kinnitamiseks."</string>
     <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Teie seadme teabe saatmine…"</string>
     <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Selleks võib kuluda mõni hetk."</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Kuuldeseade"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Muu"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Võrgu allalaadimiskiiruse limiit"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Seadistage võrgu ribalaiuse kasutusmäära limiit, mis rakendatakse kõikidele võrkudele, mis võrguühendust pakuvad."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Seadistage võrgu allalaadimiskiiruse limiit"</string>

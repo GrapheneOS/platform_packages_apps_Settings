@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Salta"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Hai aggiunto il numero massimo di volti"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Impossibile aggiungere altri volti"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Il dispositivo non è connesso a internet. Torna indietro e connettiti a internet oppure configura questa opzione in un secondo momento nelle impostazioni."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Per iniziare e scaricare l\'aggiornamento richiesto, assicurati di essere connesso a internet. Potrai configurarlo anche in un secondo momento in Impostazioni."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Riprova"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Registrazione non completata"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Ok"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Hai raggiunto il tempo limite per la registrazione del volto. Riprova."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Rimuovi associazione"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Vuoi scollegare l\'app?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"L\'app <xliff:g id="APP_NAME">%1$s</xliff:g> non si collegherà più a <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Sperimentale. Migliora la qualità audio."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Sperimentale. Migliora la qualità audio."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batteria"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batteria, carica"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Attiva la modalità di accoppiamento di <xliff:g id="DEVICE_NAME">%1$s</xliff:g> e prova di nuovo a connetterti.\n\nSe questo dispositivo non si trova nelle vicinanze, non devi fare nulla."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Non sono consentite modifiche relative al rilevamento del fuso orario in base alla posizione"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Se la posizione del dispositivo è disponibile, potrebbe essere usata per impostare il fuso orario"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notifiche"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Generale"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Ricevi una notifica quando l\'ora cambia automaticamente"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Cambio del fuso orario"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Ricevi una notifica quando il tuo fuso orario viene aggiornato automaticamente"</string>
@@ -2131,7 +2133,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Impostazioni"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Lingua"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Mostra il tasto per cambiare la tastiera"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Consenti la visualizzazione del tasto selettore di tastiera nella barra di navigazione quando viene selezionato un campo di immissione"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Visualizza il tasto per cambiare tastiera nella barra di navigazione quando viene selezionato un campo di immissione"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"App per tastiera"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Impostazioni della lingua e delle app per <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -2334,7 +2336,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"Layout"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"Dizionario personale"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"Dizionario personale per il lavoro"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Aggiungi le parole da usare in app quali Controllo ortografico"</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Aggiungi le parole da usare in app come Controllo ortografico"</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"Aggiungi"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"Aggiungi al dizionario"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"Frase"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Sposta lo schermo in base al movimento del cursore del mouse"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Sposta lo schermo tenendo il cursore del mouse al centro"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Sposta lo schermo quando il cursore del mouse ne tocca i bordi"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Segui la digitazione"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"La lente d\'ingrandimento segue il testo mentre digiti"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Segui selezione della tastiera"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"dimensioni del testo, stampa grande, carattere grande, testo grande, ipovedente, ingrandimento del testo, ingranditore di carattere, ingrandimento di carattere"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"display Ambient sempre acceso, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, lettore"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"tastiera, feedback aptico, vibrazione, digitazione, feedback"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"display esterno, display connesso, display esteso, secondo display, display integrato, disposizione display, mirroring, dimensioni display, rotazione, risoluzione, frequenza di aggiornamento"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"puntatore, puntatore del testo, cursore del testo, cursore, intermittente, intervallo di intermittenza, velocità di intermittenza, animazione, riduci animazione, rimuovi animazione"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume e vibrazione"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Elimina"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Rinomina"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Elimina"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Eliminare la modalità \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Modifica"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Pianificazioni"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Pianificazione"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Protesi uditiva"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Altro"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Smartwatch"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limite di velocità di download della rete"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configura il limite di velocità in entrata della larghezza di banda della rete applicato a tutte le reti che forniscono una connessione a internet"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configura il limite di velocità di download della rete"</string>

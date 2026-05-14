@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Praleisti"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Pridėjote maksimalų skaičių veidų"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Negalima pridėti daugiau veidų"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Nesate prisijungę prie interneto. Grįžkite ir prisijunkite prie interneto arba nustatykite tai vėliau nustatymuose."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Įsitikinkite, jog esate prisijungęs prie interneto, kad galėtumėte atsisiųsti reikiamą naujinį. Be to, galite tai nustatyti vėliau nustatymų skiltyje."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Bandyti dar kartą"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Registracija neužbaigta"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Gerai"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Pasiektas veido registracijos laiko apribojimas. Bandykite dar kartą."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Pašalinti susiejimą"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Atjungti programą?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Programa „<xliff:g id="APP_NAME">%1$s</xliff:g>“ nebeprisijungs prie „<xliff:g id="DEVICE_NAME">%2$s</xliff:g>“"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Eksperiment. funkc. Gerina garso kokybę."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Eksperiment. funkc. Gerina garso kokybę."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Akumuliatorius"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Akumuliatorius, įkraunama"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Įjunkite „<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“ susiejimo režimą ir bandykite prisijungti dar kartą.\n\nJei šio įrenginio nėra netoliese, nieko daryti nereikia."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Vietovės laiko juostos nustatymo pakeitimai neleidžiami"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Jei įrenginio vietovė pasiekiama, ji gali būti naudojama laiko juostai nustatyti"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Pranešimai"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Bendrieji"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Gaukite pranešimą, kai laikas pasikeičia automatiškai"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Laiko juostos keitimas"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Gaukite pranešimą, kai laiko juosta atnaujinama automatiškai"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Perkelti ekraną nepertraukiamai judinant pelę"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Perkelti ekraną paliekant pelę ekrano centre"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Perkelti ekraną pelei pasiekus ekrano kraštus"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Vedamo teksto atitikimas"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Didintuvas automatiškai atitinka vedamą tekstą"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Rodyti klaviatūra suaktyvintą elementą"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"teksto dydis, didelis spaudinys, didelis šriftas, didelis tekstas, sutrikusio regėjimo asmuo, padaryti tekstą didesnį, šrifto didinimo priemonė, šrifto padidinimas"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"visada įjungta ekrano užsklanda, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, žyma, skaitytuvas"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"klaviatūra, lietimo technologija, vibruoti, rašymas, atsiliepimai"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"išorinis ekranas, prijungtas ekranas, išplėstas ekranas, antrasis ekranas, įtaisytas ekranas, išdėstyti ekranus, dubliuoti, pateikties dydis, pasukimas, skyra, kadrų dažnis"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"žymeklis, teksto žymeklis, teksto žymeklis, žymeklis, mirksėjimas, mirksėjimo intervalas, mirksėjimo dažnis, animacija, sumažinti animaciją, pašalinti animaciją"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Garsumas ir vibravimas"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Ištrinti"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Pervardyti"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Ištrinti"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Ištrinti režimą „<xliff:g id="MODE">%1$s</xliff:g>“?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Redaguoti"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Tvarkaraščiai"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Tvarkaraštis"</string>
@@ -4431,8 +4439,7 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"„Play Protect“ sertifikatas"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikuota"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nesertifikuota"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (3825347879593203251) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Šis įrenginys išlaikė „Android“ suderinamumo testavimą ir jame galima saugiai vykdyti programas iš „Google“ ir „Google Play“ parduotuvės."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Šis įrenginys neatitiko „Android“ suderinamumo bandymo ir gali būti nesaugus."</string>
     <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Versijos paplitimas"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plačiai platinama"</string>
@@ -4464,18 +4471,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Patvirtinimo procesas baigtas"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Palyginkite toliau pateiktą įrenginio informaciją su informacija kitame įrenginyje, kad įsitikintumėte, jog ji atitinka."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Jei informacija abiejuose įrenginiuose nesutampa, šiame įrenginyje gali būti naudojama nesaugi „Android“ versija, kelianti saugos pavojų."</string>
-    <!-- no translation found for abt_error_dialog_title (3236488704251818081) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_generation_failed (8351463833041326229) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_attestation_validation_failed (5912373780617471427) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (2421544505752351665) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_server_error (3406256020825637463) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_vbmeta_digest_null (3919042990736083391) -->
-    <skip />
+    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Klaida"</string>
+    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Nepavyko sugeneruoti patvirtinimo sertifikato."</string>
+    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Nepavyko patvirtinti patvirtinimo sertifikato."</string>
+    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Nepavyko gauti informacijos iš tinklo. Patikrinkite interneto ryšį ir bandykite dar kartą."</string>
+    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Serveris pateikė netikėtą atsaką. Vėliau bandykite dar kartą."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Nepavyko gauti šio įrenginio patvirtinto operacinės sistemos paleidimo maišos. Susisiekite su įrenginio gamintoju, kad gautumėte pagalbos."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šį darbo profilį tvarko:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Tvarkoma naudojant „<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>“"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atidaryti pagal numatyt. nustatymus"</string>
@@ -5898,6 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Klausos įrenginys"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automobilis"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Kita"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Laikrodis"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Tinklo atsisiuntimo rodiklio apribojimas"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigūruokite tinklo pralaidumo įvesties rodiklio apribojimą, kuris taikomas visiems tinklams, teikiantiems interneto ryšį."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigūruokite tinklo atsisiuntimo rodiklio apribojimą"</string>

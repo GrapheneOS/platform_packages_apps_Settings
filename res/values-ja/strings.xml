@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"スキップ"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"追加された顔の数が上限に達しました"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"これ以上、顔を追加できません"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"インターネットに接続していません。戻ってインターネットに接続するか、設定で後から設定してください。"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"まず、必要なアップデートをダウンロードできるよう、インターネットに接続していることを確認してください。後で [設定] からセットアップすることもできます。"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"再試行"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"登録を完了できませんでした"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"顔の登録がタイムアウトになりました。もう一度お試しください。"</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"関連付けを削除"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"アプリの接続を解除しますか？"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> アプリは <xliff:g id="DEVICE_NAME">%2$s</xliff:g> に接続できなくなります。"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"試験運用中。音声の品質が向上します。"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"試験運用中。音声の品質が向上します。"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"バッテリー"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"バッテリー、充電中"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> をペア設定モードにし、再度接続してみてください。\n\nこのデバイスが近くにない場合は、何もする必要はありません。"</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"位置情報によるタイムゾーン検出は変更できません"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"デバイスの位置情報が ON の場合、タイムゾーンの設定に活用します"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"通知"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"全般"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"時刻が自動的に変更されたときに通知を受け取ります"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"タイムゾーンの変更"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"タイムゾーンが自動的に更新されたときに通知を受け取ります"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"マウスの動きに合わせて画面を移動する"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"マウスを画面の中央に固定して画面を移動する"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"マウスが画面の端に触れたときに画面を移動する"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"テキストの入力に従う"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"文字の入力にあわせて拡大鏡が移動します"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"キーボード フォーカスに合わせる"</string>
@@ -3859,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"削除"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"名前を変更"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"削除"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"「<xliff:g id="MODE">%1$s</xliff:g>」を削除しますか？"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"編集"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"スケジュール"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"スケジュール"</string>
@@ -5888,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"補聴器"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"車"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"その他"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"スマートウォッチ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ネットワーク ダウンロード速度制限"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"インターネット接続を提供するすべてのネットワークに対して、受信速度を制限します。"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ネットワーク ダウンロード速度制限の設定"</string>

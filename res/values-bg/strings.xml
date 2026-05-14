@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Пропускане"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Добавихте максималния брой лица"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Не могат да се добавят още лица"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Не сте свързани с интернет. Върнете се назад и се свържете с интернет или настройте това по-късно от настройките."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"За да започнете, уверете се, че имате връзка с интернет, така че да можете да изтеглите необходимата актуализация. Имате възможност също да настроите функцията по-късно от настройките."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Нов опит"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Регистрирането не бе завършено"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Времевото ограничение за регистриране на лице бе достигнато. Опитайте отново."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Премахване на свързването"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Да се прекрати ли връзката с приложението?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> вече няма да се свързва с устройството ви <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Експериментално. За по-качествен звук."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Експериментално. За по-качествен звук."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Батерия"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Батерия, зарежда се"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Активирайте режима на сдвояване на <xliff:g id="DEVICE_NAME">%1$s</xliff:g> и опитайте отново да установите връзка.\n\nАко това устройство не е в близост, не е нужно да правите нищо."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Не се разрешават промени в установяването на часовата зона чрез местоположението"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Ако местоположението на устройството ви е налице, то може да се използва за задаване на часовата ви зона"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Известия"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Общи"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Получавайте известия, когато часът ви се промени автоматично"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Промяна на часовата зона"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Получаване на известие, когато часовата ви зона бъде актуализирана автоматично"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Непрекъснато преместване на екрана съгласно движенията на мишката"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Преместване на екрана и задържане на мишката в центъра му"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Преместване на екрана, когато мишката докосне краищата му"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Следване на въвеждането"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Лупата следва текста, докато въвеждате"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Следване на фокуса на клавиатурата"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"размер на текста, едър шрифт, голям шрифт, големи знаци, слабо зрение, уголемяване на знаците, инструмент за уголемяване на шрифта, уголемяване на шрифта"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"винаги включен фонов дисплей, дисплей, открояващ важни неща"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, маркер, четец"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"клавиатура, осезателна обратна връзка, вибриране, въвеждане, обратна връзка"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"външен екран, свързан екран, разширен екран, втори екран, вграден екран, подреждане на екраните, дублиране, екранен размер, завъртане, разделителна способност, честота на опресняване"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"курсор, текст курсор, текст, курсор, курсор, мигане, интервал на мигане, честота на мигане, анимация, намаляване на анимацията, премахване на анимацията"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Сила на звука и вибриране"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Изтриване"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Преименуване"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Изтриване"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Да се изтрие ли режимът „<xliff:g id="MODE">%1$s</xliff:g>“?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Редактиране"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Графици"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"График"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Слухов апарат"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобил"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Друго"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Часовник"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ограничение за мрежата за скоростта при изтегляне"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Конфигуриране на ограничението за скорост на мрежовата пропускателна способност за входящи данни, което се прилага за всички мрежи, осигуряващи връзка с интернет."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Конфигуриране на ограничението за мрежата за скоростта при изтегляне"</string>

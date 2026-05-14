@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Omet"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Has afegit el nombre màxim de cares"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"No es poden afegir més cares"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"No tens connexió a Internet. Torna enrere i connecta\'t a Internet, o bé ajusta-ho més tard a la configuració."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Per començar, assegura\'t que tinguis connexió a Internet per poder baixar l\'actualització necessària. També pots configurar-ho més tard a Configuració."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Torna-ho a provar"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"No s\'ha completat el registre"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"D\'ACORD"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"S\'ha esgotat el temps d\'espera per registrar la cara. Torna-ho a provar."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Suprimeix l\'associació"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Vols desconnectar l\'aplicació?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"L\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> deixarà de connectar-se a <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Experimental. Millora la qualitat d\'àudio."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Experimental. Millora la qualitat d\'àudio."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Bateria"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Bateria, s\'està carregant"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Posa el dispositiu <xliff:g id="DEVICE_NAME">%1$s</xliff:g> en mode de vinculació i prova de connectar-te de nou.\n\nSi aquest dispositiu no és a prop, no cal que facis res."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"No es permeten canvis en la detecció de la zona horària de la ubicació"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Si la ubicació del dispositiu està disponible, pot ser que s\'utilitzi per definir la teva zona horària"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notificacions"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"General"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Rep una notificació quan l\'hora canviï automàticament"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Canvi de zona horària"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Rep una notificació quan la teva zona horària s\'actualitzi automàticament"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Mou la pantalla contínuament mentre es mou el ratolí"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Mou la pantalla i mantén el ratolí al centre"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Mou la pantalla quan el ratolí toqui les vores de la pantalla"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Segueix l\'escriptura"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"La lupa segueix el text a mesura que escrius"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Segueix el focus del teclat"</string>
@@ -3772,8 +3780,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"mida del text, impressió gran, lletra gran, text gran, poca visió, fer el text més gran, ampliador de font, ampliació de font"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"pantalla ambient sempre activa, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, etiqueta, lector"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"teclat, tecnologia hàptica, vibrar, escriure, comentaris"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"pantalla externa, pantalla connectada, pantalla ampliada, segona pantalla, pantalla integrada, organitzar pantalles, duplicar, mida de visualització, rotació, resolució, freqüència d\'actualització"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"cursor de text, cursor, parpelleig, interval de parpelleig, freqüència de parpelleig, animació, reduir l\'animació, suprimir l\'animació"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volum i vibració"</string>
@@ -3862,7 +3869,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Suprimeix"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Canvia el nom"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Suprimeix"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Vols suprimir el mode <xliff:g id="MODE">%1$s</xliff:g>?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Edita"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Programacions"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Programació"</string>
@@ -5891,6 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Audiòfon"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Cotxe"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Altres"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Rellotge"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límit de velocitat de baixada de la xarxa"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configura el límit de velocitat d\'entrada de l\'amplada de banda de la xarxa que s\'aplica a totes les xarxes que proporcionen connexió a Internet"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configura el límit de velocitat de baixada de la xarxa"</string>

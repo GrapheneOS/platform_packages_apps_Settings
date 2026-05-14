@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Прапусціць"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Вы дадалі максімальную колькасць твараў"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Не ўдалося дадаць больш твараў"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Няма падключэння да інтэрнэту. Вярніцеся назад і падключыцеся да інтэрнэту або задайце параметры гэтай функцыі пазней у наладах."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Рэгістрацыя не завершана"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ОК"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Час рэгістрацыі твару скончыўся. Паспрабуйце яшчэ раз."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Выдаліць сувязь"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Адключыць праграму?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Праграма \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" больш не будзе падключацца да прылады \"<xliff:g id="DEVICE_NAME">%2$s</xliff:g>\""</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Эксперыментальнае. Паляпшае якасць аўдыя."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Эксперыментальнае. Паляпшае якасць аўдыя."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Акумулятар"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Ідзе зарадка акумулятара"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Уключыце на прыладзе \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" рэжым спалучэння і паўтарыце спробу падключэння.\n\nКалі гэта прылада не знаходзіцца паблізу, вам нічога не трэба рабіць."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Не дазволена змяняць вызначэнне часавага пояса месцазнаходжання"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Калі на прыладзе ўключана вызначэнне месцазнаходжання, яно можа выкарыстоўвацца для наладжвання часавага пояса"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Апавяшчэнні"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Атрымліваць апавяшчэнні пра аўтаматычнае змяненне часу"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Змяненне часавага пояса"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Атрымліваць апавяшчэнне пры аўтаматычным змяненні вашага часавага пояса"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Пастаянна перамяшчаць экран услед за ўказальнікам мышы"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Перамяшчаць экран, трымаючы ўказальнік мышы ў цэнтры экрана"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Перамяшчаць экран, калі ўказальнік мышы даходзіць да мяжы экрана"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Адсочваць увод тэксту"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Экранная лупа павялічвае тэкст, які вы ўводзіце"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Перамяшчацца следам за фокусам клавіятуры"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"памер тэксту, вялікі шрыфт, буйны шрыфт, павялічаны тэкст, слабы зрок, павялічыць тэкст, праграма для павелічэння шрыфту, павелічэнне шрыфту"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"заўсёды ўключаная экранная застаўка"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, цэтлік, тэрмінал"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"клавіятура, тактыльны водгук, вібрацыя, увод тэксту, водгук"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"знешні дысплэй, падключаны дысплэй, дадатковы дысплэй, другі дысплэй, убудаваны дысплэй, упарадкаваць дысплэі, дубліраваць, памер элементаў, паварот, раздзяляльнасць, частата абнаўлення"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"курсор, тэкставы курсор, міргаць, інтэрвал міргання, частата міргання, анімацыя, паменшыць анімацыю, выдаліць анімацыю"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Гучнасць і вібрацыя"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Выдаліць"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Перайменаваць"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Выдаліць"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Выдаліць рэжым \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Змяніць"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Расклады"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Расклад"</string>
@@ -5891,6 +5902,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Слыхавы апарат"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Аўтамабіль"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Іншае"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Абмежаванне хуткасці спампоўвання праз сетку"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Наладзьце абмежаванне ўваходнай паласы прапускання для ўсіх сетак, якія забяспечваюць падключэнне да інтэрнэту."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Наладзьце абмежаванне хуткасці спампоўвання праз сетку"</string>

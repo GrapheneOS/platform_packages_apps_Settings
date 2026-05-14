@@ -366,7 +366,7 @@
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> μετά το χρονικό όριο"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Αμέσως μετά το χρονικό όριο, εκτός από τις περιπτώσεις όπου διατηρείται ξεκλειδωμένη από το <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> μετά το χρονικό όριο, εκτός από τις περιπτώσεις όπου διατηρείται ξεκλειδωμένη από την <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
-    <string name="owner_info_settings_title" msgid="3555626140700093017">"Προσθ. κειμ. σε οθόνη κλειδ."</string>
+    <string name="owner_info_settings_title" msgid="3555626140700093017">"Προσθήκη κειμένου σε οθόνη κλειδώματος"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Κανένα"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Π.χ. Το Android του Μάκη."</string>
     <string name="location_settings_title" msgid="8375074508036087178">"Τοποθεσία"</string>
@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Παράβλεψη"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Έχετε προσθέσει τον μέγιστο αριθμό προσώπων"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Δεν είναι δυνατή η προσθήκη περισσότερων προσώπων"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Δεν είστε συνδεδεμένοι στο διαδίκτυο. Επιστρέψτε και συνδεθείτε στο διαδίκτυο ή ρυθμίστε αυτή την επιλογή αργότερα στις ρυθμίσεις."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Η εγγραφή δεν ολοκληρώθηκε"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ΟΚ"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Λήξη χρονικού ορίου εγγραφής προσώπου. Δοκιμάστε ξανά."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Κατάργηση συσχέτισης"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Αποσύνδεση εφαρμογής;"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Η εφαρμογή <xliff:g id="APP_NAME">%1$s</xliff:g> δεν θα συνδέεται πλέον στη συσκευή <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Πειραματικό. Βελτιώνει την ποιότ. ήχου."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Πειραματικό. Βελτιώνει την ποιότ. ήχου."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Μπαταρία"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Μπαταρία, φόρτιση"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Θέστε τη συσκευή <xliff:g id="DEVICE_NAME">%1$s</xliff:g> σε λειτουργία σύζευξης και δοκιμάστε να συνδεθείτε ξανά.\n\nΑν αυτή η συσκευή δεν βρίσκεται σε κοντινή απόσταση, δεν χρειάζεται να κάνετε τίποτα."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Δεν επιτρέπονται αλλαγές στον εντοπισμό ζώνης ώρας τοποθεσίας"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Εάν η τοποθεσία της συσκευής σας είναι διαθέσιμη, μπορεί να χρησιμοποιηθεί για τον ορισμό της ζώνης ώρας"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Ειδοποιήσεις"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Λάβετε ειδοποίηση όταν η ώρα αλλάζει αυτόματα"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Αλλαγή ζώνης ώρας"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Λήψη ειδοποίησης κάθε φορά που ενημερώνεται αυτόματα η ζώνη ώρας"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Συνεχής μετακίνηση της οθόνης καθώς κινείται το ποντίκι"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Μετακίνηση της οθόνης διατηρώντας το ποντίκι στο κέντρο της οθόνης"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Μετακίνηση της οθόνης όταν το ποντίκι αγγίζει τις άκρες της οθόνης"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Ακολούθηση πληκτρολόγησης"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Η μεγέθυνση ακολουθεί το κείμενο καθώς πληκτρολογείτε"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Ακολουθήστε την εστίαση πληκτρολογίου"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"μέγεθος οθόνης, μεγάλη εκτύπωση, μεγάλη γραμματοσειρά, μεγάλο κείμενο, χαμηλή όραση, αύξηση μεγέθους κειμένου, εργαλείο αύξησης μεγέθους γραμματοσειράς, αύξηση μεγέθους γραμματοσειράς"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"πάντα ενεργή οθόνη ambient, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"εκπ, ετικέτα, αναγνώστης"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"πληκτρολόγιο, απτική λειτουργία, δόνηση, πληκτρολόγηση, ανάδραση"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"εξωτερική οθόνη, συνδεδεμένη οθόνη, διευρυμένη οθόνη, δεύτερη οθόνη, ενσωματωμένη οθόνη, διαρρύθμιση οθονών, κατοπτρισμός, μέγεθος προβολής, περιστροφή, ανάλυση, ρυθμός ανανέωσης"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"σύμβολο προσθήκης, σύμβολο προσθήκης κειμένου, δείκτης κειμένου, δείκτης, αναβόσβημα, διάστημα αναβοσβήματος, ρυθμός αναβοσβήματος, κινούμενη εικόνα, μείωση κινούμενης εικόνας, κατάργηση κινούμενης εικόνας"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Ένταση ήχου και δόνηση"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Διαγραφή"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Μετονομασία"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Διαγραφή"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Διαγραφή λειτουργίας <xliff:g id="MODE">%1$s</xliff:g>;"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Επεξεργασία"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Προγράμματα"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Πρόγραμμα"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Συσκευή ακοής"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Αυτοκίνητο"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Άλλο"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Όριο ρυθμού λήψης δικτύου"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Διαμορφώστε το όριο του ρυθμού εισόδου εύρους ζώνης του δικτύου που εφαρμόζεται σε όλα τα δίκτυα που παρέχουν συνδεσιμότητα στο διαδίκτυο."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Διαμόρφωση ορίου ρυθμού λήψης δικτύου"</string>

@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Slaan oor"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Jy het die maksimum aantal gesigte bygevoeg"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Kan nie meer gesigte byvoeg nie"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Jy is nie aan die internet verbind nie. Gaan terug en verbind aan die internet, of stel dit later in instellings op."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Inskrywing is nie voltooi nie"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Tydlimiet vir gesiginskrywing is bereik. Probeer weer."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Verwyder assosiasie"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Ontkoppel app?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g>-app sal nie meer aan jou <xliff:g id="DEVICE_NAME">%2$s</xliff:g> koppel nie"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Eksperimenteel. Verbeter oudiogehalte."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Eksperimenteel. Verbeter oudiogehalte."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Battery"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Battery laai tans"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Sit die <xliff:g id="DEVICE_NAME">%1$s</xliff:g> in saambindmodus en probeer weer om te verbind.\n\nAs hierdie toestel nie naby is nie, hoef jy niks te doen nie."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Veranderings aan liggingtydsonebespeuring word nie toegelaat nie"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"As jou toestel se ligging beskikbaar is, kan dit gebruik word om jou tydsone te stel"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Kennisgewings"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Word in kennis gestel wanneer jou tyd outomaties verander"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Tydsoneverandering"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Ontvang ’n kennisgewing wanneer jou tydsone outomaties opgedateer word"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Beweeg skerm aanhoudend wanneer muis beweeg"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Beweeg skerm maar hou muis in die middel van die skerm"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Beweeg skerm wanneer muis aan kante van skerm raak"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Volg tikaksie"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Die vergrootglas volg teks terwyl jy tik"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Volg sleutelbordfokus"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"teksgrootte, grootdruk, groot lettertipe, groot teks, swak sig, maak teks groter, teksvergroter, lettertipevergroting"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"altyd-aan-stemmingsaansig, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, merker, leser"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"sleutelbord, tasbare terugvoer, vibreer, tik, terugvoer"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"eksterne skerm, gekoppelde skerm, uitgebreide skerm, tweede skerm, ingeboude skerm, organiseer skerms, weerspieël, skermgrootte, rotasie, resolusie, herlaaitempo"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"inlasteken, teksinlasteken, teksskermpyltjie, skermpyltjie, flitsing, flitsinterval, flitstempo, animasie, verminder animasie, verwyder animasie"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume en vibrasie"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Vee uit"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Hernoem"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Vee uit"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Vee “<xliff:g id="MODE">%1$s</xliff:g>”-modus uit?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Wysig"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Skedules"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Skedule"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Gehoortoestel"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Motor"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Ander"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Netwerkaflaaikoerslimiet"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Stel netwerkbandwydte se binnedringingkoerslimiet op wat op alle netwerke wat \'n internetverbinding verskaf, toegepas word."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Stel netwerkaflaaikoerslimiet op"</string>

@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"මඟ හරින්න"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"ඔබ මුහුණු උපරිම සංඛ්‍යාව එක් කර ඇත"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"තවත් මුහුණු එක් කළ නොහැකිය"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"ඔබ අන්තර්ජාලයට සම්බන්ධ වී නැත. ආපසු ගොස් අන්තර්ජාලයට සම්බන්ධ වන්න, නැතහොත් මෙය පසුව සැකසීම් තුළ පිහිටුවන්න."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"බඳවා ගැනීම අවසන් නොකරන ලදී"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"හරි"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"මුහුණු බඳවා ගැනීමේ කාල සීමාව ළඟා විය. නැවත උත්සාහ කරන්න."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"සම්බන්ධය ඉවත් කරන්න"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"යෙදුම විසන්ධි කරන්නද?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> යෙදුම තවදුරටත් ඔබගේ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> වෙත සම්බන්ධ නොවනු ඇත"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"පරීක්ෂණාත්මක. ශ්‍රව්‍ය ගුණත්ව දියුණු කරයි."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"පරීක්ෂණාත්මක. ශ්‍රව්‍ය ගුණත්ව දියුණු කරයි."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"බැටරිය"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"බැටරිය, ආරෝපණය වේ"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> යුගල කිරීමේ ප්‍රකාරයට දමා නැවත සම්බන්ධ කිරීමට උත්සාහ කරන්න.\n\nමෙම උපාංගය අසල නොමැති නම්, ඔබට කිසිවක් කිරීමට අවශ්‍ය නැත."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"ස්ථාන වේලා කලාපය අනාවරණය කර ගැනීමේ වෙනස් කිරීම් ඉඩ නොදේ"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"ඔබේ උපාංග ස්ථානය තිබේ නම්, එය ඔබේ වේලා කලාපය සැකසීමට භාවිතා කළ හැක"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"දැනුම්දීම්"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"ඔබේ වේලාව ස්වයංක්‍රීයව වෙනස් වන විට දැනුවත් වන්න"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"වේලා කලාප වෙනස"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"ඔබේ වේලා කලාපය ස්වයංක්‍රීයව යාවත්කාලීන වූ විට දැනුම්දීමක් ලබා ගන්න"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"මූසිකය ගෙන යන විට අඛණ්ඩව තිරය ගෙන යන්න"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"තිරය මධ්‍යයේ මූසිකය තබාගෙන තිරය ගෙන යන්න"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"මූසිකය තිරයේ දාර ස්පර්ශ කරන විට තිරය ගෙන යන්න"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ටයිප් කිරීම අනුගමනය කරන්න"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"විශාලනය ඔබ ටයිප් කරන විට පෙළ අනුගමනය කරයි"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"යතුරුපුවරු අවධානය අනුගමනය කරන්න"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"පෙළ ප්‍රමාණය, විශාල මුද්‍රණය, විශාල අකුරු, විශාල පෙළ, අඩු දෘශ්‍යතාව, පෙළ වඩා විශාල කරන්න, අකුරු වඩා විශාල කරන්න, අකුරු විශාල කිරීම"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"හැම විට ම ක්‍රියාත්මක හාත්පස සංදර්ශකය, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC ලේබලය, කියවනය"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"යතුරු පුවරුව, ස්පර්ශ, කම්පනය, ටයිප් කිරීම, ප්‍රතිපෝෂණ"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"බාහිර සංදර්ශකය, සම්බන්ධිත සංදර්ශකය, දිගු කළ සංදර්ශකය, දෙවන සංදර්ශකය, ආවේණික සංදර්ශකය, සංදර්ශක සැකසීම, දර්පණය, සංදර්ශක තරම, කරකැවීම, විභේදනය, නැවුම් කිරීමේ අනුපාතය"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"කැරට්, පෙළ කැරට්, පෙළ කර්සරය, කර්සරය, දැල්වීම, දැල්වීම් පරතරය, දැල්වීම් අනුපාතය, සජීවීකරණය, සජීවීකරණය අඩු කිරීම, සජීවීකරණය ඉවත් කිරීම"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"හඬ පරිමාව සහ කම්පනය"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"මකන්න"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"යළි නම් කරන්න"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"මකන්න"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" ප්‍රකාරය මකන්න ද?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"සංස්කරණය කරන්න"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"කාල සටහන්"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"කාල සටහන"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"ශ්‍රවණ උපාංගය"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"මෝටර් රථය"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"වෙනත්"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ජාල බාගැනීම් අනුපාත සීමාව"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"අන්තර්ජාල සබැඳුම සපයන සියලු ජාල සඳහා යෙදෙන ජාල කලාප පළල ඇතුළු වීමේ අනුපාත සීමාව වින්‍යාස කරන්න."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ජාල බාගැනීම් අනුපාත සීමාව වින්‍යාස කරන්න"</string>

@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Omitir"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Engadiches o número máximo de caras"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Non se poden engadir máis caras"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Non tes conexión a Internet. Volve atrás e conéctate a Internet, ou configura esta opción máis tarde na configuración."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Para comezar, asegúrate de ter conexión a Internet para poder descargar a actualización necesaria. Tamén podes definir os axustes máis tarde en Configuración."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Tentar de novo"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Non se completou o rexistro"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Aceptar"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Esgotouse o tempo de espera do rexistro da cara. Téntao de novo."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Quitar asociación"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Queres desconectar a aplicación?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"A aplicación <xliff:g id="APP_NAME">%1$s</xliff:g> deixará de conectarse ao teu dispositivo (<xliff:g id="DEVICE_NAME">%2$s</xliff:g>)"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Experimental. Mellor calidade de audio."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Experimental. Mellor calidade de audio."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batería"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batería cargando"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Activa o modo de vinculación do dispositivo (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>) e proba a conectalo de novo.\n\nSe non está preto, non fai falla que fagas nada."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Non está permitido modificar a detección do fuso horario da localización"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Se está dispoñible a localización do dispositivo, pode usarse para definir o teu fuso horario"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notificacións"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Xeral"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Recibe unha notificación cando cambie a hora automaticamente"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Cambio de fuso horario"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Recibe unha notificación cando se actualice automaticamente o fuso horario"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Mover pantalla de maneira continua a medida que se mova o rato"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Mover pantalla de tal xeito que o rato se manteña no centro"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Mover pantalla cando o rato toque os bordos"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Seguir escritura"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"A lupa segue o texto a medida que escribes"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Seguir foco do teclado"</string>
@@ -3772,8 +3780,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"tamaño do texto, letra grande, tipo de letra grande, texto grande, visión reducida, agrandar texto, función para aumentar o tamaño da letra, aumento do tamaño da letra"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"pantalla en suspensión sempre acendida, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, etiqueta, lector"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"teclado, tecnoloxía háptica, vibrar, escribir, comentarios"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"pantalla externa, pantalla conectada, pantalla ampliada, segunda pantalla, pantalla integrada, organizar pantallas, replicar, tamaño da pantalla, rotación, resolución, frecuencia de actualización"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"cursor, cursor de texto, pestanexo, intervalo de escintileo, velocidade de escintileo, animación, reducir animación, quitar animación"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume e vibración"</string>
@@ -3862,7 +3869,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Eliminar"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Cambiar de nome"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Eliminar"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Queres eliminar o modo <xliff:g id="MODE">%1$s</xliff:g>?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Editar"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Planificacións"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Planificación"</string>
@@ -5891,6 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Dispositivo auditivo"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Coche"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Outro"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Reloxo"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límite de velocidade de descarga da rede"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configura o límite de velocidade de entrada da largura de banda da rede, que se aplica a todas as redes que fornecen conectividade a Internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configurar o límite de velocidade de descarga da rede"</string>

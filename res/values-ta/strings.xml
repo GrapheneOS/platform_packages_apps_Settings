@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"தவிர்"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"அனுமதிக்கப்பட்ட அதிகபட்ச முகங்களைச் சேர்த்துவிட்டீர்கள்"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"இனி முகங்களைச் சேர்க்க இயலாது"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"இணைய இணைப்பு இல்லை. பின்சென்று இணையத்துடன் இணைக்கலாம் அல்லது அமைப்புகளில் பிறகு இதை அமைக்கலாம்."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"பதிவுசெய்தல் நிறைவடையவில்லை"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"சரி"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"முகத்தைப் பதிவுசெய்வதற்கான நேரம் முடிந்தது. மீண்டும் முயலவும்."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"இணைப்பை அகற்றும்"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ஆப்ஸைத் துண்டிக்கவா?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"உங்கள் <xliff:g id="DEVICE_NAME">%2$s</xliff:g> சாதனத்துடன் <xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸ் இனி இணைந்திருக்காது"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"பரிசோதனை. ஆடியோ தரத்தை மேம்படுத்தும்."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"பரிசோதனை. ஆடியோ தரத்தை மேம்படுத்தும்."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"பேட்டரி"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"பேட்டரி, சார்ஜ் ஆகிறது"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> சாதனத்தில் \'இணைத்தல் மோடை\' ஆன் செய்து மீண்டும் இணைக்க முயலவும்.\n\nஇந்தச் சாதனம் அருகில் இல்லை என்றால் நீங்கள் எதுவும் செய்ய வேண்டியதில்லை."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"இருப்பிட நேர மண்டலத்தைக் கண்டறிதல் தொடர்பான மாற்றங்கள் அனுமதிக்கப்படவில்லை"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"உங்கள் சாதனத்தின் இருப்பிடம் கிடைத்தால், உங்கள் நேர மண்டலத்தை அமைக்க அது பயன்படுத்தப்படலாம்"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"அறிவிப்புகள்"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"உங்கள் நேரம் தானாக மாறும்போது அறிவிப்பைப் பெறுவீர்கள்"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"நேர மண்டலத்தை மாற்றுதல்"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"உங்கள் நேர மண்டலம் தானாகவே புதுப்பிக்கப்படும்போது அறிவிப்பைப் பெறுவீர்கள்"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"கர்சரை நகர்த்தும்போது திரையையும் தொடர்ந்து நகர்த்தும்"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"திரையின் மையத்தில் கர்சரை வைத்துக்கொண்டு திரையை நகர்த்து"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"திரையின் மூலைகளுக்குக் கர்சரைக் கொண்டுசெல்லும்போது திரையை நகர்த்து"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"டைப் செய்வதைப் பின்தொடர்தல்"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"நீங்கள் டைப் செய்யும்போதே மேக்னிஃபயர் எழுத்துகளைப் பின்தொடரும்"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"கீபோர்டு ஃபோகஸைப் பின்தொடர்தல்"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"உரை அளவு, பெரிய அச்சு, பெரிய எழுத்து, பெரிய உரை, குறைந்த பார்வைத்திறன், உரையைப் பெரிதாக்குதல், எழுத்துப் பெரிதாக்கி, எழுத்தைப் பெரிதாக்குவது"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"எப்போதும் ஆம்பியன்ட் டிஸ்பிளேயில், AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, குறி, ரீடர்"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"கீபோர்டு, ஹாப்டிக்ஸ், அதிர்வு, டைப் செய்தல், கருத்து"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"வெளிப்புற டிஸ்ப்ளே, இணைக்கப்பட்ட டிஸ்ப்ளே, விரிவுபடுத்தப்பட்ட டிஸ்ப்ளே, இரண்டாம் டிஸ்ப்ளே, உள்ளமைக்கப்பட்ட டிஸ்ப்ளே, டிஸ்ப்ளேக்களை ஒழுங்குபடுத்துதல், பிரதிபலித்தல், டிஸ்ப்ளே அளவு, சுழற்சி, தெளிவுத்திறன், புதுப்பிக்கும் விகிதம்"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"கர்சர், வார்த்தை கர்சர், வார்த்தை கர்சர், கர்சர், ஒளிர்தல், ஒளிர்தல் இடைவெளி, ஒளிர்தல் விகிதம், அனிமேஷன், அனிமேஷனைக் குறைத்தல், அனிமேஷனை அகற்றுதல்"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ஒலியளவும் அதிர்வும்"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"நீக்கு"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"பெயர் மாற்று"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"நீக்கு"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" மோடை நீக்கவா?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"மாற்று"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"திட்டமிடல்"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"திட்ட அட்டவணை"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"செவித்துணைக் கருவி"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"கார்"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"மற்றவை"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"நெட்வொர்க் பதிவிறக்க விகிதத்திற்கான வரம்பு"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"இணைய இணைப்பை வழங்கும் அனைத்து நெட்வொர்க்குகளுக்கும் பொருந்தக்கூடிய நெட்வொர்க் இணைய வேகப் பதிவிறக்க விகிதத்திற்கான வரம்பை உள்ளமையுங்கள்."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"நெட்வொர்க் பதிவிறக்க விகிதத்திற்கான வரம்பை உள்ளமையுங்கள்"</string>

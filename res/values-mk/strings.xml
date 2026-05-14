@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Прескокни"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Додадовте максимален број лица"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Не може да додадете повеќе лица"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Не сте поврзани на интернет. Вратете се назад и поврзете се на интернет или поставете го ова во „Поставки“ подоцна."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Регистрацијата не е завршена"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Во ред"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Се достигна временското ограничување на запишувањето со лице. Обидете се повторно."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Отстрани асоцијација"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Да се прекине врската со апликацијата?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Апликацијата <xliff:g id="APP_NAME">%1$s</xliff:g> веќе нема да се поврзува со вашиот <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Експериментално. Го подобрува аудиото."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Експериментално. Го подобрува аудиото."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Батерија"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Батерија, се полни"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Ставете го <xliff:g id="DEVICE_NAME">%1$s</xliff:g> во „Режим на спарување“ и обидете се да се поврзете повторно.\n\nАко уредов не е во близина, не треба да правите ништо."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Промените на откривањето временска зона на локација не се дозволени"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Ако е достапна локацијата на вашиот уред, може да се користи за поставување на временската зона"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Известувања"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Добивајте известувања кога вашето време ќе се промени автоматски"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Промена на временската зона"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Добијте известување кога вашата временска зона ќе се промени автоматски"</string>
@@ -2131,7 +2136,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Поставки"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Јазик"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Прикажувај го копчето за менување тастатура"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Дозволете копчето за менување тастатура да се прикажува во лентата за навигација кога е избрано поле за внесување"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Дозволете копчето за менување тастатура да се прикажува во лентата за навигација кога е избрано поле за пишување"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Апликации за тастатура"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Поставки за јазик и апликации за <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Движи го екранот синхронизирано со движењето на глувчето"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Движи го екранот, а глувчето нека остане во центарот на екранот"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Движи го екранот кога глувчето ги допира рабовите на екранот"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Следи го текстот"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Лупата го следи текстот додека пишувате"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Следи го фокусот на тастатурата"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"големина на текст, големи букви, голем фонт, голем текст, слаб вид, зголемување текст, фонт, зголеми, зголеми фонт"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"секогаш вклучено амбиентален екран, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ознака, читач"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"тастатура, хаптика, вибрации, пишување, повратни информации"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"надворешен екран, поврзан екран, проширен екран, втор екран, вграден екран, подредување екрани, отсликување, големина на приказот, ротација, резолуција, стапка на освежување"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"курсор, курсор за текст, трепкање, интервал на трепкање, стапка на трепкање, анимација, намали анимација, отстрани анимација"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Јачина на звук и вибрации"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Избриши"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Преименувај"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Избриши"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Да се избрише режимот „<xliff:g id="MODE">%1$s</xliff:g>“?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Изменете"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Распореди"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Распоред"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Слушен апарат"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобил"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Друго"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ограничување за мрежна брзина на преземање"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Конфигурирајте го ограничувањето за брзина на пристап до мрежата што ќе се примени на сите мрежи што овозможуваат поврзување на интернет."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Конфигурирајте го ограничувањето за мрежна брзина на преземање"</string>

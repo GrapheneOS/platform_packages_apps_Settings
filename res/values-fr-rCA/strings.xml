@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Ignorer"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Vous avez ajouté le nombre maximal de visages"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Impossible d\'ajouter d\'autres visages"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Vous n\'êtes pas connecté à Internet. Revenez en arrière et connectez-vous à Internet, ou configurez cette option plus tard dans les paramètres."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"L\'inscription n\'est pas terminée"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Le temps attribué pour l\'inscription des visages est écoulé. Veuillez essayer de nouveau."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Retirer l\'association"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Déconnecter l\'appli?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"L\'appli <xliff:g id="APP_NAME">%1$s</xliff:g> ne se connectera plus à votre <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Expérimental. Améliore l\'audio."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Expérimental. Améliore l\'audio."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Pile"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Pile et recharge"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Mettez l\'appareil <xliff:g id="DEVICE_NAME">%1$s</xliff:g> en mode d\'association et essayez de vous connecter à nouveau.\n\nSi cet appareil n\'est pas à proximité, vous n\'avez rien à faire."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Les modifications de la détection du fuseau horaire basée sur la position ne sont pas autorisées"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Si la position de votre appareil est disponible, elle peut être utilisée pour définir votre fuseau horaire"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notifications"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Recevez une notification lorsque votre heure change automatiquement"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Changement de fuseau horaire"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Recevez une notification lorsque votre fuseau horaire est automatiquement mis à jour"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"L\'écran se déplace en continu pour suivre le mouvement du curseur de la souris"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"L\'écran se déplace pour laisser le curseur de la souris au centre de l\'écran"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"L\'écran se déplace lorsque le curseur de la souris touche les bords de l\'écran"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Suivre la saisie"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"La loupe suit le texte lorsque vous tapez"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Suivre la cible du clavier"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"taille du texte, grands caractères, police de grande taille, texte de grande taille, vision faible, agrandir le texte, agrandisseur de police, agrandissement de la police"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"affichage en mode Veille toujours activé, affichage toujours activé"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"ccp, balise, lecteur"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"clavier, technologie haptique, vibration, saisie, repère"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"écran externe, écran connecté, écran étendu, deuxième écran, écran intégré, organiser les écrans, dupliquer, taille de l\'écran, rotation, résolution, fréquence d\'actualisation"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"caret, caret de texte, curseur de texte, curseur, clignotement, intervalle de clignotement, fréquence de clignotement, animation, réduire l\'animation, retirer l\'animation"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume et vibration"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Supprimer"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Renommer"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Supprimer"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Supprimer le mode « <xliff:g id="MODE">%1$s</xliff:g> »?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Modifier"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Horaires"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Horaire"</string>
@@ -4468,7 +4479,7 @@
     <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Échec de la validation du certificat d\'attestation."</string>
     <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Échec de la récupération des informations à partir du réseau. Vérifiez votre connexion Internet et réessayez."</string>
     <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Le serveur a renvoyé une réponse inattendue. Réessayez plus tard."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Impossible d\'obtenir le hachage de démarrage vérifié pour cet appareil. Communiquez avec le fabricant de l\'appareil pour obtenir de l\'aide."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Impossible d\'obtenir le hachage de Démarrage vérifié pour cet appareil. Communiquez avec le fabricant de l\'appareil pour obtenir de l\'aide."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Le profil professionnel est géré par :"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Géré par <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ouvrir par défaut"</string>
@@ -5832,7 +5843,7 @@
     <string name="show_clip_access_notification_summary" msgid="474090757777203207">"Un message s\'affiche lorsque les applis accèdent à du texte, à des images ou à d\'autres contenus que vous avez copiés"</string>
     <string name="all_apps" msgid="3054120149509114789">"Toutes les applis"</string>
     <string name="request_manage_bluetooth_permission_dont_allow" msgid="8798061333407581300">"Ne pas autoriser"</string>
-    <string name="virtual_device_connected" msgid="6082030549955977794">"Connecté"</string>
+    <string name="virtual_device_connected" msgid="6082030549955977794">"Connectée"</string>
     <string name="virtual_device_disconnected" msgid="4148915248176291618">"Déconnecté"</string>
     <string name="virtual_device_unknown" msgid="3592486476918448088">"Appareil inconnu"</string>
     <string name="virtual_device_details_title" msgid="2298529342462505596">"Détails de l\'appareil"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Appareil auditif"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Voiture"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Autre"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitation du débit de téléchargement sur le réseau"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configurez la limitation du débit d\'entrée sur la bande passante qui est appliquée à tous les réseaux qui fournissent une connectivité Internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configurer la limitation du débit de téléchargement sur le réseau"</string>

@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"ବାଦ୍ ଦିଅନ୍ତୁ"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"ଆପଣ ସର୍ବାଧିକ ସଂଖ୍ୟାର ଫେସ୍‌ଗୁଡ଼ିକୁ ଯୋଡିଛନ୍ତି"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"ଆଉ ଅଧିକ ଫେସ୍‌ଗୁଡ଼ିକୁ ଯୋଡିପାରିବ ନାହିଁ"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"ଆପଣ ଇଣ୍ଟର୍ନେଟ ସହ କନେକ୍ଟ ହୋଇନାହାଁନ୍ତି। ପଛକୁ ଯାଇ ଇଣ୍ଟର୍ନେଟ ସହ କନେକ୍ଟ କରନ୍ତୁ କିମ୍ବା ପରେ ସେଟିଂସରେ ଏହାକୁ ସେଟ ଅପ କରନ୍ତୁ।"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"ଆରମ୍ଭ କରିବା ପାଇଁ ଆପଣ ଇଣ୍ଟର୍ନେଟ ସହ କନେକ୍ଟ ଥିବା ସୁନିଶ୍ଚିତ କରନ୍ତୁ ଯାହା ଫଳରେ ଆପଣ ଆବଶ୍ୟକୀୟ ଅପଡେଟକୁ ଡାଉନଲୋଡ କରିପାରିବେ। ଆପଣ ଏହାକୁ ପରେ ସେଟିଂସରେ ମଧ୍ୟ ସେଟ ଅପ କରିପାରିବେ।"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"ପଞ୍ଜିକରଣ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନାହିଁ"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ଠିକ ଅଛି"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"ମୁହଁ ନାମାଙ୍କନର ସମୟ ସମାପ୍ତ ହୋଇଯାଇଛି। ପୁଣିଥରେ ଚେଷ୍ଟା କରନ୍ତୁ।"</string>
@@ -595,9 +596,9 @@
     <string name="setup_fingerprint_enroll_enrolling_skip_title" msgid="352947044008973812">"ଟିପଚିହ୍ନ ସେଟଅପ୍ ବାଦ୍ ଦେବେ?"</string>
     <string name="lock_screen_skip_setup_title" msgid="6979006375138175111">"<xliff:g id="OPTIONS">%s</xliff:g> ପାଇଁ ସେଟଅପକୁ ବାଦ ଦେବେ?"</string>
     <string name="lock_screen_pin_skip_title" msgid="6853866579893458111">"PIN ସେଟ୍‌ଅପ୍ ବାଦ୍ ଦେବେ କି?"</string>
-    <string name="lock_screen_pin_skip_face_title" msgid="8810770395309512358">"PIN ଓ ଫେସ୍ ପାଇଁ ସେଟଅପ୍ ବାଦ୍ ଦେବେ?"</string>
-    <string name="lock_screen_pin_skip_fingerprint_title" msgid="371214283158750976">"PIN ଓ ଟିପଚିହ୍ନ ପାଇଁ ସେଟଅପ୍ ବାଦ୍ ଦେବେ?"</string>
-    <string name="lock_screen_pin_skip_biometrics_title" msgid="1082066572914073311">"PIN, ଫେସ୍ ଓ ଟିପଚିହ୍ନ ପାଇଁ ସେଟଅପ୍ ବାଦ୍ ଦେବେ?"</string>
+    <string name="lock_screen_pin_skip_face_title" msgid="8810770395309512358">"PIN ଓ ଫେସ ପାଇଁ ସେଟଅପ ବାଦ ଦେବେ?"</string>
+    <string name="lock_screen_pin_skip_fingerprint_title" msgid="371214283158750976">"PIN ଓ ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ପାଇଁ ସେଟଅପ ବାଦ ଦେବେ?"</string>
+    <string name="lock_screen_pin_skip_biometrics_title" msgid="1082066572914073311">"PIN, ଫେସ ଓ ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ପାଇଁ ସେଟଅପ ବାଦ ଦେବେ?"</string>
     <string name="lock_screen_password_skip_title" msgid="8891463713793185768">"ପାସ୍‌ୱାର୍ଡ ସେଟ୍ ଅପ୍ ବାଦ୍ ଦେବେ କି?"</string>
     <string name="lock_screen_password_skip_face_title" msgid="8166210519462164998">"ପାସୱାର୍ଡ ଓ ଫେସ୍ ପାଇଁ ସେଟଅପ୍ ବାଦ୍ ଦେବେ?"</string>
     <string name="lock_screen_password_skip_fingerprint_title" msgid="2506392546016772170">"ପାସୱାର୍ଡ ଓ ଟିପଚିହ୍ନ ପାଇଁ ସେଟଅପ୍ ବାଦ୍ ଦେବେ?"</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"ଆସୋସିଏସନକୁ କାଢ଼ି ଦିଅନ୍ତୁ"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ଆପକୁ ବିଚ୍ଛିନ୍ନ କରିବେ?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ଆପ୍ ଆପଣଙ୍କ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ସହ ଆଉ ସଂଯୋଗ ହେବ ନାହିଁ"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"ପରୀକ୍ଷାମୂଳକ। ଅଡିଓ ଗୁଣବତ୍ତାକୁ ଉନ୍ନତ କରେ।"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ପରୀକ୍ଷାମୂଳକ। ଅଡିଓ ଗୁଣବତ୍ତାକୁ ଉନ୍ନତ କରେ।"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ବେଟେରୀ"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ବେଟେରୀ, ଚାର୍ଜିଂ"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>କୁ ପେୟାରିଂ ମୋଡରେ ରଖି ପୁଣି କନେକ୍ଟ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ।\n\nଯଦି ଏହି ଡିଭାଇସ ଆଖପାଖରେ ନାହିଁ, ତେବେ ଆପଣଙ୍କୁ କିଛି କରିବାର ଆବଶ୍ୟକତା ନାହିଁ।"</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"ଲୋକେସନ୍ ଟାଇମ୍ ଜୋନ୍ ଚିହ୍ନଟକରଣ ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ଅନୁମତି ଦିଆଯାଇନାହିଁ"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"ଯଦି ଆପଣଙ୍କ ଡିଭାଇସ ଲୋକେସନ ଉପଲବ୍ଧ ଅଛି, ତେବେ ଏହାକୁ ଆପଣଙ୍କ ଟାଇମ ଜୋନ ସେଟ କରିବା ପାଇଁ ବ୍ୟବହାର କରାଯାଇପାରେ"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"ବିଜ୍ଞପ୍ତି"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"ସାଧାରଣ"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"ଆପଣଙ୍କ ସମୟ ସ୍ୱତଃ ପରିବର୍ତ୍ତନ ହେଲେ ସୂଚନା ପାଆନ୍ତୁ"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"ଟାଇମ ଜୋନ ପରିବର୍ତ୍ତନ"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"ଆପଣଙ୍କର ଟାଇମ ଜୋନ ସ୍ୱତଃ ଅପଡେଟ ହେଲେ ଏକ ବିଜ୍ଞପ୍ତି ପାଇବେ"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"ମାଉସକୁ ମୁଭ କରିବା ସମୟରେ ସ୍କ୍ରିନକୁ କ୍ରମାଗତ ଭାବେ ମୁଭ କରନ୍ତୁ"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"ମାଉସକୁ ସ୍କ୍ରିନର କେନ୍ଦ୍ରରେ ରଖି ସ୍କ୍ରିନକୁ ମୁଭ କରନ୍ତୁ"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"ମାଉସ ସ୍କ୍ରିନର ଧାରଗୁଡ଼ିକୁ ସ୍ପର୍ଶ କରିବା ସମୟରେ ସ୍କ୍ରିନକୁ ମୁଭ କରନ୍ତୁ"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ଟାଇପିଂକୁ ଫଲୋ କରନ୍ତୁ"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"ଆପଣ ଟାଇପ କରିବା ବେଳେ ମେଗ୍ନିଫାୟର ଟେକ୍ସଟକୁ ଫଲୋ କରେ"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"କୀବୋର୍ଡ ଫୋକସକୁ ଫଲୋ କରନ୍ତୁ"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ଟେକ୍ସଟର ଆକାର, ବଡ଼ ପ୍ରିଣ୍ଟ, ବଡ଼ ଫଣ୍ଟ, ବଡ଼ ଟେକ୍ସଟ୍, କମ୍ ଦେଖାଯାଉଥିବା, ଟେକ୍ସଟ୍ ଆହୁରି ବଡ଼ କରନ୍ତୁ, ଫଣ୍ଟର ଆକାର ବଡ଼ କରୁଥିବା ଟୁଲ୍, ଫଣ୍ଟର ଆକାର ବଡ଼ କରିବା"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ସର୍ବଦା ଚାଲୁ ଆମ୍ବିଏଣ୍ଟ ଡିସପ୍ଲେ, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ଟାଗ, ରିଡର"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"କୀବୋର୍ଡ, ହାପଟିକ୍ସ, ଭାଇବ୍ରେଟ, ଟାଇପିଂ, ମତାମତ"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ଏକ୍ସଟର୍ନଲ ଡିସପ୍ଲେ, କନେକ୍ଟ ହୋଇଥିବା ଡିସପ୍ଲେ, ବିସ୍ତାରିତ ଡିସପ୍ଲେ, ଦ୍ଵିତୀୟ ଡିସପ୍ଲେ, ବିଲ୍ଟ-ଇନ ଡିସପ୍ଲେ, ଆରେଞ୍ଜ ଡିସପ୍ଲେ, ମିରର, ଡିସପ୍ଲେ ସାଇଜ, ରୋଟେସନ, ରିଜୋଲ୍ୟୁସନ, ରିଫ୍ରେସ ରେଟ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"କେରେଟ, ଟେକ୍ସଟ କେରେଟ, ଟେକ୍ସଟ କର୍ସର, କର୍ସର, ବ୍ଲିଙ୍କିଂ, ବ୍ଲିଙ୍କ ବ୍ୟବଧାନ, ବ୍ଲିଙ୍କ ରେଟ, ଆନିମେସନ, ଆନିମେସନ ହ୍ରାସ କରିବା, ଆନିମେସନ କାଢ଼ି ଦେବା"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ଭଲ୍ୟୁମ ଏବଂ ଭାଇବ୍ରେସନ"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ଡିଲିଟ କରନ୍ତୁ"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"ରିନେମ କରନ୍ତୁ"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ଡିଲିଟ କରନ୍ତୁ"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" ମୋଡକୁ ଡିଲିଟ କରିବେ?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ଏଡିଟ"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"ସିଡୁଲ୍"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"ସିଡୁଲ୍"</string>
@@ -4457,7 +4465,7 @@
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସ ବ୍ୟବହାର କରି ଏହି QR କୋଡକୁ ସ୍କାନ କରନ୍ତୁ କିମ୍ବା ନିମ୍ନରେ ଥିବା ୱେବ ଠିକଣା ଲେଖନ୍ତୁ। ନିର୍ଦ୍ଦେଶାବଳୀକୁ ଫଲୋ କରନ୍ତୁ, ତା\'ପରେ ଜାରି ରଖିବା ପାଇଁ ଏଠାକୁ ଫେରନ୍ତୁ।"</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"ଆପଣ ସଠିକ ୱେବ ଠିକଣାରେ ଥିବା ଯାଞ୍ଚ କରନ୍ତୁ"</string>
     <string name="abt_verify_step3_title" msgid="8416263387112336330">"ଆପଣଙ୍କର ଅନ୍ୟ ଡିଭାଇସରେ QR କୋଡ ସ୍କାନ କରନ୍ତୁ"</string>
-    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"ଯାଞ୍ଚ କରିବା ପାଇଁ ଅନ୍ୟ ଡିଭାଇସକୁ ଚିହ୍ନଟକାରୀ ଭାବେ ଜଣାଶୁଣା ଆପଣଙ୍କ ଡିଭାଇସର ସ୍ୱତନ୍ତ୍ର ସୂଚନା ପଠାଏ।"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"ଯାଞ୍ଚ କରିବା ପାଇଁ ଅନ୍ୟ ଡିଭାଇସକୁ ଚିହ୍ନଟକାରୀ ଭାବେ ଜଣାଶୁଣା ଆପଣଙ୍କ ଡିଭାଇସର ସ୍ୱତନ୍ତ୍ର ସୂଚନାକୁ ଏହା ପଠାଏ।"</string>
     <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"ଆପଣଙ୍କ ଡିଭାଇସ ସୂଚନା ପଠାଯାଉଛି…"</string>
     <string name="abt_verify_step4_desc" msgid="7217059002475749516">"ଏଥିପାଇଁ କିଛି ସମୟ ଲାଗିପାରେ"</string>
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ଯାଞ୍ଚକରଣ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"ଶ୍ରବଣ ଡିଭାଇସ"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"କାର"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ଅନ୍ୟ"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ୱାଚ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମା"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ଇଣ୍ଟର୍ନେଟ କନେକ୍ଟିଭିଟି ପ୍ରଦାନ କରୁଥିବା ସମସ୍ତ ନେଟୱାର୍କରେ ଲାଗୁ ହେଉଥିବା ନେଟୱାର୍କ ବ୍ୟାଣ୍ଡୱିଡଥ ଇନଗ୍ରେସ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ"</string>

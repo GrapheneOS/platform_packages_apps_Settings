@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"រំលង"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"អ្នក​បាន​បញ្ចូល​មុខ​ដល់​ចំនួន​អតិបរមា​ហើយ"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"មិន​អាច​បញ្ចូល​​មុខ​បានទៀតទេ"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"អ្នកមិនបានភ្ជាប់ទៅអ៊ីនធឺណិតទេ។ សូមថយក្រោយវិញ រួចភ្ជាប់ទៅអ៊ីនធឺណិត ឬរៀបចំវានៅក្នុងការកំណត់នៅពេលក្រោយ។"</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"ការស្កេនបញ្ចូលមិនបានបញ្ចប់ទេ"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"យល់ព្រម"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"បានឈានដល់រយៈពេល​កំណត់​សម្រាប់​ការថតបញ្ចូល​ផ្ទៃមុខហើយ។ សូម​ព្យាយាម​ម្តង​ទៀត។"</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"ដកភាពពាក់ព័ន្ធចេញ"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ផ្ដាច់​កម្មវិធីឬ?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"កម្មវិធី <xliff:g id="APP_NAME">%1$s</xliff:g> នឹងមិនភ្ជាប់ជាមួយ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> របស់អ្នកទៀតទេ"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"ពិសោធន៍។ កែលម្អគុណភាពសំឡេង។"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ពិសោធន៍។ កែលម្អគុណភាពសំឡេង។"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ថ្ម"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ថ្ម កំពុង​សាក"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"ដាក់ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ក្នុងមុខងារ​ផ្គូផ្គង រួចសាកល្បងភ្ជាប់ម្ដងទៀត។\n\nប្រសិនបើឧបករណ៍នេះមិននៅជិតទេ អ្នកមិនចាំបាច់ធ្វើអ្វីទាំងអស់។"</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"ការផ្លាស់ប្ដូរ​ការចាប់ដឹងពីល្វែងម៉ោង​របស់ទីតាំងមិនត្រូវបាន​អនុញ្ញាតទេ"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"ប្រសិនបើ​អាចប្រើ​ទីតាំង​ឧបករណ៍​របស់អ្នកបាន វាអាច​ត្រូវបានប្រើ ដើម្បី​កំណត់​ល្វែងម៉ោង​របស់អ្នក"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"ការ​ជូនដំណឹង"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"ទទួលបានការជូនដំណឹង នៅពេលម៉ោងរបស់អ្នកផ្លាស់ប្ដូរដោយស្វ័យប្រវត្តិ"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"ការផ្លាស់ប្ដូរល្វែងម៉ោង"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"ទទួលបានការជូនដំណឹង នៅពេលល្វែងម៉ោងរបស់អ្នកត្រូវបានធ្វើបច្ចុប្បន្នភាពដោយស្វ័យប្រវត្តិ"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"រំកិលអេក្រង់ជានិច្ច នៅពេលម៉ៅស៍រំកិល"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"រំកិលអេក្រង់ដោយរក្សាឱ្យម៉ៅស៍នៅកណ្ដាលអេក្រង់"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"រំកិលអេក្រង់ នៅពេលម៉ៅស៍ប៉ះគែមអេក្រង់"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ប្រែប្រួលតាមការវាយបញ្ចូល"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"កែវពង្រីកប្រែប្រួលតាមពាក្យ ឬឃ្លាដែលអ្នកវាយបញ្ចូល"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"ផ្លាស់ទីតាមការផ្ដោតដោយប្រើក្ដារចុច"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ទំហំអក្សរ ទំហំអក្សរធំ ពុម្ពអក្សរធំ អក្សរធំ ខ្សោយភ្នែក ធ្វើឱ្យអក្សរកាន់តែធំ កម្មវិធីពង្រីកពុម្ពអក្សរ ការពង្រីកពុម្ពអក្សរ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"បើកអេក្រង់សម្ងំជានិច្ច, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, ស្លាក, កម្មវិធីអាន"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"ក្ដារចុច, ប្រតិកម្មប៉ះ, ញ័រ, ការវាយបញ្ចូល, ប្រតិកម្ម"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ផ្ទាំងអេក្រង់ក្រៅ, ផ្ទាំងអេក្រង់ដែលបានភ្ជាប់, ផ្ទាំងអេក្រង់បន្ថែម, ផ្ទាំងអេក្រង់ទីពីរ, ផ្ទាំងអេក្រង់ដែលភ្ជាប់មកជាមួយ, តម្រៀបផ្ទាំងអេក្រង់, បញ្ចាំង, ទំហំ​បង្ហាញ, ការបង្វិល, កម្រិតគុណភាព, អត្រាផ្ទុក​ឡើងវិញ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"សញ្ញាបញ្ចូល, សញ្ញាបញ្ចូលអក្សរ, ទស្សន៍ទ្រនិចអក្សរ, ទស្សន៍ទ្រនិច, លោតភ្លឹបភ្លែត, ចន្លោះពេលលោតភ្លឹបភ្លែត, អត្រាលោតភ្លឹបភ្លែត, រូបមានចលនា, កាត់បន្ថយរូបមានចលនា, ដករូបមានចលនាចេញ"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"កម្រិត​សំឡេង និង​ការញ័រ"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"លុប"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"ប្ដូរ​ឈ្មោះ"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"លុប"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"លុបមុខងារ \"<xliff:g id="MODE">%1$s</xliff:g>\" ឬ?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"កែ"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"កាលវិភាគ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"កាលវិភាគ"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"ឧបករណ៍ជំនួយការស្ដាប់"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"រថយន្ត"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ផ្សេង​ទៀត"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ដែនកំណត់នៃអត្រាទាញយកលើបណ្ដាញ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"កំណត់រចនាសម្ព័ន្ធដែនកំណត់នៃអត្រាចូលរបស់កម្រិតបញ្ជូនលើបណ្ដាញ ដែលត្រូវអនុវត្តចំពោះបណ្ដាញទាំងអស់ដែលផ្ដល់ការតភ្ជាប់អ៊ីនធឺណិត។"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"កំណត់រចនាសម្ព័ន្ធដែនកំណត់នៃអត្រាទាញយកលើបណ្ដាញ"</string>

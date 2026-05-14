@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"التخطّي"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"لقد أضفت الحد الأقصى لعدد الأوجه"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"لا يمكن إضافة مزيد من الأوجه"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"جهازك غير متصل بالإنترنت. يُرجى الرجوع والاتصال بالإنترنت أو إعداد هذه الميزة لاحقًا في الإعدادات."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"للبدء، يُرجى التأكّد من اتصالك بالإنترنت ليصبح بإمكانك تنزيل التحديث المطلوب. يمكنك أيضًا ضبط الميزة لاحقًا في \"الإعدادات\"."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"إعادة المحاولة"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"لم يكتمل التسجيل"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"حسنًا"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"تم بلوغ الحد الأقصى لزمن مسح الوجه. يُرجى إعادة المحاولة."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"إزالة الربط"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"هل تريد إلغاء ربط التطبيق؟"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"لن يعود التطبيق <xliff:g id="APP_NAME">%1$s</xliff:g> مرتبطًا بجهازك <xliff:g id="DEVICE_NAME">%2$s</xliff:g>."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"تحسين جودة الصوت (ميزة تجريبية)"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"تحسين جودة الصوت (ميزة تجريبية)"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"البطارية"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"جارٍ شحن البطارية"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"يُرجى وضع <xliff:g id="DEVICE_NAME">%1$s</xliff:g> في وضع الإقران ثم إعادة محاولة الاتصال.\n\nإذا لم يكن هذا الجهاز قريبًا منك، ليس عليك اتخاذ أي إجراء."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"غير مسموح بتغييرات رصد المنطقة الزمنية للموقع الجغرافي."</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"إذا كان الموقع الجغرافي لجهازك متاحًا، قد يتم استخدامه لضبط المنطقة الزمنية"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"الإشعارات"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"الفئة العامة"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"تلقّي إشعارات عند تغيير الوقت تلقائيًا"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"تغيير المنطقة الزمنية"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"تلقّي إشعار عند تعديل المنطقة الزمنية تلقائيًا"</string>
@@ -2131,7 +2133,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"الإعدادات"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"اللغة"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"عرض مفتاح التحكّم في لوحة المفاتيح"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"يمكنك السماح بعرض مفتاح التحكّم في لوحة المفاتيح على شريط التنقّل عند اختيار حقل إدخال"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"السماح بعرض مفتاح التحكّم في لوحة المفاتيح على شريط التنقّل، عند اختيار حقل إدخال"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"تطبيقات لوحة المفاتيح"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"إعدادات اللغة والتطبيقات في <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -2334,7 +2336,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"تخطيطات لوحة المفاتيح"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"القاموس الشخصي"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"المعجم الشخصي للعمل"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"إضافة كلمات لاستخدامها في التطبيقات، مثلاً \"المدقق الإملائي\""</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"إضافة كلمات لاستخدامها في التطبيقات، مثل \"المدقق الإملائي\""</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"إضافة"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"الإضافة إلى القاموس"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"عبارة"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"تحريك الشاشة باستمرار حسب حركة مؤشر الماوس"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"تحريك الشاشة مع الإبقاء على مؤشر الماوس في منتصف الشاشة"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"تحريك الشاشة عند وصول مؤشر الماوس إلى حواف الشاشة"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"اتّباع النص أثناء الكتابة"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"يتَّبِع المكبِّر النص أثناء الكتابة"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"تتبُّع تركيز لوحة المفاتيح"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"حجم النص، طباعة كبيرة، خط كبير، نص كبير، ضعف في النظر، تكبير النص، أداة تكبير الخط، تكبير الخط"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"‏عرض دائم لشاشة الاستراحة، AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"‏قارئ، علامة، nfc"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"لوحة المفاتيح، تقنية اللمس، الاهتزاز، الكتابة، الملاحظات"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"شاشة خارجية، شاشة متصلة، شاشة ممتدة، شاشة ثانية، شاشة مدمَجة، ترتيب الشاشات، نسخ مطابق، حجم الشاشة، تدوير، درجة الدقة، معدّل التحديث"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"علامة الإقحام، علامة إقحام النص، مؤشر النص، المؤشر، وميض، فاصل الوميض، معدّل الوميض، صورة متحركة، تقليل الصور المتحركة، إزالة الصور المتحركة"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"مستوى الصوت والاهتزاز"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"حذف"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"إعادة التسمية"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"حذف"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"هل تريد حذف وضع \"<xliff:g id="MODE">%1$s</xliff:g>\"؟"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"تعديل"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"الجداول الزمنية"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"الجدول الزمني"</string>
@@ -5893,6 +5901,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"سماعة أذن طبية"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"سيارة"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"غير ذلك"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ساعة"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"الحد الأقصى لمعدّل تنزيل الشبكة"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ضبط الحد الأقصى لحركة البيانات الواردة في معدّل نقل البيانات للشبكة الذي يتم تطبيقه على جميع الشبكات التي توفّر اتصالاً بالإنترنت"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ضبط الحد الأقصى لمعدّل تنزيل الشبكة"</string>

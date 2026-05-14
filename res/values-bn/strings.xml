@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"এড়িয়ে যান"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"আপনি অনুমোদিত সর্বোচ্চ সংখ্যক ফেস যোগ করেছেন"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"এর বেশি ফেস যোগ করা যাবে না"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"আপনি ইন্টারনেটের সাথে কানেক্টেড নন। ফিরে যান এবং ইন্টারনেটের সাথে কানেক্ট করুন অথবা পরে সেটিংস থেকে এটি সেট-আপ করুন।"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"শুরু করার জন্য, প্রয়োজনীয় আপডেটটি ডাউনলোড করতে আপনার ইন্টারনেট কানেকশন চালু আছে কি না দেখে নিন। এছাড়াও, আপনি পরে সেটিংস থেকে এটি সেট-আপ করতে পারবেন।"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"আবার চেষ্টা করুন"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"এনরোল করা যায়নি"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ঠিক আছে"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"ফেস নথিভুক্তের সময়সীমা শেষ হয়েছে। আবার চেষ্টা করুন৷"</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"ডিসকানেক্ট করুন"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"অ্যাপ ডিসকানেক্ট করতে চান?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> অ্যাপ আপনার <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ডিভাইসের সাথে আর কানেক্ট হবে না"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"পরীক্ষামূলক। অডিও কোয়ালিটি উন্নত করে।"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"পরীক্ষামূলক। অডিও কোয়ালিটি উন্নত করে।"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ব্যাটারি"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ব্যাটারি চার্জ হচ্ছে"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> পেয়ারিং মোডে রাখুন এবং আবার কানেক্ট করার চেষ্টা করুন।\n\nএই ডিভাইস আপনার আশেপাশে না থাকলে, আপনাকে কিছুই করতে হবে না।"</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"লোকেশনের টাইম জোন শনাক্ত করার বিকল্প পরিবর্তনের অনুমতি নেই"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"আপনার ডিভাইসের লোকেশন উপলভ্য থাকলে, এটি আপনার টাইম জোন সেট করার জন্য ব্যবহার করা হতে পারে"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"বিজ্ঞপ্তি"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"সাধারণ"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"আপনার সময় অটোমেটিক পরিবর্তন করা হলে বিজ্ঞপ্তি পান"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"টাইম জোন পরিবর্তন করুন"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"আপনার টাইম জোন অটোমেটিক আপডেট হলে বিজ্ঞপ্তি পান"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"মাউস সরানোর সাথে সাথে স্ক্রিন একটানা সরান"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"মাউসকে স্ক্রিনের মাঝখানে রেখে স্ক্রিন সরান"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"মাউস স্ক্রিনের ধারে পৌঁছে গেলে স্ক্রিন সরান"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"টাইপ করার সাথে সাথে"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"আপনি টাইপ করার সময় ম্যাগনিফায়ার তা বড় করে দেখায়"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"কীবোর্ড ফোকাস ফলো করুন"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"টেক্সটের সাইজ, বড় প্রিন্ট, বড় ফন্ট, বড় টেক্সট, কম দৃষ্টি, টেক্সট আরও বড় করুন, ফন্ট বড় করার টুল, ফন্ট বড় করা"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"\'সবসময় চালু\' অ্যাম্বিয়েন্ট ডিসপ্লে, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ট্যাগ, রিডার"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"কীবোর্ড, হ্যাপটিক, ভাইব্রেট, টাইপিং, মতামত"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"এক্সটার্নাল ডিসপ্লে, কানেক্টেড ডিসপ্লে, এক্সটেন্ডেড ডিসপ্লে, দ্বিতীয় ডিসপ্লে, বিল্ট-ইন ডিসপ্লে, ডিসপ্লে সাজান, মিরর, ডিসপ্লের সাইজ, রোটেশন, রেজোলিউশন, রিফ্রেশ রেট"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"ক্যারেট, টেক্সট ক্যারেট, টেক্সট কার্সর, কার্সর, ব্লিঙ্কিং, ব্লিঙ্ক ইন্টার্ভাল, ব্লিঙ্ক রেট, অ্যানিমেশন, অ্যানিমেশন কমান, অ্যানিমেশন সরান"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ভলিউম ও ভাইব্রেশন"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"মুছে দিন"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"নাম পরিবর্তন করুন"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"মুছুন"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" মোড মুছতে চান?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"এডিট করুন"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"সময়সূচি"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"সময়সূচি"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"হিয়ারিং ডিভাইস"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"গাড়ি"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"অন্যান্য"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"দেখুন"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"নেটওয়ার্কের জন্য নির্দিষ্ট করা ডাউনলোড করার হার"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"নেটওয়ার্ক ব্যান্ডউইথ ইনগ্রেস নির্দিষ্ট করা ডেটা ট্রাফিকের হারকে কনফিগার করুন। এটি ইন্টারনেট কানেকশন দেয় এমন সব নেটওয়ার্কের ক্ষেত্রে প্রযোজ্য।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"নেটওয়ার্কের জন্য নির্দিষ্ট করা ডাউনলোড করার হার কনফিগার করুন"</string>
