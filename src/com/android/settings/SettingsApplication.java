@@ -93,9 +93,7 @@ public class SettingsApplication extends Application {
                         }
                     }
             );
-            PreferenceScreenRegistry.INSTANCE.setApiContextGenerator(
-                    SettingsApiContext::new
-            );
+            PreferenceScreenRegistry.INSTANCE.setApiContextGenerator(SettingsApiContext::new);
             PreferenceScreenRegistry.INSTANCE.setPreferenceScreenMetadataFactories(
                     preferenceScreenFactories());
             PreferenceScreenRegistry.INSTANCE.setPreferenceUiActionMetricsLogger(

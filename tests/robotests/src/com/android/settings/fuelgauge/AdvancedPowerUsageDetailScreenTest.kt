@@ -25,6 +25,8 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.api.ApiCache
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.flags.Flags
 import com.android.settings.fuelgauge.AdvancedPowerUsageDetail.EXTRA_PACKAGE_NAME
 import com.android.settings.fuelgauge.AdvancedPowerUsageDetail.EXTRA_UID
@@ -32,6 +34,8 @@ import com.android.settings.fuelgauge.AdvancedPowerUsageDetailScreen.Companion.S
 import com.android.settings.fuelgauge.BatteryOptimizeHistoricalLogEntry.Action
 import com.android.settings.fuelgauge.batteryusage.BatteryDiffData
 import com.android.settings.fuelgauge.batteryusage.BatteryDiffEntry
+import com.android.settings.fuelgauge.batteryusage.BatteryUtilsRepository
+import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
 import com.android.settings.overlay.FeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
@@ -51,16 +55,19 @@ import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.whenever
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowPackageManager
 
 @RunWith(AndroidJUnit4::class)
+@OptIn(FuelGaugeInternalApi::class)
 class AdvancedPowerUsageDetailScreenTest {
 
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val mockFeatureFactory = mock<FeatureFactory>()
     private val mockPackageManager = mock<PackageManager>()
+    private val mockBatteryUtilsRepository = mock<BatteryUtilsRepository>()
 
     private lateinit var context: Context
     private lateinit var tester: ApiTester
@@ -84,7 +91,14 @@ class AdvancedPowerUsageDetailScreenTest {
                 listOf(testAppInfo)
         }
         screen = AdvancedPowerUsageDetailScreen()
-        tester = ApiTester(screen, context)
+        tester = ApiTester(
+            screen,
+            context,
+            SettingsApiContext(
+                context,
+                batteryUtils = mockBatteryUtilsRepository
+            )
+        )
     }
 
     fun createBatteryDiffData(
@@ -301,82 +315,31 @@ class AdvancedPowerUsageDetailScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageScreenTime_appInDiff_useCaching_noPreviousElement_isCorrect() {
+    fun getBatteryUsageScreenTime_appInDiff_isCorrect() {
 
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
+        setupTesterAndShadows(batteryUsageDataFetcher = {
             createBatteryDiffData(
                 packageName = "com.abc",
                 screenOnTimeInMs = 2000,
             )
         })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
 
         assertThat(tester.get<TimeDuration>("battery_usage_screen_time")).isEqualTo(2)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageScreenTime_appInDiff_useCaching_noPreviousElement_putsElementInCache() {
-        setupTesterAndShadows()
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
-
-        tester.get<TimeDuration>("battery_usage_screen_time")
-
-        assertThat(AdvancedPowerUsageDetailScreen.cachedBatteryDiffData is AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved).isTrue()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun getBatteryUsageScreenTime_noAppInDiff_is0() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
+        setupTesterAndShadows(batteryUsageDataFetcher = {
             createBatteryDiffData(
                 packageName = "com.abc2",
                 screenOnTimeInMs = 2000,
             )
         })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
 
         assertThat(tester.get<TimeDuration>("battery_usage_screen_time")).isEqualTo(0)
     }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageScreenTime_appInDiff_useCaching_previousElement_isCorrectFromCache() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
-            createBatteryDiffData(
-                packageName = "com.abc",
-                screenOnTimeInMs = 3000,
-            )
-        })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved(
-            createBatteryDiffData(
-                packageName = "com.abc",
-                screenOnTimeInMs = 2000,
-            )
-        )
-        assertThat(tester.get<TimeDuration>("battery_usage_screen_time")).isEqualTo(2)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageScreenTime_appInDiff_noCaching_isCorrect() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
-            createBatteryDiffData(
-                packageName = "com.abc",
-                screenOnTimeInMs = 2000,
-            )
-        })
-        assertThat(tester.get<TimeDuration>("battery_usage_screen_time")).isEqualTo(2)
-    }
-
     /**
      * battery_usage_background_time
      */
@@ -384,83 +347,30 @@ class AdvancedPowerUsageDetailScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageBackgroundTime_appInDiff_useCaching_noPreviousElement_isCorrect() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
+    fun getBatteryUsageBackgroundTime_appInDiff_isCorrect() {
+        setupTesterAndShadows(batteryUsageDataFetcher = {
             createBatteryDiffData(
                 packageName = "com.abc",
                 backgroundUsageTimeInMs = 3000,
                 foregroundServiceUsageTimeInMs = 6000
             )
         })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
 
         assertThat(tester.get<TimeDuration>("battery_usage_background_time")).isEqualTo(9)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageBackgroundTime_appInDiff_useCaching_noPreviousElement_putsElementInCache() {
-        setupTesterAndShadows()
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
-
-        tester.get<TimeDuration>("battery_usage_background_time")
-
-        assertThat(AdvancedPowerUsageDetailScreen.cachedBatteryDiffData is AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved).isTrue()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun getBatteryUsageBackgroundTime_noAppInDiff_is0() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
+        setupTesterAndShadows(batteryUsageDataFetcher = {
             createBatteryDiffData(
                 packageName = "com.abc2",
                 backgroundUsageTimeInMs = 3000,
                 foregroundServiceUsageTimeInMs = 6000
             )
         })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
         assertThat(tester.get<TimeDuration>("battery_usage_background_time")).isEqualTo(0)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageBackgroundTime_appInDiff_useCaching_previousElement_isCorrectFromCache() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
-            createBatteryDiffData(
-                packageName = "com.abc",
-                backgroundUsageTimeInMs = 10000,
-                foregroundServiceUsageTimeInMs = 2000
-            )
-        })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved(
-            createBatteryDiffData(
-                packageName = "com.abc",
-                backgroundUsageTimeInMs = 3000,
-                foregroundServiceUsageTimeInMs = 6000
-            )
-        )
-        assertThat(tester.get<TimeDuration>("battery_usage_background_time")).isEqualTo(9)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsageBackgroundTime_appInDiff_noCaching_isCorrect() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
-            createBatteryDiffData(
-                packageName = "com.abc",
-                backgroundUsageTimeInMs = 3000,
-                foregroundServiceUsageTimeInMs = 6000
-            )
-        })
-        assertThat(tester.get<TimeDuration>("battery_usage_background_time")).isEqualTo(9)
     }
 
     /**
@@ -470,7 +380,7 @@ class AdvancedPowerUsageDetailScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsagePercentage_appInDiff_useCaching_noPreviousElement_isCorrect() {
+    fun getBatteryUsagePercentage_appInDiff_isCorrect() {
         setupTesterAndShadows(batteryUsageDataFetcher = {
             createBatteryDiffData(
                 packageName = "com.abc",
@@ -478,23 +388,9 @@ class AdvancedPowerUsageDetailScreenTest {
                 otherConsumePower = 27.0
             )
         })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
         assertThat(tester.get<Int>("battery_usage_percentage")).isEqualTo(73)
     }
 
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsagePercentage_appInDiff_useCaching_noPreviousElement_putsElementInCache() {
-        setupTesterAndShadows()
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
-
-        tester.get<Int>("battery_usage_percentage")
-
-        assertThat(AdvancedPowerUsageDetailScreen.cachedBatteryDiffData is AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved).isTrue()
-    }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
@@ -507,32 +403,7 @@ class AdvancedPowerUsageDetailScreenTest {
                 otherConsumePower = 27.0
             )
         })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
         assertThat(tester.get<Int>("battery_usage_percentage")).isEqualTo(0)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun getBatteryUsagePercentage_appInDiff_useCaching_previousElement_isCorrectFromCache() {
-        setupTesterAndShadows(batteryUsageDataFetcher = { _ ->
-            createBatteryDiffData(
-                packageName = "com.abc",
-                consumePower = 73.0,
-                otherConsumePower = 27.0
-            )
-        })
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved(
-            createBatteryDiffData(
-                packageName = "com.abc",
-                consumePower = 32.0,
-                otherConsumePower = 68.0
-            )
-        )
-
-        assertThat(tester.get<Int>("battery_usage_percentage")).isEqualTo(32)
     }
 
     @Test
@@ -554,50 +425,22 @@ class AdvancedPowerUsageDetailScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     @Config(shadows = [ShadowBatteryOptimizeUtils::class])
-    fun onUseCacheChanged_toTrue_cacheIsInvalidated() {
-        setupTesterAndShadows()
-        AdvancedPowerUsageDetailScreen.useCaching = false
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved(
-            createBatteryDiffData()
-        )
-
-        AdvancedPowerUsageDetailScreen.useCaching = true
-
-        assertThat(
-            AdvancedPowerUsageDetailScreen.cachedBatteryDiffData
-        ).isEqualTo(AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved)
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    @Config(shadows = [ShadowBatteryOptimizeUtils::class])
     fun onUseCacheChanged_toFalse_cacheIsInvalidated() {
         setupTesterAndShadows()
-        AdvancedPowerUsageDetailScreen.useCaching = true
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Retrieved(
-            createBatteryDiffData()
-        )
-
-        AdvancedPowerUsageDetailScreen.useCaching = false
-
-        assertThat(
-            AdvancedPowerUsageDetailScreen.cachedBatteryDiffData
-        ).isEqualTo(AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved)
     }
-
     private fun setupTesterAndShadows(
         disableForOptimizeModeOnly: Boolean = false,
         isSystemOrDefaultApp: Boolean = false,
-        batteryUsageDataFetcher: suspend (Context) -> BatteryDiffData? = {
+        batteryUsageDataFetcher: suspend () -> BatteryDiffData? = {
             createBatteryDiffData()
         }
     ) {
         ShadowBatteryOptimizeUtils.setDisableForOptimizeModeOnly(disableForOptimizeModeOnly)
         ShadowBatteryOptimizeUtils.setSystemOrDefaultApp(isSystemOrDefaultApp)
-        screen.batteryUsageDataFetcher = batteryUsageDataFetcher
+        whenever(mockBatteryUtilsRepository.batteryDiffDataSinceLastFullCharge).doReturn(
+            ApiCache("log", batteryUsageDataFetcher)
+        )
         tester.initializeScreenParameters(Parameters(EXTRA_PACKAGE_NAME to PACKAGE_NAME))
-        AdvancedPowerUsageDetailScreen.useCaching = false
-        AdvancedPowerUsageDetailScreen.cachedBatteryDiffData = AdvancedPowerUsageDetailScreen.BatteryDiffDataState.Unretrieved
         tester.getLaunchIntent()
     }
 

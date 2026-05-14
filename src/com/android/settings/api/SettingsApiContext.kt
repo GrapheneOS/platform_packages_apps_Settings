@@ -17,12 +17,19 @@
 package com.android.settings.api
 
 import android.content.Context
+import com.android.settings.fuelgauge.batteryusage.BatteryUtilsRepository
+import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
 import com.android.settingslib.datastore.ApiContext
 
 /**
  * A [ApiContext] implementation for Settings, which uses a Android [Context]
  */
-class SettingsApiContext(private val context: Context) : ApiContext {
+class SettingsApiContext @OptIn(FuelGaugeInternalApi::class)
+@JvmOverloads constructor(
+    private val context: Context,
+    @property:FuelGaugeInternalApi
+    val batteryUtils: BatteryUtilsRepository = BatteryUtilsRepository(context)
+) : ApiContext {
     override fun getString(resId: Int): String = context.getString(resId)
 }
 
