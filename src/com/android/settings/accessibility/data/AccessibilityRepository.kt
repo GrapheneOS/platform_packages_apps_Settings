@@ -23,6 +23,7 @@ import android.content.Context
 import android.os.UserHandle
 import android.view.accessibility.AccessibilityManager
 import com.android.settingslib.datastore.HandlerExecutor
+import com.android.settingslib.datastore.KeyedObservable
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.utils.applications.PackageObservable
 import com.android.systemui.utils.coroutines.flow.mapLatestConflated
@@ -92,14 +93,15 @@ interface AccessibilityRepository {
 internal class AccessibilityRepositoryImpl(
     private val appContext: Context,
     internal val scope: CoroutineScope = CoroutineScope(Dispatchers.Default + SupervisorJob()),
+    private val packageObservable: KeyedObservable<String> = PackageObservable.get(appContext),
 ) : AccessibilityRepository {
     private val a11yManager: AccessibilityManager =
         appContext.getSystemService(AccessibilityManager::class.java)!!
 
     private val packageChangeFlow: Flow<Unit> = callbackFlow {
         val observer: KeyedObserver<String?> = KeyedObserver { _, _ -> trySend(Unit) }
-        PackageObservable.get(appContext).addObserver(observer, HandlerExecutor.main)
-        awaitClose { PackageObservable.get(appContext).removeObserver(observer) }
+        packageObservable.addObserver(observer, HandlerExecutor.main)
+        awaitClose { packageObservable.removeObserver(observer) }
     }
 
     private val accessibilityShortcutInfosInternal: Flow<List<AccessibilityShortcutInfo>> =
