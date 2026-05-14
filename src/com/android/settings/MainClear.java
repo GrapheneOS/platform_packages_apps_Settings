@@ -78,6 +78,7 @@ import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 import com.android.settingslib.development.DevelopmentSettingsEnabler;
 import com.android.settingslib.utils.StringUtil;
 
+import com.google.android.setupcompat.partnerconfig.PartnerConfigHelper;
 import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupcompat.template.FooterButton;
 import com.google.android.setupcompat.template.FooterButton.ButtonType;
@@ -540,6 +541,18 @@ public class MainClear extends InstrumentedFragment implements OnGlobalLayoutLis
                         .setListener(view -> activity.onBackPressed())
                         .setButtonType(ButtonType.CANCEL)
                         .build());
+        boolean isExpressive = false;
+        if (activity != null && activity.getContentResolver() != null) {
+            isExpressive = PartnerConfigHelper.isGlifExpressiveEnabled(activity);
+        }
+        if (!isExpressive) {
+            int colorResId = activity.getResources().getIdentifier(
+                    "settingslib_materialColorSurfaceContainerLowest", "color",
+                     activity.getPackageName());
+            if (colorResId != 0) {
+                layout.setBackgroundColor(activity.getColor(colorResId));
+            }
+        }
         mInitiateButton = mixin.getPrimaryButton();
         mInitiateButton.setEnabled(mHasReachedBottom);
     }

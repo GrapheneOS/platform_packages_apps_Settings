@@ -149,6 +149,9 @@ public class MainClearTest {
         when(mScrollView.getChildAt(0)).thenReturn(mLinearLayout);
         when(mScrollView.getChildCount()).thenReturn(1);
         doReturn(mMockActivity).when(mMainClear).getActivity();
+        when(mMockActivity.getResources()).thenReturn(mActivity.getResources());
+        when(mMockActivity.getPackageName()).thenReturn(mActivity.getPackageName());
+        when(mMockActivity.getContentResolver()).thenReturn(mActivity.getContentResolver());
         when(mMockActivity.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
         when(mBiometricManager.canAuthenticate(anyInt(),
                 eq(BiometricManager.Authenticators.IDENTITY_CHECK)))

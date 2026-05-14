@@ -251,7 +251,6 @@
     </style>
 
     <style name="SettingsSudThemeGlif.Light" parent="@style/SudThemeGlif.Light">
-        <item name="android:background">@color/settingslib_materialColorSurfaceContainerLowest</item>
     </style>
 
     <style name="IdentityCheckPromoCardActivityTheme" parent="@style/Theme.MaterialComponents.DayNight">
