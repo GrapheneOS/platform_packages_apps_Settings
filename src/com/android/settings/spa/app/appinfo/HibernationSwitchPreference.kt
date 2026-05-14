@@ -35,6 +35,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.android.settings.R
 import com.android.settings.Utils.PROPERTY_APP_HIBERNATION_ENABLED
 import com.android.settings.Utils.PROPERTY_HIBERNATION_TARGETS_PRE_S_APPS
+import com.android.settings.utils.HsuUtils
 import com.android.settingslib.spa.framework.compose.OverridableFlow
 import com.android.settingslib.spa.widget.preference.SwitchPreference
 import com.android.settingslib.spa.widget.preference.SwitchPreferenceModel
@@ -89,7 +90,10 @@ fun HibernationSwitchPreference(
     })
 }
 
-private class HibernationSwitchPresenter(private val context: Context, private val app: ApplicationInfo) {
+private class HibernationSwitchPresenter(
+    private val context: Context,
+    private val app: ApplicationInfo,
+) {
     private val appOpsManager = context.appOpsManager
     // Lazy initialization prevents crash when the package is missing on User 0 in HSUM.
     private val permissionControllerManager by lazy {
@@ -98,8 +102,10 @@ private class HibernationSwitchPresenter(private val context: Context, private v
     private val appHibernationManager by lazy { context.appHibernationManager }
     private val executor = Dispatchers.IO.asExecutor()
 
+    // HSU apps are not eligible for manual hibernation.
     fun isAvailable() =
-        DeviceConfig.getBoolean(NAMESPACE_APP_HIBERNATION, PROPERTY_APP_HIBERNATION_ENABLED, true)
+        DeviceConfig.getBoolean(NAMESPACE_APP_HIBERNATION, PROPERTY_APP_HIBERNATION_ENABLED, true) &&
+        !HsuUtils.isHsuApp(this.context, app)
 
     val isEligibleFlow = flow {
         if (app.isArchived) {

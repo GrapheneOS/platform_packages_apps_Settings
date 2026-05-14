@@ -28,6 +28,7 @@ import com.android.settings.R
 import com.android.settings.applications.appinfo.AppInfoDashboardFragment
 import com.android.settings.applications.intentpicker.AppLaunchSettings
 import com.android.settings.applications.intentpicker.IntentPickerUtils
+import com.android.settings.utils.HsuUtils
 import com.android.settingslib.applications.AppUtils
 import com.android.settingslib.spa.widget.preference.Preference
 import com.android.settingslib.spa.widget.preference.PreferenceModel
@@ -66,8 +67,11 @@ private class AppOpenByDefaultPresenter(
         context.asUser(app.userHandle).domainVerificationManager
     }
 
+    // HSU apps are background-only and don't support link handling UI.
     fun isAvailable() =
-        !app.isInstantApp && !AppUtils.isBrowserApp(context, app.packageName, app.userId)
+        !app.isInstantApp &&
+        !AppUtils.isBrowserApp(context, app.packageName, app.userId) &&
+        !HsuUtils.isHsuApp(context, app)
 
     fun isEnabled() = app.hasFlag(ApplicationInfo.FLAG_INSTALLED) && app.enabled
 
