@@ -19,6 +19,7 @@ package com.android.settings.network.telephony.satellite;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL;
+import static android.telephony.CarrierConfigManager.KEY_SATELLITE_CARRIER_WEBSITE_CONTAIN_SUPPORTED_APPS_BOOL;
 import static android.telephony.CarrierConfigManager.KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING;
 
 import static com.android.settings.network.telephony.satellite.SatelliteSettingFooterController
@@ -51,6 +52,8 @@ import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
+
+import java.util.List;
 
 public class SatelliteSettingFooterControllerTest {
     private static final int TEST_SUB_ID = 5;
@@ -121,6 +124,32 @@ public class SatelliteSettingFooterControllerTest {
                         "satellite_footer_content_section_4"))).isTrue();
     }
 
+    @Test
+    public void displayPreferenceScreen_updateContent_hasBasicContentWithCarrierAppString() {
+        mController = new SatelliteSettingFooterController(mContext,
+                KEY_FOOTER_PREFERENCE) {
+            @Override
+            protected List<String> getSatelliteDataOptimizedApps() {
+                return List.of("com.android.settings");
+            }
+        };
+        when(mCarrierConfigRepository
+                .getBoolean(TEST_SUB_ID, KEY_SATELLITE_CARRIER_WEBSITE_CONTAIN_SUPPORTED_APPS_BOOL))
+                .thenReturn(true);
+        PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
+        when(mFooterPreference.getKey()).thenReturn(KEY_FOOTER_PREFERENCE);
+        screen.addPreference(mFooterPreference);
+        mController.init(TEST_SUB_ID);
+
+        mController.displayPreference(screen);
+
+        ArgumentCaptor<CharSequence> summary = ArgumentCaptor.forClass(CharSequence.class);
+        verify(mFooterPreference).setSummary(summary.capture());
+        assertThat(
+                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
+                        "satellite_footer_content_section_8"))).isTrue();
+    }
+
 
     @Test
     public void displayPreferenceScreen_manualTypeAndNoEntitlement() {
@@ -148,9 +177,6 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_6"))).isFalse();
-        assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_8"))).isTrue();
     }
 
     @Test
@@ -207,9 +233,6 @@ public class SatelliteSettingFooterControllerTest {
         assertThat(
                 summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
                         "satellite_footer_content_section_7", TEST_OPERATOR_NAME))).isTrue();
-        assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_8"))).isTrue();
     }
 
     @Test
