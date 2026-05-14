@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Passer"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Vous avez ajouté le nombre maximal autorisé de visages"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Impossible d\'ajouter d\'autres visages"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Vous n\'êtes pas connecté à Internet. Revenez en arrière et connectez-vous à Internet, ou configurez cette option plus tard dans les paramètres."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Commencez par vérifier votre connexion Internet afin de pouvoir télécharger la mise à jour requise. Vous pourrez aussi le faire plus tard dans les paramètres."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Réessayer"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"L\'enregistrement n\'est pas terminé"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Délai d\'enregistrement du visage expiré. Veuillez réessayer."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Supprimer l\'association"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Dissocier l\'appli ?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"L\'appli <xliff:g id="APP_NAME">%1$s</xliff:g> ne s\'associera plus à votre <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Expérimental. Améliore la qualité audio."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Expérimental. Améliore la qualité audio."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batterie"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batterie, en charge"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Mettez \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" en mode association, puis réessayez de vous connecter.\n\nSi cet appareil n\'est pas à proximité, vous n\'avez rien à faire."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Modifications de la détection du fuseau horaire basée sur la position non autorisées"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Si la position de votre appareil est disponible, celle-ci peut être utilisée pour définir votre fuseau horaire"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notifications"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Général"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Recevez une notification lorsque votre heure change automatiquement"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Changement de fuseau horaire"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Recevoir une notification lorsque votre fuseau horaire est mis à jour automatiquement"</string>
@@ -2130,8 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Ce correcteur orthographique peut recueillir l\'ensemble du texte saisi, y compris des données personnelles comme des mots de passe et des numéros de carte de paiement. Il provient de l\'application <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Utiliser ce correcteur orthographique ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Paramètres"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Langue"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Afficher le bouton de changement du clavier"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Autoriser l\'affichage du bouton de changement de clavier dans la barre de navigation lorsqu\'un champ de saisie est sélectionné"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Afficher le bouton du contacteur du clavier"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Autoriser l\'affichage du bouton du contacteur du clavier dans la barre de navigation lorsqu\'un champ de saisie est sélectionné"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Applis de clavier"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Paramètres de langue et d\'applis pour <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Déplacer l\'écran en continu selon les mouvements du pointeur"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Déplacer l\'écran en gardant le pointeur au milieu"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Déplacer l\'écran quand le pointeur touche les bords"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Suivre la saisie"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"La loupe suit le texte à mesure que vous tapez"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Suivre la sélection au clavier"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"taille du texte, gros caractères, grande police, gros texte, vision basse, agrandir le texte, agrandisseur de police, agrandissement de la police"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"Mode Always-on affichage ambiant, mode Always-on"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, tag, lecteur"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"clavier, technologies haptiques, vibration, saisie, retour"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"écran externe, écran connecté, écran étendu, deuxième écran, écran intégré, organiser les écrans, dupliquer, taille de l\'écran, rotation, résolution, fréquence d\'actualisation"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"curseur, curseur de texte, curseur de saisie, clignotement, intervalle de clignotement, fréquence de clignotement, animation, réduire l\'animation, supprimer l\'animation"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume et vibreur"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Supprimer"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Renommer"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Supprimer"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Supprimer le mode <xliff:g id="MODE">%1$s</xliff:g> ?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Modifier"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Programmes"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Programme"</string>
@@ -5211,7 +5219,7 @@
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"Comptes et sauvegarde"</string>
     <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Sauvegarde des données, copie de données depuis un autre appareil"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"Gérer les comptes"</string>
-    <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Sauvegarder ou copier des données"</string>
+    <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Sauvegarder ou copier les données"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Désactiver tous les services ?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Les mots de passe, clés d\'accès ainsi que d\'autres informations sauvegardées ne seront pas disponibles pour la saisie automatique lorsque vous serez connecté"</string>
     <string name="credman_autofill_confirmation_message_new_ui" msgid="6222139222478822267">"&lt;b&gt;Définir &lt;xliff:g id=app_name example=Provider&gt;%1$s&lt;/xliff:g&gt; comme service préféré ?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; À partir de maintenant, les nouveaux mots de passe, clés d\'accès ainsi que d\'autres informations seront sauvegardés ici. &lt;xliff:g id=app_name example=Provider&gt;%1$s&lt;/xliff:g&gt; peut utiliser ce qui est affiché à l\'écran pour déterminer ce qui peut être saisi automatiquement."</string>
     <string name="credman_enable_confirmation_message_title" msgid="1037501792652277829">"Utiliser %1$s ?"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Appareil auditif"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Voiture"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Autre"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Regarder"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitation du débit de téléchargement du réseau"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configurer la limite du débit en entrée de la bande passante réseau, qui est appliquée à tous les réseaux offrant une connectivité Internet"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configurer la limitation du débit de téléchargement du réseau"</string>

@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Ignorar"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Adicionou o número máximo de rostos."</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Não é possível adicionar mais rostos."</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Não tem ligação à Internet. Volte atrás e estabeleça ligação à Internet ou configure isto mais tarde nas definições."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Para começar, certifique-se de que se ligou à Internet para poder transferir a atualização necessária. Também pode configurá-lo mais tarde nas Definições."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Tentar novamente"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"A inscrição não foi concluída"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Atingiu o tempo limite da inscrição de rostos. Tente novamente."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Remover associação"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Quer desassociar a app?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"A app <xliff:g id="APP_NAME">%1$s</xliff:g> deixará de estar associada ao seu <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Experimental. Melhora qualidade de áudio"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Experimental. Melhora qualidade de áudio"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Bateria"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Bateria, a carregar"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Ative o modo de sincronização no dispositivo <xliff:g id="DEVICE_NAME">%1$s</xliff:g> e tente estabelecer ligação novamente.\n\nSe o dispositivo não estiver por perto, não tem de fazer nada."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Não são permitidas alterações à deteção do fuso horário da localização."</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Se a localização do dispositivo estiver disponível, pode ser usada para definir o fuso horário"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notificações"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Geral"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Receba notificações quando a hora mudar automaticamente"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Alteração do fuso horário"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Receba uma notificação quando o seu fuso horário for atualizado automaticamente"</string>
@@ -2130,7 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Este corretor ortográfico pode permitir a recolha de todo o texto que introduzir, incluindo dados pessoais, como palavras-passe e números de cartões de crédito. Decorre da aplicação <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Usar este corretor ortográfico?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Definições"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Idioma"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Mostrar tecla do switch do teclado"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Mostrar tecla do switcher de teclado"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Permita que o botão do switcher de teclado seja apresentado na barra de navegação quando é selecionado um campo de entrada"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Apps de teclado"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Definições de idiomas e apps para <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Mover o ecrã continuamente à medida que o rato se move"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Mover o ecrã mantendo o rato no centro do ecrã"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Mover o ecrã quando o rato tocar nos limites do ecrã"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Seguir a escrita"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"A lupa segue o texto enquanto escreve"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Seguir foco do teclado"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"tamanho do texto, formato·grande, tipo de letra grande, texto grande, visão reduzida, aumentar o texto, aumentar o tipo de letra, aumento do tipo de letra"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ecrã ambiente sempre ativado, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, etiqueta, leitor"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"teclado, funcionalidade tátil, vibrar, escrita, feedback"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ecrã externo, ecrã ligado, ecrã alargado, segundo ecrã, ecrã integrado, organizar ecrãs, espelhar, tamanho da visualização, rotação, resolução, taxa de atualização"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"cursor, cursor de texto, intermitente, intervalo de intermitência, taxa de intermitência, animação, reduzir animação, remover animação"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volume e vibração"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Eliminar"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Mudar o nome"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Eliminar"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Eliminar modo \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Editar"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Horários"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Horário"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Dispositivo auditivo"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Carro"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Outro"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Relógio"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitação de velocidade de transferência da rede"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configure a limitação de velocidade de entrada de largura de banda da rede que é aplicada a todas as redes que fornecem ligação à Internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configurar limitação de velocidade de transferência da rede"</string>

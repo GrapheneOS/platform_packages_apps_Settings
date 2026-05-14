@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"דילוג"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"הוספת את המספר המרבי של פנים לאימות"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"לא ניתן להוסיף עוד פנים לאימות"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"אין חיבור לאינטרנט. צריך לחזור ולהתחבר לאינטרנט, או להגדיר את זה אחר כך בהגדרות."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"הסריקה לא הושלמה"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"אישור"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"תם הזמן הקצוב לסריקה לצורך זיהוי הפנים. יש לנסות שוב."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"הסרת השיוך"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"האם לנתק את האפליקציה?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"האפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לא תהיה מחוברת יותר אל <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"ניסיוני. משפר את איכות האודיו."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ניסיוני. משפר את איכות האודיו."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"סוללה"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"סוללה, בטעינה"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"צריך להעביר את <xliff:g id="DEVICE_NAME">%1$s</xliff:g> למצב התאמה ולנסות להתחבר שוב.\n\nאם המכשיר הזה לא נמצא בקרבת מקום, לא צריך לעשות כלום."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"אין לבצע שינויים בזיהוי אזור הזמן של המיקום"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"אזור הזמן יתעדכן לפי המיקום שהמכשיר יזהה"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"התראות"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"קבלת התראה כשהשעה משתנה באופן אוטומטי"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"שינוי אזור הזמן"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"קבלת התראה כשאזור הזמן מתעדכן אוטומטית"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"המסך יזוז ברצף כשהסמן זז"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"המסך יזוז והסמן יישאר במרכז המסך"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"המסך יזוז כשהסמן ייגע בקצוות המסך"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"מעקב אחר הקלדה"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"הזכוכית המגדלת תעקוב אחרי הטקסט שמקלידים"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"מעקב אחרי ההתמקדות במקלדת"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"גודל הטקסט, אותיות גדולות, גופן גדול, טקסט גדול, לקוי ראייה, הגדלת טקסט, מגדיל טקסט"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"‏תצוגת אווירה פועלת כל הזמן (AOD)"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"‏תג NFC‏, nfc, תג, קורא"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"מקלדת, משוב פיזי, רטט, הקלדה, משוב"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"מסך חיצוני, מסך מחובר, מסך מורחב, מסך שני, מסך מובנה, סידור מסכים, שיקוף מסך, גודל התצוגה, סיבוב, רזולוציה, קצב רענון"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"סמן טקסט, סמן, הבהוב, מרווח הבהוב, קצב הבהוב, אנימציה, הפחתת אנימציה, הסרת אנימציה"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"עוצמת הקול והרטט"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"מחיקה"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"שינוי השם"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"מחיקה"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"למחוק את מצב \'<xliff:g id="MODE">%1$s</xliff:g>\'?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"עריכה"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"לוחות זמנים"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"לוח זמנים"</string>
@@ -5890,6 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"מכשיר שמיעה"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"רכב"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"אחר"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"הגבלה לקצב ההורדה ברשת"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"הגדרת הגבלה לקצב של תעבורת הנתונים הנכנסת ברוחב הפס של הרשת. ההגבלה תחול על כל הרשתות שמאפשרות חיבור לאינטרנט."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"הגדרת הגבלה לקצב ההורדה ברשת"</string>

@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Pomiń"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Dodano maksymalną liczbę skanów twarzy"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Nie można dodać więcej skanów twarzy"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Nie masz połączenia z internetem. Przejdź wstecz i połącz się z internetem lub skonfiguruj to później w ustawieniach."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Nie ukończono rejestracji"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Osiągnięto limit czasu rejestracji twarzy. Spróbuj ponownie."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Usuń powiązanie"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Odłączyć aplikację?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Aplikacja <xliff:g id="APP_NAME">%1$s</xliff:g> nie będzie już łączyć się z urządzeniem <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Funkcja eksperymentalna. Poprawia jakość dźwięku."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Funkcja eksperymentalna. Poprawia jakość dźwięku."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Bateria"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Bateria, ładowanie"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Przełącz urządzenie <xliff:g id="DEVICE_NAME">%1$s</xliff:g> w tryb parowania i spróbuj połączyć się ponownie.\n\nJeśli urządzenia nie ma w pobliżu, nie musisz nic robić."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Wprowadzanie zmian dotyczących wykrywania strefy czasowej lokalizacji nie jest dozwolone"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Jeśli lokalizacja urządzenia jest dostępna, może być używana do ustawienia strefy czasowej"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Powiadomienia"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Otrzymuj powiadomienia, gdy czas zmieni się automatycznie"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Zmiana strefy czasowej"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Otrzymuj powiadomienie o automatycznej zmianie strefy czasowej"</string>
@@ -2130,7 +2135,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Ten moduł sprawdzania pisowni może gromadzić cały wpisywany tekst, w tym dane osobiste w postaci haseł i numerów kart kredytowych. Pochodzi on z aplikacji <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Użyć go?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Ustawienia"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Język"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Pokaż klawisz przełącznika klawiatury"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Pokazuj klawisz przełącznika klawiatury"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Zezwalaj na wyświetlanie przycisku przełącznika klawiatury na pasku nawigacyjnym po wybraniu pola do wprowadzania danych"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Aplikacje klawiatury"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Ustawienia języka i aplikacji dla: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Przesuwaj ekran razem z ruchem kursora myszy"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Przesuwaj ekran, utrzymując kursor myszy na środku"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Przesuwaj ekran, gdy kursor myszy dotyka krawędzi ekranu"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Przesuwaj podczas pisania"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Lupa podąża za wpisywanym tekstem"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Powiększaj element zaznaczony za pomocą klawiatury"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"rozmiar tekstu, duży druk, duża czcionka, duży tekst, niedowidzenie, powiększenie tekstu, powiększenie czcionki"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"wygaszacz z powiadomieniami zawsze włączony, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, tag, czytnik"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"klawiatura, czujnik haptyczny, wibracje, pisanie, reakcja"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"wyświetlacz zewnętrzny, podłączony wyświetlacz, rozszerzony wyświetlacz, dodatkowy wyświetlacz, wbudowany wyświetlacz, rozmieszczenie wyświetlaczy, odbicie lustrzane, rozmiar wyświetlacza, obrót, rozdzielczość, częstotliwość odświeżania"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"karetka, karetka tekstowa, kursor tekstowy, kursor, miganie, interwał migania, szybkość migania, animacja, ogranicz animację, usuń animację"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Głośność i wibracje"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Usuń"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Zmień nazwę"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Usuń"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Usunąć tryb „<xliff:g id="MODE">%1$s</xliff:g>”?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Edytuj"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Harmonogramy"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Harmonogram"</string>
@@ -4449,7 +4460,7 @@
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Czego potrzebujesz"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Inne urządzenie z przeglądarką"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Użyj zaufanego komputera, tabletu lub telefonu."</string>
-    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Na drugim urządzeniu otwórz adres URL wyświetlany na następnym ekranie."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Na drugim urządzeniu otwórz adres URL, który wyświetli się na następnym ekranie."</string>
     <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Użyj tego urządzenia do zeskanowania kodu QR, który pojawi się na drugim urządzeniu."</string>
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Sprawdź, czy informacje na obu ekranach są identyczne."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Mogę zaczynać"</string>
@@ -5891,6 +5902,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Urządzenie słuchowe"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Samochód"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Inne"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ograniczenie liczby żądań pobierania w sieci"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Skonfiguruj ograniczenie liczby żądań ruchu przychodzącego dla przepustowości sieci we wszystkich sieciach, które zapewniają połączenie z internetem"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Skonfiguruj ograniczenie liczby żądań pobierania w sieci"</string>

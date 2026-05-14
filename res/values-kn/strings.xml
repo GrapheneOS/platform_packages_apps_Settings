@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"ಸ್ಕಿಪ್ ಮಾಡಿ"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"ನೀವು ಗರಿಷ್ಠ ಸಂಖ್ಯೆಯ ಮುಖಗಳನ್ನು ಸೇರಿಸಿರುವಿರಿ"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"ಹೆಚ್ಚಿನ ಮುಖಗಳನ್ನು ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"ನೀವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಕನೆಕ್ಟ್ ಮಾಡಿಲ್ಲ. ಹಿಂತಿರುಗಿ ಮತ್ತು ಇಂಟರ್ನೆಟ್‌ಗೆ ಕನೆಕ್ಟ್ ಮಾಡಿ ಅಥವಾ ಇದನ್ನು ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಸೆಟಪ್ ಮಾಡಿ."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"ಪ್ರಾರಂಭಿಸಲು, ನೀವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಕನೆಕ್ಟ್ ಮಾಡಿದ್ದೀರಿ ಎಂಬುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಇದರಿಂದ ನೀವು ಅಗತ್ಯವಿರುವ ಅಪ್‌ಡೇಟ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು. ನೀವು ಇದನ್ನು ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಸಹ ಸೆಟಪ್ ಮಾಡಬಹುದು."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"ಪುನಃ ಪ್ರಯತ್ನಿಸಿ"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"ನೋಂದಣಿ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ಸರಿ"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"ಮುಖ ನೋಂದಣಿ ಸಮಯ ಮಿತಿಯನ್ನು ಮೀರಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"ಅಸೋಸಿಯೇಷನ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿ"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ಆ್ಯಪ್ ಅನ್ನು ಡಿಸ್‌ಕನೆಕ್ಟ್ ಮಾಡಬೇಕೆ?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ಆ್ಯಪ್ ಇನ್ನು ಮುಂದೆ ನಿಮ್ಮ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ಸಾಧನಕ್ಕೆ ಕನೆಕ್ಟ್ ಆಗುವುದಿಲ್ಲ"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"ಪ್ರಾಯೋಗಿಕ. ಆಡಿಯೋ ಗುಣಮಟ್ಟ ಸುಧಾರಿಸುತ್ತದೆ."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ಪ್ರಾಯೋಗಿಕ. ಆಡಿಯೋ ಗುಣಮಟ್ಟ ಸುಧಾರಿಸುತ್ತದೆ."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ಬ್ಯಾಟರಿ"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ಬ್ಯಾಟರಿ ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ಅನ್ನು ಪೇರಿಂಗ್ ಮೋಡ್‌ನಲ್ಲಿ ಇರಿಸಿ ಮತ್ತು ಪುನಃ ಕನೆಕ್ಟ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ.\n\nಈ ಸಾಧನ ಸಮೀಪದಲ್ಲಿಲ್ಲದಿದ್ದರೆ, ನೀವು ಏನನ್ನೂ ಮಾಡುವ ಅಗತ್ಯವಿಲ್ಲ."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"ಸ್ಥಳದ ಸಮಯವಲಯದ ಪತ್ತೆಹಚ್ಚುವಿಕೆಯಲ್ಲಿ ಬದಲಾವಣೆ ಮಾಡಲು ಅನುಮತಿಯಿಲ್ಲ"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"ನಿಮ್ಮ ಸಾಧನದ ಸ್ಥಳ ಲಭ್ಯವಿದ್ದರೆ, ನಿಮ್ಮ ಸಮಯವಲಯವನ್ನು ಸೆಟ್ ಮಾಡಲು ಅದನ್ನು ಬಳಸಬಹುದು"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"ಸಾಮಾನ್ಯ"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"ನಿಮ್ಮ ಸಮಯವು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಬದಲಾದಾಗ ಸೂಚನೆ ಪಡೆಯಿರಿ"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"ಸಮಯವಲಯವನ್ನು ಬದಲಾಯಿಸಬೇಕೆ?"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"ನಿಮ್ಮ ಸಮಯವಲಯವು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಪ್‌ಡೇಟ್‌ ಆದಾಗ ನೋಟಿಫಿಕೇಶನ್ ಅನ್ನು ಸ್ವೀಕರಿಸಿ"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"ಮೌಸ್ ಮೂವ್ ಆದಂತೆಲ್ಲಾ ಸ್ಕ್ರೀನ್ ಅನ್ನು ನಿರಂತರವಾಗಿ ಮೂವ್ ಮಾಡಿ"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"ಸ್ಕ್ರೀನ್‌ನ ಮಧ್ಯದಲ್ಲಿ ಮೌಸ್ ಅನ್ನು ಇರಿಸಿ ಸ್ಕ್ರೀನ್ ಮೂವ್ ಮಾಡಿ"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"ಮೌಸ್, ಸ್ಕ್ರೀನ್‌ನ ಅಂಚುಗಳನ್ನು ಸ್ಪರ್ಶಿಸುವಾಗ ಸ್ಕ್ರೀನ್ ಅನ್ನು ಮೂವ್ ಮಾಡಿ"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ಟೈಪ್ ಮಾಡುತ್ತಿರುವ ಪಠ್ಯವನ್ನು ಝೂಮ್ ಮಾಡಿ"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"ನೀವು ಟೈಪ್ ಮಾಡುತ್ತಾ ಹೋದಂತೆ ಮ್ಯಾಗ್ನಿಫೈಯರ್ ಪಠ್ಯವನ್ನು ಅನುಸರಿಸುತ್ತದೆ"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"ಕೀಬೋರ್ಡ್ ಫೋಕಸ್ ಅನ್ನು ಅನುಸರಿಸಿ"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"ಪಠ್ಯ ಗಾತ್ರ, ದೊಡ್ಡ ಪ್ರಿಂಟ್, ದೊಡ್ಡ ಫಾಂಟ್, ದೊಡ್ಡ ಪಠ್ಯ, ಕಡಿಮೆ ವಿಷನ್‌, ಪಠ್ಯವನ್ನು ದೊಡ್ಡದಾಗಿಸಿ, ಫಾಂಟ್ ಹಿಗ್ಗಿಸುವಿಕೆ, ಫಾಂಟ್ ಹಿಗ್ಗುವಿಕೆ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ಯಾವಾಗಲೂ ಆನ್ ಇರುವ ಆ್ಯಂಬಿಯೆಂಟ್ ಡಿಸ್‌ಪ್ಲೇ, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, ಟ್ಯಾಗ್, ರೀಡರ್"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"ಕೀಬೋರ್ಡ್, ಹ್ಯಾಪ್ಟಿಕ್ಸ್, ವೈಬ್ರೇಟ್, ಟೈಪಿಂಗ್, ಫೀಡ್‌ಬ್ಯಾಕ್"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ಬಾಹ್ಯ ಡಿಸ್‌ಪ್ಲೇ, ಕನೆಕ್ಟ್ ಆಗಿರುವ ಡಿಸ್‌ಪ್ಲೇ, ವಿಸ್ತೃತ ಡಿಸ್‌ಪ್ಲೇ, ಎರಡನೇ ಡಿಸ್‌ಪ್ಲೇ, ಬಿಲ್ಟ್-ಇನ್ ಡಿಸ್‌ಪ್ಲೇ, ಡಿಸ್‌ಪ್ಲೇಗಳನ್ನು ಜೋಡಿಸಿ, ಕನ್ನಡಿ, ಡಿಸ್‌ಪ್ಲೇ ಗಾತ್ರ, ತಿರುಗುವಿಕೆ, ರೆಸಲ್ಯೂಶನ್, ರಿಫ್ರೆಶ್ ರೇಟ್"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"caret, ಪಠ್ಯದ caret, ಪಠ್ಯದ ಕರ್ಸರ್, ಕರ್ಸರ್, ಬ್ಲಿಂಕಿಂಗ್, ಬ್ಲಿಂಕ್ ಇಂಟರ್‌ವಲ್, ಬ್ಲಿಂಕ್ ದರ, ಆ್ಯನಿಮೇಶನ್, ಆ್ಯನಿಮೇಶನ್ ಕಡಿಮೆ ಮಾಡಿ, ಆ್ಯನಿಮೇಶನ್ ತೆಗೆದುಹಾಕಿ"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ವಾಲ್ಯೂಮ್ ಮತ್ತು ವೈಬ್ರೇಷನ್‌"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ಅಳಿಸಿ"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"ಮರುಹೆಸರಿಸಿ"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ಅಳಿಸಿ"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" ಮೋಡ್ ಅನ್ನು ಅಳಿಸಬೇಕೆ?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ಎಡಿಟ್"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"ವೇಳಾಪಟ್ಟಿಗಳು"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"ವೇಳಾಪಟ್ಟಿ"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"ಶ್ರವಣ ಸಾಧನ"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ಕಾರ್"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ಇತರೆ"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ವೀಕ್ಷಿಸಿ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ನೆಟ್‌ವರ್ಕ್ ಡೌನ್‌ಲೋಡ್ ದರದ ಮಿತಿ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ಇಂಟರ್ನೆಟ್ ಕನೆಕ್ಟಿವಿಟಿಯನ್ನು ಒದಗಿಸುವ ಎಲ್ಲಾ ನೆಟ್‌ವರ್ಕ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸಲಾಗುವ ನೆಟ್‌ವರ್ಕ್ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಪ್ರವೇಶ ದರದ ಮಿತಿಯನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ನೆಟ್‌ವರ್ಕ್ ಡೌನ್‌ಲೋಡ್ ದರದ ಮಿತಿಯನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ"</string>

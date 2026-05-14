@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"ကျော်ရန်"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"အများဆုံးထည့်နိုင်သည့် မျက်နှာအရေအတွက် ပြည့်သွားပါပြီ"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"မျက်နှာများ ထပ်ထည့်၍မရပါ"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"အင်တာနက်ချိတ်ဆက်မထားပါ။ နောက်သို့ပြန်သွားပြီး အင်တာနက်ချိတ်ဆက်ပါ (သို့) ဆက်တင်များတွင် နောက်မှ စနစ်ထည့်သွင်းပါ။"</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"စာရင်းသွင်းမှု မပြီးစီးခဲ့ပါ"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"မျက်နှာစာရင်းသွင်းခြင်း ကန့်သတ်ချိန် ကုန်သွားပါပြီ။ ထပ်စမ်းကြည့်ပါ။"</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"အဖွဲ့ကို ဖယ်ရှားရန်"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"အက်ပ် ချိတ်ဆက်မှုဖြုတ်မလား။"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်သည် သင့် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ကို ချိတ်ဆက်တော့မည်မဟုတ်ပါ"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"စမ်းသပ်ဆဲ။ အသံအရည်အသွေး ပိုကောင်းသည်။"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"စမ်းသပ်ဆဲ။ အသံအရည်အသွေး ပိုကောင်းသည်။"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ဘက်ထရီ"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ဘက်ထရီ၊ အားသွင်းနေသည်"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ကို တွဲချိတ်ခြင်းမုဒ်တွင် ထားပြီး ထပ်မံချိတ်ဆက်ကြည့်ပါ။\n\nဤစက်ပစ္စည်း အနီးတစ်ဝိုက်၌ မရှိပါက သင်ဘာမျှလုပ်စရာမလိုပါ။"</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"တည်နေရာဖြင့် ဒေသစံတော်ချိန်ရှာဖွေခြင်း အပြောင်းအလဲများကို ခွင့်ပြုမထားပါ"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"သင့်စက်တည်နေရာ ရနိုင်ပါက ဒေသစံတော်ချိန် သတ်မှတ်ရန် ၎င်းကိုသုံးနိုင်သည်"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"အကြောင်းကြားချက်များ"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"သင့်အချိန် အလိုအလျောက်ပြောင်းသည့်အခါ အကြောင်းကြားချက် ရယူနိုင်သည်"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"ဒေသစံတော်ချိန် ပြောင်းလဲမှု"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"သင့်ဒေသစံတော်ချိန်ကို အလိုအလျောက် အပ်ဒိတ်လုပ်သောအခါ အကြောင်းကြားချက် ရယူနိုင်သည်"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"မောက်စ်ရွှေ့သည့်အတိုင်း စခရင်ဆက်ရွှေ့ရန်"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"မောက်စ်ကို စခရင်အလယ်တွင်ထားပြီး စခရင်ရွှေ့ရန်"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"စခရင်၏ ထောင့်စွန်းများကို မောက်စ်ထိသည့်အခါ စခရင်ရွှေ့ရန်"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ရိုက်သည့်စာသားနောက် လိုက်ခြင်း"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"မှန်ဘီလူးသည် သင်စာရိုက်သည့်နောက်သို့ လိုက်သည်"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"ကီးဘုတ်အာရုံပြုမှုများ လိုက်ကြည့်ခြင်း"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"စာသားအရွယ်အစား၊ ပုံနှိပ်အကြီး၊ ဖောင့်အကြီး၊ စာသားအကြီး၊ အမြင်အာရုံချို့တဲ့ခြင်း၊ စာသားကို ပိုကြီးအောင်လုပ်ခြင်း၊ ဖောင့်ပိုကြီးအောင် ချဲ့ခြင်း၊ ဖောင့် ပုံကြီးချဲ့ခြင်း"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"ဝန်းကျင်အလိုက်သင့် ပြသခြင်း အမြဲတမ်းဖွင့်ထားသည်၊ AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc၊ တဂ်၊ ဖတ်ရှုစနစ်"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"ကီးဘုတ်၊ ထိတွေ့တုံ့ပြန်မှု၊ တုန်ခါမှု၊ စာရိုက်ခြင်း၊ တုံ့ပြန်ချက်"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ပြင်ပပြကွက်၊ ချိတ်ဆက်ထားသော ပြကွက်၊ ထပ်တိုးပြကွက်၊ ဒုတိယပြကွက်၊ အသင့်ပါပြီး ပြကွက်၊ ပြကွက်များ စီစဉ်ရန်၊ စင့်ခ်လုပ်ရန်၊ ပြကွက်အရွယ်အစား၊ လှည့်ခြင်း၊ ပုံရိပ်ပြတ်သားကိန်း၊ ပြန်လည်စတင်နှုန်း"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"Caret၊ စာသား Caret၊ စာသားကာဆာ၊ ကာဆာ၊ မှိတ်တုတ်လင်းခြင်း၊ မှိတ်တုတ်လင်းသည့် အချိန်စပ်ကြား၊ မှိတ်တုတ်ဖြစ်နှုန်း၊ လှုပ်ရှားသက်ဝင်ပုံ၊ လှုပ်ရှားသက်ဝင်ပုံ လျှော့ချခြင်း၊ လှုပ်ရှားသက်ဝင်ပုံ ဖယ်ရှားခြင်း"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"အသံအတိုးအကျယ်၊ တုန်ခါမှု"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ဖျက်ရန်"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"အမည်ပြောင်းရန်"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ဖျက်ရန်"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"“<xliff:g id="MODE">%1$s</xliff:g>” မုဒ်ကို ဖျက်မလား"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"တည်းဖြတ်ရန်"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"အချိန်ဇယားများ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"အချိန်ဇယား"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"နားကြားကိရိယာ"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ကား"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"အခြား"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက်"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"အင်တာနက်ချိတ်ဆက်မှုပေးသော ကွန်ရက်အားလုံးတွင် သက်ရောက်သည့် အဝင်ကွန်ရက်မြန်နှုန်း (ပမာဏ) စီစဉ်သတ်မှတ်နိုင်သည်။"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက် စီစဉ်သတ်မှတ်ရန်"</string>

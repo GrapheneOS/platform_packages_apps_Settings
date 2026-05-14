@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Preskoči"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Dodali ste največje dovoljeno število obrazov"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Obrazov ni več mogoče dodati"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Nimate vzpostavljene internetne povezave. Pojdite nazaj in vzpostavite internetno povezavo ali to nastavite pozneje v nastavitvah."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Za začetek se prepričajte, da imate vzpostavljeno internetno povezavo, da boste lahko prenesli zahtevano posodobitev. To lahko nastavite tudi pozneje v nastavitvah."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Poskusi znova"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Registracija ni bila dokončana."</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"V redu"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Dosežena je bila časovna omejitev za registracijo obraza. Poskusite znova."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Odstrani povezavo"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Želite prekiniti povezavo z aplikacijo?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g> se ne bo več povezala z napravo <xliff:g id="DEVICE_NAME">%2$s</xliff:g>."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Poskusno. Izboljša kakovost zvoka."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Poskusno. Izboljša kakovost zvoka."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Baterija"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Baterija, polnjenje"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Napravo <xliff:g id="DEVICE_NAME">%1$s</xliff:g> preklopite v način za seznanjanje in poskusite znova vzpostaviti povezavo.\n\nČe ta naprava ni v bližini, vam ni treba storiti ničesar."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Spremembe uporabe lokacije za zaznavanje časovnega pasu niso dovoljene"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Če je lokacija naprave na voljo, se lahko uporabi za nastavitev časovnega pasu"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Obvestila"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Splošno"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Prejmite obvestilo, ko se ura samodejno prestavi"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Sprememba časovnega pasu"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Prejmite obvestilo ob samodejni posodobitvi časovnega pasu"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Premikaj zaslon neprekinjeno, kot se premika miška"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Premikaj zaslon tako, da bo miška na sredi zaslona"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Premakni zaslon, ko se miška dotakne robov zaslona"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Sledenje vnašanju"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Lupa sledi besedilu med tipkanjem"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Sledenje fokusu na tipkovnici"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"velikost besedila, velika pisava, velike črke, veliko besedilo, slabovidnost, povečaj besedilo, povečevalnik pisave, povečanje pisave"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"stalno vklopljen ambientalni ohranjevalnik zaslona, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, oznaka, bralnik"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"tipkovnica, tipna tehnologija, vibriranje, tipkanje, odziv"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"zunanji zaslon, povezan zaslon, razširjen zaslon, drugi zaslon, vgrajeni zaslon, razporeditev zaslonov, zrcaljenje, velikost prikaza, sukanje, ločljivost, hitrost osveževanja"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"kazalka, kazalka besedila, kazalec besedila, kazalec, utripanje, interval utripanja, hitrost utripanja, animacija, zmanjšanje števila sličic animacije, odstranitev animacije"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Glasnost in vibriranje"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Izbriši"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Preimenuj"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Izbriši"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Želite izbrisati način »<xliff:g id="MODE">%1$s</xliff:g>«?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Uredi"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Razporedi"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Razpored"</string>
@@ -5891,6 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Slušni pripomoček"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Avtomobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Drugo"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ura"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Omejitev hitrosti prenosa omrežja"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurirajte omejitev dohodne pasovne širine omrežja, ki velja za vsa omrežja, ki zagotavljajo internetno povezljivost."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfiguriranje omejitve hitrosti prenosa omrežja"</string>

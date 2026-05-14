@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"वगळा"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"तुम्ही चेहरे जोडण्याची कमाल संख्या गाठली आहे"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"अधिक चेहरे जोडता येणार नाहीत"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"तुम्ही इंटरनेटशी कनेक्ट केलेले नाही. मागे जा आणि इंटरनेटशी कनेक्ट करा किंवा हे नंतर सेटिंग्जमध्ये सेट करा."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"नोंदणी पूर्ण झाली नाही"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ओके"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"चेहरा नोंदणी वेळ मर्यादा गाठली. पुन्हा प्रयत्न करा."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"सहयोग काढा"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"अ‍ॅप डिस्कनेक्‍ट करायचे आहे का?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ॲप तुमच्या <xliff:g id="DEVICE_NAME">%2$s</xliff:g> शी यापुढे कनेक्ट होणार नाही"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"प्रायोगिक. ऑडिओची गुणवत्ता सुधारते."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"प्रायोगिक. ऑडिओची गुणवत्ता सुधारते."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"बॅटरी"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"बॅटरी, चार्जिंग"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> हे पेअरिंग मोडमध्ये ठेवा आणि पुन्हा कनेक्ट करण्याचा प्रयत्न करा.\n\nहे डिव्हाइस जवळपास नसल्यास, तुम्हाला काहीही करण्याची आवश्यकता नाही."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"स्थानाच्या टाइमझोन डिटेक्शनमधील बदलांना अनुमती नाही"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"तुमचे डिव्हाइस स्थान उपलब्ध असल्यास, ते तुमचा टाइम झोन सेट करण्यासाठी वापरले जाऊ शकते"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"नोटिफिकेशन"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"तुमची वेळ आपोआप बदलते, तेव्हा नोटिफिकेशन मिळवा"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"टाइम झोनमधील बदल"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"तुमचा टाइम झोन आपोआप अपडेट झाल्यावर नोटिफिकेशन मिळवा"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"माउस हलत असताना स्क्रीन सतत हलवा"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"माउस स्क्रीनच्या मध्यभागी ठेऊन स्क्रीन हलवा"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"माउसने स्क्रीनच्या कडांना स्पर्श केल्यावर स्क्रीन हलवा"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"टायपिंगनुसार पुढे जा"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"तुम्ही टाइप करताना मॅग्निफायर हे मजकूर फॉलो करते"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"कीबोर्डचा फोकस फॉलो करा"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"मजकुराचा आकार, मोठी प्रिंट, मोठा फॉंट, मोठा मजकूर, कमी दृश्यमानता, मजकूर आणखी मोठा करा, फॉंटचा आकार मोठा करणारा, फॉंटचा आकार मोठा करणे"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"नेहमी सुरू अँबियंट डिस्प्ले, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, टॅग, रीडर"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"कीबोर्ड, हॅप्टिक्स, व्हायब्रेट, टायपिंग, फीडबॅक"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"बाह्य डिस्प्ले, कनेक्ट केलेला डिस्प्ले, एक्स्टेंडेड डिस्प्ले, दुसरा डिस्प्ले, बिल्ट-इन डिस्प्ले, अरेंज केलेला डिस्प्ले, मिरर, डिस्प्लेचा आकार, रोटेशन, रेझोल्यूशन, रिफ्रेश रेट"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"कॅरेट, मजकूर कॅरेट, मजकूर कर्सर, कर्सर, ब्लिंकिंग, ब्लिंक इंटरव्हल, ब्लिंक रेट, ॲनिमेशन, ॲनिमेशन कमी करा, ॲनिमेशन काढून टाका"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"व्हॉल्यूम आणि व्हायब्रेशन"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"हटवा"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"नाव बदला"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"हटवा"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" मोड हटवायचा आहे का?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"संपादित करा"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"शेड्युल"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"शेड्युल"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"श्रवणयंत्र"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"कार"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"इतर"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"नेटवर्कच्या डाउनलोड रेटची मर्यादा"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"इंटरनेट कनेक्टिव्हिटी पुरवणाऱ्या सर्व नेटवर्कना लागू होणारी नेटवर्क बँडविड्थ प्रवेश रेट मर्यादा कॉन्फिगर करा."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"नेटवर्कच्या डाउनलोड रेटची मर्यादा कॉन्फिगर करा"</string>

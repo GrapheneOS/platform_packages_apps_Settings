@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Keçin"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Maksimum sayda barmaq izi əlavə etmisiniz"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Daha çox üz əlavə etmək mümkün deyil"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"İnternetə qoşulmamısınız. Geri qayıdın və internetə qoşulun, yaxud bunu daha sonra ayarlarda quraşdırın."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Qeydiyyat tamamlanmadı"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Üz qeydiyyatı üçün vaxt limitinə çatdınız. Yenidən cəhd edin."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Əlaqəni silin"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Tətbiq ayrılsın?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> tətbiqi artıq <xliff:g id="DEVICE_NAME">%2$s</xliff:g> cihazınıza qoşulmayacaq"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"Təcrübi. Audio keyfiyyəti yaxşılaşır."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Təcrübi. Audio keyfiyyəti yaxşılaşır."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batareya"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batareya, şarj edilir"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazını birləşdirmə rejiminə keçirin və yenidən qoşulmağa cəhd edin.\n\nBu cihaz yaxınlıqda olmasa, nəsə etməyə ehtiyac yoxdur."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Məkan üzrə saat qurşağının aşkarlanması dəyişikliklərinə icazə verilmir"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Cihazın məkanı əlçatandırsa, saat qurşağını təyin etmək üçün istifadə edilə bilər"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Bildirişlər"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Vaxt avtomatik dəyişdikdə bildiriş alın"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Saat qurşağı dəyişikliyi"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Saat qurşağınız avtomatik güncəlləndikdə bildiriş alın"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Maus hərəkət etdikcə ekranı davamlı olaraq hərəkət etdirin"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Mausu ekranın mərkəzində saxlamaqla ekranı hərəkət etdirin"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Maus ekranın kənarlarına toxunduqda ekranı hərəkət etdirin"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Yazmağı izləyin"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Siz yazarkən böyüdücü mətni izləyir"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Klaviaturanın fokuslandığı elementi izləyin"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"mətn ölçüsü, böyük çap, böyük şrift, böyük mətn, zəif görmə, mətni daha böyük et, şrift böyüdücü, şrift böyütmə"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"həmişə aktiv ambient displey, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, teq, oxuyucu"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"klaviatura, taktil funksiyalar, vibrasiya, yazma, rəy"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"xarici displey, qoşulmuş displey, artırılmış displey, ikinci displey, daxili displey, displeyləri tənzimləmək, güzgü, displey ölçüsü, rotasiya, ayırdetmə, yeniləmə dərəcəsi"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"karet, mətn kareti, mətn kursoru, kursor, yanıb-sönən, yanıb-sönmə intervalı, yanıb-sönmə tezliyi, animasiya, animasiyanı azaltmaq, animasiyanı silmək"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Səs və vibrasiya"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Silin"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Yenidən adlandırın"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Silin"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" rejimi silinsin?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Redaktə edin"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Cədvəllər"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Rejim"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Eşitmə cihazı"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Avtomobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Digər"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Şəbəkə endirmə sürəti limiti"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"İnternet bağlantısı təmin edən bütün şəbəkələrə tətbiq edilən şəbəkə zolaq genişliyi giriş sürəti limitini konfiqurasiya edin."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Şəbəkə endirmə sürəti limitini konfiqurasiya edin"</string>

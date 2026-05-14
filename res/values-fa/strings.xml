@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"رد شدن"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"حداکثر تعداد چهره را اضافه کرده‌اید"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"چهره بیشتری نمی‌توان اضافه کرد"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"به اینترنت متصل نیستید. برگردید و به اینترنت متصل شوید، یا بعداً این مورد را در تنظیمات راه‌اندازی کنید."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"برای شروع، مطمئن شوید به اینترنت متصل هستید تا بتوانید به‌روزرسانی موردنیاز را بارگیری کنید. همچنین می‌توانید آن را بعداً در «تنظیمات» راه‌اندازی کنید."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"امتحان مجدد"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"ثبت کامل نشد"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"تأیید"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"درنگ ثبت چهره به پایان رسید. دوباره امتحان کنید."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"حذف ارتباط"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ارتباط برنامه قطع شود؟"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> برنامه دیگر با <xliff:g id="DEVICE_NAME">%2$s</xliff:g> شما ارتباط نخواهند داشت"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"آزمایشی. کیفیت صدا را بهبود می‌بخشد."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"آزمایشی. کیفیت صدا را بهبود می‌بخشد."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"باتری"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"باتری، درحال شارژ"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> را در حالت جفت‌سازی قرار دهید و دوباره متصل شوید.\n\nاگر این دستگاه در نزدیکی‌تان نیست، نیازی نیست کاری انجام دهید."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"تغییر تشخیص منطقه زمانی بااستفاده از مکان مجاز نیست"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"اگر مکان دستگاهتان دردسترس باشد، می‌توان از آن برای مشخص کردن منطقه زمانی‌تان استفاده کرد"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"اعلان‌ها"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"عمومی"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"وقتی که زمان شما به‌طور خودکار تغییر کند اعلان دریافت می‌کنید"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"تغییر منطقه زمانی"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"هرگاه منطقه زمانی‌تان به‌طور خودکار به‌روز شود، اعلان دریافت کنید"</string>
@@ -2130,10 +2132,10 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"این غلط‌یاب املا ممکن است بتواند همه متنی را که شما وارد می‌کنید از جمله، داده‌های شخصی مانند گذرواژه‌ها و شماره‌های کارت اعتباری را جمع‌آوری کند. این ویژگی توسط برنامه <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ارائه می‌شود. از این غلط‌یاب املا استفاده شود؟"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"تنظیمات"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"زبان"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"نمایش دکمه تعویض‌کننده صفحه‌کلید"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"وقتی فیلد ورودی انتخاب شده است، دکمه تعویض‌کننده صفحه‌کلید در نوار پیمایش نشان داده می‌شود"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"نشان دادن کلید تعویض صفحه‌کلید"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"هنگام انتخاب یک فیلد ورودی، اجازه دهید کلید تعویض صفحه‌کلید در نوار پیمایش نشان داده شود"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"برنامه‌های صفحه‌کلید"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"تنظیمات زبان و برنامه برای <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"تنظیمات زبان و برنامه برای «<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>»"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"برنامه‌های صفحه‌کلید دردسترس"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"گزینه‌ها"</string>
@@ -2334,7 +2336,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"چیدمان‌ها"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"واژه‌نامه شخصی"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"واژه‌نامه شخصی برای کار"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"افزودن واژه برای استفاده در برنامه‌هایی مثل «غلط‌یاب املا»"</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"واژه اضافه کنید تا در برنامه‌هایی مثل «غلط‌یاب املا» استفاده شود"</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"افزودن"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"افزودن به واژه‌نامه"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"عبارت"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"حرکت مداوم صفحه هم‌زمان با حرکت موشواره"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"حرکت صفحه درحالی‌که موشواره در مرکز صفحه ثابت می‌ماند"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"حرکت صفحه زمانی که موشواره به لبه‌های صفحه می‌رسد"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"دنبال کردن تایپ"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"ذره‌بین هم‌زمان با تایپ کردن شما با نوشتار حرکت می‌کند"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"دنبال کردن تمرکز صفحه‌کلید"</string>
@@ -3772,8 +3780,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"اندازه نوشتار، چاپ درشت، قلم بزرگ، نوشتار بزرگ، کم‌بینا، بزرگ کردن نوشتار، بزرگ‌کننده قلم، بزرگ کردن قلم"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"‏نمایشگر محیطی همیشه روشن، AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"‏nfc، برچسب، خوانش‌گر"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"صفحه‌کلید، فناوری لمسی، لرزش، تایپ، بازخورد"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"نمایشگر خارجی، نمایشگر متصل، نمایشگر گسترده، نمایشگر دوم، نمایشگر داخلی، مرتب کردن نمایشگرها، قرینه‌سازی، اندازه نمایش، چرخش، وضوح، نرخ بازآوری"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"هشتک، هشتک نوشتار، مکان‌نمای نوشتار، مکان‌نما، چشمک زدن، فاصله چشمک زدن، نرخ چشمک زدن، پویانمایی، کاهش پویانمایی، برداشتن پویانمایی"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"میزان صدا و لرزش"</string>
@@ -3862,7 +3869,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"حذف"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"تغییر نام"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"حذف"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"حالت «<xliff:g id="MODE">%1$s</xliff:g>» حذف شود؟"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ویرایش"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"زمان‌بندی‌ها"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"زمان‌بندی"</string>
@@ -5891,6 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"سمعک"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"خودرو"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"غیره"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ساعت"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"محدودیت نرخ بارگیری شبکه"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"برای نرخ ورودی پهنای باند شبکه، محدودیت پیکربندی کنید. این محدودیت بر همه شبکه‌هایی که اتصال اینترنت ارائه می‌دهند اعمال می‌شود."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"پیکربندی محدودیت نرخ بارگیری شبکه"</string>

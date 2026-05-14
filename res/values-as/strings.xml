@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"এৰি যাওক"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"আপুনি অনুমোদিত সৰ্বাধিক সংখ্যক চেহেৰা যোগ কৰিছে"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"আৰু বেছি চেহেৰা যোগ কৰিব নোৱাৰি"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"আপুনি ইণ্টাৰনেটৰ সৈতে সংযুক্ত হৈ থকা নাই। উভতি যাওক আৰু ইণ্টাৰনেটৰ সৈতে সংযোগ কৰক বা পাছত ছেটিঙত এইটো ছেট আপ কৰক।"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"আৰম্ভ কৰিবলৈ, আপুনি ইণ্টাৰনেটৰ সৈতে সংযুক্ত হৈ থকাটো নিশ্চিত কৰক যাতে আপুনি প্ৰয়োজনীয় আপডে’টটো ডাউনল’ড কৰিব পাৰে। আপুনি এইটো পাছত ছেটিঙত ছেট আপ কৰিব পাৰে।"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"পুনৰ চেষ্টা কৰক"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"পঞ্জীয়ন সম্পূৰ্ণ নহ’ল"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ঠিক আছে"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"মুখমণ্ডল অন্তৰ্ভুক্ত কৰাৰ সময় উকলিল। আকৌ চেষ্টা কৰক।"</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"জড়িত হৈ থকাটো আঁতৰাওক"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"এপ্‌টোৰ সংযোগ বিচ্ছিন্ন কৰিবনে?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g>এ আৰু আপোনাৰ <xliff:g id="DEVICE_NAME">%2$s</xliff:g>ৰ সৈতে সংযোগ নকৰে"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"পৰীক্ষামূলক। অডিঅ’ৰ গুণগত মান উন্নত কৰে।"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"পৰীক্ষামূলক। অডিঅ’ৰ গুণগত মান উন্নত কৰে।"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"বেটাৰী"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"বেটাৰী চাৰ্জ হৈ আছে"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>ক পেয়াৰ কৰা ম’ডত ৰাখক আৰু পুনৰ সংযোগ কৰিবলৈ চেষ্টা কৰক।\n\nযদি এই ডিভাইচটো আশে-পাশে নাই, তেন্তে আপুনি একো কৰাৰ প্ৰয়োজন নাই।"</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"অৱস্থানৰ সময় মণ্ডল চিনাক্তকৰণৰ সালসলনিৰ অনুমতি দিয়া নহয়"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"যদি আপোনাৰ ডিভাইচৰ অৱস্থান উপলব্ধ হয়, তেন্তে সেইটো আপোনাৰ সময় মণ্ডল ছেট কৰিবলৈ ব্যৱহাৰ কৰা হ’ব পাৰে"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"জাননী"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"সাধাৰণ"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"আপোনাৰ সময় স্বয়ংক্ৰিয়ভাৱে সলনি হ’লে জাননী পাওক"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"সময় মণ্ডল সলনি কৰক"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"আপোনাৰ সময় মণ্ডলটো স্বয়ংক্ৰিয়ভাৱে আপডে’ট হ’লে জাননী পাওক"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"মাউছটো লৰচৰ কৰোঁতে স্ক্ৰীনখনকো অবিৰতভাৱে লৰচৰ কৰক"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"মাউছটো স্ক্ৰীনখনৰ ঠিক মাজত ৰাখি স্ক্ৰীনখন লৰচৰ কৰক"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"মাউছটোৱে স্ক্ৰীনখনৰ কোনো এটা কাষ স্পৰ্শ কৰোঁতে স্ক্ৰীনখন লৰচৰ কৰক"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"টাইপিং অনুসৰণ কৰক"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"আপুনি টাইপ কৰি থাকোঁতে বিবৰ্ধকে পাঠ অনুসৰণ কৰে"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"কীব’ৰ্ডৰ ফ’কাছ ফ’ল’ কৰক"</string>
@@ -3736,7 +3744,7 @@
     <string name="keywords_device_feedback" msgid="5489930491636300027">"বাগ"</string>
     <string name="keywords_ambient_display_screen" msgid="661492302323274647">"স্তিমিত ডিছপ্লে’, বন্ধ স্ক্ৰীনৰ ডিছপ্লে’"</string>
     <string name="keywords_lock_screen_notif" msgid="6363144436467429932">"লক স্ক্ৰীন জাননী, জাননীসমূহ"</string>
-    <string name="keywords_face_settings" msgid="1360447094486865058">"চেহেৰা"</string>
+    <string name="keywords_face_settings" msgid="1360447094486865058">"মুখাৱয়ব"</string>
     <string name="keywords_fingerprint_settings" msgid="7345121109302813358">"ফিংগাৰপ্ৰিণ্ট, ফিংগাৰপ্ৰিণ্ট যোগ কৰক"</string>
     <string name="keywords_biometric_settings" msgid="2173605297939326549">"মুখাৱয়ব, ফিংগাৰপ্ৰিণ্ট, ফিংগাৰপ্ৰিণ্ট যোগ দিয়ক"</string>
     <string name="keywords_active_unlock_settings" msgid="4511320720304388889">"ঘড়ীৰ দ্বাৰা আনলক কৰাৰ সুবিধা, ঘড়ীৰ দ্বাৰা আনলক কৰাৰ সুবিধাটো যোগ দিয়ক"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"পাঠৰ আকাৰ, ডাঙৰ প্ৰিণ্ট, ডাঙৰ ফণ্ট, ডাঙৰ পাঠ, কম দৃষ্টিশক্তি, পাঠৰ আকাৰ ডাঙৰ কৰক, ফণ্ট প্ৰসাৰিত কৰোঁতা, ফণ্টৰ প্ৰসাৰণ"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"এম্বিয়েণ্ট ডিছপ্লে’ সদায় অন কৰি ৰাখক, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"nfc, টেগ, ৰীডাৰ"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"কীব’ৰ্ড, হেপ্‌টিক্স, কম্পন কৰক, টাইপ কৰা, মতামত"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"বাহ্যিক ডিছপ্লে’, সংযুক্ত ডিছপ্লে’, বৰ্দ্ধিত ডিছপ্লে’, দ্বিতীয় ডিছপ্লে’, বিল্ট-ইন ডিছপ্লে’, ডিছপ্লে’ সংগঠিত কৰা, প্ৰতিবিম্বকৰণ, স্ক্ৰীনৰ আকাৰ, ঘূৰ্ণন, ৰিজ’লিউছন, ৰিফ্ৰেশ্ব কৰাৰ হাৰ"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"কেৰেট, পাঠৰ কেৰেট, পাঠৰ কাৰ্ছৰ, কাৰ্ছৰ, ব্লিংক কৰা, ব্লিংকৰ ব্যৱধান, ব্লিংকৰ হাৰ, এনিমেশ্বন, এনিমেশ্বন হ্ৰাস কৰা, এনিমেশ্বন আঁতৰোৱা"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"ভলিউম আৰু কম্পন"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"মচক"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"নতুন নাম দিয়ক"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"মচক"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" ম’ড মচিবনে?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"সম্পাদনা কৰক"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"সময়সূচী"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"সময়সূচী"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"শুনাৰ ডিভাইচ"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"গাড়ী"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"অন্য"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ঘড়ী"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"নেটৱৰ্কৰ ডাউনল’ডৰ হাৰৰ সীমা"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"নেটৱৰ্কৰ বেণ্ডৱিথ ইনগ্ৰেছৰ হাৰৰ সীমা কনফিগাৰ কৰক, যিটো ইণ্টাৰনেট সংযোগ প্ৰদান কৰা আটাইবোৰ নেটৱৰ্কত প্ৰযোজ্য হয়।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"নেটৱৰ্কৰ ডাউনল’ডৰ হাৰৰ সীমা কনফিগাৰ কৰক"</string>

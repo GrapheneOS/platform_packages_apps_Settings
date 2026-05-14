@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"છોડો"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"તમે મહત્તમ ચહેરા ઉમેર્યાં છે"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"વધુ ચહેરા ઉમેરી શકાતા નથી"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"તમે ઇન્ટરનેટ સાથે કનેક્ટેડ નથી. પાછા જાઓ અને ઇન્ટરનેટ સાથે કનેક્ટ કરો અથવા પછીથી સેટિંગમાં આનું સેટઅપ કરો."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"શરૂ કરવા માટે, તમે ઇન્ટરનેટ સાથે કનેક્ટેડ હોવાની ખાતરી કરો જેથી તમે જરૂરી અપડેટ ડાઉનલોડ કરી શકો. તમે સેટિંગમાં જઈને પછીથી પણ તેનું સેટઅપ કરી શકો છો."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"ફરી પ્રયાસ કરો"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"નોંધણી પૂર્ણ થઈ ન હતી"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ઓકે"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"ચહેરાની નોંધણીની સમય મર્યાદા સુધી પહોંચી ગયાં. ફરી પ્રયાસ કરો."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"જોડાણ કાઢી નાખો"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ઍપને ડિસ્કનેક્ટ કરીએ?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ઍપ હવેથી તમારા <xliff:g id="DEVICE_NAME">%2$s</xliff:g> સાથે કનેક્ટ થશે નહીં"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"પ્રાયોગિક. ઑડિયો ક્વૉલિટી બહેતર બનાવે છે."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"પ્રાયોગિક. ઑડિયો ક્વૉલિટી બહેતર બનાવે છે."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"બૅટરી"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"બૅટરી, ચાર્જિંગ"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>ને જોડાણ બનાવવાના મોડમાં મૂકો અને ફરીથી કનેક્ટ કરવાનો પ્રયાસ કરો.\n\nજો આ ડિવાઇસ નજીકમાં ન હોય, તો તમારે કંઈ કરવાની જરૂર નથી."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"સ્થાનના સમય ઝોનની ઓળખમાં ફેરફાર કરવાની મંજૂરી નથી"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"જો તમારા ડિવાઇસનું લોકેશન ઉપલબ્ધ હોય, તો તમારા ટાઇમ ઝોનને સેટ કરવા માટે તેનો ઉપયોગ કરવામાં આવી શકે છે"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"નોટિફિકેશન"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"સામાન્ય"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"જ્યારે તમારો સમય ઑટોમૅટિક રીતે બદલાય, ત્યારે નોટિફિકેશન મેળવો"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"ટાઇમ ઝોનમાં ફેરફાર"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"જ્યારે તમારો ટાઇમ ઝોન ઑટોમૅટિક રીતે અપડેટ થાય ત્યારે કોઈ નોટિફિકેશન મેળવો"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"માઉસ ખસેડાય તેની સાથે સ્ક્રીનને સતત ખસેડો"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"માઉસને સ્ક્રીનની મધ્યમાં રાખીને સ્ક્રીનને ખસેડો"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"જ્યારે માઉસ સ્ક્રીનની કિનારીઓને ટચ કરે, ત્યારે સ્ક્રીનને ખસેડો"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ટાઇપિંગને અનુસરો"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"તમે જેમ જેમ ટાઇપ કરો, તેમ તેમ મેગ્નિફાયર ટેક્સ્ટને અનુસરે છે"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"કીબોર્ડના ફોકસને અનુસરો"</string>
@@ -3859,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ડિલીટ કરો"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"નામ બદલો"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ડિલીટ કરો"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"\"<xliff:g id="MODE">%1$s</xliff:g>\" મોડ ડિલીટ કરીએ?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ફેરફાર કરો"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"શેડ્યૂલ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"શેડ્યૂલ કરો"</string>
@@ -5888,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"સાંભળવામાં મદદ આપતું ડિવાઇસ"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"કાર"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"અન્ય"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"વૉચ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"નેટવર્કની ડાઉનલોડ કરવાના દરની મર્યાદા"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ઇન્ટરનેટ કનેક્ટિવિટી પ્રદાન કરતા બધા નેટવર્ક પર લાગુ થતી નેટવર્ક બૅન્ડવિડ્થના પ્રવેશવાના દરની મર્યાદા ગોઠવો."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"નેટવર્કના ડાઉનલોડ કરવાના દરની મર્યાદા ગોઠવો"</string>

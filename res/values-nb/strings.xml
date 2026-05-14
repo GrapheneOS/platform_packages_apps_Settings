@@ -418,7 +418,10 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Hopp over"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Du har lagt til maksimalt antall ansikter"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Kan ikke legge til flere ansikter"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"Du er ikke tilkoblet internett Gå tilbake og koble til internett, eller konfigurer dette i innstillingene senere."</string>
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
+    <skip />
+    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
+    <skip />
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Registreringen er ikke fullført"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Tidsgrensen for registrering av ansikt er nådd. Prøv på nytt."</string>
@@ -912,7 +915,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Fjern tilknytning"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Vil du koble fra appen?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g>-appen kobler ikke lenger til <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"På forsøksstadiet. Bedrer lydkvaliteten."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"På forsøksstadiet. Bedrer lydkvaliteten."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batteri"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batteri, lader"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Sett <xliff:g id="DEVICE_NAME">%1$s</xliff:g> i sammenkoblingsmodus, og prøv å koble sammen på nytt.\n\nHvis ikke denne enheten er i nærheten, trenger du ikke å gjøre noe."</string>
@@ -1826,6 +1829,8 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Du har ikke tillatelse til å endre gjenkjenning av tidssone"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Hvis enhetsposisjonen er tilgjengelig, kan den brukes for å angi tidssonen din"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Varsler"</string>
+    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
+    <skip />
     <string name="time_notifications_summary" msgid="5669901692108499323">"Bli varslet når klokkeslettet endres automatisk"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Endring av tidssone"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Få et varsel når tidssonen din oppdateres automatisk"</string>
@@ -2448,6 +2453,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Beveg skjermen kontinuerlig når musen beveger seg"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Beveg skjermen, og hold musen midt på skjermen"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Beveg skjermen når musen berører kantene av skjermen"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Følg skriving"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Forstørrelsesglasset følger teksten når du skriver"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Følg tastaturfokuset"</string>
@@ -3770,8 +3781,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"tekststørrelse, stor skrift, stor skrifttype, stor tekst, nedsatt synsevne, gjør tekst større, tekstforstørrer, forstørring av tekst"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"skjermsparer som alltid er på, AOD"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"NFC, brikke, leser"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"tastatur, fysiske effekter, vibrering, skriving, tilbakemelding"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"ekstern skjerm, tilkoblet skjerm, utvidet skjerm, sekundær skjerm, innebygd skjerm, ordne skjermer, speiling, visningsstørrelse, rotasjon, oppløsning, oppdateringsfrekvens"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"tekstmarkør, markør, blinking, blinkeintervall, blinkehastighet, animasjon, reduser animasjon, fjern animasjon"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"Volum og vibrering"</string>
@@ -3860,7 +3870,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Slett"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Gi nytt navn"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Slett"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"Vil du slette «<xliff:g id="MODE">%1$s</xliff:g>»-modus?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Endre"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Tidsplaner"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Tidsplan"</string>
@@ -5889,6 +5900,8 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Høreapparat"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Bil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Annet"</string>
+    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Grense for nedlastingshastighet for nettverket"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurer grensen for innkommende båndbredde i nettverket, som benyttes for alle nettverk som gir internettilkobling."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurer grensen for nedlastingshastighet for nettverket"</string>

@@ -418,7 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"अभी नहीं"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"लाॅक खोलने के लिए इससे ज़्यादा चेहरे नहीं जोड़े जा सकते"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"और चेहरे नहीं जोड़े जा सकते"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="2680132270879475080">"आपका डिवाइस इंटरनेट से कनेक्ट नहीं है. वापस जाएं और इंटरनेट से कनेक्ट करें या इसे सेटिंग में जाकर बाद में सेट अप करें."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"शुरू करने के लिए, पक्का करें कि आपका डिवाइस इंटरनेट से कनेक्ट हो, ताकि आप ज़रूरी अपडेट डाउनलोड कर सकें. इसे बाद में सेटिंग में जाकर भी सेट अप किया जा सकता है."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"फिर से कोशिश करें"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"चेहरा जोड़ने की प्रोसेस पूरी नहीं हो सकी"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ठीक है"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"चेहरा रजिस्टर करने की समय सीमा पूरी हो गई. फिर से कोशिश करें."</string>
@@ -912,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"डिसकनेक्ट करें"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"क्या आप ऐप्लिकेशन को डिसकनेक्ट करना चाहते हैं?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ऐप्लिकेशन अब आपके <xliff:g id="DEVICE_NAME">%2$s</xliff:g> डिवाइस से कनेक्ट नहीं होगा"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="7684848254433230809">"प्रयोग. इससे ऑडियो क्वालिटी बेहतर होगी."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"प्रयोग. इससे ऑडियो क्वालिटी बेहतर होगी."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"बैटरी"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"बैटरी चार्ज हो रही है"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> को दूसरे डिवाइस से जोड़ने वाले मोड में रखें और फिर से कनेक्ट करने की कोशिश करें.\n\nअगर यह डिवाइस आस-पास मौजूद नहीं है, तो आपको कुछ भी करने की ज़रूरत नहीं है."</string>
@@ -1826,6 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"जगह के समय क्षेत्र की पहचान करने की सुविधा में, बदलाव करने की अनुमति नहीं है"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"आपके डिवाइस की जगह की जानकारी उपलब्ध होने पर, इसका इस्तेमाल टाइम ज़ोन को सेट करने के लिए किया जा सकता है"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"सूचनाएं"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"सामान्य"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"समय के अपने-आप बदलने पर सूचना पाएं"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"टाइम ज़ोन बदले जाने की सूचना"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"टाइम ज़ोन अपने-आप अपडेट होने पर सूचना पाएं"</string>
@@ -2448,6 +2450,12 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"माउस का कर्सर मूव होने के साथ-साथ स्क्रीन भी मूव हो"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"कर्सर को स्क्रीन के बीच में रखने पर स्क्रीन मूव हो"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"कर्सर जब स्क्रीन के किनारों को टच करे, तब स्क्रीन मूव हो"</string>
+    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
+    <skip />
+    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
+    <skip />
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"टाइप किए जा रहे टेक्स्ट को ज़ूम करें"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"ज़ूम करने की सुविधा, टेक्स्ट टाइप किए जाने पर उसे बड़ा करके दिखाती है"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"जहां कीबोर्ड हो, वहां ज़ूम इन हो"</string>
@@ -2610,7 +2618,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"सभी ऐप्लिकेशन पर लागू की गई गहरे रंग वाली थीम की सेटिंग खोलें"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"ऐप्लिकेशन पर गहरे रंग वाली थीम लागू करने की सुविधा ज़्यादातर ऐप्लिकेशन को अपने-आप गहरे रंग में बदल देती है, ताकि उसमें मौजूद कॉन्टेंट आसानी से पढ़ा जा सके.\n\nऐप्लिकेशन पर गहरे रंग वाली थीम लागू करने के लिए, उस ऐप्लिकेशन का टॉगल चालू रखें. अगर कोई ऐप्लिकेशन गहरे रंग वाली थीम के साथ सही तरीके से नहीं दिख रहा है, तो ऐप्लिकेशन की थीम का इस्तेमाल करने के लिए, उसका टॉगल बंद करें."</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"ऐनिमेशन हटाएं"</string>
-    <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"स्क्रीन पर ऐनिमेशन नहीं चलेंगे"</string>
+    <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"स्क्रीन पर मूवमेंट कम करें"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"टेक्स्ट कर्सर के ब्लिंक करने की सुविधा"</string>
     <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"टेक्स्ट कर्सर के ब्लिंक करने की स्पीड अडजस्ट करें या ब्लिंक करने की सुविधा बंद करें. मुमकिन है कि यह हर ऐप या साइट पर काम न करे."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"ब्लिंक करने की स्पीड कम करें"</string>
@@ -3770,8 +3778,7 @@
     <string name="keywords_font_size" msgid="1643198841815006447">"टेक्स्ट का साइज़, बड़ा प्रिंट, बड़ा फ़ॉन्ट, बड़ा टेक्स्ट, कम दृष्टि, टेक्स्ट बड़ा करना, फ़ॉन्ट बड़ा करने वाला टूल, फ़ॉन्ट बड़ा करना"</string>
     <string name="keywords_always_show_time_info" msgid="1066752498285497595">"हमेशा चालू रहने वाला ऐंबियंट डिसप्ले, एओडी"</string>
     <string name="keywords_change_nfc_tag_apps_state" msgid="9032287964590554366">"एनएफ़सी, टैग, रीडर"</string>
-    <!-- no translation found for keywords_keyboard_vibration (4593346054959518208) -->
-    <skip />
+    <string name="keywords_keyboard_vibration" msgid="4593346054959518208">"कीबोर्ड, हैप्टिक, वाइब्रेट, टाइपिंग, सुझाव/राय/शिकायत"</string>
     <string name="keywords_external_display_settings" msgid="4717990369488386495">"बाहरी डिसप्ले, कनेक्टेड डिसप्ले, एक्सटेंडेड डिसप्ले, दूसरा डिसप्ले, पहले से मौजूद डिसप्ले, डिसप्ले व्यवस्थित करना, स्क्रीन शेयर करना, डिसप्ले साइज़, रोटेशन, रिज़ॉल्यूशन, रीफ़्रेश रेट"</string>
     <string name="keywords_text_cursor_blink_rate" msgid="7682963763334011148">"कैरेट, टेक्स्ट कैरेट, टेक्स्ट कर्सर, कर्सर, ब्लिंक करना, ब्लिंक इंटरवल, ब्लिंक रेट, ऐनिमेशन, ऐनिमेशन कम करना, ऐनिमेशन हटाना"</string>
     <string name="sound_dashboard_summary" msgid="8254699132423665654">"वॉल्यूम और वाइब्रेशन"</string>
@@ -3860,7 +3867,8 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"मिटाएं"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"नाम बदलें"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"मिटाएं"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="7594340592051947392">"क्या आपको \"<xliff:g id="MODE">%1$s</xliff:g>\" मोड मिटाना है?"</string>
+    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
+    <skip />
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"बदलाव करें"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"शेड्यूल"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"शेड्यूल"</string>
@@ -5889,6 +5897,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"कान की मशीन"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"कार"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"अन्य"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"स्मार्टवॉच"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"नेटवर्क के लिए तय की गई डाउनलोड करने की दर की सीमा"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"नेटवर्क बैंडविड्थ के इन्ग्रेस डेटा ट्रैफ़िक की दर की सीमा को कॉन्फ़िगर करें. यह उन सभी नेटवर्क पर लागू होती है जो इंटरनेट कनेक्टिविटी देते हैं."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"नेटवर्क के लिए तय की गई डाउनलोड करने की दर की सीमा को कॉन्फ़िगर करें"</string>
