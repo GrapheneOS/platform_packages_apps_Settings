@@ -82,7 +82,6 @@ class NfcAndPaymentApiScreen :
             purpose = R.string.require_device_unlock_for_nfc_purpose,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
             precondition(R.string.require_device_unlock_for_nfc_preconditions) {
                 if (
                     !context.packageManager.hasSystemFeature(
@@ -91,14 +90,17 @@ class NfcAndPaymentApiScreen :
                 ) {
                     HardwareUnsupported(R.string.require_device_unlock_for_nfc_unavailable)
                 } else {
-                    val adapter = NfcAdapter.getDefaultAdapter(context)
-                    if (adapter == null) {
-                        HardwareUnsupported(R.string.use_nfc_unavailable)
-                    } else if (!adapter.isSecureNfcSupported) {
-                        HardwareUnsupported(R.string.require_device_unlock_for_nfc_unavailable)
-                    } else {
-                        Allowed
-                    }
+                    Allowed
+                }
+            }
+            precondition(R.string.nfc_adapter_secure_precondition) {
+                val adapter = NfcAdapter.getDefaultAdapter(context)
+                if (adapter == null) {
+                    HardwareUnsupported(R.string.use_nfc_unavailable)
+                } else if (!adapter.isSecureNfcSupported) {
+                    HardwareUnsupported(R.string.require_device_unlock_for_nfc_unavailable)
+                } else {
+                    Allowed
                 }
             }
             get {

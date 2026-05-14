@@ -43,7 +43,6 @@ class WifiDataUsageScreenApi :
     init {
         flag { Flags.catalystMigration26q2() }
 
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
         precondition(R.string.wifi_data_usage_screen_preconditions) {
             if (repository.isAvailable) Allowed
             else if (!repository.hasFeatureWifi) {

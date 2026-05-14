@@ -15736,7 +15736,8 @@
     <string name="long_press_power_assistant_sensitivity_ms_description" translatable="false">A length of time.</string>
     <string name="long_press_power_category_precondition" translatable="false">Requires that long pressing the power button can be configured for Assistant</string>
     <string name="long_press_power_category_unavailable" translatable="false">This device does not support setting the power button to open assistant on long press</string>
-    <string name="long_press_power_sensitivity_precondition" translatable="false">Requires that the device is currently set to launch the Assistant on long press of the power button, and that there are multiple durations available for the long press.</string>
+    <string name="long_press_power_for_assistant_enabled_precondition" translatable="false">Long press power for Assistant must be enabled.</string>
+    <string name="multiple_long_press_durations_supported_precondition" translatable="false">The device must support multiple long press power durations.</string>
     <string name="long_press_power_sensitivity_precondition_set_for_power_button" translatable="false">The device is currently set to launch the Power Menu on long press of the power button</string>
     <string name="long_press_power_sensitivity_no_options" translatable="false">The device does not support setting alternative sensitivities for long pressing power button for Assistant</string>
     <string name="long_press_power_sensitivity_value_description" translatable="false"><xliff:g id="duration_in_millis" example="100">%d</xliff:g>ms</string>
@@ -15744,11 +15745,13 @@
     <!-- User settings screen start -->
     <string name="user_settings_precondition" translatable="false">Requires multiuser configuration to be enabled.</string>
     <string name="user_settings_unsupported" translatable="false">This device does not support multiuser feature.</string>
-    <string name="user_settings_main_switch_precondition" translatable="false">Only full users who are not Guests can access this setting and only on devices that support modifying user switcher state.</string>
+    <string name="allow_change_user_switcher_precondition" translatable="false">Changing the user switcher must be enabled in the system configuration.</string>
     <string name="user_settings_main_switch_set_precondition" translatable="false">Only owner user can modify this setting and only if no work policy restricts it.</string>
-    <string name="user_settings_remove_guest_on_exit_precondition" translatable="false">Requires admin privileges and device support for configuring guest user data removal.</string>
-    <string name="user_settings_enable_guest_calling_precondition" translatable="false">Requires admin privileges and device support for configuring guest telephony.</string>
-    <string name="user_settings_add_users_from_lockscreen_precondition" translatable="false">Requires admin privileges and device support for configuring adding users from lock screen.</string>
+    <string name="guest_ephemeral_state_change_precondition" translatable="false">The device must support changing the guest user\'s ephemeral state.</string>
+    <string name="current_user_admin_precondition" translatable="false">The current user must be an administrator.</string>
+    <string name="telephony_supported_precondition" translatable="false">The device must support telephony features.</string>
+    <string name="add_user_policy_precondition" translatable="false">Adding users must not be restricted by work policy.</string>
+    <string name="user_switching_lockscreen_config_precondition" translatable="false">The device configuration must allow adding users from the lock screen.</string>
     <string name="user_settings_unavailable_user_not_admin" translatable="false">Only an admin user can change this setting.</string>
     <string name="user_settings_restricted_by_work_policy" translatable="false">This setting is restricted by work policy.</string>
     <string name="user_settings_remove_guest_on_exit_unavailable" translatable="false">This device does not support persisting guest data across sessions.</string>
@@ -15762,14 +15765,17 @@
     <!-- User settings screen end -->
     <!-- User details settings screen start -->
     <string name="user_details_settings_user_name_description" translatable="false">All users that can have details page.</string>
-    <string name="user_details_settings_precondition" translatable="false">Opening user details page is available only if multiuser feature is enabled.</string>
+    <string name="user_details_multi_user_precondition" translatable="false">The device must support multiple users.</string>
+    <string name="user_details_self_available_precondition" translatable="false">User details for the current user must be enabled.</string>
     <string name="user_details_settings_unsupported" translatable="false">This device does not support multiuser feature.</string>
     <string name="user_details_settings_for_self_unavailable" translatable="false">Opening user details page for yourself is not supported on this device.</string>
-    <string name="user_details_enable_calling_precondition" translatable="false">Requires that the device supports telephony, the requesting user is admin and selected user is not an owner or restricted user.</string>
+    <string name="voice_calling_supported_precondition" translatable="false">The device must support voice calling.</string>
+    <string name="user_calling_authority_precondition" translatable="false">The current user must be an admin and the target user must be eligible for calling.</string>
     <string name="user_details_enable_calling_unsupported" translatable="false">This device does not support telephony.</string>
     <string name="user_details_setting_unavailable_user_not_admin" translatable="false">Only an admin user can change this setting.</string>
     <string name="user_details_setting_unavailable_for_selected_user" translatable="false">This setting is unavailable for selected user.</string>
-    <string name="user_details_grant_admin_precondition" translatable="false">Admins can change admin status of other full users who are not guests or owner users if the device supports multiple admins and no relevant restrictions are enforced.</string>
+    <string name="multiple_admins_supported_precondition" translatable="false">The device must support multiple administrators.</string>
+    <string name="admin_grant_authority_precondition" translatable="false">The current user must be an admin and the target user must be eligible to be an administrator.</string>
     <string name="user_details_grant_admin_unsupported" translatable="false">This device does not support multiple admins.</string>
     <!-- User details settings screen end -->
 

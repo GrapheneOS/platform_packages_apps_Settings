@@ -51,7 +51,6 @@ class ColorModeApiScreen :
             Flags.catalystMigration26q2()
         }
 
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
         precondition(R.string.color_mode_preconditions) {
             if (!context.colorDisplayManager.isDeviceColorManaged) {
                 HardwareUnsupported("The device does not have a wide color gamut display")

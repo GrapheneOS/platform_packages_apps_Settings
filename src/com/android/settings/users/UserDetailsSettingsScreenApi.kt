@@ -85,21 +85,22 @@ class UserDetailsSettingsScreenApi :
                 extras.putInt(UserDetailsSettings.EXTRA_USER_ID, inputUserId)
             }
         }
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-        precondition(R.string.user_details_settings_precondition) {
-            if (
-                !(UserHandle.MU_ENABLED &&
-                    UserManager.supportsMultipleUsers() &&
-                    !Utils.isMonkeyRunning())
+        precondition(R.string.user_details_multi_user_precondition) {
+            if (UserHandle.MU_ENABLED &&
+                UserManager.supportsMultipleUsers() &&
+                !Utils.isMonkeyRunning()
             ) {
-                HardwareUnsupported(R.string.user_details_settings_unsupported)
-            } else if (
-                !Flags.showUserDetailsSettingsForSelf() &&
-                    Integer.parseInt(parameters[PARAM_TARGET_USER_ID]).equals(context.userId)
-            ) {
-                HardwareUnsupported(R.string.user_details_settings_for_self_unavailable)
-            } else {
                 Allowed
+            } else {
+                HardwareUnsupported(R.string.user_details_settings_unsupported)
+            }
+        }
+        precondition(R.string.user_details_self_available_precondition) {
+            val targetUserId = parameters[PARAM_TARGET_USER_ID]?.toIntOrNull()
+            if (Flags.showUserDetailsSettingsForSelf() || targetUserId != context.userId) {
+                Allowed
+            } else {
+                HardwareUnsupported(R.string.user_details_settings_for_self_unavailable)
             }
         }
 
@@ -109,20 +110,32 @@ class UserDetailsSettingsScreenApi :
             type = AnyBoolean,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition(R.string.user_details_enable_calling_precondition) {
-                val userManager = context.getSystemService(UserManager::class.java)
-                val paramUserId = Integer.parseInt(parameters[PARAM_TARGET_USER_ID])
-                val paramUserInfo = userManager.getUserInfo(paramUserId)
-                if (!Utils.isVoiceCapable(context)) {
+            precondition(R.string.voice_calling_supported_precondition) {
+                if (Utils.isVoiceCapable(context)) {
+                    Allowed
+                } else {
                     HardwareUnsupported(R.string.user_details_enable_calling_unsupported)
-                } else if (!userManager.isAdminUser()) {
-                    Custom(
+                }
+            }
+            precondition(R.string.user_calling_authority_precondition) {
+                val userManager = context.getSystemService(UserManager::class.java)
+                    ?: error("UserManager is not available.")
+
+                if (!userManager.isAdminUser) {
+                    return@precondition Custom(
                         R.string.user_details_setting_unavailable_user_not_admin,
                         stability = PreconditionStability.UNSTABLE,
                     )
-                } else if (
-                    paramUserInfo.isMain() || paramUserInfo.isRestricted || paramUserInfo.isGuest()
+                }
+
+                val paramUserId = parameters[PARAM_TARGET_USER_ID]?.toIntOrNull()
+                    ?: return@precondition Allowed
+                val paramUserInfo = userManager.getUserInfo(paramUserId)
+
+                if (paramUserInfo == null ||
+                    paramUserInfo.isMain() ||
+                    paramUserInfo.isRestricted ||
+                    paramUserInfo.isGuest
                 ) {
                     Custom(
                         R.string.user_details_setting_unavailable_for_selected_user,
@@ -170,25 +183,35 @@ class UserDetailsSettingsScreenApi :
             type = AnyBoolean,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition(R.string.user_details_grant_admin_precondition) {
-                val userManager = context.getSystemService(UserManager::class.java)
-                val paramUserId = Integer.parseInt(parameters[PARAM_TARGET_USER_ID])
-                val paramUserInfo = userManager.getUserInfo(paramUserId)
-                if (!UserManager.isMultipleAdminEnabled()) {
+            precondition(R.string.multiple_admins_supported_precondition) {
+                if (UserManager.isMultipleAdminEnabled()) {
+                    Allowed
+                } else {
                     HardwareUnsupported(R.string.user_details_grant_admin_unsupported)
-                } else if (!userManager.isAdminUser()) {
-                    Custom(
+                }
+            }
+            precondition(R.string.admin_grant_authority_precondition) {
+                val userManager = context.getSystemService(UserManager::class.java)
+                    ?: error("UserManager is not available.")
+
+                if (!userManager.isAdminUser()) {
+                    return@precondition Custom(
                         R.string.user_details_setting_unavailable_user_not_admin,
                         stability = PreconditionStability.UNSTABLE,
                     )
-                } else if (
+                }
+
+                val paramUserId = parameters[PARAM_TARGET_USER_ID]?.toIntOrNull()
+                    ?: return@precondition Allowed
+                val paramUserInfo = userManager.getUserInfo(paramUserId)
+
+                if (paramUserInfo == null ||
                     paramUserInfo.isMain() ||
-                        paramUserInfo.isGuest() ||
-                        userManager.hasUserRestrictionForUser(
-                            UserManager.DISALLOW_GRANT_ADMIN,
-                            paramUserInfo.getUserHandle(),
-                        )
+                    paramUserInfo.isGuest() ||
+                    userManager.hasUserRestrictionForUser(
+                        UserManager.DISALLOW_GRANT_ADMIN,
+                        paramUserInfo.getUserHandle(),
+                    )
                 ) {
                     Custom(
                         R.string.user_details_setting_unavailable_for_selected_user,

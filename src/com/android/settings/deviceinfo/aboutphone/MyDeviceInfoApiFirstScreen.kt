@@ -64,12 +64,19 @@ class MyDeviceInfoApiFirstScreen :
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
             tags(MUSTPASS)
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition(R.string.device_name_preconditions) {
+            precondition(R.string.device_name_config_precondition) {
                 if (!context.resources.getBoolean(R.bool.config_show_device_name)) {
                     HardwareUnsupported(R.string.device_name_not_available)
-                } else if (Utils.isGuestUser(context)) {
-                    Custom("Guest users cannot change device name", stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                } else {
+                    Allowed
+                }
+            }
+            precondition(R.string.user_not_guest_precondition) {
+                if (Utils.isGuestUser(context)) {
+                    Custom(
+                        "Guest users cannot change device name",
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    )
                 } else {
                     Allowed
                 }

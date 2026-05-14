@@ -133,7 +133,6 @@ class PowerUsageSummaryApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
-                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
                 precondition(R.string.charging_status_preconditions) {
                     ensureBatteryInfoInitialized()
                     if (batteryInfo.discharging) {
@@ -179,7 +178,6 @@ class PowerUsageSummaryApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
-                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
                 precondition(R.string.discharging_status_preconditions) {
                     ensureBatteryInfoInitialized()
                     if (!batteryInfo.discharging) {

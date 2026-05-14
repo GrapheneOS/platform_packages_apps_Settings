@@ -135,18 +135,6 @@ class AppDataUsageScreenApiTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    fun getLaunchScreenExtra_nullPackageName_returnsEmptyExtras() = runTest {
-        val schema = screen.parametersSchema!!
-        val validated = schema.prepare(emptyMap())
-        screen.initializeParameters(validated)
-
-        val resultExtras = screen.getLaunchScreenExtra(context)
-
-        assertThat(resultExtras.isEmpty).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getPossibleParameters_returnsFlow() = runTest {
         val possibleParameters = screen.getAllPossibleParameters(context).first()
         assertThat(possibleParameters).isNotNull()

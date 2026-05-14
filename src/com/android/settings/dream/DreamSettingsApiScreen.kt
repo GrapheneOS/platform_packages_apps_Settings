@@ -147,10 +147,8 @@ class DreamSettingsApiScreen :
         ) {
             flag { android.os.Flags.lowLightDreamBehavior() }
 
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
             precondition(R.string.low_light_mode_preconditions) {
-                if (android.os.Flags.lowLightDreamBehavior() &&
-                    !DreamUtils.getLowLightBehaviors(context.resources).isEmpty()) {
+                if (!DreamUtils.getLowLightBehaviors(context.resources).isEmpty()) {
                     Allowed
                 } else {
                     Custom(R.string.screensaver_unavailable_due_to_mode, stability = PreconditionStability.UNSTABLE)

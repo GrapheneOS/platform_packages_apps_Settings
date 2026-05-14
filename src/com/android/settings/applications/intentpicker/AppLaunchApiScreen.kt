@@ -62,7 +62,6 @@ class AppLaunchApiScreen :
             }
         }
 
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
         precondition(R.string.app_launch_settings_screen_preconditions) {
             val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
             val packageInfo =

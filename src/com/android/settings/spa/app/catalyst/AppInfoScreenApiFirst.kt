@@ -126,10 +126,7 @@ class AppInfoScreenApiFirst :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition(
-                "App hibernation must be available on the device and the app must not be archived."
-            ) {
+            precondition(R.string.app_hibernation_available_precondition) {
                 val isFeatureEnabled =
                     DeviceConfig.getBoolean(
                         DeviceConfig.NAMESPACE_APP_HIBERNATION,
@@ -137,26 +134,33 @@ class AppInfoScreenApiFirst :
                         true,
                     )
 
-                if (!isFeatureEnabled)
-                    return@precondition Custom(
-                        "App hibernation is not available on this device",
+                if (!isFeatureEnabled) {
+                    Custom(
+                        R.string.app_hibernation_available_hardware_unsupported,
                         stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                     )
+                } else {
+                    Allowed
+                }
+            }
 
+            precondition(R.string.app_installed_and_not_archived_precondition) {
                 val appInfo =
                     getCachedAppInfo(context, parameters.getRequired(PARAM_PACKAGE), context.userId)
-                        ?: return@precondition Custom(
-                            R.string.installed_app_detail_manage_app_unused_precondition_null_app,
-                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
-                        )
 
-                if (appInfo.isArchived)
-                    return@precondition Custom(
-                        "The app is archived",
+                if (appInfo == null) {
+                    Custom(
+                        R.string.app_unavailable,
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    )
+                } else if (appInfo.isArchived) {
+                    Custom(
+                        R.string.app_archived_invalid_state,
                         stability = PreconditionStability.UNSTABLE,
                     )
-
-                Allowed
+                } else {
+                    Allowed
+                }
             }
 
             get {
@@ -175,28 +179,28 @@ class AppInfoScreenApiFirst :
             }
 
             set {
-                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
                 precondition("The app must not be a critical system app.") {
                     val appInfo =
                         getCachedAppInfo(context, parameters.getRequired(PARAM_PACKAGE), userId)
-                            ?: return@precondition Custom(
-                                R.string
-                                    .installed_app_detail_manage_app_unused_precondition_null_app,
-                                stability = PreconditionStability.UNSTABLE,
-                            )
-
-                    val isEligible =
-                        kotlinx.coroutines.runBlocking {
-                            isHibernationEligibleCached(context, appInfo)
-                        }
-
-                    if (!isEligible) {
+                    if (appInfo == null) {
                         Custom(
-                            R.string.installed_app_detail_manage_app_unused_precondition_exempt_app,
+                            R.string.app_unavailable,
                             stability = PreconditionStability.UNSTABLE,
                         )
                     } else {
-                        Allowed
+                        val isEligible =
+                            kotlinx.coroutines.runBlocking {
+                                isHibernationEligibleCached(context, appInfo)
+                            }
+
+                        if (!isEligible) {
+                            Custom(
+                                R.string.installed_app_detail_manage_app_unused_precondition_exempt_app,
+                                stability = PreconditionStability.UNSTABLE,
+                            )
+                        } else {
+                            Allowed
+                        }
                     }
                 }
 

@@ -60,6 +60,7 @@ class AppDataUsageScreenApi :
                 name = KEY_APP_PACKAGE_NAME,
                 purpose = R.string.app_data_usage_parameter_purpose,
                 type = InstalledPackageName,
+                required = true,
             )
 
             prepareScreenExtras { extras ->
@@ -98,14 +99,8 @@ class AppDataUsageScreenApi :
             type = AnyBoolean,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
             precondition(R.string.app_unrestricted_mobile_data_usage_switch_preconditions) {
-                val packageName =
-                    getPackageName()
-                        ?: return@precondition Custom(
-                            R.string.app_package_name_unavailable,
-                            stability = PreconditionStability.UNSTABLE,
-                        )
+                val packageName = parameters.getRequired(KEY_APP_PACKAGE_NAME)
 
                 runBlocking(Dispatchers.IO) {
                     if (repository.isPolicyAllowAvailable(packageName)) {

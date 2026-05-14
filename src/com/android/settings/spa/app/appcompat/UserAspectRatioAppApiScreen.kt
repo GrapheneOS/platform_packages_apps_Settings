@@ -55,17 +55,21 @@ class UserAspectRatioAppApiScreen :
             }
         }
 
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-        precondition(R.string.user_aspect_ratio_app_screen_preconditions) {
-            val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
-            val app = context.getApplicationInfo(packageName)
-            val manager = UserAspectRatioManager(context)
+        precondition(R.string.user_aspect_ratio_feature_precondition) {
             if (!UserAspectRatioManager.isFeatureEnabled(context)) {
                 Custom(
                     R.string.user_aspect_ratio_screen_unavailable,
                     stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
                 )
-            } else if (app != null && manager.canDisplayAspectRatioUi(app)) {
+            } else {
+                Allowed
+            }
+        }
+        precondition(R.string.app_aspect_ratio_ui_supported_precondition) {
+            val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
+            val app = context.getApplicationInfo(packageName)
+            val manager = UserAspectRatioManager(context)
+            if (app != null && manager.canDisplayAspectRatioUi(app)) {
                 Allowed
             } else {
                 Custom(

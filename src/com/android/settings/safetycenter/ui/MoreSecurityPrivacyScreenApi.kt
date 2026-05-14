@@ -112,14 +112,18 @@ class MoreSecurityPrivacyScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition("The device must support content capture and the feature must not be disabled by any device or enterprise restrictions.") {
+            precondition("The device must support content capture") {
                 if (
                     !ContentCaptureUtils.isFeatureAvailable() ||
                         ContentCaptureUtils.getServiceSettingsComponentName() != null
                 ) {
                     HardwareUnsupported(R.string.content_capture_unavailable)
-                } else if (
+                } else {
+                    Allowed
+                }
+            }
+            precondition("The feature must not be disabled by enterprise restrictions") {
+                if (
                     UserManager.get(context)
                         .hasUserRestrictionForUser(
                             UserManager.DISALLOW_CONTENT_CAPTURE,

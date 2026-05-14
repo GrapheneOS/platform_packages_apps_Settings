@@ -38,24 +38,25 @@ class TrustAgentApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-        precondition("The device must support managing trust agents from settings, and the user must have a lock screen set.") {
+        precondition("The device must support managing trust agents from settings.") {
+            if (context.resources.getBoolean(R.bool.config_show_manage_trust_agents)) {
+                Allowed
+            } else {
+                Custom(R.string.trust_agents_not_available, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+            }
+        }
+        precondition("The user must have a lock screen set.") {
             if (
-                context.resources.getBoolean(R.bool.config_show_manage_trust_agents) &&
-                    FeatureFactory.featureFactory.securityFeatureProvider
-                        .getLockPatternUtils(context)
-                        .isSecure(UserHandle.myUserId())
+                FeatureFactory.featureFactory.securityFeatureProvider
+                    .getLockPatternUtils(context)
+                    .isSecure(UserHandle.myUserId())
             ) {
                 Allowed
             } else {
-                if (!context.resources.getBoolean(R.bool.config_show_manage_trust_agents)) {
-                    Custom(R.string.trust_agents_not_available, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
-                } else {
-                    Custom(
-                        R.string.trust_agents_unset_lock_screen,
-                        stability = PreconditionStability.UNSTABLE,
-                    )
-                }
+                Custom(
+                    R.string.trust_agents_unset_lock_screen,
+                    stability = PreconditionStability.UNSTABLE,
+                )
             }
         }
     }

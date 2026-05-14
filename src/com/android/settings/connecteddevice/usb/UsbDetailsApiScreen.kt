@@ -80,18 +80,26 @@ class UsbDetailsApiScreen :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition(R.string.usb_charge_connected_device_preconditions) {
-                if (
-                    usbDetailsRepository.powerRole != POWER_ROLE_NONE &&
-                        usbDetailsRepository.isSupportAllRoles
-                )
+            precondition(R.string.usb_connected_precondition) {
+                if (usbDetailsRepository.powerRole != POWER_ROLE_NONE) {
                     Allowed
-                else
+                } else {
                     Custom(
                         R.string.usb_charge_connected_device_unavailable,
                         stability = PreconditionStability.UNSTABLE,
                     )
+                }
+            }
+
+            precondition(R.string.usb_power_role_switching_precondition) {
+                if (usbDetailsRepository.isSupportAllRoles) {
+                    Allowed
+                } else {
+                    Custom(
+                        R.string.usb_charge_connected_device_unavailable,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
+                }
             }
 
             get { execute { usbDetailsRepository.powerRole == POWER_ROLE_SOURCE } }

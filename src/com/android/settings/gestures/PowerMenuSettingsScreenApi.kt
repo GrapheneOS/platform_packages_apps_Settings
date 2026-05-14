@@ -105,22 +105,23 @@ class PowerMenuSettingsScreenApi() :
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
-            // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-            precondition(R.string.long_press_power_sensitivity_precondition) {
-                when {
-                    !PowerMenuSettingsUtils.isLongPressPowerForAssistantEnabled(context) -> {
-                        InvalidPreference(
-                            otherPreferenceScreenKey = KEY,
-                            otherPreferenceKey = "gesture_power_menu_long_press_category",
-                            otherPreferenceParams = null,
-                            reason =
-                                R.string
-                                    .long_press_power_sensitivity_precondition_set_for_power_button,
-                        )
-                    }
-                    context.resources.getIntArray(DURATIONS_ARRAY_ID).size < 2 ->
-                        HardwareUnsupported(R.string.long_press_power_sensitivity_no_options)
-                    else -> Allowed
+            precondition(R.string.long_press_power_for_assistant_enabled_precondition) {
+                if (PowerMenuSettingsUtils.isLongPressPowerForAssistantEnabled(context)) {
+                    Allowed
+                } else {
+                    InvalidPreference(
+                        otherPreferenceScreenKey = KEY,
+                        otherPreferenceKey = "gesture_power_menu_long_press_category",
+                        otherPreferenceParams = null,
+                        reason = R.string.long_press_power_sensitivity_precondition_set_for_power_button,
+                    )
+                }
+            }
+            precondition(R.string.multiple_long_press_durations_supported_precondition) {
+                if (context.resources.getIntArray(DURATIONS_ARRAY_ID).size >= 2) {
+                    Allowed
+                } else {
+                    HardwareUnsupported(R.string.long_press_power_sensitivity_no_options)
                 }
             }
             get {

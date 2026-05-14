@@ -46,20 +46,19 @@ class DoubleTapPowerApiFirstScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
-        // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-        precondition(R.string.api_double_tap_power_screen_preconditions) {
-            if (!launchWalletOptionOnPowerDoubleTap()) {
-                HardwareUnsupported(R.string.api_double_tap_power_screen_wallet_feature_unsupported)
+        precondition(R.string.wallet_feature_precondition) {
+            if (launchWalletOptionOnPowerDoubleTap()) {
+                Allowed
             } else {
-                if (
-                    DoubleTapPowerSettingsUtils.isMultiTargetDoubleTapPowerButtonGestureAvailable(
-                        context
-                    )
-                ) {
-                    Allowed
-                } else {
-                    HardwareUnsupported(R.string.api_double_tap_power_screen_gesture_unsupported)
-                }
+                HardwareUnsupported(R.string.api_double_tap_power_screen_wallet_feature_unsupported)
+            }
+        }
+
+        precondition(R.string.double_press_power_gesture_precondition) {
+            if (DoubleTapPowerSettingsUtils.isMultiTargetDoubleTapPowerButtonGestureAvailable(context)) {
+                Allowed
+            } else {
+                HardwareUnsupported(R.string.api_double_tap_power_screen_gesture_unsupported)
             }
         }
         preference(
@@ -92,27 +91,24 @@ class DoubleTapPowerApiFirstScreen :
             }
             set {
                 permissions(WRITE_SECURE_SETTINGS)
-                // TODO(b/506980436): Refactor monolithic preconditions into separate blocks
-                precondition(R.string.gesture_double_power_tap_app_set_preconditions) {
-                    val isDoubleTapPowerButtonGestureEnabled =
-                        DoubleTapPowerSettingsUtils.isDoubleTapPowerButtonGestureEnabled(context)
-                    val isWalletServiceAvailable =
-                        QuickAccessWalletClient.create(context).isWalletServiceAvailable
-                    if (isDoubleTapPowerButtonGestureEnabled && isWalletServiceAvailable) {
+                precondition(R.string.double_press_power_action_enabled_precondition) {
+                    if (DoubleTapPowerSettingsUtils.isDoubleTapPowerButtonGestureEnabled(context)) {
                         Allowed
                     } else {
-                        if (!isDoubleTapPowerButtonGestureEnabled) {
-                            Custom(
-                                R.string.gesture_double_power_tap_app_set_gesture_disabled,
-                                stability = PreconditionStability.UNSTABLE,
-                            )
-                        } else {
-                            Custom(
-                                R.string
-                                    .gesture_double_power_tap_app_set_wallet_service_not_available,
-                                stability = PreconditionStability.UNSTABLE,
-                            )
-                        }
+                        Custom(
+                            R.string.gesture_double_power_tap_app_set_gesture_disabled,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
+                    }
+                }
+                precondition(R.string.wallet_service_available_precondition) {
+                    if (QuickAccessWalletClient.create(context).isWalletServiceAvailable) {
+                        Allowed
+                    } else {
+                        Custom(
+                            R.string.gesture_double_power_tap_app_set_wallet_service_not_available,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                     }
                 }
                 execute { value ->

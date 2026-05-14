@@ -32,10 +32,12 @@
     <string name="app_launch_screen_app_disabled" translatable="false">The app is disabled.</string>
     <string name="app_launch_screen_app_instant" translatable="false">The app is an instant app.</string>
     <string name="app_launch_screen_app_browser" translatable="false">The app is a browser app.</string>
-    <string name="api_double_tap_power_screen_preconditions" translatable="false">The device must have the double-press power button gesture, and the wallet feature.</string>
+    <string name="double_press_power_gesture_precondition" translatable="false">The device must support the double-press power button gesture.</string>
+    <string name="wallet_feature_precondition" translatable="false">The device must support the wallet feature.</string>
     <string name="api_double_tap_power_screen_gesture_unsupported" translatable="false">This device does not support the double-press power button gesture.</string>
     <string name="api_double_tap_power_screen_wallet_feature_unsupported" translatable="false">This device does not support the wallet feature.</string>
-    <string name="gesture_double_power_tap_app_set_preconditions" translatable="false">The double press power action must be enabled and the wallet service must be available.</string>
+    <string name="double_press_power_action_enabled_precondition" translatable="false">The double press power action must be enabled.</string>
+    <string name="wallet_service_available_precondition" translatable="false">The wallet service must be available.</string>
     <string name="gesture_double_power_tap_app_set_gesture_disabled" translatable="false">The double press power action is disabled.</string>
     <string name="gesture_double_power_tap_app_set_wallet_service_not_available" translatable="false">The wallet service is not available.</string>
     <string name="gesture_settings_screen_preconditions" translatable="false">The device must have an available gesture controller.</string>
@@ -54,7 +56,8 @@
     <string name="tap_screen_gesture_hardware_unsupported" translatable="false">This device does not support the tap sensor.</string>
     <string name="device_admin_settings_screen_preconditions" translatable="false">The device must support the device admin settings screen.</string>
     <string name="device_admin_settings_screen_not_available" translatable="false">The config of the device admin settings is not available.</string>
-    <string name="device_name_preconditions" translatable="false">The device must support showing and editing the device name.</string>
+    <string name="device_name_config_precondition" translatable="false">The device must support showing and editing the device name.</string>
+    <string name="user_not_guest_precondition" translatable="false">The current user must not be a guest user.</string>
     <string name="device_name_not_available" translatable="false">The device does not support showing and editing the device name.</string>
     <string name="trust_agents_preconditions" translatable="false">Allow to show the Trust agents screen.</string>
     <string name="trust_agents_not_available" translatable="false">The config of the device admin settings is not available.</string>
@@ -69,7 +72,8 @@
     <string name="user_dict_list_not_supported" translatable="false">There is only one language with a personal dictionary.</string>
     <string name="user_aspect_ratio_screen_unavailable" translatable="false">The aspect ratio feature is not available on your device.</string>
     <string name="user_aspect_ratio_apps_screen_preconditions" translatable="false">The device must support users changing aspect ratio of apps.</string>
-    <string name="user_aspect_ratio_app_screen_preconditions" translatable="false">The device must support users changing aspect ratio of apps and the app must be launchable.</string>
+    <string name="user_aspect_ratio_feature_precondition" translatable="false">The device must support changing the aspect ratio of apps.</string>
+    <string name="app_aspect_ratio_ui_supported_precondition" translatable="false">The app must support changing its aspect ratio and must be launchable.</string>
     <string name="user_aspect_ratio_app_not_launchable" translatable="false">This app is not launchable.</string>
     <string name="safety_center_screen_preconditions" translatable="false">The device must support the Safety Center feature.</string>
     <string name="safety_center_screen_disabled" translatable="false">The device does not support the Safety Center feature.</string>
@@ -110,13 +114,15 @@
     <string name="app_locale_picker_screen_unavailable" translatable="false">Not allow to display Locale Settings UI.</string>
     <string name="usb_transcode_files_preconditions" translatable="false">The USB must be connected and set to File Transfer (MTP) or PTP mode.</string>
     <string name="usb_transcode_files_unavailable" translatable="false">This option is only available when USB file transfer or PTP is active.</string>
-    <string name="usb_charge_connected_device_preconditions" translatable="false">The USB must be connected and the hardware must support power role switching.</string>
+    <string name="usb_connected_precondition" translatable="false">The USB must be connected.</string>
+    <string name="usb_power_role_switching_precondition" translatable="false">The hardware must support power role switching.</string>
     <string name="usb_charge_connected_device_unavailable" translatable="false">This option is only available when the connected device and cable support being charged via USB.</string>
     <string name="wifi_data_usage_screen_preconditions" translatable="false">The device must have a Wi-Fi radio and must have some data usage.</string>
     <string name="wifi_data_usage_screen_unavailable" translatable="false">Wi-Fi data usage is not available on this device.</string>
     <string name="auto_data_switching_preconditions" translatable="false">A secondary SIM must be inserted and the device must have mobile data capability.</string>
     <string name="data_roaming_switch_preconditions" translatable="false">Available when the mobile network is active and a SIM is present.</string>
-    <string name="data_roaming_switch_availability_preconditions" translatable="false">Enabled when data roaming is not restricted by work policy and the carrier allows manual roaming configuration.</string>
+    <string name="data_roaming_work_policy_precondition" translatable="false">Data roaming must not be restricted by work policy.</string>
+    <string name="data_roaming_carrier_config_precondition" translatable="false">The carrier must allow manual roaming configuration.</string>
     <string name="sensor_toggle_unsupported" translatable="false">This device does not support hardware toggles for this sensor.</string>
     <string name="safety_source_unavailable" translatable="false">These settings are not supported.</string>
     <string name="content_capture_unavailable" translatable="false">This feature is not available on your device or has been disabled by your administrator.</string>
@@ -159,8 +165,10 @@
     <string name="use_nfc_preconditions" translatable="false">The device must have near field communication(NFC) capability.</string>
     <string name="use_nfc_unavailable" translatable="false">NFC is not available on this device.</string>
     <string name="require_device_unlock_for_nfc_preconditions" translatable="false">The device must support the require device unlock for NFC payments feature.</string>
+    <string name="nfc_adapter_secure_precondition" translatable="false">The device must have an NFC adapter that supports Secure NFC.</string>
     <string name="require_device_unlock_for_nfc_unavailable" translatable="false">Require device unlock for NFC payments is not supported on this device.</string>
     <string name="uwb_settings_general_precondition" translatable="false">The use of ultra-wideband must be supported by the hardware and must not be restricted by device policy</string>
+    <string name="uwb_policy_precondition" translatable="false">Ultra-wideband must not be restricted for the current user.</string>
     <string name="uwb_settings_set_precondition" translatable="false">Ultra-wideband settings cannot be changed during airplane mode.</string>
     <string name="uwb_settings_unavailable_user_restriction" translatable="false">Ultra-wideband is disabled based on your current settings.</string>
     <string name="uwb_settings_unavailable_hardware" translatable="false">Ultra-wideband is not supported on this device.</string>
@@ -175,4 +183,11 @@
     <string name="hearing_device_control_bt_address_missing" translatable="false">Bluetooth address parameter is missing.</string>
     <string name="hearing_device_control_device_not_found" translatable="false">The hearing device with the specified address was not found.</string>
     <string name="hearing_device_control_preset_not_found" translatable="false">The preset is not found on the hearing device.</string>
+    <string name="user_profile_enabled_precondition" translatable="false">The user profile must be enabled.</string>
+    <string name="app_hibernation_available_precondition" translatable="false">App hibernation must be available on the device.</string>
+    <string name="app_hibernation_available_hardware_unsupported" translatable="false">App hibernation is not available on this device.</string>
+    <string name="app_installed_and_not_archived_precondition" translatable="false">The app must be installed and must not be archived.</string>
+    <string name="app_unavailable" translatable="false">The specified application could not be found on the device.</string>
+    <string name="app_archived_invalid_state" translatable="false">The app is archived.</string>
+    <string name="has_account_precondition" translatable="false">The device must have a valid account.</string>
 </resources>
