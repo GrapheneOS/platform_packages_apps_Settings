@@ -20,21 +20,54 @@ import android.app.supervision.PackageUsagePolicy
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.android.settings.R
 import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
+import kotlin.comparisons.compareBy
+import kotlin.comparisons.compareByDescending
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 /** ViewModel for managing the state of supervision app limits. */
 class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsRepository) : ViewModel() {
 
+    enum class SortOption(
+        val position: Int,
+        val labelResId: Int,
+        val comparator: Comparator<AppItemData>,
+    ) {
+        NAME(0, R.string.supervision_manage_all_apps_sort_by_name, compareBy { it.appName }),
+        RECENTLY_INSTALLED(
+            1,
+            R.string.supervision_manage_all_apps_sort_by_recently_installed,
+            compareByDescending { it.installationTime },
+        ),
+    }
+
     /** List of installed apps on the device. */
     private val _installedApps = MutableStateFlow<List<AppItemData>>(emptyList())
     val installedApps: StateFlow<List<AppItemData>> = _installedApps.asStateFlow()
+
+    private val _sortOption = MutableStateFlow(SortOption.NAME)
+    val sortOption: StateFlow<SortOption> = _sortOption.asStateFlow()
+
+    val sortedApps: StateFlow<List<AppItemData>> =
+        combine(_installedApps, _sortOption) { apps, sortOption ->
+                apps.sortedWith(sortOption.comparator)
+            }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
     var selectedPackageName: String? = null
+
+    fun setSortOption(option: SortOption) {
+        _sortOption.value = option
+    }
 
     init {
         viewModelScope.launch { _installedApps.value = repository.loadInstalledApps() }

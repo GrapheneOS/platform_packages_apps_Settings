@@ -504,6 +504,7 @@
     <string name="supervision_app_store_filters_group_purpose" translatable="false">supervision_app_store_filters_group</string>
     <string name="supervision_app_store_filters_intro_purpose" translatable="false">supervision_app_store_filters_intro</string>
     <string name="supervision_manage_all_apps_purpose" translatable="false">Allows parents to view and manage installed apps on a child\'s device.</string>
+    <string name="supervision_manage_all_apps_sort_spinner_purpose" translatable="false">Allows parents to sort the list of installed apps on a child\'s device by name, installation time, or time spent today.</string>
     <string name="supervision_app_limit_editor_purpose" translatable="false">Allows parents to manage app limits of a specific app on a child\'s device.</string>
     <string name="supervision_app_limit_editor_intro_purpose" translatable="false">supervision_app_limit_editor_intro</string>
     <string name="supervision_app_limit_editor_allow_switch_purpose" translatable="false">supervision_app_limit_editor_allow_switch</string>
