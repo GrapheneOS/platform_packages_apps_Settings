@@ -104,6 +104,6 @@ public class BubbleSummaryPreferenceController extends NotificationPreferenceCon
     }
 
     private boolean isGloballyEnabled() {
-        return BubbleHelper.isEnabledSystemWide(mContext);
+        return BubbleHelper.isEnabledUserWide(mContext);
     }
 }

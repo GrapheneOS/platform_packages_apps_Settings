@@ -18,14 +18,12 @@ package com.android.settings.notification
 
 import android.app.settings.SettingsEnums
 import android.content.Context
-import android.provider.Settings.Secure.NOTIFICATION_BUBBLES
 import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.BubbleNotificationSettingsActivity
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.datastore.KeyValueStore
-import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
@@ -73,11 +71,8 @@ open class BubbleNotificationScreen :
         makeLaunchIntent(context, BubbleNotificationSettingsActivity::class.java, metadata?.key)
 
     override fun getSummary(context: Context): CharSequence? {
-        val enabled =
-            SettingsSecureStore.get(context).getInt(NOTIFICATION_BUBBLES)
-                ?: BubbleHelper.SYSTEM_WIDE_ON
         return context.getString(
-            if (enabled == BubbleHelper.SYSTEM_WIDE_ON)
+            if (BubbleHelper.isEnabledUserWide(context))
                 R.string.notifications_bubble_setting_on_summary
             else R.string.switch_off_text
         )
