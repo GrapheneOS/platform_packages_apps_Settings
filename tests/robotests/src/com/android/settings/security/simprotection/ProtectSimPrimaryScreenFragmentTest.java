@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -55,12 +55,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
     private TestFragment mFragment;
     private Context mContext;
 
-    @Mock
-    private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
-    @Mock
-    private SubscriptionManager mSubscriptionManager;
-    @Mock
-    private TelephonyManager mTelephonyManager;
+    @Mock private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
+    @Mock private SubscriptionManager mSubscriptionManager;
+    @Mock private TelephonyManager mTelephonyManager;
 
     @Before
     public void setUp() {
@@ -109,7 +106,8 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
         doReturn(toggleControllers).when(mFragment).useAll(SimPinProtectionToggleController.class);
         doReturn(changeControllers).when(mFragment).useAll(ChangeSimPinPreferenceController.class);
-        doReturn(convertControllers).when(mFragment)
+        doReturn(convertControllers)
+                .when(mFragment)
                 .useAll(ConvertToEsimPreferenceController.class);
 
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(0)).thenReturn(10);
@@ -127,8 +125,8 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     public void getPreferenceScreenResId_shouldBeCorrect() {
-        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(
-                R.xml.automatic_sim_lock_protection_settings);
+        assertThat(mFragment.getPreferenceScreenResId())
+                .isEqualTo(R.xml.automatic_sim_lock_protection_settings);
     }
 
     @Test

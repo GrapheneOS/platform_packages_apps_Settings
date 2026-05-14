@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 import static android.telephony.TelephonyManager.SIM_STATE_READY;
@@ -62,19 +62,13 @@ import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 public class SimLockPreferenceControllerTest {
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
-    @Mock
-    private SubscriptionManager mSubscriptionManager;
-    @Mock
-    private CarrierConfigManager mCarrierManager;
-    @Mock
-    private UserManager mUserManager;
-    @Mock
-    private TelephonyManager mTelephonyManager;
-    @Mock
-    private PreferenceScreen mScreen;
+    @Mock private SubscriptionManager mSubscriptionManager;
+    @Mock private CarrierConfigManager mCarrierManager;
+    @Mock private UserManager mUserManager;
+    @Mock private TelephonyManager mTelephonyManager;
+    @Mock private PreferenceScreen mScreen;
 
     private SimLockPreferenceController mController;
     private Preference mPreference;
@@ -86,8 +80,8 @@ public class SimLockPreferenceControllerTest {
         MockitoAnnotations.initMocks(this);
         ShadowApplication shadowApplication =
                 shadowOf((Application) ApplicationProvider.getApplicationContext());
-        shadowApplication.setSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE,
-                mSubscriptionManager);
+        shadowApplication.setSystemService(
+                Context.TELEPHONY_SUBSCRIPTION_SERVICE, mSubscriptionManager);
         when(mSubscriptionManager.createForAllUserProfiles()).thenReturn(mSubscriptionManager);
         shadowApplication.setSystemService(Context.CARRIER_CONFIG_SERVICE, mCarrierManager);
         shadowApplication.setSystemService(Context.USER_SERVICE, mUserManager);
@@ -171,7 +165,6 @@ public class SimLockPreferenceControllerTest {
                 .isEqualTo(BasePreferenceController.CONDITIONALLY_UNAVAILABLE);
     }
 
-
     @Test
     public void displayPreference_simReady_enablePreference() {
         mController.displayPreference(mScreen);
@@ -201,8 +194,7 @@ public class SimLockPreferenceControllerTest {
         subscriptionInfoList.add(info);
         when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
         when(mTelephonyManager.hasIccCard()).thenReturn(true);
-        when(mSubscriptionManager.getActiveSubscriptionInfoList())
-                .thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
     }
 
     private void setupMockSimReady() {
@@ -211,7 +203,6 @@ public class SimLockPreferenceControllerTest {
         subscriptionInfoList.add(info);
         when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
         when(mTelephonyManager.getSimState(anyInt())).thenReturn(SIM_STATE_READY);
-        when(mSubscriptionManager.getActiveSubscriptionInfoList())
-                .thenReturn(subscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
     }
 }

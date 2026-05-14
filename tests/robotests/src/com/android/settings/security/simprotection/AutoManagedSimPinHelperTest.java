@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
@@ -50,8 +50,8 @@ import java.util.List;
 public class AutoManagedSimPinHelperTest {
     @Rule
     public final CheckFlagsRule checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule();
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final int SUBSCRIPTION_ID = 3;
     private static final int ESIM_SUBSCRIPTION_ID = 5;
@@ -59,10 +59,8 @@ public class AutoManagedSimPinHelperTest {
     private static final int PSIM_SLOT_INDEX = 1;
     private static final int ESIM_SLOT_INDEX = 2;
 
-    @Mock
-    protected TelephonyManager mTelephonyManager;
-    @Mock
-    protected SubscriptionManager mSubscriptionManager;
+    @Mock protected TelephonyManager mTelephonyManager;
+    @Mock protected SubscriptionManager mSubscriptionManager;
     protected Context mContext;
 
     AutoManagedSimPinHelper mAutoManagedSimPinHelper;
@@ -76,8 +74,8 @@ public class AutoManagedSimPinHelperTest {
 
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
-        when(mTelephonyManager.createForSubscriptionId(eq(SUBSCRIPTION_ID))).thenReturn(
-                mTelephonyManager);
+        when(mTelephonyManager.createForSubscriptionId(eq(SUBSCRIPTION_ID)))
+                .thenReturn(mTelephonyManager);
 
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(mContext);
 
@@ -98,35 +96,37 @@ public class AutoManagedSimPinHelperTest {
     @Test
     @DisableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isPinAutoManagedForSubscription_flagOff() {
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
-        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
-                SUBSCRIPTION_ID)).isFalse();
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
+        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(SUBSCRIPTION_ID))
+                .isFalse();
     }
 
     @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isPinAutoManagedForSubscription_invalidSubscription() {
-        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
-                SubscriptionManager.INVALID_SUBSCRIPTION_ID)).isFalse();
+        assertThat(
+                        mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
+                                SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+                .isFalse();
     }
 
     @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isPinAutoManagedForSubscription_stateManuallyManaged() {
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
-        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
-                SUBSCRIPTION_ID)).isFalse();
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
+        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(SUBSCRIPTION_ID))
+                .isFalse();
     }
 
     @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isPinAutoManagedForSubscription_stateAutoManaged() {
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
-        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
-                SUBSCRIPTION_ID)).isTrue();
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
+        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(SUBSCRIPTION_ID))
+                .isTrue();
     }
 
     @Test
@@ -163,8 +163,8 @@ public class AutoManagedSimPinHelperTest {
     @Test
     public void getFirstPhysicalSimSlot_noSubscriptions() {
         when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(null);
-        assertThat(mAutoManagedSimPinHelper.getFirstPhysicalSimSlot()).isEqualTo(
-                SubscriptionManager.DEFAULT_SIM_SLOT_INDEX);
+        assertThat(mAutoManagedSimPinHelper.getFirstPhysicalSimSlot())
+                .isEqualTo(SubscriptionManager.DEFAULT_SIM_SLOT_INDEX);
     }
 
     @Test
@@ -173,8 +173,8 @@ public class AutoManagedSimPinHelperTest {
         subscriptionInfoList.add(mESimSubscriptionInfo);
 
         when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
-        assertThat(mAutoManagedSimPinHelper.getFirstPhysicalSimSlot()).isEqualTo(
-                SubscriptionManager.DEFAULT_SIM_SLOT_INDEX);
+        assertThat(mAutoManagedSimPinHelper.getFirstPhysicalSimSlot())
+                .isEqualTo(SubscriptionManager.DEFAULT_SIM_SLOT_INDEX);
     }
 
     @Test
@@ -184,8 +184,7 @@ public class AutoManagedSimPinHelperTest {
         subscriptionInfoList.add(mPSimSubscriptionInfo);
 
         when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(subscriptionInfoList);
-        assertThat(mAutoManagedSimPinHelper.getFirstPhysicalSimSlot()).isEqualTo(
-                PSIM_SLOT_INDEX);
+        assertThat(mAutoManagedSimPinHelper.getFirstPhysicalSimSlot()).isEqualTo(PSIM_SLOT_INDEX);
     }
 
     @Test
@@ -212,21 +211,17 @@ public class AutoManagedSimPinHelperTest {
                 .thenReturn(subscriptionInfoList);
 
         // Custom sorting logic explicitly prioritizes pSIM (1) before eSIM (2)
-        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[]{1, 2});
+        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[] {1, 2});
     }
 
     @Test
     public void getActiveSlots_twoPhysicalSims_sortsBySlotIndex() {
         List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
 
-        SubscriptionInfo pSimSlot1 = new SubscriptionInfo.Builder()
-                .setSimSlotIndex(1)
-                .setEmbedded(false)
-                .build();
-        SubscriptionInfo pSimSlot0 = new SubscriptionInfo.Builder()
-                .setSimSlotIndex(0)
-                .setEmbedded(false)
-                .build();
+        SubscriptionInfo pSimSlot1 =
+                new SubscriptionInfo.Builder().setSimSlotIndex(1).setEmbedded(false).build();
+        SubscriptionInfo pSimSlot0 =
+                new SubscriptionInfo.Builder().setSimSlotIndex(0).setEmbedded(false).build();
 
         subscriptionInfoList.add(pSimSlot1);
         subscriptionInfoList.add(pSimSlot0);
@@ -235,21 +230,17 @@ public class AutoManagedSimPinHelperTest {
         when(mSubscriptionManager.getAvailableSubscriptionInfoList())
                 .thenReturn(subscriptionInfoList);
 
-        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[]{0, 1});
+        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[] {0, 1});
     }
 
     @Test
     public void getActiveSlots_twoEmbeddedSims_sortsBySlotIndex() {
         List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
 
-        SubscriptionInfo eSimSlot2 = new SubscriptionInfo.Builder()
-                .setSimSlotIndex(2)
-                .setEmbedded(true)
-                .build();
-        SubscriptionInfo eSimSlot1 = new SubscriptionInfo.Builder()
-                .setSimSlotIndex(1)
-                .setEmbedded(true)
-                .build();
+        SubscriptionInfo eSimSlot2 =
+                new SubscriptionInfo.Builder().setSimSlotIndex(2).setEmbedded(true).build();
+        SubscriptionInfo eSimSlot1 =
+                new SubscriptionInfo.Builder().setSimSlotIndex(1).setEmbedded(true).build();
 
         subscriptionInfoList.add(eSimSlot2);
         subscriptionInfoList.add(eSimSlot1);
@@ -258,6 +249,6 @@ public class AutoManagedSimPinHelperTest {
         when(mSubscriptionManager.getAvailableSubscriptionInfoList())
                 .thenReturn(subscriptionInfoList);
 
-        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[]{1, 2});
+        assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[] {1, 2});
     }
 }

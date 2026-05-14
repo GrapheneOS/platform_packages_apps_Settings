@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.content.Context;
 import android.os.PersistableBundle;
@@ -42,11 +42,12 @@ public class SimLockPreferenceController extends BasePreferenceController {
     public SimLockPreferenceController(Context context, String key) {
         super(context, key);
         mUserManager = (UserManager) context.getSystemService(Context.USER_SERVICE);
-        mCarrierConfigManager = (CarrierConfigManager)
-                mContext.getSystemService(Context.CARRIER_CONFIG_SERVICE);
-        mSubscriptionManager = ((SubscriptionManager) context
-                .getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE))
-                .createForAllUserProfiles();
+        mCarrierConfigManager =
+                (CarrierConfigManager) mContext.getSystemService(Context.CARRIER_CONFIG_SERVICE);
+        mSubscriptionManager =
+                ((SubscriptionManager)
+                                context.getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE))
+                        .createForAllUserProfiles();
         mTelephonyManager = (TelephonyManager) context.getSystemService(Context.TELEPHONY_SERVICE);
     }
 
@@ -120,11 +121,12 @@ public class SimLockPreferenceController extends BasePreferenceController {
         }
 
         for (SubscriptionInfo subInfo : subInfoList) {
-            final TelephonyManager telephonyManager = mTelephonyManager
-                    .createForSubscriptionId(subInfo.getSubscriptionId());
-            final PersistableBundle bundle = mCarrierConfigManager.getConfigForSubId(
-                    subInfo.getSubscriptionId());
-            if (telephonyManager.hasIccCard() && bundle != null
+            final TelephonyManager telephonyManager =
+                    mTelephonyManager.createForSubscriptionId(subInfo.getSubscriptionId());
+            final PersistableBundle bundle =
+                    mCarrierConfigManager.getConfigForSubId(subInfo.getSubscriptionId());
+            if (telephonyManager.hasIccCard()
+                    && bundle != null
                     && !bundle.getBoolean(CarrierConfigManager.KEY_HIDE_SIM_LOCK_SETTINGS_BOOL)) {
                 // one or more sims show sim lock setting UI.
                 return false;

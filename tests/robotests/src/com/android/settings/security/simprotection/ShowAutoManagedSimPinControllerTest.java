@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
@@ -46,10 +46,8 @@ import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 public class ShowAutoManagedSimPinControllerTest {
-    @Mock
-    private TelephonyManager mTelephonyManager;
-    @Mock
-    private SubscriptionManager mSubscriptionManager;
+    @Mock private TelephonyManager mTelephonyManager;
+    @Mock private SubscriptionManager mSubscriptionManager;
     private Context mContext;
     private final int mSubscriptionId = 1234;
 
@@ -75,10 +73,9 @@ public class ShowAutoManagedSimPinControllerTest {
         when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(infoList);
         when(mSubscriptionManager.getAvailableSubscriptionInfoList()).thenReturn(infoList);
         when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt()))
-                    .thenReturn(info);
+                .thenReturn(info);
 
-        when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(
-                mTelephonyManager);
+        when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
 
         mController = new ShowAutoManagedSimPinController(mContext, "key");
         mController.init(0, null);
@@ -87,8 +84,8 @@ public class ShowAutoManagedSimPinControllerTest {
     @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_pinManuallyManaged() {
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_DEPENDENT_SETTING);
     }
@@ -96,8 +93,8 @@ public class ShowAutoManagedSimPinControllerTest {
     @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_pinPlatformManaged() {
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }

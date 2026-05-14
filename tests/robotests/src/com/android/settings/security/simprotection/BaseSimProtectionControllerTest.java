@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
@@ -28,6 +28,8 @@ import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
+import com.android.settings.dashboard.DashboardFragment;
+
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RuntimeEnvironment;
@@ -36,27 +38,32 @@ import java.util.ArrayList;
 import java.util.List;
 
 public abstract class BaseSimProtectionControllerTest {
-    @Mock
-    protected TelephonyManager mTelephonyManager;
-    @Mock
-    protected SubscriptionManager mSubscriptionManager;
-    @Mock
-    protected KeyguardManager mKeyguardManager;
+    @Mock protected TelephonyManager mTelephonyManager;
+    @Mock protected SubscriptionManager mSubscriptionManager;
+    @Mock protected KeyguardManager mKeyguardManager;
     protected SubscriptionInfo mSubscriptionInfo;
     protected Context mContext;
     protected final int mSubscriptionId = 1234;
     protected List<SubscriptionInfo> mSubscriptionInfoList;
 
-    public static class SimPinTestFragment extends BaseSimPinFragment {
+    public static class SimPinTestFragment extends DashboardFragment {
         @Override
         protected int getPreferenceScreenResId() {
             return 0;
         }
+
+        @Override
+        protected String getLogTag() {
+            return "SimPinTestFragmentLogTag";
+        }
+
+        @Override
+        public int getMetricsCategory() {
+            return 0;
+        }
     }
 
-    /**
-     * Must be called by the subclass's {@code @Before} method.
-     */
+    /** Must be called by the subclass's {@code @Before} method. */
     protected void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext = spy(RuntimeEnvironment.application.getApplicationContext());
@@ -75,19 +82,18 @@ public abstract class BaseSimProtectionControllerTest {
         mSubscriptionInfoList = new ArrayList<>();
         mSubscriptionInfoList.add(mSubscriptionInfo);
 
-        when(mSubscriptionManager.getAvailableSubscriptionInfoList()).thenReturn(
-                mSubscriptionInfoList);
-        when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(
-                mSubscriptionInfo);
-        when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(
-                mSubscriptionInfoList);
-        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt())).thenReturn(
-                mSubscriptionInfo);
+        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
+                .thenReturn(mSubscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt()))
+                .thenReturn(mSubscriptionInfo);
+        when(mSubscriptionManager.getActiveSubscriptionInfoList())
+                .thenReturn(mSubscriptionInfoList);
+        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt()))
+                .thenReturn(mSubscriptionInfo);
 
         when(mSubscriptionManager.setDisplayName(any(), anyInt(), anyInt())).thenReturn(0);
         when(mSubscriptionManager.getEnabledSubscriptionId(eq(1))).thenReturn(mSubscriptionId);
-        when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(
-                mTelephonyManager);
+        when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
         when(mKeyguardManager.isDeviceSecure()).thenReturn(true);
     }
 }

@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
-import static com.android.settings.security.ChangeSimPinViewModel.ErrorType.INVALID_FORMAT;
+import static com.android.settings.security.simprotection.model.ChangeSimPinViewModel.ErrorType.INVALID_FORMAT;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -35,6 +35,9 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
+import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.security.simprotection.model.ChangeSimPinViewModel;
+import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
 
 /**
  * Controller for changing the SIM card's PIN when it's managed by the user. This controller can be
@@ -60,7 +63,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     private String mRequestKey;
 
     @Nullable private Preference mPreference;
-    @Nullable private BaseSimPinFragment mFragment;
+    @Nullable private DashboardFragment mFragment;
     @Nullable private ChangeSimPinViewModel mViewModel;
 
     public ChangeSimPinPreferenceController(
@@ -79,7 +82,7 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
     }
 
     /** Initializes the controller with the sim slot and the parent fragment. */
-    public void init(int slotIndex, BaseSimPinFragment fragment) {
+    public void init(int slotIndex, DashboardFragment fragment) {
         mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
         mRequestKey = getClass().getSimpleName() + "_" + getPreferenceKey() + "_" + slotIndex;

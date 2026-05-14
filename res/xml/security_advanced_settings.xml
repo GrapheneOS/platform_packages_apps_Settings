@@ -79,7 +79,7 @@
         android:key="sim_lock_settings"
         android:title="@string/sim_lock_settings_category"
         settings:isPreferenceVisible="@bool/config_show_sim_info"
-        settings:controller="com.android.settings.security.SimLockPreferenceController">
+        settings:controller="com.android.settings.security.simprotection.SimLockPreferenceController">
 
         <intent
             android:action="android.intent.action.MAIN"

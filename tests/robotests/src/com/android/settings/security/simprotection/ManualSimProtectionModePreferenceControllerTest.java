@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
@@ -33,15 +33,16 @@ import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 
 @RunWith(RobolectricTestRunner.class)
-public class ManualSimProtectionModePreferenceControllerTest extends
-        BaseSimProtectionControllerTest {
+public class ManualSimProtectionModePreferenceControllerTest
+        extends BaseSimProtectionControllerTest {
     private ManualSimProtectionModePreferenceController mController;
 
     @Before
     public void setUp() {
         super.setUp();
-        mController = new ManualSimProtectionModePreferenceController(mContext,
-                "sim_protection_mode_manual_key");
+        mController =
+                new ManualSimProtectionModePreferenceController(
+                        mContext, "sim_protection_mode_manual_key");
         mController.init(0, null);
     }
 
@@ -62,8 +63,8 @@ public class ManualSimProtectionModePreferenceControllerTest extends
     @Test
     public void isModeCurrentlyActive_platformManaged() {
         when(mTelephonyManager.isIccLockEnabled()).thenReturn(true);
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
 
         assertThat(mController.isModeCurrentlyActive()).isFalse();
     }
@@ -72,8 +73,8 @@ public class ManualSimProtectionModePreferenceControllerTest extends
     @Test
     public void isModeCurrentlyActive_manuallyManaged() {
         when(mTelephonyManager.isIccLockEnabled()).thenReturn(true);
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
 
         assertThat(mController.isModeCurrentlyActive()).isTrue();
     }
@@ -82,8 +83,8 @@ public class ManualSimProtectionModePreferenceControllerTest extends
     @Test
     public void isModeCurrentlyActive_manuallyManagedAndIccLockOff() {
         when(mTelephonyManager.isIccLockEnabled()).thenReturn(false);
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus()).thenReturn(
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
 
         assertThat(mController.isModeCurrentlyActive()).isFalse();
     }

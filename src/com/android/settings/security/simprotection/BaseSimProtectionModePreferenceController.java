@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
@@ -32,8 +32,10 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.core.BasePreferenceController;
-import com.android.settings.security.SimProtectionModeViewModel.ActionRequest;
-import com.android.settings.security.SimProtectionModeViewModel.RoutedSimPinViewModelEvent;
+import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.security.simprotection.model.ActionRequest;
+import com.android.settings.security.simprotection.model.SimProtectionModeViewModel;
+import com.android.settings.security.simprotection.model.SimProtectionModeViewModel.RoutedSimPinViewModelEvent;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
 /** Base class for controllers of SIM protection-related preferences. */
@@ -42,7 +44,7 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
     protected static final String TAG = "SimPinController";
 
     @Nullable protected SelectorWithWidgetPreference mPreference;
-    @Nullable protected BaseSimPinFragment mFragment;
+    @Nullable protected DashboardFragment mFragment;
 
     protected int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
     protected AutoManagedSimPinHelper mAutoManagedSimPinHelper;
@@ -103,10 +105,11 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
         }
 
         ActionRequest request = event.getContentIfNotHandled();
+        if (request == null) {
+            return;
+        }
+
         switch (request) {
-            case null -> {
-                return;
-            }
             case ActionRequest.PromptBiometrics promptBiometrics -> showAuthenticationDialog();
             case ActionRequest.ShowPinDialog showPinDialog ->
                     showPinEntryDialog(EnterSimPinDialogFragment.newEnterCurrentPin(mRequestKey));
@@ -119,9 +122,7 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
                                     incorrectPinReq.getAttemptsRemaining(), mRequestKey));
             case ActionRequest.ShowGeneratedPin generatedReq ->
                     showGeneratedPinDialog(generatedReq.getGeneratedPin());
-            default -> {
-                Log.e(TAG, "Unknown action request received");
-            }
+            default -> Log.e(TAG, "Unknown action request received");
         }
     }
 
@@ -243,7 +244,7 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
     protected abstract void startViewModelFlow(int subId);
 
     /** Initializes the controller with the sim slot and the parent fragment. */
-    public void init(int slotIndex, BaseSimPinFragment fragment) {
+    public void init(int slotIndex, DashboardFragment fragment) {
         mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
         mRequestKey = getClass().getSimpleName() + "_" + getPreferenceKey() + "_" + slotIndex;

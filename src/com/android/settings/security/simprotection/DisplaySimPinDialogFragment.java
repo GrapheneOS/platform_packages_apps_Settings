@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
@@ -28,13 +28,12 @@ import androidx.appcompat.app.AlertDialog;
 import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 
-
 /**
- * Dialog fragment for showing the generated SIM PIN to the user (the user needs this PIN
- * to use the SIM on other devices).
+ * Dialog fragment for showing the generated SIM PIN to the user (the user needs this PIN to use the
+ * SIM on other devices).
  */
-public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment implements
-        DialogInterface.OnClickListener {
+public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment
+        implements DialogInterface.OnClickListener {
     private boolean mSuccess;
     private String mPin;
 
@@ -62,11 +61,15 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment impl
     public @NonNull Dialog onCreateDialog(@Nullable Bundle savedInstanceState) {
         String message = null;
         if (mSuccess) {
-            message = getContext().getResources().getString(R.string.sim_platform_managed_pin_value)
-                    + " " + mPin;
+            message =
+                    getContext().getResources().getString(R.string.sim_platform_managed_pin_value)
+                            + " "
+                            + mPin;
         } else {
-            message = getContext().getResources().getString(
-                    R.string.sim_platform_managed_pin_failure);
+            message =
+                    getContext()
+                            .getResources()
+                            .getString(R.string.sim_platform_managed_pin_failure);
         }
         return new AlertDialog.Builder(getActivity())
                 .setTitle(R.string.sim_display_platform_managed_pin)

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.security;
+package com.android.settings.security.simprotection;
 
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
@@ -38,6 +38,9 @@ import androidx.lifecycle.ViewModelProvider;
 import androidx.lifecycle.ViewModelStore;
 import androidx.lifecycle.viewmodel.CreationExtras;
 
+import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.security.simprotection.model.ChangeSimPinViewModel;
+
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
@@ -56,7 +59,7 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
 
     @Mock private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
-    @Mock private BaseSimPinFragment mFragment;
+    @Mock private DashboardFragment mFragment;
 
     private ChangeSimPinPreferenceController mController;
 
