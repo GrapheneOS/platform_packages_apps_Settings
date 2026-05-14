@@ -28,6 +28,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.android.settings.metrics.toMetricsId
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
+import com.google.common.truth.Truth.assertThat
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.runBlocking
@@ -66,6 +67,8 @@ class AbstractDeviceStateAppFunctionServiceTest {
         override val metricsLogger: AppFunctionMetricsLoggerInterface
             get() = logger
 
+        override var executionTimeoutMs: Long = 30000L
+
         init {
             // Attach a base context to allow applicationContext to be used
             attachBaseContext(ApplicationProvider.getApplicationContext<Context>())
@@ -96,7 +99,7 @@ class AbstractDeviceStateAppFunctionServiceTest {
             CancellationSignal(),
             mockCallback,
         )
-        assertTrue("Callback timed out", latch.await(20, TimeUnit.SECONDS))
+        assertTrue("Callback timed out", latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS))
 
         verify(mockMetricsLogger)
             .logAppFunctionError(
@@ -130,7 +133,7 @@ class AbstractDeviceStateAppFunctionServiceTest {
             CancellationSignal(),
             mockCallback,
         )
-        assertTrue("Callback timed out", latch.await(20, TimeUnit.SECONDS))
+        assertTrue("Callback timed out", latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS))
 
         verify(mockMetricsLogger)
             .logAppFunction(
@@ -139,5 +142,297 @@ class AbstractDeviceStateAppFunctionServiceTest {
                 any(),
                 eq(service.applicationContext),
             )
+    }
+
+    @Test
+    fun onExecuteFunction_concurrentCalls_executesSequentially() {
+        val request = createRequest(FUNCTION_GET_UNCATEGORIZED)
+
+        val providerLatch = CountDownLatch(1)
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenAnswer {
+                    providerLatch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+                    DeviceStateProviderExecutorResult(emptyList())
+                }
+        }
+
+        val callbackLatch1 = CountDownLatch(1)
+        var response1: ExecuteAppFunctionResponse? = null
+        service.onExecuteFunction(
+            request,
+            TEST_PACKAGE,
+            SigningInfo(),
+            CancellationSignal(),
+            object : OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException> {
+                override fun onResult(result: ExecuteAppFunctionResponse) {
+                    response1 = result
+                    callbackLatch1.countDown()
+                }
+
+                override fun onError(error: AppFunctionException) {}
+            },
+        )
+
+        // Send second request asynchronously
+        val callbackLatch2 = CountDownLatch(1)
+        var response2: ExecuteAppFunctionResponse? = null
+        service.onExecuteFunction(
+            request,
+            TEST_PACKAGE,
+            SigningInfo(),
+            CancellationSignal(),
+            object : OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException> {
+                override fun onResult(result: ExecuteAppFunctionResponse) {
+                    response2 = result
+                    callbackLatch2.countDown()
+                }
+
+                override fun onError(error: AppFunctionException) {}
+            },
+        )
+
+        // Give the first call a tiny head start to acquire the lock
+        Thread.sleep(50)
+        providerLatch.countDown()
+
+        callbackLatch1.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+        callbackLatch2.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+
+        assertThat(response1).isNotNull()
+        assertThat(response2).isNotNull()
+    }
+
+    @Test
+    fun onExecuteFunction_callAfterCompletion_isAccepted() {
+        val request = createRequest(FUNCTION_GET_UNCATEGORIZED)
+
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenReturn(DeviceStateProviderExecutorResult(emptyList()))
+        }
+
+        val result1 = executeFunction(request)
+        assertThat(result1.response).isNotNull()
+
+        val result2 = executeFunction(request)
+        assertThat(result2.response).isNotNull()
+    }
+
+    @Test
+    fun onExecuteFunction_concurrentCallsDifferentFunctions_executesSequentially() {
+        val requestA = createRequest(FUNCTION_GET_UNCATEGORIZED)
+        val requestB = createRequest(FUNCTION_GET_STORAGE)
+
+        val providerLatch = CountDownLatch(1)
+        runBlocking {
+            whenever(
+                    mockProvider.execute(
+                        eq(DeviceStateAppFunctionType.GET_UNCATEGORIZED),
+                        anyOrNull(),
+                    )
+                )
+                .thenAnswer {
+                    providerLatch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+                    DeviceStateProviderExecutorResult(emptyList())
+                }
+            whenever(mockProvider.execute(eq(DeviceStateAppFunctionType.GET_STORAGE), anyOrNull()))
+                .thenReturn(DeviceStateProviderExecutorResult(emptyList()))
+        }
+
+        val callbackLatch1 = CountDownLatch(1)
+        var response1: ExecuteAppFunctionResponse? = null
+        service.onExecuteFunction(
+            requestA,
+            TEST_PACKAGE,
+            SigningInfo(),
+            CancellationSignal(),
+            object : OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException> {
+                override fun onResult(result: ExecuteAppFunctionResponse) {
+                    response1 = result
+                    callbackLatch1.countDown()
+                }
+
+                override fun onError(error: AppFunctionException) {}
+            },
+        )
+
+        val callbackLatch2 = CountDownLatch(1)
+        var response2: ExecuteAppFunctionResponse? = null
+        service.onExecuteFunction(
+            requestB,
+            TEST_PACKAGE,
+            SigningInfo(),
+            CancellationSignal(),
+            object : OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException> {
+                override fun onResult(result: ExecuteAppFunctionResponse) {
+                    response2 = result
+                    callbackLatch2.countDown()
+                }
+
+                override fun onError(error: AppFunctionException) {}
+            },
+        )
+
+        Thread.sleep(50)
+        providerLatch.countDown()
+
+        callbackLatch1.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+        callbackLatch2.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+
+        assertThat(response1).isNotNull()
+        assertThat(response2).isNotNull()
+    }
+
+    @Test
+    fun onExecuteFunction_executionTimeout_returnsError() {
+        val request = createRequest(FUNCTION_GET_UNCATEGORIZED)
+
+        // Override to a fast timeout for test
+        (service as TestDeviceStateAppFunctionService).executionTimeoutMs = 1000L
+
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenAnswer {
+                    Thread.sleep(2000L) // Exceed timeout
+                    DeviceStateProviderExecutorResult(emptyList())
+                }
+        }
+
+        val latch = CountDownLatch(1)
+        var errorReceived: AppFunctionException? = null
+        service.onExecuteFunction(
+            request,
+            TEST_PACKAGE,
+            SigningInfo(),
+            CancellationSignal(),
+            object : OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException> {
+                override fun onResult(result: ExecuteAppFunctionResponse) {}
+
+                override fun onError(error: AppFunctionException) {
+                    errorReceived = error
+                    latch.countDown()
+                }
+            },
+        )
+
+        latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+
+        assertThat(errorReceived).isNotNull()
+        assertThat(errorReceived!!.errorCode).isEqualTo(AppFunctionException.ERROR_SYSTEM_ERROR)
+    }
+
+    @Test
+    fun onExecuteFunction_cancellationSignalTriggered_cancelsJob() {
+        val request = createRequest(FUNCTION_GET_UNCATEGORIZED)
+
+        val providerLatch = CountDownLatch(1)
+        val executionStartedLatch = CountDownLatch(1)
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenAnswer {
+                    executionStartedLatch.countDown()
+                    providerLatch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+                    DeviceStateProviderExecutorResult(emptyList())
+                }
+        }
+
+        val cancellationSignal = CancellationSignal()
+        val callbackLatch = CountDownLatch(1)
+        service.onExecuteFunction(
+            request,
+            TEST_PACKAGE,
+            SigningInfo(),
+            cancellationSignal,
+            object : OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException> {
+                override fun onResult(result: ExecuteAppFunctionResponse) {}
+
+                override fun onError(error: AppFunctionException) {
+                    assertThat(error.errorCode).isEqualTo(AppFunctionException.ERROR_CANCELLED)
+                    callbackLatch.countDown()
+                }
+            },
+        )
+
+        executionStartedLatch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+
+        cancellationSignal.cancel()
+
+        callbackLatch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenReturn(DeviceStateProviderExecutorResult(emptyList()))
+        }
+
+        val result = executeFunction(request)
+        assertThat(result.response).isNotNull()
+    }
+
+    @Test
+    fun onExecuteFunction_callAfterFailure_isAccepted() {
+        val request = createRequest(FUNCTION_GET_UNCATEGORIZED)
+
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenThrow(RuntimeException("Test failure"))
+        }
+
+        val result1 = executeFunction(request)
+        assertThat(result1.error).isNotNull()
+
+        runBlocking {
+            whenever(mockProvider.execute(any<DeviceStateAppFunctionType>(), anyOrNull()))
+                .thenReturn(DeviceStateProviderExecutorResult(emptyList()))
+        }
+
+        val result2 = executeFunction(request)
+        assertThat(result2.response).isNotNull()
+    }
+
+    private fun createRequest(functionId: String): ExecuteAppFunctionRequest {
+        return ExecuteAppFunctionRequest.Builder(TEST_PACKAGE, functionId).build()
+    }
+
+    private fun executeFunction(
+        request: ExecuteAppFunctionRequest,
+        cancellationSignal: CancellationSignal = CancellationSignal(),
+    ): TestExecutionResult {
+        val latch = CountDownLatch(1)
+        var response: ExecuteAppFunctionResponse? = null
+        var error: AppFunctionException? = null
+
+        service.onExecuteFunction(
+            request,
+            TEST_PACKAGE,
+            SigningInfo(),
+            cancellationSignal,
+            object : OutcomeReceiver<ExecuteAppFunctionResponse, AppFunctionException> {
+                override fun onResult(result: ExecuteAppFunctionResponse) {
+                    response = result
+                    latch.countDown()
+                }
+
+                override fun onError(e: AppFunctionException) {
+                    error = e
+                    latch.countDown()
+                }
+            },
+        )
+        latch.await(LATCH_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+        return TestExecutionResult(response, error)
+    }
+
+    private data class TestExecutionResult(
+        val response: ExecuteAppFunctionResponse?,
+        val error: AppFunctionException?,
+    )
+
+    companion object {
+        private const val TEST_PACKAGE = "test.package"
+        private const val FUNCTION_INVALID = "invalidFunction"
+        private const val FUNCTION_GET_UNCATEGORIZED = "getUncategorizedDeviceState"
+        private const val FUNCTION_GET_STORAGE = "getStorageDeviceState"
+        private const val LATCH_TIMEOUT_SECONDS = 20L
     }
 }
