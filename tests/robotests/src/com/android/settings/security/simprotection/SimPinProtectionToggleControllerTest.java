@@ -202,8 +202,9 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt())).thenReturn(builder.build());
         when(mAutoManagedSimPinHelper.isAutoPinAllowed(anyInt())).thenReturn(true);
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
-        assertThat(mControllerForAutoPinManagement.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+        assertThat(mControllerForAutoPinManagement.getAvailabilityStatus())
+                .isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
