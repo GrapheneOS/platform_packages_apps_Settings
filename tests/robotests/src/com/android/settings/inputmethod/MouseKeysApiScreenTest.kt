@@ -31,7 +31,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedFlagCheckException
-import com.android.settings.testutils2.HardwareUnsupportedException
+import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.MissingPermissionException
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
@@ -66,9 +66,9 @@ class MouseKeysApiScreenTest {
 
     @Test
     @EnableFlags(A11yFlags.FLAG_ENABLE_MOUSE_KEY_ENHANCEMENT, Flags.FLAG_CATALYST_MIGRATION_26Q3)
-    fun get_noKeyboard_throwsHardwareUnsupportedException() {
+    fun get_noKeyboard_throwsCustomException() {
         ShadowInputDevice.reset()
-        assertFailsWith<HardwareUnsupportedException> {
+        assertFailsWith<FailedPreconditionException> {
             tester.get<Boolean>(MouseKeysApiScreen.KEY_MOUSE_KEYS_MAIN_SWITCH)
         }
     }

@@ -28,7 +28,8 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
-import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
+import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.IntInRange
 
@@ -39,7 +40,7 @@ class MouseKeysApiScreen :
         key = KEY,
         topLevelSettingsCategory = Category.ACCESSIBILITY,
         fragment = MouseKeysMainPageFragment::class,
-        purpose = R.string.mouse_keys_summary,
+        purpose = R.string.mouse_keys_screen_purpose,
     ) {
     init {
         flag { SettingsFlags.catalystMigration26q3() }
@@ -48,7 +49,7 @@ class MouseKeysApiScreen :
             if (PhysicalKeyboardFragment.getHardKeyboards(context).isNotEmpty()) {
                 Allowed
             } else {
-                HardwareUnsupported(R.string.mouse_keys_unsupported)
+                Custom(R.string.mouse_keys_unsupported, PreconditionStability.UNSTABLE)
             }
         }
 
@@ -56,7 +57,7 @@ class MouseKeysApiScreen :
         preference(
             key = KEY_MOUSE_KEYS_MAIN_SWITCH,
             type = AnyBoolean,
-            purpose = R.string.mouse_keys_main_title,
+            purpose = R.string.mouse_keys_main_switch_purpose,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { InputSettings.isAccessibilityMouseKeysEnabled(context) } }
@@ -70,7 +71,7 @@ class MouseKeysApiScreen :
         preference(
             key = KEY_MOUSE_KEYS_SHORTCUT_PREFERENCE,
             type = AnyBoolean,
-            purpose = R.string.accessibility_mouse_keys_shortcut_title,
+            purpose = R.string.mouse_keys_shortcut_preference_purpose,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -109,7 +110,7 @@ class MouseKeysApiScreen :
         preference(
             key = KEY_MOUSE_KEYS_ACCELERATION_SLIDER,
             type = IntInRange(0, 10),
-            purpose = R.string.mouse_keys_acceleration_seekbar_title,
+            purpose = R.string.mouse_keys_acceleration_slider_purpose,
         ) {
             flag { Flags.enableMouseKeyEnhancement() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -140,7 +141,7 @@ class MouseKeysApiScreen :
         preference(
             key = KEY_MOUSE_KEYS_MAX_SPEED_SLIDER,
             type = IntInRange(1, 10),
-            purpose = R.string.mouse_keys_max_speed_title,
+            purpose = R.string.mouse_keys_max_speed_slider_purpose,
         ) {
             flag { Flags.enableMouseKeyEnhancement() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -169,7 +170,7 @@ class MouseKeysApiScreen :
         preference(
             key = KEY_MOUSE_KEYS_USE_PRIMARY_KEY_PREFERENCE,
             type = AnyBoolean,
-            purpose = R.string.mouse_keys_use_primary_keys_title,
+            purpose = R.string.mouse_keys_use_primary_keys_preference_purpose,
         ) {
             flag { Flags.enableMouseKeyEnhancement() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
