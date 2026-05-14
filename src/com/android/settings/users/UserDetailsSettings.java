@@ -16,6 +16,8 @@
 
 package com.android.settings.users;
 
+import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROFILE_CONFIRM_REMOVE_MESSAGE;
+import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROFILE_CONFIRM_REMOVE_TITLE;
 import static android.os.UserHandle.USER_NULL;
 
 import static com.android.settings.flags.Flags.showUserDetailsSettingsForSelf;
@@ -37,6 +39,7 @@ import android.os.Trace;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.util.Log;
+import android.view.View;
 import android.widget.Toast;
 
 import androidx.activity.result.ActivityResult;
@@ -261,8 +264,7 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
         }
         switch (dialogId) {
             case DIALOG_CONFIRM_REMOVE:
-                return UserDialogs.createRemoveDialog(getActivity(), mUserInfo.id,
-                        (dialog, which) -> removeUserWithAuthCheck());
+                return createRemoveUserDialog(context);
             case DIALOG_CONFIRM_ENABLE_CALLING_AND_SMS:
                 return UserDialogs.createEnablePhoneCallsAndSmsDialog(getActivity(),
                         (dialog, which) -> enableCallsAndSms(true));
@@ -299,6 +301,60 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
                 return createRevokeLastAdminDialog(getContext());
         }
         throw new IllegalArgumentException("Unsupported dialogId " + dialogId);
+    }
+
+    private Dialog createRemoveUserDialog(Context context) {
+        CustomDialogHelper dialogHelper = new CustomDialogHelper(context);
+        dialogHelper.setIcon(context.getDrawable(R.drawable.ic_person_remove));
+        dialogHelper.setMessagePadding(MESSAGE_PADDING);
+        dialogHelper.setPositiveButton(
+                R.string.user_delete_button,
+                view -> {
+                    removeUserWithAuthCheck();
+                    dialogHelper.getDialog().dismiss();
+                });
+        dialogHelper.setBackButton(
+                R.string.cancel,
+                view -> {
+                    dialogHelper.getDialog().dismiss();
+                });
+
+        if (mUserInfo.isManagedProfile()) {
+            DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+            dialogHelper.setTitle(
+                    dpm.getResources()
+                            .getString(
+                                    WORK_PROFILE_CONFIRM_REMOVE_TITLE,
+                                    () ->
+                                            context.getString(
+                                                    R.string.work_profile_confirm_remove_title)));
+            View view = UserDialogs.createRemoveManagedUserDialogView(context, mUserInfo.id);
+            if (view != null) {
+                dialogHelper.addCustomView(view);
+                dialogHelper.setCustomLayoutPadding(0, 0, 0, MESSAGE_PADDING);
+                dialogHelper.setVisibility(CustomDialogHelper.MESSAGE, false);
+            } else {
+                final int defaultWorkProfileConfirmRemoveMessageResourceId =
+                        Flags.removeManagedEsimOnWorkProfileDeletion()
+                                ? R.string.work_profile_confirm_remove_message_with_esim
+                                : R.string.work_profile_confirm_remove_message;
+                dialogHelper.setMessage(
+                        dpm.getResources().getString(
+                                WORK_PROFILE_CONFIRM_REMOVE_MESSAGE,
+                                () -> context.getString(
+                                        defaultWorkProfileConfirmRemoveMessageResourceId)));
+            }
+        } else if (UserHandle.myUserId() == mUserInfo.id) {
+            dialogHelper.setTitle(R.string.user_confirm_remove_self_title);
+            dialogHelper.setMessage(R.string.user_confirm_remove_self_message);
+        } else if (mUserInfo.isRestricted()) {
+            dialogHelper.setTitle(R.string.user_profile_confirm_remove_title);
+            dialogHelper.setMessage(R.string.user_profile_confirm_remove_message);
+        } else {
+            dialogHelper.setTitle(R.string.user_confirm_remove_title);
+            dialogHelper.setMessage(R.string.user_confirm_remove_message);
+        }
+        return dialogHelper.getDialog();
     }
 
     /**
