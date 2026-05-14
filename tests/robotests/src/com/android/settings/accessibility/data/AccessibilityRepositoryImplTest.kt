@@ -27,8 +27,8 @@ import com.android.settings.accessibility.data.AccessibilityRepositoryImpl.Compa
 import com.android.settings.accessibility.data.AccessibilityRepositoryImpl.Companion.SHARING_STOP_TIMEOUT
 import com.android.settings.testutils.AccessibilityTestUtils
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
+import com.android.settingslib.datastore.KeyedDataObservable
 import com.android.settingslib.utils.applications.PackageChangeReason
-import com.android.settingslib.utils.applications.PackageObservable
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.cancel
@@ -58,6 +58,7 @@ class AccessibilityRepositoryImplTest {
     private lateinit var a11yManager: ShadowAccessibilityManager
     private lateinit var repository: AccessibilityRepositoryImpl
     private lateinit var shadowApplication: ShadowApplication
+    private lateinit var packageObservable: KeyedDataObservable<String>
 
     @Before
     fun setUp() {
@@ -68,7 +69,9 @@ class AccessibilityRepositoryImplTest {
             context,
             Intent.ACTION_PACKAGE_CHANGED,
         )
-        repository = AccessibilityRepositoryImpl(context, testScope.backgroundScope)
+        packageObservable = KeyedDataObservable()
+        repository =
+            AccessibilityRepositoryImpl(context, testScope.backgroundScope, packageObservable)
 
         // Initial setup for default data
         val initialServiceInfo = createTestServiceInfo(A11Y_SERVICE_COMPONENT, isTool = true)
@@ -116,7 +119,6 @@ class AccessibilityRepositoryImplTest {
             )
 
             // Notify package changed
-            val packageObservable = PackageObservable.get(context)
             packageObservable.notifyChange(PACKAGE_NAME, PackageChangeReason.CHANGED)
             runCurrent()
 
@@ -155,7 +157,6 @@ class AccessibilityRepositoryImplTest {
             a11yManager.setInstalledAccessibilityServiceList(listOf(serviceInfo1, serviceInfo2))
 
             // Notify package changed
-            val packageObservable = PackageObservable.get(context)
             packageObservable.notifyChange(PACKAGE_NAME, PackageChangeReason.CHANGED)
             advanceTimeBy(FETCH_A11Y_SERVICE_INFO_DELAY)
             runCurrent()
@@ -226,7 +227,6 @@ class AccessibilityRepositoryImplTest {
             a11yManager.setInstalledAccessibilityShortcutListAsUser(emptyList())
 
             // Notify package changed
-            val packageObservable = PackageObservable.get(context)
             packageObservable.notifyChange(PACKAGE_NAME, PackageChangeReason.REMOVED)
             runCurrent()
 
@@ -294,7 +294,6 @@ class AccessibilityRepositoryImplTest {
             a11yManager.setInstalledAccessibilityServiceList(emptyList())
 
             // Notify package changed
-            val packageObservable = PackageObservable.get(context)
             packageObservable.notifyChange(PACKAGE_NAME, PackageChangeReason.REMOVED)
             advanceTimeBy(FETCH_A11Y_SERVICE_INFO_DELAY)
             runCurrent()
@@ -318,7 +317,7 @@ class AccessibilityRepositoryImplTest {
 
             advanceTimeBy(SHARING_STOP_TIMEOUT.inWholeMilliseconds)
             runCurrent()
-            assertThat(PackageObservable.get(context).hasAnyObserver()).isFalse()
+            assertThat(packageObservable.hasAnyObserver()).isFalse()
 
             var collectedCount2 = 0
             val collectionJob2 =
@@ -327,9 +326,9 @@ class AccessibilityRepositoryImplTest {
                 }
             runCurrent()
             assertThat(collectedCount2).isEqualTo(1)
-            assertThat(PackageObservable.get(context).hasAnyObserver()).isTrue()
+            assertThat(packageObservable.hasAnyObserver()).isTrue()
 
-            PackageObservable.get(context).notifyChange(PACKAGE_NAME, PackageChangeReason.CHANGED)
+            packageObservable.notifyChange(PACKAGE_NAME, PackageChangeReason.CHANGED)
             runCurrent()
             assertThat(collectedCount2).isEqualTo(2)
 
@@ -350,7 +349,7 @@ class AccessibilityRepositoryImplTest {
 
             advanceTimeBy(SHARING_STOP_TIMEOUT.inWholeMilliseconds)
             runCurrent()
-            assertThat(PackageObservable.get(context).hasAnyObserver()).isFalse()
+            assertThat(packageObservable.hasAnyObserver()).isFalse()
 
             var collectedCount2 = 0
             val collectionJob2 =
@@ -359,9 +358,9 @@ class AccessibilityRepositoryImplTest {
                 }
             runCurrent()
             assertThat(collectedCount2).isEqualTo(1)
-            assertThat(PackageObservable.get(context).hasAnyObserver()).isTrue()
+            assertThat(packageObservable.hasAnyObserver()).isTrue()
 
-            PackageObservable.get(context).notifyChange(PACKAGE_NAME, PackageChangeReason.CHANGED)
+            packageObservable.notifyChange(PACKAGE_NAME, PackageChangeReason.CHANGED)
             advanceTimeBy(FETCH_A11Y_SERVICE_INFO_DELAY)
             runCurrent()
             assertThat(collectedCount2).isEqualTo(2)
