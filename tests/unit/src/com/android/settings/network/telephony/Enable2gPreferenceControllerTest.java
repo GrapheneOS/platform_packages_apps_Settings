@@ -42,6 +42,7 @@ import android.content.res.Resources;
 import android.os.Bundle;
 import android.os.Looper;
 import android.os.PersistableBundle;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.CarrierConfigManager;
@@ -238,6 +239,7 @@ public final class Enable2gPreferenceControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_KEY_CARRIER_2G_TOGGLE)
+    @DisableFlags(Flags.FLAG_KEY_2G_TOGGLE_EMERGENCY)
     public void setCheckedWithTrue_disable2GToggleEmergency() {
         mController.displayPreference(mPreferenceScreen);
         mCarrierConfig.putBoolean(
