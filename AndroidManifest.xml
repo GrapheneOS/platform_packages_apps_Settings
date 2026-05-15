@@ -2975,8 +2975,7 @@
         <activity
             android:name=".supervision.SupervisionDashboardActivity"
             android:label="@string/supervision_settings_title"
-            android:exported="true"
-            android:featureFlag="android.app.supervision.flags.enable_supervision_settings_screen">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.settings.SUPERVISION_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
