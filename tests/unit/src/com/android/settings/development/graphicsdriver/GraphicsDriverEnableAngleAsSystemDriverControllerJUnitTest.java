@@ -279,7 +279,7 @@ public class GraphicsDriverEnableAngleAsSystemDriverControllerJUnitTest {
     }
 
     @Test
-    public void onDeveloperOptionSwitchDisabled_persistGraphicsEGLValueUnchanged() {
+    public void onDeveloperOptionsDisabled_persistGraphicsEGLValueUnchanged() {
         final String persistGraphicsEGLValueBefore =
                 SystemProperties.get(PROPERTY_PERSISTENT_GRAPHICS_EGL, "");
 
@@ -289,9 +289,9 @@ public class GraphicsDriverEnableAngleAsSystemDriverControllerJUnitTest {
         PropertyChangeSignal propertyChangeSignal1 = new PropertyChangeSignal();
         SystemProperties.addChangeCallback(propertyChangeSignal1.getCountDownJob());
 
-        // Test that onDeveloperOptionSwitchDisabled,
+        // Test that onDeveloperOptionsDisabled,
         // persist.graphics.egl remains unchanged
-        mController.onDeveloperOptionsSwitchDisabled();
+        mController.onDeveloperOptionsDisabled();
         propertyChangeSignal1.wait(100);
         final String persistGraphicsEGLValueAfter =
                 SystemProperties.get(PROPERTY_PERSISTENT_GRAPHICS_EGL);
@@ -302,16 +302,42 @@ public class GraphicsDriverEnableAngleAsSystemDriverControllerJUnitTest {
     }
 
     @Test
-    public void onDeveloperOptionSwitchDisabled_PreferenceCheckedUnchanged() {
+    public void onDeveloperOptionsDisabled_PreferenceCheckedUnchanged() {
         final boolean preferenceIsCheckedBefore = mPreference.isChecked();
-        mController.onDeveloperOptionsSwitchDisabled();
+        mController.onDeveloperOptionsDisabled();
         assertThat(mPreference.isChecked()).isEqualTo(preferenceIsCheckedBefore);
     }
 
     @Test
-    public void onDeveloperOptionSwitchDisabled_PreferenceIsDisabled() {
-        mController.onDeveloperOptionsSwitchDisabled();
+    public void onDeveloperOptionsDisabled_PreferenceIsDisabled() {
+        mController.onDeveloperOptionsDisabled();
         assertThat(mPreference.isEnabled()).isFalse();
+    }
+
+    @Test
+    public void onDeveloperOptionSwitchEnabled_PreferenceIsDisabledWhenUnchecked() {
+        assumeTrue(
+                "Skipping test on device where the switch is not available",
+                sIsControllerAvailableOnDevice);
+
+        when(mSystemPropertiesMock.get(eq(PROPERTY_PERSISTENT_GRAPHICS_EGL), any()))
+                .thenReturn("");
+        mController.onDeveloperOptionsSwitchEnabled();
+        assertFalse(mPreference.isChecked());
+        assertFalse(mPreference.isEnabled());
+    }
+
+    @Test
+    public void onDeveloperOptionSwitchEnabled_PreferenceIsEnabledWhenChecked() {
+        assumeTrue(
+                "Skipping test on device where the switch is not available",
+                sIsControllerAvailableOnDevice);
+
+        when(mSystemPropertiesMock.get(eq(PROPERTY_PERSISTENT_GRAPHICS_EGL), any()))
+                .thenReturn(ANGLE_DRIVER_SUFFIX);
+        mController.onDeveloperOptionsSwitchEnabled();
+        assertTrue(mPreference.isChecked());
+        assertTrue(mPreference.isEnabled());
     }
 
     @Test

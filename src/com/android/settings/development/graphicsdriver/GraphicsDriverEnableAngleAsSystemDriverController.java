@@ -44,7 +44,7 @@ public class GraphicsDriverEnableAngleAsSystemDriverController
 
     private static final String TAG = "GraphicsEnableAngleCtrl";
 
-    private static final String ENABLE_ANELE_AS_SYSTEM_DRIVER_KEY = "enable_angle_as_system_driver";
+    private static final String ENABLE_ANGLE_AS_SYSTEM_DRIVER_KEY = "enable_angle_as_system_driver";
 
     @Nullable private final DevelopmentSettingsDashboardFragment mFragment;
 
@@ -140,7 +140,7 @@ public class GraphicsDriverEnableAngleAsSystemDriverController
 
     @Override
     public String getPreferenceKey() {
-        return ENABLE_ANELE_AS_SYSTEM_DRIVER_KEY;
+        return ENABLE_ANGLE_AS_SYSTEM_DRIVER_KEY;
     }
 
     @Override
@@ -181,10 +181,11 @@ public class GraphicsDriverEnableAngleAsSystemDriverController
     }
 
     @Override
-    protected void onDeveloperOptionsSwitchDisabled() {
-        // disable the switch
-        super.onDeveloperOptionsSwitchDisabled();
+    protected void onDeveloperOptionsSwitchEnabled() {
+        super.onDeveloperOptionsSwitchEnabled();
+        updateState(mPreference);
     }
+
 
     void toggleSwitchBack() {
         final String currentGlesDriver =
@@ -198,7 +199,7 @@ public class GraphicsDriverEnableAngleAsSystemDriverController
         }
 
         if (TextUtils.isEmpty(currentGlesDriver)) {
-            // if persist.graphicx.egl = "", set the persist.graphics.egl back to "angle"
+            // if persist.graphics.egl = "", set the persist.graphics.egl back to "angle"
             GraphicsEnvironment.getInstance().toggleAngleAsSystemDriver(true);
             // toggle switch on
             ((TwoStatePreference) mPreference).setChecked(true);
