@@ -16,13 +16,11 @@
 package com.android.settings.development
 
 import android.content.Context
-import android.permission.flags.Flags.sensitiveNotificationAppProtection
 import android.provider.Settings
-import android.view.flags.Flags.sensitiveContentAppProtection
 import androidx.annotation.VisibleForTesting
 import androidx.preference.Preference
 import androidx.preference.TwoStatePreference
-import com.android.server.notification.Flags.screenshareNotificationHiding
+
 import com.android.settings.core.PreferenceControllerMixin
 import com.android.settingslib.development.DeveloperOptionsPreferenceController
 
@@ -64,8 +62,7 @@ class SensitiveContentProtectionPreferenceController(val context: Context) :
     }
 
     override fun isAvailable(): Boolean {
-        return sensitiveNotificationAppProtection() || screenshareNotificationHiding()
-            || sensitiveContentAppProtection()
+        return true
     }
 
     companion object {
