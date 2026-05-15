@@ -473,4 +473,20 @@ public class PrivateSpaceMaintainerTest {
         assertThat(privateSpaceMaintainer.doesPrivateSpaceExist()).isFalse();
     }
 
+    @Test
+    public void profileBroadcastReceiverUnregister_notRegistered_doesNotThrowException() {
+        assumeTrue(mContext.getSystemService(UserManager.class).canAddPrivateProfile());
+        PrivateSpaceMaintainer privateSpaceMaintainer =
+                PrivateSpaceMaintainer.getInstance(mContext);
+
+        privateSpaceMaintainer.createPrivateSpace();
+
+        var receiver = privateSpaceMaintainer.getProfileBroadcastReceiver();
+        assertThat(receiver).isNotNull();
+
+        receiver.unregister();
+
+        // the receiver was already unregistered so Context will throw IllegalArgumentException
+        receiver.unregister();
+    }
 }
