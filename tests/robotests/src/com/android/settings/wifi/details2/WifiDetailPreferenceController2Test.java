@@ -84,6 +84,7 @@ import com.android.internal.logging.nano.MetricsProto;
 import com.android.settings.R;
 import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
+import com.android.settings.wifi.WifiTestUtils;
 import com.android.settings.wifi.details.WifiNetworkDetailsFragment;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 import com.android.settingslib.core.lifecycle.Lifecycle;
@@ -1206,7 +1207,7 @@ public class WifiDetailPreferenceController2Test {
         when(mMockWifiEntry.canForget()).thenReturn(true);
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mockWifiConfiguration);
         when(mockWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         when(mMockWifiEntry.isModifiableByOtherUsers()).thenReturn(true);
         setUpForConnectedNetwork();
         setUpSpyController();
@@ -1224,7 +1225,7 @@ public class WifiDetailPreferenceController2Test {
         when(mMockWifiEntry.canForget()).thenReturn(true);
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mockWifiConfiguration);
         when(mockWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         when(mMockUserManager.isAdminUser()).thenReturn(true);
         when(mMockWifiEntry.isModifiableByOtherUsers()).thenReturn(false);
         setUpForConnectedNetwork();
@@ -1284,7 +1285,7 @@ public class WifiDetailPreferenceController2Test {
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mockWifiConfiguration);
         when(mMockWifiEntry.isModifiableByOtherUsers()).thenReturn(true);
         when(mockWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         setUpForConnectedNetwork();
         setUpSpyController();
         displayAndResume();
@@ -1368,7 +1369,7 @@ public class WifiDetailPreferenceController2Test {
         when(mockWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
         when(mMockWifiEntry.isModifiableByOtherUsers()).thenReturn(false);
         when(mContext.getSystemService(Context.USER_SERVICE)).thenReturn(mMockUserManager);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
 
         assertThat(mController.canModifyNetwork()).isFalse();
         assertThat(mController.canModifyShareSettings()).isFalse();
@@ -1384,7 +1385,7 @@ public class WifiDetailPreferenceController2Test {
         when(mockWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
         when(mMockWifiEntry.isModifiableByOtherUsers()).thenReturn(true);
         when(mContext.getSystemService(Context.USER_SERVICE)).thenReturn(mMockUserManager);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
 
         assertThat(mController.canModifyNetwork()).isTrue();
         assertThat(mController.canModifyShareSettings()).isFalse();
@@ -1398,7 +1399,7 @@ public class WifiDetailPreferenceController2Test {
         final WifiConfiguration mockWifiConfiguration = mock(WifiConfiguration.class);
         when(mMockWifiEntry.getWifiConfiguration()).thenReturn(mockWifiConfiguration);
         when(mockWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
-        when(mMockUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mMockUserManager, 1, 0);
 
         assertThat(mController.canModifyNetwork()).isTrue();
         assertThat(mController.canModifyShareSettings()).isTrue();
@@ -1452,7 +1453,7 @@ public class WifiDetailPreferenceController2Test {
         setUpForConnectedNetwork();
         setUpSpyController();
         when(mMockWifiEntry.isSharedWithOtherUsers()).thenReturn(true);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         final String label = "title";
         when(mMockWifiEntry.getTitle()).thenReturn(label);
         displayAndResume();
@@ -1473,7 +1474,7 @@ public class WifiDetailPreferenceController2Test {
         setUpForConnectedNetwork();
         setUpSpyController();
         when(mMockWifiEntry.isSharedWithOtherUsers()).thenReturn(true);
-        when(mMockUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mMockUserManager, 1, 0);
         displayAndResume();
 
         mForgetClickListener.getValue().onClick(null);
@@ -1489,7 +1490,7 @@ public class WifiDetailPreferenceController2Test {
         setUpForConnectedNetwork();
         setUpSpyController();
         when(mMockWifiEntry.isSharedWithOtherUsers()).thenReturn(false);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         displayAndResume();
 
         mForgetClickListener.getValue().onClick(null);
@@ -1506,7 +1507,7 @@ public class WifiDetailPreferenceController2Test {
         setUpForConnectedNetwork();
         setUpSpyController();
         when(mMockWifiEntry.isSharedWithOtherUsers()).thenReturn(true);
-        when(mMockUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mMockUserManager, 3, 0);
         displayAndResume();
 
         mForgetClickListener.getValue().onClick(null);
@@ -1656,6 +1657,7 @@ public class WifiDetailPreferenceController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void sharedNetwork_networkNotOwned_showFooter() {
+        WifiTestUtils.createMockUsers(mMockUserManager, 2, 0);
         setUpForConnectedNetwork();
         setUpController();
         final WifiConfiguration mockWifiConfiguration = mock(WifiConfiguration.class);
@@ -1670,6 +1672,7 @@ public class WifiDetailPreferenceController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void sharedNetwork_networkOwned_showFooter() {
+        WifiTestUtils.createMockUsers(mMockUserManager, 2, 0);
         setUpForConnectedNetwork();
         setUpController();
         final WifiConfiguration mockWifiConfiguration = mock(WifiConfiguration.class);

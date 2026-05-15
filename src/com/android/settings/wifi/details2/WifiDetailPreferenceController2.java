@@ -45,7 +45,6 @@ import android.net.wifi.WifiConfiguration;
 import android.net.wifi.WifiInfo;
 import android.net.wifi.WifiManager;
 import android.os.Handler;
-import android.os.UserManager;
 import android.provider.Telephony.CarrierId;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
@@ -162,7 +161,6 @@ public class WifiDetailPreferenceController2 extends AbstractPreferenceControlle
     private String[] mSignalStr;
     private final WifiManager mWifiManager;
     private final MetricsFeatureProvider mMetricsFeatureProvider;
-    private final UserManager mUserManager;
 
     // UI elements - in order of appearance
     private ActionButtonsPreference mButtonsPref;
@@ -322,7 +320,6 @@ public class WifiDetailPreferenceController2 extends AbstractPreferenceControlle
         mMetricsFeatureProvider = metricsFeatureProvider;
         mIconInjector = injector;
         mClock = clock;
-        mUserManager = context.getSystemService(UserManager.class);
 
         lifecycle.addObserver(this);
     }
@@ -911,7 +908,7 @@ public class WifiDetailPreferenceController2 extends AbstractPreferenceControlle
             return;
         } else if (WifiUtils.isWifiMultiuserEnabled()
                         && mWifiEntry.isSharedWithOtherUsers()
-                        && mUserManager.getUserCount() > 1) {
+                        && WifiUtils.hasMultipleNonProfileUsers(mContext)) {
             showConfirmForgetDialog(
                     R.string.wifi_forget_dialog_title,
                     mContext.getString(

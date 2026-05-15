@@ -20,7 +20,6 @@ import static com.android.settingslib.wifi.WifiUtils.getHotspotIconResource;
 import android.content.Context;
 import android.content.res.Resources;
 import android.graphics.drawable.Drawable;
-import android.os.UserManager;
 import android.text.TextUtils;
 import android.view.View;
 import android.widget.ImageButton;
@@ -167,12 +166,8 @@ public class WifiEntryPreference extends RestrictedPreference implements
     }
 
     private boolean displaySharedIcon() {
-        if (!com.android.settings.wifi.WifiUtils.isWifiMultiuserEnabled()) {
-            return false;
-        }
-
-        UserManager userManager = getContext().getSystemService(UserManager.class);
-        if (userManager.getUserCount() <= 1) {
+        if (!com.android.settings.wifi.WifiUtils.isWifiMultiuserEnabled()
+                || !com.android.settings.wifi.WifiUtils.hasMultipleNonProfileUsers(getContext())) {
             return false;
         }
 

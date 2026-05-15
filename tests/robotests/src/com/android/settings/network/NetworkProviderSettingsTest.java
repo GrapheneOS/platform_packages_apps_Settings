@@ -91,6 +91,7 @@ import com.android.settings.wifi.ConnectedWifiEntryPreference;
 import com.android.settings.wifi.LongPressWifiEntryPreference;
 import com.android.settings.wifi.WifiConfigController2;
 import com.android.settings.wifi.WifiDialog2;
+import com.android.settings.wifi.WifiTestUtils;
 import com.android.settingslib.utils.StringUtil;
 import com.android.settingslib.widget.FooterPreference;
 import com.android.settingslib.widget.LayoutPreference;
@@ -239,7 +240,7 @@ public class NetworkProviderSettingsTest {
         final int creatorUserId = isOwner ? USER_ID_CURRENT : USER_ID_OTHER;
         when(mWifiEntry.getWifiConfiguration()).thenReturn(config);
         when(config.getCreatorUserId()).thenReturn(creatorUserId);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
     }
 
     @Test

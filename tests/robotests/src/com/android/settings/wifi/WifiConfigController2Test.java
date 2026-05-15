@@ -67,6 +67,7 @@ import com.android.settings.flags.Flags;
 import com.android.settings.network.SubscriptionUtil;
 import com.android.settings.utils.AndroidKeystoreAliasLoader;
 import com.android.settings.widget.EnhancedSettingsSpinnerAdapter;
+import com.android.settings.wifi.WifiTestUtils;
 import com.android.settings.wifi.details2.WifiPrivacyPreferenceController;
 import com.android.settings.wifi.details2.WifiPrivacyPreferenceController2;
 import com.android.wifitrackerlib.WifiEntry;
@@ -256,7 +257,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void saveSharedField() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         createController(null, WifiConfigUiBase2.MODE_CONNECT, false);
         final MaterialSwitch sharedSwitch = mView.findViewById(R.id.share_wifi_network);
 
@@ -272,7 +273,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void editConfigurationFieldState() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         createController(null, WifiConfigUiBase2.MODE_CONNECT, false);
         final MaterialSwitch editConfigurationSwitch =
                 mView.findViewById(R.id.edit_wifi_network_configuration);
@@ -291,7 +292,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkSharingFieldsVisibility() {
-        when(mUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mUserManager, 1, 1);
         createController(null, WifiConfigUiBase2.MODE_CONNECT, false);
         shadowOf(Looper.getMainLooper()).idle();
 
@@ -306,7 +307,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkSharingFieldsVisibility_modifyNetwork() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -325,7 +326,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkIpSpinnerState_networkNotOwned_multipleUsers() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -340,7 +341,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkIpSpinnerState_networkNotOwned_singleUser() {
-        when(mUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mUserManager, 1, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -355,7 +356,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkIpSpinnerState_networkOwned_multipleUsers() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -370,7 +371,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkProxySpinnerState_networkNotOwned_multipleUsers() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -385,7 +386,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkProxySpinnerState_networkNotOwned_singleUser() {
-        when(mUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mUserManager, 1, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -400,7 +401,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkProxySpinnerState_networkOwned_multipleUsers() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -415,7 +416,7 @@ public class WifiConfigController2Test {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkFieldsState_networkNotEditable_allFieldsDisabled() {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -459,7 +460,7 @@ public class WifiConfigController2Test {
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkSharingSwitchDisablement_guestUser() {
         ShadowWifiUtils.setIsGuestUser(true);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         createController(null, WifiConfigUiBase2.MODE_CONNECT, false);
         shadowOf(Looper.getMainLooper()).idle();
 
@@ -475,7 +476,7 @@ public class WifiConfigController2Test {
     @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void checkFieldsState_networkEditable_allFieldsEnabled() {
         ShadowWifiUtils.setIsGuestUser(false);
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -783,7 +784,7 @@ public class WifiConfigController2Test {
     }
 
     private void checkSavedSharedValue(boolean shared) {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
@@ -797,7 +798,7 @@ public class WifiConfigController2Test {
     }
 
     private void checkSavedEditConfigValue(boolean allowEditsByOtherUsers) {
-        when(mUserManager.getUserCount()).thenReturn(2);
+        WifiTestUtils.createMockUsers(mUserManager, 2, 0);
         when(mWifiEntry.isSaved()).thenReturn(true);
         final WifiConfiguration mockWifiConfig = spy(new WifiConfiguration());
         when(mockWifiConfig.getIpConfiguration()).thenReturn(mock(IpConfiguration.class));
