@@ -155,6 +155,7 @@ import com.android.settings.gestures.PickupGestureApiScreen
 import com.android.settings.gestures.PowerMenuSettingsScreenApi
 import com.android.settings.gestures.SwipeToNotificationApiScreen
 import com.android.settings.gestures.SystemNavigationGestureScreen
+import com.android.settings.gestures.SystemNavigationGestureSettingsApiScreen
 import com.android.settings.gestures.TapScreenGestureApiScreen
 import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
 import com.android.settings.inputmethod.KeyboardSettingsApiScreen
@@ -907,4 +908,8 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = MouseKeysApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = GestureNavigationSettingsApiScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = SystemNavigationGestureSettingsApiScreen.KEY,
+        ),
     )

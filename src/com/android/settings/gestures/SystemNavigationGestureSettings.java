@@ -355,4 +355,4 @@ public class SystemNavigationGestureSettings extends RadioButtonPickerFragment i
         return R.string.help_uri_default;
     }
 }
-// LINT.ThenChange(SystemNavigationGestureScreen.kt)
+// LINT.ThenChange(SystemNavigationGestureScreen.kt, SystemNavigationGestureSettingsApiScreen.kt)
