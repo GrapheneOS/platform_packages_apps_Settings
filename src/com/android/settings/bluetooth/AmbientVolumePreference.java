@@ -18,7 +18,6 @@ package com.android.settings.bluetooth;
 
 import static android.bluetooth.AudioInputControl.MUTE_DISABLED;
 import static android.bluetooth.AudioInputControl.MUTE_MUTED;
-import static android.bluetooth.AudioInputControl.MUTE_NOT_MUTED;
 import static android.view.View.GONE;
 import static android.view.View.VISIBLE;
 
@@ -46,7 +45,6 @@ import com.google.common.collect.BiMap;
 import com.google.common.collect.HashBiMap;
 import com.google.common.primitives.Ints;
 
-import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
@@ -171,7 +169,7 @@ public class AmbientVolumePreference extends PreferenceGroup implements AmbientV
         AmbientVolumeSliderPreference slider = mSideToSliderMap.get(side);
         if (slider != null) {
             slider.setMuteState(muteState);
-            updateMuteStateFromSide(side);
+            updateVolumeIcon();
         }
     }
 
@@ -284,33 +282,7 @@ public class AmbientVolumePreference extends PreferenceGroup implements AmbientV
         }
     }
 
-    private void updateMuteStateFromSide(int side) {
-        if (side == SIDE_UNIFIED) {
-            // propagate the mute state to all other sliders
-            mSideToSliderMap.forEach((entrySide, entrySlider) -> {
-                if (entrySide != SIDE_UNIFIED) {
-                    entrySlider.setMuteState(getSliderMuteState(SIDE_UNIFIED));
-                }
-            });
-        } else {
-            AmbientVolumeSliderPreference unifiedSlider = mSideToSliderMap.get(SIDE_UNIFIED);
-            if (unifiedSlider != null) {
-                List<AmbientVolumeSliderPreference> sideSliders =
-                        mSideToSliderMap.entrySet().stream()
-                                .filter(entry -> entry.getKey() != SIDE_UNIFIED)
-                                .map(Map.Entry::getValue)
-                                .toList();
-                if (sideSliders.stream().anyMatch(s -> s.getMuteState() == MUTE_NOT_MUTED)) {
-                    unifiedSlider.setMuteState(MUTE_NOT_MUTED);
-                } else if (sideSliders.stream().allMatch(s -> s.getMuteState() == MUTE_DISABLED)) {
-                    unifiedSlider.setMuteState(MUTE_DISABLED);
-                } else {
-                    unifiedSlider.setMuteState(MUTE_MUTED);
-                }
-            }
-        }
-        updateVolumeIcon();
-    }
+
 
     private void createSlider(int side, int order) {
         if (mSideToSliderMap.containsKey(side)) {
@@ -337,7 +309,7 @@ public class AmbientVolumePreference extends PreferenceGroup implements AmbientV
         slider.setSliderContentDescription(content);
         slider.setOnPreferenceChangeListener(mPreferenceChangeListener);
         slider.setOnMuteIconClickListener((v) -> {
-            updateMuteStateFromSide(side);
+            updateVolumeIcon();
 
             boolean muted = slider.getMuteState() == MUTE_MUTED;
             logMetrics(METRIC_KEY_AMBIENT_MUTE, muted ? 1 : 0);
