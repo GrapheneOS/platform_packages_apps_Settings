@@ -97,9 +97,6 @@ class DeviceAdminStringProviderImpl implements DeviceAdminStringProvider {
 
     @Override
     public String getDisabledByParentContent() {
-        if (!android.app.supervision.flags.Flags.enableSupervisionSettingsScreen()) {
-            return mContext.getString(R.string.disabled_by_policy_parental_consent);
-        }
         return mContext.getString(R.string.disabled_by_policy_content_parental_controls);
     }
 

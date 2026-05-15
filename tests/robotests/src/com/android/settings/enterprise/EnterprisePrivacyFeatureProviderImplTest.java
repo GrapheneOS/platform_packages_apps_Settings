@@ -450,8 +450,7 @@ public class EnterprisePrivacyFeatureProviderImplTest {
     }
 
     @Test
-    @EnableFlags({android.app.supervision.flags.Flags.FLAG_DEPRECATE_DPM_SUPERVISION_APIS,
-            Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SCREEN})
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_DEPRECATE_DPM_SUPERVISION_APIS)
     public void testShowParentalControls_usingSettingsAppToRedirect() {
         ResolveInfo resolveInfo = new ResolveInfo();
         resolveInfo.activityInfo = new ActivityInfo();

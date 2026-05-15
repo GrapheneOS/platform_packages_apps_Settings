@@ -158,8 +158,6 @@ open class SupervisionDashboardScreen :
         }
     }
 
-    override fun isFlagEnabled(context: Context) = Flags.enableSupervisionSettingsScreen()
-
     override val key: String
         get() = KEY
 

@@ -163,18 +163,6 @@ class SupervisionDashboardScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SCREEN)
-    fun flagEnabled() = runTest {
-        assertThat(preferenceScreenCreator.isFlagEnabled(context)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SCREEN)
-    fun flagDisabled() = runTest {
-        assertThat(preferenceScreenCreator.isFlagEnabled(context)).isFalse()
-    }
-
-    @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun toggleMainSwitch_pinVerificationSucceeded_enablesChildPreferences() = runTest {
         preferenceScreenCreator.launchFragmentScenario().onFragment { fragment ->

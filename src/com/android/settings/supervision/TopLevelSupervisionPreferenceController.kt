@@ -15,7 +15,6 @@
  */
 package com.android.settings.supervision
 
-import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -58,9 +57,8 @@ class TopLevelSupervisionPreferenceController(context: Context, key: String) :
         val hasNecessarySupervisionComponent =
             mContext.hasNecessarySupervisionComponent(matchAll = true)
         if (
-            !Flags.enableSupervisionSettingsScreen() ||
-                (!hasNecessarySupervisionComponent &&
-                    mContext.getSupervisionAppInstallActivityInfo() == null) ||
+            (!hasNecessarySupervisionComponent &&
+                mContext.getSupervisionAppInstallActivityInfo() == null) ||
                 Utils.shouldHideSupervisionInDemoMode(mContext)
         ) {
             return UNSUPPORTED_ON_DEVICE
