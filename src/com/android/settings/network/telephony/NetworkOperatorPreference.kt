@@ -42,9 +42,7 @@ import com.android.settings.network.telephony.CellInfoUtil.getNetworkTitle
 import com.android.settings.network.telephony.CellInfoUtil.getOperatorNumeric
 import java.util.Objects
 
-/**
- * A Preference represents a network operator in the NetworkSelectSetting fragment.
- */
+/** A Preference represents a network operator in the NetworkSelectSetting fragment. */
 @OpenForTesting
 open class NetworkOperatorPreference(
     context: Context,
@@ -53,13 +51,12 @@ open class NetworkOperatorPreference(
 ) : Preference(context) {
     private var cellInfo: CellInfo? = null
     private var cellId: CellIdentity? = null
-    private val useNewApi = context.resources.getBoolean(
-        com.android.internal.R.bool.config_enableNewAutoSelectNetworkUI
-    )
+    private val useNewApi =
+        context.resources.getBoolean(
+            com.android.internal.R.bool.config_enableNewAutoSelectNetworkUI
+        )
 
-    /**
-     * Change cell information
-     */
+    /** Change cell information */
     @JvmOverloads
     fun updateCell(cellInfo: CellInfo?, cellId: CellIdentity? = cellInfo?.cellIdentity) {
         this.cellInfo = cellInfo
@@ -67,19 +64,13 @@ open class NetworkOperatorPreference(
         refresh()
     }
 
-    /**
-     * Compare cell within preference
-     */
+    /** Compare cell within preference */
     fun isSameCell(cellInfo: CellInfo): Boolean = cellInfo.cellIdentity == cellId
 
-    /**
-     * Return true when this preference is for forbidden network
-     */
+    /** Return true when this preference is for forbidden network */
     fun isForbiddenNetwork(): Boolean = cellId?.getOperatorNumeric() in forbiddenPlmns
 
-    /**
-     * Refresh the NetworkOperatorPreference by updating the title and the icon.
-     */
+    /** Refresh the NetworkOperatorPreference by updating the title and the icon. */
     fun refresh() {
         var networkTitle = cellId?.getNetworkTitle() ?: return
         if (isForbiddenNetwork()) {
@@ -94,60 +85,60 @@ open class NetworkOperatorPreference(
         setIcon(level)
     }
 
-    /**
-     * Update the icon according to the input signal strength level.
-     */
+    /** Update the icon according to the input signal strength level. */
     override fun setIcon(level: Int) {
         if (!useNewApi || level < 0 || level >= SignalStrength.NUM_SIGNAL_STRENGTH_BINS) {
             return
         }
-        icon = MobileNetworkUtils.getSignalStrengthIcon(
-            context,
-            level,
-            SignalStrength.NUM_SIGNAL_STRENGTH_BINS,
-            getIconIdForCell(),
-            false,
-            false,
-        )
+        icon =
+            MobileNetworkUtils.getSignalStrengthIcon(
+                context,
+                level,
+                SignalStrength.NUM_SIGNAL_STRENGTH_BINS,
+                getIconIdForCell(),
+                false,
+                false,
+            )
     }
 
-    /**
-     * Operator name of this cell
-     */
+    /** Operator name of this cell */
     fun getOperatorName(): String? = cellId?.getNetworkTitle()
 
-    /**
-     * Operator info of this cell
-     */
-    fun getOperatorInfo() = OperatorInfo(
-        Objects.toString(cellId?.operatorAlphaLong, ""),
-        Objects.toString(cellId?.operatorAlphaShort, ""),
-        cellId?.getOperatorNumeric(),
-        getAccessNetworkTypeFromCellInfo(),
-    )
+    /** Operator info of this cell */
+    open fun getOperatorInfo() =
+        OperatorInfo(
+            Objects.toString(cellId?.operatorAlphaLong, ""),
+            Objects.toString(cellId?.operatorAlphaShort, ""),
+            cellId?.getOperatorNumeric(),
+            getAccessNetworkTypeFromCellInfo(),
+        )
 
-    private fun getIconIdForCell(): Int = when (cellId) {
-        is CellIdentityGsm -> R.drawable.signal_strength_g
-        is CellIdentityCdma -> R.drawable.signal_strength_1x
-        is CellIdentityWcdma, is CellIdentityTdscdma -> R.drawable.signal_strength_3g
+    private fun getIconIdForCell(): Int =
+        when (cellId) {
+            is CellIdentityGsm -> R.drawable.signal_strength_g
+            is CellIdentityCdma -> R.drawable.signal_strength_1x
+            is CellIdentityWcdma,
+            is CellIdentityTdscdma -> R.drawable.signal_strength_3g
 
-        is CellIdentityLte -> {
-            if (show4GForLTE) R.drawable.ic_signal_strength_4g
-            else R.drawable.signal_strength_lte
+            is CellIdentityLte -> {
+                if (show4GForLTE) R.drawable.ic_signal_strength_4g
+                else R.drawable.signal_strength_lte
+            }
+
+            is CellIdentityNr -> R.drawable.signal_strength_5g
+            else -> MobileNetworkUtils.NO_CELL_DATA_TYPE_ICON
         }
 
-        is CellIdentityNr -> R.drawable.signal_strength_5g
-        else -> MobileNetworkUtils.NO_CELL_DATA_TYPE_ICON
-    }
-
-    private fun getAccessNetworkTypeFromCellInfo(): Int = when (cellInfo) {
-        is CellInfoGsm -> AccessNetworkType.GERAN
-        is CellInfoCdma -> AccessNetworkType.CDMA2000
-        is CellInfoWcdma, is CellInfoTdscdma -> AccessNetworkType.UTRAN
-        is CellInfoLte -> AccessNetworkType.EUTRAN
-        is CellInfoNr -> AccessNetworkType.NGRAN
-        else -> AccessNetworkType.UNKNOWN
-    }
+    private fun getAccessNetworkTypeFromCellInfo(): Int =
+        when (cellInfo) {
+            is CellInfoGsm -> AccessNetworkType.GERAN
+            is CellInfoCdma -> AccessNetworkType.CDMA2000
+            is CellInfoWcdma,
+            is CellInfoTdscdma -> AccessNetworkType.UTRAN
+            is CellInfoLte -> AccessNetworkType.EUTRAN
+            is CellInfoNr -> AccessNetworkType.NGRAN
+            else -> AccessNetworkType.UNKNOWN
+        }
 
     companion object {
         private const val TAG = "NetworkOperatorPref"
