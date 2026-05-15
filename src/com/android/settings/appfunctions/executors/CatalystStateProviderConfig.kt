@@ -148,6 +148,7 @@ import com.android.settings.gestures.DoubleTapApiScreen
 import com.android.settings.gestures.DoubleTapPowerApiFirstScreen
 import com.android.settings.gestures.DoubleTapPowerScreen
 import com.android.settings.gestures.DoubleTwistGestureApiFirstScreen
+import com.android.settings.gestures.GestureNavigationSettingsApiScreen
 import com.android.settings.gestures.GestureSettingsApiScreen
 import com.android.settings.gestures.OneHandedApiScreen
 import com.android.settings.gestures.PickupGestureApiScreen
@@ -905,4 +906,5 @@ private fun getCatalystScreenConfigs() =
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_STORAGE),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = MouseKeysApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = GestureNavigationSettingsApiScreen.KEY),
     )
