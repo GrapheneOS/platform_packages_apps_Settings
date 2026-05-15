@@ -64,7 +64,7 @@ class TextReadingPreviewItem : AbstractItem {
         val viewPager =
             view.findViewById<ViewPager>(R.id.preview_pager).apply {
                 clearOnPageChangeListeners()
-                addOnPageChangeListener(createPageChangeListener())
+                addOnPageChangeListener(createPageChangeListener(view, this))
             }
 
         val pageIndicator = view.findViewById<DotsPageIndicator>(R.id.page_indicator)
@@ -93,23 +93,27 @@ class TextReadingPreviewItem : AbstractItem {
         indicator.visibility = if (adapter.count > 1) View.VISIBLE else View.GONE
     }
 
-    private fun createPageChangeListener() =
+    private fun createPageChangeListener(view: View, viewPager: ViewPager) =
         object : ViewPager.SimpleOnPageChangeListener() {
             override fun onPageSelected(position: Int) {
                 currentItem = position
+                updateNavigationButtons(view, viewPager)
             }
         }
 
+    private fun updateNavigationButtons(view: View, viewPager: ViewPager) {
+        val isRtl = view.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
+        val (prevId, nextId) = getNavigationButtonIds(isRtl)
+
+        val adapter = viewPager.adapter ?: return
+        val count = adapter.count
+        view.findViewById<View>(prevId)?.isEnabled = currentItem > 0
+        view.findViewById<View>(nextId)?.isEnabled = currentItem < count - 1
+    }
+
     private fun setupNavigationButtons(view: View, viewPager: ViewPager) {
         val isRtl = view.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
-
-        // Map buttons based on layout direction (Right-to-Left vs Left-to-Right)
-        val (prevId, nextId) =
-            if (isRtl) {
-                R.id.preview_right_button to R.id.preview_left_button
-            } else {
-                R.id.preview_left_button to R.id.preview_right_button
-            }
+        val (prevId, nextId) = getNavigationButtonIds(isRtl)
 
         view.findViewById<ImageButton>(prevId)?.apply {
             setOnClickListener { viewPager.currentItem = currentItem - 1 }
@@ -120,6 +124,8 @@ class TextReadingPreviewItem : AbstractItem {
             setOnClickListener { viewPager.currentItem = currentItem + 1 }
             contentDescription = context.getString(R.string.preview_pager_next_button)
         }
+
+        updateNavigationButtons(view, viewPager)
     }
 
     fun notifyPreviewPagerChanged(pagerIndex: Int) {
@@ -137,4 +143,14 @@ class TextReadingPreviewItem : AbstractItem {
      * styled correctly as the last element in its group.
      */
     override fun isGroupDivider(): Boolean = true
+
+    companion object {
+        fun getNavigationButtonIds(isRtl: Boolean): Pair<Int, Int> {
+            return if (isRtl) {
+                R.id.preview_right_button to R.id.preview_left_button
+            } else {
+                R.id.preview_left_button to R.id.preview_right_button
+            }
+        }
+    }
 }
