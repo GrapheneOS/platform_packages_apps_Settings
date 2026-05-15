@@ -81,11 +81,18 @@ public class ScreenTimeoutPreferenceController extends BasePreferenceController 
                 }
                 return;
             }
-            PolicyEnforcementInfo maximumTimeToLockEnforcement = dpm.getEnforcingAdminsForPolicy(
-                    DevicePolicyIdentifiers.MAX_TIME_TO_LOCK_POLICY, UserHandle.myUserId());
-            // MAX_TIME_TO_LOCK policy is not set by the system so we don't need to check for that.
-            ((RestrictedPreference) preference).setDisabledByAdmin(
-                    maximumTimeToLockEnforcement.getMostImportantEnforcingAdmin());
+            // Only disable the preference when all available timeout values exceed the maximum
+            // allowed by the admin.
+            if (getLargestTimeout(maxTimeout) == null) {
+                PolicyEnforcementInfo maximumTimeToLockEnforcement =
+                        dpm.getEnforcingAdminsForPolicy(
+                                DevicePolicyIdentifiers.MAX_TIME_TO_LOCK_POLICY,
+                                UserHandle.myUserId());
+                // MAX_TIME_TO_LOCK policy is not set by the system so we don't need to check for
+                // that.
+                ((RestrictedPreference) preference).setDisabledByAdmin(
+                        maximumTimeToLockEnforcement.getMostImportantEnforcingAdmin());
+            }
         } else {
             final RestrictedLockUtils.EnforcedAdmin admin = getPreferenceDisablingAdmin(maxTimeout);
             if (admin != null) {
