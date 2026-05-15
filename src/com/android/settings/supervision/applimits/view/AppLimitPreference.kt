@@ -21,6 +21,10 @@ import android.content.Context
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.supervision.applimits.data.AppItemData
+import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+import java.time.format.FormatStyle
 
 /** Custom preference for displaying each app item in the manage all apps screen. */
 class AppLimitPreference(context: Context) : Preference(context) {
@@ -30,18 +34,28 @@ class AppLimitPreference(context: Context) : Preference(context) {
     }
 
     /** Updates the preference with the app info. */
-    fun setAppItemData(appItemData: AppItemData) {
+    fun setAppItemData(appItemData: AppItemData, sortOption: ManageAllAppsViewModel.SortOption) {
         key = appItemData.packageName
         title = appItemData.appName
         icon = appItemData.icon
-
-        if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
-            setBlockedStatus()
-        }
+        summary =
+            if (sortOption == ManageAllAppsViewModel.SortOption.RECENTLY_INSTALLED) {
+                DATE_FORMATTER.format(appItemData.installationTime)
+            } else if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
+                context.getString(R.string.supervision_manage_all_apps_blocked_app_summary)
+            } else {
+                null
+            }
+        widgetLayoutResource =
+            if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
+                R.layout.supervision_app_limit_preference_blocked
+            } else {
+                0
+            }
     }
 
-    private fun setBlockedStatus() {
-        widgetLayoutResource = R.layout.supervision_app_limit_preference_blocked
-        summary = context.getString(R.string.supervision_manage_all_apps_blocked_app_summary)
+    companion object {
+        private val DATE_FORMATTER =
+            DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withZone(ZoneId.systemDefault())
     }
 }

@@ -28,8 +28,10 @@ import android.os.Looper.getMainLooper
 import androidx.activity.result.ActivityResult
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
+import androidx.lifecycle.ViewModelProvider
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceGroup
+import androidx.preference.Preference
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -37,9 +39,14 @@ import com.android.settings.CatalystFragment
 import com.android.settings.R
 import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
+import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
+import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel.SortOption
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
 import java.time.Instant
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+import java.time.format.FormatStyle
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
@@ -65,6 +72,35 @@ class SupervisionManageAllAppsScreenTest {
     private val mockActivityResultLauncher = mock<ActivityResultLauncher<Intent>>()
     private lateinit var testFragment: CatalystFragment
     private lateinit var mockLifeCycleContext: PreferenceLifecycleContext
+    private lateinit var fragmentViewModel: ManageAllAppsViewModel
+
+    private val appA =
+        AppItemData(
+            appName = "App A",
+            icon = ColorDrawable(Color.RED),
+            packageName = "com.app.a",
+            installationTime = Instant.ofEpochMilli(3000L),
+            policy =
+                PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_ALLOWED).build(),
+        )
+    private val appB =
+        AppItemData(
+            appName = "App B",
+            icon = ColorDrawable(Color.BLUE),
+            packageName = "com.app.b",
+            installationTime = Instant.ofEpochMilli(1000L),
+            policy =
+                PackageUsagePolicy.Builder("com.app.b", PackageUsagePolicy.TYPE_ALLOWED).build(),
+        )
+    private val appC =
+        AppItemData(
+            appName = "App C",
+            icon = ColorDrawable(Color.GREEN),
+            packageName = "com.app.c",
+            installationTime = Instant.ofEpochMilli(2000L),
+            policy =
+                PackageUsagePolicy.Builder("com.app.c", PackageUsagePolicy.TYPE_ALLOWED).build(),
+        )
 
     private val preferenceScreenCreator =
         object : SupervisionManageAllAppsScreen() {
@@ -99,8 +135,12 @@ class SupervisionManageAllAppsScreenTest {
                 listOf(android.content.pm.ResolveInfo())
         }
 
-        // Stub to prevent NPE in ViewModel init
-        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(emptyList()) }
+        val apps = listOf(appB, appA, appC)
+        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(apps) }
+
+        val factory = ManageAllAppsViewModel.Factory(mockRepository)
+        fragmentViewModel =
+            ViewModelProvider(testFragment, factory).get(ManageAllAppsViewModel::class.java)
     }
 
     @Test
@@ -139,24 +179,6 @@ class SupervisionManageAllAppsScreenTest {
 
     @Test
     fun onCreate_addsInstalledAppsToGroup() {
-        val testPackageName = "com.android.settings.test"
-        val testLabel = "testLabel"
-        val testIcon = ColorDrawable(Color.RED)
-
-        val apps =
-            listOf(
-                AppItemData(
-                    appName = testLabel,
-                    icon = testIcon,
-                    packageName = testPackageName,
-                    installationTime = Instant.ofEpochMilli(1000L),
-                    policy =
-                        PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_ALLOWED)
-                            .build(),
-                )
-            )
-        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(apps) }
-
         val preferenceGroup = PreferenceCategory(context, null)
         PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
         mockLifeCycleContext.stub {
@@ -169,15 +191,88 @@ class SupervisionManageAllAppsScreenTest {
 
         shadowOf(getMainLooper()).idle()
 
-        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
-        val preference = preferenceGroup.getPreference(0)
-        assertThat(preference.title).isEqualTo(testLabel)
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App A")
+        assertThat(preferenceGroup.getPreference(1).title).isEqualTo("App B")
+        assertThat(preferenceGroup.getPreference(2).title).isEqualTo("App C")
+    }
+
+    @Test
+    fun onCreate_sortOptionName_sortsByName() {
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        fragmentViewModel.setSortOption(SortOption.NAME)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App A")
+        assertThat(preferenceGroup.getPreference(1).title).isEqualTo("App B")
+        assertThat(preferenceGroup.getPreference(2).title).isEqualTo("App C")
+    }
+
+    @Test
+    fun onCreate_sortOptionRecentlyInstalled_sortsByRecentlyInstalled() {
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        fragmentViewModel.setSortOption(SortOption.RECENTLY_INSTALLED)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        assertThat(preferenceGroup.findPreference<Preference>(appA.packageName)?.order).isEqualTo(0)
+        assertThat(preferenceGroup.findPreference<Preference>(appC.packageName)?.order).isEqualTo(1)
+        assertThat(preferenceGroup.findPreference<Preference>(appB.packageName)?.order).isEqualTo(2)
+    }
+
+    @Test
+    fun onCreate_sortOptionRecentlyInstalled_showsDateSummary() {
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        fragmentViewModel.setSortOption(SortOption.RECENTLY_INSTALLED)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        // App B (1000L) is index 2 because its installation time is the oldest
+        val preference = preferenceGroup.getPreference(2)
+
+        val expectedDate =
+            DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
+                .withZone(ZoneId.systemDefault())
+                .format(Instant.ofEpochMilli(1000L))
+
+        assertThat(preference.summary).isEqualTo(expectedDate)
     }
 
     @Test
     fun onPreferenceClick_credentialFailed_doesNotNavigateToAppEditorFragment() {
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
-        val preference = AppLimitPreference(context).apply { key = "com.android.settings.test" }
+        val preference = AppLimitPreference(context).apply { key = appA.packageName }
 
         preferenceScreenCreator.onPreferenceClick(preference)
 
@@ -192,7 +287,7 @@ class SupervisionManageAllAppsScreenTest {
     @Test
     fun onPreferenceClick_credentialPassed_navigatesToAppEditorFragment() {
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
-        val preference = AppLimitPreference(context).apply { key = "com.android.settings.test" }
+        val preference = AppLimitPreference(context).apply { key = appA.packageName }
 
         preferenceScreenCreator.onPreferenceClick(preference)
 
@@ -210,14 +305,9 @@ class SupervisionManageAllAppsScreenTest {
     @Test
     fun onActivityResult_resultOk_refreshesPolicy() {
         runBlocking {
-            val testPackageName = "com.android.settings.test"
+            val testPackageName = appA.packageName
             val mockPolicy = mock<PackageUsagePolicy>()
             whenever(mockPolicy.getPackageName()).thenReturn(testPackageName)
-
-            whenever(mockRepository.loadInstalledApps())
-                .thenReturn(
-                    listOf(AppItemData("testLabel", testPackageName, null, Instant.now(), null))
-                )
             whenever(mockRepository.getPolicies()).thenReturn(listOf(mockPolicy))
 
             preferenceScreenCreator.onCreate(mockLifeCycleContext)
@@ -241,14 +331,9 @@ class SupervisionManageAllAppsScreenTest {
     @Test
     fun onActivityResult_wrongRequestCode_doesNothing() {
         runBlocking {
-            val testPackageName = "com.android.settings.test"
+            val testPackageName = appA.packageName
             val mockPolicy = mock<PackageUsagePolicy>()
             whenever(mockPolicy.getPackageName()).thenReturn(testPackageName)
-
-            whenever(mockRepository.loadInstalledApps())
-                .thenReturn(
-                    listOf(AppItemData("testLabel", testPackageName, null, Instant.now(), null))
-                )
 
             preferenceScreenCreator.onCreate(mockLifeCycleContext)
             shadowOf(getMainLooper()).idle()

@@ -38,7 +38,6 @@ import com.android.settings.CatalystSettingsActivity
 import com.android.settings.R
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.core.SubSettingLauncher
-import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepositoryImpl
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
@@ -115,24 +114,20 @@ open class SupervisionManageAllAppsScreen :
             preferenceGroup?.let { group ->
                 context.lifecycleScope.launch {
                     fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                        fragmentViewModel.installedApps.collect { apps ->
-                            group.removeAll()
-                            val sortedApps =
-                                apps.sortedWith(
-                                    compareBy<AppItemData> {
-                                            it.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED
-                                        }
-                                        .thenBy { it.appName }
-                                )
-                            sortedApps.forEach { app ->
+                        fragmentViewModel.sortedApps.collect { apps ->
+                            val sortOption = fragmentViewModel.sortOption.value
+                            apps.forEachIndexed { index, app ->
                                 val pref =
-                                    AppLimitPreference(context).apply {
-                                        setAppItemData(app)
-                                        setOnPreferenceClickListener(
-                                            this@SupervisionManageAllAppsScreen
-                                        )
-                                    }
-                                group.addPreference(pref)
+                                    group.findPreference<AppLimitPreference>(app.packageName)
+                                        ?: AppLimitPreference(context).apply {
+                                            key = app.packageName
+                                            setOnPreferenceClickListener(
+                                                this@SupervisionManageAllAppsScreen
+                                            )
+                                            group.addPreference(this)
+                                        }
+                                pref.order = index
+                                pref.setAppItemData(app, sortOption)
                             }
                         }
                     }
@@ -204,10 +199,11 @@ open class SupervisionManageAllAppsScreen :
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
+            +SupervisionManageAllAppsSortSpinnerPreference { fragmentViewModel } order 1
             +UntitledPreferenceCategoryMetadata(
                 INSTALLED_APPS_GROUP,
                 R.string.supervision_manage_all_apps_purpose,
-            ) order 0
+            ) order 2
         }
 
     override fun onPreferenceClick(preference: Preference): Boolean {
