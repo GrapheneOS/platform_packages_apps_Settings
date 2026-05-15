@@ -123,11 +123,7 @@ public class AmbientVolumePreference extends PreferenceGroup implements AmbientV
         updateVolumeIcon();
 
         mExpandIcon = holder.itemView.requireViewById(R.id.expand_icon);
-        View expandIconView = holder.itemView.findViewById(com.android.internal.R.id.widget_frame);
-        if (expandIconView == null) {
-            expandIconView = mExpandIcon;
-        }
-        expandIconView.setOnClickListener(v -> {
+        holder.itemView.setOnClickListener(v -> {
             if (!isControlExpandable()) {
                 return;
             }
