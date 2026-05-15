@@ -22,6 +22,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.annotation.IdRes
 import androidx.annotation.LayoutRes
+import androidx.core.view.ViewCompat
 import androidx.fragment.app.Fragment
 import com.google.android.setupdesign.GlifRecyclerLayout
 import com.google.android.setupdesign.items.AbstractItemHierarchy
@@ -50,6 +51,7 @@ abstract class BaseSetupWizardFragment : Fragment(), RecyclerItemAdapter.OnItemS
         super.onViewCreated(view, savedInstanceState)
 
         val layout = view.findViewById<GlifRecyclerLayout>(glifLayoutId)
+        ViewCompat.setAccessibilityPaneTitle(view, layout.headerText)
         val adapter = layout.adapter as RecyclerItemAdapter
         adapter.setOnItemSelectedListener(this)
 
