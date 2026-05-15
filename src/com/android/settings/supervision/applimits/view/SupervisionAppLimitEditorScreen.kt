@@ -31,6 +31,7 @@ import com.android.settings.R
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.supervision.SupervisionSessionController
 import com.android.settings.supervision.SupervisionSessionController.Companion.SUPERVISION_AUTH_SESSION_KEY
+import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepositoryImpl
 import com.android.settings.supervision.applimits.viewmodel.AppLimitEditorViewModel
@@ -50,6 +51,7 @@ open class SupervisionAppLimitEditorScreen :
     private lateinit var packageName: String
     private lateinit var fragmentViewModel: AppLimitEditorViewModel
     private lateinit var repository: SupervisionAppLimitsRepository
+    private lateinit var fragment: CatalystFragment
 
     override val key: String = KEY
 
@@ -70,7 +72,7 @@ open class SupervisionAppLimitEditorScreen :
 
     override fun onCreate(context: PreferenceLifecycleContext) {
         if (isContainer(context)) {
-            val fragment = context.lifecycleOwner as CatalystFragment
+            fragment = context.lifecycleOwner as CatalystFragment
             val argPackageName = fragment.arguments?.getString(ARG_PACKAGE_NAME)
             if (argPackageName == null) {
                 fragment.activity?.finish()
@@ -104,39 +106,7 @@ open class SupervisionAppLimitEditorScreen :
                 fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
                     fragmentViewModel.appItem.collect { appItem ->
                         if (appItem != null) {
-                            val intro =
-                                context.findPreference<IntroPreference>(
-                                    SupervisionAppLimitEditorIntroPreference.KEY
-                                )
-                            intro?.let {
-                                it.title = appItem.appName
-                                it.setAppIcon(appItem.icon!!)
-                            }
-                            val switch =
-                                context.findPreference<SwitchPreferenceCompat>(
-                                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
-                                )
-                            switch?.let {
-                                it.isChecked =
-                                    appItem.policy?.getType() == PackageUsagePolicy.TYPE_ALLOWED ||
-                                        appItem.policy == null
-                            }
-                            switch?.setOnPreferenceChangeListener { _, newValue ->
-                                val isEnabled = newValue as Boolean
-                                fragmentViewModel.updateBlockingPolicy(!isEnabled)
-
-                                // Update the activity result with the updated policy.
-                                val resultIntent =
-                                    Intent().apply {
-                                        putExtra(
-                                            UPDATED_POLICY_KEY,
-                                            fragmentViewModel.updatedPolicy,
-                                        )
-                                    }
-                                fragment.activity?.setResult(RESULT_OK, resultIntent)
-
-                                true
-                            }
+                            updatePreferences(context, appItem)
                         }
                     }
                 }
@@ -144,9 +114,40 @@ open class SupervisionAppLimitEditorScreen :
         }
     }
 
+    private fun updatePreferences(context: PreferenceLifecycleContext, appItem: AppItemData) {
+        val intro =
+            context.findPreference<IntroPreference>(SupervisionAppLimitEditorIntroPreference.KEY)
+        intro?.let {
+            it.title = appItem.appName
+            it.setAppIcon(appItem.icon!!)
+        }
+        val switch =
+            context.findPreference<SwitchPreferenceCompat>(
+                SupervisionAppLimitEditorAllowSwitchPreference.KEY
+            )
+        switch?.let {
+            it.isChecked =
+                appItem.policy?.getType() == PackageUsagePolicy.TYPE_ALLOWED ||
+                    appItem.policy == null
+            if (!fragmentViewModel.canBeDisabled) {
+                it.isEnabled = false
+            }
+        }
+        switch?.setOnPreferenceChangeListener { _, newValue ->
+            val isAllowed = newValue as Boolean
+            fragmentViewModel.updateBlockingPolicy(!isAllowed)
+
+            // Update the activity result with the updated policy.
+            val resultIntent =
+                Intent().apply { putExtra(UPDATED_POLICY_KEY, fragmentViewModel.updatedPolicy) }
+            fragment.activity?.setResult(RESULT_OK, resultIntent)
+
+            true
+        }
+    }
+
     override fun onResume(context: PreferenceLifecycleContext) {
         if (isContainer(context)) {
-            val fragment = context.lifecycleOwner as CatalystFragment
             // Navigate back or terminate the Activity if the parental session has expired upon
             // entering this Fragment.
             val isParentAuthExpired =
@@ -171,7 +172,6 @@ open class SupervisionAppLimitEditorScreen :
             if (isParentAuthActive && fragmentViewModel.updatedPolicy != null) {
                 fragmentViewModel.savePolicy(fragmentViewModel.updatedPolicy!!)
                 // Save to fragment arguments to survive rotation
-                val fragment = context.lifecycleOwner as CatalystFragment
                 fragment.arguments?.putParcelable(
                     RESTORED_POLICY_KEY,
                     fragmentViewModel.updatedPolicy,
