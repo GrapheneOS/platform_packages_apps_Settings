@@ -154,12 +154,7 @@ public class BluetoothDetailsProfilesController extends BluetoothDetailsControll
         pref.setOnPreferenceClickListener(this);
         pref.setOrder(profile.getOrdinal());
 
-        boolean isLeEnabledByDefault =
-                SystemProperties.getBoolean(LE_AUDIO_CONNECTION_BY_DEFAULT_PROPERTY, true);
-
-        if (profile instanceof LeAudioProfile && (!isLeEnabledByDefault || !isModelNameInAllowList(
-                BluetoothUtils.getStringMetaData(mCachedDevice.getDevice(),
-                        METADATA_MODEL_NAME)))) {
+        if (profile instanceof LeAudioProfile) {
             pref.setSummary(R.string.device_details_leaudio_toggle_summary);
         }
         return pref;
