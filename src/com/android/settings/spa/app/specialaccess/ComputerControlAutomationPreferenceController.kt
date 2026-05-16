@@ -47,11 +47,5 @@ class ComputerControlAutomationPreferenceController(context: Context, key: Strin
     }
 
     override fun getSummary() =
-        if (android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent()) {
-            mContext.getString(
-                R.string.computer_control_automation_page_summary_flag_per_app_consent
-            )
-        } else {
-            mContext.getString(R.string.computer_control_automation_page_summary)
-        }
+        mContext.getString(R.string.computer_control_automation_page_summary)
 }

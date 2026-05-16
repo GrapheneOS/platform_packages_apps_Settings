@@ -17,7 +17,6 @@
 package com.android.settings.spa.app.specialaccess
 
 import android.Manifest
-import android.app.AppOpsManager
 import android.app.role.RoleManager
 import android.companion.virtual.VirtualDeviceManager
 import android.companion.virtual.computercontrol.ComputerControlConsentManager
@@ -143,9 +142,6 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
             ComputerControlAutomationViewModel(context)
         }
         val model = pageViewModel.model
-        val perAppConsentEnabled = remember {
-            android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent()
-        }
         val assistantRoleRequirement = remember {
             android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
         }
@@ -172,7 +168,7 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
 
                     val header =
                         @Composable {
-                            if (perAppConsentEnabled && hasItemsForThisUser) {
+                            if (hasItemsForThisUser) {
                                 Spacer(modifier = Modifier.height(SettingsSpace.extraSmall4))
                                 Text(
                                     text =
@@ -505,12 +501,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                     .getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, UserHandle.of(app.userId))
                     .contains(app.packageName)
             }
-        val perAppConsentEnabled = remember {
-            android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent()
-        }
         val perAppConsentV2Enabled = remember {
-            perAppConsentEnabled &&
-                android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
+            android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
         }
         val assistantRoleRequirement = remember {
             android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
@@ -564,7 +556,7 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
         val footer =
             @Composable {
                 Footer {
-                    if (perAppConsentEnabled && !perAppConsentV2Enabled) {
+                    if (!perAppConsentV2Enabled) {
                         Text(
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             style = MaterialTheme.typography.bodyMedium,
@@ -610,10 +602,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
             packageInfo.applicationInfo?.let {
                 if (perAppConsentV2Enabled) {
                     PerAppConsentV2Content(app, resetTrigger)
-                } else if (perAppConsentEnabled) {
-                    PerAppConsentV1Content(app, !blockAccessForNonAssistantApp)
                 } else {
-                    LegacyContent(it, model)
+                    PerAppConsentV1Content(app, !blockAccessForNonAssistantApp)
                 }
             }
             footer()
@@ -851,34 +841,6 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
             }
         }
     }
-
-    /** The content of the special access page without per app consent enabled. */
-    @Composable
-    private fun LegacyContent(app: ApplicationInfo, model: ComputerControlAgentPageModel) {
-        val consentController = rememberContext { ComputerControlConsentController(it, app) }
-        val selectedId by
-            consentController.appOpsModeFlow.collectAsState(consentController.appOpsMode)
-        val options =
-            listOf(
-                ListPreferenceOption(
-                    id = AppOpsManager.MODE_ALLOWED,
-                    text = stringResource(model.alwaysAllowTitleResId),
-                ),
-                ListPreferenceOption(
-                    id = AppOpsManager.MODE_DEFAULT,
-                    text = stringResource(model.askTitleResId),
-                ),
-                ListPreferenceOption(
-                    id = AppOpsManager.MODE_IGNORED,
-                    text = stringResource(model.deniedTitleResId),
-                ),
-            )
-        Category(modifier = Modifier.selectableGroup()) {
-            for (option in options) {
-                Radio2(option, selectedId, enabled = true) { consentController.setAppOpMode(it) }
-            }
-        }
-    }
 }
 
 /**
@@ -893,29 +855,16 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
     val permission = Manifest.permission.ACCESS_COMPUTER_CONTROL
     val hasItemsUsers = MutableStateFlow<Set<Int>>(emptySet())
 
-    val alwaysAllowTitleResId = R.string.computer_control_automation_always_allow
-    val askTitleResId = R.string.computer_control_automation_ask_every_time
-    val deniedTitleResId = R.string.computer_control_automation_dont_allow
     val pageTitleResId = R.string.computer_control_automation_page_title
-    val perAppConsentEnabled =
-        android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent()
     val perAppConsentV2Enabled =
-        perAppConsentEnabled &&
-            android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
+        android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
     val assistantRoleRequirement =
         android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
-    val subHeadingResId =
-        if (perAppConsentEnabled) {
-            R.string.computer_control_automation_sub_heading_flag_per_app_consent
-        } else {
-            R.string.computer_control_automation_sub_heading
-        }
+    val subHeadingResId = R.string.computer_control_automation_sub_heading
 
     val footerResId =
         if (perAppConsentV2Enabled) {
             R.string.computer_control_automation_footer_summary_flag_per_app_consent_v2
-        } else if (perAppConsentEnabled) {
-            R.string.computer_control_automation_footer_summary_flag_per_app_consent
         } else {
             R.string.computer_control_automation_footer_summary
         }
@@ -953,35 +902,21 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
     }
 
     fun getSummary(context: Context, app: ApplicationInfo): String {
-        if (perAppConsentEnabled) {
-            val consentController = ComputerControlConsentController(context, app)
-            val consents = consentController.getUserConsents()
-            val count = consents.filterValues { it == ComputerControlConsentManager.ALLOWED }.size
-            if (count == 0) {
-                return context.getString(R.string.computer_control_automation_no_apps_allowed)
-            }
-            return context.formatString(
-                R.string.computer_control_automation_apps_allowed,
-                "count" to count,
-            )
-        } else {
-            val controller = ComputerControlConsentController(context, app)
-            return context.getString(
-                when (controller.appOpsMode) {
-                    AppOpsManager.MODE_ALLOWED -> alwaysAllowTitleResId
-                    AppOpsManager.MODE_IGNORED -> deniedTitleResId
-                    else -> askTitleResId
-                }
-            )
+        val consentController = ComputerControlConsentController(context, app)
+        val consents = consentController.getUserConsents()
+        val count = consents.filterValues { it == ComputerControlConsentManager.ALLOWED }.size
+        if (count == 0) {
+            return context.getString(R.string.computer_control_automation_no_apps_allowed)
         }
+        return context.formatString(
+            R.string.computer_control_automation_apps_allowed,
+            "count" to count,
+        )
     }
 
     internal fun isValidAgent(app: ApplicationInfo): Boolean {
         if (!app.hasRequestPermission(permission)) {
             return false
-        }
-        if (!perAppConsentEnabled) {
-            return true
         }
         return vdm?.isPackageApprovedToRunComputerControlAutomation(app.packageName, app.userId) ==
             true

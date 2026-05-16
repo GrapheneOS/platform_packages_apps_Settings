@@ -133,9 +133,7 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
             onDispose { view.viewTreeObserver.removeOnWindowFocusChangeListener(listener) }
         }
         val assistantRoleRequirement = remember {
-            android.companion.virtualdevice.flags.Flags.computerControlPerAppConsent() &&
-                android.companion.virtualdevice.flags.Flags
-                    .computerControlRoleAssistantRequirement()
+            android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
         }
         val hasItems by listModel.hasItemsFlow.collectAsState()
 
