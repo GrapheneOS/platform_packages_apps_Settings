@@ -11719,6 +11719,15 @@
 
     <!-- Manager External Storage settings title [CHAR LIMIT=40] -->
     <string name="manage_external_storage_title">All files access</string>
+    <!-- Label for special app access setting [CHAR LIMIT=50] -->
+    <string name="manage_assistant_audio_title">Manage assistant audio</string>
+    <!-- Keywords for Manage Assistant Audio special app access [CHAR LIMIT=NONE] -->
+    <string name="keywords_manage_assistant_audio">assistant, llm</string>
+    <!-- Label for a setting which controls whether an app can manage assistant audio [CHAR LIMIT=45] -->
+    <string name="allow_manage_assistant_audio">Allow managing assistant audio</string>
+    <!-- Description for a setting which controls whether an app can manage assistant audio
+         [CHAR LIMIT=NONE] -->
+    <string name="allow_manage_assistant_audio_description">Allow this app to manage assistant audio on this device.</string>
     <!-- Label for a setting which controls whether an app can manage external storage [CHAR LIMIT=45] -->
     <string name="permit_manage_external_storage">Allow access to manage all files</string>
     <!-- Description for a setting which controls whether an app can manage external storage

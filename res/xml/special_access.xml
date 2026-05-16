@@ -253,4 +253,15 @@
             android:name="classname"
             android:value="com.android.settings.Settings$ChangeNfcTagAppsActivity" />
     </Preference>
+    <Preference
+        android:key="manage_assistant_audio"
+        android:title="@string/manage_assistant_audio_title"
+        android:fragment="com.android.settings.applications.manageapplications.ManageApplications"
+        settings:keywords="@string/keywords_manage_assistant_audio"
+        settings:controller="com.android.settings.applications.specialaccess.ManageAssistantAudioPreferenceController">
+        <extra
+            android:name="classname"
+            android:value="com.android.settings.Settings$ManageAssistantAudioActivity" />
+    </Preference>
+
 </PreferenceScreen>
