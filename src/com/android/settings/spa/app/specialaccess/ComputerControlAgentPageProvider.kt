@@ -27,6 +27,7 @@ import android.os.UserHandle
 import android.view.ViewTreeObserver
 import android.widget.Toast
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -34,9 +35,11 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Apps
@@ -61,12 +64,12 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.fromHtml
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.core.os.bundleOf
 import androidx.lifecycle.ViewModel
@@ -376,12 +379,48 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
                         ),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Image(
-                    painter = rememberDrawablePainter(appRepository.produceIcon(agentApp).value),
-                    contentDescription =
-                        appRepository.produceIconContentDescription(agentApp).value,
-                    modifier = Modifier.size(SettingsDimension.itemIconContainerSize),
-                )
+                val agentIconSize = SettingsDimension.itemIconContainerSize
+                val targetIconSize = SettingsDimension.itemIconContainerSizeSmall
+                val borderWidth = SettingsSpace.extraSmall5
+                val agentContainerSize = agentIconSize + borderWidth * 2
+                val targetContainerSize = targetIconSize + borderWidth * 2
+                val targetOffset = agentContainerSize - borderWidth
+                val totalWidth = agentContainerSize + targetContainerSize - borderWidth
+                val borderColor = MaterialTheme.colorScheme.surfaceContainerHighest
+                Box(
+                    modifier = Modifier.size(width = totalWidth, height = agentContainerSize),
+                    contentAlignment = Alignment.CenterStart,
+                ) {
+                    Box(
+                        modifier =
+                            Modifier.size(agentContainerSize)
+                                .background(color = borderColor, shape = CircleShape),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Image(
+                            painter =
+                                rememberDrawablePainter(appRepository.produceIcon(agentApp).value),
+                            contentDescription =
+                                appRepository.produceIconContentDescription(agentApp).value,
+                            modifier = Modifier.size(agentIconSize).clip(CircleShape),
+                        )
+                    }
+                    Box(
+                        modifier =
+                            Modifier.offset(x = targetOffset)
+                                .size(targetContainerSize)
+                                .background(color = borderColor, shape = CircleShape),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Image(
+                            painter =
+                                rememberDrawablePainter(appRepository.produceIcon(targetApp).value),
+                            contentDescription =
+                                appRepository.produceIconContentDescription(targetApp).value,
+                            modifier = Modifier.size(targetIconSize).clip(CircleShape),
+                        )
+                    }
+                }
                 Spacer(Modifier.height(SettingsSpace.small1))
                 Text(
                     text = agentLabel,
@@ -396,6 +435,7 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
                         ),
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(vertical = SettingsSpace.extraSmall2),
                 )
             }
 
@@ -407,8 +447,8 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
                         targetLabel,
                     ),
                 modifier = Modifier.padding(SettingsDimension.itemPadding),
+                style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                style = MaterialTheme.typography.bodyMedium,
             )
             if (blockAccessForNonAssistantApp) {
                 AssistantRequirementCard(
@@ -536,14 +576,13 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                         style = MaterialTheme.typography.titleLargeEmphasized,
                         color = MaterialTheme.colorScheme.onSurface,
                     )
-                    Text(
-                        text = stringResource(model.subHeadingResId, appLabel),
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(vertical = SettingsSpace.extraSmall2),
-                        textAlign = TextAlign.Center,
-                    )
                 }
+                Text(
+                    text = stringResource(model.subHeadingResId, appLabel),
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(SettingsDimension.itemPadding),
+                )
                 if (blockAccessForNonAssistantApp) {
                     AssistantRequirementCard(
                         appLabel,
@@ -789,13 +828,13 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                 agentApp = app,
             )
             ConsentedAppList(
-                title = stringResource(R.string.computer_control_automation_never_allowed),
-                apps = deniedApps,
+                title = stringResource(R.string.computer_control_automation_ask_every_time),
+                apps = askEveryTimeApps,
                 agentApp = app,
             )
             ConsentedAppList(
-                title = stringResource(R.string.computer_control_automation_ask_every_time),
-                apps = askEveryTimeApps,
+                title = stringResource(R.string.computer_control_automation_never_allowed),
+                apps = deniedApps,
                 agentApp = app,
             )
         }
@@ -897,7 +936,15 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
     @Composable
     override fun getSummary(option: Int, record: ComputerControlAgentRecord): (() -> CharSequence) {
         val context = LocalContext.current
-        val summary = getSummary(context, record.app)
+        val appsAllowedSummary = getSummary(context, record.app)
+        val summary =
+            if (perAppConsentV2Enabled && record.isDefaultAssistant) {
+                val defaultAssistantSummary =
+                    stringResource(R.string.computer_control_automation_default_digital_assistant)
+                "$defaultAssistantSummary\n$appsAllowedSummary"
+            } else {
+                appsAllowedSummary
+            }
         return { summary }
     }
 
