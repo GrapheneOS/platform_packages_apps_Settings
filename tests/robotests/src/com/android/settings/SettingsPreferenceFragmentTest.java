@@ -27,12 +27,14 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.WindowConfiguration;
 import android.content.Context;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.WindowInsets;
 import android.widget.FrameLayout;
 
 import androidx.fragment.app.FragmentActivity;
@@ -281,6 +283,33 @@ public class SettingsPreferenceFragmentTest {
 
         // Verify that the RecyclerView is explicitly set to non-focusable
         assertThat(recyclerView.isFocusable()).isFalse();
+    }
+
+    @Test
+    public void onCreateRecyclerView_freeformWindowingMode_setsBottomPadding() {
+        mFragment.getResources().getConfiguration().windowConfiguration.setWindowingMode(
+                WindowConfiguration.WINDOWING_MODE_FREEFORM);
+        final LayoutInflater inflater = LayoutInflater.from(mContext);
+        final ViewGroup parent = new FrameLayout(mContext);
+        final RecyclerView recyclerView = mFragment.onCreateRecyclerView(inflater, parent,
+                null /* savedInstanceState */);
+        final int paddingBottom = mContext.getResources().getDimensionPixelSize(
+                R.dimen.dashboard_padding_bottom);
+
+        assertThat(recyclerView.getPaddingBottom()).isEqualTo(paddingBottom);
+        assertThat(recyclerView.getClipToPadding()).isFalse();
+    }
+
+    @Test
+    public void onCreateRecyclerView_notFreeformWindow_setsZeroBottomPadding() {
+        mFragment.getResources().getConfiguration().windowConfiguration.setWindowingMode(
+                WindowConfiguration.WINDOWING_MODE_FULLSCREEN);
+        final LayoutInflater inflater = LayoutInflater.from(mContext);
+        final ViewGroup parent = new FrameLayout(mContext);
+        final RecyclerView recyclerView = mFragment.onCreateRecyclerView(inflater, parent,
+                null /* savedInstanceState */);
+
+        assertThat(recyclerView.getPaddingBottom()).isEqualTo(0);
     }
 
     public static class TestFragment extends SettingsPreferenceFragment {
