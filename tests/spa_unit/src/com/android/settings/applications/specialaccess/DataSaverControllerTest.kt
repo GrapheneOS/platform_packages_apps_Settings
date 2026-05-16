@@ -21,6 +21,9 @@ import android.content.pm.ApplicationInfo
 import android.content.res.Resources
 import android.net.NetworkPolicyManager
 import android.net.NetworkPolicyManager.POLICY_ALLOW_METERED_BACKGROUND
+import android.telephony.TelephonyManager
+import androidx.preference.Preference
+import androidx.preference.PreferenceScreen
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
@@ -37,33 +40,38 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mock
+import org.mockito.Mockito.doReturn
+import org.mockito.Mockito.verify
 import org.mockito.Spy
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
-import org.mockito.Mockito.`when` as whenever
+import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
 class DataSaverControllerTest {
-    @get:Rule
-    val mockito: MockitoRule = MockitoJUnit.rule()
+    @get:Rule val mockito: MockitoRule = MockitoJUnit.rule()
 
-    @Spy
-    private val context: Context = ApplicationProvider.getApplicationContext()
+    @Spy private val context: Context = ApplicationProvider.getApplicationContext()
 
-    @Spy
-    private val resources: Resources = context.resources
+    @Spy private val resources: Resources = context.resources
 
-    @Mock
-    private lateinit var networkPolicyManager: NetworkPolicyManager
+    @Mock private lateinit var networkPolicyManager: NetworkPolicyManager
 
-    @Mock
-    private lateinit var dataSaverController: DataSaverController
+    @Mock private lateinit var dataSaverController: DataSaverController
+
+    @Mock private lateinit var telephonyManager: TelephonyManager
+
+    @Mock private lateinit var preferenceScreen: PreferenceScreen
+
+    @Mock private lateinit var preference: Preference
 
     @Before
     fun setUp() {
         whenever(context.applicationContext).thenReturn(context)
         whenever(context.resources).thenReturn(resources)
         whenever(NetworkPolicyManager.from(context)).thenReturn(networkPolicyManager)
+        doReturn(telephonyManager).whenever(context).getSystemService(TelephonyManager::class.java)
+        whenever(preferenceScreen.findPreference<Preference>("key")).thenReturn(preference)
 
         dataSaverController = DataSaverController(context, "key")
     }
@@ -82,28 +90,46 @@ class DataSaverControllerTest {
 
     @Test
     fun getUnrestrictedSummary_whenTwoAppsAllowed() = runTest {
-        whenever(
-            networkPolicyManager.getUidsWithPolicy(POLICY_ALLOW_METERED_BACKGROUND)
-        ).thenReturn(intArrayOf(APP1.uid, APP2.uid))
+        whenever(networkPolicyManager.getUidsWithPolicy(POLICY_ALLOW_METERED_BACKGROUND))
+            .thenReturn(intArrayOf(APP1.uid, APP2.uid))
 
         val summary =
             getUnrestrictedSummary(context = context, appListRepository = FakeAppListRepository)
 
         assertThat(summary)
-            .isEqualTo("2 apps allowed to use unrestricted mobile data when Data Saver is on")
+            .isEqualTo("2 apps allowed to use unrestricted data when Data Saver is on")
     }
 
     @Test
     fun getUnrestrictedSummary_whenNoAppsAllowed() = runTest {
-        whenever(
-            networkPolicyManager.getUidsWithPolicy(POLICY_ALLOW_METERED_BACKGROUND)
-        ).thenReturn(intArrayOf())
+        whenever(networkPolicyManager.getUidsWithPolicy(POLICY_ALLOW_METERED_BACKGROUND))
+            .thenReturn(intArrayOf())
 
         val summary =
             getUnrestrictedSummary(context = context, appListRepository = FakeAppListRepository)
 
         assertThat(summary)
-            .isEqualTo("0 apps allowed to use unrestricted mobile data when Data Saver is on")
+            .isEqualTo("0 apps allowed to use unrestricted data when Data Saver is on")
+    }
+
+    @Test
+    fun displayPreference_whenMobileDataCapable_setTitleUnrestrictedDataSaver() {
+        whenever(resources.getBoolean(R.bool.config_show_sim_info)).thenReturn(true)
+        whenever(telephonyManager.isDataCapable).thenReturn(true)
+
+        dataSaverController.displayPreference(preferenceScreen)
+
+        verify(preference).setTitle(R.string.unrestricted_data_saver)
+    }
+
+    @Test
+    fun displayPreference_whenNotMobileDataCapable_setTitleUnrestrictedDataSaverWifiOnly() {
+        whenever(resources.getBoolean(R.bool.config_show_sim_info)).thenReturn(true)
+        whenever(telephonyManager.isDataCapable).thenReturn(false)
+
+        dataSaverController.displayPreference(preferenceScreen)
+
+        verify(preference).setTitle(R.string.unrestricted_data_saver_wifi_only)
     }
 
     private companion object {
