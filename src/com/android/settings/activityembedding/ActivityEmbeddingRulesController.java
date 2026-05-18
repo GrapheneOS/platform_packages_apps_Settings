@@ -264,6 +264,10 @@ public class ActivityEmbeddingRulesController {
 
         final Intent intent = new Intent(mContext, Settings.NetworkDashboardActivity.class);
         intent.putExtra(SettingsActivity.EXTRA_IS_SECOND_LAYER_PAGE, true);
+        intent.putExtra(
+                android.provider.Settings
+                        .EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_HIGHLIGHT_MENU_KEY,
+                mContext.getString(R.string.menu_key_network));
         SplitAttributes attributes = new SplitAttributes.Builder()
                 .setSplitType(SplitAttributes.SplitType.ratio(
                         ActivityEmbeddingUtils.getSplitRatio(mContext)))
