@@ -97,6 +97,7 @@ open class SatelliteRepository(private val context: Context) {
      *   `false` otherwise.
      */
     fun requestIsSessionStarted(executor: Executor): ListenableFuture<Boolean> {
+        Log.d(TAG, "requestIsSessionStarted: isSessionStarted=$isSessionStarted")
         isSessionStarted?.let {
             return immediateFuture(it)
         }

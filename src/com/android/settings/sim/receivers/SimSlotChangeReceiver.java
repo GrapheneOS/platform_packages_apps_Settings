@@ -30,13 +30,13 @@ import androidx.annotation.Nullable;
 
 import com.android.settings.R;
 import com.android.settings.network.SatelliteRepository;
+import com.android.settingslib.utils.ThreadUtils;
 
+import com.google.common.util.concurrent.Futures;
 import com.google.common.util.concurrent.ListenableFuture;
 
 import java.util.List;
-import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Executor;
-import java.util.concurrent.Executors;
 
 /** The receiver when the slot status changes. */
 public class SimSlotChangeReceiver extends BroadcastReceiver {
@@ -54,29 +54,40 @@ public class SimSlotChangeReceiver extends BroadcastReceiver {
         SimSlotChangeService.scheduleSimSlotChange(context);
     }
 
-    public static void runOnBackgroundThread(Context context) {
-        if (shouldHandleSlotChange(context)) {
-            Log.d(TAG, "Checking satellite session status");
-            Executor executor = Executors.newSingleThreadExecutor();
-            ListenableFuture<Boolean> isSatelliteSessionStartedFuture =
-                    new SatelliteRepository(context).requestIsSessionStarted(executor);
-            isSatelliteSessionStartedFuture.addListener(() -> {
-                boolean isSatelliteSessionStarted = false;
-                try {
-                    isSatelliteSessionStarted = isSatelliteSessionStartedFuture.get();
-                } catch (ExecutionException | InterruptedException e) {
-                    Log.w(TAG, "Can't get satellite session status", e);
-                }
-
-                if (isSatelliteSessionStarted) {
-                    Log.i(TAG, "Device is in a satellite session. Unable to handle SIM slot"
-                            + " changes");
-                } else {
-                    Log.i(TAG, "Not in a satellite session. Handle slot changes");
-                    SimSlotChangeHandler.get().onSlotsStatusChange(context.getApplicationContext());
-                }
-            }, executor);
+    /**
+     * Runs the SIM slot change handling logic on a background thread.
+     *
+     * @param context the caller context
+     * @return a future representing the asynchronous completion of the task
+     */
+    public static ListenableFuture<Void> runOnBackgroundThread(Context context) {
+        Log.i(TAG, "runOnBackgroundThread called with context: " + context);
+        if (!shouldHandleSlotChange(context)) {
+            return Futures.immediateVoidFuture();
         }
+
+        Log.d(TAG, "Checking satellite session status");
+        Executor executor = ThreadUtils.getBackgroundExecutor();
+        ListenableFuture<Boolean> isSatelliteSessionStartedFuture =
+                new SatelliteRepository(context).requestIsSessionStarted(executor);
+
+        return Futures.transform(isSatelliteSessionStartedFuture, isSatelliteSessionStarted -> {
+            Log.i(TAG, "SimSlotChangeReceiver listener executed. "
+                    + "isSatelliteSessionStarted=" + isSatelliteSessionStarted);
+
+            if (isSatelliteSessionStarted != null && isSatelliteSessionStarted) {
+                Log.i(TAG, "Device is in a satellite session. Unable to handle SIM slot changes");
+            } else {
+                Log.i(TAG, "Not in a satellite session. Handle slot changes");
+                SimSlotChangeHandler handler = SimSlotChangeHandler.get();
+                if (handler != null) {
+                    handler.onSlotsStatusChange(context.getApplicationContext());
+                } else {
+                    Log.e(TAG, "SimSlotChangeHandler is null!");
+                }
+            }
+            return null;
+        }, executor);
     }
 
     // Checks whether the slot event should be handled.
@@ -108,6 +119,9 @@ public class SimSlotChangeReceiver extends BroadcastReceiver {
     // Checks whether the SIM slot state is valid for slot change event.
     private static boolean isSimSlotStateValid(Context context) {
         final TelephonyManager telMgr = context.getSystemService(TelephonyManager.class);
+        if (telMgr == null) {
+            return false;
+        }
         if (telMgr.getRadioPowerState() == TelephonyManager.RADIO_POWER_UNAVAILABLE) {
             Log.i(TAG, "Radio power is UNAVAILABLE. Drop transient slot event.");
             return false;
