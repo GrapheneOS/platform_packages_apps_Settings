@@ -22,9 +22,11 @@ import android.content.Context
 import androidx.preference.PreferenceCategory
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.espresso.Espresso.onView
+import androidx.test.espresso.action.ViewActions.click
 import androidx.test.espresso.assertion.ViewAssertions.matches
 import androidx.test.espresso.matcher.RootMatchers.isDialog
 import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
+import androidx.test.espresso.matcher.ViewMatchers.withId
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.settings.R
 import com.google.common.truth.Truth.assertThat
@@ -99,11 +101,14 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
+        onView(withText(R.string.abt_error_dialog_title))
+            .inRoot(isDialog())
+            .check(matches(isDisplayed()))
         onView(withText(R.string.abt_error_dialog_attestation_generation_failed))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 
-        dialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick()
+        onView(withId(R.id.dialog_button)).inRoot(isDialog()).perform(click())
     }
 
     @Test
@@ -114,11 +119,14 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
+        onView(withText(R.string.abt_error_dialog_network_error_title))
+            .inRoot(isDialog())
+            .check(matches(isDisplayed()))
         onView(withText(R.string.abt_error_dialog_network_error))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 
-        dialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick()
+        onView(withId(R.id.dialog_button)).inRoot(isDialog()).perform(click())
     }
 
     @Test
@@ -129,11 +137,14 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
+        onView(withText(R.string.abt_error_dialog_title))
+            .inRoot(isDialog())
+            .check(matches(isDisplayed()))
         onView(withText(R.string.abt_error_dialog_attestation_validation_failed))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 
-        dialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick()
+        onView(withId(R.id.dialog_button)).inRoot(isDialog()).perform(click())
     }
 
     @Test
@@ -144,11 +155,14 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
+        onView(withText(R.string.abt_error_dialog_title))
+            .inRoot(isDialog())
+            .check(matches(isDisplayed()))
         onView(withText(R.string.abt_error_dialog_vbmeta_digest_null))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 
-        dialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick()
+        onView(withId(R.id.dialog_button)).inRoot(isDialog()).perform(click())
     }
 
     @Test
@@ -159,11 +173,14 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
+        onView(withText(R.string.abt_error_dialog_network_error_title))
+            .inRoot(isDialog())
+            .check(matches(isDisplayed()))
         onView(withText(R.string.abt_error_dialog_network_error))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 
-        dialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick()
+        onView(withId(R.id.dialog_button)).inRoot(isDialog()).perform(click())
     }
 
     @Test
@@ -177,12 +194,15 @@ class BinaryTransparencyFragmentTest {
         val dialog = getLatestAlertDialog()
         println("testing what happens 3")
         assertThat(dialog.isShowing).isTrue()
+        onView(withText(R.string.abt_error_dialog_network_error_title))
+            .inRoot(isDialog())
+            .check(matches(isDisplayed()))
         onView(withText(R.string.abt_error_dialog_network_error))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
         println("testing what happens 4")
 
-        dialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick()
+        onView(withId(R.id.dialog_button)).inRoot(isDialog()).perform(click())
     }
 
     private fun getLatestAlertDialog(): AlertDialog {
