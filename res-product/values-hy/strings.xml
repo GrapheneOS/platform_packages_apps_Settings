@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Ինքնության ստուգումը կանխում է անցանկալի մուտքը ձեր հավելվածներ։ Այժմ հասանելի է ցանկացած հավելվածով, որն օգտագործում է մատնահետքով կամ դեմքով ապակողպում։"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Ինքնության ստուգումը կանխում է անցանկալի մուտքը ձեր հավելվածներ։ Այժմ հասանելի է ցանկացած հավելվածով, որն օգտագործում է դեմքով և մատնահետքով ապակողպում։"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Ֆայլերի փոխանցում"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"본인 확인은 앱에 대한 무단 액세스를 방지합니다. 이제 지문 또는 얼굴 인식 잠금 해제를 사용하는 모든 앱에서 본인 확인을 사용할 수 있습니다."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"본인 확인은 앱에 대한 무단 액세스를 방지합니다. 이제 얼굴 인식 잠금 해제 및 지문 잠금 해제를 사용하는 모든 앱에서 본인 확인을 사용할 수 있습니다."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"파일 전송"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

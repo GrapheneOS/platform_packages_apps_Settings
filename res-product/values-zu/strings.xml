@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Ukuhlola Ubunikazi kuvimbela ukufinyelela okungafuneki kuma-app akho. Manje iyatholakala nganoma iyiphi i-app esebenzisa Isigxivizo somunwe noma Ukuvula Ngobuso."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Ukuhlola Ubunikazi kuvimbela ukufinyelela okungafuneki kuma-app akho. Manje iyatholakala nganoma iyiphi i-app esebenzisa ukuvula ngobuso kanye Nokuvula Ngesigxivizo Somunwe."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Dlulisa ifayela"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

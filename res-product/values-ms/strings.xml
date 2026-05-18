@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Semakan Identiti menghalang akses tidak dikehendaki kepada apl anda. Kini tersedia dengan sebarang apl yang menggunakan Cap Jari atau Buka Kunci Wajah."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Semakan Identiti menghalang akses tidak dikehendaki kepada apl anda. Kini tersedia dengan sebarang apl yang menggunakan buka kunci dengan wajah dan Buka Kunci Cap Jari."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Pemindahan fail"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Configura el desbloqueo con la cara"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Si Desbloqueo facial con accesibilidad está desactivado, es posible que algunos pasos de la configuración no funcionen correctamente con TalkBack."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Si el desbloqueo con la cara con accesibilidad está desactivado, puede que algunos pasos de la configuración no funcionen correctamente con TalkBack."</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"Aún no se puede configurar Desbloqueo facial"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"Aún no se puede configurar el desbloqueo con la cara"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Mejora el rendimiento de Desbloqueo facial"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Mejora el rendimiento del desbloqueo con la cara"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Configura Desbloqueo facial de nuevo"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Verificación de identidad evita el acceso no deseado a tus aplicaciones. Ya está disponible en cualquier aplicación que use Desbloqueo con huella digital o Desbloqueo facial."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Verificación de identidad evita el acceso no deseado a tus aplicaciones. Ya está disponible en cualquier aplicación que use el desbloqueo con la cara y Desbloqueo con huella digital."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transferencia de archivos"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

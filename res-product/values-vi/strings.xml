@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Thiết lập tính năng mở khoá bằng khuôn mặt"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Nếu tính năng Mở khoá bằng khuôn mặt qua dịch vụ hỗ trợ tiếp cận đang tắt, thì một số bước thiết lập có thể hoạt động không đúng cách với TalkBack."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Nếu tính năng mở khoá bằng khuôn mặt qua dịch vụ hỗ trợ tiếp cận đang tắt, thì một số bước thiết lập có thể hoạt động không đúng cách với TalkBack."</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"Không thể thiết lập tính năng Mở khoá bằng khuôn mặt"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"Không thể thiết lập tính năng mở khoá bằng khuôn mặt"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Cải thiện hiệu suất của tính năng Mở khoá bằng khuôn mặt"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Cải thiện hiệu suất mở khoá bằng khuôn mặt"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Thiết lập lại tính năng Mở khoá bằng khuôn mặt"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Tính năng Kiểm tra danh tính giúp ngăn chặn hành vi truy cập không mong muốn vào các ứng dụng của bạn. Hiện có trên mọi ứng dụng dùng tính năng Mở khoá bằng vân tay hoặc Mở khoá bằng khuôn mặt."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Tính năng Kiểm tra danh tính giúp ngăn chặn hành vi truy cập không mong muốn vào các ứng dụng của bạn. Hiện có trên mọi ứng dụng dùng tính năng mở khoá bằng khuôn mặt và Mở khoá bằng vân tay."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Chuyển tệp"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

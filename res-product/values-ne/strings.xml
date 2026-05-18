@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"अनुहार प्रयोग गरी अनलक गर्ने सुविधा सेटअप गर्नुहोस्"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"एक्सेसिबिलिटी मोडमा फेस अनलक अफ गरिएको छ भने TalkBack प्रयोग गरी सेटअपका केही चरणहरू पूरा गर्न नसकिने सम्भावना हुन्छ।"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"एक्सेसिबिलिटी मोडमा अनुहार प्रयोग गरी अनलक गर्ने सुविधा अफ गरिएको छ भने TalkBack प्रयोग गरी सेटअपका केही चरणहरू पूरा गर्न नसकिने सम्भावना हुन्छ।"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"हाल फेस अनलक सेटअप गर्न सकिँदैन"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"अनुहार प्रयोग गरी अनलक गर्ने सुविधा हाल सेटअप गर्न सकिँदैन"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"फेस अनलकको पर्फर्मेन्स सुधार्नुहोस्"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"अनुहार प्रयोग गरी अनलक गर्ने सुविधाको पर्फर्मेन्स सुधार्नुहोस्"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"फेस अनलक फेरि सेटअप गर्नुहोस्"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"पहिचान पुष्टि गर्ने सुविधाले तपाईंका एपहरू अनावश्यक रूपमा एक्सेस गर्न दिँदैन। यो सुविधा अहिले फिंगरप्रिन्ट वा फेस अनलक प्रयोग गर्ने सबै एपमा उपलब्ध छ।"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"पहिचान पुष्टि गर्ने सुविधाले तपाईंका एपहरू अनावश्यक रूपमा एक्सेस गर्न दिँदैन। यो सुविधा अहिले अनुहार प्रयोग गरी अनलक गर्ने सुविधा र फिंगरप्रिन्ट अनलक प्रयोग गर्ने सबै एपमा उपलब्ध छ।"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"फाइल ट्रान्स्फर"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Atbloķēšanas ar seju iestatīšana"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Ja autorizācijai pēc sejas ir izslēgta pieejamības versija, noteiktas iestatīšanas darbības var nedarboties pareizi ar TalkBack."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Ja atbloķēšanai ar seju ir izslēgta pieejamības versija, noteiktas iestatīšanas darbības var nedarboties pareizi ar TalkBack."</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"Vēl nevar iestatīt autorizāciju pēc sejas"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"Vēl nevar iestatīt atbloķēšanu ar seju"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Autorizācijas pēc sejas veiktspējas uzlabošana"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Atbloķēšanas ar seju veiktspējas uzlabošana"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Vēlreiz iestatiet autorizāciju pēc sejas"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Identitātes pārbaudes funkcija novērš nevēlamu piekļuvi jūsu lietotnēm. Tagad šī funkcija ir pieejama jebkurā lietotnē, kurā tiek izmantota autorizācija ar pirksta nospiedumu vai autorizācija pēc sejas."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Identitātes pārbaudes funkcija novērš nevēlamu piekļuvi jūsu lietotnēm. Tagad šī funkcija ir pieejama jebkurā lietotnē, kurā tiek izmantota atbloķēšana ar seju un autorizācija ar pirksta nospiedumu."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Failu pārsūtīšana"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>
