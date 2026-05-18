@@ -27,6 +27,9 @@ import android.graphics.drawable.Drawable
 import android.os.Looper.getMainLooper
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.widget.TextView
+import androidx.appcompat.app.AlertDialog
+import androidx.fragment.app.DialogFragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
@@ -108,6 +111,7 @@ class SupervisionAppLimitEditorScreenTest {
         mockLifeCycleContext.stub {
             on { preferenceScreenKey } doReturn SupervisionAppLimitEditorScreen.KEY
             on { lifecycleOwner } doReturn testFragment
+            on { childFragmentManager } doReturn testFragment.childFragmentManager
             on { lifecycleScope } doReturn TestScope(testDispatcher)
             on { getSystemService(Context.USER_SERVICE) } doReturn mock()
         }
@@ -337,6 +341,75 @@ class SupervisionAppLimitEditorScreenTest {
         assertThat(switchPreference.isEnabled).isFalse()
     }
 
+    @Test
+    fun onPreferenceChange_disableSystemApp_showsWarningDialogAndRejectsChange() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, isSystemApp = true)
+        val switchPreference = SwitchPreferenceCompat(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+
+        val fragmentManager = testFragment.childFragmentManager
+        assertThat(fragmentManager.findFragmentByTag(SystemAppWarningDialogFragment.TAG)).isNull()
+
+        val result = switchPreference.callChangeListener(false)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(result).isFalse()
+        val dialogFragment =
+            fragmentManager.findFragmentByTag(SystemAppWarningDialogFragment.TAG) as? DialogFragment
+        assertThat(dialogFragment).isNotNull()
+        val dialog = dialogFragment?.dialog as? AlertDialog
+        assertThat(dialog).isNotNull()
+
+        val messageView = dialog?.findViewById<TextView>(android.R.id.message)
+        assertThat(messageView?.text)
+            .isEqualTo(context.getString(R.string.supervision_app_blocking_dialog_text))
+
+        val positiveButton = dialog?.getButton(AlertDialog.BUTTON_POSITIVE)
+        assertThat(positiveButton?.text)
+            .isEqualTo(context.getString(R.string.supervision_app_blocking_dialog_positive))
+
+        val negativeButton = dialog?.getButton(AlertDialog.BUTTON_NEGATIVE)
+        assertThat(negativeButton?.text)
+            .isEqualTo(context.getString(R.string.supervision_app_blocking_dialog_cancel))
+    }
+
+    @Test
+    fun onPreferenceChange_disableNonSystemApp_acceptsChange() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, isSystemApp = false)
+        val switchPreference = SwitchPreferenceCompat(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+
+        val fragmentManager = testFragment.childFragmentManager
+        assertThat(fragmentManager.findFragmentByTag(SystemAppWarningDialogFragment.TAG)).isNull()
+
+        val result = switchPreference.callChangeListener(false)
+
+        assertThat(result).isTrue()
+        assertThat(fragmentManager.findFragmentByTag(SystemAppWarningDialogFragment.TAG)).isNull()
+    }
+
     private fun mockInstalledApps(
         packageName: String,
         icon: Drawable,
@@ -344,6 +417,7 @@ class SupervisionAppLimitEditorScreenTest {
         policy: PackageUsagePolicy? =
             PackageUsagePolicy.Builder(packageName, PackageUsagePolicy.TYPE_ALLOWED).build(),
         canBeDisabled: Boolean = true,
+        isSystemApp: Boolean = false,
     ) {
         val app =
             AppItemData(
@@ -352,6 +426,7 @@ class SupervisionAppLimitEditorScreenTest {
                 icon = icon,
                 installationTime = java.time.Instant.ofEpochMilli(1000L),
                 policy = policy,
+                isSystemApp = isSystemApp,
             )
         mockRepository.stub {
             onBlocking { getAppData(eq(testPackageName), anyOrNull()) } doReturn app

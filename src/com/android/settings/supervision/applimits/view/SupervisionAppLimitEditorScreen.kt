@@ -17,11 +17,17 @@
 package com.android.settings.supervision.applimits.view
 
 import android.app.Activity.RESULT_OK
+import android.app.Dialog
 import android.app.settings.SettingsEnums
 import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
+import android.os.Bundle
+import androidx.appcompat.app.AlertDialog
+import androidx.fragment.app.DialogFragment
+import androidx.fragment.app.FragmentManager
+import androidx.fragment.app.setFragmentResult
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.repeatOnLifecycle
@@ -102,6 +108,18 @@ open class SupervisionAppLimitEditorScreen :
                 fragment.activity?.setResult(RESULT_OK, resultIntent)
             }
 
+            context.childFragmentManager.setFragmentResultListener(
+                SystemAppWarningDialogFragment.REQUEST_KEY_BLOCK_CONFIRMED,
+                context.lifecycleOwner,
+            ) { _, _ ->
+                val switch =
+                    context.findPreference<SwitchPreferenceCompat>(
+                        SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                    )
+                switch?.isChecked = false
+                updateBlockingPolicy(false)
+            }
+
             context.lifecycleScope.launch {
                 fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
                     fragmentViewModel.appItem.collect { appItem ->
@@ -135,15 +153,23 @@ open class SupervisionAppLimitEditorScreen :
         }
         switch?.setOnPreferenceChangeListener { _, newValue ->
             val isAllowed = newValue as Boolean
-            fragmentViewModel.updateBlockingPolicy(!isAllowed)
-
-            // Update the activity result with the updated policy.
-            val resultIntent =
-                Intent().apply { putExtra(UPDATED_POLICY_KEY, fragmentViewModel.updatedPolicy) }
-            fragment.activity?.setResult(RESULT_OK, resultIntent)
-
-            true
+            if (!isAllowed && appItem.isSystemApp) {
+                SystemAppWarningDialogFragment.show(context.childFragmentManager)
+                false
+            } else {
+                updateBlockingPolicy(isAllowed)
+                true
+            }
         }
+    }
+
+    private fun updateBlockingPolicy(isAllowed: Boolean) {
+        fragmentViewModel.updateBlockingPolicy(!isAllowed)
+
+        // Update the activity result with the updated policy.
+        val resultIntent =
+            Intent().apply { putExtra(UPDATED_POLICY_KEY, fragmentViewModel.updatedPolicy) }
+        fragment.activity?.setResult(RESULT_OK, resultIntent)
     }
 
     override fun onResume(context: PreferenceLifecycleContext) {
@@ -193,5 +219,29 @@ open class SupervisionAppLimitEditorScreen :
         internal const val ARG_POLICY = "arg_policy"
         internal const val RESTORED_POLICY_KEY = "restored_policy"
         internal const val UPDATED_POLICY_KEY = "updated_policy"
+    }
+}
+
+class SystemAppWarningDialogFragment : DialogFragment() {
+    override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+        return AlertDialog.Builder(requireContext())
+            .setMessage(R.string.supervision_app_blocking_dialog_text)
+            .setPositiveButton(R.string.supervision_app_blocking_dialog_positive) { _, _ ->
+                setFragmentResult(REQUEST_KEY_BLOCK_CONFIRMED, Bundle())
+            }
+            .setNegativeButton(
+                R.string.supervision_app_blocking_dialog_cancel,
+                /* listener= */ null,
+            )
+            .create()
+    }
+
+    companion object {
+        const val TAG = "SystemAppWarningDialog"
+        const val REQUEST_KEY_BLOCK_CONFIRMED = "SystemAppWarningDialogBlockConfirmed"
+
+        fun show(fragmentManager: FragmentManager) {
+            SystemAppWarningDialogFragment().show(fragmentManager, TAG)
+        }
     }
 }

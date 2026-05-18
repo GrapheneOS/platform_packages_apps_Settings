@@ -29,9 +29,9 @@ import androidx.activity.result.ActivityResult
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
 import androidx.lifecycle.ViewModelProvider
+import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceGroup
-import androidx.preference.Preference
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -82,6 +82,7 @@ class SupervisionManageAllAppsScreenTest {
             installationTime = Instant.ofEpochMilli(3000L),
             policy =
                 PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_ALLOWED).build(),
+            isSystemApp = false,
         )
     private val appB =
         AppItemData(
@@ -91,6 +92,7 @@ class SupervisionManageAllAppsScreenTest {
             installationTime = Instant.ofEpochMilli(1000L),
             policy =
                 PackageUsagePolicy.Builder("com.app.b", PackageUsagePolicy.TYPE_ALLOWED).build(),
+            isSystemApp = false,
         )
     private val appC =
         AppItemData(
@@ -100,6 +102,7 @@ class SupervisionManageAllAppsScreenTest {
             installationTime = Instant.ofEpochMilli(2000L),
             policy =
                 PackageUsagePolicy.Builder("com.app.c", PackageUsagePolicy.TYPE_ALLOWED).build(),
+            isSystemApp = false,
         )
 
     private val preferenceScreenCreator =
