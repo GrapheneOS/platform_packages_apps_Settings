@@ -1548,8 +1548,7 @@ public final class Utils extends com.android.settingslib.Utils {
                     final Insets insets = windowInsets.getInsets(
                             WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.ime()
                                     | WindowInsetsCompat.Type.displayCutout());
-                    int newInsetsTop = activity.getWindow().getDecorView().getRootWindowInsets()
-                            .getInsets(WindowInsetsCompat.Type.statusBars()
+                    int newInsetsTop = windowInsets.getInsets(WindowInsetsCompat.Type.statusBars()
                                     | WindowInsetsCompat.Type.captionBar()).top;
 
                     // Apply the insets paddings to the view.
