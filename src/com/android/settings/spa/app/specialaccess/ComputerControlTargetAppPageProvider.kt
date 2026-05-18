@@ -131,9 +131,6 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
             view.viewTreeObserver.addOnWindowFocusChangeListener(listener)
             onDispose { view.viewTreeObserver.removeOnWindowFocusChangeListener(listener) }
         }
-        val assistantRoleRequirement = remember {
-            android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
-        }
         val hasItems by listModel.hasItemsFlow.collectAsState()
 
         val header =
@@ -177,7 +174,7 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
 
         val footer =
             @Composable {
-                if (hasItems && assistantRoleRequirement) {
+                if (hasItems) {
                     Column(Modifier.padding(SettingsDimension.paddingSmall)) {
                         Spacer(modifier = Modifier.height(SettingsSpace.extraSmall4))
                         Icon(
@@ -309,8 +306,6 @@ class ComputerControlTargetAppListModel(
 ) : AppListModel<ComputerControlAgentRecord> {
     val permission = android.Manifest.permission.ACCESS_COMPUTER_CONTROL
     private val roleManager = context.getSystemService(RoleManager::class.java)!!
-    val assistantRoleRequirement =
-        android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
     val perAppConsentV2Enabled =
         android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
     val hasItemsFlow = MutableStateFlow(false)
@@ -327,14 +322,10 @@ class ComputerControlTargetAppListModel(
         combine(userIdFlow, appListFlow, refreshFlow) { userId, appList, _ ->
                 val userContext = context.asUser(UserHandle.of(userId))
                 val defaultAssistantPackage =
-                    if (assistantRoleRequirement) {
-                        roleManager.getRoleHoldersAsUser(
-                            RoleManager.ROLE_ASSISTANT,
-                            UserHandle.of(userId),
-                        )
-                    } else {
-                        emptyList()
-                    }
+                    roleManager.getRoleHoldersAsUser(
+                        RoleManager.ROLE_ASSISTANT,
+                        UserHandle.of(userId),
+                    )
                 appList
                     .filter { it.hasRequestPermission(permission) }
                     .mapNotNull { agent ->
