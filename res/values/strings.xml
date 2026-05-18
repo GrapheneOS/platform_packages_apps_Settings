@@ -15794,11 +15794,11 @@
 
     <!-- Manage Peripheral Customization start -->
     <!-- Title of manage peripheral customization screen for input peripheral devices [CHAR LIMIT=40] -->
-    <string name="peripheral_customization_page_title">Manage peripheral customization</string>
+    <string name="peripheral_customization_page_title">Input device management</string>
     <!-- Label for a setting that controls whether an app can manage customization for input peripheral devices [CHAR LIMIT=NONE] -->
-    <string name="peripheral_customization_switch_title">Allow app to customize the peripheral</string>
+    <string name="peripheral_customization_switch_title">Allow app to access your input device(s)</string>
     <!-- A description for a setting that controls whether an app can manage customization for input peripheral devices [CHAR LIMIT=NONE] -->
-    <string name="peripheral_customization_description">This permission allows the app to customize key and button functionalities of peripherals.</string>
+    <string name="peripheral_customization_description">Allow this app to change the behavior of your input devices. If granted, it could modify keys or buttons to perform dangerous actions without your explicit knowledge.</string>
     <!-- Search keywords for manage peripheral customization setting for input peripheral devices -->
     <string name="keywords_peripheral_customization">keyboard, mouse, peripheral, customization</string>
     <!-- Manage Peripheral Customization end -->
