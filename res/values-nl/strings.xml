@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sta toe dat deze app alle bestanden op dit apparaat of gekoppelde opslagvolumes kan lezen, aanpassen of verwijderen. Als je dit toestaat, kan de app zonder jouw medeweten toegang tot bestanden krijgen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mag toegang tot alle bestanden hebben"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Schermautomatisering"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Deze app kan de schermcontent van andere apps bekijken en er interactie mee hebben om je te helpen taken uit te voeren, zelfs als de apps op de achtergrond worden uitgevoerd."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> kan de schermcontent van apps die je hebt toegestaan, bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier worden apps getoond waarvoor je &lt;strong&gt;Altijd toestaan&lt;/strong&gt; in de rechten hebt gekozen. Apps die je &lt;strong&gt;Alleen deze keer&lt;/strong&gt; hebt toegestaan of niet hebt toegestaan, worden niet getoond."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Als je schermautomatisering niet toestaat, kan <xliff:g id="ID_1">%1$s</xliff:g> nog steeds op andere manieren interactie hebben met apps die zijn verbonden met <xliff:g id="ID_2">%1$s</xliff:g>."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Als je een app op dit scherm verwijdert, kan <xliff:g id="ID_1">%1$s</xliff:g> nog steeds op andere manieren interactie hebben met apps die zijn verbonden met <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> kan misschien nog steeds op andere manieren interactie hebben met een app die is verbonden met <xliff:g id="ID_2">%1$s</xliff:g>, ook als je dit niet toestaat voor schermautomatisering."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Sta apps toe om je te helpen taken uit te voeren door interactie te hebben met de schermcontent van andere apps"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Sta apps toe om schermcontent te bekijken en er interactie mee te hebben om je te helpen taken uit te voeren"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Altijd vragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Altijd toestaan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Niet toestaan"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps verwijderd"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellingen"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Meer opties"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Alle apps resetten"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altijd toegestaan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Niet toegestaan"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> automatiseren"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> gebruikt in de periode <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Instellen"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Andere apps opgenomen in gebruik"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 app toegestaan om onbeperkte mobiele data te gebruiken als Databesparing aanstaat}other{# apps toegestaan om onbeperkte mobiele data te gebruiken als Databesparing aanstaat}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 app mag onbeperkt data gebruiken als Databesparing aanstaat}other{# apps mogen onbeperkt data gebruiken als Databesparing aanstaat}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Primaire data"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wifi-gegevens"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Zojuist geüpdatet"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Details bekijken"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Databesparing"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Onbeperkte mobiele data"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Achtergrondgegevens staan uit"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Aan"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Uit"</string>
@@ -6180,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Elke winkel beoordeelt content anders. De beoordeling van een app kan per winkel verschillen."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Apps filteren op contentclassificaties"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-limieten"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App toestaan"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Geblokkeerd"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webcontentfilters"</string>

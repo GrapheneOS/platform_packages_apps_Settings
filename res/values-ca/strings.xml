@@ -4684,14 +4684,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els fitxers d\'aquest dispositiu o de qualsevol volum d\'emmagatzematge connectat. L\'aplicació podrà accedir als fitxers sense el teu coneixement explícit."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pot accedir a tots els fitxers"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatització de la pantalla"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Aquesta aplicació podrà veure el contingut de la pantalla d\'altres aplicacions i interaccionar-hi per ajudar-te a completar tasques, fins i tot quan les aplicacions estiguin en segon pla."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> pot veure el contingut de la pantalla de les aplicacions que has permès i interaccionar-hi per ajudar-te a completar tasques."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aquí es mostren les aplicacions per a les quals has triat &lt;strong&gt;Permet sempre&lt;/strong&gt; als permisos. No es mostren les aplicacions per a les quals has triat &lt;strong&gt;Només aquesta vegada&lt;/strong&gt; o que no has permès."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Si no permets l\'automatització de pantalla, és possible que <xliff:g id="ID_1">%1$s</xliff:g> pugui continuar interaccionant d\'altres maneres amb les aplicacions que estan connectades a <xliff:g id="ID_2">%1$s</xliff:g>."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Si suprimeixes una aplicació en aquesta pantalla, és possible que <xliff:g id="ID_1">%1$s</xliff:g> pugui continuar interaccionant d\'altres maneres amb les aplicacions que estan connectades a <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"És possible que <xliff:g id="ID_1">%1$s</xliff:g> pugui continuar interaccionant d\'altres maneres amb una aplicació que està connectada a <xliff:g id="ID_2">%1$s</xliff:g>, encara que no ho permetis per a l\'automatització de pantalla."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Permet que les aplicacions t\'ajudin a completar tasques interaccionant amb el contingut de la pantalla d\'altres aplicacions"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Permet que les aplicacions vegin el contingut de la pantalla i hi interaccionin per ajudar-te a completar tasques"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Pregunta sempre"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Permet sempre"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"No permetis"</string>
@@ -4702,7 +4702,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"S\'han suprimit totes les aplicacions"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Configuració de l\'assistent"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Més opcions"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Restableix totes les aplicacions"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Permet sempre"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Sense permís"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"S\'està automatitzant <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4855,7 +4856,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"Dades utilitzades: <xliff:g id="ID_1">%1$s</xliff:g> (<xliff:g id="ID_2">%2$s</xliff:g>)"</string>
     <string name="configure" msgid="1499586749829665889">"Configura"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Altres aplicacions que utilitzen dades"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{S\'ha autoritzat 1 aplicació a utilitzar dades mòbils sense restriccions quan Estalvi de dades estigui activat}other{S\'han autoritzat # aplicacions a utilitzar dades mòbils sense restriccions quan Estalvi de dades estigui activat}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{S\'ha autoritzat 1 aplicació a utilitzar dades sense restricció quan Estalvi de dades estigui activat}other{S\'han autoritzat # aplicacions a utilitzar dades sense restricció quan Estalvi de dades estigui activat}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Dades principals"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Dades Wi‑Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4872,7 +4873,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Actualitzat ara mateix"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Mostra els detalls"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Estalvi de dades"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Dades mòbils sense restriccions"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Les dades en segon pla estan desactivades"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Activat"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Desactivat"</string>
@@ -6182,6 +6184,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada botiga classifica el contingut de manera diferent. La classificació d\'una aplicació pot variar segons la botiga."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtra les aplicacions per classificacions del contingut"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límits d\'aplicacions"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permet l\'aplicació"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloquejada"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtres de contingut web"</string>

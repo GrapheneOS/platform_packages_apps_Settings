@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Benarkan apl ini membaca, mengubah suai dan memadamkan semula fail pada peranti ini atau mana-mana unit storan yang disambungkan. Jika dibenarkan, apl dapat mengakses fail tanpa pengetahuan anda secara jelas."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Boleh mengakses semua fail"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automasi skrin"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Apl ini akan dapat melihat dan berinteraksi dengan kandungan skrin apl lain untuk membantu anda menyelesaikan tugasan, walaupun semasa apl berada pada latar."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> boleh melihat dan berinteraksi dengan kandungan skrin apl yang telah anda benarkan untuk membantu anda menyelesaikan tugasan."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apl yang anda pilih &lt;strong&gt;Sentiasa Benarkan&lt;/strong&gt; dalam kebenaran dipaparkan di sini. Apl yang anda benarkan &lt;strong&gt;Pada masa ini sahaja&lt;/strong&gt; atau tidak benarkan tidak dipaparkan."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Jika anda tidak membenarkan automasi skrin, <xliff:g id="ID_1">%1$s</xliff:g> mungkin masih dapat berinteraksi dengan apl yang disambungkan kepada <xliff:g id="ID_2">%1$s</xliff:g> melalui cara lain."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Apabila anda mengalih keluar apl pada skrin ini, <xliff:g id="ID_1">%1$s</xliff:g> mungkin masih dapat berinteraksi dengan apl yang disambungkan kepada <xliff:g id="ID_2">%1$s</xliff:g> melalui cara lain."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> mungkin masih dapat berinteraksi dengan apl yang disambungkan kepada <xliff:g id="ID_2">%1$s</xliff:g> melalui cara lain, walaupun anda tidak membenarkan automasi skrin."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Benarkan apl membantu anda melengkapkan tugasan dengan berinteraksi dengan kandungan skrin apl lain"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Benarkan apl melihat dan berinteraksi dengan kandungan skrin untuk membantu anda menyelesaikan tugasan"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Tanya setiap kali"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Sentiasa benarkan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Jangan benarkan"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Semua apl dialih keluar"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Tetapan Assistant"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Lagi pilihan"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Tetapkan semula semua apl"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Sentiasa dibenarkan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Tidak dibenarkan"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Mengautomasikan <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> digunakan <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Konfigurasikan"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Apl lain yang termasuk dalam penggunaan"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 apl dibenarkan untuk menggunakan data mudah alih tanpa had semasa Penjimat Data dihidupkan}other{# apl dibenarkan untuk menggunakan data mudah alih tanpa had semasa Penjimat Data dihidupkan}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 apl dibenarkan untuk menggunakan data tanpa had semasa Penjimat Data dihidupkan}other{# apl dibenarkan untuk menggunakan data tanpa had semasa Penjimat Data dihidupkan}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Data utama"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Data Wi‑Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Dikemas kini sebentar tadi"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Lihat butiran"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Penjimat Data"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Data mudah alih tanpa had"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Data latar belakang dimatikan"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Hidup"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Mati"</string>
@@ -6180,6 +6182,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Setiap kedai menilai kandungan secara berbeza. Rating apl mungkin berbeza-beza merentas kedai."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Tapis apl mengikut rating kandungan"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Had apl"</string>
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nama"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Dipasang baru-baru ini"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Benarkan apl"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Disekat"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Penapis kandungan web"</string>

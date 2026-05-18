@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"앱이 이 기기 또는 연결된 모든 저장장치에 있는 파일을 모두 읽고 수정하고 삭제하도록 허용합니다. 권한을 부여하면 앱이 나에게 명시적으로 알리지 않고도 파일에 액세스할 수 있습니다."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"모든 파일에 액세스 가능"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"스마트 화면 비서"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"이 앱에서 사용자가 작업을 완료하도록 돕기 위해 앱이 백그라운드에 있는 경우에도 다른 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g>에서 사용자가 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"권한에서 &lt;strong&gt;항상 허용&lt;/strong&gt;을 선택한 앱이 여기에 표시됩니다. &lt;strong&gt;이번만 허용&lt;/strong&gt;을 선택했거나 허용하지 않은 앱은 표시되지 않습니다."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"스마트 화면 비서를 허용하지 않더라도 <xliff:g id="ID_1">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="ID_2">%1$s</xliff:g>에 연결된 앱과 상호작용할 수 있습니다."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"이 화면에서 앱을 삭제해도 <xliff:g id="ID_1">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="ID_2">%1$s</xliff:g>에 연결된 앱과 상호작용할 수 있습니다."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"스마트 화면 비서를 허용하지 않더라도 <xliff:g id="ID_1">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="ID_2">%1$s</xliff:g>에 연결된 앱과 계속 상호작용할 수도 있습니다."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"앱이 작업 완료를 돕기 위해 다른 앱의 화면 콘텐츠와 상호작용하도록 허용합니다"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"앱이 작업 완료를 돕기 위해 화면 콘텐츠를 보고 상호작용하도록 허용"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"항상 확인"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"항상 허용"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"허용 안함"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"모든 앱 삭제됨"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"어시스턴트 설정"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"옵션 더보기"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"모든 앱 재설정"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"항상 허용됨"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"허용되지 않음"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> 자동화 중"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g>에 <xliff:g id="ID_1">%1$s</xliff:g> 사용함"</string>
     <string name="configure" msgid="1499586749829665889">"설정"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"사용량이 집계된 기타 앱"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{데이터 절약 모드가 켜져 있을 때 1개의 앱이 무제한 모바일 데이터를 사용하도록 허용됨}other{데이터 절약 모드가 켜져 있을 때 #개의 앱이 무제한 모바일 데이터를 사용하도록 허용됨}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{데이터 절약 모드가 켜져 있을 때 1개의 앱이 무제한 데이터를 사용하도록 허용됨}other{데이터 절약 모드가 켜져 있을 때 #개의 앱이 무제한 데이터를 사용하도록 허용됨}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"기본 자료"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi 데이터"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"조금 전 업데이트됨"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"세부정보 보기"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"데이터 절약 모드"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"무제한 모바일 데이터"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"백그라운드 데이터 사용 중지됨"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"사용"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"사용 안함"</string>
@@ -6180,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"스토어마다 콘텐츠를 다르게 평가합니다. 앱의 등급은 스토어마다 다를 수 있습니다"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"콘텐츠 등급별로 앱 필터링"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"앱 제한"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"차단됨"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"웹 콘텐츠 필터"</string>

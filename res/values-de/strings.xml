@@ -4452,7 +4452,7 @@
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Wenn der Bootloader gesperrt ist, können auf diesem Gerät nur offizielle, verifizierte Android-Builds installiert werden."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Solange der Bootloader entsperrt ist, können inoffizielle und potenziell gefährliche Builds auf diesem Gerät installiert werden. Folge zum Sperren des Bootloaders der Anleitung des Geräteherstellers."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Mit anderem Gerät verifizieren"</string>
-    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash des Bootmodus mit Verifikation"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified-Boot-Hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kannst mit einem vertrauenswürdigen Zweitgerät überprüfen, ob deine Android-Version authentisch ist."</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Voraussetzungen"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Ein anderes Gerät mit einem Browser"</string>
@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Du kannst dieser App erlauben, alle Dateien auf diesem Gerät und auf allen verbundenen Laufwerken zu lesen, zu ändern und zu löschen. Sie kann dann ohne deine explizite Zustimmung auf Dateien zugreifen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Auf alle Dateien zugreifen"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Bildschirmautomatisierung"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Diese App kann Bildschirminhalte anderer Apps abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen, auch wenn die Apps im Hintergrund ausgeführt werden."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> kann Bildschirminhalte von Apps, denen du erlaubt hast, dir beim Erledigen von Aufgaben zu helfen, abrufen und mit ihnen interagieren."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier werden Apps angezeigt, für die du in den Berechtigungen &lt;strong&gt;Immer zulassen&lt;/strong&gt; ausgewählt hast. Apps, für die du &lt;strong&gt;Nur dieses Mal&lt;/strong&gt; ausgewählt oder die du gar nicht zugelassen hast, werden nicht angezeigt."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Wenn du die Bildschirmautomatisierung nicht erlaubst, kann <xliff:g id="ID_1">%1$s</xliff:g> möglicherweise trotzdem auf andere Weise mit Apps interagieren, die mit <xliff:g id="ID_2">%1$s</xliff:g> verbunden sind."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Wenn du eine App auf diesem Bildschirm entfernst, kann <xliff:g id="ID_1">%1$s</xliff:g> möglicherweise trotzdem auf andere Weise mit Apps interagieren, die mit <xliff:g id="ID_2">%1$s</xliff:g> verbunden sind."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> kann möglicherweise trotzdem auf andere Weise mit einer App interagieren, die mit <xliff:g id="ID_2">%1$s</xliff:g> verbunden ist, auch wenn du die Bildschirmautomatisierung nicht zulässt."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Apps erlauben, mit Bildschirminhalten anderer Apps zu interagieren, um dir beim Erledigen von Aufgaben zu helfen"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Apps erlauben, Bildschirminhalte abzurufen und mit ihnen zu interagieren, um dir beim Erledigen von Aufgaben zu helfen"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Jedes Mal fragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Immer erlauben"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nicht erlauben"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle Apps entfernt"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Einstellungen für Assistenten"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Weitere Optionen"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Alle Apps zurücksetzen"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Immer erlaubt"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nicht zulässig"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatisierung für <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"Datennutzung im Zeitraum <xliff:g id="ID_2">%2$s</xliff:g>: <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Konfigurieren"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Weitere Apps, die ebenfalls Daten verbraucht haben"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 App darf trotz aktiviertem Datensparmodus unbegrenzte mobile Daten nutzen}other{# Apps dürfen trotz aktiviertem Datensparmodus unbegrenzte mobile Daten nutzen}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 App darf trotz aktiviertem Datensparmodus uneingeschränkt Daten nutzen}other{# Apps dürfen trotz aktiviertem Datensparmodus uneingeschränkt Daten nutzen}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Primärdaten"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"WLAN-Daten"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Gerade aktualisiert"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Details ansehen"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Datensparmodus"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Unbegrenzte mobile Daten"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Hintergrunddaten sind deaktiviert"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"An"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Aus"</string>
@@ -5290,7 +5292,7 @@
     <string name="my_device_info_basic_info_category_title" msgid="381963187269356548">"Allgemeine Informationen"</string>
     <string name="my_device_info_legal_category_title" msgid="7732792841537995127">"Rechtliche Informationen"</string>
     <string name="my_device_info_device_details_category_title" msgid="4848438695638348680">"Gerätedetails"</string>
-    <string name="my_device_info_device_identifiers_category_title" msgid="2197063484127704153">"Geräte-IDs"</string>
+    <string name="my_device_info_device_identifiers_category_title" msgid="2197063484127704153">"Gerätekennungen"</string>
     <string name="change_wifi_state_title" msgid="5629648102837821525">"WLAN-Steuerung"</string>
     <string name="change_wifi_state_app_detail_switch" msgid="1385358508267180745">"App darf WLAN steuern"</string>
     <string name="change_wifi_state_app_detail_summary" msgid="8230854855584217111">"Erlaubt der App, das WLAN zu aktivieren oder zu deaktivieren, nach WLANs zu scannen und eine Verbindung zu ihnen herzustellen, Netzwerke hinzuzufügen oder zu entfernen oder einen lokal beschränkten Hotspot zu starten"</string>
@@ -6180,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Jeder App-Shop stuft Inhalte anders ein. Die Einstufung einer App kann daher je nach App-Shop unterschiedlich sein."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Apps nach Altersfreigabe filtern"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-Limits"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App zulassen"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blockiert"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filter für Webinhalte"</string>

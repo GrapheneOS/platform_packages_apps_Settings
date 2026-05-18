@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"ကျော်ရန်"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"အများဆုံးထည့်နိုင်သည့် မျက်နှာအရေအတွက် ပြည့်သွားပါပြီ"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"မျက်နှာများ ထပ်ထည့်၍မရပါ"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"စတင်ရန်အတွက် လိုအပ်သောအပ်ဒိတ်ကို ဒေါင်းလုဒ်လုပ်နိုင်ရန် အင်တာနက်ချိတ်ဆက်ထားကြောင်း သေချာပါစေ။ ၎င်းကို ဆက်တင်များတွင် နောက်ပိုင်း၌လည်း စနစ်ထည့်သွင်းနိုင်သည်။"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"ထပ်စမ်းကြည့်ရန်"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"စာရင်းသွင်းမှု မပြီးစီးခဲ့ပါ"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"မျက်နှာစာရင်းသွင်းခြင်း ကန့်သတ်ချိန် ကုန်သွားပါပြီ။ ထပ်စမ်းကြည့်ပါ။"</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"တည်နေရာဖြင့် ဒေသစံတော်ချိန်ရှာဖွေခြင်း အပြောင်းအလဲများကို ခွင့်ပြုမထားပါ"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"သင့်စက်တည်နေရာ ရနိုင်ပါက ဒေသစံတော်ချိန် သတ်မှတ်ရန် ၎င်းကိုသုံးနိုင်သည်"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"အကြောင်းကြားချက်များ"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"အထွေထွေ"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"သင့်အချိန် အလိုအလျောက်ပြောင်းသည့်အခါ အကြောင်းကြားချက် ရယူနိုင်သည်"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"ဒေသစံတော်ချိန် ပြောင်းလဲမှု"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"သင့်ဒေသစံတော်ချိန်ကို အလိုအလျောက် အပ်ဒိတ်လုပ်သောအခါ အကြောင်းကြားချက် ရယူနိုင်သည်"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ဤစက်ပစ္စည်း (သို့) ချိတ်ဆက်ထားသော သိုလှောင်နေရာရှိ ဖိုင်များအားလုံးကို ဖတ်ရန်၊ ပြင်ဆင်ရန်နှင့် ဖျက်ရန် ဤအက်ပ်ကို ခွင့်ပြုပါ။ ခွင့်ပြုပြီးပါက အက်ပ်သည် သင့်အား အသိမပေးဘဲ ဖိုင်များကို အသုံးပြုနိုင်ပါမည်။"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ဖိုင်အားလုံးကို အသုံးပြုနိုင်သည်"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"စခရင် အလိုအလျောက်စနစ်"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"အက်ပ်များသည် နောက်ခံတွင် ရှိနေလျှင်ပင် လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် ဤအက်ပ်သည် အခြားအက်ပ်များ၏ စခရင်အကြောင်းအရာကို ကြည့်နိုင်၊ ပြန်လှန်တုံ့ပြန်နိုင်မည်။"</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> သည် လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် သင်က ခွင့်ပြုထားသော အက်ပ်များ၏ စခရင်အကြောင်းအရာကို ကြည့်နိုင်၊ ပြန်လှန်တုံ့ပြန်နိုင်သည်။"</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ခွင့်ပြုချက်များတွင် &lt;strong&gt;အမြဲခွင့်ပြုရန်&lt;/strong&gt; ရွေးထားသော အက်ပ်များကို ဤနေရာတွင် ပြထားသည်။ &lt;strong&gt;ဤတစ်ကြိမ်သာ&lt;/strong&gt; ခွင့်ပြုထားသော (သို့) ခွင့်ပြုမထားသော အက်ပ်များကို မပြပါ။"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"စခရင်အလိုအလျောက်စနစ်ကို ခွင့်မပြုပါက <xliff:g id="ID_1">%1$s</xliff:g> သည် အခြားနည်းလမ်းများသုံး၍ <xliff:g id="ID_2">%1$s</xliff:g> ကို ချိတ်ဆက်ထားသော အက်ပ်များနှင့် ပြန်လှန်တုံ့ပြန်နိုင်သေးသည်။"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ဤစခရင်တွင် အက်ပ်ကို ဖယ်ရှားသောအခါ <xliff:g id="ID_1">%1$s</xliff:g> သည် <xliff:g id="ID_2">%1$s</xliff:g> ကို ချိတ်ဆက်ထားသော အက်ပ်များနှင့် အခြားနည်းလမ်းများဖြင့် ပြန်လှန်တုံ့ပြန်နိုင်သေးသည်။"</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"စခရင် အလိုအလျောက်စနစ်အတွက် <xliff:g id="ID_1">%1$s</xliff:g> အား သင် ခွင့်မပြုလျှင်ပင် ၎င်းသည် <xliff:g id="ID_2">%1$s</xliff:g> ကို ချိတ်ဆက်ထားသော အက်ပ်တစ်ခုနှင့် အခြားနည်းလမ်းများဖြင့် ပြန်လှန်တုံ့ပြန်နိုင်ပါသေးသည်။"</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"အခြားအက်ပ်များ၏ စခရင်အကြောင်းအရာနှင့် ပြန်လှန်တုံ့ပြန်ခြင်းဖြင့် လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် အက်ပ်များအား ခွင့်ပြုနိုင်သည်"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် အက်ပ်များအား စခရင်အကြောင်းအရာကို ကြည့်ခွင့်၊ ပြန်လှန်တုံ့ပြန်ခွင့်ပြုပါ"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"အကြိမ်တိုင်း မေးရန်"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"အမြဲခွင့်ပြုရန်"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ခွင့်မပြုပါ"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"အက်ပ်အားလုံးကို ဖယ်ရှားလိုက်သည်"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"အထောက်အကူ ဆက်တင်များ"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"နောက်ထပ် ရွေးစရာများ"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"အက်ပ်အားလုံး ပြင်ဆင်သတ်မှတ်ရန်"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"အမြဲခွင့်ပြုထားသည်"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ခွင့်ပြုမထားပါ"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ကို အလိုအလျောက်လုပ်ခြင်း"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> တွင် <xliff:g id="ID_1">%1$s</xliff:g> သုံးထားသည်"</string>
     <string name="configure" msgid="1499586749829665889">"ပြင်ဆင်သတ်မှတ်ရန်"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"အသုံးပြုမှုတွင် ပါဝင်သည့် အခြားအက်ပ်များ"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{‘ဒေတာ ချွေတာမှု’ ဖွင့်ထားချိန်တွင် ကန့်သတ်မဲ့ မိုဘိုင်းဒေတာသုံးရန် အက်ပ် ၁ ခုကို ခွင့်ပြုထားသည်}other{‘ဒေတာ ချွေတာမှု’ ဖွင့်ထားချိန်တွင် ကန့်သတ်မဲ့ မိုဘိုင်းဒေတာသုံးရန် အက်ပ် # ခုကို ခွင့်ပြုထားသည်}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{‘ဒေတာ ချွေတာမှု’ ဖွင့်ထားချိန်တွင် အက်ပ် ၁ ခုကို ဒေတာ အကန့်အသတ်မရှိ သုံးခွင့်ပြုထားသည်}other{‘ဒေတာ ချွေတာမှု’ ဖွင့်ထားချိန်တွင် အက်ပ် # ခုကို ဒေတာ အကန့်အသတ်မရှိ သုံးခွင့်ပြုထားသည်}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"အဓိက ဒေတာ"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi ဒေတာ"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ယခုလေးတင် အပ်ဒိတ်လုပ်ထားသည်"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"အသေးစိတ် ကြည့်ရန်"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ဒေတာချွေတာမှု"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"ကန့်သတ်မဲ့ မိုဘိုင်းဒေတာ"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"နောက်ခံဒေတာကို ပိတ်ထားသည်"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ဖွင့်ပါ"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ပိတ်"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"နားကြားကိရိယာ"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ကား"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"အခြား"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"လက်ပတ်နာရီ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက်"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"အင်တာနက်ချိတ်ဆက်မှုပေးသော ကွန်ရက်အားလုံးတွင် သက်ရောက်သည့် အဝင်ကွန်ရက်မြန်နှုန်း (ပမာဏ) စီစဉ်သတ်မှတ်နိုင်သည်။"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက် စီစဉ်သတ်မှတ်ရန်"</string>
@@ -6185,6 +6183,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ဆိုင်တစ်ခုစီသည် အကြောင်းအရာကို ကွဲပြားစွာ အဆင့်သတ်မှတ်သည်။ အက်ပ်တစ်ခု၏ အဆင့်သတ်မှတ်ချက်သည် စတိုးများအလိုက် ကွဲပြားနိုင်သည်။"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"အရွယ်သတ်မှတ်ချက်များဖြင့် အက်ပ်များကို စစ်ထုတ်ရန်"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"အက်ပ်ကန့်သတ်ချက်များ"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"အက်ပ်ကို ခွင့်ပြုရန်"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ပိတ်ထားသည်"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ဝဘ်အကြောင်းအရာဖီလ်တာ"</string>

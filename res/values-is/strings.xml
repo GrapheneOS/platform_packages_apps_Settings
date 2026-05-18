@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Sleppa"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Þú hefur bætt við hámarksfjölda andlita"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Ekki er hægt að bæta fleiri andlitum við"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Til að hefjast handa skaltu ganga úr skugga um að þú sért með nettengingu til að þú getir sótt áskilda uppfærslu. Þú getur einnig sett þetta upp síðar í stillingunum."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Reyna aftur"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Skráningu var ekki lokið"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Í lagi"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Andlitsskráning rann út á tíma. Reyndu aftur."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Breytingar á staðsetningargreiningu tímabeltis eru ekki leyfðar"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Ef staðsetning tækis er tiltæk þá kann hún að vera notuð til að stilla tímabeltið þitt"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Tilkynningar"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Almennt"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Fáðu tilkynningu þegar tíminn breytist sjálfkrafa"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Breyting á tímabelti"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Fá tilkynningu þegar tímabeltið þitt uppfærist sjálfkrafa"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Leyfa þessu forriti að lesa, breyta og eyða öllum skrám í þessu tæki eða tengdum geymsludrifum. Ef heimild er veitt fær forritið aðgang að skránum þínum án þess að þér sé tilkynnt sérstaklega um það."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Hefur aðgang að öllum skrám"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Sjálfvirkni skjás"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Þetta forrit mun geta séð og notað skjáefni annarra forrita til að hjálpa þér að ljúka verkefnum, jafnvel þótt forritin vinni í bakgrunni."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> getur séð og notað skjáefni forrita sem þú hefur heimilað að hjálpa þér að ljúka verkefnum."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Forrit sem þú valdir &lt;strong&gt;Alltaf leyfa&lt;/strong&gt; fyrir í heimildum birtast hér. Forrit sem þú leyfðir &lt;strong&gt;Aðeins í þetta skipti&lt;/strong&gt; eða leyfðir ekki eru ekki sýnd."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"<xliff:g id="ID_1">%1$s</xliff:g> getur hugsanlega notað efni úr forritum sem eru tengd við <xliff:g id="ID_2">%1$s</xliff:g> með öðrum hætti, jafnvel þótt þú leyfir ekki sjálfvirkni skjás."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Þegar þú fjarlægir forrit á þessum skjá getur <xliff:g id="ID_1">%1$s</xliff:g> hugsanlega notað efni úr forritum sem eru tengd við <xliff:g id="ID_2">%1$s</xliff:g> með öðrum hætti."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> getur hugsanlega áfram notað efni úr forriti sem er tengt við <xliff:g id="ID_2">%1$s</xliff:g> með öðrum hætti, jafnvel þótt þú leyfir það ekki í sjálfvirkni á skjá."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Leyfðu forritum að hjálpa þér að ljúka verkefnum með því að nota efni úr öðrum forritum"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Veittu forritum heimild til að sjá og nota skjáefni til að hjálpa þér að ljúka verkefnum"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Spyrja í hvert skipti"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Leyfa alltaf"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ekki leyfa"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Öll forrit fjarlægð"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Stillingar Hjálpara"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Fleiri valkostir"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Endurstilla öll forrit"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Alltaf leyft"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ekki heimilað"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> gert sjálfvirkt"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> notuð <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Stilla"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Önnur forrit talin með í notkun"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 forrit má nota ótakmörkuð farsímagögn þegar kveikt er á gagnasparnaði}one{# forrit má nota ótakmörkuð farsímagögn þegar kveikt er á gagnasparnaði}other{# forrit mega nota ótakmörkuð farsímagögn þegar kveikt er á gagnasparnaði}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 forrit má nota ótakmörkuð gögn þegar kveikt er á gagnasparnaði}one{# forrit má nota ótakmörkuð gögn þegar kveikt er á gagnasparnaði}other{# forrit mega nota ótakmörkuð gögn þegar kveikt er á gagnasparnaði}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Aðalgögn"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi gögn"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Uppfært rétt í þessu"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Skoða upplýsingar"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Gagnasparnaður"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Ótakmörkuð farsímagögn"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Slökkt er á bakgrunnsgögnum"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Kveikt"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Slökkt"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Heyrnartæki"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Bíll"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Annað"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Úr"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Niðurhalsmörk netkerfis"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Stilla inntaksmörk bandvíddar netkerfis sem notuð eru fyrir öll netkerfi sem veita nettengingu."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Stilla niðurhalsmörk netkerfis"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Hver verslun metur efni á mismunandi hátt. Einkunn forrits getur verið mismunandi eftir verslunum."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Sía forrit eftir efnisflokkum"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Forritsmörk"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Leyfa forrit"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Lokaður"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Síur vefefnis"</string>

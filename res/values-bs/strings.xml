@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Preskoči"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Dodali ste maksimalan broj lica"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Nije moguće dodati više lica"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Da započnete, provjerite jeste li povezani s internetom da možete preuzeti potrebno ažuriranje. Možete ga postaviti i kasnije u Postavkama."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Pokušaj ponovo"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Registracija nije dovršena"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Uredu"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Vrijeme za registraciju lica je isteklo. Pokušajte ponovo."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Promjene otkrivanja vremenske zone pomoću lokacije nisu dozvoljene"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Ako je lokacija uređaja dostupna, može se koristiti za postavljanje vremenske zone"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Obavještenja"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Općenito"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Primajte obavještenja kada se vrijeme automatski promijeni"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Promjena vremenske zone"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Primite obavještenje kada se vremenska zona automatski ažurira"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Dozvolite ovoj aplikaciji da čita, mijenja i briše sve fajlove na ovom uređaju ili svim povezanim uređajima za pohranu. Ako to dozvolite, aplikacija može pristupati fajlovima bez vašeg znanja."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Može da pristupa svim fajlovima"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizacija ekrana"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Ova aplikacija će moći vidjeti sadržaj ekrana drugih aplikacija i stupati u interakcije s njim da vam pomogne da izvršavate zadatke, čak i kada su aplikacije u pozadini."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"Aplikacija <xliff:g id="ID_1">%1$s</xliff:g> može vidjeti sadržaj ekrana aplikacija kojima ste dozvolili da vam pomažu da izvršavate zadatke i ova aplikacija može stupati u interakcije s tim sadržajem."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ovdje se prikazuju aplikacije za koje ste odabrali &lt;strong&gt;Uvijek dozvoli&lt;/strong&gt; u odobrenjima. Ne prikazuju se aplikacije kojima ste dozvolili &lt;strong&gt;Samo ovaj put&lt;/strong&gt; ili ih niste dozvolili."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ako ne dozvolite automatizaciju ekrana, <xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći stupati u interakcije s aplikacijama koje su s aplikacijom <xliff:g id="ID_2">%1$s</xliff:g> povezane na druge načine."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Nakon što uklonite aplikaciju na ovom ekranu, <xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći stupati u interakcije s aplikacijama koje su s aplikacijom <xliff:g id="ID_2">%1$s</xliff:g> povezane na druge načine."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći stupati u interakciju s aplikacijom koja je povezana s aplikacijom <xliff:g id="ID_2">%1$s</xliff:g> na druge načine, čak i ako to ne dozvolite za automatizaciju ekrana."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Dozvolite aplikacijama da vam pomažu da izvršavate zadatke interakcijom sa sadržajem ekrana drugih aplikacija"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Dozvolite aplikacijama da vide sadržaj ekrana i stupaju u interakcije s njim da vam pomognu da izvršavate zadatke"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Pitaj svaki put"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Uvijek dozvoli"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nemoj dozvoliti"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Sve aplikacije su uklonjene"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Postavke Asistenta"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Više opcija"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Vrati sve aplikacije na zadano"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Uvijek dozvoljeno"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nije dozvoljeno"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatiziranje aplikacije <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> iskorišteno <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Konfiguracija"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Ostale aplikacije uključene u korištenje"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 aplikacija smije upotrebljavati neograničeni prenos podataka na mobilnoj mreži kada je Ušteda podataka uključena}one{# aplikacija smije upotrebljavati neograničeni prenos podataka na mobilnoj mreži kada je Ušteda podataka uključena}few{# aplikacije smiju upotrebljavati neograničeni prenos podataka na mobilnoj mreži kada je Ušteda podataka uključena}other{# aplikacija smije upotrebljavati neograničeni prenos podataka na mobilnoj mreži kada je Ušteda podataka uključena}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 aplikacija smije koristiti neograničen prijenos podataka kada je Ušteda podataka uključena}one{# aplikacija smije koristiti neograničen prijenos podataka kada je Ušteda podataka uključena}few{# aplikacije smiju upotrebljavati neograničene podatke kada je Ušteda podataka uključena}other{# aplikacija smije koristiti neograničen prijenos podataka kada je Ušteda podataka uključena}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Primarni plan prenosa podataka"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi podaci"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Upravo ažurirano"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Prikaži detalje"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Ušteda podataka"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Neograničeni prenos podataka na mobilnoj mreži"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Pozadinski podaci su isključeni"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Uključeno"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Isključeno"</string>
@@ -5901,8 +5900,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Slušni aparat"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Drugo"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Sat"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ograničenje stope preuzimanja mreže"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurirajte ograničenje stope ulaza propusnosti mreže koje se primjenjuje na sve mreže koje pružaju internetsku vezu."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurirajte ograničenje stope preuzimanja mreže"</string>
@@ -6185,6 +6183,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Svaka trgovina drugačije ocjenjuje sadržaj. Ocjene iste aplikacije se mogu razlikovati u različitim trgovinama."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrirajte aplikacije prema kategorizaciji sadržaja"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ograničenja aplikacija"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dozvoli aplikaciju"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokirano"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filteri web sadržaja"</string>

@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Kihagyás"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Elérte a hozzáadható arcok maximális számát"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Nem lehet további arcokat hozzáadni"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"A kezdéshez győződjön meg arról, hogy van internetkapcsolata, hogy le tudja tölteni a szükséges frissítést. Ezt később is beállíthatja a Beállításokban."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Újra"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"A rögzítés nincs kész"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Letelt az arcregisztráció időkorlátja. Próbálja újra."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"A helyalapú időzóna-meghatározásra vonatkozó módosítások nem engedélyezettek"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Ha az eszköz helyadatai rendelkezésre állnak, felhasználhatók az időzóna beállításához"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Értesítések"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Általános"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Értesítést kaphat, amikor az idő automatikusan módosul"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Időzóna-módosítás"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Értesítést kaphat, amikor az időzónája automatikusan módosul"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Engedélyezi ennek az alkalmazásnak az eszközön és a csatlakoztatott tárolóköteteken található összes fájl olvasását, módosítását és törlését. Ha engedélyezve van, az alkalmazás anélkül férhet hozzá a fájlokhoz, hogy Önt külön tájékoztatná róla."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Minden fájlhoz hozzáférhet"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Képernyőautomatizálás"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Ez az alkalmazás láthatja és használhatja más alkalmazások képernyőjének tartalmát, hogy segítsen Önnek a feladatok elvégzésében, még akkor is, ha az alkalmazások a háttérben futnak."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"A(z) <xliff:g id="ID_1">%1$s</xliff:g> láthatja és használhatja az engedélyezett alkalmazások képernyőjének tartalmát, hogy segítsen Önnek a feladatok elvégzésében."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Itt jelennek meg azok az alkalmazások, amelyek engedélyeivel kapcsolatban az &lt;strong&gt;Engedélyezés mindig&lt;/strong&gt; lehetőséget választotta. Azok az alkalmazások, amelyeket &lt;strong&gt;Csak most&lt;/strong&gt; engedélyezett, vagy nem engedélyezett, nem jelennek meg."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ha nem engedélyezi a képernyő automatizálását, a(z) <xliff:g id="ID_1">%1$s</xliff:g> továbbra is képes lehet más módon interakcióba lépni a(z) <xliff:g id="ID_2">%1$s</xliff:g> alkalmazással összekapcsolt alkalmazásokkal."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Ha eltávolít egy alkalmazást ezen a képernyőn, a(z) <xliff:g id="ID_1">%1$s</xliff:g> továbbra is képes lehet más módon interakcióba lépni a(z) <xliff:g id="ID_2">%1$s</xliff:g> alkalmazással összekapcsolt alkalmazásokkal."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"A(z) <xliff:g id="ID_1">%1$s</xliff:g> továbbra is képes lehet más módon interakcióba lépni a(z) <xliff:g id="ID_2">%1$s</xliff:g> appal összekapcsolt alkalmazásokkal, még akkor is, ha a képernyő-automatizálás nincs engedélyezve."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Engedélyezheti, hogy az alkalmazások segítsenek a feladatok elvégzésében úgy, hogy interakcióba lépnek más alkalmazások képernyőn megjelenő tartalmaival."</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Engedélyezheti, hogy az alkalmazások lássák és használják a képernyő tartalmát, hogy segítsenek Önnek a feladatok elvégzésében"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Mindig kérdezzen rá"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Engedélyezés mindig"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Tiltás"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Az összes alkalmazás eltávolítva"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Asszisztens beállításai"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"További lehetőségek"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Az összes alkalmazás visszaállítása"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Mindig engedélyezve"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nem engedélyezett"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"A(z) <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> automatizálása…"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> felhasználva (<xliff:g id="ID_2">%2$s</xliff:g>)"</string>
     <string name="configure" msgid="1499586749829665889">"Beállítás"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Adathasználat – egyéb alkalmazások"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 alkalmazás számára engedélyezett a korlátlan mobiladatcsomag, ha az Adatforgalom-csökkentő be van kapcsolva.}other{# alkalmazás számára engedélyezett a korlátlan mobiladatcsomag, ha az Adatforgalom-csökkentő be van kapcsolva.}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 alkalmazás számára engedélyezett a korlátlan adathasználat, ha az Adatforgalom-csökkentő be van kapcsolva.}other{# alkalmazás számára engedélyezett a korlátlan adathasználat, ha az Adatforgalom-csökkentő be van kapcsolva.}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Elsődleges Adat"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi-adatok"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Most frissítve"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Részletek"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Adatforgalom-csökkentő"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Korlátlan mobiladatcsomag"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Háttéradatok kikapcsolva"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Be"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Ki"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Hallókészülék"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Autó"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Egyéb"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Óra"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Hálózat letöltési sebességére vonatkozó korlátozás"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurálhatja a hálózati sávszélesség beáramlási értékének korlátozását, amely az internetkapcsolatot biztosító minden hálózatra vonatkozik."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Hálózat letöltési sebességére vonatkozó korlátozás konfigurálása"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Minden áruház másképp értékeli a tartalmakat. Egy adott alkalmazás értékelése eltérő lehet a különböző áruházakban."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Alkalmazások szűrése tartalombesorolás szerint"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Alkalmazáskorlátozások"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Alkalmazás engedélyezése"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Letiltva"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webes tartalomszűrők"</string>

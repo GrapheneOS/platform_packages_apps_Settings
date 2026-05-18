@@ -4678,14 +4678,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Allow this app to read, modify and delete all files on this device or any connected storage volumes. If granted, app may access files without your explicit knowledge."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Can access all files"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Screen automation"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"This app will be able to see and interact with other apps’ screen content to help you complete tasks, even when the apps are in the background."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> can see and interact with the screen content of apps that you’ve allowed to help you complete tasks."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps for which you chose &lt;strong&gt;Always Allow&lt;/strong&gt; in permissions are shown here. Apps you allowed &lt;strong&gt;Only this time&lt;/strong&gt; or didn’t allow aren’t shown."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"If you don’t allow screen automation, <xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"When you remove an app on this screen, <xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with an app that is connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways, even if you don’t allow it for screen automation."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Allow apps to help you complete tasks by interacting with other apps’ screen content"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Allow apps to see and interact with screen content to help you complete tasks"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Ask every time"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Always allow"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Don’t allow"</string>
@@ -4696,7 +4696,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"All apps removed"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant settings"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"More options"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Reset all apps"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Always allowed"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Not allowed"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automating <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4849,7 +4850,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> used <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Configure"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Other apps included in usage"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 app allowed to use unrestricted mobile data when Data Saver is on}other{# apps allowed to use unrestricted mobile data when Data Saver is on}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 app allowed to use unrestricted data when Data Saver is on}other{# apps allowed to use unrestricted data when Data Saver is on}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Primary data"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi data"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4866,7 +4867,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Updated just now"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"View details"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Data Saver"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Unrestricted mobile data"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Background data is turned off"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"On"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Off"</string>
@@ -6176,6 +6178,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Each store rates content differently. An app’s rating may vary across stores."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filter apps by content ratings"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App limits"</string>
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Name"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recently installed"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Allow app"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blocked"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>

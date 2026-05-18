@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Ruka"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Umeongeza idadi ya juu inayoruhusiwa ya nyuso"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Imeshindwa kuongeza nyuso zaidi"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Ili uanze, hakikisha kuwa umeunganisha kwenye intaneti ili uweze kupakua sasisho linalohitajika. Unaweza pia kuiweka baadaye katika Mipangilio."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Jaribu tena"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Usajili wako haujakamilika"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Sawa"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Muda wa kusajili uso umefikia kikomo. Jaribu tena."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Huruhusiwi kufanya mabadiliko kwenye utambuzi wa saa za eneo"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Ikiwa data ya mahali kilipo kifaa chako inapatikana, inaweza kutumiwa kuweka mipangilio ya saa za eneo uliko"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Arifa"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Za Jumla"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Pata arifa saa yako ikibadilika kiotomatiki"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Mabadiliko ya saa za eneo"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Pokea arifa saa za eneo lako zinaposasishwa kiotomatiki"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Ruhusu programu hii isome, irekebishe na kufuta faili zote kwenye kifaa hiki au nafasi zozote za hifadhi zilizounganishwa. Ukiipa ruhusa, huenda programu ikafikia faili bila ufahamu wako."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Inaweza kufikia faili zote"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Uotomatishaji wa skrini"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Programu hii itaweza kuona na kutagusana na maudhui yaliyo kwenye skrini za programu nyingine ili ikusaidie kukamilisha majukumu, hata ikiwa programu hizo zinatumika chinichini."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> inaweza kuona na kutagusana na maudhui yaliyo kwenye skrini ya programu ulizoruhusu zikusaidie kukamilisha majukumu."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Programu ambapo umeteua &lt;strong&gt;Ruhusu Kila Wakati&lt;/strong&gt; katika sehemu ya ruhusa zinaonyeshwa hapa. Programu ulizoruhusu &lt;strong&gt;Wakati huu pekee&lt;/strong&gt; au hukuruhusu hazionyeshwi."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Usiporuhusu mfumo otomatiki wa skrini, <xliff:g id="ID_1">%1$s</xliff:g> bado inaweza kutagusana na programu zilizounganishwa na <xliff:g id="ID_2">%1$s</xliff:g> kwa njia nyingine."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Ukiondoa programu kwenye skrini hii, <xliff:g id="ID_1">%1$s</xliff:g> bado inaweza kutagusana na programu zilizounganishwa na <xliff:g id="ID_2">%1$s</xliff:g> kwa njia nyingine."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> bado inaweza kutagusana na programu iliyounganishwa na <xliff:g id="ID_2">%1$s</xliff:g> kwa njia nyingine, hata usipoiruhusu itumike katika mfumo otomatiki wa skrini."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Ruhusu programu zikusaidie kukamilisha majukumu kwa kutagusana na maudhui yaliyo kwenye skrini za programu nyingine"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Ruhusu programu zione na zitagusane na maudhui yaliyo kwenye skrini ili zikusaidie kukamilisha majukumu"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Uliza kila wakati"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Ruhusu kila wakati"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Usiruhusu"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Programu zote zimeondolewa"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Mipangilio ya kiratibu"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Chaguo zaidi"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Weka upya programu zote"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Inaruhusiwa kila wakati"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Zisizoruhusiwa"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Inaweka otomatiki <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> zimetumika kuanzia <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Weka mipangilio"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Programu zingine zilizojumuishwa katika matumizi"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{Programu 1 imeruhusiwa kutumia data isiyodhibitiwa ya mtandao wa simu wakati Kiokoa Data kimewashwa}other{Programu # zimeruhusiwa kutumia data isiyodhibitiwa ya mtandao wa simu wakati Kiokoa Data kimewashwa}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{Programu 1 imeruhusiwa kutumia data ambayo haijadhibitiwa wakati Kiokoa Data kimewashwa}other{Programu # zimeruhusiwa kutumia data ambayo haijadhibitiwa wakati Kiokoa Data kimewashwa}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Data ya msingi"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Data ya Wi‑Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_2">^2</xliff:g> <xliff:g id="ID_1">^1</xliff:g>"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Imesasishwa sasa hivi"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Angalia maelezo"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Kiokoa Data"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Data ya simu haidhibitiwi"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Data ya chini chini imezimwa"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Kimewashwa"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Kimezimwa"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Vifaa vya kusikilizia"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Gari"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Mengineyo"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Saa"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Kiwango cha kikomo cha upakuaji wa mtandao"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Weka mipangilio ya kiwango cha kikomo cha uingiaji kipimo data cha mtandao ambacho kinatumika katika mitandao yote inayotoa muunganisho wa intaneti."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Weka mipangilio ya kiwango cha kikomo cha upakuaji wa mtandao"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Kila duka hukadiria maudhui kwa njia tofauti. Ukadiriaji wa programu unaweza kutofautiana kwenye maduka mbalimbali."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Chuja programu kulingana na daraja za maudhui"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Vikomo vya muda wa kutumia"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Ruhusu programu"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Imezuiwa"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Vichujio vya maudhui ya wavuti"</string>

@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Slaan oor"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Jy het die maksimum aantal gesigte bygevoeg"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Kan nie meer gesigte byvoeg nie"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Maak seker dat jy aan die internet gekoppel is sodat jy die vereiste opdatering kan aflaai om te begin. Jy kan dit ook later in Instellings opstel."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Probeer weer"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Inskrywing is nie voltooi nie"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"OK"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Tydlimiet vir gesiginskrywing is bereik. Probeer weer."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Veranderings aan liggingtydsonebespeuring word nie toegelaat nie"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"As jou toestel se ligging beskikbaar is, kan dit gebruik word om jou tydsone te stel"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Kennisgewings"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Algemeen"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Word in kennis gestel wanneer jou tyd outomaties verander"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Tydsoneverandering"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Ontvang ’n kennisgewing wanneer jou tydsone outomaties opgedateer word"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Laat hierdie app toe om alle lêers op hierdie toestel of enige gekoppelde bergingvolumes te lees, te wysig en uit te vee. Indien toestemming verleen word, kan die app sonder jou uitdruklike medewete by lêers ingaan."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Kan by alle lêers ingaan"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Skermoutomatisering"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Hierdie app sal ander apps se skerminhoud kan sien en daarmee interaksie kan hê om jou te help om take te voltooi, selfs wanneer die apps op die agtergrond is."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> kan die skerminhoud van apps wat jy toegelaat het, sien en interaksie daarmee hê om jou te help om take te voltooi."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps waarvoor jy &lt;strong&gt;Laat altyd toe&lt;/strong&gt; in toestemmings gekies het, word hier gewys. Apps wat jy &lt;strong&gt;Net hierdie keer&lt;/strong&gt; toegelaat het of nie toegelaat het nie, word nie gewys nie."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"As jy nie skermoutomatisering toelaat nie, sal <xliff:g id="ID_1">%1$s</xliff:g> dalk steeds op ander maniere interaksie kan hê met apps wat aan <xliff:g id="ID_2">%1$s</xliff:g> gekoppel is."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Wanneer jy ’n app op hierdie skerm verwyder, sal <xliff:g id="ID_1">%1$s</xliff:g> dalk steeds op ander maniere interaksie kan hê met apps wat aan <xliff:g id="ID_2">%1$s</xliff:g> gekoppel is."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> sal dalk steeds op ander maniere interaksie kan hê met ’n app wat aan <xliff:g id="ID_2">%1$s</xliff:g> gekoppel is, selfs al laat jy dit nie vir skermoutomatisering toe nie."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Laat apps toe om jou te help om take te voltooi deur interaksie met ander apps se skerminhoud te hê"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Laat apps toe om skerminhoud te sien en daarmee interaksie te hê om jou te help om take te voltooi"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vra elke keer"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Laat altyd toe"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Moenie toelaat nie"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps is verwyder"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellings"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Meer opsies"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Stel alle apps terug"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altyd toegelaat"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nie toegelaat nie"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Outomatiseer tans <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> tydens <xliff:g id="ID_2">%2$s</xliff:g> gebruik"</string>
     <string name="configure" msgid="1499586749829665889">"Stel op"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Ander programme wat by gebruik ingesluit is"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 app word toegelaat om onbeperkte mobiele data te gebruik wanneer Databespaarder aan is}other{# apps word toegelaat om onbeperkte mobiele data te gebruik wanneer Databespaarder aan is}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 app word toegelaat om onbeperkte data te gebruik wanneer Databespaarder aan is}other{# apps word toegelaat om onbeperkte data te gebruik wanneer Databespaarder aan is}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Primêre data"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi-data"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Sopas opgedateer"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Bekyk besonderhede"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Databespaarder"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Onbeperkte mobiele data"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Agtergronddata is afgeskakel"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Aan"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Af"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Gehoortoestel"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Motor"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Ander"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Horlosie"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Netwerkaflaaikoerslimiet"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Stel netwerkbandwydte se binnedringingkoerslimiet op wat op alle netwerke wat \'n internetverbinding verskaf, toegepas word."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Stel netwerkaflaaikoerslimiet op"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Elke winkel gradeer inhoud anders. ’n App se gradering kan tussen winkels verskil."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtreer apps volgens inhoudgraderings"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Applimiete"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Laat app toe"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Geblokkeer"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webinhoudfilters"</string>

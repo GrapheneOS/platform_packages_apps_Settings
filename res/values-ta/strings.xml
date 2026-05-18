@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"தவிர்"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"அனுமதிக்கப்பட்ட அதிகபட்ச முகங்களைச் சேர்த்துவிட்டீர்கள்"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"இனி முகங்களைச் சேர்க்க இயலாது"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"தொடங்குவதற்கு இணையத்துடன் இணைக்கப்பட்டுள்ளதை உறுதிசெய்துகொள்ளுங்கள். இதன்மூலம் தேவையான புதுப்பிப்பைப் பதிவிறக்கிக்கொள்ளலாம். பின்னர் அமைப்புகளிலும் நீங்கள் இதை அமைத்துக்கொள்ளலாம்."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"மீண்டும் முயல்க"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"பதிவுசெய்தல் நிறைவடையவில்லை"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"சரி"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"முகத்தைப் பதிவுசெய்வதற்கான நேரம் முடிந்தது. மீண்டும் முயலவும்."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"இருப்பிட நேர மண்டலத்தைக் கண்டறிதல் தொடர்பான மாற்றங்கள் அனுமதிக்கப்படவில்லை"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"உங்கள் சாதனத்தின் இருப்பிடம் கிடைத்தால், உங்கள் நேர மண்டலத்தை அமைக்க அது பயன்படுத்தப்படலாம்"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"அறிவிப்புகள்"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"பொது"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"உங்கள் நேரம் தானாக மாறும்போது அறிவிப்பைப் பெறுவீர்கள்"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"நேர மண்டலத்தை மாற்றுதல்"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"உங்கள் நேர மண்டலம் தானாகவே புதுப்பிக்கப்படும்போது அறிவிப்பைப் பெறுவீர்கள்"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"இந்த சாதனத்திலோ இணைக்கப்பட்டுள்ள சேமிப்பகங்களிலோ உள்ள ஃபைல்கள் அனைத்தையும் படிக்கவும் நீக்கவும் அவற்றில் மாற்றங்களைச் செய்யவும் இந்த ஆப்ஸை அனுமதிக்கும். அனுமதி வழங்கப்படும் பட்சத்தில் உங்களுக்குத் தெரியாமலேயே ஃபைல்களை ஆப்ஸ் அணுகக்கூடும்."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"அனைத்து ஃபைல்களையும் அணுகமுடிந்த ஆப்ஸ்"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"திரை ஆட்டோமேஷன்"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, இந்த ஆப்ஸால் பிற ஆப்ஸின் திரையில் உள்ளவற்றைப் பார்க்கவும் அவற்றை அணுகவும் முடியும் (ஆப்ஸ் பின்னணியில் இயங்கினாலும்கூட)."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ நீங்கள் அனுமதித்திருக்கும் ஆப்ஸின் திரையில் உள்ளவற்றைப் பார்க்கவும் அவற்றை அணுகவும் <xliff:g id="ID_1">%1$s</xliff:g> ஆப்ஸால் முடியும்."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"அனுமதிகளில் &lt;strong&gt;எப்போதும் அனுமதி&lt;/strong&gt; என்பதை நீங்கள் தேர்வுசெய்த ஆப்ஸ் இங்கே காட்டப்படுகின்றன. &lt;strong&gt;இந்த முறை மட்டும்&lt;/strong&gt; என்று நீங்கள் அனுமதித்த ஆப்ஸோ அனுமதிக்காத ஆப்ஸோ காட்டப்படவில்லை."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"நீங்கள் திரை ஆட்டோமேஷனை அனுமதிக்கவில்லை என்றாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸைப் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து அணுக முடியும்."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"இந்தத் திரையில் ஓர் ஆப்ஸை நீங்கள் அகற்றினாலும், <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸைப் பிற வழிகளில் <xliff:g id="ID_1">%1$s</xliff:g> தொடர்ந்து அணுக முடியும்."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"திரை ஆட்டோமேஷனுக்கு நீங்கள் அனுமதிக்கவில்லை என்றாலும் <xliff:g id="ID_2">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஓர் ஆப்ஸுடன் <xliff:g id="ID_1">%1$s</xliff:g> ஆப்ஸ் பிற வழிகளில் தொடர்ந்து அணுக முடியும்."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"பிற ஆப்ஸின் திரை உள்ளடக்கத்தை அணுகுவதன் மூலம் பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ ஆப்ஸை அனுமதிக்கலாம்"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, திரையில் உள்ளவற்றைப் பார்க்கவும் அவற்றை அணுகவும் ஆப்ஸை அனுமதிக்கும்"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ஒவ்வொரு முறையும் கேள்"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"எப்போதும் அனுமதி"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"அனுமதிக்காதே"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"அனைத்து ஆப்ஸும் அகற்றப்பட்டன"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"அசிஸ்டண்ட் அமைப்புகள்"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"கூடுதல் விருப்பங்கள்"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"அனைத்து ஆப்ஸையும் மீட்டமை"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"எப்போதும் அனுமதியுள்ளது"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"அனுமதிக்கப்படாதவை"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ஆப்ஸை ஆட்டோமேட் செய்கிறது"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> பயன்படுத்தியது: <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"உள்ளமை"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"தரவு உபயோகத்தில் உள்ளடங்கும் பிற ஆப்ஸ்"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{டேட்டா சேமிப்பான் இயக்கத்தில் இருக்கும்போது கட்டுப்பாடற்ற மொபைல் டேட்டாவைப் பயன்படுத்த 1 ஆப்ஸ் அனுமதிக்கப்படும்}other{டேட்டா சேமிப்பான் இயக்கத்தில் இருக்கும்போது கட்டுப்பாடற்ற மொபைல் டேட்டாவைப் பயன்படுத்த # ஆப்ஸ் அனுமதிக்கப்படும்}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{டேட்டா சேமிப்பான் இயக்கத்தில் இருக்கும்போது வரம்பற்ற டேட்டாவைப் பயன்படுத்த 1 ஆப்ஸ் அனுமதிக்கப்படும்}other{டேட்டா சேமிப்பான் இயக்கத்தில் இருக்கும்போது வரம்பற்ற டேட்டாவைப் பயன்படுத்த # ஆப்ஸ் அனுமதிக்கப்படும்}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"முதன்மை டேட்டா"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"வைஃபை டேட்டா"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"புதுப்பித்தது: இப்போது"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"விவரங்களைக் காட்டு"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"டேட்டா சேமிப்பான்"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"கட்டுப்பாடற்ற மொபைல் டேட்டா"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"பின்புலத் தரவு ஆஃப் செய்யப்பட்டது"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ஆன்"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ஆஃப்"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"செவித்துணைக் கருவி"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"கார்"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"மற்றவை"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"வாட்ச்"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"நெட்வொர்க் பதிவிறக்க விகிதத்திற்கான வரம்பு"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"இணைய இணைப்பை வழங்கும் அனைத்து நெட்வொர்க்குகளுக்கும் பொருந்தக்கூடிய நெட்வொர்க் இணைய வேகப் பதிவிறக்க விகிதத்திற்கான வரம்பை உள்ளமையுங்கள்."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"நெட்வொர்க் பதிவிறக்க விகிதத்திற்கான வரம்பை உள்ளமையுங்கள்"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ஒவ்வொரு ஸ்டோரும் உள்ளடக்கத்திற்கு வெவ்வேறு விதமாக மதிப்பீடு வழங்கும். ஆப்ஸின் மதிப்பீடு ஸ்டோர்களுக்கு ஏற்ப மாறுபடலாம்."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"உள்ளடக்கத்திற்கான தகுந்த வயதின்படி ஆப்ஸை ஃபில்டர் செய்யலாம்"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ஆப்ஸ் வரம்புகள்"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ஆப்ஸை அனுமதித்தல்"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"தடுக்கப்பட்டுள்ளது"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"இணைய உள்ளடக்க ஃபில்டர்கள்"</string>

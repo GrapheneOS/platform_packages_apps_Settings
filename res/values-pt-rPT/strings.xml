@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permita que esta app leia, modifique e elimine todos os ficheiros neste dispositivo ou em qualquer volume de armazenamento ligado. Se a autorização for concedida, a app poderá aceder aos ficheiros sem o seu conhecimento explícito."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pode aceder a todos os ficheiros"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatização do ecrã"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Esta app vai poder ver e interagir com o conteúdo do ecrã de outras apps para ajudar a concluir tarefas, mesmo quando as apps estão em segundo plano."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"A app <xliff:g id="ID_1">%1$s</xliff:g> pode ver e interagir com o conteúdo do ecrã das apps que autorizou para ajudar a concluir tarefas."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"As apps para as quais escolheu &lt;strong&gt;Permitir sempre&lt;/strong&gt; nas autorizações são apresentadas aqui. As apps que permitiu &lt;strong&gt;Apenas desta vez&lt;/strong&gt; ou não permitiu não são apresentadas."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Se não permitir a automatização do ecrã, a app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com as apps associadas à app <xliff:g id="ID_2">%1$s</xliff:g> de outras formas."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Quando remove uma app neste ecrã, a app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com as apps associadas à app <xliff:g id="ID_2">%1$s</xliff:g> de outras formas."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"A app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com uma app associada à app <xliff:g id="ID_2">%1$s</xliff:g> de outras formas, mesmo que não o permita para a automatização do ecrã."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Permita que as apps ajudem a concluir tarefas interagindo com o conteúdo do ecrã de outras apps"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Permita que as apps vejam e interajam com o conteúdo do ecrã para ajudar a concluir tarefas"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Perguntar sempre"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Permitir sempre"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Não permitir"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Todas as apps removidas"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Definições do Assistente"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Mais opções"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Repor todas as apps"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Sempre permitido"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Não permitidas"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"A automatizar a app <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> usado(s) entre <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Configurar"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Outras aplicações incluídas na utilização"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 app autorizada a usar dados móveis sem restrições quando a Poupança de dados está ativada}other{# apps autorizadas a usar dados móveis sem restrições quando a Poupança de dados está ativada}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 app autorizada a usar dados sem restrições quando a Poupança de dados está ativada}other{# apps autorizadas a usar dados sem restrições quando a Poupança de dados está ativada}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Dados principais"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Dados de Wi-Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Atualizado agora."</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Ver detalhes"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Poupança de dados"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Dados móveis sem restrições"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Os dados de segundo plano estão desativados"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Ativada"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Desativada"</string>
@@ -6180,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada loja classifica o conteúdo de forma diferente. A classificação de uma app pode variar consoante a loja."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtre apps por classificações de conteúdo"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites de apps"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permitir app"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloqueada"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de conteúdo da Web"</string>

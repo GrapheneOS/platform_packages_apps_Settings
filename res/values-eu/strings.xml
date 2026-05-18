@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Saltatu"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Iritsi zara onartzen den gehieneko aurpegi kopurura"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Ezin duzu gehitu beste aurpegirik"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Hasteko, ziurtatu Internetera konektatuta zaudela, beharrezko eguneratzea deskargatu ahal izateko. Geroago ere konfigura dezakezu Ezarpenak atalean."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Saiatu berriro"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Ez da erregistratu"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Ados"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Aurpegiak erregistratzeko denbora-muga gainditu da. Saiatu berriro."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Ez da onartzen aldaketarik egitea kokapeneko ordu-zona hautemateko aukeretan"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Gailuaren kokapena erabilgarri badago, baliteke ordu-zona ezartzeko erabiltzea"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Jakinarazpenak"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Orokorra"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Jaso jakinarazpenak ordua automatikoki aldatzen denean"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Ordu-zonaren aldaketa"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Jaso jakinarazpen bat ordu-zona automatikoki eguneratzen denean"</string>
@@ -4467,7 +4464,7 @@
     <string name="abt_verify_step2_title" msgid="4720092395808221954">"Bisitatu web-helbide hau beste gailuarekin"</string>
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Beste gailua erabilita, eskaneatu QR kode hau edo idatzi beheko web-helbidea. Jarraitu argibideei eta itzuli hona aurrera egiteko."</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Egiaztatu web-helbide egokian zaudela"</string>
-    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Eskaneatu QR kodea beste gailuan"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Eskaneatu beste gailuko QR kodea"</string>
     <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Gailuaren informazio esklusiboa bidaltzen da (alegia, identifikatzaileak), beste gailuak egiazta dezan."</string>
     <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Gailuari buruzko informazioa bidaltzen…"</string>
     <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Baliteke unetxo bat behar izatea"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Eman gailuko edo konektatutako biltegiratze-unitateetako fitxategiak irakurtzeko, aldatzeko eta ezabatzeko baimena aplikazioari. Baimena emanez gero, baliteke aplikazioak fitxategiak atzitzea zuk jakin ez arren."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Fitxategi guztiak atzi ditzake"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Pantailaren automatizazioa"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Aplikazio honek beste aplikazioen pantailako edukia ikusi, eta harekin interakzioan jardun ahalko du zereginak osatzen laguntzeko, aplikazioak atzeko planoan badaude ere."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> aplikazioak zereginak osatzen laguntzeko baimena eman diezun aplikazioen pantailako edukia ikusi, eta harekin interakzioan jardun ahalko du."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Baimenetan &lt;strong&gt;Eman beti baimena&lt;/strong&gt; aukera duten aplikazioak hemen agertzen dira. &lt;strong&gt;Oraingo honetan soilik&lt;/strong&gt; baimena duten edo baimenik ez duten aplikazioak ez dira agertzen."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Pantaila automatizatzeko baimena ematen ez badiozu ere, baliteke <xliff:g id="ID_1">%1$s</xliff:g> zerbitzuak <xliff:g id="ID_2">%1$s</xliff:g> zerbitzuarekin konektatutako aplikazioekin beste modu batzuetan interakzioan jardun ahal izatea."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Pantaila honetatik aplikazio bat kentzen duzunean, baliteke <xliff:g id="ID_1">%1$s</xliff:g> zerbitzuak <xliff:g id="ID_2">%1$s</xliff:g> zerbitzuarekin konektatutako aplikazioekin beste modu batzuetan interakzioan jardun ahal izatea."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Baliteke <xliff:g id="ID_2">%1$s</xliff:g> zerbitzuarekin konektatutako aplikazioekin beste modu batzuetan interakzioan jardun ahal izatea <xliff:g id="ID_1">%1$s</xliff:g>, pantaila automatizatzeko baimena ematen ez badiozu ere."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Eman beste aplikazioen pantailako edukiarekin interakzioan jardunez zereginak osatzeko baimena aplikazioei"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Eman pantailako edukia ikusteko eta harekin interakzioan jarduteko baimena aplikazioei, zereginak osatzen laguntzeko"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Galdetu beti"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Eman baimena beti"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ez eman baimenik"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Kendu dira aplikazio guztiak"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Laguntzailea zerbitzuaren ezarpenak"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Aukera gehiago"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Berrezarri aplikazio guztiak"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Eman baimena beti"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Baimenik ez dutenak"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> automatizatzen"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> erabili dira (<xliff:g id="ID_2">%2$s</xliff:g>)"</string>
     <string name="configure" msgid="1499586749829665889">"Konfiguratu"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Erabileran eragina duten beste aplikazio batzuk"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{Aplikazio batek murriztapenik gabeko datu-konexioa erabiltzeko baimena du Datu-aurreztailea aktibatuta dagoenean}other{# aplikaziok murriztapenik gabeko datu-konexioa erabiltzeko baimena dute Datu-aurreztailea aktibatuta dagoenean}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 aplikaziok datu-konexio mugagabea erabiltzeko baimena du Datu-aurreztailea aktibatuta dagoenean}other{# aplikaziok datu-konexio mugagabea erabiltzeko baimena dute Datu-aurreztailea aktibatuta dagoenean}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Datu nagusiak"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi datuak"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Oraintxe eguneratu da"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Ikusi xehetasunak"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Datu-aurreztailea"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Murriztapenik gabeko datu-konexioa"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Atzeko planoko datuak desaktibatuta daude"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Aktibatuta"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Desaktibatuta"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Entzumen-gailua"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Autoa"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Beste bat"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Erlojua"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Sarearen deskargatzeko abiaduraren muga"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfiguratu sarearen banda-zabalerari dagokion sarrera-abiaduraren muga, zeina Interneteko konexioa eskaintzen duten sare guztiei aplikatzen baitzaie."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfiguratu sarearen deskargatzeko abiaduraren muga"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Denda bakoitzak modu ezberdinean sailkatzen du edukia. Baliteke aplikazio baten sailkapena denda batetik bestera aldatzea."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Iragazi aplikazioak edukiaren sailkapenen arabera"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Aplikazioen mugak"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Baimendu aplikazioa"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokeatuta"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Sareko edukia iragazteko aukerak"</string>

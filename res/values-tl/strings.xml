@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng file sa device na ito o sa anumang nakakonektang storage volume. Kung pagbibigyan ito, puwedeng mag-access ng mga file ang app nang hindi mo nalalaman."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Makaka-access sa lahat ng file"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Pag-automate ng screen"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Magagawa ng app na ito na makita ang at makipag-interact sa content ng screen ng iba pang app para tulungan kang kumumpleto ng mga gawain, kahit na nasa background ang mga app."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"Magagawa ng <xliff:g id="ID_1">%1$s</xliff:g> na makita ang at makipag-interact sa content ng screen ng mga app na pinayagan mong tulungan kang kumumpleto ng mga gawain."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ipinapakita rito ang mga app kung saan pinili mo ang &lt;strong&gt;Palaging Payagan&lt;/strong&gt; sa mga pahintulot. Hindi ipinapakita ang mga app na pinayagan mo &lt;strong&gt;Ngayon lang&lt;/strong&gt; o hindi mo pinayagan."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Kung hindi mo papayagan ang screen automation, posibleng makipag-interact pa rin ang <xliff:g id="ID_1">%1$s</xliff:g> sa mga app na nakakonekta sa <xliff:g id="ID_2">%1$s</xliff:g> sa ibang paraan."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Kapag nag-alis ka ng app sa screen na ito, posibleng makipag-interact pa rin ang <xliff:g id="ID_1">%1$s</xliff:g> sa mga app na nakakonekta sa <xliff:g id="ID_2">%1$s</xliff:g> sa ibang paraan."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Posibleng makipag-interact pa rin ang <xliff:g id="ID_1">%1$s</xliff:g> sa app na nakakonekta sa <xliff:g id="ID_2">%1$s</xliff:g> sa ibang paraan, kahit na hindi mo ito pinapayagan para sa pag-automate ng screen."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Payagan ang mga app na tulungan kang kumumpleto ng mga gawain sa pamamagitan ng pakikipag-interact sa content ng screen ng ibang app"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Payagan ang mga app na makita ang at makipag-interact sa content ng screen para tulungan kang kumumpleto ng mga gawain"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Magtanong palagi"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Palaging payagan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Huwag payagan"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Inalis ang lahat ng app"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Mga setting ng Assistant"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Higit pang opsyon"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"I-reset ang lahat ng app"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Palaging pinapayagan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Hindi pinapahintulutan"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Ino-automate ang <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> ang nagamit noong <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"I-configure"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Iba pang mga app na kasama sa paggamit"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 app ang pinapayagang gumamit ng unlimited na mobile data kapag naka-on ang Data Saver}one{# app ang pinapayagang gumamit ng unlimited na mobile data kapag naka-on ang Data Saver}other{# na app ang pinapayagang gumamit ng unlimited na mobile data kapag naka-on ang Data Saver}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 app ang pinapayagang gumamit ng hindi pinaghihigpitang data kapag naka-on ang Data Saver}one{# app ang pinapayagang gumamit ng hindi pinaghihigpitang data kapag naka-on ang Data Saver}other{# na app ang pinapayagang gumamit ng hindi pinaghihigpitang data kapag naka-on ang Data Saver}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Pangunahing data"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi data"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Kaka-update lang"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Tingnan ang mga detalye"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Data Saver"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Unlimited na mobile data"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Naka-off ang data sa background"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Naka-on"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Naka-off"</string>
@@ -6180,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Iba ang rating ng bawat store sa content. Posibleng mag-iba-iba ang rating ng isang app sa iba\'t ibang store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"I-filter ang mga app ayon sa mga rating ng content"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Mga limitasyon ng app"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Payagan ang app"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Naka-block"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Mga filter ng content sa web"</string>

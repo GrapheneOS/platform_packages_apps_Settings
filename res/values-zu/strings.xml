@@ -4683,14 +4683,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Vumela lolu hlelo lokusebenza ukuthi lufunde, lulungise luphinde lususe wonke amafayela kule divayisi noma kwamanye amavolumu axhunyiwe esitoreji. Uma linikeziwe, uhlelo lokusebenza lungafinyelela kumafayela ngaphandle kokwazi kwakho okusobala."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Ingafinyelela kuwo wonke amafayela"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ukuzenzekela kwesikrini"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Le app izokwazi ukubona nokuxhumana nekhontenti yesikrini samanye ama-app ukuze ikusize uqedele imisebenzi, ngisho noma ama-app engemuva"</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"I-<xliff:g id="ID_1">%1$s</xliff:g> ingabona futhi ixhumane nekhontenti yesikrini sama-app owavumele ukuba akusize uqedele imisebenzi."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ama-app okhethe kuwo okuthi &lt;strong&gt;Vumela Njalo&lt;/strong&gt; ezimvumweni aboniswa lapha. Ama-app owavumele &lt;strong&gt;Kulesi sikhathi kuphela&lt;/strong&gt; noma ongawavumelanga awaboniswa."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Uma ungakuvumeli ukuziqalisa kwesikrini, i-<xliff:g id="ID_1">%1$s</xliff:g> isengakwazi ukuxhumana nama-app axhunywe ku-<xliff:g id="ID_2">%1$s</xliff:g> ngezinye izindlela."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Uma ususa i-app kulesi sikrini, i-<xliff:g id="ID_1">%1$s</xliff:g> isengakwazi ukuxhumana nama-app axhunywe ku-<xliff:g id="ID_2">%1$s</xliff:g> ngezinye izindlela."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"I-<xliff:g id="ID_1">%1$s</xliff:g> isengakwazi ukuxhumana ne-app exhunywe ku-<xliff:g id="ID_2">%1$s</xliff:g> ngezinye izindlela, ngisho noma ungakuvumeli ukuziqalisa kwesikrini."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Vumela ama-app ukuthi akusize uqedele imisebenzi ngokuxhumana nekhontenti yesikrini samanye ama-app"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Vumela ama-app ukuba abone futhi axhumane nekhontenti yesikrini ukuze akusize uqedele imisebenzi"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Buza njalo"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Vumela njalo"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ungavumeli"</string>
@@ -4701,7 +4701,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Wonke ama-app asusiwe"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Amasethingi omsizi"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Okungakhethwa kukho okuningi"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Setha kabusha wonke ama-app"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Ivunyelwe njalo"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Akuvunyelwe"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Yenza i-<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> izenzekele"</string>
@@ -4854,7 +4855,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> esetsenzisiwe ngomhla ka-<xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Lungiselela"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Ezinye izinhlelo zokusebenza ezifakwe ekusetshenzisweni"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 i-app ivunyelwe ukuze kusetshenziswe idatha yeselula engakhawulelwe uma Iseva Yedatha ivuliwe}one{# ama-app avunyelwe ukuze kusetshenziswe idatha yeselula engakhawulelwe uma Iseva Yedatha ivuliwe}other{# ama-app avunyelwe ukuze kusetshenziswe idatha yeselula engakhawulelwe uma Iseva Yedatha ivuliwe}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 i-app ivunyelwe ukuze kusetshenziswe idatha engakhawulelwe uma Iseva Yedatha ivuliwe}one{# ama-app avunyelwe ukuze kusetshenziswe idatha engakhawulelwe uma Iseva Yedatha ivuliwe}other{# ama-app avunyelwe ukuze kusetshenziswe idatha engakhawulelwe uma Iseva Yedatha ivuliwe}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Idatha eyinhloko"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Idatha ye-Wi-Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4871,7 +4872,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Kusandwa ukubuyekezwa"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Buka imininingwane"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Iseva yedatha"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Idatha yeselula engakhawulelwe"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Idatha yangemuva ivaliwe"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Vuliwe"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Valiwe"</string>
@@ -6181,6 +6183,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Isitolo ngasinye silinganisa ikhontenti ngokuhlukile. Isilinganiso se-app singahluka ezitolo."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Hlunga ama-app ngezilinganiso zekhontenti"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Imikhawulo ye-app"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Vumela i-app"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Ivinjiwe"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Izihlungi zokuqukethwe kwewebhu"</string>

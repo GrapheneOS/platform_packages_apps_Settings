@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"આ ઍપને આ ડિવાઇસ અથવા કોઈપણ કનેક્ટેડ સ્ટોરેજ વૉલ્યૂમ પરની બધી ફાઇલો વાંચવા, ફેરફાર કરવા અને ડિલીટ કરવાની મંજૂરી આપો. જો મંજૂરી આપવામાં આવે, તો ઍપ તમને જાણ કર્યા વિના ફાઇલોને ઍક્સેસ કરી શકે છે."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"બધી ફાઇલો ઍક્સેસ કરી શકે છે"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"સ્ક્રીન ઑટોમેશન"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"જ્યારે ઍપ બૅકગ્રાઉન્ડમાં હોય ત્યારે પણ, કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે આ ઍપ અન્ય ઍપની સ્ક્રીન પરનું કન્ટેન્ટ જોઈ શકશે અને તેની સાથે ક્રિયાપ્રતિક્રિયા કરી શકશે."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે <xliff:g id="ID_1">%1$s</xliff:g> તમે મંજૂરી આપેલી ઍપની સ્ક્રીન પરનું કન્ટેન્ટ જોઈ શકે છે અને તેની સાથે ક્રિયાપ્રતિક્રિયા કરી શકે છે."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"જે ઍપ માટે તમે પરવાનગીઓમાં &lt;strong&gt;હંમેશાં માટે મંજૂરી આપો&lt;/strong&gt; પસંદ કર્યું છે તે અહીં બતાવવામાં આવે છે. તમે &lt;strong&gt;માત્ર આ વખતે&lt;/strong&gt; મંજૂરી આપેલી અથવા મંજૂરી ન આપેલી ઍપ બતાવવામાં આવતી નથી."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"જો તમે સ્ક્રીન ઑટોમેશનને મંજૂરી ન આપો, તો પણ <xliff:g id="ID_1">%1$s</xliff:g> અન્ય રીતે <xliff:g id="ID_2">%1$s</xliff:g> સાથે કનેક્ટ થયેલી ઍપ સાથે ક્રિયાપ્રતિક્રિયા કરી શકે છે."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"જ્યારે તમે આ સ્ક્રીન પરથી કોઈ ઍપ કાઢી નાખો, ત્યારે પણ <xliff:g id="ID_1">%1$s</xliff:g> અન્ય રીતે <xliff:g id="ID_2">%1$s</xliff:g> સાથે કનેક્ટ થયેલી ઍપ સાથે ક્રિયાપ્રતિક્રિયા કરી શકે છે."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"જો તમે સ્ક્રીન ઑટોમેશન માટે <xliff:g id="ID_1">%1$s</xliff:g>ને મંજૂરી ન આપો, તો પણ તે અન્ય રીતે <xliff:g id="ID_2">%1$s</xliff:g> સાથે કનેક્ટ થયેલી ઍપ સાથે ક્રિયાપ્રતિક્રિયા કરી શકે છે."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"અન્ય ઍપના સ્ક્રીન કન્ટેન્ટ સાથે ક્રિયાપ્રતિક્રિયા કરીને કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે ઍપને મંજૂરી આપો"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"કાર્યો પૂર્ણ કરવામાં તમારી મદદ કરવા માટે, ઍપને સ્ક્રીન પરનું કન્ટેન્ટ જોવાની અને તેની સાથે ક્રિયાપ્રતિક્રિયા કરવાની મંજૂરી આપો"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"દર વખતે પૂછો"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"હંમેશાં મંજૂરી આપો"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"મંજૂરી આપશો નહીં"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"બધી ઍપ કાઢી નાખવામાં આવી"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"આસિસ્ટન્ટના સેટિંગ"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"વધુ વિકલ્પો"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"બધી ઍપ રીસેટ કરો"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"હંમેશાં માટે મંજૂરી આપી છે"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"મંજૂરી નથી"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>ને ઑટોમેટ કરી રહ્યાં છીએ"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> દરમિયાન <xliff:g id="ID_1">%1$s</xliff:g>નો ઉપયોગ કર્યો"</string>
     <string name="configure" msgid="1499586749829665889">"ગોઠવો"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"વપરાશમાં અન્ય ઍપ્લિકેશનોનો સમાવેશ થાય છે"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{જ્યારે ડેટા સેવર ચાલુ હોય, ત્યારે 1 ઍપને અસીમિત મોબાઇલ ડેટાનો ઉપયોગ કરવાની મંજૂરી છે}one{જ્યારે ડેટા સેવર ચાલુ હોય, ત્યારે # ઍપને અસીમિત મોબાઇલ ડેટાનો ઉપયોગ કરવાની મંજૂરી છે}other{જ્યારે ડેટા સેવર ચાલુ હોય, ત્યારે # ઍપને અસીમિત મોબાઇલ ડેટાનો ઉપયોગ કરવાની મંજૂરી છે}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{જ્યારે ડેટા સેવર ચાલુ હોય, ત્યારે 1 ઍપને અમર્યાદિત ડેટાનો ઉપયોગ કરવાની મંજૂરી છે}one{જ્યારે ડેટા સેવર ચાલુ હોય, ત્યારે # ઍપને અમર્યાદિત ડેટાનો ઉપયોગ કરવાની મંજૂરી છે}other{જ્યારે ડેટા સેવર ચાલુ હોય, ત્યારે # ઍપને અમર્યાદિત ડેટાનો ઉપયોગ કરવાની મંજૂરી છે}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"પ્રાથમિક ડેટા"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"વાઇ-ફાઇ ડેટા"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"હમણાં જ અપડેટ કરેલ"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"વિગતો જુઓ"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ડેટા સેવર"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"અસીમિત મોબાઇલ ડેટા"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"બૅકગ્રાઉન્ડ ડેટા બંધ કર્યો છે"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ચાલુ"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"બંધ છે"</string>
@@ -6181,6 +6183,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"દરેક સ્ટોર કન્ટેન્ટને અલગ રીતે રેટિંગ આપે છે. ઍપનું રેટિંગ સ્ટોર પ્રમાણે અલગ હોઈ શકે છે."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"કન્ટેન્ટના રેટિંગ મુજબ ઍપ ફિલ્ટર કરે છે"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ઍપની મર્યાદાઓ"</string>
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"નામ"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"તાજેતરમાં ઇન્સ્ટૉલ કરેલી"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ઍપને મંજૂરી આપો"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"બ્લૉક કરેલી છે"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"વેબ કન્ટેન્ટના ફિલ્ટર"</string>

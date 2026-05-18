@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"このアプリに対して、デバイス内または接続されているストレージ ボリューム内のファイルすべての参照、変更、削除を許可します。許可されている場合、アプリがユーザーの事前の承認なしにファイルにアクセスすることもあります。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"すべてのファイルにアクセス可能"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"画面の自動操作"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"このアプリは、他のアプリの画面上のコンテンツを参照して操作し、タスクを完了できるようになります（アプリがバックグラウンドで動作している場合も同様です）。"</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> は、タスクの完了をサポートするために許可されたアプリの画面上のコンテンツを参照して操作できます。"</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"権限で [&lt;strong&gt;常に許可&lt;/strong&gt;] を選択したアプリがここに表示されます。[&lt;strong&gt;今回のみ&lt;/strong&gt;] 許可したアプリや許可しなかったアプリは表示されません。"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"スクリーン オートメーションを許可していない場合でも、<xliff:g id="ID_1">%1$s</xliff:g> は <xliff:g id="ID_2">%1$s</xliff:g> に接続されているアプリを他の方法で操作できる可能性があります。"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"この画面でアプリを削除した場合でも、<xliff:g id="ID_1">%1$s</xliff:g> は <xliff:g id="ID_2">%1$s</xliff:g> に接続されているアプリを他の方法で操作できる可能性があります。"</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"スクリーン オートメーションを許可しない場合でも、<xliff:g id="ID_1">%1$s</xliff:g> は、<xliff:g id="ID_2">%1$s</xliff:g> に接続されているアプリを他の方法で操作できる可能性があります。"</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"他のアプリの画面上のコンテンツを操作してタスクを完了することをアプリに許可します"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"画面上のコンテンツを参照して操作し、タスクを完了することをアプリに許可します"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"毎回確認"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"常に許可"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"許可しない"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"すべてのアプリを削除しました"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"アシスタントの設定"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"その他のオプション"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"すべてのアプリをリセット"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"常に許可する"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"許可されてないアプリ"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> の自動化"</string>
@@ -4772,7 +4773,7 @@
     <string name="disabled_by_policy_title_parental_controls" msgid="2688144174399968452">"助けを求める"</string>
     <string name="disabled_by_policy_content_parental_controls" msgid="7645416358554171082">"この設定は、デバイスまたはアカウントの使用制限を設定した人に変更してもらう必要があります。"</string>
     <string name="disabled_by_policy_title_other_user_supervision" msgid="7738547013330849897">"保護者による使用制限でブロックされています"</string>
-    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"この設定は現在、このデバイスの保護者による使用制限によってブロックされています。この設定は、保護者による使用制限を管理している人に変更してもらう必要があります。"</string>
+    <string name="disabled_by_policy_content_other_user_supervision" msgid="6292402850213256149">"この設定は現在、保護者によるこのデバイスの使用制限によってブロックされています。この設定は、保護者による使用制限を管理している人に変更してもらう必要があります。"</string>
     <string name="default_admin_support_msg" msgid="8816296554831532033">"詳しくは、IT 管理者にお問い合わせください"</string>
     <string name="admin_support_more_info" msgid="8407433155725898290">"詳細"</string>
     <string name="admin_profile_owner_message" msgid="8860709969532649195">"管理者は、設定、権限、コーポレート アクセス、ネットワーク アクティビティ、デバイスの位置情報など、ユーザーの仕事用プロファイルに関連付けられたアプリやデータの監視、管理を行えます。"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> 使用（<xliff:g id="ID_2">%2$s</xliff:g>）"</string>
     <string name="configure" msgid="1499586749829665889">"設定"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"データ使用量に含まれている他のアプリ"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{データセーバーが ON のときのモバイルデータの無制限利用を 1 件のアプリに許可しています}other{データセーバーが ON のときのモバイルデータの無制限利用を # 件のアプリに許可しています}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{データセーバーが ON のときでも、1 件のアプリはデータを無制限で使用できます}other{データセーバーが ON のときでも、# 件のアプリはデータを無制限で使用できます}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"メインデータ"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi データ"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"更新: たった今"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"詳細を表示"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"データセーバー"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"モバイルデータの無制限利用"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"バックグラウンド データが OFF です"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ON"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"OFF"</string>
@@ -6181,6 +6183,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"コンテンツのレーティングはストアによって異なります。アプリのレーティングもストアによって異なることがあります。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"コンテンツのレーティングでアプリをフィルタします"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"アプリの制限"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"アプリを許可"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ブロック中"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ウェブ コンテンツ フィルタ"</string>

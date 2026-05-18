@@ -3823,7 +3823,7 @@
     <string name="sound_audio_category_title" msgid="3445871661303518618">"صدا"</string>
     <string name="system_sounds_and_vibrations_category_title" msgid="4162079598490981456">"صداها و لرزش‌های سیستم"</string>
     <string name="work_profile_sound_category_title" msgid="1708926655170323454">"صدای نمایه کاری"</string>
-    <string name="live_caption_title" msgid="8617086825712756983">"زیرنویس زنده"</string>
+    <string name="live_caption_title" msgid="8617086825712756983">"زیرنویس زنده ناشنوایان"</string>
     <string name="live_caption_summary" msgid="7290150167089515457">"دریافت زیرنویس برای تماس‌ها، ویدیوها و سایر رسانه‌ها"</string>
     <string name="live_caption_on_summary" msgid="8921561021882989495">"روشن / دریافت زیرنویس برای تماس‌ها، ویدیوها و سایر رسانه‌ها"</string>
     <string name="live_caption_off_summary" msgid="6761535729357010911">"خاموش / دریافت زیرنویس برای تماس‌ها، ویدیوها و سایر رسانه‌ها"</string>
@@ -4684,14 +4684,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"به این برنامه اجازه می‌دهد همه فایل‌های موجود در این دستگاه یا فضاهای ذخیره‌سازی متصل‌شده به آن را بخواند، تغییر دهد، و حذف کند. اگر این مجوز به برنامه داده شود، ممکن است بدون اطلاع صریح شما به فایل‌ها دسترسی یابد."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"می‌توانند به همه فایل‌ها دسترسی داشته باشند"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"خودکارسازی صفحه نمایش"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"این برنامه می‌تواند محتوای صفحه نمایش برنامه‌های دیگر را ببیند و با آن‌ها تعامل داشته باشد تا به شما در انجام تکالیف کمک کند، حتی زمانی که برنامه‌ها در پس‌زمینه هستند."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"‫<xliff:g id="ID_1">%1$s</xliff:g> می‌تواند محتوای غربال کردنصفحه برنامه‌هایی را که اجازه داده‌اید به شما در انجام تکالیف کمک کنند ببیند و با آن‌ها تعامل داشته باشد."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏برنامه‌هایی که برای آن‌ها در اجازه‌ها &lt;strong&gt;همیشه اجازه دادن&lt;/strong&gt; را انتخاب کرده‌اید در اینجا نشان داده می‌شوند. برنامه‌هایی که اجازه &lt;strong&gt;فقط این بار&lt;/strong&gt; را به آن‌ها داده‌اید یا اجازه نداده‌اید نشان داده نمی‌شوند."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"اگر به خودکارسازی صفحه‌نمایش اجازه نداده‌اید، <xliff:g id="ID_1">%1$s</xliff:g> ممکن است همچنان بتواند از راه‌های دیگر با برنامه‌هایی که به <xliff:g id="ID_2">%1$s</xliff:g> متصل هستند تعامل داشته باشد"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"وقتی برنامه‌ای را در این صفحه برمی‌دارید، <xliff:g id="ID_1">%1$s</xliff:g> ممکن است همچنان بتواند از راه‌های دیگر با برنامه‌هایی که به <xliff:g id="ID_2">%1$s</xliff:g> متصل هستند تعامل داشته باشد."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"حتی اگر به <xliff:g id="ID_1">%1$s</xliff:g> برای خودکارسازی صفحه‌نمایش اجازه ندهید، همچنان ممکن است بتواند از راه‌های دیگر با برنامه‌ای که به <xliff:g id="ID_2">%1$s</xliff:g> متصل است تعامل داشته باشد."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"به برنامه‌ها اجازه دهید ازطریق تعامل با محتوای صفحه برنامه‌های دیگر به شما در انجام تکالیف کمک کنند"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"به برنامه‌ها اجازه دهید محتوای صفحه را ببینند و با آن تعامل داشته باشند تا به شما در انجام تکالیف کمک کنند"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"هربار پرسیده شود"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"همیشه مجاز"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"اجازه ندادن"</string>
@@ -4702,7 +4702,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"همه برنامه‌ها برداشته شدند"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"تنظیمات دستیار"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"گزینه‌های بیشتر"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"بازنشانی کردن همه برنامه‌ها"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"همیشه مجاز"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"اجازه ندارد"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"درحال خودکارسازی <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4855,7 +4856,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"در تاریخ <xliff:g id="ID_2">%2$s</xliff:g>‏ <xliff:g id="ID_1">%1$s</xliff:g> مصرف شده"</string>
     <string name="configure" msgid="1499586749829665889">"پیکربندی"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"برنامه‌های دیگری که در استفاده گنجانده شده"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{‫۱ برنامه اجازه دارد هنگام روشن بودن «صرفه‌جویی داده» از داده تلفن همراه نامحدود استفاده کند.}one{‫# برنامه اجازه دارد هنگام روشن بودن «صرفه‌جویی داده» از داده تلفن همراه نامحدود استفاده کند.}other{‫# برنامه اجازه دارد هنگام روشن بودن «صرفه‌جویی داده» از داده تلفن همراه نامحدود استفاده کند.}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{یک برنامه اجازه دارد هنگام روشن بودن «صرفه‌جویی داده» از داده‌های نامحدود استفاده کند.}one{‏‎# برنامه اجازه دارد هنگام روشن بودن «صرفه‌جویی داده» از داده‌های نامحدود استفاده کند.}other{‏‎# برنامه اجازه دارند هنگام روشن بودن «صرفه‌جویی داده» از داده‌های نامحدود استفاده کنند.}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"داده اصلی"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"‏داده Wi‑Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"‫<xliff:g id="ID_1">^1</xliff:g>‏ <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4872,7 +4873,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"اکنون به‌روزرسانی شد"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"مشاهده جزئیات"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"صرفه‌جویی داده"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"داده تلفن همراه نامحدود"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"داده پس‌زمینه خاموش است"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"روشن"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"خاموش"</string>
@@ -6182,6 +6184,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"هر فروشگاه محتوا را به‌صورت متفاوتی رده‌بندی می‌کند. رده‌بندی یک برنامه ممکن است در فروشگاه‌های مختلف متفاوت باشد."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"فیلتر کردن برنامه‌ها براساس رده‌بندی محتوا"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"حدود برنامه"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"اجازه دادن به برنامه"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"مسدودشده"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"فیلترهای محتوای وب"</string>

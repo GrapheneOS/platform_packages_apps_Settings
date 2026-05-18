@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Birikmani olib tashlash"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Ilova uzilsinmi?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ilovasi endi <xliff:g id="DEVICE_NAME">%2$s</xliff:g> qurilmangizga ulanmaydi"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Tajribaviy. Audio sifatini oshiradi."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Audio ulashuv, Auracast va kam kechikishli oʻyinlarni dastaklaydi"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batareya"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Battareya, quvvatlanmoqda"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> qurilmasini ulanish rejimiga oʻtkazib, qayta ulanishga urining.\n\nQurilma atrofda boʻlmasa, hech narsa qilish shart emas."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Ekranni sichqoncha harakatlanganda surish"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Ekranni sichqoncha markazda joylangan holda surish"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Ekranni sichqoncha chekkaga yaqinlashganda surish"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Butun ekranda kattalashtirishdan foydalanganda, ekranni sichqoncha harakatiga mos ravishda uzluksiz surish"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Butun ekranda kattalashtirishdan foydalanganda, sichqonchani ekran markazida tutgan holda ekranni surish"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Butun ekranda kattalashtirishdan foydalanganda, sichqoncha ekran chetlariga tekkanda ekranni surish"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Matn kiritilganda"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Matn kiritilganda soʻzlar avtomatik kattalashadi"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Klaviatura fokusini kuzatib borish"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Oʻchirish"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Qayta nomlash"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Oʻchirish"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"“<xliff:g id="MODE">%1$s</xliff:g>” oʻchirilsinmi?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Tahrirlash"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Jadvallar"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Jadval"</string>
@@ -4682,14 +4678,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Bu ilovaga mazkur qurilmadagi yoki ulangan xotira qurilmalaridagi barcha fayllarni oʻqish, tahrirlash va oʻchirib tashlash uchun ruxsat beriladi. Ruxsat berilgandan keyin ilova fayllardan sizning xabaringizsiz foydalana oladi."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Barcha fayllarga ruxsati bor ilova"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ekran avtomatizatsiyasi"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Bu ilova vazifalarni bajarishda yordam berish uchun boshqa ilovalarning ekran kontentini koʻrib, hatto ilovalar fonda boʻlsa ham ular bilan oʻzaro aloqa qilishi mumkin."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> vazifalarni bajarishda yordam berish uchun ruxsat berilgan ilovalar ekran kontentini koʻrib, ular bilan oʻzaro aloqa qilishi mumkin."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ruxsatlarda &lt;strong&gt;Doimiy ruxsat&lt;/strong&gt; tanlangan ilovalar shu yerda chiqadi. &lt;strong&gt;Faqat shu safar&lt;/strong&gt; ruxsat berilgan yoki ruxsat berilmagan ilovalar chiqmaydi."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ekran avtomatizatsiyasiga ruxsat bermasangiz, <xliff:g id="ID_1">%1$s</xliff:g> baribir boshqa usullar bilan <xliff:g id="ID_2">%1$s</xliff:g> xizmatiga ulangan ilovalar bilan oʻzaro aloqa qilishi mumkin."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Bu ekrandagi ilovani olib tashlasangiz, <xliff:g id="ID_1">%1$s</xliff:g> baribir boshqa usullar bilan <xliff:g id="ID_2">%1$s</xliff:g> xizmatiga ulangan ilovalar bilan oʻzaro aloqa qilishi mumkin."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Ekran avtomatizatsiyasiga ruxsat bermasangiz ham, <xliff:g id="ID_1">%1$s</xliff:g> baribir <xliff:g id="ID_2">%1$s</xliff:g> xizmatiga ulangan ilova bilan boshqa usullar orqali ulana olishi mumkin."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Ilovalarga boshqa ilovalar ekran kontenti bilan oʻzaro aloqa qilish orqali vazifalarni bajarish uchun yordam berishga ruxsat bering"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Vazifalarni bajarishda yordam berish uchun ilovalarga ekrandagi kontentni koʻrish va ular bilan oʻzaro aloqa qilishga ruxsat bering"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Har safar soʻralsin"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Har doim ruxsat"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Rad etish"</string>
@@ -4700,7 +4696,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Barcha ilovalar olib tashlandi"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Google Assistent sozlamalari"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Yana"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Barcha ilovalarni asliga qaytarish"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Doimiy ruxsat berilgan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ruxsat berilmagan"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> avtomatlashtirilmoqda"</string>
@@ -4853,7 +4850,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> sarflandi (<xliff:g id="ID_2">%2$s</xliff:g>)"</string>
     <string name="configure" msgid="1499586749829665889">"Sozlash"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Foydalanilayotgan boshqa ilovalar"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{Trafik tejash rejimida 1 ta ilovaga cheksiz mobil internet ishlatishga ruxsat berilgan}other{Trafik tejash rejimida # ta ilovaga cheksiz mobil internet ishlatishga ruxsat berilgan}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{Trafik tejash rejimida 1 ta ilovaga cheklanmagan trafik ishlatishga ruxsat berilgan}other{Trafik tejash rejimida # ta ilovaga cheklanmagan trafik ishlatishga ruxsat berilgan}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Asosiy trafik"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi trafik"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g>, <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4870,7 +4867,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Hozir yangilandi"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Tafsilotlar"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Trafik tejash"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Cheklovsiz mobil internet"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Fondagi internet yoqilmagan"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Yoniq"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Oʻchiq"</string>
@@ -6180,6 +6178,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Doʻkonlar asosida kontent reytingi farq qilishi mumkin. Ilova reytingi doʻkonlar asosida farq qilishi mumkin."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Ilovalarni kontent reytingi asosida filtrlash"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ilova limitlari"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Ilovani tasdiqlash"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloklangan"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Veb-kontent filtrlari"</string>

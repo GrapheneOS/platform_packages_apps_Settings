@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Omitir"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Agregaste la cantidad máxima permitida de rostros"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"No se pueden agregar más rostros"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Para comenzar, asegúrate de tener conexión a Internet para poder descargar la actualización necesaria. También puedes configurarlo más adelante en Configuración."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Reintentar"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"No se completó la configuración"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Aceptar"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Se alcanzó el límite de tiempo para inscribir el rostro. Vuelve a intentarlo."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"No se permiten los cambios de detección de la zona horaria de la ubicación"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Si la ubicación del dispositivo está disponible, se puede usar para establecer la zona horaria"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notificaciones"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"General"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Recibe una notificación cuando cambie la hora automáticamente"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Cambio de zona horaria"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Recibe una notificación cuando se actualice automáticamente la zona horaria"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permite que esta app lea, modifique y borre todos los archivos en el dispositivo o cualquier volumen de almacenamiento conectado. Si habilitas el permiso, es posible que la app acceda a archivos sin tu conocimiento explícito."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pueden acceder a todos los archivos"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatización de pantalla"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Esta app podrá ver el contenido de la pantalla de otras apps e interactuar con él para ayudarte a completar tareas, incluso cuando las apps estén en segundo plano."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> puede ver el contenido de la pantalla de las apps a las que les permitiste ayudarte a completar tareas y realizar interacciones con él."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aquí se muestran las apps para las que elegiste la opción &lt;strong&gt;Permitir siempre&lt;/strong&gt; en los permisos. No se muestran las apps para las que elegiste la opción &lt;strong&gt;Solo esta vez&lt;/strong&gt; o a las que no otorgaste acceso."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Si no permites la automatización de pantalla, es posible que <xliff:g id="ID_1">%1$s</xliff:g> aún pueda interactuar con las apps conectadas a <xliff:g id="ID_2">%1$s</xliff:g> de otras formas."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Cuando quitas una app de esta pantalla, es posible que <xliff:g id="ID_1">%1$s</xliff:g> aún pueda interactuar con las apps conectadas a <xliff:g id="ID_2">%1$s</xliff:g> de otras formas."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Es posible que <xliff:g id="ID_1">%1$s</xliff:g> aún pueda interactuar con una app conectada a <xliff:g id="ID_2">%1$s</xliff:g> de otras formas, incluso si no lo permites para la automatización de pantalla."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Permite que las apps te ayuden a completar tareas interactuando con el contenido de la pantalla de otras apps"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Permite que las apps vean el contenido de la pantalla e interactúen con él para ayudarte a completar tareas"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Preguntar siempre"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Permitir siempre"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"No permitir"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Se quitaron todas las apps"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Configuración del asistente"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Más opciones"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Restablecer todas las apps"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Permitir siempre"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"No permitidas"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatizando <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"Se usaron <xliff:g id="ID_1">%1$s</xliff:g> (<xliff:g id="ID_2">%2$s</xliff:g>)"</string>
     <string name="configure" msgid="1499586749829665889">"Configurar"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Otras apps incluidas en el uso de datos"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 app tiene permiso para usar datos móviles ilimitados cuando el Ahorro de datos está activado}other{# apps tienen permiso para usar datos móviles ilimitados cuando el Ahorro de datos está activado}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 app tiene permiso para usar datos sin restricciones cuando Ahorro de datos está activado}other{# apps tienen permiso para usar datos sin restricciones cuando Ahorro de datos está activado}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Datos principales"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Datos de Wi-Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Actualizado recién"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Ver detalles"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Ahorro de datos"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Datos móviles ilimitados"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Se desactivaron los datos en segundo plano"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Activado"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Desactivado"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Dispositivos auditivos"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automóvil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Otro"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Reloj"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Límite de tasa de descarga de la red"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configura el límite de tasa de entrada de ancho de banda de la red, que se aplica a todas las redes que brindan conexión a Internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configura el límite de tasa de descarga de la red"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada tienda clasifica el contenido de forma distinta, por lo que una misma app puede tener diferentes clasificaciones."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtra apps por clasificación de contenido"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límites para apps"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permitir la app"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloqueada"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de contenido web"</string>

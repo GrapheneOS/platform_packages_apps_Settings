@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Өткөрүп жиберүү"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Кошулган жүздөрдүн саны жогорку чегине жетти"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Дагы жүздөрдү кошуу мүмкүн эмес"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Баштоо үчүн Интернетке туташып, талап кылынган жаңыртууну жүктөп алыңыз. Аны кийинчерээк Параметрлерден да тууралап алсаңыз болот."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Кайталоо"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Жүз кошулган жок"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ЖАРАЙТ"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"Күтүү убакыты узакка созулуп кетти. Кайталап көрүңүз."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Убакыт алкагын жайгашкан жер аркылуу аныктоо параметрлерин өзгөртүүгө болбойт"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Түзмөгүңүздүн жайгашкан жери аныкталса, убакыт алкагы ошого жараша коюлушу мүмкүн"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Билдирмелер"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Жалпы"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Убакыт автоматтык түрдө өзгөргөндө билдирме алыңыз"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Убакыт алкагын өзгөртүү"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Убакыт алкагыңыздын автоматтык түрдө жаңырганын билип турасыз"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Бул колдонмого түзмөктөгү жана башка байланышкан сактагычтардагы бардык файлдарды көрүп, өзгөртүп жана өчүрүүгө уруксат бересизби? Колдонмо файлдарды сизге айтпай пайдалана алат."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Бардык файлдарга мүмкүнчүлүк бар"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Экранды автоматташтыруу"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Бул колдонмо тапшырмаларды аткарууга жардам берүү үчүн экрандагы башка колдонмолордун контентин көрүп, алар менен аракеттеше алат (колдонмолор фондо иштеп жатканда да)."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> тапшырмаларды аткарууга жардам берүү үчүн уруксат берген колдонмолордун экрандагы контентин көрүп, алар менен аракеттеше алат."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Уруксаттар жөндөөлөрүндө &lt;strong&gt;Ар дайым уруксат берүү&lt;/strong&gt; параметрин тандаган колдонмолор ушул жерде көрсөтүлөт. &lt;strong&gt;Ушул жолу гана&lt;/strong&gt; уруксат берилген же уруксат берилбеген колдонмолор бул жерде көрсөтүлбөйт."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Эгер автоматтык аракеттер функциясына уруксат бербесеңиз, <xliff:g id="ID_1">%1$s</xliff:g> <xliff:g id="ID_2">%1$s</xliff:g> колдонмосуна байланышкан колдонмолор менен башка жолдор менен иштей бериши мүмкүн."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Бул экрандагы колдонмону алып салсаңыз да, <xliff:g id="ID_1">%1$s</xliff:g> <xliff:g id="ID_2">%1$s</xliff:g> колдонмосуна байланышкан башка колдонмолор менен ал ар башка жолдор аркылуу иштей бериши мүмкүн."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Эгер автоматтык аракеттерге уруксат бербесеңиз да, <xliff:g id="ID_1">%1$s</xliff:g> <xliff:g id="ID_2">%1$s</xliff:g> колдонмосуна байланышкан колдонмо менен башка жолдор менен иштей бериши мүмкүн."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Иштерди бүтүргөнгө жардам берүү үчүн колдонмолорго экрандагы башка колдонмолордун контенти менен иштөөгө уруксат бересиз"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Тапшырмаларды аткарууга жардам берүү үчүн колдонмолорго экрандагы контентти көрүүгө жана алар менен аракеттешүүгө уруксат берүү"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Ар дайым суралсын"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Ар дайым уруксат берүү"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Тыюу салуу"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Бардык колдонмолор өчүрүлдү"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Жардамчынын жөндөөлөрү"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Дагы параметрлер"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Бардык колдонмолорду баштапкы абалга келтирүү"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Ар дайым уруксат берилген"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Тыюу салынган"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> автоматташтырылууда"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> аралыгында <xliff:g id="ID_1">%1$s</xliff:g> колдонулду"</string>
     <string name="configure" msgid="1499586749829665889">"Конфигурациялоо"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Трафикти колдонуучу башка колдонмолор"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{Трафикти үнөмдөө күйүп турганда, 1 колдонмо чексиз мобилдик Интернетти пайдалана алат}other{Трафикти үнөмдөө күйүп турганда, # колдонмо чексиз мобилдик Интернетти пайдалана алат}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{Трафикти үнөмдөө күйүп турганда, 1 колдонмо маалыматты чектөөсүз пайдалана алат}other{Трафикти үнөмдөө күйүп турганда, # колдонмо маалыматты чектөөсүз пайдалана алат}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Баштапкы дайындар"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi дайындары"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Жаңы эле жаңырды"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Кеңири маалымат"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Трафикти үнөмдөө"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Чексиз мобилдик Интернет"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Фон режими өчүрүлдү"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Күйүк"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Өчүк"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Угуу аппараты"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Унаа"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Башка"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Саат"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Тармактан жүктөп алуу ылдамдыгынын чеги"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Интернет байланышын камсыздаган бардык тармактарга колдонула турган тармактын өткөрүү жөндөмдүүлүгүнүн кирүү жыштыгынын чегин конфигурациялаңыз."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Тармактан жүктөп алуу ылдамдыгынын чегин конфигурациялаңыз"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Колдонмонун рейтинги ар бир дүкөндө ар кандай болушу мүмкүн."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Колдонмолор курактык чектөөлөр боюнча иргелет"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Колдонмолорду чектөө"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Уруксат берүү"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Бөгөттөлдү"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Интернетте жарыяланган нерселердин чыпкасы"</string>

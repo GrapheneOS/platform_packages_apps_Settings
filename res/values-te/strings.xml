@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ఈ డివైజ్‌లో, లేదా కనెక్ట్ చేయబడిన ఏవైనా స్టోరేజ్ వాల్యూమ్‌ల్లో, అన్ని ఫైళ్లను రీడ్ చేయడానికి, మార్చడానికి, తొలగించడానికి ఈ యాప్‌నకు అనుమతిని ఇవ్వండి. అటువంటి అనుమతిని మీరు మంజూరు చేస్తే, మీకు ప్రత్యేకంగా తెలియపరచకుండానే మీ ఫైళ్లను ఈ యాప్ యాక్సెస్ చేయవచ్చు."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"అన్ని ఫైళ్లను యాక్సెస్ చేయగలవు"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"స్క్రీన్ ఆటోమేషన్"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"యాప్‌లు బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పటికీ, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి, ఈ యాప్ ఇతర యాప్‌ల స్క్రీన్ కంటెంట్‌ను చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"మీరు టాస్క్‌లను పూర్తి చేయడంలో సహాయపడటానికి అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను <xliff:g id="ID_1">%1$s</xliff:g> చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"మీరు అనుమతులలో &lt;strong&gt;ఎల్లప్పుడూ అనుమతించండి&lt;/strong&gt;ని ఎంచుకున్న యాప్‌లు ఇక్కడ చూపబడతాయి. మీరు &lt;strong&gt;ఈసారి మాత్రమే&lt;/strong&gt; అనుమతించిన లేదా అనుమతించని యాప్‌లు చూపబడవు."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"మీరు స్క్రీన్ ఆటోమేషన్‌ను అనుమతించకపోయినా, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"మీరు ఈ స్క్రీన్‌లో యాప్‌ను తీసివేసినప్పుడు, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"మీరు స్క్రీన్ ఆటోమేషన్ కోసం అనుమతించకపోయినా, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌తో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ఇతర యాప్‌ల స్క్రీన్ కంటెంట్‌తో ఇంటరాక్ట్ అవ్వడం ద్వారా, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి యాప్‌లను అనుమతించండి"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి స్క్రీన్ కంటెంట్‌ను చూడటానికి, ఇంటరాక్ట్ అవ్వడానికి యాప్‌లను అనుమతించండి"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ప్రతిసారి అడగాలి"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ఎల్లవేళలా అనుమతించండి"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"అనుమతించవద్దు"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"యాప్‌లన్నీ రిమూవ్ అయ్యాయి"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant సెట్టింగ్‌లు"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"మరిన్ని ఆప్షన్‌లు"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"అన్ని యాప్‌లను రీసెట్ చేయండి"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ఎల్లవేళలా అనుమతించబడుతుంది"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"అనుమతించబడలేదు"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ఆటోమేట్ అవుతోంది"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> మధ్య కాలంలో <xliff:g id="ID_1">%1$s</xliff:g> వినియోగించబడింది"</string>
     <string name="configure" msgid="1499586749829665889">"కాన్ఫిగర్ చేయి"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"వినియోగంలో చేర్చబడిన ఇతర యాప్‌లు"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{డేటా సేవర్ ఆన్‌లో ఉన్నప్పుడు, 1 యాప్‌నకు అపరిమిత మొబైల్ డేటా ఉప‌యోగించ‌డానికి అనుమతి ఉంది}other{డేటా సేవర్ ఆన్‌లో ఉన్నప్పుడు, # యాప్‌లకు అపరిమిత మొబైల్ డేటా ఉప‌యోగించ‌డానికి అనుమతి ఉంది}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{డేటా సేవర్ ఆన్‌లో ఉన్నప్పుడు, అపరిమిత డేటాను ఉపయోగించడానికి 1 యాప్ అనుమతించబడింది}other{డేటా సేవర్ ఆన్‌లో ఉన్నప్పుడు, అపరిమిత డేటాను ఉపయోగించడానికి # యాప్‌లు అనుమతించబడ్డాయి}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"ప్రాథమిక డేటా"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi-Fi డేటా"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ఇప్పుడే అప్‌డేట్ చేయబడింది"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"వివరాలను చూడండి"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"డేటా సేవర్"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"అపరిమిత మొబైల్ డేటా"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"బ్యాక్‌గ్రౌండ్ డేటా ఆఫ్ చేయబడింది"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ఆన్‌లో ఉంది"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ఆఫ్‌లో ఉంది"</string>
@@ -6181,6 +6183,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ప్రతి స్టోర్ కంటెంట్‌ను వేర్వేరుగా రేట్ చేస్తుంది. స్టోర్‌లను బట్టి యాప్ రేటింగ్ మారవచ్చు."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"కంటెంట్ రేటింగ్‌ల ఆధారంగా యాప్‌లను ఫిల్టర్ చేయండి"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"యాప్‌లపై పరిమితులు"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"యాప్‌ను అనుమతించండి"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"బ్లాక్ అయి ఉంది"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"వెబ్ కంటెంట్ ఫిల్టర్‌లు"</string>
