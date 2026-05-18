@@ -164,6 +164,7 @@ android_library {
         "connectivity_flags",
         "device_policy_aconfig_flags",
         "keyboard_flags",
+        "surfaceflinger_flags",
         "timezone_flags",
     ],
     lint: {

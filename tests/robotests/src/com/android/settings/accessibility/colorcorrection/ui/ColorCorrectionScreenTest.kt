@@ -18,9 +18,14 @@ package com.android.settings.accessibility.colorcorrection.ui
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
 import android.provider.Settings.ACTION_COLOR_CORRECTION_SETTINGS
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.settings.R
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
 import com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
@@ -45,6 +50,7 @@ import org.robolectric.shadows.ShadowLooper
 @RunWith(AndroidJUnit4::class)
 class ColorCorrectionScreenTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val preferenceScreenCreator = ColorCorrectionScreen()
 
@@ -171,5 +177,76 @@ class ColorCorrectionScreenTest {
     fun getFragmentClass_returnCorrectFragmentClass() {
         assertThat(preferenceScreenCreator.fragmentClass())
             .isEqualTo(ToggleDaltonizerPreferenceFragment::class.java)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onResume_shownAsContainer_promptStatusUnknown_doesNotChange() {
+        val unknown = Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
+        verifyOnResume(
+            screenKey = preferenceScreenCreator.key,
+            initialPromptStatus = unknown,
+            expectedPromptStatus = unknown,
+        )
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onResume_shownAsEntrypoint_promptStatusUnknown_setsUnnecessary() {
+        verifyOnResume(
+            screenKey = "other_screen_key",
+            initialPromptStatus =
+                Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN,
+            expectedPromptStatus =
+                Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY,
+        )
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onResume_shownAsEntrypoint_promptStatusShown_doesNotChange() {
+        val shown = Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN
+        verifyOnResume(
+            screenKey = "other_screen_key",
+            initialPromptStatus = shown,
+            expectedPromptStatus = shown,
+        )
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onResume_flagOff_shownAsEntrypoint_promptStatusUnknown_doesNotChange() {
+        val unknown = Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
+        verifyOnResume(
+            screenKey = "other_screen_key",
+            initialPromptStatus = unknown,
+            expectedPromptStatus = unknown,
+        )
+    }
+
+    private fun verifyOnResume(
+        screenKey: String,
+        initialPromptStatus: Int,
+        expectedPromptStatus: Int,
+    ) {
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> {
+                on { preferenceScreenKey } doReturn screenKey
+                on { contentResolver } doReturn appContext.contentResolver
+            }
+        Settings.Secure.putInt(
+            appContext.contentResolver,
+            Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
+            initialPromptStatus,
+        )
+
+        preferenceScreenCreator.onResume(mockLifecycleContext)
+
+        val status =
+            Settings.Secure.getInt(
+                appContext.contentResolver,
+                Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
+            )
+        assertThat(status).isEqualTo(expectedPromptStatus)
     }
 }

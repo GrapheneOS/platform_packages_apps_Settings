@@ -22,6 +22,7 @@ import android.content.Intent
 import android.provider.Settings
 import android.provider.Settings.ACTION_COLOR_CORRECTION_SETTINGS
 import androidx.fragment.app.Fragment
+import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityUtil
@@ -96,6 +97,30 @@ class ColorCorrectionScreen :
             val storage = SettingsSecureStore.get(context)
             storage.addObserver(SETTING_KEY, observer, HandlerExecutor.main)
             settingsKeyedObserver = observer
+        }
+    }
+
+    override fun onResume(context: PreferenceLifecycleContext) {
+        if (Flags.improveColorCorrectionNonDesktop() && isEntryPoint(context)) {
+            // Set to UNNECESSARY on resume to avoid race conditions:
+            // 1. If a user enables color correction on this screen on a clean device (where it was
+            //    previously disabled with no shortcuts) before ACTION_PRE_BOOT_COMPLETED fires,
+            //    this prevents the receiver from mis-triggering the notification later.
+            // 2. If a user is already on this screen and has seen the new content, this prevents
+            //    a restore or system update process from triggering a stale migration notification.
+            val isPromptStatusUnknown =
+                Settings.Secure.getInt(
+                    context.contentResolver,
+                    Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
+                    Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN,
+                ) == Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
+            if (isPromptStatusUnknown) {
+                Settings.Secure.putInt(
+                    context.contentResolver,
+                    Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
+                    Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNNECESSARY,
+                )
+            }
         }
     }
 

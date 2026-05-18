@@ -6126,6 +6126,12 @@
     <string name="accessibility_notification_high_contrast_text_body_message">Outline text has replaced high contrast text. You can turn it on in <xliff:g example="Settings" id="settings">%1$s</xliff:g>.</string>
     <!-- Action for the notification to high contrast text to open the Settings app. [CHAR LIMIT=35] -->
     <string name="accessibility_notification_high_contrast_text_action_open_settings">Go to <xliff:g example="Settings" id="settings">%1$s</xliff:g></string>
+    <!-- Title of the notification for the Color Correction migration. [CHAR LIMIT=45] -->
+    <string name="accessibility_notification_color_correction_title">Color correction has been updated</string>
+    <!-- Body of the notification for the Color Correction migration. [CHAR LIMIT=100] -->
+    <string name="accessibility_notification_color_correction_body">Review your color correction settings</string>
+    <!-- Action for the notification for the Color Correction migration to open settings. [CHAR LIMIT=35] -->
+    <string name="accessibility_notification_color_correction_action_review">Review</string>
     <!-- Title for the accessibility preference that adds an outline behind text to increase contrast and legibility. [CHAR LIMIT=35] -->
     <string name="accessibility_toggle_maximize_text_contrast_preference_title">Outline text</string>
     <!-- Summary for the accessibility preference to high contrast text. [CHAR LIMIT=NONE] -->
