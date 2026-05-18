@@ -106,9 +106,12 @@ public class PrivateSpaceMaintainer {
             try {
                 mUserHandle = mUserManager.createProfile(
                         userName, USER_TYPE_PROFILE_PRIVATE, new ArraySet<>());
+            } catch (UserManager.UserOperationException uoe) {
+                Log.e(TAG, "UserOperationException when creating private space", uoe);
+                mErrorCode = uoe.getUserOperationResult();
+                return false;
             } catch (Exception e) {
                 Log.e(TAG, "Error creating private space", e);
-                mErrorCode = ((UserManager.UserOperationException) e).getUserOperationResult();
                 return false;
             }
 
