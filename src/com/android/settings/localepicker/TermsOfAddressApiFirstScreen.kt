@@ -39,7 +39,7 @@ class TermsOfAddressApiFirstScreen :
     ) {
 
     init {
-        flag { Flags.catalystMigration26q2() && Flags.termsOfAddressEnabled() }
+        flag { Flags.catalystMigration26q2() }
 
         precondition(R.string.terms_of_address_screen_preconditions) {
             if (isTermsOfAddressAvailable(context)) {
