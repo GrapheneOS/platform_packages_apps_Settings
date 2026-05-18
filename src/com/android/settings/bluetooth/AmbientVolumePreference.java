@@ -314,7 +314,7 @@ public class AmbientVolumePreference extends PreferenceGroup implements AmbientV
             boolean muted = slider.getMuteState() == MUTE_MUTED;
             logMetrics(METRIC_KEY_AMBIENT_MUTE, muted ? 1 : 0);
             if (mListener != null) {
-                mListener.onSliderMuteChange(side, muted);
+                mListener.onSliderMuteIconClick(side, muted);
             }
         });
         mSideToSliderMap.put(side, slider);
