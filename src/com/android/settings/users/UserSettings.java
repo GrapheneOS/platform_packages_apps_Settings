@@ -373,7 +373,7 @@ public class UserSettings extends SettingsPreferenceFragment
                 .setOnPreferenceChangeListener(mAddUserWhenLockedPreferenceController);
 
         screen.findPreference(mAddUserFromSignInPreferenceController.getPreferenceKey())
-                .setOnPreferenceChangeListener(mAddUserFromSignInPreferenceController);
+                .setOnPreferenceChangeListener(this::onAddUserFromSignInPreferenceChange);
 
         screen.findPreference(mAddGuestFromSignInPreferenceController.getPreferenceKey())
                 .setOnPreferenceChangeListener(mAddGuestFromSignInPreferenceController);
@@ -443,6 +443,18 @@ public class UserSettings extends SettingsPreferenceFragment
 
         updateUI();
         mShouldUpdateUserList = false;
+    }
+
+    private boolean onAddUserFromSignInPreferenceChange(Preference preference, Object newValue) {
+        boolean result =
+                mAddUserFromSignInPreferenceController.onPreferenceChange(preference, newValue);
+        if (result) {
+            mAddGuestFromSignInPreferenceController.updateState(
+                    getPreferenceScreen()
+                            .findPreference(
+                                    mAddGuestFromSignInPreferenceController.getPreferenceKey()));
+        }
+        return result;
     }
 
     @Override
