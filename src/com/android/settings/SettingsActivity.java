@@ -634,6 +634,19 @@ public class SettingsActivity extends SettingsBaseActivity
 
     @Override
     protected void onResume() {
+        if (ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
+                && ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(this)) {
+            String highlightKey = getIntent().getStringExtra(
+                    android.provider.Settings.EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_HIGHLIGHT_MENU_KEY);
+            if (highlightKey != null) {
+                SettingsHomepageActivity homeActivity =
+                        ((SettingsApplication) getApplicationContext()).getHomeActivity();
+                if (homeActivity != null && homeActivity.getMainFragment() != null) {
+                    homeActivity.getMainFragment().setHighlightMenuKey(highlightKey, true);
+                }
+            }
+        }
+
         super.onResume();
         setActionBarStatus();
 

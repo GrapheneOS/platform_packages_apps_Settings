@@ -30,13 +30,17 @@ import static org.mockito.Mockito.when;
 import android.app.ActivityManager;
 import android.content.Context;
 import android.content.Intent;
+import android.provider.Settings;
 
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
 
 import com.android.settings.core.OnActivityResultListener;
+import com.android.settings.homepage.SettingsHomepageActivity;
+import com.android.settings.homepage.TopLevelSettings;
 import com.android.settings.testutils.FakeFeatureFactory;
+import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils;
 import com.android.settings.testutils.shadow.ShadowUserManager;
 
 import org.junit.Before;
@@ -112,6 +116,26 @@ public class SettingsActivityTest {
         mActivity.onActivityResult(0, 0, new Intent());
 
         assertThat(((ListenerFragment) fragments.get(1)).mOnActivityResultCalled).isTrue();
+    }
+
+    @Test
+    @Config(shadows = {ShadowActivityEmbeddingUtils.class})
+    public void onResume_searchInPrimaryPaneEnabled_setHighlightMenuKey() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
+        SettingsApplication app = mock(SettingsApplication.class);
+        SettingsHomepageActivity homeActivity = mock(SettingsHomepageActivity.class);
+        TopLevelSettings mainFragment = mock(TopLevelSettings.class);
+        when(mActivity.getApplicationContext()).thenReturn(app);
+        when(app.getHomeActivity()).thenReturn(homeActivity);
+        when(homeActivity.getMainFragment()).thenReturn(mainFragment);
+        final Intent intent = new Intent();
+        intent.putExtra(Settings.EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_HIGHLIGHT_MENU_KEY, "test_key");
+        when(mActivity.getIntent()).thenReturn(intent);
+
+        mActivity.onResume();
+
+        verify(mainFragment).setHighlightMenuKey("test_key", true);
     }
 
     public static class ListenerFragment extends Fragment implements OnActivityResultListener {

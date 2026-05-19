@@ -168,6 +168,37 @@ public class SearchFeatureProviderImplTest {
     }
 
     @Test
+    @Config(shadows = {ShadowActivityEmbeddingUtils.class})
+    public void searchResultTrampoline_withHighlightMenuKey_shouldSyncHighlightKey() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
+        setupSearchIntentResolveInfo();
+        final Intent launchIntent = new Intent("android.intent.action.MAIN")
+                .setClassName(mActivity.getPackageName(),
+                        "com.android.settings.search.SearchResultTrampoline")
+                .putExtra(
+                        android.provider.Settings
+                                .EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_INTENT_URI,
+                        "content://test")
+                .putExtra(
+                        android.provider.Settings
+                                .EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_HIGHLIGHT_MENU_KEY,
+                        "test_menu_key");
+        final com.android.settings.search.SearchResultTrampoline trampoline =
+                org.robolectric.Robolectric.buildActivity(
+                        com.android.settings.search.SearchResultTrampoline.class, launchIntent)
+                        .create().get();
+
+        final Intent startedIntent =
+                org.robolectric.Shadows.shadowOf(trampoline).getNextStartedActivity();
+
+        assertThat(startedIntent).isNotNull();
+        assertThat(startedIntent.getStringExtra(
+                android.provider.Settings.EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_HIGHLIGHT_MENU_KEY))
+                .isEqualTo("test_menu_key");
+    }
+
+    @Test
     @Ignore
     @Config(shadows = ShadowUtils.class)
     public void initSearchToolbar_hasResolvedInfo_shouldStartCorrectIntent() {

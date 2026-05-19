@@ -98,6 +98,12 @@ public class SearchResultTrampoline extends Activity {
             try {
                 intent = Intent.parseUri(intentUriString, Intent.URI_INTENT_SCHEME);
                 intent.setData(data);
+
+                // Pass the highlight menu key to sync the highlight key in the homepage activity.
+                if (highlightMenuKey != null) {
+                    intent.putExtra(Settings.EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_HIGHLIGHT_MENU_KEY,
+                            highlightMenuKey);
+                }
             } catch (URISyntaxException e) {
                 Log.e(TAG, "Failed to parse deep link intent: " + e);
                 finish();
