@@ -288,9 +288,7 @@ public class SetupChooseLockGeneric extends ChooseLockGeneric {
     }
 
     public static class InternalActivity extends ChooseLockGeneric.InternalActivity {
-        @Override
-        protected void onCreate(Bundle savedState) {
-            super.onCreate(savedState);
+        private void setInternalActivityTheme() {
             if (ThemeHelper.shouldApplyGlifExpressiveStyle(getApplicationContext())) {
                 if (!ThemeHelper.trySetSuwTheme(this)) {
                     setTheme(ThemeHelper.getSuwDefaultTheme(getApplicationContext()));
@@ -299,6 +297,21 @@ public class SetupChooseLockGeneric extends ChooseLockGeneric {
             } else {
                 setTheme(SetupWizardUtils.getTheme(this, getIntent()));
                 ThemeHelper.trySetDynamicColor(this);
+            }
+        }
+
+        @Override
+        protected void onCreate(Bundle savedState) {
+            final boolean useCorrectOrder =
+                    com.android.settings.flags.Flags.setupChooseLockGenericThemeBugfix();
+            if (useCorrectOrder) {
+                setInternalActivityTheme();
+            }
+
+            super.onCreate(savedState);
+
+            if (!useCorrectOrder) {
+                setInternalActivityTheme();
             }
 
             setContentView(R.layout.setup_choose_lock_expressive);

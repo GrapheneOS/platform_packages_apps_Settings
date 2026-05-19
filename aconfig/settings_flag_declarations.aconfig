@@ -93,3 +93,13 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+    name: "setup_choose_lock_generic_theme_bugfix"
+    namespace: "biometrics_framework"
+    description: "Fix to apply correct theme before creating the activity window in super.onCreate"
+    bug: "510072129"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
