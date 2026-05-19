@@ -44,6 +44,16 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.RESULT)
         }
     }
+    private val navigateToDeviceFailure = Runnable {
+        if (isAdded) {
+            (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.DEVICE_FAILURE)
+        }
+    }
+    private val navigateToNetworkFailure = Runnable {
+        if (isAdded) {
+            (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.NETWORK_FAILURE)
+        }
+    }
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -70,7 +80,7 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             val scannedInfo = activity.scannedInformation
             if (scannedInfo.isEmpty()) {
                 Log.e(TAG, "Scanned information is empty")
-                handler.post(navigateToResult)
+                handler.post(navigateToDeviceFailure)
                 return@launch
             }
 
@@ -79,7 +89,7 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             var parts = scannedInfo.split("/")
             if (parts.size <= 2) {
                 Log.e(TAG, "Invalid scanned information format: $scannedInfo")
-                handler.post(navigateToResult)
+                handler.post(navigateToNetworkFailure)
                 return@launch
             }
             parts = parts.takeLast(2)
@@ -95,11 +105,18 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
                     Log.i(TAG, "certs size: ${certs.size}")
                     if (certs.isEmpty()) {
                         Log.e(TAG, "Failed to generate attestation certificate")
+                        handler.post(navigateToDeviceFailure)
                         return@withContext emptyMap<AttestedBuildInformation, String?>()
                     }
 
                     // 4. Post the attestation certificate to the web app with session id
-                    NetworkUtils.postAttestationToWebApp(sessionId, certs)
+                    try {
+                        NetworkUtils.postAttestationToWebApp(sessionId, certs)
+                    } catch (e: Exception) {
+                        Log.e(TAG, "Failed to post attestation to web app", e)
+                        handler.post(navigateToNetworkFailure)
+                        return@withContext emptyMap<AttestedBuildInformation, String?>()
+                    }
 
                     // 5. Take the information from the attestation certificate and pass it to the
                     // next step

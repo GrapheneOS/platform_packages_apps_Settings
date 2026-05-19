@@ -33,6 +33,15 @@
         android:paddingStart="?attr/sudMarginStart"
         android:paddingEnd="?attr/sudMarginEnd">
 
+        <com.google.android.setupdesign.view.BulletPointView
+            android:id="@+id/abt_verify_step2_warning"
+            android:icon="@drawable/ic_warning_tinted_24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:summary="@string/abt_verify_step2_warning" />
+
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -79,19 +88,10 @@
                         android:id="@+id/abt_qr_code_url"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textAppearance="?android:attr/textAppearanceMedium"
                         android:textColor="@android:color/black" />
                 </LinearLayout>
             </androidx.constraintlayout.widget.ConstraintLayout>
         </androidx.cardview.widget.CardView>
-
-        <com.google.android.setupdesign.view.BulletPointView
-            android:icon="@drawable/ic_warning_tinted_24dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:gravity="center"
-            android:summary="@string/abt_verify_step2_warning" />
 
     </LinearLayout>
 </com.google.android.setupdesign.GlifLayout>
