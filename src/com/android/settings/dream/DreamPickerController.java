@@ -520,7 +520,7 @@ public class DreamPickerController extends BasePreferenceController {
         }
     }
 
-    private void updateDreamSelection(DreamInfo dreamInfo) {
+    private boolean updateDreamSelection(DreamInfo dreamInfo) {
         final List<DreamItemState> oldItemStates = mDreamInfos.stream()
                 .map(DreamItemState::new)
                 .collect(Collectors.toList());
@@ -534,6 +534,10 @@ public class DreamPickerController extends BasePreferenceController {
             dreamInfo.isActive = true;
             dreamInfo.order = mSelectedDreams.size() - 1;
         } else {
+            // If there is only one dream selected, do not allow the dream to be unselected.
+            if (mSelectedDreams.size() <= 1) {
+                return false;
+            }
             // Unselect the dream if it was selected.
             mSelectedDreams.remove(selectedIndex);
             dreamInfo.isActive = false;
@@ -564,6 +568,8 @@ public class DreamPickerController extends BasePreferenceController {
         final DiffUtil.DiffResult diffResult = DiffUtil.calculateDiff(
                 new DreamItemDiffCallback(oldItemStates, newItemStates));
         diffResult.dispatchUpdatesTo(mAdapter);
+
+        return true;
     }
 
     private class DreamItem implements IDreamItem {
@@ -596,7 +602,9 @@ public class DreamPickerController extends BasePreferenceController {
         public void onItemClicked() {
             int logValue;
             if (mBackend.isDreamSwitcherEnabled()) {
-                updateDreamSelection(mDreamInfo);
+                if (!updateDreamSelection(mDreamInfo)) {
+                    return;
+                }
                 logValue = mDreamInfo.isActive ? 1 : 0;
             } else {
                 mActiveDream = mDreamInfo;
