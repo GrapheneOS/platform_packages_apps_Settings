@@ -29,11 +29,13 @@ import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.TextReadingPreviewItem
+import com.android.settings.testutils.SettingsStoreRule
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.GlifRecyclerLayout
 import com.google.android.setupdesign.items.RecyclerItemAdapter
 import com.google.common.truth.Truth.assertThat
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -41,6 +43,7 @@ import org.robolectric.RobolectricTestRunner
 /** Tests for [TextReadingSetupWizardFragment]. */
 @RunWith(RobolectricTestRunner::class)
 class TextReadingSetupWizardFragmentTest {
+    @get:Rule val settingsStoreRule = SettingsStoreRule()
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
 
