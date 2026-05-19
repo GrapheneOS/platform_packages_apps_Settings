@@ -31,7 +31,6 @@ import com.android.settings.fuelgauge.BatteryOptimizeUtils.MODE_UNRESTRICTED
 import com.android.settings.fuelgauge.batteryusage.BatteryDiffData
 import com.android.settings.fuelgauge.batteryusage.PowerUsageAdvancedApiScreen
 import com.android.settings.overlay.FeatureFactory
-import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.PercentageInt
@@ -41,7 +40,8 @@ import kotlin.math.roundToInt
 import kotlin.time.Duration.Companion.seconds
 
 // LINT.IfChange
-@ProvidePreferenceScreen(AdvancedPowerUsageDetailScreen.KEY, parameterized = true)
+// TODO(b/497686784): Re-enable this screen in the future with caching enabled.
+// @ProvidePreferenceScreen(AdvancedPowerUsageDetailScreen.KEY, parameterized = true)
 open class AdvancedPowerUsageDetailScreen :
     PowerUsageDetailBaseApiScreen(key = KEY, fragment = AdvancedPowerUsageDetail::class) {
 
