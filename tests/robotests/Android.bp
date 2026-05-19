@@ -62,6 +62,7 @@ android_robolectric_test {
         "SettingsLibPreference-testutils",
         "Settings_robolectric_meta_service_file",
         "aconfig_settings_flags_lib",
+        "aconfig_settingslib_flags_java_lib",
         "android.webkit.flags-aconfig-java",
         "androidx.lifecycle_lifecycle-runtime-testing",
         "androidx.test.core",
