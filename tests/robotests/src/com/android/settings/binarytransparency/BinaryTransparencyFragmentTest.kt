@@ -101,10 +101,10 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
-        onView(withText(R.string.abt_error_dialog_title))
+        onView(withText(R.string.abt_error_dialog_device_failure_title))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
-        onView(withText(R.string.abt_error_dialog_attestation_generation_failed))
+        onView(withText(R.string.abt_error_dialog_device_failure))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 
@@ -137,10 +137,10 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
-        onView(withText(R.string.abt_error_dialog_title))
+        onView(withText(R.string.abt_error_dialog_device_failure_title))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
-        onView(withText(R.string.abt_error_dialog_attestation_validation_failed))
+        onView(withText(R.string.abt_error_dialog_device_failure))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 
@@ -155,10 +155,10 @@ class BinaryTransparencyFragmentTest {
 
         val dialog = getLatestAlertDialog()
         assertThat(dialog.isShowing).isTrue()
-        onView(withText(R.string.abt_error_dialog_title))
+        onView(withText(R.string.abt_error_dialog_device_failure_title))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
-        onView(withText(R.string.abt_error_dialog_vbmeta_digest_null))
+        onView(withText(R.string.abt_error_dialog_device_failure))
             .inRoot(isDialog())
             .check(matches(isDisplayed()))
 

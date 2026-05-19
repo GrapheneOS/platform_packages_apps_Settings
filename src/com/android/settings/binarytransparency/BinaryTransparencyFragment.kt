@@ -109,8 +109,8 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         } catch (e: Exception) {
             Log.e(TAG, "Failed to get build information", e)
             showAlertDialogAndTerminateActivity(
-                R.string.abt_error_dialog_title,
-                R.string.abt_error_dialog_attestation_generation_failed,
+                R.string.abt_error_dialog_device_failure_title,
+                R.string.abt_error_dialog_device_failure,
             )
             return emptyMap()
         }
@@ -128,8 +128,8 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         if (!AttestationUtils.validateCertificateChain(certs, challenge)) {
             Log.e(TAG, "Failed to validate attestation certificate")
             showAlertDialogAndTerminateActivity(
-                R.string.abt_error_dialog_title,
-                R.string.abt_error_dialog_attestation_validation_failed,
+                R.string.abt_error_dialog_device_failure_title,
+                R.string.abt_error_dialog_device_failure,
             )
             return emptyMap()
         }
@@ -140,8 +140,8 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         if (vbmetaDigest == null || vbmetaDigest.isEmpty()) {
             Log.e(TAG, "could not get verified boot hash")
             showAlertDialogAndTerminateActivity(
-                R.string.abt_error_dialog_title,
-                R.string.abt_error_dialog_vbmeta_digest_null,
+                R.string.abt_error_dialog_device_failure_title,
+                R.string.abt_error_dialog_device_failure,
             )
             return emptyMap()
         }
