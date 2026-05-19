@@ -112,6 +112,7 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                     packageName = packageName,
                     installationTime = Instant.ofEpochMilli(packageInfo.firstInstallTime),
                     policy = policy,
+                    isSystemApp = packageInfo.applicationInfo?.isSystemApp ?: false,
                 )
             } catch (e: Exception) {
                 Log.e(TAG, "Error getting app info for package: $packageName", e)
