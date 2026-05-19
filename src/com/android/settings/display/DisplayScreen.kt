@@ -88,8 +88,7 @@ open class DisplayScreen :
                 R.string.category_name_lock_display,
             ) order -190 +=
                 {
-                    if (Flags.catalystLockscreenFromDisplaySettings())
-                        +LockScreenPreferenceScreen.KEY
+                    +LockScreenPreferenceScreen.KEY
                     +AmbientDisplayAlwaysOnPreferenceScreen.KEY
                 }
             +Category(

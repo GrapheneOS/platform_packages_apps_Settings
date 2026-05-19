@@ -23,7 +23,6 @@ import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.LockScreenSettingsActivity
 import com.android.settings.core.PreferenceScreenMixin
-import com.android.settings.flags.Flags
 import com.android.settings.notification.LockScreenNotificationPreferenceController
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.datastore.AbstractKeyedDataObservable
@@ -84,8 +83,6 @@ open class LockScreenPreferenceScreen(private val context: Context) :
 
     override fun getSummary(context: Context): CharSequence? =
         context.getString(LockScreenNotificationPreferenceController.getSummaryResource(context))
-
-    override fun isFlagEnabled(context: Context) = Flags.catalystLockscreenFromDisplaySettings()
 
     override fun hasCompleteHierarchy() = false
 
