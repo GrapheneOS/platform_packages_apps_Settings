@@ -17,8 +17,6 @@
 package com.android.settings.appfunctions.stateprovidersources
 
 import android.content.Context
-import android.provider.Settings
-import android.provider.Settings.Global.NOTIFICATION_BUBBLES
 import com.android.settings.R
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.notification.BubbleHelper
@@ -33,12 +31,7 @@ class BubblesStateSource : DeviceStateSource {
         context: Context,
         sharedDeviceStateData: SharedDeviceStateData,
     ): List<PerScreenDeviceStates> {
-        val isEnabled =
-            Settings.Global.getInt(
-                context.contentResolver,
-                NOTIFICATION_BUBBLES,
-                BubbleHelper.SYSTEM_WIDE_ON,
-            ) == BubbleHelper.SYSTEM_WIDE_ON
+        val isEnabled = BubbleHelper.isEnabledUserWide(context)
 
         val item =
             DeviceStateItem(
