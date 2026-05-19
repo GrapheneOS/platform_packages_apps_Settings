@@ -77,6 +77,16 @@ class VerifyAnotherDeviceActivityTest {
                 fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
                 assertThat(fragment).isInstanceOf(VerifyAnotherDeviceStep4Fragment::class.java)
 
+                activity.showStep(Step.DEVICE_FAILURE)
+                ShadowLooper.idleMainLooper()
+                fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                assertThat(fragment).isInstanceOf(VerifyAnotherDeviceFailureFragment::class.java)
+
+                activity.showStep(Step.NETWORK_FAILURE)
+                ShadowLooper.idleMainLooper()
+                fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                assertThat(fragment).isInstanceOf(VerifyAnotherDeviceFailureFragment::class.java)
+
                 activity.showStep(Step.RESULT)
                 ShadowLooper.idleMainLooper()
                 fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
@@ -142,6 +152,24 @@ class VerifyAnotherDeviceActivityTest {
                 val fragment =
                     activity.supportFragmentManager.findFragmentById(android.R.id.content)
                 assertThat(fragment).isInstanceOf(VerifyAnotherDeviceStep5Fragment::class.java)
+
+                onView(withText("Done")).perform(click())
+                ShadowLooper.runUiThreadTasks()
+
+                assertThat(activity.isFinishing).isTrue()
+            }
+        }
+    }
+
+    @Test
+    fun failureFragment_doneButtonClick_finishesActivity() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                activity.showStep(Step.NETWORK_FAILURE)
+                ShadowLooper.idleMainLooper()
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                assertThat(fragment).isInstanceOf(VerifyAnotherDeviceFailureFragment::class.java)
 
                 onView(withText("Done")).perform(click())
                 ShadowLooper.runUiThreadTasks()

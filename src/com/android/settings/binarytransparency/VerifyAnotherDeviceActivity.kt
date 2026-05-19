@@ -26,12 +26,25 @@ import com.google.android.setupdesign.util.ThemeHelper
 /** Activity for verifying the device with another device. */
 class VerifyAnotherDeviceActivity : FragmentActivity() {
 
+    enum class FailureReason(val title: Int, val description: Int) {
+        NETWORK_ERROR(
+            R.string.abt_error_dialog_network_error_title,
+            R.string.abt_error_dialog_network_error,
+        ),
+        DEVICE_ERROR(
+            R.string.abt_error_dialog_device_failure_title,
+            R.string.abt_error_dialog_device_failure,
+        ),
+    }
+
     enum class Step {
         PRE_REQS,
         SHOW_WEB_ADDRESS,
         SCAN_QR_CODE,
         PROCESSING,
         RESULT,
+        NETWORK_FAILURE,
+        DEVICE_FAILURE,
     }
 
     var scannedInformation: String = ""
@@ -70,6 +83,8 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
             Step.SCAN_QR_CODE -> VerifyAnotherDeviceStep3Fragment()
             Step.PROCESSING -> VerifyAnotherDeviceStep4Fragment()
             Step.RESULT -> VerifyAnotherDeviceStep5Fragment()
+            Step.NETWORK_FAILURE -> VerifyAnotherDeviceFailureFragment(FailureReason.NETWORK_ERROR)
+            Step.DEVICE_FAILURE -> VerifyAnotherDeviceFailureFragment(FailureReason.DEVICE_ERROR)
         }
     }
 
