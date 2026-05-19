@@ -2976,7 +2976,7 @@
             android:name=".supervision.SupervisionDashboardActivity"
             android:label="@string/supervision_settings_title"
             android:exported="true">
-            <intent-filter>
+            <intent-filter android:priority="1">
                 <action android:name="android.settings.SUPERVISION_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -3024,7 +3024,7 @@
             <meta-data
                 android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
                 android:value="@string/menu_key_supervision" />
-            <intent-filter>
+            <intent-filter android:priority="1">
                 <action android:name="android.settings.action.MANAGE_SUPERVISION_CREDENTIAL" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -3035,7 +3035,7 @@
             android:excludeFromRecents="true"
             android:theme="@style/Transparent"
             android:featureFlag="android.app.supervision.flags.supervision_manager_apis">
-            <intent-filter>
+            <intent-filter android:priority="1">
                 <action android:name="android.app.supervision.action.CONFIRM_SUPERVISION_CREDENTIALS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -3046,7 +3046,7 @@
             android:theme="@style/Transparent"
             android:exported="true"
             android:featureFlag="android.app.supervision.flags.supervision_manager_apis">
-            <intent-filter>
+            <intent-filter android:priority="1">
                 <action android:name="android.app.supervision.action.ENABLE_SUPERVISION" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -3057,7 +3057,7 @@
             android:excludeFromRecents="true"
             android:theme="@style/Transparent"
             android:featureFlag="android.app.supervision.flags.supervision_manager_apis">
-            <intent-filter>
+            <intent-filter android:priority="1">
                 <action android:name="android.app.supervision.action.DISABLE_SUPERVISION" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
