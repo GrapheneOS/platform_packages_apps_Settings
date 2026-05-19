@@ -29,7 +29,7 @@ import com.google.android.setupdesign.util.ThemeHelper
  * Host Activity for Accessibility Setup Wizard flow. It manages the theme and the fragment
  * container.
  */
-class AccessibilitySetupWizardActivity : FragmentActivity() {
+open class AccessibilitySetupWizardActivity : FragmentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         applySuwTheme()
@@ -43,7 +43,7 @@ class AccessibilitySetupWizardActivity : FragmentActivity() {
         }
     }
 
-    private fun setupFragment(): Fragment {
+    protected open fun setupFragment(): Fragment {
         if (intent.action == Settings.ACTION_ACCESSIBILITY_SHORTCUT_SETTINGS) {
             val args = intent.getBundleExtra(EXTRA_SHOW_FRAGMENT_ARGUMENTS)
             val targets =
