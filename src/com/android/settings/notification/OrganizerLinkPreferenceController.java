@@ -37,7 +37,12 @@ public class OrganizerLinkPreferenceController extends BasePreferenceController 
 
     @Override
     public int getAvailabilityStatus() {
-        return nmContextualDisplayLaunch() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return mBackend.getAllowedNotificationAssistant() != null
+                && (mBackend.isNotificationBundlingSupported()
+                || mBackend.isNotificationRulesKeySupported())
+                && nmContextualDisplayLaunch()
+                ? AVAILABLE
+                : CONDITIONALLY_UNAVAILABLE;
     }
 
     @Override

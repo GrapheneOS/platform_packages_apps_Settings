@@ -35,7 +35,9 @@ public class IntelligenceSummarizationPreferenceController extends BasePreferenc
 
     @Override
     public int getAvailabilityStatus() {
-        return mBackend.showSummarizationSettings() && android.app.Flags.nmContextualDisplayLaunch()
+        return mBackend.getAllowedNotificationAssistant() != null
+                && mBackend.showSummarizationSettings()
+                && android.app.Flags.nmContextualDisplayLaunch()
                 ?  AVAILABLE
                 : CONDITIONALLY_UNAVAILABLE;
     }
