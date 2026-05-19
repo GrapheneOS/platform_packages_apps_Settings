@@ -52,6 +52,24 @@ class BluetoothDevelopmentSettingsFragment :
     private val a2dpConfigStore = A2dpConfigStore()
     private var a2dp: BluetoothA2dp? = null
 
+    private var a2dpHwOffloadChanged = false
+    private var leAudioHwOffloadChanged = false
+    private var leAudioModeChanged = false
+    private var pendingLeAudioMode: String? = null
+
+    fun setA2dpHwOffloadChanged(changed: Boolean) {
+        a2dpHwOffloadChanged = changed
+    }
+
+    fun setLeAudioHwOffloadChanged(changed: Boolean) {
+        leAudioHwOffloadChanged = changed
+    }
+
+    fun setLeAudioModeChanged(changed: Boolean, newMode: String?) {
+        leAudioModeChanged = changed
+        pendingLeAudioMode = newMode
+    }
+
     private val a2dpReceiver =
         object : BroadcastReceiver() {
             override fun onReceive(context: Context, intent: Intent) {
@@ -91,6 +109,27 @@ class BluetoothDevelopmentSettingsFragment :
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        if (savedInstanceState != null) {
+            a2dpHwOffloadChanged = savedInstanceState.getBoolean(KEY_A2DP_HW_OFFLOAD_CHANGED, false)
+            leAudioHwOffloadChanged =
+                savedInstanceState.getBoolean(KEY_LE_AUDIO_HW_OFFLOAD_CHANGED, false)
+            leAudioModeChanged = savedInstanceState.getBoolean(KEY_LE_AUDIO_MODE_CHANGED, false)
+            pendingLeAudioMode = savedInstanceState.getString(KEY_PENDING_LE_AUDIO_MODE)
+
+            if (a2dpHwOffloadChanged) {
+                use(A2dpHwOffloadPreferenceController::class.java)?.setChanged(true)
+            }
+            if (leAudioHwOffloadChanged) {
+                use(LeAudioHwOffloadPreferenceController::class.java)?.setChanged(true)
+            }
+            if (leAudioModeChanged) {
+                use(LeAudioModePreferenceController::class.java)?.apply {
+                    setChanged(true)
+                    setNewMode(pendingLeAudioMode)
+                }
+            }
+        }
+
         adapter?.getProfileProxy(context, a2dpServiceListener, BluetoothProfile.A2DP)
 
         val filter =
@@ -99,6 +138,14 @@ class BluetoothDevelopmentSettingsFragment :
                 addAction(BluetoothA2dp.ACTION_CODEC_CONFIG_CHANGED)
             }
         requireContext().registerReceiver(a2dpReceiver, filter)
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putBoolean(KEY_A2DP_HW_OFFLOAD_CHANGED, a2dpHwOffloadChanged)
+        outState.putBoolean(KEY_LE_AUDIO_HW_OFFLOAD_CHANGED, leAudioHwOffloadChanged)
+        outState.putBoolean(KEY_LE_AUDIO_MODE_CHANGED, leAudioModeChanged)
+        outState.putString(KEY_PENDING_LE_AUDIO_MODE, pendingLeAudioMode)
     }
 
     override fun onDestroy() {
@@ -120,6 +167,11 @@ class BluetoothDevelopmentSettingsFragment :
         use(A2dpHwOffloadPreferenceController::class.java)?.onRebootDialogCanceled()
         use(LeAudioHwOffloadPreferenceController::class.java)?.onRebootDialogCanceled()
         use(LeAudioModePreferenceController::class.java)?.onRebootDialogCanceled()
+
+        a2dpHwOffloadChanged = false
+        leAudioHwOffloadChanged = false
+        leAudioModeChanged = false
+        pendingLeAudioMode = null
     }
 
     override fun onBluetoothCodecChanged() {
@@ -143,6 +195,10 @@ class BluetoothDevelopmentSettingsFragment :
 
     companion object {
         private const val TAG = "BtDevSettingsFragment"
+        private const val KEY_A2DP_HW_OFFLOAD_CHANGED = "a2dp_hw_offload_changed"
+        private const val KEY_LE_AUDIO_HW_OFFLOAD_CHANGED = "le_audio_hw_offload_changed"
+        private const val KEY_LE_AUDIO_MODE_CHANGED = "le_audio_mode_changed"
+        private const val KEY_PENDING_LE_AUDIO_MODE = "pending_le_audio_mode"
 
         private fun buildPreferenceControllers(
             context: Context,

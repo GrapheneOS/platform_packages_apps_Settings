@@ -106,7 +106,18 @@ public class LeAudioModePreferenceController extends DeveloperOptionsPreferenceC
         RebootDialog.show(mFragment);
         mChanged = true;
         mNewMode = newValue.toString();
+        if (mFragment instanceof BluetoothDevelopmentSettingsFragment fragment) {
+            fragment.setLeAudioModeChanged(true, mNewMode);
+        }
         return false;
+    }
+
+    public void setChanged(boolean changed) {
+        mChanged = changed;
+    }
+
+    public void setNewMode(String newMode) {
+        mNewMode = newMode;
     }
 
     @Override
