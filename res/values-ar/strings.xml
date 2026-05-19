@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"يسمح هذا الإعداد لهذا التطبيق بقراءة كل الملفات وتعديلها وحذفها من هذا الجهاز أو أي وحدات تخزين متصلة. في حال تفعيله، يمكن أن يصل التطبيق إلى الملفات بدون إعلامك بذلك."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"يمكن الوصول إلى كل الملفات"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"التشغيل الآلي للشاشة"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"سيتمكّن هذا التطبيق من الاطّلاع على محتوى شاشة التطبيقات الأخرى والتفاعل معه لمساعدتك في إكمال المهام، حتى عند عمل التطبيقات في الخلفية."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" الاطّلاع على محتوى شاشة التطبيقات التي سمحت بها والتفاعل معه لمساعدتك في إكمال المهام."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏تظهر هنا التطبيقات التي اخترت لها الإذن &lt;strong&gt;السماح دومًا&lt;/strong&gt; في الأذونات. ولا يتم عرض التطبيقات التي سمحت بها &lt;strong&gt;هذه المرّة فقط&lt;/strong&gt; أو غير المسموح بها."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"في حال عدم السماح بميزة \"التفاعل الآلي مع الشاشة\"، قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع التطبيقات المرتبطة بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"عند إزالة أحد التطبيقات من هذه الشاشة، قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع التطبيقات المرتبطة بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع تطبيق مرتبط بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى، حتى إذا لم يتم السماح له باستخدام ميزة \"التفاعل الآلي مع الشاشة\"."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"السماح للتطبيقات بمساعدتك في إكمال المهام من خلال التفاعل مع محتوى شاشة التطبيقات الأخرى"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"السماح للتطبيقات بالاطّلاع على محتوى الشاشة والتفاعل معه لمساعدتك في إكمال المهام"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"السؤال في كل مرّة"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"السماح دومًا"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"عدم السماح"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"تمت إزالة كل التطبيقات"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"إعدادات المساعد"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"خيارات إضافية"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"إعادة ضبط كل التطبيقات"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"مسموح باستخدامه دومًا"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"التطبيقات غير المسموح لها"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"التشغيل الآلي لتطبيق \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> مستخدمة خلال <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"إعداد"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"التطبيقات الأخرى المضمّنة في الاستخدام"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{هناك تطبيق واحد مسموح له باستخدام بيانات الجوّال بدون حدود عندما تكون ميزة \"توفير البيانات\" مفعَّلة}zero{هناك # تطبيق مسموح له باستخدام بيانات الجوّال بدون حدود عندما تكون ميزة \"توفير البيانات\" مفعَّلة}two{هناك تطبيقان مسموح لهما باستخدام بيانات الجوّال بدون حدود عندما تكون ميزة \"توفير البيانات\" مفعَّلة}few{هناك # تطبيقات مسموح لها باستخدام بيانات الجوّال بدون حدود عندما تكون ميزة \"توفير البيانات\" مفعَّلة}many{هناك # تطبيقًا مسموحًا له باستخدام بيانات الجوّال بدون حدود عندما تكون ميزة \"توفير البيانات\" مفعَّلة}other{هناك # تطبيق مسموح له باستخدام بيانات الجوّال بدون حدود عندما تكون ميزة \"توفير البيانات\" مفعَّلة}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{هناك تطبيق واحد مسموح له بالاستخدام غير المحدود للبيانات عندما تكون ميزة \"توفير البيانات\" مفعَّلة}zero{هناك # تطبيق مسموح له بالاستخدام غير المحدود للبيانات عندما تكون ميزة \"توفير البيانات\" مفعَّلة}two{هناك تطبيقان مسموح لهما بالاستخدام غير المحدود للبيانات عندما تكون ميزة \"توفير البيانات\" مفعَّلة}few{هناك # تطبيقات مسموح لها بالاستخدام غير المحدود للبيانات عندما تكون ميزة \"توفير البيانات\" مفعَّلة}many{هناك # تطبيقًا مسموح له بالاستخدام غير المحدود للبيانات عندما تكون ميزة \"توفير البيانات\" مفعَّلة}other{هناك # تطبيق مسموح له بالاستخدام غير المحدود للبيانات عندما تكون ميزة \"توفير البيانات\" مفعَّلة}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"البيانات الأساسية"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"‏بيانات Wi‑Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"‫<xliff:g id="ID_1">^1</xliff:g> ‏<xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"تم التحديث الآن."</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"عرض التفاصيل"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"توفير البيانات"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"الاستخدام غير المحدود لبيانات الجوّال"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"تم إيقاف بيانات الخلفية."</string>
     <string name="data_saver_on" msgid="7848893946018448793">"الميزة مفعَّلة"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"الميزة غير مفعّلة"</string>
@@ -6184,6 +6186,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"قد يختلف تقييم التطبيق من متجر إلى آخر، حسب النهج الذي يتبعه كل متجر."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"فلترة التطبيقات حسب تقييمات المحتوى"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"المدة القصوى لاستخدام التطبيقات"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"السماح بالتطبيق"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"محظور"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"فلاتر محتوى الويب"</string>

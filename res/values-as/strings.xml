@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"এই এপ্‌টোক এই ডিভাইচটোত অথবা অন্য যিকোনো সংযুক্ত ষ্ট’ৰেজৰ ভলিউমসমূহত আটাইবোৰ ফাইল পঢ়িবলৈ, সংশোধন কৰিবলৈ আৰু মচিবলৈ অনুমতি দিয়ক। যদি অনুমতি দিয়ে, আপোনাৰ নিশ্চিত জ্ঞানৰ অবিহনে এপে ফাইলবোৰ এক্সেছ কৰিব পাৰে।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"আটাইবোৰ ফাইল এক্সেছ কৰিব পাৰে"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"স্ক্ৰীনৰ স্বয়ংক্ৰিয়কৰণ"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ এই এপ্‌টোৱে অন্য এপ্‌সমূহৰ স্ক্ৰীনত থকা সমল চোৱাৰ লগতে সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰিব, আনকি এপ্‌সমূহ পৃষ্ঠভূমিত থকাৰ সময়তো।"</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ <xliff:g id="ID_1">%1$s</xliff:g>এ আপুনি অনুমতি দিয়া এপ্‌সমূহৰ স্ক্ৰীনত থকা সমল চাব পাৰে আৰু সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰে।"</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"আপুনি অনুমতিত &lt;strong&gt;সদায় অনুমতি দিয়ক&lt;/strong&gt; বাছনি কৰা এপ্‌সমূহ ইয়াত দেখুওৱা হয়। আপুনি &lt;strong&gt;কেৱল এইবাৰ&lt;/strong&gt; অনুমতি দিয়া বা অনুমতি নিদিয়া এপ্‌সমূহ দেখুওৱা নহয়।"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"যদি আপুনি স্ক্ৰীন অট’মেশ্বনৰ অনুমতি নিদিয়ে, <xliff:g id="ID_1">%1$s</xliff:g>এ তথাপি অন্য উপায়েৰে <xliff:g id="ID_2">%1$s</xliff:g>ৰ সৈতে সংযুক্ত এপ্‌সমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰিব।"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"আপুনি এই স্ক্ৰীনখনত কোনো এপ্‌ আঁতৰালে, <xliff:g id="ID_1">%1$s</xliff:g>এ তথাপি অন্য উপায়েৰে <xliff:g id="ID_2">%1$s</xliff:g>ৰ সৈতে সংযুক্ত এপ্‌সমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰিব।"</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"আপুনি স্ক্ৰীনৰ অট’মেশ্বনৰ বাবে অনুমতি নিদিলেও <xliff:g id="ID_1">%1$s</xliff:g>এ তথাপি অন্য উপায়েৰে <xliff:g id="ID_2">%1$s</xliff:g>ৰ সৈতে সংযুক্ত কোনো এপ্‌ৰ সৈতে ভাব-বিনিময় কৰিব পাৰিব।"</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"এপ্‌সমূহক অন্য এপৰ স্ক্ৰীনত থকা সমলৰ সৈতে ভাব-বিনিময় কৰি আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ দিয়ক"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ এপ্‌সমূহক স্ক্ৰীনৰ সমল চাবলৈ দিয়াৰ লগতে সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিবলৈ দিয়ক"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"প্ৰতিবাৰতে সোধক"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"সদায়ৰ বাবে অনুমোদন"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"অনুমতি নিদিব"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"আটাইবোৰ এপ্‌ আঁতৰোৱা হৈছে"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistantৰ ছেটিং"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"অধিক বিকল্প"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"আটাইবোৰ এপ্‌ ৰিছেট কৰক"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"সদায় অনুমতি দিয়া হৈছে"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"অনুমতি দিয়া হোৱা নাই"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> অট’মেট কৰি থকা হৈছে"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> ব্যৱহৃত <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"কনফিগাৰ"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"ডেটা ব্যৱহাৰ কৰা অইন এপ্‌সমূহ"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে ১ টা এপক বাধা-নিষেধহীন ম’বাইল ডেটা ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়া হয়}one{ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে # টা এপক বাধা-নিষেধহীন ম’বাইল ডেটা ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়া হয়}other{ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে # টা এপক বাধা-নিষেধহীন ম’বাইল ডেটা ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়া হয়}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে ১ টা এপক অসীমিত ডেটা ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়া হয়}one{ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে # টা এপক অসীমিত ডেটা ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়া হয়}other{ডেটা সঞ্চয়কাৰী অন হৈ থাকিলে # টা এপক অসীমিত ডেটা ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়া হয়}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"প্ৰাথমিক ডেটা"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"ৱাই-ফাই ডেটা"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"এই মাত্ৰ আপডে’ট কৰা হ’ল"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"সবিশেষ চাওক"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ডেটা সঞ্চয়কাৰী"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"বাধা-নিষেধহীন ম’বাইল ডেটা"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"পটভুমিৰ ডেটা অফ কৰা হৈছে"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"অন আছে"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"অফ আছে"</string>
@@ -6180,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"প্ৰতিটো ষ্ট’ৰে সমলক ভিন্ন ধৰণে মূল্যায়ন কৰে। এটা এপৰ মূল্যাংকন ষ্ট’ৰ অনুসৰি ভিন্ন হ’ব পাৰে।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"সমলৰ মূল্যাংকন অনুসৰি এপ্‌সমূহ ফিল্টাৰ কৰক"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"এপৰ সীমা"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"এপ্‌টোক অনুমতি দিয়ক"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"অৱৰোধিত"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ৱেব সমলৰ ফিল্টাৰ"</string>

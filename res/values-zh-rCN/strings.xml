@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"跳过"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"您添加的面孔数量已达到上限"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"无法再添加面孔"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"首先，请确保设备已联网，以便下载所需的更新。您也可以稍后在“设置”中进行设置。"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"重试"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"未完成注册"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"确定"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"面孔注册操作超时，请重试。"</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"不允许更改位置信息时区检测"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"如果您的设备位置信息可用，系统可能会用来设定时区"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"通知"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"常规"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"在时间自动更改时接收通知"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"时区调整"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"时区自动更新时，收到通知"</string>
@@ -4462,10 +4459,10 @@
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"使用您信任的计算机、平板电脑或手机。"</string>
     <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"在另一部设备上，前往下一个界面中显示的网址。"</string>
     <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"使用此设备扫描另一部设备上显示的二维码。"</string>
-    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"检查两个屏幕上的信息是否相同。"</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"检查两部设备上显示的信息是否相同。"</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"我准备好了"</string>
     <string name="abt_verify_step2_title" msgid="4720092395808221954">"在另一部设备上访问此网址"</string>
-    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"使用另一部设备扫描此二维码或输入以下网址。按照说明操作，然后返回此处继续。"</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"使用另一部设备扫描此二维码，或在另一部设备上输入下面的网址。按照说明操作，然后返回此处继续。"</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"请检查您访问的网址是否正确"</string>
     <string name="abt_verify_step3_title" msgid="8416263387112336330">"扫描另一部设备上的二维码"</string>
     <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"此操作会将您设备的唯一信息（即标识符）发送给另一部设备进行验证。"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"允许此应用读取、修改和删除此设备或任何已连接的存储设备上的所有文件。如果您授予该权限，应用无需明确通知您即可访问文件。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以访问所有文件"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"屏幕自动化"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"此应用将能查看其他应用的界面内容并与之互动，帮助您完成各种任务，即使这些应用在后台运行也无妨。"</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"“<xliff:g id="ID_1">%1$s</xliff:g>”可以查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"此处会显示您在权限中选择&lt;strong&gt;始终允许&lt;/strong&gt;的应用。您选择&lt;strong&gt;仅限这一次&lt;/strong&gt;或不允许的应用不会显示。"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"即使您不允许屏幕自动化操作，“<xliff:g id="ID_1">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"即使您在此屏幕中移除某个应用，“<xliff:g id="ID_1">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"即使您不允许“<xliff:g id="ID_1">%1$s</xliff:g>”执行屏幕自动化操作，它或许仍能以其他方式与关联到“<xliff:g id="ID_2">%1$s</xliff:g>”的应用互动。"</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"允许应用与其他应用的屏幕内容互动，助您完成任务"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"允许应用查看屏幕内容并与之互动，以帮助您完成任务"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"每次都询问"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"始终允许"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"不允许"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"已移除所有应用"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"助理设置"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"更多选项"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"重置所有应用"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"始终允许"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"不允许"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"自动化“<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>”"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g>期间已使用 <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"配置"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"其他消耗流量的应用"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{开启流量节省模式时不限制 1 个应用的移动数据用量}other{开启流量节省模式时不限制 # 个应用的移动数据用量}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{已允许 1 个应用在开启流量节省模式时无限量使用数据流量}other{已允许 # 个应用在开启流量节省模式时无限量使用数据流量}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"主要数据"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"WLAN 数据"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"刚刚更新"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"查看详情"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"流量节省模式"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"不限制移动数据用量"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"后台数据已关闭"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"已开启"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"已关闭"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"助听设备"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"汽车"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"其他"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"手表"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"网络下载速率限制"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"配置网络带宽入站流量速率限制，此速率限制将应用到提供互联网连接的所有网络中。"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"配置网络下载速率限制"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"不同应用商店对内容的分级标准各不相同。同一应用在不同商店的分级可能存在差异。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"按内容分级过滤应用"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"应用使用时限"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允许应用"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"已屏蔽"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"网络内容过滤器"</string>

@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ಈ ಸಾಧನ ಅಥವಾ ಕನೆಕ್ಟ್ ಮಾಡಿದ ಶೇಖರಣಾ ವಾಲ್ಯೂಮ್‌ಗಳಲ್ಲಿ ಎಲ್ಲಾ ಫೈಲ್‌ಗಳನ್ನು ಓದಲು, ಮಾರ್ಪಡಿಸಲು ಮತ್ತು ಅಳಿಸಲು ಈ ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ. ಅನುಮತಿಸಿದರೆ, ಬಳಕೆದಾರರ ಪೂರ್ವಾನುಮತಿ ಇಲ್ಲದೆ ಆ್ಯಪ್‌ಗಳು ಫೈಲ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಬಹುದು."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ಎಲ್ಲಾ ಫೈಲ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಬಹುದು"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ಈ ಆ್ಯಪ್‌ಗೆ ಇತರ ಆ್ಯಪ್‌ಗಳು ಹಿನ್ನೆಲೆಯಲ್ಲಿರುವಾಗಲೂ ಸಹ ಅವುಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ಅನುಮತಿಗಳಲ್ಲಿ ನೀವು &lt;strong&gt;ಯಾವಾಗಲೂ ಅನುಮತಿಸಿ&lt;/strong&gt; ಎಂಬುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಇಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ. ನೀವು &lt;strong&gt;ಈ ಬಾರಿ ಮಾತ್ರ&lt;/strong&gt; ಎಂಬುದಾಗಿ ಅನುಮತಿಸಿದ ಅಥವಾ ಅನುಮತಿಸದ ಆ್ಯಪ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"ನೀವು ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಅನ್ನು ಅನುಮತಿಸದಿದ್ದರೆ, <xliff:g id="ID_2">%1$s</xliff:g> ಗೆ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ಗಳ ಜೊತೆ ಇತರ ವಿಧಾನಗಳಲ್ಲಿ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಆಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ಈ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೀವು ಆ್ಯಪ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿದಾಗ, <xliff:g id="ID_2">%1$s</xliff:g> ಗೆ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ಗಳ ಜೊತೆ ಇತರ ವಿಧಾನಗಳಲ್ಲಿ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಆಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"ನೀವು ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್‌ಗೆ ಅನುಮತಿಸದಿದ್ದರೂ ಸಹ, <xliff:g id="ID_2">%1$s</xliff:g> ಗೆ ಇತರ ರೀತಿಯಲ್ಲಿ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ನೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಈಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ಇತರ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್‌ನೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸುವ ಮೂಲಕ ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ಪ್ರತಿ ಬಾರಿ ಕೇಳಿ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ಯಾವಾಗಲೂ ಅನುಮತಿಸಿ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ಅನುಮತಿಸಬೇಡಿ"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ಅಸಿಸ್ಟೆಂಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ರೀಸೆಟ್ ಮಾಡಿ"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ಯಾವಾಗಲೂ ಅನುಮತಿಸಲಾಗಿದೆ"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ಅನ್ನು ಸ್ವಯಂಚಾಲಿತಗೊಳಿಸಲಾಗುತ್ತಿದೆ"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> ಅವಧಿಯಲ್ಲಿ <xliff:g id="ID_1">%1$s</xliff:g> ಬಳಸಲಾಗಿದೆ"</string>
     <string name="configure" msgid="1499586749829665889">"ಕಾನ್ಫಿಗರ್ ಮಾಡು"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಬಳಕೆಯಲ್ಲಿ ಸೇರಿಸಲಾಗಿದೆ"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{ಡೇಟಾ ಉಳಿಸುವಿಕೆ ಆನ್ ಆಗಿರುವಾಗ ಅನಿಯಂತ್ರಿತ ಮೊಬೈಲ್ ಡೇಟಾವನ್ನು ಬಳಸಲು 1 ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಲಾಗಿದೆ}one{ಡೇಟಾ ಉಳಿಸುವಿಕೆ ಆನ್ ಆಗಿರುವಾಗ ಅನಿಯಂತ್ರಿತ ಮೊಬೈಲ್ ಡೇಟಾವನ್ನು ಬಳಸಲು # ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಲಾಗಿದೆ}other{ಡೇಟಾ ಉಳಿಸುವಿಕೆ ಆನ್ ಆಗಿರುವಾಗ ಅನಿಯಂತ್ರಿತ ಮೊಬೈಲ್ ಡೇಟಾವನ್ನು ಬಳಸಲು # ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಲಾಗಿದೆ}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{ಡೇಟಾ ಉಳಿಸುವಿಕೆ ಆನ್ ಆಗಿರುವಾಗ ಅನಿರ್ಬಂಧಿತ ಡೇಟಾವನ್ನು ಬಳಸಲು 1 ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಲಾಗಿದೆ}one{ಡೇಟಾ ಉಳಿಸುವಿಕೆ ಆನ್ ಆಗಿರುವಾಗ ಅನಿರ್ಬಂಧಿತ ಡೇಟಾವನ್ನು ಬಳಸಲು # ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಲಾಗಿದೆ}other{ಡೇಟಾ ಉಳಿಸುವಿಕೆ ಆನ್ ಆಗಿರುವಾಗ ಅನಿರ್ಬಂಧಿತ ಡೇಟಾವನ್ನು ಬಳಸಲು # ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಲಾಗಿದೆ}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"ಪ್ರಾಥಮಿಕ ಡೇಟಾ"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"ವೈ-ಫೈ ಡೇಟಾ"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ಇದೀಗ ನವೀಕರಿಸಲಾಗಿದೆ"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ಡೇಟಾ ಸೇವರ್"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"ಅನಿಯಂತ್ರಿತ ಮೊಬೈಲ್ ಡೇಟಾ"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"ಹಿನ್ನೆಲೆ ಡೇಟಾವನ್ನು ಆಫ್ ಮಾಡಲಾಗಿದೆ"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ಆನ್"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ಆಫ್"</string>
@@ -6181,6 +6183,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ಪ್ರತಿಯೊಂದು ಸ್ಟೋರ್, ಕಂಟೆಂಟ್ ಅನ್ನು ವಿಭಿನ್ನವಾಗಿ ರೇಟ್ ಮಾಡುತ್ತದೆ. ಆ್ಯಪ್‌ನ ರೇಟಿಂಗ್ ಸ್ಟೋರ್‌ಗಳಲ್ಲಿ ಬೇರೆ ಬೇರೆ ಇರಬಹುದು."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ಕಂಟೆಂಟ್ ರೇಟಿಂಗ್‌ಗಳ ಪ್ರಕಾರ ಆ್ಯಪ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ಆ್ಯಪ್ ಮಿತಿಗಳು"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ವೆಬ್ ಕಂಟೆಂಟ್ ಫಿಲ್ಟರ್‌ಗಳು"</string>

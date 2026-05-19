@@ -4452,7 +4452,7 @@
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Keď je zavádzací program systému uzamknutý, v tomto zariadení sa dajú inštalovať iba oficiálne overené zostavy Androidu."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Keď je zavádzací program systému odomknutý, v tomto zariadení sa dajú inštalovať neoficiálne a potenciálne nebezpečné zostavy. Ak ho chcete uzamknúť, postupujte podľa pokynov výrobcu zariadenia."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Overenie pomocou iného zariadenia"</string>
-    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Haš overeného zapnutia"</string>
+    <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Haš spustenia s overením"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pravosť verzie Androidu si môžete overiť pomocou dôveryhodného druhého zariadenia."</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Čo budete potrebovať"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Ďalšie zariadenie s prehliadačom"</string>
@@ -4476,7 +4476,7 @@
     <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Certifikát overenia sa nepodarilo overiť."</string>
     <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Nepodarilo sa načítať informácie zo siete. Skontrolujte internetové pripojenie a skúste to znova."</string>
     <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Server vrátil neočakávanú odpoveď. Skúste to neskôr."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Nepodarilo sa haš overeného zapnutia pre toto zariadenie. Požiadajte o pomoc výrobcu zariadenia."</string>
+    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Haš spustenia s overením pre toto zariadenie sa nepodarilo získať. Požiadajte o pomoc výrobcu zariadenia."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Tento pracovný profil spravuje aplikácia:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Spravované aplikáciou <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Predvolené otváranie"</string>
@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Povoľte tejto aplikácii čítať, upravovať a odstraňovať všetky súbory v tomto zariadení alebo akýchkoľvek pripojených úložiskách. Po udelení tohto povolenia bude môcť aplikácia používať súbory bez vášho vedomia."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Má prístup k všetkým súborom"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizácia obrazovky"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Táto aplikácia bude môcť čítať obsah obrazovky iných aplikácií a interagovať s ním, aby vám pomáhala dokončovať úlohy, a to aj vtedy, keď budú dané aplikácie spustené na pozadí."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> môže čítať obsah obrazovky aplikácií, ktorým ste povolili pomáhať vám dokončovať úlohy, a interagovať s ním."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Tu sa zobrazujú aplikácie, pre ktoré ste v povoleniach vybrali &lt;strong&gt;Vždy povoliť&lt;/strong&gt;. Aplikácie, pre ktoré ste povolili &lt;strong&gt;Iba tentoraz&lt;/strong&gt; alebo ktoré ste nepovolili, sa nezobrazujú."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Ak nepovolíte automatizáciu obrazovky, <xliff:g id="ID_1">%1$s</xliff:g> bude môcť aj tak s aplikáciami pripojenými k aplikácii <xliff:g id="ID_2">%1$s</xliff:g> interagovať inými spôsobmi."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Keď odstránite aplikáciu na tejto obrazovke, <xliff:g id="ID_1">%1$s</xliff:g> bude môcť aj tak s aplikáciami pripojenými k aplikácii <xliff:g id="ID_2">%1$s</xliff:g> interagovať inými spôsobmi."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Aplikácia <xliff:g id="ID_1">%1$s</xliff:g> bude môcť aj tak s aplikáciou pripojenou k aplikácii <xliff:g id="ID_2">%1$s</xliff:g> interagovať inými spôsobmi, a to aj vtedy, keď pre ňu nepovolíte automatizáciu obrazovky."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Povoľte aplikáciám pomáhať vám dokončovať úlohy interakciou s obsahom obrazovky iných aplikácií"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Povoľte aplikáciám čítať obsah obrazovky a interagovať s ním, aby vám pomáhali dokončovať úlohy"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vždy sa opýtať"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Vždy povoliť"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nepovoliť"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Všetky aplikácie boli odstránené"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Nastavenia Asistenta"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Ďalšie možnosti"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Resetovať všetky aplikácie"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Vždy povolená"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nepovolené"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatizuje sa aplikácia <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> spotreba <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Konfigurovať"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Iné aplikácie zahrnuté v prehľade spotreby dát"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{1 aplikácia má povolené používať neobmedzené mobilné dáta, keď je zapnutý šetrič dát}few{# aplikácie majú povolené používať neobmedzené mobilné dáta, keď je zapnutý šetrič dát}many{# apps allowed to use unrestricted mobile data when Data Saver is on}other{# aplikácií má povolené používať neobmedzené mobilné dáta, keď je zapnutý šetrič dát}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 aplikácia má povolené používať neobmedzené dáta, keď je zapnutý šetrič dát}few{# aplikácie majú povolené používať neobmedzené dáta, keď je zapnutý šetrič dát}many{# apps allowed to use unrestricted data when Data Saver is on}other{# aplikácií má povolených používať neobmedzené dáta, keď je zapnutý šetrič dát}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Primárne dáta"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Dáta Wi‑Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Práve aktualizované"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Zobraziť podrobnosti"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Šetrič dát"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Neobmedzené mobilné dáta"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Dáta na pozadí sú vypnuté"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Zapnutý"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Vypnutý"</string>
@@ -6182,6 +6184,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Každý obchod hodnotí obsah inak. Hodnotenie aplikácie sa môže v rôznych obchodoch líšiť."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrovanie aplikácií podľa hodnotení obsahu"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limity aplikácií"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Povoliť aplikáciu"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokovaná"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtre webového obsahu"</string>

@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ਇਸ ਐਪ ਨੂੰ ਇਸ ਡੀਵਾਈਸ ਜਾਂ ਇਸ ਨਾਲ ਕਨੈਕਟ ਕਿਸੇ ਵੀ ਸਟੋਰੇਜ ਭਾਗ ਦੀਆਂ ਸਾਰੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਪੜ੍ਹਨ, ਸੋਧਣ ਅਤੇ ਮਿਟਾਉਣ ਦੀ ਆਗਿਆ ਦਿਓ। ਜੇ ਇਜਾਜ਼ਤ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਐਪ ਤੁਹਾਨੂੰ ਸੂਚਿਤ ਕੀਤੇ ਬਿਨਾਂ ਫ਼ਾਈਲਾਂ ਤੱਕ ਪਹੁੰਚ ਕਰ ਸਕਦੀ ਹੈ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ਇਹ ਸਾਰੀਆਂ ਫ਼ਾਈਲਾਂ ਤੱਕ ਪਹੁੰਚ ਕਰ ਸਕਦੀ ਹੈ"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"ਇਹ ਐਪ ਕਾਰਜਾਂ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਹੋਰ ਐਪਾਂ ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖ ਸਕੇਗੀ ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਸਕੇਗੀ, ਭਾਵੇਂ ਐਪਾਂ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਹੋਣ।"</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> ਉਨ੍ਹਾਂ ਐਪਾਂ ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖ ਸਕਦੀ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਸਕਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ ਕਾਰਜਾਂ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਆਗਿਆ ਦਿੱਤੀ ਹੈ।"</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ਉਹ ਐਪਾਂ ਜਿਨ੍ਹਾਂ ਲਈ ਤੁਸੀਂ ਇਜਾਜ਼ਤਾਂ ਵਿੱਚ &lt;strong&gt;ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ&lt;/strong&gt; ਨੂੰ ਚੁਣਿਆ ਹੈ, ਉਹ ਇੱਥੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ। ਉਹ ਐਪਾਂ ਦਿਖਾਈ ਨਹੀਂ ਦਿੰਦੀਆਂ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ &lt;strong&gt;ਸਿਰਫ਼ ਇਸ ਵਾਰ&lt;/strong&gt; ਆਗਿਆ ਦਿੱਤੀ ਹੈ ਜਾਂ ਆਗਿਆ ਨਹੀਂ ਦਿੱਤੀ ਹੈ।"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"ਜੇ ਤੁਸੀਂ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦੇ, ਤਾਂ <xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਐਪਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਜੋ <xliff:g id="ID_2">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ ਕਨੈਕਟ ਹਨ।"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ਜਦੋਂ ਤੁਸੀਂ ਇਸ ਸਕ੍ਰੀਨ \'ਤੇ ਕਿਸੇ ਐਪ ਨੂੰ ਹਟਾਉਂਦੇ ਹੋ, ਤਾਂ <xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਐਪਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਜੋ <xliff:g id="ID_2">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ ਕਨੈਕਟ ਹਨ।"</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"ਭਾਵੇਂ ਤੁਸੀਂ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਲਈ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦੇ, ਤਾਂ ਵੀ <xliff:g id="ID_1">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਐਪਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਜੋ <xliff:g id="ID_2">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ ਕਨੈਕਟ ਹਨ।"</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ਹੋਰ ਐਪਾਂ ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਕੇ, ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਐਪਾਂ ਨੂੰ ਆਗਿਆ ਦਿਓ"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਐਪਾਂ ਨੂੰ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖਣ ਅਤੇ ਉਸ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿਓ"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ਹਰ ਵਾਰ ਪੁੱਛੋ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਦਿਓ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ਆਗਿਆ ਨਾ ਦਿਓ"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ਸਾਰੀਆਂ ਐਪਾਂ ਹਟਾਈਆਂ ਗਈਆਂ"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ਸੈਟਿੰਗਾਂ"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ਹੋਰ ਵਿਕਲਪ"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"ਸਾਰੀਆਂ ਐਪਾਂ ਨੂੰ ਰੀਸੈੱਟ ਕਰੋ"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ਆਗਿਆ ਨਹੀਂ ਹੈ"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ਨੂੰ ਆਟੋਮੇਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> ਤੱਕ <xliff:g id="ID_1">%1$s</xliff:g> ਵਰਤਿਆ ਗਿਆ"</string>
     <string name="configure" msgid="1499586749829665889">"ਰੂਪ-ਰੇਖਾ ਬਦਲੋ"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"ਵਰਤੋਂ ਵਿੱਚ ਹੋਰ ਐਪਾਂ ਸ਼ਾਮਲ ਹਨ"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ, 1 ਐਪ ਨੂੰ ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਮੋਬਾਈਲ ਡਾਟੇ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਆਗਿਆ ਹੈ}one{ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ, # ਐਪ ਨੂੰ ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਮੋਬਾਈਲ ਡਾਟੇ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਆਗਿਆ ਹੈ}other{ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ, # ਐਪਾਂ ਨੂੰ ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਮੋਬਾਈਲ ਡਾਟੇ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਆਗਿਆ ਹੈ}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ, 1 ਐਪ ਨੂੰ ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਡਾਟੇ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ}one{ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ, # ਐਪ ਨੂੰ ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਡਾਟੇ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ}other{ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੋਣ \'ਤੇ, # ਐਪਾਂ ਨੂੰ ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਡਾਟੇ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"ਮੁੱਖ ਡਾਟਾ"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"ਵਾਈ-ਫਾਈ ਡਾਟਾ"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ਹੁਣੇ ਹੀ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"ਵੇਰਵੇ ਦੇਖੋ"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ਡਾਟਾ ਸੇਵਰ"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"ਅਣ-ਪ੍ਰਤਿਬੰਧਿਤ ਮੋਬਾਈਲ ਡਾਟਾ"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"ਬੈਕਗ੍ਰਾਊਂਡ ਡਾਟਾ ਬੰਦ ਕੀਤਾ ਗਿਆ ਹੈ"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ਚਾਲੂ"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ਬੰਦ"</string>
@@ -6180,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ਹਰੇਕ ਸਟੋਰ ਸਮੱਗਰੀ ਨੂੰ ਵੱਖ-ਵੱਖ ਤਰੀਕਿਆਂ ਨਾਲ ਰੇਟ ਕਰਦਾ ਹੈ। ਐਪ ਦੀ ਰੇਟਿੰਗ ਸਟੋਰਾਂ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਹੋ ਸਕਦੀ ਹੈ।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ਸਮੱਗਰੀ ਰੇਟਿੰਗਾਂ ਮੁਤਾਬਕ ਐਪਾਂ ਨੂੰ ਫਿਲਟਰ ਕਰੋ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ਐਪ ਸਮਾਂ-ਸੀਮਾਵਾਂ"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ਐਪ ਨੂੰ ਆਗਿਆ ਦਿਓ"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ਬਲਾਕ ਹੈ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ਵੈੱਬ ਸਮੱਗਰੀ ਫਿਲਟਰ"</string>

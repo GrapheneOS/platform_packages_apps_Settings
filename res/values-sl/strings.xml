@@ -4462,7 +4462,7 @@
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Preverite, ali so podatki na obeh zaslonih enaki."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Pripravljen/-a sem"</string>
     <string name="abt_verify_step2_title" msgid="4720092395808221954">"V drugi napravi obiščite ta spletni naslov"</string>
-    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Z drugo napravo optično preberite to kodo QR ali spodaj vnesite spletni naslov. Upoštevajte navodila in se nato vrnite sem za nadaljevanje."</string>
+    <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Z drugo napravo optično preberite to kodo QR ali vnesite spodnji spletni naslov. Upoštevajte navodila in se nato vrnite sem za nadaljevanje."</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Preverite, ali ste na pravem spletnem naslovu"</string>
     <string name="abt_verify_step3_title" msgid="8416263387112336330">"Optično preberite kodo QR v drugi napravi"</string>
     <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"S tem se pošljejo enolični podatki naprave, znani kot identifikatorji, ki jih druga naprava preveri."</string>
@@ -4682,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Tej aplikaciji dovolite, da bere, spreminja in briše vse datoteke v tej napravi ali drugih povezanih nosilcih za shranjevanje. Če daste to dovoljenje, bo aplikacija morda dostopala do datotek brez vaše vednosti."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Lahko dostopa do vseh datotek"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Avtomatizacija zaslona"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"Ta aplikacija si bo lahko ogledala vsebino zaslona drugih aplikacij in komunicirala z njo, da vam bo pomagala dokončati opravila, tudi ko so aplikacije v ozadju."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"Aplikacija <xliff:g id="ID_1">%1$s</xliff:g> si lahko ogleda vsebino na zaslonu dovoljenih aplikacij in komunicira z njo, da vam bo pomagala dokončati opravila."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Tukaj so prikazane aplikacije, za katere ste v dovoljenjih izbrali &lt;strong&gt;Vedno dovoli&lt;/strong&gt;. Aplikacije, ki ste jih dovolili &lt;strong&gt;Samo tokrat&lt;/strong&gt; ali jih niste dovolili, niso prikazane."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"Če ne dovolite avtomatizacije zaslona, bo aplikacija <xliff:g id="ID_1">%1$s</xliff:g> morda še vedno lahko na druge načine komunicirala z aplikacijami, ki so povezane s storitvijo <xliff:g id="ID_2">%1$s</xliff:g>."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"Ko na tem zaslonu odstranite aplikacijo, bo aplikacija <xliff:g id="ID_1">%1$s</xliff:g> morda še vedno lahko na druge načine komunicirala z aplikacijami, ki so povezane s storitvijo <xliff:g id="ID_2">%1$s</xliff:g>."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Aplikacija <xliff:g id="ID_1">%1$s</xliff:g> bo morda še vedno lahko na druge načine komunicirala z aplikacijo, ki je povezana s storitvijo <xliff:g id="ID_2">%1$s</xliff:g>, tudi če tega ne dovolite pri avtomatizaciji zaslona."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"Aplikacijam dovolite, da vam pomagajo dokončati opravila z interakcijo z vsebino na zaslonu drugih aplikacij"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"Aplikacijam dovolite, da si ogledajo vsebino na zaslonu in komunicirajo z njo, da vam pomagajo dokončati opravila"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vedno vprašaj"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Vedno dovoli"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ne dovoli"</string>
@@ -4700,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Vse aplikacije so bile odstranjene"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Nastavitve pomočnika"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Več možnosti"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"Ponastavi vse aplikacije"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Vedno dovoljeno"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ni dovoljeno"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Avtomatiziranje aplikacije <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4853,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_1">%1$s</xliff:g> preneseno v obdobju <xliff:g id="ID_2">%2$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Konfiguriranje"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Druge aplikacije, vključene v prikaz porabe"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov v mobilnem omrežju dovoljen 1 aplikaciji.}one{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov v mobilnem omrežju dovoljen # aplikaciji.}two{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov v mobilnem omrežju dovoljen # aplikacijama.}few{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov v mobilnem omrežju dovoljen # aplikacijam.}other{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov v mobilnem omrežju dovoljen # aplikacijam.}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov dovoljen 1 aplikaciji.}one{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov dovoljen # aplikaciji.}two{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov dovoljen # aplikacijama.}few{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov dovoljen # aplikacijam.}other{Ko je vklopljeno varčevanje s podatki, je neomejen prenos podatkov dovoljen # aplikacijam.}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Glavni podatki"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Podatki prek omrežij Wi‑Fi"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4870,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Pravkar posodobljeno"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Ogled podrobnosti"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Varčevanje s podatki"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"Neomejen prenos podatkov v mobilnem omrežju"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Prenos podatkov v ozadju je izklopljen"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Vklopljeno"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Izklopljeno"</string>
@@ -6182,6 +6184,8 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Vsaka trgovina vsebino ocenjuje drugače. Kategorija vsebine aplikacije se lahko razlikuje med trgovinami."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtriranje aplikacij po kategorijah vsebine"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Omejitve uporabe aplikacij"</string>
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Ime"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedavno nameščeno"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dovoli aplikacijo"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokirano"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtri spletne vsebine"</string>

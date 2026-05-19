@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"डिसकनेक्ट करें"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"क्या आप ऐप्लिकेशन को डिसकनेक्ट करना चाहते हैं?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ऐप्लिकेशन अब आपके <xliff:g id="DEVICE_NAME">%2$s</xliff:g> डिवाइस से कनेक्ट नहीं होगा"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"प्रयोग. इससे ऑडियो क्वालिटी बेहतर होगी."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ऑडियो शेयर करने, Auracast, और लो लेटेंसी गेमिंग की सुविधा"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"बैटरी"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"बैटरी चार्ज हो रही है"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> को दूसरे डिवाइस से जोड़ने वाले मोड में रखें और फिर से कनेक्ट करने की कोशिश करें.\n\nअगर यह डिवाइस आस-पास मौजूद नहीं है, तो आपको कुछ भी करने की ज़रूरत नहीं है."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"माउस का कर्सर मूव होने के साथ-साथ स्क्रीन भी मूव हो"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"कर्सर को स्क्रीन के बीच में रखने पर स्क्रीन मूव हो"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"कर्सर जब स्क्रीन के किनारों को टच करे, तब स्क्रीन मूव हो"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"फ़ुल-स्क्रीन में ज़ूम करने की सुविधा इस्तेमाल करते समय, माउस का कर्सर मूव करने के साथ-साथ स्क्रीन को भी लगातार मूव करें"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"फ़ुल-स्क्रीन में ज़ूम करने की सुविधा इस्तेमाल करते समय, माउस का कर्सर स्क्रीन के बीच में रखकर स्क्रीन को मूव करें"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"फ़ुल-स्क्रीन में ज़ूम करने की सुविधा इस्तेमाल करते समय, कर्सर जब स्क्रीन के किनारों को छुए, तब स्क्रीन को मूव करें"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"टाइप किए जा रहे टेक्स्ट को ज़ूम करें"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"ज़ूम करने की सुविधा, टेक्स्ट टाइप किए जाने पर उसे बड़ा करके दिखाती है"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"जहां कीबोर्ड हो, वहां ज़ूम इन हो"</string>
@@ -2504,7 +2501,7 @@
     <string name="accessibility_text_reading_confirm_dialog_title" msgid="2865331351355690389">"क्या आपको डिसप्ले के साइज़ और टेक्स्ट को रीसेट करना है?"</string>
     <string name="accessibility_text_reading_confirm_dialog_reset_button" msgid="8215800137850243736">"रीसेट करें"</string>
     <string name="accessibility_text_reading_conversation_message_1" msgid="7883952203831957831">"वीकेंड का कोई प्लान है?"</string>
-    <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"बीच पर जा रहे हैं. क्या आपको भी चलना है?"</string>
+    <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"बीच पर जाने का प्लान है. चलना है?"</string>
     <string name="accessibility_screen_option" msgid="8465307075278878145">"विकल्प"</string>
     <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"स्क्रीन पर ज़ूम इन करें"</string>
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"ज़ूम करने के लिए तीन बार टैप करें"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"मिटाएं"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"नाम बदलें"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"मिटाएं"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"क्या \"<xliff:g id="MODE">%1$s</xliff:g>\" को मिटाना है?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"बदलाव करें"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"शेड्यूल"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"शेड्यूल"</string>
@@ -4682,14 +4678,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"इस ऐप्लिकेशन को अनुमति दें कि इस डिवाइस और इससे जुड़े स्टोरेज में मौजूद सभी फ़ाइलों को पढ़ सके, उनमें बदलाव कर सके, और उन्हें मिटा सके. अनुमति दिए जाने पर, यह ऐप्लिकेशन आपको सूचना दिए बिना उन फ़ाइलों को ऐक्सेस कर सकता है."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सभी फ़ाइलें ऐक्सेस कर सकते हैं"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रीन ऑटोमेशन"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"यह ऐप्लिकेशन, अन्य ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख पाएगा और उससे इंटरैक्ट कर पाएगा, ताकि आपको टास्क पूरे करने में मदद मिल सके. ऐसा तब भी होगा, जब ऐप्लिकेशन बैकग्राउंड में चल रहे हों."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g>, उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख सकता है और उससे इंटरैक्ट कर सकता है जिन्हें आपने टास्क पूरा करने में मदद करने की अनुमति दी है."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"जिन ऐप्लिकेशन के लिए आपने अनुमतियों में &lt;strong&gt;हमेशा के लिए अनुमति दें&lt;/strong&gt; को चुना है वे यहां दिखते हैं. जिन ऐप्लिकेशन के लिए आपने &lt;strong&gt;सिर्फ़ इस बार अनुमति दें&lt;/strong&gt; को चुना है या अनुमति नहीं दी है वे नहीं दिखते."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"स्क्रीन ऑटोमेशन की अनुमति नहीं मिलने के बाद भी, <xliff:g id="ID_1">%1$s</xliff:g> उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"इस स्क्रीन से किसी ऐप्लिकेशन को हटाने पर, <xliff:g id="ID_1">%1$s</xliff:g> अब भी उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"भले ही, आपने स्क्रीन ऑटोमेशन की अनुमति न दी हो, फिर भी <xliff:g id="ID_1">%1$s</xliff:g> उस ऐप्लिकेशन के साथ अन्य तरीकों से इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से कनेक्ट है."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ऐप्लिकेशन को अन्य ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट के साथ इंटरैक्ट करके, टास्क पूरे करने में आपकी मदद करने की अनुमति दें"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"ऐप्लिकेशन को स्क्रीन पर मौजूद कॉन्टेंट देखने और उससे इंटरैक्ट करने की अनुमति दें. इससे आपको टास्क पूरे करने में मदद मिलेगी"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"हर बार पूछें"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"हमेशा के लिए अनुमति दें"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमति न दें"</string>
@@ -4700,7 +4696,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"सभी ऐप्लिकेशन हटाए गए"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant की सेटिंग"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ज़्यादा विकल्प"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"सभी ऐप्लिकेशन रीसेट करें"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"हमेशा इस्तेमाल करने की अनुमति है"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति नहीं है"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> को ऑटोमेट किया जा रहा है"</string>
@@ -4853,7 +4850,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> तक <xliff:g id="ID_1">%1$s</xliff:g> का इस्तेमाल किया गया"</string>
     <string name="configure" msgid="1499586749829665889">"कॉन्फ़िगर करें"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"उपयोग में शामिल अन्य ऐप्लिकेशन"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{डेटा बचाने की सेटिंग चालू होने पर, सिर्फ़ 1 ऐप्लिकेशन बिना पाबंदी वाला मोबाइल डेटा प्लान इस्तेमाल कर सकता है}one{डेटा बचाने की सेटिंग चालू होने पर, सिर्फ़ # ऐप्लिकेशन बिना पाबंदी वाला मोबाइल डेटा प्लान इस्तेमाल कर सकता है}other{डेटा बचाने की सेटिंग चालू होने पर, सिर्फ़ # ऐप्लिकेशन बिना पाबंदी वाला मोबाइल डेटा प्लान इस्तेमाल कर सकते हैं}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{डेटा बचाने की सेटिंग चालू होने पर 1 ऐप्लिकेशन, बिना पाबंदी के डेटा इस्तेमाल कर सकता है}one{डेटा बचाने की सेटिंग चालू होने पर # ऐप्लिकेशन, बिना पाबंदी के डेटा इस्तेमाल कर सकता है}other{डेटा बचाने की सेटिंग चालू होने पर # ऐप्लिकेशन, बिना पाबंदी के डेटा इस्तेमाल कर सकते हैं}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"प्राइमरी डेटा"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"वाई-फ़ाई डेटा"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4870,7 +4867,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"अभी-अभी अपडेट किया गया"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"जानकारी देखें"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"डेटा बचाने की सेटिंग"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"बिना पाबंदी वाला मोबाइल डेटा प्लान"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"बैकग्राउंड डेटा बंद है"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"चालू"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"बंद है"</string>
@@ -6180,6 +6178,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हर स्टोर, कॉन्टेंट को अलग-अलग तरीके से रेट करता है. किसी ऐप्लिकेशन की रेटिंग, सभी स्टोर पर अलग-अलग हो सकती है."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कॉन्टेंट रेटिंग के हिसाब से ऐप्लिकेशन फ़िल्टर करें"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ऐप्लिकेशन इस्तेमाल करने की सीमाएं"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ऐप्लिकेशन को अनुमति दें"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ब्लॉक किया गया"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कॉन्टेंट के लिए फ़िल्टर"</string>

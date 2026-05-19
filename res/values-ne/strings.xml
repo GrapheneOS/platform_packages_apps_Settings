@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"स्किप गर्नुहोस्"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"तपाईंले थप्न मिल्ने अधिकतम सङ्ख्या बराबरका अनुहारहरू थप्नुभएको छ"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"थप अनुहारहरू थप्न सकिँदैन"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"सुरु गर्न आवश्यक अपडेट डाउनलोड गर्नका निम्ति तपाईंको डिभाइस इन्टरनेटमा कनेक्ट गरिएको छ भन्ने कुरा सुनिश्चित गर्नुहोस्। तपाईं पछि सेटिङमा गएर पनि यसलाई सेटअप गर्न सक्नुहुन्छ।"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"फेरि प्रयास गर्नुहोस्"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"दर्ता गर्न सकिएन"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"ठिक छ"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"अनुहार दर्ता गर्ने समय सीमा सकियो। फेरि प्रयास गर्नुहोस्।"</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"स्थानको प्रामाणिक समय पत्ता लगाउने सुविधासम्बन्धी सेटिङ परिवर्तन गर्न पाइँदैन"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"तपाईंको डिभाइसको लोकेसन उपलब्ध भएका खण्डमा यसलाई तपाईंको प्रामाणिक समय सेट गर्न प्रयोग गरिन सक्छ"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"नोटिफिकेसनहरू"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"सामान्य"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"तपाईंको समय स्वतः परिवर्तन हुँदा नोटिफिकेसन प्राप्त गर्नुहोस्"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"प्रामाणिक समयमा भएको परिवर्तन"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"तपाईंको प्रामाणिक समय स्वतः अपडेट हुँदा नोटिफिकेसन प्राप्त गर्नुहोस्"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"यो एपलाई यो डिभाइस वा जोडिएको कुनै भण्डारणमा रहेका सबै फाइलहरू पढ्ने, परिमार्जन गर्ने तथा मेट्ने अनुमति दिनुहोस्। अनुमति दिइएका खण्डमा यो एपले तपाईंको स्पष्ट अनुमतिविनै फाइलहरू एक्सेस गर्नसक्छ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सबै फाइलहरूमाथि पहुँच राख्न सक्छ।"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रिन अटोमेसन"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"यो एपले तपाईंलाई कार्यहरू पूरा गर्न सघाउन अन्य एपहरू ब्याकग्राउन्डमा चलिरहेका बेला पनि ती एपको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g> ले तपाईंलाई कार्यहरू पूरा गर्न सघाउन तपाईंले अनुमति दिनुभएका एपहरूको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छ।"</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"तपाईंले \"अनुमतिहरू\" मा &lt;strong&gt;सधैँ अनुमति दिनुहोस्&lt;/strong&gt; भनी छनौट गरेका एपहरू यहाँ देखाइन्छन्। तपाईंले &lt;strong&gt;यो पटक मात्र&lt;/strong&gt; अनुमति दिएका वा अनुमति नदिएका एपहरू देखाइँदैनन्।"</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"तपाईंले स्क्रिन अटोमेसन प्रयोग गर्ने अनुमति दिनुभएन भने <xliff:g id="ID_1">%1$s</xliff:g> ले अझै पनि <xliff:g id="ID_2">%1$s</xliff:g> सँग अन्य तरिकाले कनेक्ट गरिएका एपहरूसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"तपाईंले यो स्क्रिनमा कुनै एप हटाउनुभयो भने <xliff:g id="ID_1">%1$s</xliff:g> ले अझै पनि <xliff:g id="ID_2">%1$s</xliff:g> सँग अन्य तरिकाले कनेक्ट गरिएका एपहरूसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"तपाईंले <xliff:g id="ID_1">%1$s</xliff:g> लाई स्क्रिन अटोमेसन प्रयोग गर्ने अनुमति नदिए पनि यसले <xliff:g id="ID_2">%1$s</xliff:g> सँग कनेक्ट गरिएको एपसँग अन्य तरिकाले अन्तर्क्रिया गर्न सक्ने छ।"</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"एपहरूलाई अन्य एपको स्क्रिनमा भएको सामग्रीसँग अन्तर्क्रिया गरेर तपाईंलाई कार्यहरू पूरा गर्न मद्दत गर्ने अनुमति दिनुहोस्"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"एपहरूलाई तपाईंलाई कार्यहरू पूरा गर्न सघाउन स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्ने अनुमति दिनुहोस्"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"प्रत्येक पटक सोध्नुहोस्"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"सधैँ अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमति नदिनुहोस्"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"सबै एपहरू हटाइएका छन्"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"एसिस्टेन्टका सेटिङ"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"थप विकल्पहरू"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"सबै एपहरू रिसेट गर्नुहोस्"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"सधैँ अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति दिइएको छैन"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> अटोमेट गरिँदै छ"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"<xliff:g id="ID_2">%2$s</xliff:g> सम्म <xliff:g id="ID_1">%1$s</xliff:g> प्रयोग गरियो"</string>
     <string name="configure" msgid="1499586749829665889">"कन्फिगर गर्नुहोस्"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"प्रयोगमा समावेश गरिएका अन्य एपहरू"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{एउटा एपलाई डेटा सेभर अन हुँदा पनि असीमित मोबाइल डेटा प्रयोग गर्ने अनुमति दिइएको छ}other{# वटा एपहरूलाई डेटा सेभर अन हुँदा पनि असीमित मोबाइल डेटा प्रयोग गर्ने अनुमति दिइएको छ}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{एउटा एपलाई डेटा सेभर अन हुँदा पनि असीमित डेटा प्रयोग गर्ने अनुमति दिइएको छ}other{# वटा एपलाई डेटा सेभर अन हुँदा पनि असीमित डेटा प्रयोग गर्ने अनुमति दिइएको छ}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"प्राथमिक डेटा"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi डेटा"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"अहिले भर्खरै अद्यावधिक गरिएको"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"विवरणहरू हेर्नुहोस्"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"डेटा सेभर"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"असीमित मोबाइल डेटा"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"ब्याकग्राउन्डको डेटा निष्क्रिय पारिएको छ"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"अन गर्नुहोस्"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"अफ छ"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"हियरिङ डिभाइस"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"कार"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"अन्य"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"स्मार्ट वाच"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"इन्टरनेटबाट सामग्री डाउनलोड गर्ने स्पिडको सीमा"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"इन्टरनेटबाट सामग्री डाउनलोड गर्ने स्पिडको सीमा तोक्नुहोस्। इन्टरनेट सेवा प्रदान गर्ने जुनसुकै सेवाहरूमा यस्तो सीमा तोक्न सकिन्छ।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"इन्टरनेटबाट सामग्री डाउनलोड गर्ने स्पिडको सीमा तोक्नुहोस्"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हरेक स्टोरले कन्टेन्टको रेटिङ फरक तरिकाले गर्छ। विभिन्न स्टोरहरूले कुनै एपको रेटिङ फरक तरिकाले गर्न सक्छन्।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कन्टेन्टका रेटिङअनुसार एपहरू फिल्टर गर्नुहोस्"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"एप चलाउने सीमाहरू"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"एपलाई अनुमति दिनुहोस्"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ब्लक गरिएको"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कन्टेन्टसम्बन्धी फिल्टरहरू"</string>

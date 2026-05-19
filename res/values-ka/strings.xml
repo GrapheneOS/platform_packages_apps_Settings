@@ -418,10 +418,8 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"გამოტოვება"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"თქვენ უკვე დაამატეთ სახეების მაქსიმალური რაოდენობა"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"მეტი სახის დამატება ვერ ხერხდება"</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_message (8283314385438636331) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_action (6947242364051773015) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"დასაწყებად დარწმუნდით, რომ ინტერნეტთან ხართ დაკავშირებული, რათა საჭირო განახლების ჩამოტვირთვა შეძლოთ. ამის დაყენება მოგვიანებით, პარამეტრებიდანაც შეგიძლიათ."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"ხელახლა ცდა"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"რეგისტრაცია ვერ დასრულდა"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"კარგი"</string>
     <string name="security_settings_face_enroll_error_timeout_dialog_message" msgid="7768349698547951750">"სახის რეგისტრაციის დრო ამოიწურა. ცადეთ ისევ."</string>
@@ -1829,8 +1827,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"მდებარეობის სასაათო სარტყლის განსაზღვრის ცვლილებები არ არის დაშვებული"</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"თუ თქვენი მოწყობილობის მდებარეობა ხელმისაწვდომია, ის შეიძლება გამოყენებულ იქნას თქვენი სასაათო სარტყელის დაყენებისთვის"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"შეტყობინებები"</string>
-    <!-- no translation found for time_zone_notifications_category_title (673306221965428960) -->
-    <skip />
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"ზოგადი"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"მიიღეთ შეტყობინება, როცა თქვენი დრო ავტომატურად შეიცვლება"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"სასაათო სარტყელის შეცვლა"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"მიიღეთ შეტყობინება, როცა თქვენი სასაათო სარტყელი ავტომატურად განახლდება"</string>
@@ -4685,14 +4682,14 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"აპს აძლევს უფლებას, წაიკითხოს, შეცვალოს და წაშალოს ყველა ფაილი ამ მოწყობილობაზე და ნებისმიერ დაკავშირებულ მეხსიერებაზე. ამ უფლების მინიჭების შემთხვევაში, აპს შეიძლება ფაილებზე წვდომა ჰქონდეს ისე, რომ ამის შესახებ არ იცოდეთ."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"შეუძლია ჰქონდეს წვდომა ყველა ფაილზე"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ეკრანის ავტომატიზაცია"</string>
-    <string name="computer_control_automation_sub_heading" msgid="542883453066952146">"ეს აპი შეძლებს სხვა აპების ეკრანის კონტენტის ნახვას და მათთან ინტერაქციას, რათა დაგეხმაროთ ამოცანების შესრულებაში, მაშინაც კი, როცა აპები ფონურ რეჟიმშია."</string>
-    <string name="computer_control_automation_sub_heading_flag_per_app_consent" msgid="2086013777547395674">"<xliff:g id="ID_1">%1$s</xliff:g>-ს შეუძლია ნახოს და დაუკავშირდეს იმ აპების ეკრანის კონტენტს, რომლებსაც ნება დართეთ, დაგეხმაროთ ამოცანების შესრულებაში."</string>
+    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"აპები, რომლებისთვისაც აირჩიეთ &lt;strong&gt;ყოველთვის დაშვება&lt;/strong&gt; ნებართვებში, აქ გამოჩნდება. აპები, რომლებისთვისაც დაუშვით &lt;strong&gt;მხოლოდ ამ ერთხელ&lt;/strong&gt; ან არ დაუშვით, არ გამოჩნდება."</string>
-    <string name="computer_control_automation_footer_summary" msgid="2608444735645972812">"თუ ეკრანის ავტომატიზაციას არ დაუშვებთ, <xliff:g id="ID_1">%1$s</xliff:g> მაინც შეძლებს <xliff:g id="ID_2">%1$s</xliff:g>-თან დაკავშირებულ აპებთან ინტერაქციას სხვა გზებით."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent" msgid="3429755303627713396">"ამ ეკრანზე აპის ამოშლისას <xliff:g id="ID_1">%1$s</xliff:g> მაინც შეძლებს <xliff:g id="ID_2">%1$s</xliff:g>-თან დაკავშირებულ აპებთან ინტერაქციას სხვა გზებით."</string>
+    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <skip />
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g>-მ(ა) შესაძლოა მაინც შეძლოს <xliff:g id="ID_2">%1$s</xliff:g>-თან დაკავშირებულ აპთან ინტერაქცია სხვა გზებით, მაშინაც კი, თუ მას ეკრანის ავტომატიზაციის ნებართვას არ მისცემთ."</string>
-    <string name="computer_control_automation_page_summary" msgid="7372144192754600861">"ნება დართეთ აპებს, დაგეხმაროთ ამოცანების შესრულებაში სხვა აპების ეკრანის კონტენტთან ინტერაქციის გზით"</string>
-    <string name="computer_control_automation_page_summary_flag_per_app_consent" msgid="6590135080063496543">"დართეთ აპებს ეკრანის კონტენტის ნახვისა და მასთან დაკავშირების ნება ამოცანების შესრულებაში დასახმარებლად"</string>
+    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <skip />
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ყოველთვის მკითხეთ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ყოველთვის დაშვება"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"არ დაიშვას"</string>
@@ -4703,7 +4700,8 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ყველა აპი ამოიშალა"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ასისტენტის პარამეტრები"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"სხვა ვარიანტები"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="5153170633905754159">"ყველა აპის საწყის პარამეტრებზე დაბრუნება"</string>
+    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <skip />
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ყოველთვის დაშვებული"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"არ არის დაშვებული"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"მიმდინარეობს <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>-ის ავტომატიზაცია"</string>
@@ -4856,7 +4854,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"გამოყენება: <xliff:g id="ID_2">%2$s</xliff:g>: <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"კონფიგურაცია"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"მოხმარების გამოთვლისას გათვალისწინებული სხვა აპები"</string>
-    <string name="data_saver_unrestricted_summary" msgid="559673440849071149">"{count,plural, =1{ერთ აპს აქვს უფლება გამოიყენოს შეუზღუდავი მობილური ინტერნეტი, როცა ჩართულია მონაცემთა დამზოგველი}other{# აპს აქვს უფლება გამოიყენოს შეუზღუდავი მობილური ინტერნეტი, როცა ჩართულია მონაცემთა დამზოგველი}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 აპს მონაცემთა შეუზღუდავად გამოყენების უფლება აქვს, როცა მონაცემთა დამზოგველი ჩართულია}other{# აპს მონაცემთა შეუზღუდავად გამოყენების უფლება აქვს, როცა მონაცემთა დამზოგველი ჩართულია}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"პირველადი მონაცემები"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi მონაცემები"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>"</string>
@@ -4873,7 +4871,8 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ახლა განახლდა"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"დეტალების ნახვა"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"მონაცემთა დამზოგველი"</string>
-    <string name="unrestricted_data_saver" msgid="5913547065342097274">"შეუზღუდავი მობილური ინტერნეტი"</string>
+    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
+    <skip />
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"ფონური მონაცემები გამორთულია"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ჩართული"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"გამორთული"</string>
@@ -5900,8 +5899,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"სმენის აპარატი"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"მანქანა"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"სხვა"</string>
-    <!-- no translation found for bluetooth_details_audio_device_type_watch (5922980846396429127) -->
-    <skip />
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ყურება"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ქსელიდან ჩამოტვირთვისას სიჩქარის შეზღუდვა"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"დააყენეთ შემავალი ქსელის გამტარუნარიანობის შეზღუდვა, რომელიც ეხება ინტერნეტთან კავშირის უზრუნველმყოფ ყველა ქსელს."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"დააყენეთ ქსელიდან ჩამოტვირთვისას სიჩქარის შეზღუდვა"</string>
@@ -6184,6 +6182,10 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"თითოეული მაღაზია კონტენტს განსხვავებულად აფასებს. აპს შეიძლება სხვადასხვა მაღაზიაში განსხვავებული ასაკობრივი შეზღუდვა ჰქონდეს."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"აპების გაფილტვრა ასაკობრივი შეზღუდვის მიხედვით"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"აპის ლიმიტები"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"აპის დაშვება"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"დაბლოკილი"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ვებკონტენტის ფილტრები"</string>
