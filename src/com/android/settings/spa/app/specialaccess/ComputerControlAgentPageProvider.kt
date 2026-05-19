@@ -145,9 +145,6 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
             ComputerControlAutomationViewModel(context)
         }
         val model = pageViewModel.model
-        val assistantRoleRequirement = remember {
-            android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
-        }
         // Refresh list on focus gain (in case it changed externally, e.g. in split-screen)
         // TODO (b/485637560): Consider a listener style callback API for app list changes
         val view = LocalView.current
@@ -187,7 +184,7 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
 
                     val footer =
                         @Composable {
-                            if (assistantRoleRequirement && hasItemsForThisUser) {
+                            if (hasItemsForThisUser) {
                                 Column(Modifier.padding(SettingsDimension.paddingSmall)) {
                                     Spacer(modifier = Modifier.height(SettingsSpace.small1))
                                     Icon(
@@ -327,9 +324,6 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
         val agentPackageName = arguments?.getString(PACKAGE_NAME)!!
         val agentUserId = arguments.getInt(USER_ID)
         val targetPackageName = arguments.getString(TARGET_PACKAGE_NAME)!!
-        val assistantRoleRequirement = remember {
-            android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
-        }
 
         val agentPackageInfo =
             remember(agentPackageName, agentUserId) {
@@ -358,7 +352,7 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
                     )
                     .contains(agentApp.packageName)
             }
-        val blockAccessForNonAssistantApp = assistantRoleRequirement && !isDefaultAssistant
+        val blockAccessForNonAssistantApp = !isDefaultAssistant
 
         val consentController = rememberContext { ComputerControlConsentController(it, agentApp) }
         var currentConsent by
@@ -491,10 +485,8 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
                             targetLabel,
                         ),
                 )
-                if (assistantRoleRequirement) {
-                    Spacer(Modifier.height(SettingsSpace.small1))
-                    AssistantLinkedRequirementFooter()
-                }
+                Spacer(Modifier.height(SettingsSpace.small1))
+                AssistantLinkedRequirementFooter()
             }
         }
     }
@@ -544,10 +536,7 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
         val perAppConsentV2Enabled = remember {
             android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
         }
-        val assistantRoleRequirement = remember {
-            android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
-        }
-        val blockAccessForNonAssistantApp = assistantRoleRequirement && !isDefaultAssistant
+        val blockAccessForNonAssistantApp = !isDefaultAssistant
 
         val consentController = rememberContext { ComputerControlConsentController(it, app) }
         var resetTrigger by remember { mutableIntStateOf(0) }
@@ -611,10 +600,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                         style = MaterialTheme.typography.bodyMedium,
                         text = stringResource(model.footerResId, appLabel),
                     )
-                    if (assistantRoleRequirement) {
-                        Spacer(Modifier.height(SettingsSpace.small1))
-                        AssistantLinkedRequirementFooter()
-                    }
+                    Spacer(Modifier.height(SettingsSpace.small1))
+                    AssistantLinkedRequirementFooter()
                 }
             }
 
@@ -897,8 +884,6 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
     val pageTitleResId = R.string.computer_control_automation_page_title
     val perAppConsentV2Enabled =
         android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
-    val assistantRoleRequirement =
-        android.companion.virtualdevice.flags.Flags.computerControlRoleAssistantRequirement()
     val subHeadingResId = R.string.computer_control_automation_sub_heading
 
     val footerResId =
@@ -975,14 +960,10 @@ class ComputerControlAgentPageModel(context: Context) : AppListModel<ComputerCon
     ): Flow<List<ComputerControlAgentRecord>> =
         combine(userIdFlow, appListFlow, refreshFlow) { userId, appList, _ ->
                 val defaultAssistantPackage =
-                    if (assistantRoleRequirement) {
-                        roleManager.getRoleHoldersAsUser(
-                            RoleManager.ROLE_ASSISTANT,
-                            UserHandle.of(userId),
-                        )
-                    } else {
-                        emptyList()
-                    }
+                    roleManager.getRoleHoldersAsUser(
+                        RoleManager.ROLE_ASSISTANT,
+                        UserHandle.of(userId),
+                    )
                 userId to
                     appList
                         .filter { app -> isValidAgent(app) }
