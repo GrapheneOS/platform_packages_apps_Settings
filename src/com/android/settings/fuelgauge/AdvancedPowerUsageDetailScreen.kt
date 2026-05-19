@@ -51,12 +51,13 @@ open class AdvancedPowerUsageDetailScreen :
     }
 
     sealed class BatteryDiffDataState {
-        object Unretrieved: BatteryDiffDataState()
-        data class Retrieved(val data: BatteryDiffData?): BatteryDiffDataState()
+        object Unretrieved : BatteryDiffDataState()
+
+        data class Retrieved(val data: BatteryDiffData?) : BatteryDiffDataState()
     }
 
     private suspend fun getBatteryDiffData(context: Context): BatteryDiffData? {
-        return if(useCaching) {
+        return if (useCaching) {
             val currentState = cachedBatteryDiffData
             if (currentState is BatteryDiffDataState.Retrieved) {
                 currentState.data
@@ -65,14 +66,14 @@ open class AdvancedPowerUsageDetailScreen :
                 cachedBatteryDiffData = BatteryDiffDataState.Retrieved(newData)
                 newData
             }
-        }
-       else batteryUsageDataFetcher(context)
+        } else batteryUsageDataFetcher(context)
     }
 
     init {
         flag { Flags.catalystMigration26q3() }
 
-        tags(APP_FUNCTION_BATTERY)
+        // TODO(b/497686784): Re-enable this screen in the future with caching enabled.
+        tags(APP_FUNCTION_NONE)
 
         parameters {
             parameter(
@@ -132,17 +133,19 @@ open class AdvancedPowerUsageDetailScreen :
         preference(
             key = "battery_usage_screen_time",
             purpose = R.string.battery_usage_screen_time_package_purpose,
-            type = TimeDuration
+            type = TimeDuration,
         ) {
             // Annotating with most restrictive sensitivity as get is fine,
             // but set sensitivity is not yet reviewed
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
-            get{
+            get {
                 execute {
-                    //TODO(b/508098845): Handle display of default values better in device state response
+                    // TODO(b/508098845): Handle display of default values better in device state
+                    // response
                     val background = getBatteryDiffData(context)
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry = background?.appDiffEntryList?.find { it.packageName == packageName }
+                    val appEntry =
+                        background?.appDiffEntryList?.find { it.packageName == packageName }
                     (TimeUnit.MILLISECONDS.toSeconds(appEntry?.mScreenOnTimeInMs ?: 0)).seconds
                 }
             }
@@ -151,7 +154,7 @@ open class AdvancedPowerUsageDetailScreen :
         preference(
             key = "battery_usage_background_time",
             purpose = R.string.battery_usage_background_time_package_purpose,
-            type = TimeDuration
+            type = TimeDuration,
         ) {
             // Annotating with most restrictive sensitivity as get is fine,
             // but set sensitivity is not yet reviewed
@@ -160,8 +163,11 @@ open class AdvancedPowerUsageDetailScreen :
                 execute {
                     val background = getBatteryDiffData(context)
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry = background?.appDiffEntryList?.find { it.packageName == packageName }
-                    val total = (appEntry?.mBackgroundUsageTimeInMs ?: 0) + (appEntry?.mForegroundServiceUsageTimeInMs ?: 0)
+                    val appEntry =
+                        background?.appDiffEntryList?.find { it.packageName == packageName }
+                    val total =
+                        (appEntry?.mBackgroundUsageTimeInMs ?: 0) +
+                            (appEntry?.mForegroundServiceUsageTimeInMs ?: 0)
                     (TimeUnit.MILLISECONDS.toSeconds(total)).seconds
                 }
             }
@@ -170,7 +176,7 @@ open class AdvancedPowerUsageDetailScreen :
         preference(
             key = "battery_usage_percentage",
             purpose = R.string.battery_usage_percentage_package_purpose,
-            type = PercentageInt
+            type = PercentageInt,
         ) {
             // Annotating with most restrictive sensitivity as get is fine,
             // but set sensitivity is not yet reviewed
@@ -179,8 +185,10 @@ open class AdvancedPowerUsageDetailScreen :
                 execute {
                     val background = getBatteryDiffData(context)
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry = background?.appDiffEntryList?.find { it.packageName == packageName }
-                    val percentage = (appEntry?.percentage ?: 0.0) + (appEntry?.adjustPercentageOffset ?: 0.0)
+                    val appEntry =
+                        background?.appDiffEntryList?.find { it.packageName == packageName }
+                    val percentage =
+                        (appEntry?.percentage ?: 0.0) + (appEntry?.adjustPercentageOffset ?: 0.0)
                     percentage.roundToInt()
                 }
             }
