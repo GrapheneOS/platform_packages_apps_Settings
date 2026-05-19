@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"ఐడెంటిటీ చెక్, మీ యాప్‌లలోకి ఇతరులెవరూ రాకుండా అడ్డుకుంటుంది. ఈ ఫీచర్ ప్రస్తుతం, వేలిముద్రను లేదా ఫేస్ అన్‌లాక్‌ను ఉపయోగించే అన్ని యాప్‌లలో అందుబాటులో ఉంది."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"ఐడెంటిటీ చెక్, మీ యాప్‌లకు అవాంఛిత యాక్సెస్‌ను నిరోధిస్తుంది. ఇప్పుడు ఫేస్ అన్‌లాక్‌ను, వేలిముద్ర అన్‌లాక్‌ను ఉపయోగించే అన్ని యాప్‌లలో అందుబాటులో ఉంటుంది."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ఫైల్ బదిలీ"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

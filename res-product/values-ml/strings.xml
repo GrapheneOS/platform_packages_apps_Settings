@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"ഐഡന്റിറ്റി പരിശോധന നിങ്ങളുടെ ആപ്പുകളിലേക്കുള്ള അനാവശ്യ ആക്സസ് തടയുന്നു. ഫിംഗർപ്രിന്റ് അല്ലെങ്കിൽ ഫെയ്‌സ് അൺലോക്ക് ഉപയോഗിക്കുന്ന ഏത് ആപ്പിലും ഇപ്പോൾ ലഭ്യമാണ്."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"ഐഡന്റിറ്റി പരിശോധന നിങ്ങളുടെ ആപ്പുകളിലേക്കുള്ള അനാവശ്യ ആക്സസ് തടയുന്നു. ഫെയ്‌സ് ഉപയോഗിച്ചുള്ള അൺലോക്ക് ചെയ്യലും ഫിംഗർപ്രിന്റ് അൺലോക്കും ഉപയോഗിക്കുന്ന ഏത് ആപ്പിലും ഇപ്പോൾ ലഭ്യമാണ്."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ഫയൽ ട്രാൻസ്ഫർ"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

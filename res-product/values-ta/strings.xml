@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"முகம் கொண்டு திறத்தலை அமையுங்கள்"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"முகம் காட்டித் திறத்தல் அம்சத்திற்கான மாற்றுத்திறன் வசதி ஆஃப் செய்யப்பட்டிருந்தால், அமைவிற்கான சில படிகள் TalkBackகில் சரியாகச் செயல்படாமல் போகலாம்."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"முகம் கொண்டு திறத்தல் அம்சத்திற்கான மாற்றுத்திறன் வசதி ஆஃப் செய்யப்பட்டிருந்தால், அமைவிற்கான சில படிகள் TalkBackகில் சரியாகச் செயல்படாமல் போகலாம்."</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"\'முகம் காட்டித் திறத்தலை\' அமைக்க முடியவில்லை"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"\'முகம் காட்டித் திறத்தலை\' அமைக்க முடியவில்லை"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"முகம் காட்டித் திறத்தலின் செயல்திறனை அதிகரித்தல்"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"முகம் கொண்டு திறத்தலின் செயல்திறனை அதிகரித்தல்"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"முகம் காட்டி திறத்தலை மீண்டும் அமைத்தல்"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"அடையாளச் சரிபார்ப்பு உங்கள் ஆப்ஸுக்கான தேவையற்ற அணுகலைத் தடுக்கிறது. கைரேகை அல்லது முகம் காட்டித் திறத்தல் அம்சத்தைப் பயன்படுத்தும் அனைத்து ஆப்ஸிலும் இப்போது கிடைக்கிறது."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"அடையாளச் சரிபார்ப்பு உங்கள் ஆப்ஸுக்கான தேவையற்ற அணுகலைத் தடுக்கிறது. முகம் கொண்டு திறத்தல் மற்றும் கைரேகை அன்லாக் அம்சத்தைப் பயன்படுத்தும் அனைத்து ஆப்ஸிலும் இப்போது கிடைக்கிறது."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ஃபைல் பரிமாற்றம்"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

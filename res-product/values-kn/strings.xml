@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"ಐಡೆಂಟಿಟಿ ಚೆಕ್, ಇತರರು ನಿಮ್ಮ ಆ್ಯಪ್‌ಗಳನ್ನು ಅನಗತ್ಯವಾಗಿ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡುವುದನ್ನು ತಡೆಯುತ್ತದೆ. ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅಥವಾ ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಬೆಂಬಲಿಸುವ ಯಾವುದೇ ಆ್ಯಪ್‌ನಲ್ಲಿ ಈಗ ಲಭ್ಯವಿದೆ."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"ಐಡೆಂಟಿಟಿ ಚೆಕ್, ಇತರರು ನಿಮ್ಮ ಆ್ಯಪ್‌ಗಳನ್ನು ಅನಗತ್ಯವಾಗಿ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡುವುದನ್ನು ತಡೆಯುತ್ತದೆ. ಮುಖದ ಮೂಲಕ ಅನ್‌ಲಾಕ್ ಮಾಡುವಿಕೆ ಮತ್ತು ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಬೆಂಬಲಿಸುವ ಯಾವುದೇ ಆ್ಯಪ್‌ನಲ್ಲಿ ಈಗ ಲಭ್ಯವಿದೆ."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ಫೈಲ್ ವರ್ಗಾವಣೆ"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Üz ilə kiliddən çıxarmanı ayarlayın"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Əlçatanlıq xüsusiyyəti olan Üz ilə Kiliddən Açma sönülü olarsa, bəzi ayarlama mərhələləri TalkBack ilə düzgün işləməyə bilər."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Əlçatanlıq xüsusiyyəti olan üz ilə kiliddən çıxarma deaktiv olarsa, bəzi ayarlama mərhələləri TalkBack ilə düzgün işləməyə bilər."</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"Hələ Üz ilə Kiliddən Açma funksiyasını ayarlamaq olmur"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"Üz ilə kiliddən açmağı ayarlamaq olmur"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Üz ilə Kiliddən Açma performansını təkmilləşdirin"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Üz ilə kiliddən çıxarma performansını təkmilləşdirin"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Üz ilə Kiliddən Açmanı yenidən ayarlayın"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Kimlik yoxlanılması tətbiqlərinizə arzuolunmaz girişin qarşısını alır. Artıq Barmaq izi və ya Üz ilə Kiliddən Açma funksiyasından istifadə edən istənilən tətbiqdə əlçatandır."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Kimlik yoxlanılması tətbiqlərinizə arzuolunmaz girişin qarşısını alır. Artıq üz ilə kiliddən çıxarma və Barmaqla Kiliddən Açma funksiyasından istifadə edən istənilən tətbiqdə əlçatandır."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Fayl transferi"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

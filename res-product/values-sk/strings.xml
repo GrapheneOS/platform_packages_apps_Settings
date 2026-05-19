@@ -815,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Overenie totožnosti zabráni nežiaducemu prístupu k vašim aplikáciám. Teraz je k dispozícii v akejkoľvek aplikácii, ktorá používa odomknutie odtlačkom prsta alebo tvárou."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Overenie totožnosti zabráni nežiaducemu prístupu k vašim aplikáciám. Teraz je k dispozícii v akejkoľvek aplikácii, ktorá používa odomknutie tvárou a odtlačkom prsta."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Prenos súborov"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

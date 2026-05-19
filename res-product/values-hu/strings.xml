@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Az arccal történő feloldás beállítása"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Ha a kisegítő Arcalapú feloldás ki van kapcsolva, előfordulhat, hogy egyes beállítási lépések nem működnek megfelelően a TalkBack funkcióval."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Ha a kisegítő arccal történő feloldás ki van kapcsolva, előfordulhat, hogy egyes beállítási lépések nem működnek megfelelően a TalkBack funkcióval."</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"Még nem állítható be az Arcalapú feloldás"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"Még nem lehet beállítani az arccal történő feloldást"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Javítsa az Arcalapú feloldás teljesítményét"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Javítsa az arccal történő feloldás teljesítményét"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Állítsa be újra az Arcalapú feloldást"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"A Személyazonosság-ellenőrzés megakadályozza az alkalmazásokhoz való nem kívánt hozzáférést. Mostantól minden olyan alkalmazásban rendelkezésre áll, amely a Feloldás ujjlenyomattal vagy az Arcalapú feloldás funkciót használja."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"A Személyazonosság-ellenőrzés megakadályozza az alkalmazásokhoz való nem kívánt hozzáférést. Mostantól minden olyan alkalmazásban rendelkezésre áll, amely az arccal történő feloldást és a Feloldás ujjlenyomattal funkciót használja."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Fájlátvitel"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>

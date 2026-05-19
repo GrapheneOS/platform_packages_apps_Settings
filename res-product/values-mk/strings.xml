@@ -738,10 +738,8 @@
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Поставете „Отклучување со лик“"</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"Ако функцијата за пристапност „Отклучување со лик“ е исклучена, некои чекори за поставување можеби нема да работат правилно со TalkBack."</string>
     <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"Ако функцијата за пристапност „Отклучување со лик“ е исклучена, некои чекори за поставување можеби нема да работат правилно со TalkBack."</string>
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (7921760498772085571) -->
-    <skip />
-    <!-- no translation found for security_settings_face_enroll_intro_timeout_dialog_title (4562947103359641841) -->
-    <skip />
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"Не може да се постави „Отклучување со лик“"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"Сѐ уште не може да се постави отклучување со лик"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"Подобрете ја изведбата на „Отклучување со лик“"</string>
     <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"Подобрете ја изведбата на „Отклучување со лик“"</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"Поставете „Отклучување со лик“ повторно"</string>
@@ -817,4 +815,8 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"„Проверка на идентитетот“ спречува несакан пристап до вашите апликации. Отсега е достапна со која било апликација што користи „Отклучување со отпечаток“ или „Отклучување со лик“."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"„Проверка на идентитетот“ спречува несакан пристап до вашите апликации. Отсега е достапна со која било апликација што користи „Отклучување со лик“ и „Отклучување со отпечаток“."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Пренос на датотеки"</string>
+    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
+    <skip />
+    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
+    <skip />
 </resources>
