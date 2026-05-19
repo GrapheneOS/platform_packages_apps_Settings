@@ -22,6 +22,7 @@ import android.app.Application;
 import android.os.OutcomeReceiver;
 import android.telephony.PinResult;
 import android.telephony.TelephonyManager;
+import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -35,6 +36,8 @@ import com.android.settings.security.simprotection.AutoManagedSimPinHelper;
 import com.google.common.util.concurrent.FutureCallback;
 import com.google.common.util.concurrent.Futures;
 import com.google.common.util.concurrent.ListenableFuture;
+
+import java.util.function.Consumer;
 
 /**
  * ViewModel orchestrating the enablement of Manual or Automatic SIM PIN protection. Serves as the
@@ -146,9 +149,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                     new RoutedSimPinViewModelEvent<>(
                             mActiveFlow, new ActionRequest.PromptBiometrics()));
         } else {
-            mUiActionRequest.setValue(
-                    new RoutedSimPinViewModelEvent<>(
-                            mActiveFlow, new ActionRequest.ShowPinDialog()));
+            requestShowPinDialog();
         }
     }
 
@@ -170,14 +171,60 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                         mActiveFlow, new ActionRequest.PromptBiometrics()));
     }
 
+    private class CheckPinEntryAttemptsCallback implements FutureCallback<Boolean> {
+        private final String mDefaultPin;
+
+        CheckPinEntryAttemptsCallback(String defaultPin) {
+            mDefaultPin = defaultPin;
+        }
+
+        @Override
+        public void onSuccess(Boolean attemptsBelowMinimum) {
+            if (attemptsBelowMinimum) {
+                requestShowPinDialog();
+            } else {
+                Log.d(TAG, "Using default PIN for enrollment.");
+                enrollToAutoPinManagement(mDefaultPin);
+            }
+        }
+
+        @Override
+        public void onFailure(Throwable t) {
+            Log.w(TAG, "Failure check PIN entries left: " + t.getMessage());
+            failFlow();
+        }
+    }
+
+    private void requestShowPinDialog() {
+        mUiActionRequest.setValue(
+                new RoutedSimPinViewModelEvent<>(
+                        mActiveFlow, new ActionRequest.ShowPinDialog()));
+    }
+
     /** Responds to a successful biometric authentication from the UI layer. */
     public void handleAuthenticationSuccess() {
         if (mActiveFlow == ActiveFlow.ENABLING_MANUAL) {
             unenrollFromAutomaticPinManagement();
         } else if (mActiveFlow == ActiveFlow.ENABLING_AUTOMATIC) {
-            mUiActionRequest.setValue(
-                    new RoutedSimPinViewModelEvent<>(
-                            mActiveFlow, new ActionRequest.ShowPinDialog()));
+            mHelper.getCarrierPresetSimPin(mSubId, getApplication().getMainExecutor(),
+                    new Consumer<String>() {
+                        @Override
+                        public void accept(String defaultPin) {
+                            if (TextUtils.isEmpty(defaultPin)) {
+                                // No default PIN - show dialog.
+                                Log.d(TAG, "No default PIN, asking user.");
+                                requestShowPinDialog();
+                            } else {
+                                // Default PIN not empty - see if we can use it.
+                                ListenableFuture<Boolean> future =
+                                        mHelper.isNumberOfPinEntryAttemptsBelowMinimum(mSubId);
+                                Futures.addCallback(
+                                        future,
+                                        new CheckPinEntryAttemptsCallback(defaultPin),
+                                        getApplication().getMainExecutor());
+                            }
+                        }
+                    });
         }
     }
 
@@ -236,9 +283,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                                 Void, TelephonyManager.SimAutoPinManagementException>() {
                             @Override
                             public void onResult(Void result) {
-                                mUiActionRequest.setValue(
-                                        new RoutedSimPinViewModelEvent<>(
-                                                mActiveFlow, new ActionRequest.ShowPinDialog()));
+                                requestShowPinDialog();
                             }
 
                             @Override

@@ -22,6 +22,7 @@ import android.app.Application;
 import android.os.OutcomeReceiver;
 import android.telephony.PinResult;
 import android.telephony.TelephonyManager;
+import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -36,6 +37,8 @@ import com.android.settings.security.simprotection.AutoManagedSimPinHelper;
 import com.google.common.util.concurrent.FutureCallback;
 import com.google.common.util.concurrent.Futures;
 import com.google.common.util.concurrent.ListenableFuture;
+
+import java.util.function.Consumer;
 
 /**
  * ViewModel orchestrating the toggle state flows of SIM PIN protection (Automatic or Manual).
@@ -176,11 +179,56 @@ public class SimPinToggleViewModel extends AndroidViewModel {
         }
     }
 
+    private class CheckPinEntryAttemptsCallback implements FutureCallback<Boolean> {
+        private final String mDefaultPin;
+
+        CheckPinEntryAttemptsCallback(String defaultPin) {
+            mDefaultPin = defaultPin;
+        }
+
+        @Override
+        public void onSuccess(Boolean attemptsBelowMinimum) {
+            if (attemptsBelowMinimum) {
+                mUiActionRequest.setValue(
+                        new SimPinViewModelEvent<>(
+                            new ActionRequest.ShowPinDialog()));
+            } else {
+                Log.d(TAG, "Using default PIN for enrollment.");
+                enrollToAutoPinManagement(mDefaultPin);
+            }
+        }
+
+        @Override
+        public void onFailure(Throwable t) {
+            Log.w(TAG, "Failure check PIN entries left: " + t.getMessage());
+            failFlow();
+        }
+    }
+
     /** Responds to a successful biometric authentication from the UI layer. */
     public void handleAuthenticationSuccess() {
         if (mActiveFlow == ToggleFlow.TURNING_ON_AUTOMATIC) {
-            mUiActionRequest.setValue(
-                    new SimPinViewModelEvent<>(new ActionRequest.ShowPinDialog()));
+            mHelper.getCarrierPresetSimPin(mSubId, getApplication().getMainExecutor(),
+                    new Consumer<String>() {
+                        @Override
+                        public void accept(String defaultPin) {
+                            if (TextUtils.isEmpty(defaultPin)) {
+                                // No default PIN - show dialog.
+                                Log.d(TAG, "No default PIN, asking user.");
+                                mUiActionRequest.setValue(
+                                        new SimPinViewModelEvent<>(
+                                            new ActionRequest.ShowPinDialog()));
+                            } else {
+                                // Default PIN not empty - see if we can use it.
+                                ListenableFuture<Boolean> future =
+                                        mHelper.isNumberOfPinEntryAttemptsBelowMinimum(mSubId);
+                                Futures.addCallback(
+                                        future,
+                                        new CheckPinEntryAttemptsCallback(defaultPin),
+                                        getApplication().getMainExecutor());
+                            }
+                        }
+                    });
         } else if (mActiveFlow == ToggleFlow.TURNING_OFF_AUTOMATIC) {
             unenrollFromAutomaticPinManagement();
         }
