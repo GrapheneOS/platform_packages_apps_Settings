@@ -33,7 +33,7 @@
         android:paddingEnd="?attr/sudMarginEnd">
 
         <com.google.android.setupdesign.view.BulletPointView
-            android:icon="@drawable/ic_warning_24dp"
+            android:icon="@drawable/ic_warning_tinted_24dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
