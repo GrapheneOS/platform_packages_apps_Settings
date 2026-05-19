@@ -99,7 +99,12 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
                     }
 
                     // 4. Post the attestation certificate to the web app with session id
-                    NetworkUtils.postAttestationToWebApp(sessionId, certs)
+                    try {
+                        NetworkUtils.postAttestationToWebApp(sessionId, certs)
+                    } catch (e: Exception) {
+                        // This will be moved to a failed screen in a later CL
+                        Log.e(TAG, "Failed to post attestation to web app", e)
+                    }
 
                     // 5. Take the information from the attestation certificate and pass it to the
                     // next step

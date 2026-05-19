@@ -56,23 +56,20 @@ object NetworkUtils {
      * @param certs The list of certificates in the certificate chain.
      */
     fun postAttestationToWebApp(sessionId: String, certs: List<X509Certificate>) {
-        try {
-            val certsBase64 = certs.map { toPemString(it) }.joinToString("\n")
-            val url = URL("${VerifyAnotherDeviceActivity.WEB_APP_URL}/session/$sessionId")
-            val connection = url.openConnection() as HttpURLConnection
-            connection.requestMethod = "POST"
-            connection.doOutput = true
-            connection.setRequestProperty("Content-Type", "application/x-pem-file")
+        val certsBase64 = certs.map { toPemString(it) }.joinToString("\n")
+        val url = URL("${VerifyAnotherDeviceActivity.WEB_APP_URL}/session/$sessionId")
+        val connection = url.openConnection() as HttpURLConnection
+        connection.requestMethod = "POST"
+        connection.doOutput = true
+        connection.setRequestProperty("Content-Type", "application/x-pem-file")
 
-            java.io.OutputStreamWriter(connection.outputStream).use { it.write(certsBase64) }
+        java.io.OutputStreamWriter(connection.outputStream).use { it.write(certsBase64) }
 
-            if (connection.responseCode == HttpURLConnection.HTTP_OK) {
-                Log.i(TAG, "Successfully posted attestation to web app")
-            } else {
-                Log.e(TAG, "Failed to post attestation, response code: ${connection.responseCode}")
-            }
-        } catch (e: Exception) {
-            Log.e(TAG, "Error posting attestation to web app", e)
+        if (connection.responseCode == HttpURLConnection.HTTP_OK) {
+            Log.i(TAG, "Successfully posted attestation to web app")
+        } else {
+            Log.e(TAG, "Failed to post attestation, response code: ${connection.responseCode}")
+            throw RuntimeException("Response code: ${connection.responseCode}")
         }
     }
 }

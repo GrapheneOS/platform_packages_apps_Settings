@@ -16,7 +16,6 @@
 
 package com.android.settings.binarytransparency
 
-import com.google.common.truth.Truth.assertThat
 import java.io.IOException
 import java.security.cert.X509Certificate
 import org.junit.Assert.assertThrows
@@ -38,14 +37,12 @@ class NetworkUtilsTest {
     }
 
     @Test
-    fun postAttestationToWebApp_networkException_safelyCaught() {
+    fun postAttestationToWebApp_networkException_throwsRuntimeException() {
         val mockCert = mock(X509Certificate::class.java)
         `when`(mockCert.encoded).thenReturn("test_bytes".toByteArray())
 
-        // This should not throw any exception because of the try-catch block.
-        NetworkUtils.postAttestationToWebApp("test_session", listOf(mockCert))
-
-        // If we reach here, it didn't crash.
-        assertThat(true).isTrue()
+        assertThrows(RuntimeException::class.java) {
+            NetworkUtils.postAttestationToWebApp("test_session", listOf(mockCert))
+        }
     }
 }
