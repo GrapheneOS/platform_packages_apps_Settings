@@ -15,9 +15,6 @@
  */
 
 package com.android.settings.localepicker;
-
-import static com.android.settings.flags.Flags.termsOfAddressEnabled;
-
 import android.content.Context;
 import android.os.LocaleList;
 import android.util.Log;
@@ -67,11 +64,6 @@ public class TermsOfAddressCategoryController extends PreferenceCategoryControll
         if (Flags.regionalPreferencesApiEnabled()) {
             return CONDITIONALLY_UNAVAILABLE;
         }
-
-        if (!termsOfAddressEnabled()) {
-            return CONDITIONALLY_UNAVAILABLE;
-        }
-
         // If language is not available for system language, or if ToA does not apply to
         // system language, we will hide it.
         final Locale defaultLocale = Locale.getDefault();

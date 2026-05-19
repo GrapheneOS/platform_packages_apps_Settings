@@ -17,18 +17,10 @@
 package com.android.settings.localepicker;
 
 import android.content.Context;
-import android.os.LocaleList;
 
 import androidx.annotation.NonNull;
 
-import com.android.internal.app.LocaleStore;
-import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
-import com.android.settings.flags.Flags;
-
-import java.util.Arrays;
-import java.util.List;
-import java.util.Locale;
 
 public class TermsOfAddressPreferenceController extends BasePreferenceController {
 
@@ -39,7 +31,7 @@ public class TermsOfAddressPreferenceController extends BasePreferenceController
 
     @Override
     public int getAvailabilityStatus() {
-        return Flags.termsOfAddressEnabled() && LocaleUtils.isTermsOfAddressAvailable(mContext)
+        return LocaleUtils.isTermsOfAddressAvailable(mContext)
                 ? AVAILABLE
                 : CONDITIONALLY_UNAVAILABLE;
     }

@@ -52,22 +52,14 @@ class TermsOfAddressApiFirstScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_TERMS_OF_ADDRESS_ENABLED)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getScreen_allFlagsEnabled_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
 
     @Test
     @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    @EnableFlags(Flags.FLAG_TERMS_OF_ADDRESS_ENABLED)
     fun getScreen_catalystFlagDisabled_isNull() {
-        assertThat(tester.getScreen()).isNull()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
-    @DisableFlags(Flags.FLAG_TERMS_OF_ADDRESS_ENABLED)
-    fun getScreen_termsOfAddressFlagDisabled_isNull() {
         assertThat(tester.getScreen()).isNull()
     }
 
@@ -85,7 +77,7 @@ class TermsOfAddressApiFirstScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_TERMS_OF_ADDRESS_ENABLED)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     @Config(shadows = [ShadowGrammaticalInflectionManager::class, ShadowLocaleUtils::class])
     fun termOfAddress_getDefaultSystemGrammaticalGender_return_1() {
         ShadowGrammaticalInflectionManager.setSystemWideGrammaticalGender(1)
@@ -94,7 +86,7 @@ class TermsOfAddressApiFirstScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_TERMS_OF_ADDRESS_ENABLED)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     @Config(shadows = [ShadowGrammaticalInflectionManager::class, ShadowLocaleUtils::class])
     fun setDefaultSystemGrammaticalGender_isSet() {
         tester.set(KEY_PREFERENCE, 2)
