@@ -17,8 +17,6 @@
 package com.android.settings.biometrics.face;
 
 import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_NUMERIC;
-import static android.hardware.biometrics.BiometricManager.Authenticators.IDENTITY_CHECK;
-import static android.hardware.biometrics.BiometricManager.BIOMETRIC_ERROR_IDENTITY_CHECK_NOT_ACTIVE;
 import static android.util.DisplayMetrics.DENSITY_DEFAULT;
 import static android.util.DisplayMetrics.DENSITY_XXXHIGH;
 
@@ -47,7 +45,6 @@ import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.res.Configuration;
 import android.content.res.Resources;
-import android.hardware.biometrics.BiometricManager;
 import android.hardware.face.Face;
 import android.hardware.face.FaceEnrollOptions;
 import android.hardware.face.FaceManager;
@@ -68,6 +65,7 @@ import androidx.test.core.app.ApplicationProvider;
 import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.R;
 import com.android.settings.Settings;
+import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.biometrics.BiometricUtils;
 import com.android.settings.biometrics.MultiBiometricEnrollHelper;
@@ -107,9 +105,7 @@ import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
-import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowActivity;
-import org.robolectric.shadows.ShadowBiometricManager;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -124,7 +120,6 @@ import java.util.List;
         SettingsShadowResources.class,
         ShadowAlertDialogCompat.class,
         FaceEnrollIntroductionTest.ShadowSettingsThemeHelper.class,
-        ShadowBiometricManager.class,
 })
 public class FaceEnrollIntroductionTest {
 
@@ -142,7 +137,6 @@ public class FaceEnrollIntroductionTest {
     private FakeFeatureFactory mFakeFeatureFactory;
     private ShadowUserManager mUserManager;
     private Resources mResources;
-    private ShadowBiometricManager mBiometricManager;
 
     enum GateKeeperAction {CALL_SUPER, RETURN_BYTE_ARRAY, THROW_CREDENTIAL_NOT_MATCH}
 
@@ -303,7 +297,6 @@ public class FaceEnrollIntroductionTest {
     private void setupActivityForIdentityCheck() {
         mController = Robolectric.buildActivity(TestFaceEnrollIntroduction.class);
         mActivity  = (TestFaceEnrollIntroduction) mController.setup().get();
-        mBiometricManager = Shadow.extract(mContext.getSystemService(BiometricManager.class));
     }
 
     private GlifLayout getGlifLayout(Activity activity) {
@@ -791,9 +784,7 @@ public class FaceEnrollIntroductionTest {
     @Test
     public void onActivityResult_identityCheckActive_heckConfirmCredentialActivityStarted() {
         setupActivityForIdentityCheck();
-
-        mBiometricManager.setAuthenticatorType(IDENTITY_CHECK);
-        mBiometricManager.setCanAuthenticate(true);
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
 
         mActivity.onActivityResult(
                 CONFIRM_REQUEST,
@@ -810,7 +801,7 @@ public class FaceEnrollIntroductionTest {
     @Test
     public void onActivityResult_identityCheckActiveAndHardwareError_checkConfirmCredentialActivityStarted() {
         setupActivityForIdentityCheck();
-        mBiometricManager.setAuthenticatorType(BiometricManager.BIOMETRIC_ERROR_HW_UNAVAILABLE);
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.ERROR);
 
         mActivity.onActivityResult(
                 CONFIRM_REQUEST,
@@ -827,7 +818,7 @@ public class FaceEnrollIntroductionTest {
     @Test
     public void onActivityResult_identityCheckActiveNotActive_noConfirmCredentialActivityStarted() {
         setupActivityForIdentityCheck();
-        mBiometricManager.setAuthenticatorType(BIOMETRIC_ERROR_IDENTITY_CHECK_NOT_ACTIVE);
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.NOT_ACTIVE);
 
         mActivity.onActivityResult(
                 CONFIRM_REQUEST,

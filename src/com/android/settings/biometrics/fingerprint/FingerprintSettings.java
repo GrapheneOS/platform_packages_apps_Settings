@@ -296,7 +296,7 @@ public class FingerprintSettings extends SubSettings {
                 "biometrics_authentication_requested";
         private static final String KEY_BIOMETRICS_USE_FINGERPRINT_TO_CATEGORY =
                 "biometric_settings_use_fingerprint_to";
-        private static final String KEY_GK_PW_HANDLE =
+        @VisibleForTesting static final String KEY_GK_PW_HANDLE =
                 "gk_pw_handle";
 
         private static final int MSG_REFRESH_FINGERPRINT_TEMPLATES = 1000;

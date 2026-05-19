@@ -33,11 +33,9 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
-import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.content.Intent;
-import android.hardware.biometrics.BiometricManager;
 import android.hardware.face.FaceManager;
 import android.hardware.fingerprint.FingerprintManager;
 import android.os.Bundle;
@@ -59,6 +57,7 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
+import com.android.settings.Utils;
 import com.android.settings.biometrics.face.FaceStatusPreferenceController;
 import com.android.settings.biometrics.fingerprint.FingerprintStatusPreferenceController;
 import com.android.settings.password.ChooseLockSettingsHelper;
@@ -114,8 +113,6 @@ public class CombinedBiometricProfileSettingsTest {
     private FaceStatusPreferenceController mFaceStatusPreferenceController;
     @Mock
     private FaceManager mFaceManager;
-    @Mock
-    private BiometricManager mBiometricManager;
 
     @Before
     public void setUp() {
@@ -128,10 +125,6 @@ public class CombinedBiometricProfileSettingsTest {
         mContext = spy(ApplicationProvider.getApplicationContext());
         mFragment = spy(new TestCombinedBiometricProfileSettings(mContext));
         doReturn(mActivity).when(mFragment).getActivity();
-        doReturn(mBiometricManager).when(mActivity).getSystemService(BiometricManager.class);
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_ERROR_IDENTITY_CHECK_NOT_ACTIVE);
 
         ReflectionHelpers.setField(mFragment, "mDashboardFeatureProvider",
                 FakeFeatureFactory.setupForTest().dashboardFeatureProvider);
@@ -183,9 +176,7 @@ public class CombinedBiometricProfileSettingsTest {
     public void testLaunchBiometricPrompt_onCreateFragment() {
         ArgumentCaptor<Intent> intentArgumentCaptor = ArgumentCaptor.forClass(Intent.class);
         doNothing().when(mFragment).startActivityForResult(any(), anyInt());
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_SUCCESS);
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
 
         mFragment.onAttach(mContext);
         mFragment.onCreate(null);
@@ -204,9 +195,7 @@ public class CombinedBiometricProfileSettingsTest {
     public void testLaunchBiometricPrompt_hardwareUnavailable_onCreateFragment() {
         ArgumentCaptor<Intent> intentArgumentCaptor = ArgumentCaptor.forClass(Intent.class);
         doNothing().when(mFragment).startActivityForResult(any(), anyInt());
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_ERROR_HW_UNAVAILABLE);
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.ERROR);
 
         mFragment.onAttach(mContext);
         mFragment.onCreate(null);
