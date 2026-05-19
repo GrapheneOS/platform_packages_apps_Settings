@@ -191,6 +191,7 @@ public class MainClearTest {
     @After
     public void tearDown() {
         mShadowUserManager.setIsAdminUser(false);
+        ShadowUtils.reset();
     }
 
     @Test
@@ -408,12 +409,10 @@ public class MainClearTest {
 
     @Test
     public void testOnActivityResultInternal_keyguardRequestTriggeringBiometricPrompt() {
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
+
         when(mContext.getResources()).thenReturn(mResources);
-        when(mMockActivity.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
         when(mResources.getString(anyInt())).thenReturn(TEST_ACCOUNT_NAME);
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_SUCCESS);
         doReturn(true).when(mMainClear).isValidRequestCode(eq(MainClear.KEYGUARD_REQUEST));
         doNothing().when(mMainClear).startActivityForResult(any(), anyInt());
         doReturn(mMockActivity).when(mMainClear).getActivity();
@@ -431,12 +430,10 @@ public class MainClearTest {
 
     @Test
     public void testOnActivityResultInternal_keyguardRequestNotTriggeringBiometricPrompt_lockoutError() {
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.LOCKOUT);
+
         when(mContext.getResources()).thenReturn(mResources);
-        when(mMockActivity.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
         when(mResources.getString(anyInt())).thenReturn(TEST_ACCOUNT_NAME);
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_ERROR_LOCKOUT);
         doReturn(true).when(mMainClear).isValidRequestCode(eq(MainClear.KEYGUARD_REQUEST));
         doNothing().when(mMainClear).startActivityForResult(any(), anyInt());
         doReturn(mMockActivity).when(mMainClear).getActivity();

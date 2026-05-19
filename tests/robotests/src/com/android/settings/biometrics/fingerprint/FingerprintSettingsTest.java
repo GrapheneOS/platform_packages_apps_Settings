@@ -16,7 +16,11 @@
 
 package com.android.settings.biometrics.fingerprint;
 
+import static android.app.Activity.RESULT_OK;
+
 import static com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT;
+import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.CHOOSE_LOCK_GENERIC_REQUEST;
+import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_GK_PW_HANDLE;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -24,6 +28,7 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
@@ -36,11 +41,14 @@ import android.os.Bundle;
 import android.os.UserHandle;
 import android.os.UserManager;
 
+import androidx.fragment.app.Fragment;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
 import com.android.settings.R;
+import com.android.settings.Utils;
+import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.msds.MSDLPlayerWrapper;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.testutils.shadow.ShadowUtils;
@@ -72,6 +80,8 @@ public class FingerprintSettingsTest {
     @Mock
     private MSDLPlayer mMSDLPlayer;
 
+    private final long mExpectedGkPw = 123L;
+
     private Context mContext;
 
     @Before
@@ -79,6 +89,7 @@ public class FingerprintSettingsTest {
         MockitoAnnotations.initMocks(this);
         mContext = spy(ApplicationProvider.getApplicationContext());
         when(mContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(true);
         ShadowUtils.setFingerprintManager(mFingerprintManager);
         MSDLPlayerWrapper.INSTANCE.setPlayer(mMSDLPlayer);
     }
@@ -185,6 +196,117 @@ public class FingerprintSettingsTest {
                 ShadowLooper.idleMainLooper();
 
                 verify(mMSDLPlayer).playToken(MSDLToken.FAILURE, null);
+            });
+        }
+    }
+
+    @Test
+    public void onActivityResult_confirmedCredential_generatesChallenge() {
+        try (ActivityScenario<FingerprintSettings> scenario = ActivityScenario.launch(
+                FingerprintSettings.class)) {
+            scenario.onActivity(activity -> {
+                FingerprintSettings.FingerprintSettingsFragment fragment = null;
+                for (Fragment f : activity.getSupportFragmentManager().getFragments()) {
+                    if (f instanceof FingerprintSettings.FingerprintSettingsFragment) {
+                        fragment = (FingerprintSettings.FingerprintSettingsFragment) f;
+                        break;
+                    }
+                }
+                assertThat(fragment).isNotNull();
+
+                Intent data = new Intent();
+                data.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, mExpectedGkPw);
+
+                fragment.onActivityResult(CHOOSE_LOCK_GENERIC_REQUEST, RESULT_OK, data);
+
+                verify(mFingerprintManager).generateChallenge(anyInt(), any());
+            });
+        }
+    }
+
+    @Test
+    public void onActivityResult_confirmedCredential_identityCheckActive_generatesChallengeOnBiometricAuthentication() {
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
+        try (ActivityScenario<FingerprintSettings> scenario = ActivityScenario.launch(
+                FingerprintSettings.class)) {
+            scenario.onActivity(activity -> {
+                FingerprintSettings.FingerprintSettingsFragment fragment = null;
+                for (Fragment f : activity.getSupportFragmentManager().getFragments()) {
+                    if (f instanceof FingerprintSettings.FingerprintSettingsFragment) {
+                        fragment = (FingerprintSettings.FingerprintSettingsFragment) f;
+                        break;
+                    }
+                }
+                assertThat(fragment).isNotNull();
+
+                Intent data = new Intent();
+                data.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, mExpectedGkPw);
+
+                fragment.onActivityResult(CHOOSE_LOCK_GENERIC_REQUEST, RESULT_OK, data);
+
+                verify(mFingerprintManager, never()).generateChallenge(anyInt(), any());
+
+                fragment.onActivityResult(BiometricEnrollBase.BIOMETRIC_AUTH_REQUEST, RESULT_OK,
+                        null);
+
+                verify(mFingerprintManager).generateChallenge(anyInt(), any());
+            });
+        }
+    }
+
+    @Test
+    public void onActivityResult_confirmedCredential_identityCheckActive_doesNotGenerateChallengeOnBiometricAuthentication() {
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
+        try (ActivityScenario<FingerprintSettings> scenario = ActivityScenario.launch(
+                FingerprintSettings.class)) {
+            scenario.onActivity(activity -> {
+                FingerprintSettings.FingerprintSettingsFragment fragment = null;
+                for (Fragment f : activity.getSupportFragmentManager().getFragments()) {
+                    if (f instanceof FingerprintSettings.FingerprintSettingsFragment) {
+                        fragment = (FingerprintSettings.FingerprintSettingsFragment) f;
+                        break;
+                    }
+                }
+                assertThat(fragment).isNotNull();
+
+                Intent data = new Intent();
+                data.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, 0L);
+
+                fragment.onActivityResult(CHOOSE_LOCK_GENERIC_REQUEST, RESULT_OK, data);
+
+                verify(mFingerprintManager, never()).generateChallenge(anyInt(), any());
+
+                fragment.onActivityResult(BiometricEnrollBase.BIOMETRIC_AUTH_REQUEST, RESULT_OK,
+                        null);
+
+                verify(mFingerprintManager, never()).generateChallenge(anyInt(), any());
+            });
+        }
+    }
+
+    @Test
+    public void onActivityResult_confirmedCredential_verifyGkPwOnSavedState() {
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
+        try (ActivityScenario<FingerprintSettings> scenario = ActivityScenario.launch(
+                FingerprintSettings.class)) {
+            scenario.onActivity(activity -> {
+                FingerprintSettings.FingerprintSettingsFragment fragment = null;
+                for (Fragment f : activity.getSupportFragmentManager().getFragments()) {
+                    if (f instanceof FingerprintSettings.FingerprintSettingsFragment) {
+                        fragment = (FingerprintSettings.FingerprintSettingsFragment) f;
+                        break;
+                    }
+                }
+                assertThat(fragment).isNotNull();
+
+                Intent data = new Intent();
+                Bundle bundle = new Bundle();
+                data.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, mExpectedGkPw);
+
+                fragment.onActivityResult(CHOOSE_LOCK_GENERIC_REQUEST, RESULT_OK, data);
+                fragment.onSaveInstanceState(bundle);
+
+                assertThat(bundle.getLong(KEY_GK_PW_HANDLE)).isEqualTo(mExpectedGkPw);
             });
         }
     }
