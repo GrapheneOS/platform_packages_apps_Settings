@@ -30,8 +30,9 @@ import com.android.systemui.utils.coroutines.flow.mapLatestConflated
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.cancel
+import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
@@ -215,8 +216,13 @@ class AccessibilityRepositoryProvider {
 
         @JvmStatic
         fun resetInstanceForTesting() {
-            (instance as? AccessibilityRepositoryImpl)?.scope?.cancel()
+            val impl = instance as? AccessibilityRepositoryImpl
             instance = null
+            if (impl != null) {
+                runBlocking {
+                    impl.scope.coroutineContext[Job]?.cancelAndJoin()
+                }
+            }
         }
     }
 }
