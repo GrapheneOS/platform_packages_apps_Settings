@@ -1906,7 +1906,7 @@ public class UserSettings extends SettingsPreferenceFragment
                 mRemovingUserId = -1;
             }
             updateUserList();
-            if (mCreateUserDialogController.isActive()) {
+            if (mCreateUserDialogController.isThisDialog(dialog)) {
                 mCreateUserDialogController.finish();
             }
         }
