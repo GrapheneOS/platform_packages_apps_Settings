@@ -42,22 +42,7 @@ object AttestationUtils {
     const val TAG = "BinaryTransparencyAttestationUtils"
     const val KEYSTORE_ALIAS = "verifier-attestation-key"
 
-    val prodAnchors by lazy {
-        val url = SystemProperties.get("android.transparency.roots_url")
-        if (url == null || url.isEmpty()) {
-            Log.e(TAG, "Roots URL is null or empty, skipping certificate chain validation")
-            return@lazy emptySet()
-        }
-        try {
-            Gson()
-                .fromJson(URL(url).readText(), Array<String>::class.java)
-                .map { TrustAnchor(it.asX509Certificate(), null) }
-                .toSet()
-        } catch (e: Exception) {
-            Log.e(TAG, "Failed to download or parse roots", e)
-            emptySet()
-        }
-    }
+    var anchors: Set<TrustAnchor> = loadProdAnchors()
 
     // Enum class representing the attested build information.
     enum class AttestedBuildInformation {
@@ -115,7 +100,7 @@ object AttestationUtils {
             return false
         }
 
-        val verifier = Verifier({ prodAnchors }, { emptySet() }, Instant::now)
+        val verifier = Verifier({ getProdAnchors() }, { emptySet() }, Instant::now)
         val result = verifier.verify(certList, ChallengeMatcher(ByteString.copyFrom(challenge)))
         return result is VerificationResult.Success
     }
@@ -169,6 +154,33 @@ object AttestationUtils {
             .map { java.lang.String.format("%02x", it) }
             .joinToString("")
             .uppercase()
+    }
+
+    fun getProdAnchors(): Set<TrustAnchor> {
+        return synchronized(this) {
+            if (anchors.isEmpty()) {
+                anchors = loadProdAnchors()
+            }
+            anchors
+        }
+    }
+
+    private fun loadProdAnchors(): Set<TrustAnchor> {
+        Log.i(TAG, "Loading prod anchors")
+        val url = SystemProperties.get("android.transparency.roots_url")
+        if (url.isEmpty()) {
+            Log.e(TAG, "Roots URL is null or empty, skipping certificate chain validation")
+            return emptySet()
+        }
+        try {
+            return Gson()
+                .fromJson(URL(url).readText(), Array<String>::class.java)
+                .map { TrustAnchor(it.asX509Certificate(), null) }
+                .toSet()
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to download or parse roots", e)
+            return emptySet()
+        }
     }
 
     fun toPemString(cert: X509Certificate): String? {

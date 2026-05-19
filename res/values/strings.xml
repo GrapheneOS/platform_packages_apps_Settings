@@ -10929,12 +10929,16 @@
     <string name="abt_error_dialog_attestation_generation_failed">Failed to generate attestation certificate.</string>
     <!-- [CHAR LIMIT=NONE] Error dialog message for Android OS verification. -->
     <string name="abt_error_dialog_attestation_validation_failed">Failed to validate attestation certificate.</string>
+    <!-- [CHAR LIMIT=NONE] Error dialog title for network failure. -->
+    <string name="abt_error_dialog_network_error_title">Can\'t connect</string>
     <!-- [CHAR LIMIT=NONE] Error dialog message for Android OS verification. -->
-    <string name="abt_error_dialog_network_error">Failed to fetch information from the network. Check your internet connection and try again.</string>
+    <string name="abt_error_dialog_network_error">Check your Wi-Fi or mobile network, and try again</string>
     <!-- [CHAR LIMIT=NONE] Error dialog message for Android OS verification. -->
     <string name="abt_error_dialog_server_error">Server returned an unexpected response. Try again later.</string>
+    <!-- [CHAR LIMIT=NONE] Error dialog title for validation failure. -->
+    <string name="abt_error_dialog_validation_failure_title">Can\'t verify your device</string>
     <!-- [CHAR LIMIT=NONE] Error dialog message for Android OS verification. -->
-    <string name="abt_error_dialog_vbmeta_digest_null">Could not get verified boot hash for this device. Contact the device manufacturer for assistance.</string>
+    <string name="abt_error_dialog_vbmeta_digest_null">Try again later, or contact your device manufacturer if the problem persists</string>
     <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->

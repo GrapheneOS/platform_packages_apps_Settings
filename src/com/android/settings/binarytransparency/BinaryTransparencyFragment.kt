@@ -23,6 +23,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.util.Log
+import android.widget.TextView
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.withStarted
 import androidx.preference.Preference
@@ -30,6 +31,7 @@ import com.android.settings.R
 import com.android.settings.binarytransparency.AttestationUtils.AttestedBuildInformation
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settingslib.widget.FooterPreference
+import com.google.android.material.button.MaterialButton
 import com.google.gson.Gson
 import java.security.cert.X509Certificate
 import kotlinx.coroutines.Dispatchers
@@ -77,14 +79,24 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         displayBuildInformation(buildInformation)
     }
 
-    private fun showAlertDialogAndTerminateActivity(title: Int, message: Int) {
+    private fun showAlertDialogAndTerminateActivity(titleResId: Int, messageResId: Int) {
         Log.i(TAG, "showAlertDialogAndTerminateActivity")
         requireActivity().runOnUiThread {
-            AlertDialog.Builder(requireActivity())
-                .setTitle(title)
-                .setMessage(message)
-                .setPositiveButton(R.string.okay, { _, _ -> requireActivity().finish() })
-                .show()
+            val inflater = requireActivity().layoutInflater
+            val view = inflater.inflate(R.layout.abt_error_dialog, null)
+
+            view.findViewById<TextView>(R.id.dialog_title).setText(titleResId)
+            view.findViewById<TextView>(R.id.dialog_message).setText(messageResId)
+
+            val dialog =
+                AlertDialog.Builder(requireActivity()).setView(view).setCancelable(false).create()
+
+            view.findViewById<MaterialButton>(R.id.dialog_button).setOnClickListener {
+                dialog.dismiss()
+                requireActivity().finish()
+            }
+
+            dialog.show()
         }
     }
 
@@ -104,10 +116,10 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         }
         Log.i(TAG, "certs: $certs")
 
-        if (AttestationUtils.prodAnchors.isEmpty()) {
+        if (AttestationUtils.getProdAnchors().isEmpty()) {
             Log.e(TAG, "Could not download trust anchors")
             showAlertDialogAndTerminateActivity(
-                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_network_error_title,
                 R.string.abt_error_dialog_network_error,
             )
             return emptyMap()
@@ -139,7 +151,7 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         } catch (e: Exception) {
             Log.e(TAG, "Failed to get build information from network", e)
             showAlertDialogAndTerminateActivity(
-                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_network_error_title,
                 R.string.abt_error_dialog_network_error,
             )
             return emptyMap()
@@ -164,7 +176,7 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         } else {
             Log.e(TAG, "Server returned empty response")
             showAlertDialogAndTerminateActivity(
-                R.string.abt_error_dialog_title,
+                R.string.abt_error_dialog_network_error_title,
                 R.string.abt_error_dialog_network_error,
             )
             return emptyMap()
