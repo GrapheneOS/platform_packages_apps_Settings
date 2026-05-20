@@ -65,7 +65,14 @@ public class LeAudioHwOffloadPreferenceController extends DeveloperOptionsPrefer
     public boolean onPreferenceChange(Preference preference, Object newValue) {
         RebootDialog.show(mFragment);
         mChanged = true;
+        if (mFragment instanceof BluetoothDevelopmentSettingsFragment fragment) {
+            fragment.setLeAudioHwOffloadChanged(true);
+        }
         return false;
+    }
+
+    public void setChanged(boolean changed) {
+        mChanged = changed;
     }
 
     @Override

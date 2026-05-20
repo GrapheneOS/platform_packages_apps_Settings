@@ -55,7 +55,14 @@ public class A2dpHwOffloadPreferenceController extends DeveloperOptionsPreferenc
     public boolean onPreferenceChange(Preference preference, Object newValue) {
         RebootDialog.show(mFragment);
         mChanged = true;
+        if (mFragment instanceof BluetoothDevelopmentSettingsFragment fragment) {
+            fragment.setA2dpHwOffloadChanged(true);
+        }
         return false;
+    }
+
+    public void setChanged(boolean changed) {
+        mChanged = changed;
     }
 
     @Override

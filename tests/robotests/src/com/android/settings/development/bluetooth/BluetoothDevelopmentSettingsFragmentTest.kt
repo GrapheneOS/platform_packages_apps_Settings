@@ -17,6 +17,9 @@
 package com.android.settings.development.bluetooth
 
 import android.app.Application
+import android.os.SystemProperties
+import androidx.fragment.app.testing.FragmentScenario
+import androidx.preference.TwoStatePreference
 import androidx.test.core.app.ApplicationProvider
 import com.android.settingslib.development.DevelopmentSettingsEnabler
 import com.google.common.truth.Truth.assertThat
@@ -60,5 +63,43 @@ class BluetoothDevelopmentSettingsFragmentTest {
             BluetoothDevelopmentSettingsFragment.SEARCH_INDEX_DATA_PROVIDER
                 .createPreferenceControllers(context)
         assertThat(controllers).isNotEmpty()
+    }
+
+    @Test
+    fun onRebootDialogConfirmed_leAudioHwOffloadChanged_recreated_updatesSystemProperty() {
+        val key = "persist.bluetooth.leaudio_offload.disabled"
+        val initialValue = SystemProperties.getBoolean(key, false)
+
+        val scenario =
+            FragmentScenario.launch(
+                BluetoothDevelopmentSettingsFragment::class.java,
+                themeResId = com.android.settings.R.style.Theme_Settings,
+            )
+
+        scenario.onFragment { attachedFragment ->
+            val preference =
+                attachedFragment.preferenceScreen.findPreference<TwoStatePreference>(
+                    "bluetooth_disable_le_audio_hw_offload"
+                )
+            assertThat(preference).isNotNull()
+
+            // Trigger change
+            preference!!.onPreferenceChangeListener!!.onPreferenceChange(preference, !initialValue)
+        }
+
+        // Recreate fragment
+        scenario.recreate()
+
+        scenario.onFragment { attachedFragment ->
+            // Confirm reboot on the NEW fragment instance
+            attachedFragment.onRebootDialogConfirmed()
+
+            // Verify property toggled
+            val newValue = SystemProperties.getBoolean(key, false)
+            assertThat(newValue).isEqualTo(!initialValue)
+
+            // Reset property
+            SystemProperties.set(key, initialValue.toString())
+        }
     }
 }
