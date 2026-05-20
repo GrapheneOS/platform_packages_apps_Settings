@@ -21,20 +21,24 @@ import android.net.TetheringManager
 import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceManager
+import androidx.test.annotation.UiThreadTest
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.dx.mockito.inline.extended.ExtendedMockito
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
+import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.settingslib.TetherUtil
 import com.google.common.truth.Truth.assertThat
-import kotlinx.coroutines.delay
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.flowOf
-import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.ArgumentMatchers.anyString
 import org.mockito.MockitoSession
 import org.mockito.kotlin.mock
 import org.mockito.quality.Strictness
@@ -48,7 +52,13 @@ class TetherPreferenceControllerTest {
     private val mockTetheredRepository =
         mock<TetheredRepository> { on { tetheredTypesFlow() }.thenReturn(flowOf(emptySet())) }
 
-    private val controller = TetherPreferenceController(context, TEST_KEY, mockTetheredRepository)
+    private val controller =
+        TetherPreferenceController(
+            context,
+            TEST_KEY,
+            mockTetheredRepository,
+            Dispatchers.Unconfined,
+        )
 
     private val preference = PreferenceCategory(context).apply { key = TEST_KEY }
 
@@ -56,13 +66,18 @@ class TetherPreferenceControllerTest {
 
     @Before
     fun setUp() {
-        mockSession = ExtendedMockito.mockitoSession()
-            .initMocks(this)
-            .mockStatic(TetherUtil::class.java)
-            .strictness(Strictness.LENIENT)
-            .startMocking()
+        mockSession =
+            ExtendedMockito.mockitoSession()
+                .initMocks(this)
+                .mockStatic(TetherUtil::class.java)
+                .mockStatic(RestrictedLockUtilsInternal::class.java)
+                .strictness(Strictness.LENIENT)
+                .startMocking()
 
         ExtendedMockito.doReturn(true).`when` { TetherUtil.isTetherAvailable(context) }
+        ExtendedMockito.doReturn(null).`when` {
+            RestrictedLockUtilsInternal.checkIfRestrictionEnforced(any(), anyString(), anyInt())
+        }
 
         preferenceScreen.addPreference(preference)
         controller.displayPreference(preferenceScreen)
@@ -81,30 +96,31 @@ class TetherPreferenceControllerTest {
     }
 
     @Test
-    fun onViewCreated_whenTetherAvailable() = runBlocking {
+    @UiThreadTest
+    fun onViewCreated_whenTetherAvailable() {
         ExtendedMockito.doReturn(true).`when` { TetherUtil.isTetherAvailable(context) }
 
         controller.onViewCreated(TestLifecycleOwner())
-        delay(100)
 
         assertThat(preference.isVisible).isTrue()
     }
 
     @Test
-    fun onViewCreated_whenTetherNotAvailable() = runBlocking {
+    @UiThreadTest
+    fun onViewCreated_whenTetherNotAvailable() {
         ExtendedMockito.doReturn(false).`when` { TetherUtil.isTetherAvailable(context) }
 
         controller.onViewCreated(TestLifecycleOwner())
-        delay(100)
 
         assertThat(preference.isVisible).isFalse()
     }
 
     @Test
     fun getSummaryResId_bothWifiAndBluetoothOn() {
-        val summaryResId = controller.getSummaryResId(
-            setOf(TetheringManager.TETHERING_WIFI, TetheringManager.TETHERING_BLUETOOTH)
-        )
+        val summaryResId =
+            controller.getSummaryResId(
+                setOf(TetheringManager.TETHERING_WIFI, TetheringManager.TETHERING_BLUETOOTH)
+            )
 
         assertThat(summaryResId).isEqualTo(R.string.tether_settings_summary_hotspot_on_tether_on)
     }

@@ -27,6 +27,8 @@
     <uses-permission android:name="com.android.settings.BATTERY_DATA" />
     <uses-permission android:name="android.permission.PERSONAL_CONTEXT_READ_SETTINGS" />
 
+    <permission android:name="com.android.settings.BATTERY_DATA" tools:node="remove" />
+    <permission android:name="com.android.settings.USE_BIOMETRIC_PROVIDER" tools:node="remove" />
     <application android:debuggable="true">
         <provider android:name="com.android.settings.slices.SettingsSliceProvider"
                   android:authorities="${applicationId}.slices"

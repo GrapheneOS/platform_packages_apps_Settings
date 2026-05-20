@@ -34,6 +34,7 @@ import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.settingslib.TetherUtil
 import com.android.settingslib.Utils
 import com.android.settingslib.spa.framework.util.collectLatestWithLifecycle
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.conflate
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -48,6 +49,7 @@ constructor(
     context: Context,
     key: String,
     private val tetheredRepository: TetheredRepository = TetheredRepository(context),
+    private val backgroundDispatcher: CoroutineDispatcher = Dispatchers.Default,
 ) : BasePreferenceController(context, key) {
 
     private val tetheringManager = mContext.getSystemService(TetheringManager::class.java)!!
@@ -58,7 +60,7 @@ constructor(
         flow { emit(TetherUtil.isTetherAvailable(mContext)) }
             .distinctUntilChanged()
             .conflate()
-            .flowOn(Dispatchers.Default)
+            .flowOn(backgroundDispatcher)
 
     /**
      * Always returns available here to avoid ANR.
@@ -87,10 +89,11 @@ constructor(
         }
     }
 
-    private suspend fun getTitleResId(): Int? = withContext(Dispatchers.Default) {
-        if (isTetherConfigDisallowed(mContext)) null
-        else Utils.getTetheringLabel(tetheringManager)
-    }
+    private suspend fun getTitleResId(): Int? =
+        withContext(backgroundDispatcher) {
+            if (isTetherConfigDisallowed(mContext)) null
+            else Utils.getTetheringLabel(tetheringManager)
+        }
 
     @VisibleForTesting
     @StringRes
@@ -115,7 +118,9 @@ constructor(
         @JvmStatic
         fun isTetherConfigDisallowed(context: Context?): Boolean =
             RestrictedLockUtilsInternal.checkIfRestrictionEnforced(
-                context, UserManager.DISALLOW_CONFIG_TETHERING, UserHandle.myUserId()
+                context,
+                UserManager.DISALLOW_CONFIG_TETHERING,
+                UserHandle.myUserId(),
             ) != null
     }
 }
