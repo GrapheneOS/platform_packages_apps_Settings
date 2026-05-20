@@ -222,6 +222,29 @@ public class DreamPickerControllerTest {
     }
 
     @Test
+    public void onItemClicked_onlyOneSelected_dreamsSwitcherEnabled_doesNotDeselectDream() {
+        // setup
+        final DreamInfo dream1 = createDreamInfo("dream1", true, 0);
+        final DreamInfo dream2 = createDreamInfo("dream2", false, -1);
+        when(mBackend.isDreamSwitcherEnabled()).thenReturn(true);
+        when(mBackend.getDreamInfos()).thenReturn(Arrays.asList(dream1, dream2));
+        final DreamPickerController controller = buildController();
+        controller.updateState(mPreference);
+        final RecyclerView recyclerView = mPreference.findViewById(R.id.dream_list);
+        recyclerView.measure(0, 0);
+        recyclerView.layout(0, 0, 100, 1000);
+
+        // act: try to deselect the only active dream (dream1 at index 0)
+        recyclerView.findViewHolderForAdapterPosition(0).itemView.performClick();
+
+        // verify dream selection was NOT changed
+        verify(mBackend, never()).setActiveDreams(any());
+        assertThat(controller.getSelectedDreams().stream().map(
+                d -> d.componentName).collect(Collectors.toList()))
+                .containsExactly(dream1.componentName);
+    }
+
+    @Test
     public void onItemClicked_selected_dreamsSwitcherEnabled_deselectsDream() {
         // setup
         final DreamInfo dream1 = createDreamInfo("dream1", true, 1);
