@@ -2301,6 +2301,18 @@
                        android:value="com.android.settings.notification.SummarizationPreferenceFragment" />
         </activity>
 
+        <activity
+            android:name="Settings$NotificationHighlightsActivity"
+            android:exported="true"
+            android:permission="android.permission.STATUS_BAR_SERVICE">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.NOTIFICATION_INTELLIGENCE_HIGHLIGHTS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.notification.SystemHighlightPreferenceFragment" />
+        </activity>
+
         <activity android:name=".notification.zen.ZenModeVoiceActivity"
                 android:theme="@*android:style/Theme.DeviceDefault.Settings.Dialog.NoActionBar"
                 android:exported="true"
