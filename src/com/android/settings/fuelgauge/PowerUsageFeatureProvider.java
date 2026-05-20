@@ -138,6 +138,9 @@ public interface PowerUsageFeatureProvider {
             InstrumentedPreferenceFragment fragment,
             BatteryAdvanceInfoController.BatteryAdvanceInfoCallback callback);
 
+    /** Checks whether the battery advance info version is eligible */
+    boolean isBatteryAdvanceInfoVersionEligible(Context context);
+
     /** Checks whether smart battery feature is supported in this device */
     boolean isSmartBatterySupported();
 

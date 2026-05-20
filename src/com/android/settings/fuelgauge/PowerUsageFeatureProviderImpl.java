@@ -198,6 +198,11 @@ public class PowerUsageFeatureProviderImpl implements PowerUsageFeatureProvider 
     }
 
     @Override
+    public boolean isBatteryAdvanceInfoVersionEligible(Context context) {
+        return false;
+    }
+
+    @Override
     public boolean isSmartBatterySupported() {
         return mContext.getResources()
                 .getBoolean(com.android.internal.R.bool.config_smart_battery_available);

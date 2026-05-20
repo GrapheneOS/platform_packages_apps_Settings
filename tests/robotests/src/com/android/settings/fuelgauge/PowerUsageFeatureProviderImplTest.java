@@ -178,6 +178,11 @@ public class PowerUsageFeatureProviderImplTest {
     }
 
     @Test
+    public void isBatteryAdvanceInfoVersionEligible_returnFalse() {
+        assertThat(mPowerFeatureProvider.isBatteryAdvanceInfoVersionEligible(mContext)).isFalse();
+    }
+
+    @Test
     public void isSmartBatterySupported_smartBatterySupported_returnTrue() {
         when(mContext.getResources()
                         .getBoolean(com.android.internal.R.bool.config_smart_battery_available))
