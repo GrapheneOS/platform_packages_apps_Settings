@@ -106,6 +106,26 @@ class TextReadingSetupWizardFragmentTest {
     }
 
     @Test
+    fun clickDoneButton_emptyBackStack_finishesActivity() {
+        launchFragment().use { scenario ->
+            scenario.onFragment { fragment ->
+                val fragmentManager = fragment.parentFragmentManager
+                assertThat(fragmentManager.backStackEntryCount).isEqualTo(0)
+
+                val layout =
+                    fragment
+                        .requireView()
+                        .findViewById<GlifLayout>(R.id.text_reading_suw_screen_layout)
+                val mixin = layout.getMixin(FooterBarMixin::class.java)
+                mixin.primaryButtonView.performClick()
+                fragmentManager.executePendingTransactions()
+
+                assertThat(fragment.requireActivity().isFinishing).isTrue()
+            }
+        }
+    }
+
+    @Test
     fun clickResetButton_showsConfirmDialogWithCorrectContent() {
         launchFragment().use {
             onView(withText(R.string.accessibility_text_reading_reset_button_title))

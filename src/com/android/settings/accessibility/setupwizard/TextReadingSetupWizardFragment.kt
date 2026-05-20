@@ -94,7 +94,11 @@ class TextReadingSetupWizardFragment : BaseSetupWizardFragment() {
 
             // Set Primary Button
             AccessibilitySetupWizardUtils.setPrimaryButton(requireContext(), mixin, R.string.done) {
-                parentFragmentManager.popBackStack()
+                if (parentFragmentManager.backStackEntryCount > 0) {
+                    parentFragmentManager.popBackStack()
+                } else {
+                    requireActivity().finish()
+                }
             }
 
             // Set Secondary Button (Reset)
