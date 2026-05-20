@@ -23,6 +23,7 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.UserManager
 import android.widget.Toast
+import androidx.annotation.VisibleForTesting
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
 import androidx.compose.runtime.getValue
@@ -44,10 +45,12 @@ import com.android.settingslib.spaprivileged.model.app.PackageManagers
 import com.android.settingslib.spaprivileged.model.app.userId
 import com.android.settingslib.spaprivileged.model.enterprise.Restrictions
 import com.android.settingslib.spaprivileged.template.scaffold.RestrictedMenuItem
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.withContext
+
 
 @Composable
 fun AppInfoSettingsMoreOptions(
@@ -119,13 +122,18 @@ private data class AppInfoSettingsMoreOptionsState(
     val shouldShowAccessRestrictedSettings: Boolean,
 )
 
+object AppInfoSettingsMoreOptionsDispatcher {
+    @VisibleForTesting
+    var ioDispatcher: CoroutineDispatcher = Dispatchers.IO
+}
+
 @Composable
 private fun ApplicationInfo.produceState(
     packageManagers: IPackageManagers,
 ): State<AppInfoSettingsMoreOptionsState?> {
     val context = LocalContext.current
     return produceState<AppInfoSettingsMoreOptionsState?>(initialValue = null, this) {
-        withContext(Dispatchers.IO) {
+        withContext(AppInfoSettingsMoreOptionsDispatcher.ioDispatcher) {
             value = getMoreOptionsState(context, packageManagers)
         }
     }

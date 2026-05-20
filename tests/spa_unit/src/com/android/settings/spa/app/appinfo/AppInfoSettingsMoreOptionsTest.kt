@@ -55,6 +55,7 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import kotlinx.coroutines.Dispatchers
 import org.mockito.Mock
 import org.mockito.Mockito.verify
 import org.mockito.MockitoSession
@@ -120,10 +121,12 @@ class AppInfoSettingsMoreOptionsTest {
         whenever(keyguardManager.isKeyguardSecure).thenReturn(false)
         whenever(Utils.isProfileOrDeviceOwner(userManager, devicePolicyManager, PACKAGE_NAME))
             .thenReturn(false)
+        AppInfoSettingsMoreOptionsDispatcher.ioDispatcher = Dispatchers.Main
     }
 
     @After
     fun tearDown() {
+        AppInfoSettingsMoreOptionsDispatcher.ioDispatcher = Dispatchers.IO
         mockSession.finishMocking()
     }
 
