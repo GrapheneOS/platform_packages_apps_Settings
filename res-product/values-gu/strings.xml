@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"ઓળખની તપાસ તમારી ઍપના વણજોઈતા ઍક્સેસને અટકાવે છે. હવે ફિંગરપ્રિન્ટ કે ફેસ અનલૉકનો ઉપયોગ કરતી કોઈપણ ઍપ સાથે ઉપલબ્ધ છે."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"ઓળખની તપાસ તમારી ઍપના વણજોઈતા ઍક્સેસને અટકાવે છે. હવે ચહેરા વડે અનલૉક કરવાની સુવિધા અને ફિંગરપ્રિન્ટ અનલૉકનો ઉપયોગ કરતી કોઈપણ ઍપ સાથે ઉપલબ્ધ છે."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ફાઇલનું સ્થાનાંતરણ"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"અસીમિત મોબાઇલ ડેટા"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"અસીમિત મોબાઇલ અને મીટર્ડ વાઇ-ફાઇ ડેટા"</string>
 </resources>

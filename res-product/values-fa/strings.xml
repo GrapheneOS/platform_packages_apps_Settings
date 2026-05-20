@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"احراز هویت مانع از دسترسی ناخواسته به برنامه‌های شما می‌شود اکنون برای تمام برنامه‌های که از «قفل‌گشایی با چهره یا اثر انگشت» استفاده می‌کنند، دردسترس است."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"احراز هویت مانع از دسترسی ناخواسته به برنامه‌های شما می‌شود اکنون برای تمام برنامه‌های که از باز کردن قفل با چهره و «قفل‌گشایی با اثر انگشت» استفاده می‌کنند، دردسترس است."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"انتقال فایل"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"داده تلفن همراه نامحدود"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"‏دسترسی نامحدود به داده تلفن همراه و داده Wi-Fi با حجم محدود"</string>
 </resources>
