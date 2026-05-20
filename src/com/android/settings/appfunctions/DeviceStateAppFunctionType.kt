@@ -30,6 +30,7 @@ enum class DeviceStateAppFunctionType(val functionId: String) {
 
     // AppFunctions for getting device state
     GET_DEVICE_STATE("getDeviceStateItem"),
+    GET_DEVICE_STATE_ITEMS("getDeviceStateItems"),
 
     // AppFunctions for setting device state
     SET_DEVICE_STATE("setDeviceStateItem"),

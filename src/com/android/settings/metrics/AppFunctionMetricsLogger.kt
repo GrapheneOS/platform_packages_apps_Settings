@@ -75,6 +75,8 @@ fun DeviceStateAppFunctionType.toMetricsId(): Int {
         DeviceStateAppFunctionType.GET_APPS -> SettingsEnums.APP_FUNCTION_GET_APPS
         DeviceStateAppFunctionType.GET_METADATA -> SettingsEnums.APP_FUNCTION_GET_METADATA
         DeviceStateAppFunctionType.GET_DEVICE_STATE -> SettingsEnums.APP_FUNCTION_GET_DEVICE_STATE
+        // TODO b/515374540: Update the enum value.
+        DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS -> SettingsEnums.UNKNOWN_APP_FUNCTION
         DeviceStateAppFunctionType.SET_DEVICE_STATE -> SettingsEnums.APP_FUNCTION_SET_DEVICE_STATE
         DeviceStateAppFunctionType.ADJUST_DEVICE_STATE_BY_PERCENTAGE ->
             SettingsEnums.APP_FUNCTION_ADJUST_DEVICE_STATE_BY_PERCENTAGE
