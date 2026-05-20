@@ -20,6 +20,8 @@ import android.content.Context
 import android.content.Intent
 import android.os.UserManager
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -34,6 +36,7 @@ import com.android.settings.core.BasePreferenceController.DISABLED_FOR_USER
 import com.android.settings.development.DevelopmentSettingsDashboardFragment
 import com.android.settings.spa.preference.ComposePreference
 import com.android.settingslib.spa.testutils.delay
+import com.android.settingslib.spa.testutils.waitUntilExists
 import com.android.settingslib.spaprivileged.framework.common.userManager
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -54,15 +57,15 @@ import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
 class DeveloperOptionsControllerTest {
-    @get:Rule
-    val composeTestRule = createComposeRule()
+    @get:Rule val composeTestRule = createComposeRule()
 
     private val mockUserManager = mock<UserManager>()
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { userManager } doReturn mockUserManager
-        doNothing().whenever(mock).startActivity(any())
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { userManager } doReturn mockUserManager
+            doNothing().whenever(mock).startActivity(any())
+        }
 
     private var isDevelopmentSettingsEnabledFlow = MutableStateFlow(false)
 
@@ -122,29 +125,26 @@ class DeveloperOptionsControllerTest {
 
     @Test
     fun title_isDisplayed() {
-        composeTestRule.setContent {
-            controller.Content()
-        }
+        composeTestRule.setContent { controller.Content() }
 
-        composeTestRule.onNodeWithText(
-            context.getString(com.android.settingslib.R.string.development_settings_title)
-        ).assertIsDisplayed()
+        composeTestRule
+            .onNodeWithText(
+                context.getString(com.android.settingslib.R.string.development_settings_title)
+            )
+            .assertIsDisplayed()
     }
 
     @Test
     fun onClick_launchDevelopmentSettingsDashboardFragment() {
-        composeTestRule.setContent {
-            controller.Content()
-        }
+        composeTestRule.setContent { controller.Content() }
 
-        composeTestRule.onNodeWithText(
-            context.getString(com.android.settingslib.R.string.development_settings_title)
-        ).performClick()
+        val title = context.getString(com.android.settingslib.R.string.development_settings_title)
+        composeTestRule.waitUntilExists(hasText(title) and hasClickAction())
+
+        composeTestRule.onNodeWithText(title).performClick()
         composeTestRule.delay()
 
-        val intent = argumentCaptor<Intent> {
-            verify(context).startActivity(capture())
-        }.firstValue
+        val intent = argumentCaptor<Intent> { verify(context).startActivity(capture()) }.firstValue
         assertThat(intent.getStringExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT))
             .isEqualTo(DevelopmentSettingsDashboardFragment::class.qualifiedName)
     }
