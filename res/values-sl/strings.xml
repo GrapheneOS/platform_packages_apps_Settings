@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Odstrani povezavo"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Želite prekiniti povezavo z aplikacijo?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g> se ne bo več povezala z napravo <xliff:g id="DEVICE_NAME">%2$s</xliff:g>."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Poskusno. Izboljša kakovost zvoka."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Podpora za deljenje zvoka, funkcijo Auracast in igranje iger s kratko zakasnitvijo"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Baterija"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Baterija, polnjenje"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Napravo <xliff:g id="DEVICE_NAME">%1$s</xliff:g> preklopite v način za seznanjanje in poskusite znova vzpostaviti povezavo.\n\nČe ta naprava ni v bližini, vam ni treba storiti ničesar."</string>
@@ -1488,7 +1488,7 @@
     <string name="sim_lock_settings" msgid="7331982427303002613">"Nastavitve zaklepanja kartice SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Zaklepanje kartice SIM"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Zakleni kartico SIM"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Spremeni kodo PIN kartice SIM"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Sprememba kode PIN kartice SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"Koda PIN za kartico SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Zaklenite kartico SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Odklenite kartico SIM"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Premikaj zaslon neprekinjeno, kot se premika miška"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Premikaj zaslon tako, da bo miška na sredi zaslona"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Premakni zaslon, ko se miška dotakne robov zaslona"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Pri uporabi povečave v celozaslonskem načinu se premikanje zaslona izvaja neprekinjeno tako, kot se premika miška"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Pri uporabi povečave v celozaslonskem načinu se premikanje zaslona izvaja tako, da je miška na sredini zaslona"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Pri uporabi povečave v celozaslonskem načinu se premikanje zaslona izvede, ko se miška dotakne robov zaslona"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Sledenje vnašanju"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Lupa sledi besedilu med tipkanjem"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Sledenje fokusu na tipkovnici"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Izbriši"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Preimenuj"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Izbriši"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Ali želite izbrisati način »<xliff:g id="MODE">%1$s</xliff:g>«?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Uredi"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Razporedi"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Razpored"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ne zdaj"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Preberite več o napredni zaščiti pomnilnika."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Preverjanje operacijskega sistema Android"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Preverjanje varnosti različice v napravi"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"preverjanje, preglednost, binarni program"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Preverjanje operacijskega sistema Android preveri, ali naprava uporablja uradno in varno različico Androida.\n\nZa dodatno varnost lahko za neodvisno preverjanje uporabite zaupanja vredno drugo napravo."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Podatki niso na voljo."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Potrdilo za Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Potrjena"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ni potrjena"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Ta naprava je uspešno opravila preizkus združljivosti z Androidom in lahko varno izvaja aplikacije iz Googla in Trgovine Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Ta naprava ni uspešno opravila preizkusa združljivosti z Androidom in morda ni varna."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Razširjenost različice"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko razširjena"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Manj pogosta"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ta različica je trenutno nameščena v velikem številu naprav Android. Široko razširjene različice so preverjene in pri njih obstaja manjša verjetnost, da jih je kdo spreminjal."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ta različica je na voljo samo v majhnem številu naprav iste vrste kot vaša naprava. Pri manj pogostih različicah obstaja večja verjetnost, da niso varne. To težavo boste morda odpravili, če boste posodobili napravo."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Zagonski nalagalnik"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zaklenjeno"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odklenjeno"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Ko je zagonski nalagalnik zaklenjen, je v tej napravi mogoče namestiti samo uradne, preverjene različice Androida."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Ko je zagonski nalagalnik odklenjen, je v tej napravi mogoče namestiti neuradne in potencialno nevarne različice. Če želite zakleniti zagonski nalagalnik, upoštevajte navodila proizvajalca naprave."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Preverjanje z drugo napravo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Zgoščena vrednost preverjanja ob zagonu"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Če želite preveriti, ali je različica Androida pristna, lahko uporabite zaupanja vredno drugo napravo."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Kaj potrebujete"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Druga naprava z brskalnikom"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Uporabite računalnik, tablični računalnik ali telefon, ki mu zaupate."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Preverjanje je dokončano"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Spodnje podatke o napravi primerjajte s podatki v drugi napravi, da se prepričate, da se ujemajo."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Če se podatki v obeh napravah ne ujemajo, ta naprava morda uporablja različico Androida, ki ni varna in predstavlja varnostna tveganja."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Napaka"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Generiranje potrdila o potrditvi ni uspelo."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Preverjanje veljavnosti potrdila o potrditvi ni uspelo."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Pridobivanje podatkov iz omrežja ni uspelo. Preverite internetno povezavo in poskusite znova."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Strežnik je vrnil nepričakovan odgovor. Poskusite znova pozneje."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Zgoščene vrednosti preverjanja ob zagonu za to napravo ni bilo mogoče pridobiti. Za pomoč se obrnite na proizvajalca naprave."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ta delovni profil upravlja:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Upravlja: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Privzeto odpiranje"</string>
@@ -6188,6 +6197,12 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedavno nameščeno"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dovoli aplikacijo"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokirano"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtri spletne vsebine"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"filtri spletnih mest, blokiranje spletnih mest, filtri v brskalniku, blokiranje eksplicitnih spletnih mest, filtriranje spletnih mest, blokiranje rezultatov iskanja, filtriranje eksplicitnih rezultatov iskanja, omejitve vsebine"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Spletna mesta"</string>
@@ -6336,8 +6351,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Aplikaciji dovoli odkrivanje vnosnih naprav (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Če dovolite dostop, lahko zlonamerne aplikacije preprogramirajo vaše vnosne naprave (HID) in ogrozijo sistem. Aplikacije lahko na primer simulirajo vnose s tipkovnico ali miško za upravljanje sistema, ko ni odprt. Preden odobrite dostop, se prepričajte, da zaupate aplikacijam."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"vnosna naprava, hid, človeški vnos, dostop, naprava"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Upravljanje prilagajanja zunanjih naprav"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Aplikaciji dovoli prilagajanje zunanjih naprav"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"To dovoljenje aplikaciji omogoča prilagajanje funkcij tipk in gumbov zunanjih naprav."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tipkovnica, miška, zunanja naprava, prilagajanje"</string>
 </resources>

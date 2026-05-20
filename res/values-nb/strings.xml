@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Fjern tilknytning"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Vil du koble fra appen?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g>-appen kobler ikke lenger til <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"På forsøksstadiet. Bedrer lydkvaliteten."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Støtte for lyddeling, Auracast og gaming med kort tidsforsinkelse"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batteri"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batteri, lader"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Sett <xliff:g id="DEVICE_NAME">%1$s</xliff:g> i sammenkoblingsmodus, og prøv å koble sammen på nytt.\n\nHvis ikke denne enheten er i nærheten, trenger du ikke å gjøre noe."</string>
@@ -1488,13 +1488,13 @@
     <string name="sim_lock_settings" msgid="7331982427303002613">"Innstillinger for SIM-lås"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lås"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lås SIM-kortet"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Endre SIM-PIN-kode"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Endre PIN-koden for SIM-kortet"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN-koden for SIM-kortet"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Lås SIM-kortet"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Lås opp SIM-kortet"</string>
     <string name="sim_enter_old" msgid="6882545610939674813">"Gammel PIN-kode for SIM-kortet"</string>
     <string name="sim_enter_new" msgid="9010947802784561582">"Ny PIN-kode for SIM-kort"</string>
-    <string name="sim_reenter_new" msgid="6131418271490374263">"Skriv inn ny PIN-kode på nytt"</string>
+    <string name="sim_reenter_new" msgid="6131418271490374263">"Skriv inn den nye PIN-koden på nytt"</string>
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM-kode for PIN-kort"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Skriv inn en PIN-kode på 4 til 8 sifre"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN-kodene er ikke like"</string>
@@ -1519,7 +1519,7 @@
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Krev PIN-kode for å bruke telefonen"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Låseskjerm kreves for automatisk SIM-beskyttelse. Bare manuell beskyttelse er tilgjengelig nå"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Skriv inn PIN-koden for å slå på SIM-lås"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"Skriv inn den gjeldende PIN-koden for SIM-kortet for å fortsette"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Skriv inn PIN-koden for SIM-kortet for å fortsette"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Skriv inn PIN-koden for å slå av SIM-lås"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Bruk operatørstandarden"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Velg modus for SIM-beskyttelse"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Beveg skjermen kontinuerlig når musen beveger seg"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Beveg skjermen, og hold musen midt på skjermen"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Beveg skjermen når musen berører kantene av skjermen"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Beveg skjermen kontinuerlig når musen beveger seg når du bruker forstørring i fullskjerm"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Flytt skjermen slik at musen blir værende midt på skjermen når du bruker forstørring i fullskjerm"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Flytt skjermen når musen berører kantene av skjermen når du bruker forstørring i fullskjerm"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Følg skriving"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Forstørrelsesglasset følger teksten når du skriver"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Følg tastaturfokuset"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Slett"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Gi nytt navn"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Slett"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Vil du slette «<xliff:g id="MODE">%1$s</xliff:g>»?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Endre"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Tidsplaner"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Tidsplan"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ikke nå"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Finn ut mer om avansert minnebeskyttelse."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS-sjekk"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Sjekk sikkerheten til delversjonen av enheten din"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"bekreftelse, åpenhet, binær"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS-sjekk sjekker at enheten din kjører en offisiell og sikker Android-versjon.\n\nSom et ekstra sikkerhetstiltak kan du bruke en klarert enhet nummer to til å utføre en uavhengig bekreftelse."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Ingen informasjon er tilgjengelig."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-sertifisering"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifisert"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ikke sertifisert"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Denne enheten har bestått Android-kompatibilitetstesten og kan kjøre apper fra Google og Play-butikken på en trygg måte."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Denne enheten har ikke bestått Android-kompatibilitetstesten og kan være utrygg."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Utbredelse av delversjon"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Bredt distribuert"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Uvanlig"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Denne delversjonen er for øyeblikket installert på et stort antall Android-enheter. Delversjoner som er distribuert bredt, er bekreftet, og det er mindre sannsynlighet for at de er blitt tuklet med."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Denne delversjonen finnes bare på et lite antall enheter av samme type som enheten din. Det er mer sannsynlig at uvanlige delversjoner er utrygge. Problemet kan kanskje løses ved å oppdatere enheten."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Oppstartsinnlaster"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Låst"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ulåst"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Når oppstartsinnlasteren er låst, kan bare offisielle, bekreftede Android-versjoner installeres på denne enheten."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Når oppstartsinnlasteren er opplåst, kan uoffisielle og potensielt farlige versjoner installeres på denne enheten. For å låse oppstartsinnlasteren, følg veiledningen fra enhetsprodusenten."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Bekreft med en annen enhet"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-verdi for bekreftet oppstart"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kan dobbeltsjekke om Android-versjonen din er ekte, ved å bruke en klarert enhet nummer to."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Dette trenger du"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"En annen enhet med nettleser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Bruk en datamaskin, et nettbrett eller en telefon du stoler på."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Bekreftelsen er fullført"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Sammenlign enhetsinformasjonen nedenfor med informasjonen på den andre enheten for å sjekke at de stemmer overens."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Hvis informasjonen på de to enhetene ikke er lik, kan det hende at denne enheten bruker en usikker versjon av Android med sikkerhetsrisikoer."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Feil"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Kunne ikke generere attesteringssertifikatet."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Kunne ikke validere attesteringssertifikatet."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Kunne ikke hente informasjon fra nettverket. Sjekk internettilkoblingen og prøv på nytt."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Tjeneren returnerte et uventet svar. Prøv på nytt senere."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Kunne ikke hente hash-verdien for bekreftet oppstart for denne enheten. Kontakt produsenten av enheten for å få hjelp."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Denne jobbprofilen administreres av:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administrert av <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Åpne som standard"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Butikkene vurderer innhold på ulike måter. Vurderingen til en app kan variere fra butikk til butikk."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrer apper etter aldersgrense"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Appgrenser"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Navn"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Installert nylig"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tillat appen"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokkert"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Nettinnholdsfiltre"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Nettstedsfiltre, Blokker nettsteder, Nettleserfiltre, Blokker ikke-barnevennlige nettsteder, Filtrer nettsteder, Blokker søkeresultater, Filtrer ikke-barnevennlige søkeresultater, innholdsbegrensninger"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Nettsteder"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Tillat at appen oppdager HID-er (Human Interface Devices)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Hvis du gir tilgang, kan skadelige apper omprogrammere HID-ene dine og utsette systemet ditt for sikkerhetsbrudd. Apper kan for eksempel simulere tastatur- eller museinndata for å kontrollere systemet når det ikke er åpent. Sørg for at du stoler på apper når du gir tilgang."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Admin. tilpasning av eksterne enheter"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"La appen tilpasse den eksterne enheten"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Med denne tillatelsen kan appen tilpasse funksjonaliteten til taster og knapper på eksterne enheter."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatur, mus, eksterne enheter, tilpasning"</string>
 </resources>

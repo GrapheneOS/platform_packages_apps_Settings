@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Noņemt saistījumu"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Vai atvienot lietotni?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Lietotne <xliff:g id="APP_NAME">%1$s</xliff:g> vairs netiks savienota ar jūsu ierīci (<xliff:g id="DEVICE_NAME">%2$s</xliff:g>)."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Eksperimentāla. Uzlabo audio kvalitāti."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Atbalsts audio kopīgošanai, Auracast un spēlēm ar zemu latentumu"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Akumulators"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Akumulators, uzlāde"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Pārslēdziet ierīci <xliff:g id="DEVICE_NAME">%1$s</xliff:g> režīmā savienošanai pārī un mēģiniet vēlreiz izveidot savienojumu.\n\nJa šī ierīce neatrodas tuvumā, jums nav jāveic nekādas darbības."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Nepārtraukti pārvietot ekrānu līdz ar peles kursoru"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Pārvietot ekrānu, saglabājot peles kursoru ekrāna centrā"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Pārvietot ekrānu, kad peles kursors pieskaras ekrāna malām"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Nepārtraukti pārvietot ekrānu līdz ar peles kursoru, kad tiek izmantots visa ekrāna palielinājums"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Pārvietot ekrānu, saglabājot peles kursoru ekrāna centrā, kad tiek izmantots visa ekrāna palielinājums"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Pārvietot ekrānu, kad peles kursors pieskaras ekrāna malām, izmantojot visa ekrāna palielinājumu"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Pielāgot rakstīšanai"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Rakstīšanas laikā lupa seko tekstam."</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Sekot tastatūras fokusam"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Dzēst"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Pārdēvēt"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Dzēst"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Vai dzēst skaņas failu “<xliff:g id="MODE">%1$s</xliff:g>”?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Rediģēt"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Grafiki"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Grafiks"</string>
@@ -4432,32 +4428,51 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Vēlāk"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Uzziniet vairāk par uzlaboto atmiņas aizsardzību."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS verifikācija"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Pārbaudīt ierīces būvējuma drošību"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verifikācija, pārredzamība, binārā programma"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS verifikācija pārbauda, vai jūsu ierīcē darbojas oficiāla un droša Android versija.\n\nPapildu drošībai varat izmantot uzticamu otro ierīci, lai veiktu neatkarīgu verifikāciju."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Informācija nav pieejama."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect sertifikācija"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertificēts"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nav sertificēts"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Šī ierīce ir izturējusi Android saderības testēšanu, un tajā var droši izmantot Google lietotnes un lietotnes no Play veikala."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Šī ierīce nav izturējusi Android saderības testēšanu un var būt nedroša."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Būvējuma izplatība"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plaši izplatīts"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Maz izplatīts"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Šis būvējums pašlaik ir instalēts lielā skaitā Android ierīču. Plaši izplatīti būvējumi tiek verificēti, un, visticamāk, nenotiks neatļauta iejaukšanās to darbībā."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Šis būvējums ir atrodams tikai nelielā skaitā ierīču, kas ir tāda paša veida ierīces kā jūsu ierīce. Maz izplatīti būvējumi visbiežāk nav droši. Iespējams, šo problēmu var novērst, atjauninot ierīci."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Operētājsistēmu ielādes rīks"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloķēts"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Atbloķēts"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Kamēr operētājsistēmu ielādes rīks ir bloķēts, šajā ierīcē var instalēt tikai oficiālus, verificētus Android būvējumus."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Kamēr operētājsistēmu ielādes rīks ir atbloķēts, šajā ierīcē var instalēt neoficiālus un potenciāli bīstamus būvējumus. Lai bloķētu operētājsistēmu ielādes rīku, izpildiet ierīces ražotāja sniegtos norādījumus."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificēšana, izmantojot citu ierīci"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verificētas palaišanas jaucējvērtība"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Varat pārbaudīt, vai jūsu Android versija ir autentiska, izmantojot uzticamu otro ierīci."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Lietošanai nepieciešamais"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Cita ierīce ar pārlūku"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Izmantojiet uzticamu datoru, planšetdatoru vai tālruni."</string>
-    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Otrajā ierīcē pārejiet uz nākamajā ekrānā rādīto vietrādi URL."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Otrā ierīcē pārejiet uz nākamajā ekrānā rādīto vietrādi URL."</string>
     <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Izmantojot šo ierīci, skenējiet kvadrātkodu, kas tiek rādīts jūsu otrā ierīcē."</string>
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Pārbaudiet, vai abos ekrānos rādītā informācija ir identiska."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Esmu gatavs"</string>
@@ -4469,14 +4484,8 @@
     <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Notiek ierīces informācijas sūtīšana…"</string>
     <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Šis process var ilgt kādu brīdi."</string>
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifikācija pabeigta"</string>
-    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Salīdziniet tālāk norādīto ierīces informāciju ar otrā ierīcē redzamo informāciju, lai pārliecinātos, ka tās saskan."</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Salīdziniet tālāk norādīto ierīces informāciju ar otrā ierīcē redzamo informāciju, lai pārliecinātos, ka tā saskan."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ja abās ierīcēs rādītā informācija nesaskan, šajā ierīcē, iespējams, tiek izmantota nedroša Android versija, kas rada drošības riskus."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Kļūda"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Neizdevās ģenerēt apliecinājuma sertifikātu."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Neizdevās validēt apliecinājuma sertifikātu."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Neizdevās izgūt informāciju no tīkla. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Serveris atgrieza neparedzētu atbildi. Vēlāk mēģiniet vēlreiz."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Nevarēja iegūt verificētas palaišanas jaucējvērtību šai ierīcei. Lai saņemtu palīdzību, sazinieties ar ierīces ražotāju."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šis darba profils tiek pārvaldīts, izmantojot:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Pārvalda <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atvērt pēc noklusējuma"</string>
@@ -6183,12 +6192,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Katrā veikalā saturs tiek vērtēts atšķirīgi. Lietotnes vērtējums dažādos veikalos var atšķirties."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrēt lietotnes pēc satura vērtējumiem"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Lietotņu ierobežojumi"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nosaukums"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nesen instalētās"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Atļaut lietotni"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloķēta"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Tīmekļa satura filtri"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Vietņu filtri, Bloķēt vietnes, Pārlūka filtri, Bloķēt necenzētas vietnes, Filtrēt vietnes, Bloķēt meklēšanas rezultātus, Filtrēt necenzētus meklēšanas rezultātus, satura ierobežojumi"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Vietnes"</string>
@@ -6337,8 +6350,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Atļaut lietotnei atrast cilvēka saskarnes ierīces (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ja atļausiet piekļuvi, ļaunprātīgas lietotnes var pārprogrammēt jūsu HID ierīces, lai apdraudētu jūsu sistēmu. Piemēram, lietotnes var simulēt jūsu tastatūras ievades vai ievades ar peli datus, lai kontrolētu jūsu sistēmu, kad lietotne nav atvērta. Pirms piekļuves atļaušanas pārliecinieties, ka uzticaties lietotnēm."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, cilvēks, piekļuve, ierīce"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Perifērijas ierīču pielāgošanas pārvaldība"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Atļaut lietotnei pielāgot perifērijas ierīces"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Ar šo atļauju lietotnei tiek ļauts pielāgot perifērijas ierīču taustiņu un pogu funkcijas."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatūra, pele, perifērijas ierīce, pielāgošana"</string>
 </resources>

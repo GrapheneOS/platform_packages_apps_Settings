@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"အဖွဲ့ကို ဖယ်ရှားရန်"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"အက်ပ် ချိတ်ဆက်မှုဖြုတ်မလား။"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်သည် သင့် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ကို ချိတ်ဆက်တော့မည်မဟုတ်ပါ"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"စမ်းသပ်ဆဲ။ အသံအရည်အသွေး ပိုကောင်းသည်။"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"အော်ဒီယို မျှဝေခြင်း၊ Auracast၊ တုံ့ပြန်ချိန်မြန်ဆန်စွာဂိမ်းကစားခြင်း ပံ့ပိုးမှု"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ဘက်ထရီ"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ဘက်ထရီ၊ အားသွင်းနေသည်"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ကို တွဲချိတ်ခြင်းမုဒ်တွင် ထားပြီး ထပ်မံချိတ်ဆက်ကြည့်ပါ။\n\nဤစက်ပစ္စည်း အနီးတစ်ဝိုက်၌ မရှိပါက သင်ဘာမျှလုပ်စရာမလိုပါ။"</string>
@@ -1494,7 +1494,7 @@
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"ဆင်းမ်လော့ခ်ဖွင့်ပါ"</string>
     <string name="sim_enter_old" msgid="6882545610939674813">"ဆင်းကတ် ပင်နံပါတ်အဟောင်း"</string>
     <string name="sim_enter_new" msgid="9010947802784561582">"ဆင်းကတ် ပင်နံပါတ် အသစ်"</string>
-    <string name="sim_reenter_new" msgid="6131418271490374263">"PIN အသစ်ကို ပြန်ရိုက်ထည့်ပါ"</string>
+    <string name="sim_reenter_new" msgid="6131418271490374263">"ပင်နံပါတ်အသစ်ကို ပြန်ရိုက်ထည့်ပါ"</string>
     <string name="sim_change_pin" msgid="1104103818545005448">"ဆင်းကတ် ပင်နံပါတ်"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"ဂဏန်း ၄ - ၈ လုံးပါ ပင်နံပါတ်ကို ထည့်ပါ"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"ပင်နံပါတ် မတူပါ"</string>
@@ -1519,7 +1519,7 @@
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ဖုန်းသုံးရန် ပင်နံပါတ်လိုအပ်သည်"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"အလိုအလျောက် ဆင်းမ်ကတ်ကာကွယ်မှုအတွက် လော့ခ်မျက်နှာပြင် လိုအပ်သည်။ လောလောဆယ်တွင် ကိုယ်တိုင်လုပ်ခြင်းသာ ရနိုင်သည်"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"ဆင်းမ်လော့ခ်ဖွင့်ရန် ပင်နံပါတ်ထည့်ပါ"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"ရှေ့ဆက်ရန် သင့်ဆင်းမ်ကတ် ပင်နံပါတ်ကို ထည့်ပါ"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"ရှေ့ဆက်ရန် သင့်လက်ရှိဆင်းမ်ကတ် ပင်နံပါတ် ထည့်ပါ"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"ဆင်းမ်လော့ခ်ချရန် ပင်နံပါတ်ထည့်ပါ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ဖုန်းကုမ္ပဏီ၏ မူရင်းသုံးရန်"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ဆင်းမ်ကတ် အကာအကွယ်မုဒ် ရွေးပါ"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"မောက်စ်ရွှေ့သည့်အတိုင်း စခရင်ဆက်ရွှေ့ရန်"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"မောက်စ်ကို စခရင်အလယ်တွင်ထားပြီး စခရင်ရွှေ့ရန်"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"စခရင်၏ ထောင့်စွန်းများကို မောက်စ်ထိသည့်အခါ စခရင်ရွှေ့ရန်"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"စခရင်အပြည့်ချဲ့ခြင်း သုံးသောအခါ မောက်စ်ရွှေ့သည့်အတိုင်း စခရင်ကို ဆက်တိုက်ရွှေ့ရန်"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"စခရင်အပြည့်ချဲ့ခြင်း သုံးသောအခါ မောက်စ်ကို စခရင်အလယ်တွင်ထားပြီး စခရင်ကို ရွှေ့ရန်"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"စခရင်အပြည့်ချဲ့ခြင်း သုံးသောအခါ စခရင်၏ ထောင့်စွန်းများကို မောက်စ်ထိသည့်အခါ စခရင်ရွှေ့ရန်"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ရိုက်သည့်စာသားနောက် လိုက်ခြင်း"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"မှန်ဘီလူးသည် သင်စာရိုက်သည့်နောက်သို့ လိုက်သည်"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"ကီးဘုတ်အာရုံပြုမှုများ လိုက်ကြည့်ခြင်း"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ဖျက်ရန်"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"အမည်ပြောင်းရန်"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ဖျက်ရန်"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"“<xliff:g id="MODE">%1$s</xliff:g>” ကို ဖျက်မလား"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"တည်းဖြတ်ရန်"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"အချိန်ဇယားများ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"အချိန်ဇယား"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ယခုမလုပ်ပါ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"‘အဆင့်မြင့်မှတ်ဉာဏ် အကာအကွယ်’ အကြောင်း ပိုမိုလေ့လာရန်။"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS အတည်ပြုခြင်း"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"သင့်စက်တည်ဆောက်မှု၏ လုံခြုံရေးကို စစ်ဆေးပါ"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"အတည်ပြုခြင်း၊ ပွင့်လင်းမြင်သာမှု၊ ဘိုင်နရီ"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS အတည်ပြုချက်သည် သင့်စက်တွင် တရားဝင်ပြီး လုံခြုံသော Android ဗားရှင်းကို သုံးနေကြောင်း စစ်ဆေးသည်။\n\nအပိုဆောင်းလုံခြုံရေးအတွက် သီးခြားအတည်ပြုချက် လုပ်ဆောင်ရန် စိတ်ချရသော ဒုတိယစက်ကို သုံးနိုင်သည်။"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"အချက်အလက် မရှိပါ။"</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Google Play Protect အသိအမှတ်ပြုလက်မှတ်"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"အသိအမှတ်ပြုပြီးဖြစ်သည်"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"အသိအမှတ်ပြုမထားပါ"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်ထားပြီး Google နှင့် Google Play Store မှ အက်ပ်များကို လုံခြုံစွာ လုပ်ဆောင်နိုင်သည်။"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်မထားသဖြင့် မလုံခြုံနိုင်ပါ။"</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"တည်ဆောက်မှု ပျံ့နှံ့ခြင်း"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသည်"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"ထူးခြား"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ဤတည်ဆောက်မှုကို Android စက်ပစ္စည်း အများအပြားတွင် လောလောဆယ် ထည့်သွင်းထားသည်။ ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသော တည်ဆောက်မှုများကို အတည်ပြုထားပြီး အလွဲသုံးစားပြုခံရနိုင်ခြေ နည်းသည်။"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"ဤတည်ဆောက်မှုကို သင့်စက်အမျိုးအစားတူ စက်အနည်းငယ်တွင်သာ တွေ့ရသည်။ အသုံးနည်းသော တည်ဆောက်မှုများသည် မလုံခြုံနိုင်ခြေ ပိုများသည်။ သင့်စက်ကို အပ်ဒိတ်လုပ်ခြင်းဖြင့် ဤပြဿနာကို ဖြေရှင်းနိုင်သည်။"</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"စနစ်စတင်မှု"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"လော့ခ်ချထားသည်"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"လော့ခ်ဖွင့်ထားသည်"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"စနစ်စတင်မှုကို လော့ခ်ချထားစဉ် ဤစက်တွင် တရားဝင်၊ အတည်ပြုထားသော Android တည်ဆောက်မှုများကိုသာ ထည့်သွင်းနိုင်သည်။"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"စနစ်စတင်မှုကို ဖွင့်ထားစဉ် ဤစက်တွင် တရားဝင်မဟုတ်သော၊ အန္တရာယ်ရှိနိုင်သော တည်ဆောက်မှုများကို ထည့်သွင်းနိုင်သည်။ စနစ်စတင်မှုကို လော့ခ်ချရန် စက်ထုတ်လုပ်သူ၏ ညွှန်ကြားချက်များအတိုင်း လုပ်ဆောင်ပါ။"</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"အခြားစက်ဖြင့် အတည်ပြုပါ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"အတည်ပြုထားသော စနစ်စတင်မှု ဟက်ရှ်ကုဒ်"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ယုံကြည်ရသော ဒုတိယစက်ပစ္စည်းကို သုံးခြင်းဖြင့် သင်၏ Android ဗားရှင်းသည် စစ်မှန်မှု ရှိ၊ မရှိ သေချာစွာ စစ်ဆေးနိုင်သည်။"</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"သင်လိုအပ်မည့် အရာများ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ဘရောင်ဇာပါသော အခြားစက်"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ယုံကြည်ရသော ကွန်ပျူတာ၊ တက်ဘလက် (သို့) ဖုန်းကို သုံးပါ။"</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"စိစစ်ပြီးပါပြီ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"အောက်ပါစက်အချက်အလက်များသည် သင်၏ အခြားစက်ပစ္စည်းပေါ်ရှိ အချက်အလက်များနှင့် တူညီကြောင်းသေချာစေရန် နှိုင်းယှဉ်ပါ။"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"စက်နှစ်ခုစလုံးရှိ အချက်အလက်များ မတူညီပါက ဤစက်ပစ္စည်းသည် လုံခြုံရေးအန္တရာယ်ရှိသည့် မလုံခြုံသော Android ဗားရှင်းကို သုံးနေခြင်းဖြစ်နိုင်သည်။"</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"အမှား"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"အထောက်အထားပြ အသိအမှတ်ပြုလက်မှတ် ထုတ်လုပ်၍မရလိုက်ပါ။"</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"အထောက်အထားပြ အသိအမှတ်ပြုလက်မှတ်ကို အတည်ပြု၍မရလိုက်ပါ။"</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ကွန်ရက်မှ အချက်အလက်ကို ယူ၍မရလိုက်ပါ။ အင်တာနက် ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။"</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"ဆာဗာသည် မမျှော်လင့်သော တုံ့ပြန်ချက်ကို ပြန်ပို့သည်။ နောက်မှထပ်စမ်းပါ။"</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ဤစက်အတွက် အတည်ပြုထားသော စနစ် စတင်မှု ဟက်ရှ်ကုဒ်ကို ယူ၍မရလိုက်ပါ။ အကူအညီအတွက် စက်ပစ္စည်းထုတ်လုပ်သူကို ဆက်သွယ်ပါ။"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ဤအလုပ်ပရိုဖိုင်ကို စီမံခန့်ခွဲသူ-"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> မှ စီမံသည်။"</string>
     <string name="launch_by_default" msgid="892824422067985734">"အလိုအလျောက် ဖွင့်ရန်"</string>
@@ -6183,12 +6192,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ဆိုင်တစ်ခုစီသည် အကြောင်းအရာကို ကွဲပြားစွာ အဆင့်သတ်မှတ်သည်။ အက်ပ်တစ်ခု၏ အဆင့်သတ်မှတ်ချက်သည် စတိုးများအလိုက် ကွဲပြားနိုင်သည်။"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"အရွယ်သတ်မှတ်ချက်များဖြင့် အက်ပ်များကို စစ်ထုတ်ရန်"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"အက်ပ်ကန့်သတ်ချက်များ"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"အမည်"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"မကြာသေးမီက ထည့်သွင်းထားသည်များ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"အက်ပ်ကို ခွင့်ပြုရန်"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ပိတ်ထားသည်"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ဝဘ်အကြောင်းအရာဖီလ်တာ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ဝဘ်ဆိုက်ဖီလ်တာ၊ ဝဘ်ဆိုက်များပိတ်ထားရန်၊ ဘရောင်ဇာဖီလ်တာများ၊ မဖွယ်မရာဝဘ်ဆိုက်များ ပိတ်ထားရန်၊ ဝဘ်ဆိုက်များကို စစ်ထုတ်ရန်၊ ရှာဖွေမှုရလဒ်များ ပိတ်ထားရန်၊ မဖွယ်မရာ ရှာဖွေမှုရလဒ်များကို စစ်ထုတ်ရန်၊ အကြောင်းအရာ ကန့်သတ်ချက်များ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ဝဘ်ဆိုက်"</string>
@@ -6337,8 +6350,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"အက်ပ်အား လူများအတွက် ကြားခံစက် (HID) များ ရှာခွင့်ပြုရန်"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"သုံးခွင့်ပြုပါက အန္တရာယ်ရှိသော အက်ပ်များသည် သင့်စနစ် လုံခြုံရေးကျိုးပေါက်စေရန် သင်၏ ‘လူများအတွက် ကြားခံစက် (HID)’ များကို ပရိုဂရမ်ပြန်လုပ်နိုင်သည်။ ဥပမာ- သင့်စနစ်ကို ဖွင့်မထားသည့်အခါ ၎င်းကိုထိန်းချုပ်ရန် အက်ပ်များက သင်၏ကီးဘုတ် (သို့) မောက်စ်ဖြည့်သွင်းမှုများကို အတုယူနိုင်သည်။ သုံးခွင့်ပြုသည့်အခါ အက်ပ်များကို ယုံကြည်ရကြောင်း သေချာပါစေ။"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID၊ လူ၊ သုံးခွင့်၊ စက်"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"တွဲဖက်ပစ္စည်းစိတ်ကြိုက်ပြင်ခြင်း စီမံရန်"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"အက်ပ်အား တွဲဖက်ပစ္စည်း စိတ်ကြိုက်လုပ်ခွင့်ပြုရန်"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"ဤခွင့်ပြုချက်သည် အက်ပ်အား တွဲဖက်ပစ္စည်းများ၏ ကီးနှင့် ခလုတ် လုပ်ဆောင်ချက်များကို စိတ်ကြိုက်ပြင်ဆင်ခွင့်ပြုသည်။"</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ကီးဘုတ်၊ မောက်စ်၊ တွဲဖက်ပစ္စည်း၊ စိတ်ကြိုက်ပြင်ဆင်ခြင်း"</string>
 </resources>

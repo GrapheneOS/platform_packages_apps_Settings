@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"إزالة الربط"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"هل تريد إلغاء ربط التطبيق؟"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"لن يعود التطبيق <xliff:g id="APP_NAME">%1$s</xliff:g> مرتبطًا بجهازك <xliff:g id="DEVICE_NAME">%2$s</xliff:g>."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"تحسين جودة الصوت (ميزة تجريبية)"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"‏ميزة \"مشاركة الصوت\" وتقنية Auracast ووقت الاستجابة المنخفض للألعاب"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"البطارية"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"جارٍ شحن البطارية"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"يُرجى وضع <xliff:g id="DEVICE_NAME">%1$s</xliff:g> في وضع الإقران ثم إعادة محاولة الاتصال.\n\nإذا لم يكن هذا الجهاز قريبًا منك، ليس عليك اتخاذ أي إجراء."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"تحريك الشاشة باستمرار حسب حركة مؤشر الماوس"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"تحريك الشاشة مع الإبقاء على مؤشر الماوس في منتصف الشاشة"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"تحريك الشاشة عند وصول مؤشر الماوس إلى حواف الشاشة"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"تحريك الشاشة باستمرار حسب حركة مؤشر الماوس أثناء استخدام وضع \"التكبير بملء الشاشة\""</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"تحريك الشاشة مع الإبقاء على مؤشر الماوس في منتصف الشاشة أثناء استخدام وضع \"التكبير بملء الشاشة\""</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"تحريك الشاشة عند وصول مؤشر الماوس إلى حواف الشاشة أثناء استخدام وضع \"التكبير بملء الشاشة\""</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"اتّباع النص أثناء الكتابة"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"يتَّبِع المكبِّر النص أثناء الكتابة"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"تتبُّع تركيز لوحة المفاتيح"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"حذف"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"إعادة التسمية"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"حذف"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"حذف \"<xliff:g id="MODE">%1$s</xliff:g>\"؟"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"تعديل"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"الجداول الزمنية"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"الجدول الزمني"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"لاحقًا"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"مزيد من المعلومات عن ميزة \"الحماية المتقدمة للذاكرة\""</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"‏التحقّق من نظام التشغيل Android"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"التأكّد من أمان إصدار جهازك"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"تحقُّق، شفافية، برنامج ثنائي"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"‏تتأكّد ميزة \"التحقّق من نظام التشغيل Android\" من أنّ جهازك يعمل بإصدار رسمي وآمن من Android.\n\nلتعزيز مستوى الأمان، يمكنك استخدام جهاز ثانٍ موثوق به لإجراء عملية تحقُّق مستقلة."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"لا تتوفّر أي معلومات."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏شهادة \"Play للحماية\""</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"معتمَد"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"غير معتمَد"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"‏اجتاز هذا الجهاز اختبارات التوافق مع Android ويمكنه تشغيل التطبيقات من Google و\"متجر Google Play\" بأمان."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏لم يجتز هذا الجهاز اختبار التوافق مع Android وقد يكون غير آمن."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"انتشار الإصدار"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"موزَّع على نطاق واسع"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"غير رائج"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"‏هذا الإصدار مثبَّت حاليًا على عدد كبير من أجهزة Android. يتم التحقّق من صحة الإصدارات التي يتم توزيعها على نطاق واسع، ومن غير المرجَّح أن يتم التلاعب بها."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"يتوفّر هذا الإصدار على عدد قليل فقط من الأجهزة من نوع جهازك نفسه. من المرجَّح أن تكون الإصدارات غير الرائجة غير آمنة. وقد يؤدي تحديث جهازك إلى حلّ هذه المشكلة."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"برنامج الإقلاع"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"مُقفل"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"غير مُقفل"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏عندما يكون برنامج الإقلاع مقفلاً، لا يمكنك على هذا الجهاز تثبيت سوى إصدارات Android الرسمية التي تم التحقّق منها."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"عندما يكون برنامج الإقلاع غير مقفل، يمكن تثبيت إصدارات غير رسمية وقد تكون خطيرة على هذا الجهاز. لقفل برنامج الإقلاع، يجب اتّباع التعليمات التي تقدّمها الشركة المصنّعة للجهاز."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"التحقّق باستخدام جهاز آخر"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"تجزئة \"التشغيل المتحقّق منه\""</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏يمكنك التأكّد من أنّ إصدار Android أصلي باستخدام جهاز ثانٍ موثوق به."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"المتطلبات"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"جهاز آخر مزوَّد بمتصفّح"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"يجب استخدام جهاز كمبيوتر أو جهاز لوحي أو هاتف موثوق به."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"اكتملت عملية التحقق"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"يُرجى مقارنة معلومات الجهاز أدناه مع تلك المتوفّرة على جهازك الآخر للتأكّد من تطابقها."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏قد يشير عدم تطابق المعلومات على الجهازَين إلى أنّ هذا الجهاز يستخدم إصدارًا غير آمن من Android يتضمّن مخاطر أمنية."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"خطأ"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"تعذَّر إنشاء شهادة المصادقة."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"تعذَّر التحقّق من صحة شهادة المصادقة."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"تعذّر استرجاع المعلومات من الشبكة. يُرجى التحقّق من الاتصال بالإنترنت ثم إعادة المحاولة."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"عرَض الخادم ردًّا غير متوقّع. يُرجى إعادة المحاولة لاحقًا."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"تعذَّر الحصول على رمز التجزئة لميزة \"التشغيل المتحقّق منه\" على هذا الجهاز. يُرجى التواصل مع الشركة المصنّعة للجهاز من أجل الحصول على المساعدة."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"تتم إدارة ملف العمل هذا بواسطة:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"يديرها <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"الفتح تلقائيًا"</string>
@@ -4682,14 +4691,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"يسمح هذا الإعداد لهذا التطبيق بقراءة كل الملفات وتعديلها وحذفها من هذا الجهاز أو أي وحدات تخزين متصلة. في حال تفعيله، يمكن أن يصل التطبيق إلى الملفات بدون إعلامك بذلك."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"يمكن الوصول إلى كل الملفات"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"التشغيل الآلي للشاشة"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" الاطّلاع على محتوى شاشة التطبيقات التي سمحت بها والتفاعل معه لمساعدتك في إكمال المهام."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏تظهر هنا التطبيقات التي اخترت لها الإذن &lt;strong&gt;السماح دومًا&lt;/strong&gt; في الأذونات. ولا يتم عرض التطبيقات التي سمحت بها &lt;strong&gt;هذه المرّة فقط&lt;/strong&gt; أو غير المسموح بها."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"عند إزالة أحد التطبيقات من هذه الشاشة، قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع التطبيقات المرتبطة بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"قد يظل بإمكان \"<xliff:g id="ID_1">%1$s</xliff:g>\" التفاعل مع تطبيق مرتبط بـ \"<xliff:g id="ID_2">%1$s</xliff:g>\" بطرق أخرى، حتى إذا لم يتم السماح له باستخدام ميزة \"التفاعل الآلي مع الشاشة\"."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"السماح للتطبيقات بالاطّلاع على محتوى الشاشة والتفاعل معه لمساعدتك في إكمال المهام"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"السؤال في كل مرّة"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"السماح دومًا"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"عدم السماح"</string>
@@ -4700,8 +4706,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"تمت إزالة كل التطبيقات"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"إعدادات المساعد"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"خيارات إضافية"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"محو قائمة التطبيقات"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"مسموح باستخدامه دومًا"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"التطبيقات غير المسموح لها"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"التشغيل الآلي لتطبيق \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
@@ -4871,8 +4876,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"تم التحديث الآن."</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"عرض التفاصيل"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"توفير البيانات"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"‏استخدام غير محدود لبيانات Wi-Fi التي تفرض تكلفة استخدام"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"تم إيقاف بيانات الخلفية."</string>
     <string name="data_saver_on" msgid="7848893946018448793">"الميزة مفعَّلة"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"الميزة غير مفعّلة"</string>
@@ -6186,12 +6190,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"قد يختلف تقييم التطبيق من متجر إلى آخر، حسب النهج الذي يتبعه كل متجر."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"فلترة التطبيقات حسب تقييمات المحتوى"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"المدة القصوى لاستخدام التطبيقات"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"الاسم"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"التطبيقات المثبّتة مؤخرًا"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"السماح بالتطبيق"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"محظور"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"فلاتر محتوى الويب"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"فلاتر المواقع الإلكترونية، حظر المواقع الإلكترونية، فلاتر المتصفّح، حظر المواقع الإلكترونية التي تتضمّن محتوى فاضحًا، فلترة المواقع الإلكترونية، حظر نتائج البحث، فلترة نتائج البحث الفاضحة، قيود المحتوى"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"المواقع الإلكترونية"</string>
@@ -6340,8 +6348,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"‏السماح للتطبيق بالعثور على أجهزة الواجهة البشرية (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"‏في حال منح الإذن، قد تعيد التطبيقات الضارة برمجة أجهزة الواجهة البشرية (HID) لاختراق نظامك. على سبيل المثال، يمكن للتطبيقات محاكاة إدخالات لوحة المفاتيح أو الماوس للتحكّم في نظامك عندما لا يكون مفتوحًا. لذا يُرجى التأكّد من أنّ تلك التطبيقات موثوقة عند منحها إذن الوصول."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"جهاز واجهة بشرية، بشرية، وصول، جهاز"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"إدارة تخصيص الأجهزة الملحقة"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"السماح للتطبيق بتخصيص الجهاز الملحق"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"يسمح هذا الإذن للتطبيق بتخصيص وظائف المفاتيح والأزرار في الأجهزة الملحقة."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"لوحة المفاتيح، الماوس، الجهاز الملحق، التخصيص"</string>
 </resources>

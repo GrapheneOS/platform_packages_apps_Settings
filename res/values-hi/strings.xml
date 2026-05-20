@@ -4428,38 +4428,57 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"अभी नहीं"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"बेहतर मेमोरी सुरक्षा की सुविधा के बारे में ज़्यादा जानें"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android ओएस की पुष्टि"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"अपने डिवाइस के बिल्ड की सुरक्षा की जांच करें"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"पुष्टि, पारदर्शिता, बाइनरी"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android ओएस की पुष्टि करने की सुविधा से, यह जांच की जाती है कि आपका डिवाइस, Android के आधिकारिक और सुरक्षित वर्शन पर चल रहा है.\n\nज़्यादा सुरक्षा के लिए, किसी भरोसेमंद दूसरे डिवाइस का इस्तेमाल करके, स्वतंत्र रूप से पुष्टि की जा सकती है."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"कोई जानकारी उपलब्ध नहीं है."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect सर्टिफ़िकेशन"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"सर्टिफ़ाइड है"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"सर्टिफ़ाइड नहीं है"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास कर लिया है. इस पर Google और Play Store के ऐप्लिकेशन सुरक्षित तरीके से चलाए जा सकते हैं."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास नहीं किया है. इसलिए, यह असुरक्षित हो सकता है."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"बिल्ड कितना आम है"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ज़्यादा लोगों के साथ शेयर किए गए बिल्ड"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"कम इस्तेमाल किए जाने वाले बिल्ड"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"फ़िलहाल, यह बिल्ड कई Android डिवाइसों पर इंस्टॉल है. ज़्यादा लोगों के साथ शेयर किए गए बिल्ड की पुष्टि की जाती है. इसलिए, उनके साथ छेड़छाड़ होने की संभावना कम होती है."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"यह बिल्ड, आपके डिवाइस जैसे कुछ ही डिवाइसों पर मिला है. कम इस्तेमाल किए जाने वाले बिल्ड के असुरक्षित होने की संभावना ज़्यादा होती है. अपने डिवाइस को अपडेट करने से, यह समस्या ठीक हो सकती है."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बूटलोडर"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लॉक है"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक है"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"बूटलोडर लॉक होने पर, इस डिवाइस पर सिर्फ़ आधिकारिक और पुष्टि किए गए Android बिल्ड इंस्टॉल किए जा सकते हैं."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"बूटलोडर अनलॉक होने पर, इस डिवाइस पर गैर-आधिकारिक और संभावित रूप से खतरनाक बिल्ड इंस्टॉल किए जा सकते हैं. बूटलोडर को लॉक करने के लिए, डिवाइस बनाने वाली कंपनी के निर्देशों का पालन करें."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"किसी दूसरे डिवाइस से पुष्टि करें"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"वेरिफ़ाइड बूट हैश"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"किसी दूसरे भरोसेमंद डिवाइस का इस्तेमाल करके, इस बात की दोबारा जांच की जा सकती है कि आपके Android डिवाइस का वर्शन असली है या नहीं."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"आपको इनकी ज़रूरत होगी"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ब्राउज़र वाला कोई दूसरा डिवाइस"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"किसी भरोसेमंद कंप्यूटर, टैबलेट या फ़ोन का इस्तेमाल करें"</string>
     <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"अपने दूसरे डिवाइस पर, अगली स्क्रीन पर दिख रहे यूआरएल पर जाएं."</string>
     <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"इस डिवाइस का इस्तेमाल करके, अपने दूसरे डिवाइस पर दिख रहे क्यूआर कोड को स्कैन करें."</string>
-    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"देखें कि दोनों स्क्रीन पर दी गई जानकारी एक जैसी हो."</string>
+    <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"यह देख लें कि दोनों स्क्रीन पर दी गई जानकारी एक जैसी हो."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"मैं पुष्टि करने के लिए तैयार हूं"</string>
     <string name="abt_verify_step2_title" msgid="4720092395808221954">"अपने दूसरे डिवाइस से इस वेब पते पर जाएं"</string>
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"अपने दूसरे डिवाइस से इस क्यूआर कोड को स्कैन करें या यहां दिया गया वेब पता डालें. निर्देशों का पालन करें. इसके बाद, जारी रखने के लिए यहां वापस आएं."</string>
-    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"देखें कि आप सही वेब पते पर हैं या नहीं"</string>
+    <string name="abt_verify_step2_warning" msgid="5163842912854893503">"यह देख लें कि आप सही वेब पते पर हों"</string>
     <string name="abt_verify_step3_title" msgid="8416263387112336330">"अपने दूसरे डिवाइस से क्यूआर कोड स्कैन करें"</string>
     <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"इससे आपके डिवाइस की खास जानकारी (इसे आइडेंटिफ़ायर कहा जाता है) दूसरे डिवाइस पर भेजी जाती है. इससे दूसरे डिवाइस को आपके डिवाइस के भरोसेमंद होने की पुष्टि करने में मदद मिलती है."</string>
     <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"आपके डिवाइस की जानकारी भेजी जा रही है…"</string>
@@ -4467,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"पुष्टि की प्रोसेस पूरी हो गई"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"यहां दिए गए डिवाइस की जानकारी की तुलना अपने दूसरे डिवाइस पर मौजूद जानकारी से करें, ताकि यह पक्का किया जा सके कि दोनों पर मौजूद जानकारी मेल खाती है."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"अगर दोनों डिवाइसों पर दी गई जानकारी मेल नहीं खाती है, तो हो सकता है कि इस डिवाइस पर Android का कोई असुरक्षित वर्शन इस्तेमाल किया जा रहा हो, जिससे सुरक्षा से जुड़े जोखिम पैदा हो सकते हैं."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"गड़बड़ी"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"प्रमाणित करने वाला सर्टिफ़िकेट जनरेट नहीं किया जा सका."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"प्रमाणित करने वाले सर्टिफ़िकेट की पुष्टि नहीं की जा सकी."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"नेटवर्क से जानकारी फ़ेच नहीं की जा सकी. अपने इंटरनेट कनेक्शन की जांच करें और फिर से कोशिश करें."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"सर्वर से अनचाहा जवाब मिला. कुछ देर बाद कोशिश करें."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"इस डिवाइस के लिए, वेरिफ़ाइड बूट हैश नहीं मिला. मदद पाने के लिए, डिवाइस बनाने वाली कंपनी से संपर्क करें."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"इस वर्क प्रोफ़ाइल को यह ऐप्लिकेशन मैनेज करता है:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> मैनेज करता है"</string>
     <string name="launch_by_default" msgid="892824422067985734">"डिफ़ॉल्ट रूप से खुले"</string>
@@ -4678,14 +4691,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"इस ऐप्लिकेशन को अनुमति दें कि इस डिवाइस और इससे जुड़े स्टोरेज में मौजूद सभी फ़ाइलों को पढ़ सके, उनमें बदलाव कर सके, और उन्हें मिटा सके. अनुमति दिए जाने पर, यह ऐप्लिकेशन आपको सूचना दिए बिना उन फ़ाइलों को ऐक्सेस कर सकता है."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सभी फ़ाइलें ऐक्सेस कर सकते हैं"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रीन ऑटोमेशन"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख सकता है और उससे इंटरैक्ट कर सकता है जिन्हें आपने काम पूरा करने में मदद करने की अनुमति दी है."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"जिन ऐप्लिकेशन के लिए आपने अनुमतियों में &lt;strong&gt;हमेशा के लिए अनुमति दें&lt;/strong&gt; को चुना है वे यहां दिखते हैं. जिन ऐप्लिकेशन के लिए आपने &lt;strong&gt;सिर्फ़ इस बार अनुमति दें&lt;/strong&gt; को चुना है या अनुमति नहीं दी है वे नहीं दिखते."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"इस स्क्रीन से किसी ऐप्लिकेशन को हटाने पर, <xliff:g id="ID_1">%1$s</xliff:g> अब भी उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"भले ही, आपने स्क्रीन ऑटोमेशन की अनुमति न दी हो, फिर भी <xliff:g id="ID_1">%1$s</xliff:g> उस ऐप्लिकेशन के साथ अन्य तरीकों से इंटरैक्ट कर सकता है जो <xliff:g id="ID_2">%1$s</xliff:g> से कनेक्ट है."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"ऐप्लिकेशन को स्क्रीन पर मौजूद कॉन्टेंट देखने और उससे इंटरैक्ट करने की अनुमति दें. इससे आपको काम पूरे करने में मदद मिलेगी"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"हर बार पूछें"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"हमेशा के लिए अनुमति दें"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमति न दें"</string>
@@ -4696,8 +4706,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"सभी ऐप्लिकेशन हटाए गए"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant की सेटिंग"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ज़्यादा विकल्प"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"ऐप्लिकेशन की सूची मिटाएं"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"हमेशा इस्तेमाल करने की अनुमति है"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति नहीं है"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> को ऑटोमेट किया जा रहा है"</string>
@@ -4867,8 +4876,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"अभी-अभी अपडेट किया गया"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"जानकारी देखें"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"डेटा बचाने की सेटिंग"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"बिना पाबंदी का, सीमित डेटा वाला वाई-फ़ाई"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"बैकग्राउंड डेटा बंद है"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"चालू"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"बंद है"</string>
@@ -6178,12 +6186,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हर स्टोर, कॉन्टेंट को अलग-अलग तरीके से रेट करता है. किसी ऐप्लिकेशन की रेटिंग, सभी स्टोर पर अलग-अलग हो सकती है."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कॉन्टेंट रेटिंग के हिसाब से ऐप्लिकेशन फ़िल्टर करें"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ऐप्लिकेशन इस्तेमाल करने की सीमाएं"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"नाम"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"हाल ही में इंस्टॉल किए गए"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ऐप्लिकेशन को अनुमति दें"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ब्लॉक किया गया"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कॉन्टेंट के लिए फ़िल्टर"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइट फ़िल्टर, साइटें ब्लॉक करना, ब्राउज़र फ़िल्टर, अश्लील साइटें ब्लॉक करना, साइटें फ़िल्टर करना, खोज के नतीजे ब्लॉक करना, अश्लील कॉन्टेंट वाले खोज नतीजे फ़िल्टर करना, कॉन्टेंट से जुड़ी पाबंदियां"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटें"</string>
@@ -6332,8 +6344,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ऐप्लिकेशन को ह्यूमन इंटरफ़ेस डिवाइसों को (एचआईडी) खोजने की अनुमति दें"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"एचआईडी का ऐक्सेस देने पर, नुकसान पहुंचाने वाले ऐप्लिकेशन आपके सिस्टम को नुकसान पहुंचाने के लिए, एचआईडी फिर से प्रोग्राम कर सकते हैं. उदाहरण के लिए, ऐप्लिकेशन आपके कीबोर्ड या माउस इनपुट को सिम्युलेट करके, सिस्टम को कंट्रोल कर सकते हैं, भले ही ऐप्लिकेशन खुले न हों. ऐक्सेस की अनुमति देते समय, यह पक्का करें कि आपको ऐप्लिकेशन पर भरोसा हो."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"एचआईडी, ह्यूमन, ऐक्सेस, डिवाइस"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"सहायक डिवाइसों को पसंद के मुताबिक बनाने की सेटिंग मैनेज करें"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"ऐप्लिकेशन को सहायक डिवाइसों को पसंद के मुताबिक बनाने की अनुमति दें"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"इससे ऐप्लिकेशन को सहायक डिवाइसों के बटन और उसके फ़ंक्शन को पसंद के मुताबिक बनाने की अनुमति मिल जाती है."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"कीबोर्ड, माउस, सहायक डिवाइस, पसंद के मुताबिक बनाना"</string>
 </resources>

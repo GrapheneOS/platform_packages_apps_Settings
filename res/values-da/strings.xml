@@ -568,7 +568,7 @@
     <string name="security_settings_fingerprint_enroll_start_message" msgid="5010227772754175346">"Placer fingeren på sensoren, og løft, når du mærker en vibration"</string>
     <string name="security_settings_udfps_enroll_start_message" msgid="5032954588171487566">"Tryk fingeren helt ned på sensoren, indtil du mærker en vibration"</string>
     <string name="security_settings_sfps_enroll_start_message" msgid="9054672627477685212">"Uden at trykke på knappen skal du holde dit fingeraftryk på sensoren, indtil du mærker en vibration.\n\nFlyt din finger en smule, hver gang du mærker en vibration. På den måde registreres en større del af dit fingeraftryk."</string>
-    <string name="security_settings_fingerprint_enroll_udfps_title" msgid="6665610134560896895">"Hold fingeren på finger­aftrykssensoren"</string>
+    <string name="security_settings_fingerprint_enroll_udfps_title" msgid="6665610134560896895">"Hold fingeren på fin­ger­aftryks­sen­soren"</string>
     <string name="security_settings_fingerprint_enroll_repeat_title" msgid="9172202128243545021">"Løft, og berør igen"</string>
     <string name="security_settings_udfps_enroll_title_one_more_time" msgid="424937043843482410">"Én gang til"</string>
     <string name="security_settings_udfps_enroll_repeat_title_touch_icon" msgid="4096344864386190335">"Følg fingeraftryksikonet"</string>
@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Fjern tilknytning"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Vil du fjerne tilknytningen til appen?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> opretter ikke længere forbindelse til <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Eksperimentel. Forbedrer lydkvaliteten."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Understøttelse af lyddeling, Auracast og gaming med lav forsinkelse"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batteri"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batteri, oplader"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Sæt <xliff:g id="DEVICE_NAME">%1$s</xliff:g> i parringstilstand, og prøv at oprette forbindelse igen.\n\nHvis enheden ikke er i nærheden, behøver du ikke at gøre noget."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Flyt skærmen kontinuerligt, i takt med at markøren flyttes"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Flyt skærmen, mens markøren forbliver midt på skærmen"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Flyt skærmen, når markøren rammer kanten af skærmen"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Flyt skærmen kontinuerligt, samtidig med at markøren flyttes, når du bruger forstørrelse på fuld skærm"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Flyt skærmen, mens markøren forbliver midt på skærmen, når du bruger forstørrelse på fuld skærm"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Flyt skærmen, når markøren rammer kanten af skærmen, når du bruger forstørrelse på fuld skærm"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Følg indtastning"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Luppen følger teksten, når du skriver"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Følg tastaturfokus"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Slet"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Omdøb"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Slet"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Vil du slette \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Rediger"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Tidsplaner"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Tidsplan"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ikke nu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Få flere oplysninger om avanceret beskyttelse af hukommelsen."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS-verificering"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Tjek sikkerheden for din enheds build"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verificering, gennemsigtighed, binært program"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS-verificering tjekker, at din enhed kører en officiel og sikker Android-version.\n\nDu kan få ekstra beskyttelse ved at bruge en anden enhed, du har tillid til, til at udføre en uafhængig verificering."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Der er ingen tilgængelige oplysninger."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-certificering"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificeret"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ikke certificeret"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Denne enhed har bestået test af Android-kompatibilitet og kan køre apps fra Google og Play Butik på en sikker måde."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Denne enhed har ikke bestået test af Android-kompatibilitet og er muligvis ikke sikker."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Opbyg udbredelse"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Bredt distribueret"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Ualmindelig"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Dette build er i øjeblikket installeret på et stort antal Android-enheder. Builds, der er bredt distribueret, er verificeret og mindre tilbøjelige til at blive manipuleret med."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Dette build findes kun på et lille antal enheder af samme type som din enhed. Ualmindelige builds er mere tilbøjelige til at være usikre. Problemet kan muligvis løses ved at opdatere din enhed."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Låst"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Låst op"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Når bootloaderen er låst, kan der kun installeres officielle, verificerede Android-builds på denne enhed."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Når bootloaderen er låst op, kan der installeres uofficielle og potentielt farlige builds på denne enhed. Følg vejledningen fra enhedsproducenten for at låse bootloaderen."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificer med en anden enhed"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-værdi for verificeret opstart"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kan dobbelttjekke, om din Android-version er autentisk, ved at bruge en anden enhed, du har tillid til."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Det skal du bruge"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"En anden enhed med en browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Brug en computer, tablet eller telefon, du har tillid til."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificeringen er gennemført"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Sammenlign enhedsoplysningerne nedenfor med oplysningerne på din anden enhed for at sikre, at de stemmer overens."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Hvis oplysningerne på de respektive enheder ikke stemmer overens, bruger denne enhed muligvis en usikker version af Android, som udgør en sikkerhedsrisiko."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Fejl"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Attestationscertifikatet kunne ikke genereres."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Attestationscertifikatet kunne ikke valideres."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Oplysningerne kunne ikke hentes fra netværket. Tjek din internetforbindelse, og prøv igen."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Serveren returnerede et uventet svar. Prøv igen senere."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Der kunne ikke hentes en hash-værdi for verificeret opstart til denne enhed. Kontakt enhedsproducenten for at få hjælp."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Denne arbejdsprofil administreres af:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Administreret af <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Åbn som standard"</string>
@@ -4682,14 +4691,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Giv denne app tilladelse til at læse, ændre og slette alle filer på denne enhed eller andre tilsluttede lagringsløsninger. Hvis du giver tilladelse til dette, kan appen få adgang til dine filer, uden du specifikt bliver gjort opmærksom på det."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Kan få adgang til alle filer"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Skærmautomatisering"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> kan se og interagere med skærmindholdet i de apps, du har givet tilladelse til at hjælpe dig med at udføre opgaver."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps, hvor du har valgt &lt;strong&gt;Altid tilladt&lt;/strong&gt; under tilladelser, vises her. Apps, du har givet tilladelse &lt;strong&gt;Kun denne gang&lt;/strong&gt; eller ikke har givet tilladelse, vises ikke."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"Når du fjerner en app på denne skærm, kan <xliff:g id="ID_1">%1$s</xliff:g> muligvis stadig interagere med apps, der er knyttet til <xliff:g id="ID_2">%1$s</xliff:g> på andre måder."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> kan muligvis stadig interagere med en app, der er knyttet til <xliff:g id="ID_2">%1$s</xliff:g> på andre måder, selvom du ikke tillader det i forbindelse med skærmautomatisering."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"Tillad, at apps ser og interagerer med skærmindhold for at hjælpe dig med at udføre opgaver"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Spørg hver gang"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Tillad altid"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Tillad ikke"</string>
@@ -4700,8 +4706,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps er fjernet"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Indstillinger for Assistent"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Flere valgmuligheder"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"Ryd appliste"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altid tilladt"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ikke tilladt"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatiserer <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4871,8 +4876,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Netop opdateret"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Se oplysninger"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Datasparefunktion"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"Ubegrænset forbrugsafregnet Wi-Fi-data"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Baggrundsdata er deaktiveret"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Til"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Fra"</string>
@@ -6182,12 +6186,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Hver butik klassificerer indhold forskelligt. En apps klassificering kan variere fra butik til butik."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrér apps efter indholdsklassificeringer"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Appgrænser"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Navn"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Installeret for nylig"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tillad appen"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokeret"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Indholdsfiltre til webindhold"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefiltre, blokere websites, browserfiltre, blokere eksplicitte websites, filtrere websites, blokere søgeresultater, filtrere eksplicitte søgeresultater, indholdsbegrænsninger"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6336,8 +6344,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Tillad, at appen kan finde HID-enheder (HID, Human Interface Device)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Hvis du giver adgang, kan skadelige apps omprogrammere dine HID\'er, så dit system kompromitteres. Apps kan f.eks. simulere dine tastatur- eller museinput for at styre dit system, når det ikke er åbent. Sørg for, at du har tillid til de apps, du giver adgang til."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, menneske, adgang, enhed"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Administrer tilpasning af eksterne enheder"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Tillad, at appen tilpasser den eksterne enhed"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Denne tilladelse giver appen mulighed for at tilpasse taster og knapper på eksterne enheder."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatur, mus, ekstern enhed, tilpasning"</string>
 </resources>

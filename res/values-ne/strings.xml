@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"डिस्कनेक्ट गर्नुहोस्"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"एप डिस्कनेक्ट गर्ने हो?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> एप अब उप्रान्त तपाईंको <xliff:g id="DEVICE_NAME">%2$s</xliff:g> मा कनेक्ट हुने छैन"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"प्रयोगात्मक। अडियोको गुणस्तर सुधार्छ।"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"अडियो सेयर गर्ने सुविधा, Auracast र न्यून विलम्बतासहितको गेमिङ गर्ने सुविधा उपलब्ध छ"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ब्याट्री"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ब्याट्री, चार्ज हुँदै छ"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> लाई कनेक्ट गर्ने मोडमा राख्नुहोस् र फेरि कनेक्ट गरी हेर्नुहोस्।\n\nयो डिभाइस तपाईंको नजिकै छैन भने तपाईंले केही पनि गर्नु पर्दैन।"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"माउसको कर्सर सरेसँगै स्क्रिन पनि निरन्तर सार्नुहोस्"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"माउसको कर्सरलाई स्क्रिनको बिचमा राखेर स्क्रिन सार्नुहोस्"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"माउसको कर्सरले स्क्रिनका किनारामा छुँदा स्क्रिन सार्नुहोस्"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"फुल स्क्रिन मोडमा जुम इन गरिरहेका बेला माउसको कर्सर सरेसँगै स्क्रिन पनि निरन्तर सार्नुहोस्"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"फुल स्क्रिन मोडमा जुम इन गरिरहेका बेला माउसको कर्सर स्क्रिनको बिचमा राखेर स्क्रिन सार्नुहोस्"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"फुल स्क्रिन मोडमा जुम इन गरिरहेका बेला माउसको कर्सरले स्क्रिनका किनाराहरूमा छुँदा स्क्रिन सार्नुहोस्"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"टाइपिङ फलो गर्नुहोस्"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"म्याग्निफायरले तपाईंले टेक्स्ट टाइप गर्दै गर्दा उक्त टेक्स्ट जुम इन गरेर देखाउँछ"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"किबोर्ड फोकस फलो गर्नुहोस्"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"मेट्नुहोस्"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"नाम बदल्नुहोस्"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"मेटाउनुहोस्"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"\"<xliff:g id="MODE">%1$s</xliff:g>\" मेटाउने हो?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"सम्पादन गर्नुहोस्"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"समयतालिकाहरू"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"समयतालिका"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"अहिले होइन"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"मेमोरीको सुरक्षा गर्ने उन्नत सुविधाका बारेमा थप जान्नुहोस्।"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS को पुष्टि"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"आफ्नो डिभाइसको बिल्डको सुरक्षा जाँच्नुहोस्"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"पुष्टि, पारदर्शिता, बाइनरी"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS को पुष्टि गर्ने सुविधाले तपाईंको डिभाइसमा Android को आधिकारिक तथा सुरक्षित संस्करण चलिरहेको छ भन्ने कुरा जाँच गर्छ।\n\nथप सुरक्षाका लागि तपाईं विश्वसनीय दोस्रो डिभाइस प्रयोग गरी स्वतन्त्र रूपमा पुष्टि गर्न सक्नुहुन्छ।"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"कुनै पनि जानकारी उपलब्ध छैन।"</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect को प्रमाणीकरण"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"प्रमाणित गरिएको छ"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"प्रमाणित गरिएको छैन"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"यो डिभाइसले Android को कम्प्याटिबिलिटी परीक्षण पास गरेको छ र यसमा Google तथा Play स्टोरका एपहरू सुरक्षित रूपमा चल्छन्।"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"यो डिभाइसले Android को कम्प्याटिबिलिटी परीक्षण पास गरेको छैन र यो असुरक्षित हुन सक्छ।"</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"बिल्ड प्रिभेलेन्स"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"व्यापक रूपमा वितरण गरिएको"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"असामान्य"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"यो बिल्ड हाल ठुलो सङ्ख्याका Android डिभाइसहरूमा इन्स्टल गरिएको छ। व्यापक रूपमा वितरण गरिएका बिल्डहरू पुष्टि गरिएका हुन्छन् र तिनमा हेरफेर गरिने सम्भावना कम हुन्छ।"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"यो बिल्ड तपाईंको डिभाइस जस्तै प्रकारका थोरै डिभाइसहरूमा मात्र भेटिएको छ। असामान्य बिल्डहरू असुरक्षित हुने सम्भावना बढी हुन्छ। तपाईंले आफ्नो डिभाइस अपडेट गर्नुभयो भने यो समस्या समाधान हुन सक्छ।"</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बुटलोडर"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लक गरिएको छ"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलक गरिएको छ"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"बुटलोडर लक भएका बेला यो डिभाइसमा आधिकारिक तथा पुष्टि गरिएका Android बिल्डहरू मात्र इन्स्टल गर्न मिल्छ।"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"बुटलोडर अनलक भएका बेला यो डिभाइसमा आधिकारिक नभएका र सम्भावित रूपमा खतरनाक बिल्डहरू इन्स्टल गर्न सकिन्छ। बुटलोडर लक गर्न डिभाइस उत्पादकले दिएका निर्देशनहरूको पालना गर्नुहोस्।"</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"अर्को डिभाइसमार्फत पुष्टि गर्नुहोस्"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"पुष्टि गरिएको बुट ह्यास"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"तपाईं विश्वसनीय दोस्रो डिभाइस प्रयोग गरी आफ्नो Android को संस्करण आधिकारिक हो कि होइन भन्ने कुरा दोहोर्‍याएर जाँच्न सक्नुहुन्छ।"</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"तपाईंलाई चाहिने कुराहरू:"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ब्राउजर भएको अर्को डिभाइस"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"आफूलाई विश्वास लाग्ने कम्प्युटर, ट्याब्लेट वा फोन प्रयोग गर्नुहोस्।"</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"पुष्टि गरिएको छ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"तल दिइएको डिभाइससम्बन्धी जानकारी तपाईंको अर्को डिभाइसको जानकारीसँग मिल्छ भन्ने कुरा सुनिश्चित गर्न ती जानकारीका बिचमा तुलना गर्नुहोस्।"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"दुवै डिभाइसमा भएको जानकारी मिलेन भने यो डिभाइसमा सुरक्षा जोखिम भएको Android को असुरक्षित संस्करण प्रयोग गरिएको हुन सक्छ।"</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"त्रुटि"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"प्रमाणित गर्ने प्रमाणपत्र जेनेरेट गर्न सकिएन।"</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"प्रमाणित गर्ने प्रमाणपत्र पुष्टि गर्न सकिएन।"</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"नेटवर्कबाट जानकारी प्राप्त गर्न सकिएन। आफ्नो इन्टरनेट कनेक्सन जाँच्नुहोस् र फेरि प्रयास गर्नुहोस्।"</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"सर्भरले अनपेक्षित जवाफ फर्कायो। पछि फेरि प्रयास गर्नुहोस्।"</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"यो डिभाइसको पुष्टि गरिएको बुट ह्यास प्राप्त गर्न सकिएन। सहायता प्राप्त गर्न डिभाइसको उत्पादकलाई सम्पर्क गर्नुहोस्।"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"यो वर्क प्रोफाइल निम्नद्वारा व्यवस्थित गरिन्छ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> द्वारा व्यवस्थापन गरिएको"</string>
     <string name="launch_by_default" msgid="892824422067985734">"स्वत: खोल्नुहोस्"</string>
@@ -4682,14 +4691,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"यो एपलाई यो डिभाइस वा जोडिएको कुनै भण्डारणमा रहेका सबै फाइलहरू पढ्ने, परिमार्जन गर्ने तथा मेट्ने अनुमति दिनुहोस्। अनुमति दिइएका खण्डमा यो एपले तपाईंको स्पष्ट अनुमतिविनै फाइलहरू एक्सेस गर्नसक्छ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सबै फाइलहरूमाथि पहुँच राख्न सक्छ।"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रिन अटोमेसन"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> ले तपाईंलाई कार्यहरू पूरा गर्न सघाउन तपाईंले अनुमति दिनुभएका एपहरूको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छ।"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"तपाईंले \"अनुमतिहरू\" मा &lt;strong&gt;सधैँ अनुमति दिनुहोस्&lt;/strong&gt; भनी छनौट गरेका एपहरू यहाँ देखाइन्छन्। तपाईंले &lt;strong&gt;यो पटक मात्र&lt;/strong&gt; अनुमति दिएका वा अनुमति नदिएका एपहरू देखाइँदैनन्।"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"तपाईंले यो स्क्रिनमा कुनै एप हटाउनुभयो भने <xliff:g id="ID_1">%1$s</xliff:g> ले अझै पनि <xliff:g id="ID_2">%1$s</xliff:g> सँग अन्य तरिकाले कनेक्ट गरिएका एपहरूसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"तपाईंले <xliff:g id="ID_1">%1$s</xliff:g> लाई स्क्रिन अटोमेसन प्रयोग गर्ने अनुमति नदिए पनि यसले <xliff:g id="ID_2">%1$s</xliff:g> सँग कनेक्ट गरिएको एपसँग अन्य तरिकाले अन्तर्क्रिया गर्न सक्ने छ।"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"एपहरूलाई तपाईंलाई कार्यहरू पूरा गर्न सघाउन स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्ने अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"प्रत्येक पटक सोध्नुहोस्"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"सधैँ अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमति नदिनुहोस्"</string>
@@ -4700,8 +4706,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"सबै एपहरू हटाइएका छन्"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"एसिस्टेन्टका सेटिङ"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"थप विकल्पहरू"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"एपको सूची मेटाउनुहोस्"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"सधैँ अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति दिइएको छैन"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> अटोमेट गरिँदै छ"</string>
@@ -4871,8 +4876,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"अहिले भर्खरै अद्यावधिक गरिएको"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"विवरणहरू हेर्नुहोस्"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"डेटा सेभर"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"सीमा तोकिएको असीमित Wi-Fi डेटा"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"ब्याकग्राउन्डको डेटा निष्क्रिय पारिएको छ"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"अन गर्नुहोस्"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"अफ छ"</string>
@@ -6182,12 +6186,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हरेक स्टोरले कन्टेन्टको रेटिङ फरक तरिकाले गर्छ। विभिन्न स्टोरहरूले कुनै एपको रेटिङ फरक तरिकाले गर्न सक्छन्।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कन्टेन्टका रेटिङअनुसार एपहरू फिल्टर गर्नुहोस्"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"एप चलाउने सीमाहरू"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"नाम"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"हालसालै इन्स्टल गरिएको"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"एपलाई अनुमति दिनुहोस्"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ब्लक गरिएको"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कन्टेन्टसम्बन्धी फिल्टरहरू"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइटसम्बन्धी फिल्टरहरू, साइटहरू ब्लक गर्नुहोस्, ब्राउजरसम्बन्धी फिल्टरहरू, अश्लील साइटहरू ब्लक गर्नुहोस्, साइटहरू फिल्टर गर्नुहोस्, खोज परिणामहरू ब्लक गर्नुहोस्, अश्लील खोज परिणामहरू फिल्टर गर्नुहोस्, कन्टेन्टसम्बन्धी प्रतिबन्धहरू"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटहरू"</string>
@@ -6336,8 +6344,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"एपलाई ह्युमन इन्टरफेस डिभाइस (HID) पत्ता लगाउने अनुमति दिनुहोस्"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"तपाईंले एक्सेस दिनुभयो भने हानिकारक एपहरूले तपाईंको सिस्टममा समस्या ल्याउनका निम्ति तपाईंका HID हरू रिप्रोग्राम गर्न सक्छन्। उदाहरणका लागि, एपहरूले तपाईंको सिस्टम नखुलेका बेला पनि तपाईंको सिस्टम नियन्त्रण गर्न तपाईंको किबोर्ड वा माउसका इन्पुटहरूको नक्कल गर्न सक्छन्। एपहरूलाई एक्सेस दिँदा तपाईंलाई ती एपहरूमाथि विश्वास छ भन्ने कुरा सुनिश्चित गर्नुहोस्।"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ह्युमन, एक्सेस, डिभाइस"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"सहायक डिभाइसको कस्टमाइजेसन व्यवस्थापन गर्नुहोस्"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"एपलाई सहायक डिभाइस कस्टमाइज गर्ने अनुमति दिनुहोस्"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"एपले यो अनुमतिका सहायताले सहायक डिभाइसका की र बटनले गर्ने कार्यहरू कस्टमाइज गर्न सक्छ।"</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"किबोर्ड, माउस, सहायक डिभाइस, कस्टमाइजेसन"</string>
 </resources>

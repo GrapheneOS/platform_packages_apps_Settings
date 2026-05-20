@@ -4428,28 +4428,32 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Not now"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Learn more about Advanced memory protection."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS verification"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Check the security of your device build"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verification, transparency, binary"</string>
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Check the security of your device build number and build state"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"verification, transparency, binary, security, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS verification checks that your device is running an official and secure Android version.\n\nFor extra security, you can use a trusted second device to perform an independent verification."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"No information available."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect certification"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Not certified"</string>
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect approval"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Approved"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Not approved"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"This device passed Android compatibility testing and can securely run apps from Google and the Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"This device has not passed Android compatibility testing and may be unsafe."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Build prevalence"</string>
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Build number"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Widely distributed"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Uncommon"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"This build is currently installed on a large number of Android devices. Widely distributed builds are verified and less likely to be tampered with."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"This build is found only on small number of devices of the same type as your device. Uncommon builds are more likely to be unsafe. Updating your device may fix this issue."</string>
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Not widely used"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"The android version on your device is used by many other devices. Widely distributed builds are more likely to be secure."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Your specific Android version is not shared by many devices. This may suggest software that is custom or out of date. Device updates are recommended."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Locked"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Unlocked"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"While the bootloader is locked, only official, verified Android builds can be installed on this device."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"While the bootloader is unlocked, unofficial and potentially dangerous builds can be installed on this device. To lock the bootloader, follow the instructions from the device manufacturer."</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"A locked bootloader ensures that only the official, signed operating system can load on this device."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"An unlocked bootloader allows unofficial versions of operating systems to be installed, which bypasses the security checks used during startup."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verify with another device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"You can double-check if your Android version is authentic by using a trusted second device."</string>
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Can\'t connect"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Check your Wi-Fi or mobile network, and try again"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Can\'t verify your device"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Try again later, or contact your device manufacturer if the problem persists"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"What you\'ll need"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Another device with a browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Use a computer, tablet, or phone you trust."</string>
@@ -4467,12 +4471,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verification complete"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compare the device information below with those on your other device to make sure they match."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"If the information on both devices do not match, this device may be using an unsafe version of Android with security risks."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Error"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Failed to generate attestation certificate."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Failed to validate attestation certificate."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Failed to fetch information from the network. Check your internet connection and try again."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Server returned an unexpected response. Try again later."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Could not get verified boot hash for this device. Contact the device manufacturer for assistance."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"This work profile is managed by:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Managed by <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Open by default"</string>
@@ -4678,14 +4676,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Allow this app to read, modify and delete all files on this device or any connected storage volumes. If granted, app may access files without your explicit knowledge."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Can access all files"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Screen automation"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> can see and interact with the screen content of apps that you’ve allowed to help you complete tasks."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps for which you chose &lt;strong&gt;Always Allow&lt;/strong&gt; in permissions are shown here. Apps you allowed &lt;strong&gt;Only this time&lt;/strong&gt; or didn’t allow aren’t shown."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"When you remove an app on this screen, <xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with an app that is connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways, even if you don’t allow it for screen automation."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"Allow apps to see and interact with screen content to help you complete tasks"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Ask every time"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Always allow"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Don’t allow"</string>
@@ -4696,8 +4691,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"All apps removed"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant settings"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"More options"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"Clear app list"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Always allowed"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Not allowed"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automating <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4867,8 +4861,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Updated just now"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"View details"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Data Saver"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"Unrestricted metered Wi-Fi data"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Background data is turned off"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"On"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Off"</string>
@@ -6182,6 +6175,12 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recently installed"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Allow app"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blocked"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6330,8 +6329,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Allow app to discover human interface devices (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"If you allow access, malicious apps may reprogram your HIDs to compromise your system. For example, apps could simulate your keyboard or mouse inputs to control your system when it isn\'t open. Make sure you trust apps when allowing access."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Manage peripheral customization"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Allow app to customize the peripheral"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"This permission allows the app to customize key and button functionalities of peripherals."</string>
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Input device management"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Allow app to access your input device(s)"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Allow this app to change the behavior of your input devices. If granted, it could modify keys or buttons to perform dangerous actions without your explicit knowledge."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"keyboard, mouse, peripheral, customization"</string>
 </resources>

@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Koppeling verwijderen"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"App ontkoppelen?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"De app <xliff:g id="APP_NAME">%1$s</xliff:g> maakt geen verbinding meer met je <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Experimenteel. Verbetert audiokwaliteit."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Ondersteuning voor audio delen, Auracast en gamen met weinig vertraging"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batterij"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batterij, opladen"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Zet de <xliff:g id="DEVICE_NAME">%1$s</xliff:g> in de koppelingsstand en probeer opnieuw verbinding te maken.\n\nAls dit apparaat niet in de buurt is, hoef je niets te doen."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Scherm beweegt met de muis mee"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Scherm meebewegen met de muis midden op het scherm"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Scherm meebewegen zodra de muis aan de rand van het scherm komt"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Scherm meebewegen met de muis als je vergroting op volledig scherm gebruikt"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Scherm meebewegen met de muis midden op het scherm als je vergroting op volledig scherm gebruikt"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Scherm meebewegen zodra de muis aan de rand van het scherm komt als je vergroting op volledig scherm gebruikt"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Typen volgen"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Het vergrootglas volgt de tekst terwijl je typt"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Toetsenbordfocus volgen"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Verwijderen"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Naam wijzigen"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Verwijderen"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"<xliff:g id="MODE">%1$s</xliff:g> verwijderen?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Bewerken"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Schema\'s"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Schema"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Niet nu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Bekijk meer informatie over Geavanceerde geheugenbescherming."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Verificatie van Android-besturingssysteem"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"De beveiliging van je apparaatbuild checken"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verificatie, transparantie, binair"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Met verificatie van het Android-besturingssysteem wordt gecheckt of je apparaat een officiële en beveiligde Android-versie gebruikt.\n\nVoor extra beveiliging kun je een vertrouwd tweede apparaat gebruiken om een onafhankelijke verificatie uit te voeren."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Geen informatie beschikbaar."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-certificering"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Gecertificeerd"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Niet gecertificeerd"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Dit apparaat heeft de Android-compatibiliteitstest doorstaan en kan apps van Google en de Play Store beveiligd uitvoeren."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Dit apparaat heeft de Android-compatibiliteitstest niet doorstaan en is misschien niet beveiligd."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Build-verspreiding"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Op grote schaal gedistribueerd"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Ongewoon"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Deze build is op dit moment geïnstalleerd op een groot aantal Android-apparaten. Op grote schaal gedistribueerde builds worden geverifieerd en de kans is kleiner dat ze zijn gemanipuleerd."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Deze build is alleen te vinden op een klein aantal apparaten van hetzelfde type als jouw apparaat. Ongewone builds zijn vaker onveilig. Je kunt dit probleem misschien oplossen door je apparaat te updaten."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Vergrendeld"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ontgrendeld"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Als de bootloader is vergrendeld, kunnen alleen officiële, geverifieerde Android-builds op dit apparaat worden geïnstalleerd."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Terwijl de bootloader is ontgrendeld, kunnen er niet-officiële en potentieel gevaarlijke builds op dit apparaat worden geïnstalleerd. Volg de instructies van de fabrikant van het apparaat om de bootloader te vergrendelen."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiëren met een ander apparaat"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified Boot-hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Je kunt met een vertrouwd tweede apparaat extra controleren of je Android-versie authentiek is."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Wat je nodig hebt"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Een ander apparaat met een browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Gebruik een computer, tablet of telefoon die je vertrouwt."</string>
@@ -4461,7 +4476,7 @@
     <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Scan met dit apparaat de QR-code die op je andere apparaat verschijnt."</string>
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Controleer of de informatie op beide schermen identiek is."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Ik ben er klaar voor"</string>
-    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Ga naar dit webadres op je andere apparaat"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Ga naar dit web­adres op je andere apparaat"</string>
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Scan deze QR-code of voer het webadres hieronder in op je andere apparaat. Volg de instructies en kom dan hier terug om door te gaan."</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Controleer of je het juiste webadres gebruikt"</string>
     <string name="abt_verify_step3_title" msgid="8416263387112336330">"Scan de QR-code op je andere apparaat"</string>
@@ -4470,13 +4485,7 @@
     <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Dit kan even duren"</string>
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificatie voltooid"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Vergelijk de apparaatgegevens hieronder met die op je andere apparaat om te controleren of ze overeenkomen."</string>
-    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Als de informatie op beide apparaten niet overeenkomt, gebruikt dit apparaat misschien een onveilige versie van Android met beveiligingsrisico\'s."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Fout"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Kan attestcertificaat niet genereren."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Kan attestcertificaat niet valideren."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Kan geen informatie ophalen van het netwerk. Check je internetverbinding en probeer het opnieuw."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"De server heeft een onverwachte reactie geretourneerd. Probeer het later opnieuw."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Kan geen Verified Boot-hash voor dit apparaat ophalen. Neem contact op met de fabrikant van het apparaat voor hulp."</string>
+    <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Als de informatie op beide apparaten niet overeenkomt, gebruikt dit apparaat misschien een onveilige Android-versie die beveiligingsrisico\'s met zich mee kan brengen."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Dit werkprofiel wordt beheerd door:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Beheerd door <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Standaard openen"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Elke winkel beoordeelt content anders. De beoordeling van een app kan per winkel verschillen."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Apps filteren op contentclassificaties"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-limieten"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Naam"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recent geïnstalleerd"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App toestaan"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Geblokkeerd"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webcontentfilters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefilters, Sites blokkeren, Browserfilters, Expliciete sites blokkeren, Sites filteren, Zoekresultaten blokkeren, Expliciete zoekresultaten filteren, Contentbeperkingen"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Toestaan dat de app Human Interface Devices (HID\'s) detecteert"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Als je toegang geeft, kunnen schadelijke apps je HID\'s herprogrammeren en zo je systeem compromitteren. Apps kunnen bijvoorbeeld je toetsenbord- of muisinvoer simuleren om je systeem te bedienen als het niet is geopend. Zorg dat je apps vertrouwt als je toegang geeft."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Aanpassing van randapparatuur beheren"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Toestaan dat de app de randapparatuur aanpast"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Met dit recht kan de app de toets- en knopfunctionaliteit van randapparatuur aanpassen."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"toetsenbord, muis, randapparatuur, aanpassing"</string>
 </resources>

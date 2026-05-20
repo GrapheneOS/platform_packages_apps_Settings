@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Отстрани асоцијација"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Да се прекине врската со апликацијата?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Апликацијата <xliff:g id="APP_NAME">%1$s</xliff:g> веќе нема да се поврзува со вашиот <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Експериментално. Го подобрува аудиото."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Поддршка за споделување аудио, Auracast и гејминг со ниска латенција"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Батерија"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Батерија, се полни"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Ставете го <xliff:g id="DEVICE_NAME">%1$s</xliff:g> во „Режим на спарување“ и обидете се да се поврзете повторно.\n\nАко уредов не е во близина, не треба да правите ништо."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Движи го екранот синхронизирано со движењето на глувчето"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Движи го екранот, а глувчето нека остане во центарот на екранот"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Движи го екранот кога глувчето ги допира рабовите на екранот"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Го движи екранот континуирано со движењето на глувчето кога се користи зголемување на цел екран"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Екранот се движи, а глувчето останува во центарот на екранот кога се користи зголемување на цел екран"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Го движи екранот кога глувчето ќе ги допре рабовите на екранот кога се користи зголемување на цел екран"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Следи го текстот"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Лупата го следи текстот додека пишувате"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Следи го фокусот на тастатурата"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Избриши"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Преименувај"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Избриши"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Да се избрише „<xliff:g id="MODE">%1$s</xliff:g>“?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Изменете"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Распореди"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Распоред"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не сега"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Дознајте повеќе за „Напредна заштита на меморијата“."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Потврда на Android OS"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Проверете ја безбедноста на верзијата на вашиот уред"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"потврда, транспарентност, бинарен"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Потврдата на Android OS проверува дали вашиот уред користи официјална и безбедна верзија на Android.\n\nЗа дополнителна безбедност, може да користите доверлив втор уред за да извршите независна потврда."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Нема достапни информации."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификат од Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертифициранo"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не е сертифициранo"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Уредов го помина тестирањето за компатибилност со Android и може безбедно да извршува апликации од Google и од Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Уредов не го поминал тестирањето за компатибилност на Android и може да е небезбеден."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Распространетост на верзијата"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко дистрибуирани"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Невообичаени"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Оваа верзија во моментов е инсталирана на голем број уреди со Android. Широко дистрибуираните верзии се потврдени и помалку е веројатно да се фалсификуваат."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Оваа верзија е најдена само на мал број уреди од истиот тип како вашиот уред. Поголема е веројатноста дека невообичаените верзии се небезбедни. Ажурирањето на уредот може да го реши проблемов."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Вчитувач на системот"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заклучен"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Отклучен"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Додека вчитувачот на системот е заклучен, на уредов може да се инсталираат само официјални, потврдени верзии на Android."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Додека вчитувачот на системот е отклучен, на уредов може да се инсталираат неофицијални и потенцијално опасни верзии. За да го заклучите вчитувачот на системот, следете ги упатствата од производителот на уредот."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Потврдете со друг уред"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хаш на потврдено подигање"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Може да проверите дали вашата верзија на Android е автентична со помош на втор доверлив уред."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Што е потребно"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Друг уред со прелистувач"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Користете доверлив компјутер, таблет или телефон."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Потврдата е завршена"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Споредете ги податоците за уредот подолу со податоците на другиот уред за да се уверите дека се совпаѓаат."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ако податоците на двата уреда не се совпаѓаат, уредов можеби користи небезбедна верзија на Android со безбедносни ризици."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Грешка"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Не можеше да се генерира сертификат за атест."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Не можеше да се потврди сертификатот за атест."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Не можеше да се преземат податоци од мрежата. Проверете ја интернет-врската и обидете се повторно."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Серверот врати неочекуван одговор. Обидете се повторно подоцна."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Не можеше да се добие хаш за потврдено подигање за уредов. Контактирајте со производителот на уредот за помош."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Со овој работен профил управува:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управувано од <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Отворај стандардно"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Секоја продавница ги категоризира содржините различно. Категоријата на апликацијата може да се разликува во зависност од продавницата."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтрирајте ги апликациите според категоризацијата"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничувања за апликациите"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Име"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Неодамна инсталирани"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволи ја апликацијата"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Блокирано"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтри за веб-содржини"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Филтри на веб-сајтови, блокирање сајтови, филтри на прелистувачи, блокирање експлицитни сајтови, филтрирање сајтови, блокирање резултати од пребарување, филтрирање експлицитни резултати од пребарување, ограничувања за содржини"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сајтови"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Дозволете апликацијата да открива уреди со човечки интерфејс (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ако дозволите пристап, злонамерните апликации може да ги репрограмираат вашите HID за да го компромитираат вашиот систем. На пример, апликациите може да ги симулираат дејствата со тастатурата или глувчето за да го контролираат вашиот систем кога не е отворен. Погрижете се да им верувате на апликациите кога дозволувате пристап."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, човек, пристап, уред"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Управувајте со приспос. на периф. уреди"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Дозволете апликацијата да го приспособува периферниот уред"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Дозволава ѝ овозможува на апликацијата да ги приспособува функционалностите на копчињата и тастерите на периферните уреди."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"тастатура, глувче, периферна опрема, приспособување"</string>
 </resources>

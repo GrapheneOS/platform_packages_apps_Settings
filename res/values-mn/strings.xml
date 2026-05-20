@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Холбогдох байдлыг хасах"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Аппыг салгах уу?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> апп цаашид таны <xliff:g id="DEVICE_NAME">%2$s</xliff:g>-тай холбогдохгүй"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Туршилтын. Аудио чанарыг сайжруулна."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Аудио хуваалцах, Auracast, бага хоцролттой тоглоомын дэмжлэг"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Батарей"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Батарей, цэнэглэж байна"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>-г хослуулах горимд оруулаад, дахин холбогдохоор оролдоно уу.\n\nХэрэв энэ төхөөрөмж ойрхон байхгүй байвал та юу ч хийх хэрэггүй."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Хулганыг хөдөлгөхөд дэлгэцийг тасралтгүй хөдөлгөх"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Хулганыг дэлгэцийн голд байлгаж дэлгэцийг хөдөлгөх"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Хулгана дэлгэцийн ирмэгт хүрэхэд дэлгэцийг хөдөлгөх"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Бүтэн дэлгэц томруулахыг ашиглаж байхад хулганыг хөдөлгөх явцад дэлгэцийг тасралтгүй хөдөлгөнө"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Бүтэн дэлгэц томруулахыг ашиглаж байхад хулганыг дэлгэцийн төвд байлгаж, дэлгэцийг хөдөлгөнө"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Бүтэн дэлгэц томруулахыг ашиглаж байхад хулгана дэлгэцийн ирмэгт хүрэхэд дэлгэцийг хөдөлгөнө"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Бичилтийг дагах"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Томруулагч таны бичих явцад текстийг дагана"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Гарын сонголтыг дагах"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Устгах"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Нэр өөрчлөх"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Устгах"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"\"<xliff:g id="MODE">%1$s</xliff:g>\"-г устгах уу?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Засах"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Хуваарь"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Хуваарь"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Одоо биш"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Санах ойн дэвшилтэт хамгаалалтын талаар нэмэлт мэдээлэл авна уу."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS-н баталгаажуулалт"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Төхөөрөмжийнхөө хийцийн аюулгүй байдлыг шалгана уу"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"баталгаажуулалт, ил тод байдал, хоёртын код"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS-н баталгаажуулалт таны төхөөрөмж Android-н албан ёсны, аюулгүй хувилбарыг ажиллуулж байгаа эсэхийг шалгадаг.\n\nАюулгүй байдлыг илүү хангах үүднээс та бие даасан баталгаажуулалт хийхэд итгэмжлэгдсэн хоёр дахь төхөөрөмжийг ашиглах боломжтой."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Мэдээлэл байхгүй."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Хамгаалалтын сертификат"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Баталгаажсан"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Баталгаажаагүй"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Энэ төхөөрөмж Android-н тохиромжтой байдлын шалгалтыг давсан бөгөөд Google болон Google Play Store-н аппуудыг аюулгүй ажиллуулах боломжтой."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Энэ төхөөрөмж Android-н тохиромжтой байдлын шалгалтад тэнцээгүй бөгөөд аюултай байж болзошгүй."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Хийцийн тархалт"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Өргөн тархсан"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Нийтлэг бус"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Энэ хийцийг одоогоор олон тооны Android төхөөрөмж дээр суулгасан. Өргөн тархсан хийцүүд нь баталгаажсан байдаг тул тэдгээрт зөвшөөрөлгүй өөрчлөлт орсон байх магадлал бага юм."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Энэ хийц нь зөвхөн таны төхөөрөмжтэй ижил төрлийн цөөн тооны төхөөрөмж дээр байдаг. Нийтлэг бус хийц нь аюултай байх магадлал илүү өндөр байдаг. Төхөөрөмжөө шинэчлэх нь энэ асуудлыг засаж магадгүй."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Эхэлж ачаалагч"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Түгжсэн"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Түгжээг тайлсан"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Эхэлж ачаалагчийг түгжсэн үед зөвхөн албан ёсны, баталгаажсан Android-н хийцийг энэ төхөөрөмж дээр суулгаж болно."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Эхэлж ачаалагчийн түгжээг тайлсан үед албан бус, аюултай байж болзошгүй хийцийг энэ төхөөрөмж дээр суулгаж болно. Эхэлж ачаалагчийг түгжихийн тулд төхөөрөмж үйлдвэрлэгчийн зааварчилгааг дагана уу."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Өөр төхөөрөмжөөр баталгаажуулах"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot-н хэш"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Та итгэмжлэгдсэн хоёр дахь төхөөрөмжийг ашиглан Android-н хувилбар тань жинхэнэ эсэхийг дахин шалгах боломжтой."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Танд юу хэрэг болох вэ?"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Хөтөчтэй өөр төхөөрөмж"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Итгэдэг компьютер, таблет, утсаа ашиглана уу."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Баталгаажуулж дууслаа"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Доорх төхөөрөмжийн мэдээллийг нөгөө төхөөрөмж дээрх мэдээлэлтэй харьцуулж таарч байгаа эсэхийг нягтална уу."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Хэрэв хоёр төхөөрөмж дээрх мэдээлэл зөрж байвал энэ төхөөрөмж Android-н аюулгүй байдлын эрсдэлтэй, баталгаагүй хувилбар ашиглаж байж болзошгүй."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Алдаа"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Баталгаажуулалтын сертификат үүсгэж чадсангүй."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Баталгаажуулалтын сертификатыг баталгаажуулж чадсангүй."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Сүлжээнээс мэдээлэл дуудаж чадсангүй. Интернэт холболтоо шалгаад, дахин оролдоно уу."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Сервер тооцоолоогүй хариу буцаасан. Дараа дахин оролдоно уу."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Энэ төхөөрөмжийн verified boot-н хэшийг авч чадсангүй. Тусламж авах бол төхөөрөмж үйлдвэрлэгчтэй холбогдоно уу."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Энэ ажлын профайлыг удирдагч нь:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>-аар удирдана"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Өгөгдмөлөөр нээх"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Дэлгүүр бүр контентыг өөр өөрөөр үнэлдэг. Аппын үнэлгээ дэлгүүрүүд дээр харилцан адилгүй байж болно."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Контентын насны ангиллаар аппуудыг шүүх"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Апп ашиглах хязгаар"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Нэр"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Саяхан суулгасан"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Аппыг зөвшөөрөх"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Блоклосон"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Веб контентын шүүлтүүр"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Вебсайтын шүүлтүүр, Сайтыг блоклох, Хөтчийн шүүлтүүр, Насанд хүрэгчдийн сайтыг блоклох, Сайтыг шүүх, Хайлтын илэрцийг блоклох, Насанд хүрэгчдийн хайлтын илэрцийг шүүх, контентын хязгаарлалт"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Вебсайт"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Аппад хүний интерфейсийн төхөөрөмж (HID) илрүүлэхийг зөвшөөрөх"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Хэрэв та хандах эрх олговол хортой апп таны системийн нууцлалыг алдагдуулахын тулд таны HID-г дахин програмчилж магадгүй. Жишээлбэл: Апп таны системийг нээлттэй биш байхад нь удирдахын тулд таны гар эсвэл хулганын оролтыг симуляц хийх боломжтой. Та хандах эрх өгөхдөө аппад итгэдэг эсэхээ нягтална уу."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, хүний, хандалт, төхөөрөмж"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Дагалдах хэрэгслийн өөрчлөлтийг удирдах"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Аппад дагалдах хэрэгслийг тусгайлан өөрчлөхийг зөвшөөрөх"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Энэ зөвшөөрөл нь аппад дагалдах хэрэгслүүдийн товчлуур, товчны функцүүдийг тусгайлан өөрчлөх боломжийг олгодог."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"гар, хулгана, дагалдах хэрэгсэл, тусгайлан өөрчлөх"</string>
 </resources>

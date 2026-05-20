@@ -365,7 +365,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"画面が自動消灯してからロックまでの時間"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"タイムアウトから <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"画面消灯の直後にロック（<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>がロック解除を管理している場合を除く）"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"画面が自動的に消灯してから<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>後にロック（<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>がロック解除を管理している場合を除く）"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"画面が自動的に消灯してから <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>後にロック（<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>がロック解除を管理している場合を除く）"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"ロック画面にテキストを追加"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"なし"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"例: 佐藤のAndroid"</string>
@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"関連付けを削除"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"アプリの接続を解除しますか？"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> アプリは <xliff:g id="DEVICE_NAME">%2$s</xliff:g> に接続できなくなります。"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"試験運用中。音声の品質が向上します。"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"音声の共有、Auracast、低遅延ゲーミング モードに対応"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"バッテリー"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"バッテリー、充電中"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> をペア設定モードにし、再度接続してみてください。\n\nこのデバイスが近くにない場合は、何もする必要はありません。"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"マウスの動きに合わせて画面を移動する"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"マウスを画面の中央に固定して画面を移動する"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"マウスが画面の端に触れたときに画面を移動する"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"全画面拡大時、マウスの動きに合わせて画面を移動します"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"全画面拡大時、マウスを画面の中央に固定して画面を移動します"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"全画面拡大時、マウスが画面の端に触れたときに画面を移動します"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"テキストの入力に従う"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"文字の入力にあわせて拡大鏡が移動します"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"キーボード フォーカスに合わせる"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"削除"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"名前を変更"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"削除"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"「<xliff:g id="MODE">%1$s</xliff:g>」を削除しますか？"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"編集"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"スケジュール"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"スケジュール"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"後で"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"高度なメモリ保護の詳細"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS の確認"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"デバイスのビルドのセキュリティを確認する"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"確認, 透明性, バイナリ"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS の確認は、デバイスに搭載されている Android バージョンが公式のもので安全であることを確認する機能です。\n\nセキュリティを強化するため、信頼できる 2 台目のデバイスを使用して独立した確認を行うことができます。"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"情報はありません。"</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play プロテクト認定"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"認定済み"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未認定"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"このデバイスは Android 互換性テストに合格しており、Google と Google Play ストアのアプリを安全に実行できます。"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"このデバイスは Android 互換性テストに合格していないため、安全でない可能性があります。"</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ビルドの普及率"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"幅広く配信されている"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"あまり使われていない"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"このビルドは現在、数多くの Android デバイスにインストールされています。幅広く配信されているビルドは確認済みであり、改ざんの可能性が低くなります。"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"このビルドは、お使いのデバイスと同じタイプのデバイスのごく一部でのみ使用されています。あまり使われていないビルドは、安全でない可能性が高くなります。デバイスを更新すると、この問題が解決することがあります。"</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ブートローダー"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ロック中"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ロック解除中"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ブートローダーがロックされている場合、このデバイスにインストールできるのは公式の確認済み Android ビルドのみです。"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ブートローダーのロックが解除されていると、危険な可能性がある非公式のビルドがこのデバイスにインストールされる恐れがあります。ブートローダーをロックするには、デバイス メーカーの手順に沿って操作してください。"</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"別のデバイスで確認"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"確認付きブートのハッシュ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"信頼できる 2 台目のデバイスを使用して、Android のバージョンが正規のものかどうかを再確認できます。"</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"必要なもの"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ブラウザを搭載した別のデバイス"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"信頼できるパソコン、タブレット、スマートフォンを使用してください。"</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"確認の完了"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"下記のデバイス情報と、もう一方のデバイス上の情報を比較して、一致していることを確認してください。"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"両方のデバイスの情報が一致しない場合、このデバイスはセキュリティ上のリスクがある安全でないバージョンの Android を使用している恐れがあります。"</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"エラー"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"構成証明書を生成できませんでした。"</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"構成証明書を検証できませんでした。"</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ネットワークから情報を取得できませんでした。インターネット接続を確認してもう一度お試しください。"</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"サーバーから予期しない応答が返されました。しばらくしてからもう一度お試しください。"</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"このデバイスの確認付きブートのハッシュを取得できませんでした。詳しくは、デバイスのメーカーにお問い合わせください。"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"この仕事用プロファイルを管理するアプリ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>によって管理されています"</string>
     <string name="launch_by_default" msgid="892824422067985734">"デフォルトで開く"</string>
@@ -4682,14 +4691,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"このアプリに対して、デバイス内または接続されているストレージ ボリューム内のファイルすべての参照、変更、削除を許可します。許可されている場合、アプリがユーザーの事前の承認なしにファイルにアクセスすることもあります。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"すべてのファイルにアクセス可能"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"画面の自動操作"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> は、タスクの完了をサポートするために許可されたアプリの画面上のコンテンツを参照して操作できます。"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"権限で [&lt;strong&gt;常に許可&lt;/strong&gt;] を選択したアプリがここに表示されます。[&lt;strong&gt;今回のみ&lt;/strong&gt;] 許可したアプリや許可しなかったアプリは表示されません。"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"この画面でアプリを削除した場合でも、<xliff:g id="ID_1">%1$s</xliff:g> は <xliff:g id="ID_2">%1$s</xliff:g> に接続されているアプリを他の方法で操作できる可能性があります。"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"スクリーン オートメーションを許可しない場合でも、<xliff:g id="ID_1">%1$s</xliff:g> は、<xliff:g id="ID_2">%1$s</xliff:g> に接続されているアプリを他の方法で操作できる可能性があります。"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"画面上のコンテンツを参照して操作し、タスクの完了をサポートすることをアプリに許可します"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"毎回確認"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"常に許可"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"許可しない"</string>
@@ -4700,8 +4706,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"すべてのアプリを削除しました"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"アシスタントの設定"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"その他のオプション"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"アプリ一覧を消去"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"常に許可する"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"許可されてないアプリ"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> の自動化"</string>
@@ -4871,8 +4876,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"更新: たった今"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"詳細を表示"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"データセーバー"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"従量制 Wi-Fi データの無制限利用"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"バックグラウンド データが OFF です"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ON"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"OFF"</string>
@@ -6183,12 +6187,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"コンテンツのレーティングはストアによって異なります。アプリのレーティングもストアによって異なることがあります。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"コンテンツのレーティングでアプリをフィルタします"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"アプリの制限"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"名前"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近インストールされたアプリ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"アプリを許可"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ブロック中"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ウェブ コンテンツ フィルタ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ウェブサイト フィルタ, サイトのブロック, ブラウザ フィルタ, 露骨な表現を含むサイトのブロック, サイトのフィルタ, 検索結果のブロック, 露骨な表現を含む検索結果のフィルタ, コンテンツの制限"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ウェブサイト"</string>
@@ -6337,8 +6345,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"アプリにヒューマン インターフェース デバイス（HID）の検出を許可する"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"アクセスを許可すると、悪意のあるアプリが HID を再プログラミングしてシステムを侵害する恐れがあります。たとえば、アプリが起動していないときにキーボード入力やマウス入力をシミュレーションしてシステムをコントロールする可能性があります。アクセスを許可する際は、アプリを信頼できることを確認してください。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ヒューマン, アクセス, デバイス"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"周辺機器のカスタマイズの管理"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"周辺機器のカスタマイズをアプリに許可する"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"これにより、周辺機器のキーやボタンの機能をアプリがカスタマイズできるようになります。"</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"キーボード, マウス, 周辺機器, カスタマイズ"</string>
 </resources>

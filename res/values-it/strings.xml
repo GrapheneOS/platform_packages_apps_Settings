@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Rimuovi associazione"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Vuoi scollegare l\'app?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"L\'app <xliff:g id="APP_NAME">%1$s</xliff:g> non si collegherà più a <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Sperimentale. Migliora la qualità audio."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Supporto per condivisione audio, Auracast e gaming a bassa latenza"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batteria"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batteria, carica"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Attiva la modalità di accoppiamento di <xliff:g id="DEVICE_NAME">%1$s</xliff:g> e prova di nuovo a connetterti.\n\nSe questo dispositivo non si trova nelle vicinanze, non devi fare nulla."</string>
@@ -1160,7 +1160,7 @@
     <string name="wifi_scan_always_confirm_deny" msgid="6997087934558839256">"Rifiuta"</string>
     <string name="wifi_field_required" msgid="6312381745503042588">"* obbligatoria"</string>
     <string name="edit_wifi_network_non_owner_message" msgid="4387650403845968672">"Contatta il proprietario della rete o l\'amministratore del dispositivo per apportare modifiche."</string>
-    <string name="no_internet_access_text" msgid="3611993143350310936">"Questa rete non ha accesso a internet. Vuoi restare connesso?"</string>
+    <string name="no_internet_access_text" msgid="3611993143350310936">"Questa rete non ha accesso a internet. Vuoi mantenere la connessione?"</string>
     <string name="partial_connectivity_text" msgid="8874614799723694554">"Alcuni servizi e app potrebbero non funzionare a causa della connettività limitata. Usarli comunque?"</string>
     <string name="no_internet_access_remember" msgid="5113610157731269258">"Non chiedermelo più per questa rete"</string>
     <string name="lost_internet_access_title" msgid="9032463989950384698">"Wi-Fi non connesso a Internet"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Sposta lo schermo in base al movimento del cursore del mouse"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Sposta lo schermo tenendo il cursore del mouse al centro"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Sposta lo schermo quando il cursore del mouse ne tocca i bordi"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Sposta continuamente lo schermo in base al movimento del puntatore del mouse quando usi l\'ingrandimento a schermo intero"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Sposta lo schermo tenendo il puntatore del mouse al centro quando usi l\'ingrandimento a schermo intero"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Sposta lo schermo quando il puntatore del mouse ne tocca i bordi durante l\'uso dell\'ingrandimento a schermo intero"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Segui la digitazione"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"La lente d\'ingrandimento segue il testo mentre digiti"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Segui selezione della tastiera"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Elimina"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Rinomina"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Elimina"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Eliminare \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Modifica"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Pianificazioni"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Pianificazione"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Non ora"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Scopri di più sulla protezione avanzata della memoria."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Verifica del sistema operativo Android"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Controlla la sicurezza della build del dispositivo"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"verifica, trasparenza, file binario"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"La verifica del sistema operativo Android controlla che il tuo dispositivo esegua una versione ufficiale e sicura di Android.\n\nPer una maggiore sicurezza, puoi utilizzare un secondo dispositivo attendibile per effettuare una verifica indipendente."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nessuna informazione disponibile."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificazione Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificato"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certificato"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Questo dispositivo ha superato i test di compatibilità Android e può eseguire in modo sicuro le app di Google e del Play Store."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Questo dispositivo non ha superato i test di compatibilità Android e potrebbe non essere sicuro."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Prevalenza della build"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribuita su larga scala"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Non comune"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Questa build è attualmente installata su un numero elevato di dispositivi Android. Le build distribuite su larga scala sono verificate e hanno meno probabilità di essere manomesse."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Questa build è presente solo su un numero limitato di dispositivi dello stesso tipo del tuo. Le build non comuni hanno maggiori probabilità di non essere sicure. L\'aggiornamento del dispositivo potrebbe risolvere il problema."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloccato"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Sbloccato"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Quando il bootloader è bloccato, su questo dispositivo possono essere installate solo build Android ufficiali e verificate."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Quando il bootloader è sbloccato, su questo dispositivo possono essere installate build non ufficiali e potenzialmente pericolose. Per bloccare il bootloader, segui le istruzioni del produttore del dispositivo."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica con un altro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash di Avvio verificato"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Puoi verificare se la tua versione di Android è autentica utilizzando un secondo dispositivo attendibile."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Che cosa ti serve"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Un altro dispositivo con un browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Usa un computer, un tablet o uno smartphone attendibile."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifica completata"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Confronta le informazioni del dispositivo riportate di seguito con quelle dell\'altro dispositivo per assicurarti che corrispondano."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Se le informazioni sui due dispositivi non corrispondono, questo dispositivo potrebbe utilizzare una versione non sicura di Android con rischi per la sicurezza."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Errore"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Impossibile generare il certificato di attestazione."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Impossibile convalidare il certificato di attestazione."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Impossibile recuperare le informazioni dalla rete. Controlla la connessione a internet e riprova."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Il server ha restituito una risposta imprevista. Riprova più tardi."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Impossibile ottenere l\'hash di avvio verificato per questo dispositivo. Contatta il produttore del dispositivo per assistenza."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Questo profilo di lavoro è gestito da:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gestito da <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Apri per impostazione predefinita"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Ogni store valuta i contenuti in modo diverso. La valutazione di un\'app può variare da store a store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtra le app in base alle classificazioni dei contenuti"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limiti per le app"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nome"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Installazione recente"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Consenti app"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloccata"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtri dei contenuti web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtri siti web, Blocca siti, Filtri browser, Blocca siti espliciti, Filtra siti, Blocca risultati di ricerca, Filtra risultati di ricerca espliciti, limitazioni dei contenuti"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Siti web"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Consenti all\'app di rilevare i dispositivi HID (Human Interface Device)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Se consenti l\'accesso, le app dannose potrebbero riprogrammare i tuoi HID per compromettere il sistema. Ad esempio, le app potrebbero simulare gli input della tastiera o del mouse per controllare il sistema quando non è aperto. Assicurati che le app siano attendibili quando consenti l\'accesso."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, umano, accesso, dispositivo"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Gestisci personalizzazione periferiche"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Consenti all\'app di personalizzare la periferica"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Questa autorizzazione consente all\'app di personalizzare le funzionalità di tasti e pulsanti delle periferiche."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastiera, mouse, periferica, personalizzazione"</string>
 </resources>

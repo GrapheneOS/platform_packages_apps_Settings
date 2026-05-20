@@ -418,7 +418,7 @@
     <string name="security_settings_face_enroll_enrolling_skip" msgid="5568617401632528567">"Прескочи"</string>
     <string name="face_intro_error_max" msgid="2474735057709291626">"Додали сте максималан број лица"</string>
     <string name="face_intro_error_unknown" msgid="1626057493054989995">"Не можете да додате још лица"</string>
-    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Да бисте започели, уверите се да сте повезани на интернет да бисте могли да преузмете обавезно ажурирање. Можете да га подесите и касније у Подешавањима."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_message" msgid="8283314385438636331">"Да бисте започели, уверите се да сте повезани на интернет како бисте могли да преузмете обавезно ажурирање. Можете да га подесите и касније у Подешавањима."</string>
     <string name="security_settings_face_enroll_intro_timeout_dialog_action" msgid="6947242364051773015">"Пробај поново"</string>
     <string name="security_settings_face_enroll_error_dialog_title" msgid="2460820099922775936">"Регистрација није завршена"</string>
     <string name="security_settings_face_enroll_dialog_ok" msgid="1674650455786434426">"Важи"</string>
@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Уклони повезивање"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Желите да прекинете везу са апликацијом?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Апликација <xliff:g id="APP_NAME">%1$s</xliff:g> се више неће повезивати са уређајем <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Експериментално. Бољи квалитет звука."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Подршка за дељење звука, Auracast и видео игре са малим кашњењем"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Батерија"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Батерија се пуни"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Поставите уређај <xliff:g id="DEVICE_NAME">%1$s</xliff:g> у режим упаривања и пробајте поново да се повежете.\n\nАко овај уређај није у близини, не морате ништа да предузмете."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Померај непрекидно екран упоредо са мишем"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Померај екран задржавајући миш у центру екрана"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Померај екран када миш додирне ивице екрана"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Померај екран стално упоредо са мишем када користиш увећање преко целог екрана"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Померај екран држећи миш у центру екрана када користиш увећање преко целог екрана"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Померај екран када миш додирне ивице екрана када користиш увећање преко целог екрана"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Прати куцање"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Лупа аутоматски прати текст док га уносите"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Прати фокус тастатуре"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Избриши"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Преименуј"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Избриши"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Желите да избришете <xliff:g id="MODE">%1$s</xliff:g>?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Измени"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Распореди"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Распоред"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не сада"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Сазнајте више о Напредној заштити меморије."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Верификација Android ОС-а"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Проверите безбедност верзије уређаја"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"верификација, транспарентност, бинарни програм"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Верификација Android ОС-а проверава да ли уређај користи званичну и безбедну верзију Android-а.\n\nЗа додатну безбедност можете да користите поуздани други уређај како бисте обавили независну верификацију."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Нема доступних информација."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификат Play заштите"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертификовано"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Није сертификовано"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Овај уређај је прошао тестирање компатибилности са Android-ом и може безбедно да покреће апликације са Google-а и из Play продавнице."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Овај уређај није прошао тест компатибилности за Android и можда није безбедан."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Заступљеност верзије"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко дистрибуирана"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Неуобичајена"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ова верзија је тренутно инсталирана на великом броју Android уређаја. Широко дистрибуиране верзије се верификују и мања је вероватноћа да су неовлашћено мењане."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ова верзија се налази само на малом броју уређаја истог типа као што је ваш. Већа је вероватноћа да су неуобичајене верзије небезбедне. Ажурирање уређаја може да реши овај проблем."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Покретачки програм"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Закључан"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Откључан"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Док је покретачки програм закључан, на овај уређај могу да се инсталирају само званичне и верификоване Android верзије."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Док је покретачки програм откључан, на овај уређај могу да се инсталирају незваничне и потенцијално опасне верзије. Да бисте закључали покретачки програм, пратите упутства произвођача уређаја."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Верификујте помоћу другог уређаја"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш верификованог покретања"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Аутентичност верзије Android-а можете додатно да проверите помоћу другог поузданог уређаја."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Шта вам треба"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Други уређај са прегледачем"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Користите поуздани рачунар, таблет или телефон."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Верификација је завршена"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Упоредите податке о уређају у наставку са подацима на другом уређају да бисте се уверили да су исти."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ако се подаци на уређајима не подударају, овај уређај можда користи небезбедну верзију Android-а која носи безбедносне ризике."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Грешка"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Генерисање сертификата за потврду није успело."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Провера сертификата за потврду није успела."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Преузимање информација са мреже није успело. Проверите интернет везу и пробајте поново."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Сервер је послао неочекиван одговор. Пробајте поново касније."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Преузимање хеша верификованог покретања за овај уређај није успело. Обратите се произвођачу уређаја за помоћ."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Овим пословним профилом управља:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управља <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Подразумевано отварај"</string>
@@ -6183,12 +6192,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Свака продавница оцењује садржај на различит начин. Оцена апликације може да се разликује у различитим продавницама."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтрирајте апликације према оценама садржаја"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничења апликација"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Име"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Недавно инсталирано"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволи апликацију"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Блокирано"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтери веб-садржаја"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"филтери веб-сајтова, блокирање сајтова, филтери прегледача, блокирање експлицитних сајтова, филтрирање сајтова, блокирање резултата претраге, филтрирање експлицитних резултата претраге, ограничења садржаја"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сајтови"</string>
@@ -6337,8 +6350,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Дозволи апликацији да открива уређаје за људски интерфејс (HID-ове)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ако дозволите приступ, злонамерне апликације могу да репрограмирају уређаје за људски интерфејс и угрозе систем. На пример, апликације могу да симулирају уносе тастатуром или мишем да би контролисале систем када није отворен. Уверите се да имате поверења у апликације када дозвољавате приступ."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"уређај за људски интерфејс, људски, приступ, уређај"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Управљајте прилагођавањем периферних уређаја"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Дозволи апликацији да прилагођава периферни уређај"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Ова дозвола омогућава апликацији да прилагођава функционалности тастера и дугмади на периферним уређајима."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"тастатура, миш, периферни уређај, прилагођавање"</string>
 </resources>
