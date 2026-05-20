@@ -19,6 +19,7 @@ package com.android.settings.notification;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.anyInt;
+import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.anyString;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.eq;
@@ -30,6 +31,8 @@ import android.app.admin.DevicePolicyManager;
 import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.UserManager;
+import android.os.Bundle;
+import com.android.settings.R;
 
 import com.android.settings.accounts.AccountRestrictionHelper;
 import com.android.settingslib.RestrictedPreference;
@@ -130,5 +133,54 @@ public class EmergencyBroadcastPreferenceControllerTest {
         when(mAccountHelper.hasBaseUserRestriction(anyString(), anyInt())).thenReturn(false);
 
         assertThat(mController.isAvailable()).isFalse();
+    }
+    @Test
+    public void getSummary_alertsEnabled_shouldReturnOn() {
+        Bundle result = new Bundle();
+        result.putBoolean("enable_alerts_master_toggle", true);
+        when(mContext.getContentResolver().call(
+                eq("cellbroadcasts-app"),
+                eq("get_preference"),
+                eq("enable_alerts_master_toggle"),
+                any())).thenReturn(result);
+        when(mContext.getText(R.string.gesture_setting_on)).thenReturn("On");
+
+        assertThat(mController.getSummary().toString()).isEqualTo("On");
+    }
+    @Test
+    public void getSummary_alertsDisabled_shouldReturnOff() {
+        Bundle result = new Bundle();
+        result.putBoolean("enable_alerts_master_toggle", false);
+        when(mContext.getContentResolver().call(
+                eq("cellbroadcasts-app"),
+                eq("get_preference"),
+                eq("enable_alerts_master_toggle"),
+                any())).thenReturn(result);
+        when(mContext.getText(R.string.gesture_setting_off)).thenReturn("Off");
+
+        assertThat(mController.getSummary().toString()).isEqualTo("Off");
+    }
+    @Test
+    public void getSummary_unsupported_shouldReturnEmptyString() {
+        // Mocking an empty bundle or null to simulate unsupported toggle
+        when(mContext.getContentResolver().call(
+                eq("cellbroadcasts-app"),
+                eq("get_preference"),
+                eq("enable_alerts_master_toggle"),
+                any())).thenReturn(new Bundle());
+
+        assertThat(mController.getSummary().toString()).isEmpty();
+    }
+
+    @Test
+    public void getSummary_providerReturnsNull_shouldReturnEmptyString() {
+        // Mocking the provider returning null (e.g. CBR not found)
+        when(mContext.getContentResolver().call(
+                eq("cellbroadcasts-app"),
+                eq("get_preference"),
+                eq("enable_alerts_master_toggle"),
+                any())).thenReturn(null);
+
+        assertThat(mController.getSummary().toString()).isEmpty();
     }
 }
