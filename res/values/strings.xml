@@ -233,6 +233,37 @@
     <!-- Bluetooth audio codec related settings. Title of the default audio codec selection. [CHAR LIMIT=60] -->
     <string name="bluetooth_audio_codec_default_selection">Use System Selection (Default)</string>
 
+    <!-- LHDC playback quality titles -->
+    <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+        <item>64kbps (LOW 0)</item>
+        <item>160kbps (LOW 1)</item>
+        <item>192kbps (LOW 2)</item>
+        <item>256kbps (LOW 3)</item>
+        <item>320kbps (LOW 4)</item>
+        <item>400kbps (LOW)</item>
+        <item>500kbps (MID)</item>
+        <item>900kbps (HIGH)</item>
+        <item>1000kbps (HIGH 1)</item>
+        <item>Best Effort (Adaptive Bit Rate)</item>
+    </string-array>
+
+    <!-- LHDC playback quality summaries -->
+    <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+        <item>64kbps</item>
+        <item>160kbps</item>
+        <item>192kbps</item>
+        <item>256kbps</item>
+        <item>320kbps</item>
+        <item>400kbps</item>
+        <item>500kbps</item>
+        <item>900kbps</item>
+        <item>1000kbps</item>
+        <item>Best Effort</item>
+    </string-array>
+
+    <!-- Bluetooth audio playback quality preference title -->
+    <string name="bluetooth_select_a2dp_codec_playback_quality">Bluetooth Audio Playback Quality</string>
+
     <!--Bluetooth settings screen, summary text for Bluetooth device with no name -->
     <string name="bluetooth_device">Unnamed Bluetooth device</string>
     <!--Bluetooth settings screen, text that appears in heading bar when scanning for devices -->

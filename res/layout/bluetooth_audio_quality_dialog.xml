@@ -29,25 +29,7 @@
             android:id="@+id/bluetooth_audio_quality_radio_group"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/developer_option_dialog_margin_start">
-
-            <include
-                android:id="@+id/bluetooth_audio_quality_default"
-                layout="@layout/preference_widget_dialog_radiobutton"/>
-
-            <include
-                android:id="@+id/bluetooth_audio_quality_optimized_quality"
-                layout="@layout/preference_widget_dialog_radiobutton"/>
-
-            <include
-                android:id="@+id/bluetooth_audio_quality_optimized_connection"
-                layout="@layout/preference_widget_dialog_radiobutton"/>
-
-            <include
-                android:id="@+id/bluetooth_audio_quality_best_effort"
-                layout="@layout/preference_widget_dialog_radiobutton"/>
-
-        </RadioGroup>
+            android:layout_marginStart="@dimen/developer_option_dialog_margin_start"/>
 
         <include
             android:id="@+id/bluetooth_audio_codec_help_info"
