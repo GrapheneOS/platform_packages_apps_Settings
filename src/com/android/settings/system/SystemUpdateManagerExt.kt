@@ -32,7 +32,7 @@ private const val TAG = "SystemUpdateManagerExt"
  * StrictMode violation.
  */
 suspend fun Context.getSystemUpdateInfo(): Bundle? = withContext(Dispatchers.Default) {
-    val updateManager = getSystemService(SystemUpdateManager::class.java)!!
+    val updateManager = getSystemService(SystemUpdateManager::class.java) ?: return@withContext null
     try {
         updateManager.retrieveSystemUpdateInfo()
     } catch (e: Exception) {
