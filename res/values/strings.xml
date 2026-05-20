@@ -11538,81 +11538,102 @@
     <!-- Label for showing apps that can manage external storage[CHAR LIMIT=45] -->
     <string name="filter_manage_external_storage">Can access all files</string>
 
-    <!-- Computer control automation settings title [CHAR LIMIT=40] [SCREENSHOT=screen/7GzP2k3PhF8UTVQ] -->
+    <!-- Computer control special access entry -->
+    <!-- Computer control automation settings title [CHAR LIMIT=40] [SCREENSHOT=screen/9SGJrpooQLo8WD2] -->
     <string name="computer_control_automation_page_title">Screen automation</string>
-    <!-- Sub heading for setting which controls whether an app can automate other apps [CHAR LIMIT=NONE] [SCREENSHOT=screen/76tCViXrkt43PMF] -->
-    <string name="computer_control_automation_sub_heading"><xliff:g  example="Example App">%1$s</xliff:g> can see and interact with the screen content of apps that you\u2019ve allowed to help you complete tasks.</string>
+    <!-- Summary for setting which controls whether an app can automate other apps [CHAR LIMIT=NONE] [SCREENSHOT=screen/9SGJrpooQLo8WD2] -->
+    <string name="computer_control_automation_page_summary">Allow digital assistants to see and interact with screen content to help you complete tasks</string>
+
+    <!-- Computer control special access agent list -->
+    <!-- Header summary for computer control automation agent list [CHAR LIMIT=NONE] [SCREENSHOT=screen/4QiFTpdSpXFw8ro] -->
+    <string name="computer_control_automation_agent_list_header">When an app is set as your default digital assistant, it can see and interact with the screen content of apps you\u2019ve allowed to help you complete tasks.</string>
+    <!-- Category title for default assistant agent app [CHAR LIMIT=45] [SCREENSHOT=screen/4QiFTpdSpXFw8ro] -->
+    <string name="computer_control_automation_default_digital_assistant">Default digital assistant</string>
+    <!-- Category title for other assistant agent apps [CHAR LIMIT=45] [SCREENSHOT=screen/4QiFTpdSpXFw8ro] -->
+    <string name="computer_control_automation_other_digital_assistants">Other digital assistants</string>
+    <!-- Category title for digital assistant agent apps when there is no default [CHAR LIMIT=45] [SCREENSHOT=screen/4QiFTpdSpXFw8ro] -->
+    <string name="computer_control_automation_digital_assistants">Digital assistants</string>
+    <!-- Empty state title for computer control automation agent list [CHAR LIMIT=NONE] [SCREENSHOT=screen/ApAV5DbNuwW8kyL] -->
+    <string name="computer_control_automation_agent_list_empty_title">You don\u2019t have any apps that can use screen automation</string>
+
+    <!-- Computer control special access agent info -->
+    <!-- Sub heading for setting which controls whether an app can automate other apps [CHAR LIMIT=NONE] [SCREENSHOT=screen/BZiyJPrjmBkTWhH] -->
+    <string name="computer_control_automation_sub_heading"><xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> can see and interact with the screen content of apps you\u2019ve allowed to help you complete tasks.</string>
+    <!-- Sub heading for setting which controls whether an app can automate other apps, for non-default assistants [CHAR LIMIT=NONE] [SCREENSHOT=screen/3XvY4syH3FQBFUk] -->
+    <string name="computer_control_automation_sub_heading_non_default_assistant">When <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> is set as your default digital assistant, it can see and interact with the screen content of apps you\u2019ve allowed to help you complete tasks.</string>
     <!-- Footer summary for setting which controls whether an app can automate other apps, informing that only apps that can be automated are listed here [CHAR LIMIT=NONE] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
     <string name="computer_control_automation_footer_info">Apps for which you chose &lt;strong&gt;Always Allow&lt;/strong&gt; in permissions are shown here. Apps you allowed &lt;strong&gt;Only this time&lt;/strong&gt; or didn\u2019t allow aren\u2019t shown.</string>
     <!-- Footer summary for setting which controls whether an app can automate other apps [CHAR LIMIT=NONE] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
-    <string name="computer_control_automation_footer_summary">When you remove an app on this screen, <xliff:g  example="Example App">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g  example="Example App">%1$s</xliff:g> in other ways.</string>
-    <!-- Footer summary for setting which controls whether an app can automate other apps (used when flag for per app consent v2 is enabled) [CHAR LIMIT=NONE] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2"><xliff:g  example="Example App">%1$s</xliff:g> may still be able to interact with an app that is connected to <xliff:g  example="Example App">%1$s</xliff:g> in other ways, even if you don\u2019t allow it for screen automation.</string>
-
-    <!-- Summary for setting which controls whether an app can automate other apps [CHAR LIMIT=NONE] [SCREENSHOT=screen/55Y5GXxjQJNFvRT] -->
-    <string name="computer_control_automation_page_summary">Allow apps to see and interact with screen content to help you complete tasks</string>
-    <!-- Preference summary text for an app when computer control access must be confirmed every time. [CHAR LIMIT=45] [SCREENSHOT=screen/76tCViXrkt43PMF] -->
-    <string name="computer_control_automation_ask_every_time">Ask every time</string>
-    <!-- Preference summary text for an app when computer control access is always allowed. [CHAR LIMIT=45] [SCREENSHOT=screen/76tCViXrkt43PMF] -->
-    <string name="computer_control_automation_always_allow">Always allow</string>
-    <!-- Preference summary text for an app when computer control access is not allowed. [CHAR LIMIT=45] [SCREENSHOT=screen/76tCViXrkt43PMF] -->
-    <string name="computer_control_automation_dont_allow">Don\u2019t allow</string>
+    <string name="computer_control_automation_footer_summary">When you remove an app on this screen, <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> in other ways.</string>
+    <!-- Footer summary for setting which controls whether an app can automate other apps (used when flag for per app consent v2 is enabled) [CHAR LIMIT=NONE] [SCREENSHOT=screen/BZiyJPrjmBkTWhH] -->
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2">Even if you choose &lt;strong&gt;Ask every time&lt;/strong&gt; or &lt;strong&gt;Don\u2019t allow&lt;/strong&gt; for an app, <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> may still be able to interact with that app if it\u2019s connected to <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> in other ways.</string>
     <!-- App list header summary for apps that can be automated [CHAR LIMIT=NONE] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
     <string name="computer_control_automation_automatable_app_list_header">Apps you\u2019ve allowed</string>
-    <!-- App list summary for no allowed apps that can be automated [CHAR LIMIT=NONE] [SCREENSHOT=screen/34vZEivCFH7VbTE] -->
-    <string name="computer_control_automation_agent_list_empty_title_per_app">You haven\u2019t allowed any apps yet</string>
-    <!-- Footer summary requirement note for screen automation [CHAR LIMIT=NONE] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
+    <!-- App list summary for no allowed apps that can be automated [CHAR LIMIT=NONE] [SCREENSHOT=screen/BgnDL8jnxKD4Gtv] -->
+    <string name="computer_control_automation_target_list_of_agent_empty_title">You haven\u2019t allowed <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> to use screen automation with any app yet</string>
+    <!-- Footer summary requirement note for screen automation [CHAR LIMIT=NONE] [SCREENSHOT=screen/BZiyJPrjmBkTWhH] -->
     <string name="computer_control_automation_footer_requirement">Only the app you\u2019ve set as your default digital assistant can use screen automation.</string>
     <!-- Toast message when app is removed from automatable list [CHAR LIMIT=45] -->
     <string name="computer_control_automation_automatable_app_removed">App removed</string>
     <!-- Toast message when all apps are removed from automatable list [CHAR LIMIT=45] -->
-    <string name="computer_control_automation_automatable_all_apps_removed">All apps removed</string>
-    <!-- Link text to change the default digital assistant settings [CHAR LIMIT=45] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
-    <string name="computer_control_automation_default_digital_assistant_settings">Assistant settings</string>
+    <string name="computer_control_automation_automatable_all_apps_removed">Apps removed</string>
     <!-- Accessibility text for the more options menu button in computer control agent settings [CHAR LIMIT=45] -->
     <string name="computer_control_automation_more_options">More options</string>
-    <!-- Label for resetting all per-app consents for a computer control agent [CHAR LIMIT=45] -->
-    <string name="computer_control_automation_reset_all_apps">Clear app list</string>
+    <!-- Title for the button to clear all allowed apps for screen automation. [CHAR LIMIT=45] [SCREENSHOT=screen/8QRtwBRBGRbRcvR] -->
+    <string name="computer_control_automation_clear_all_apps">Remove all apps</string>
     <!-- Category title for apps that are always allowed for computer control [CHAR LIMIT=45] -->
     <string name="computer_control_automation_always_allowed">Always allowed</string>
     <!-- Category title for apps that are not allowed for computer control [CHAR LIMIT=45] -->
     <string name="computer_control_automation_never_allowed">Not allowed</string>
-    <!-- Sub-heading for the per-app consent page for computer control [CHAR LIMIT=100] -->
-    <string name="computer_control_automation_target_app_sub_heading">Automating <xliff:g id="target_app_name" example="Target App">%1$s</xliff:g></string>
-    <!-- Descriptive heading for the per-app consent page for an agent app targeting a target app for computer control [CHAR LIMIT=NONE] -->
-    <string name="computer_control_automation_target_app_content_heading"><xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> can see and interact with screen content of <xliff:g id="target_app_name" example="Target App">%2$s</xliff:g>, to help you complete tasks.</string>
-    <!-- Footer summary for the per-app consent page for an agent app targeting a target app for computer control (used when flag for per app consent v2 is enabled) [CHAR LIMIT=NONE] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
-    <string name="computer_control_automation_target_app_footer_summary"><xliff:g  example="Example App">%1$s</xliff:g> may still be able to interact with <xliff:g  example="Example App">%2$s</xliff:g> in other ways, even if you don\u2019t allow it for screen automation.</string>
-    <!-- Preference summary for allowed automatable app count [CHAR LIMIT=45] [SCREENSHOT=screen/6dwM3xChXExDtSj] -->
+
+    <!-- Computer control assistant role requirement banner -->
+    <!-- Banner title to change the assistant [CHAR LIMIT=45] [SCREENSHOT=screen/3XvY4syH3FQBFUk] -->
+    <string name="computer_control_automation_banner_to_change_assistant_title">Set <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> as your assistant to use screen automation</string>
+    <!-- Banner text to change the default digital assistant settings [CHAR LIMIT=45] [SCREENSHOT=screen/3XvY4syH3FQBFUk] -->
+    <string name="computer_control_automation_banner_to_change_assistant_text">These settings will apply when <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> is your default digital assistant</string>
+    <!-- Link text to change the default digital assistant settings [CHAR LIMIT=45] [SCREENSHOT=screen/3XvY4syH3FQBFUk] -->
+    <string name="computer_control_automation_default_digital_assistant_settings">Assistant settings</string>
+
+    <!-- Computer control target app consent page -->
+    <!-- Preference summary text for an app when computer control access must be confirmed every time. [CHAR LIMIT=45] -->
+    <string name="computer_control_automation_ask_every_time">Ask every time</string>
+    <!-- Preference summary text for an app when computer control access is always allowed. [CHAR LIMIT=45] -->
+    <string name="computer_control_automation_always_allow">Always allow</string>
+    <!-- Preference summary text for an app when computer control access is not allowed. [CHAR LIMIT=45] -->
+    <string name="computer_control_automation_dont_allow">Don\u2019t allow</string>
+    <!-- Sub-heading for the per-app consent page for computer control [CHAR LIMIT=100] [SCREENSHOT=screen/6P7kpcUoTYByeyy] -->
+    <string name="computer_control_automation_target_app_sub_heading">Using screen automation on <xliff:g id="target_app_name" example="Target App">%1$s</xliff:g></string>
+    <!-- Descriptive heading for the per-app consent page for an agent app targeting a target app for computer control [CHAR LIMIT=NONE] [SCREENSHOT=screen/6P7kpcUoTYByeyy] -->
+    <string name="computer_control_automation_target_app_content_heading">Allow <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> to see and interact with screen content of <xliff:g id="target_app_name" example="Target App">%2$s</xliff:g> to help you complete tasks.</string>
+    <!-- Footer summary for the per-app consent page for an agent app targeting a target app for computer control (used when flag for per app consent v2 is enabled) [CHAR LIMIT=NONE] [SCREENSHOT=screen/6P7kpcUoTYByeyy] -->
+    <string name="computer_control_automation_target_app_footer_summary">Even if you choose &lt;strong&gt;Ask every time&lt;/strong&gt; or &lt;strong&gt;Don\u2019t allow&lt;/strong&gt;, <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> may still be able to interact with this app if it\u2019s connected to <xliff:g id="agent_app_name" example="Agent App">%1$s</xliff:g> in other ways.</string>
+
+    <!-- Computer control app info entry for agent and target apps -->
+    <!-- Preference summary for allowed automatable app count [CHAR LIMIT=45] -->
     <string name="computer_control_automation_apps_allowed">{count, plural,
-        =1      {1 app allowed}
-        other   {# apps allowed}
+        =1      {1 app always allowed}
+        other   {# apps always allowed}
         }</string>
-    <!-- Preference summary for allowed agent app count [CHAR LIMIT=45] [SCREENSHOT=screen/AWrS8FMrHJY583Z] -->
+    <!-- Preference summary for allowed agent app count [CHAR LIMIT=45] -->
     <string name="computer_control_automation_agents_allowed">{count, plural,
         =1      {1 app allowed}
         other   {# apps allowed}
         }</string>
-    <!-- Summary text for an app when no other apps are allowed for screen automation. [CHAR LIMIT=45] [SCREENSHOT=screen/6Q4DHoZHd8urFuj] -->
-    <string name="computer_control_automation_no_apps_allowed">No apps allowed</string>
+    <!-- Preference summary for allowed agent app count (used when flag for per app consent v2 is enabled) [CHAR LIMIT=45] -->
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2">{count, plural,
+        =1      {1 digital assistant}
+        other   {# digital assistants}
+        }</string>
+    <!-- Summary text for an app when no other apps are allowed for screen automation. [CHAR LIMIT=45] -->
+    <string name="computer_control_automation_no_apps_allowed">No apps always allowed</string>
     <!-- Summary text for an app when no agent apps are allowed for screen automation. [CHAR LIMIT=45] -->
-    <string name="computer_control_automation_no_agents_allowed">No apps allowed</string>
-    <!-- Title for the button to clear all allowed apps for screen automation. [CHAR LIMIT=45] [SCREENSHOT=screen/9XzhgFVrY8JPwiG] -->
-    <string name="computer_control_automation_clear_all_apps">Remove all apps</string>
-    <!-- Category title for default assistant agent app [CHAR LIMIT=45] [SCREENSHOT=screen/7gVSWSuePKETBEs] -->
-    <string name="computer_control_automation_default_digital_assistant">Default digital assistant</string>
-    <!-- Banner title to change the assistant [CHAR LIMIT=45] [SCREENSHOT=screen/7yYg35RrTPZyoFu] -->
-    <string name="computer_control_automation_banner_to_change_assistant_title"><xliff:g  example="Example App">%1$s</xliff:g> can\u2019t use screen automation</string>
-    <!-- Banner text to change the default digital assistant settings [CHAR LIMIT=45] [SCREENSHOT=screen/7yYg35RrTPZyoFu] -->
-    <string name="computer_control_automation_banner_to_change_assistant_text">Only your default digital assistant can use screen automation</string>
-    <!-- Banner button text to change the default digital assistant settings [CHAR LIMIT=45] [SCREENSHOT=screen/7yYg35RrTPZyoFu] -->
-    <string name="computer_control_automation_banner_to_change_assistant_button_text">Change assistant</string>
-    <!-- Header summary for computer control automation agent list [CHAR LIMIT=NONE] [SCREENSHOT=screen/6Q4DHoZHd8urFuj] -->
-    <string name="computer_control_automation_agent_list_header">These apps can see and interact with the screen content of apps you\u2019ve allowed to help you complete tasks.</string>
-    <!-- Empty state title for computer control automation agent list [CHAR LIMIT=NONE] [SCREENSHOT=screen/BNQNU8EYxipxZyS] -->
-    <string name="computer_control_automation_agent_list_empty_title">You haven\u2019t installed any apps that can use screen automation</string>
-    <!-- Header summary for computer control automation target list [CHAR LIMIT=NONE] [SCREENSHOT=screen/7gVSWSuePKETBEs] -->
-    <string name="computer_control_automation_target_list_header">These apps can see and interact with <xliff:g  example="Example App">%1$s</xliff:g> screen content to help you complete tasks.</string>
+    <string name="computer_control_automation_no_agents_allowed">No digital assistants</string>
+
+    <!-- Computer control target app info -->
+    <!-- Header summary for computer control automation target list [CHAR LIMIT=NONE] [SCREENSHOT=screen/6k5ANXrQjTfKQFH] -->
+    <string name="computer_control_automation_target_list_header">When an app is set as your default digital assistant, it can see and interact with <xliff:g id="target_app_name" example="Target App">%1$s</xliff:g> to help you complete tasks.</string>
+    <!-- App list summary for no allowed agents that can automate the target app [CHAR LIMIT=NONE] [SCREENSHOT=screen/9vgXdidGMtA4iBF] -->
+    <string name="computer_control_automation_agent_list_of_target_empty_title">You don\u2019t have any apps that can use screen automation with <xliff:g id="target_app_name" example="Target App">%1$s</xliff:g></string>
 
     <!-- Manage full screen intent permission title [CHAR LIMIT=40] -->
     <string name="full_screen_intent_title">Full-screen notifications</string>
