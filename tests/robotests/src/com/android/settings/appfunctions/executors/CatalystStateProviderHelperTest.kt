@@ -23,12 +23,13 @@ import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.PerScreenCatalystConfig
 import com.android.settings.applications.InstalledPackageName
+import com.android.settings.api.SettingsApiContext
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.CatalystFlagProvider
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.FixedArrayMap
 import com.android.settingslib.metadata.KEY_PACKAGE_NAME
 import com.android.settingslib.metadata.KeyParametersSchema
-import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceScreenMetadata
 import com.android.settingslib.metadata.PreferenceScreenMetadataParameterizedFactory
@@ -88,6 +89,7 @@ class CatalystStateProviderHelperTest {
         val result = getEnabledPreferencesHierarchy(
             config = config,
             context = context,
+            apiContext = SettingsApiContext(context),
             screenKey = screenKey
         )
 
@@ -110,6 +112,7 @@ class CatalystStateProviderHelperTest {
         val result = getEnabledPreferencesHierarchy(
             config = config,
             context = context,
+            apiContext = SettingsApiContext(context),
             appFunctionType = DeviceStateAppFunctionType.GET_STORAGE,
             screenKey = screenKey
         )
@@ -147,6 +150,7 @@ class CatalystStateProviderHelperTest {
         val result = getEnabledPreferencesHierarchy(
             config = config,
             context = context,
+            apiContext = SettingsApiContext(context),
             screenKey = screenKey
         )
 
@@ -187,6 +191,7 @@ class CatalystStateProviderHelperTest {
         val result = getEnabledPreferencesHierarchy(
             config = config,
             context = context,
+            apiContext = SettingsApiContext(context),
             screenKey = screenKey
         )
 
@@ -244,7 +249,10 @@ class CatalystStateProviderHelperTest {
                 }
             }
 
-            override fun keyParameters(context: Context) = flowOf(params1, params2)
+            override fun keyParameters(
+                context: Context,
+                apiContext: ApiContext
+            ) = flowOf(params1, params2)
             override fun create(context: Context) = createWithKeyParameters(context, mock())
         }
 
@@ -255,6 +263,7 @@ class CatalystStateProviderHelperTest {
         val result = getEnabledPreferencesHierarchy(
             config = config,
             context = context,
+            apiContext = SettingsApiContext(context),
             screenKey = screenKey
         )
 
@@ -294,7 +303,10 @@ class CatalystStateProviderHelperTest {
 
             override fun parameters(context: Context) = flowOf(bundle1, bundle2)
             override fun createWithKeyParameters(c: Context, p: ValidatedKeyParameters) = create(c)
-            override fun keyParameters(context: Context) = flowOf<ValidatedKeyParameters>()
+            override fun keyParameters(
+                context: Context,
+                apiContext: ApiContext
+            ) = flowOf<ValidatedKeyParameters>()
             override fun create(context: Context) = create(context, Bundle.EMPTY)
         }
 
@@ -305,6 +317,7 @@ class CatalystStateProviderHelperTest {
         val result = getEnabledPreferencesHierarchy(
             config = config,
             context = context,
+            apiContext = SettingsApiContext(context),
             screenKey = screenKey
         )
 
@@ -350,7 +363,10 @@ class CatalystStateProviderHelperTest {
                 }
             }
 
-            override fun keyParameters(context: Context) = flowOf(params1, params2)
+            override fun keyParameters(
+                context: Context,
+                apiContext: ApiContext
+            ) = flowOf(params1, params2)
             override fun create(context: Context) = createWithKeyParameters(context, mock())
         }
 
@@ -361,6 +377,7 @@ class CatalystStateProviderHelperTest {
         val result = getEnabledPreferencesHierarchy(
             config = config,
             context = context,
+            apiContext = SettingsApiContext(context),
             screenKey = screenKey,
             removeDuplicates = true
         )

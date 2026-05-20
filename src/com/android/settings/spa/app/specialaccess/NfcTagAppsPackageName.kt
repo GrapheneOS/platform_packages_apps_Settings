@@ -20,6 +20,7 @@ import android.content.Context
 import android.nfc.NfcAdapter
 import android.os.UserHandle
 import com.android.settings.R
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
@@ -47,7 +48,8 @@ internal open class NfcTagAppsPackageName(private val excludeSystemApps: Boolean
     }
 
     override suspend fun getOptions(
-        context: Context
+        context: Context,
+        apiContext: ApiContext,
     ): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
         val pm = context.packageManager
         val userId = UserHandle.myUserId()

@@ -25,6 +25,7 @@ import android.os.UserHandle
 import android.os.UserManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.testutils.shadow.ShadowNfcAdapter
 import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settingslib.metadata.preferencesapi.types.clearCache
@@ -49,6 +50,7 @@ import org.robolectric.shadow.api.Shadow
 class NfcTagAppsPackageNameTest {
 
     private lateinit var context: Context
+    private lateinit var settingsApiContext: SettingsApiContext
     private val packageManager = mock<PackageManager>()
     private lateinit var shadowUserManager: ShadowUserManager
     private lateinit var shadowNfcAdapter: ShadowNfcAdapter
@@ -59,6 +61,7 @@ class NfcTagAppsPackageNameTest {
             spy(ApplicationProvider.getApplicationContext()) {
                 on { packageManager } doReturn packageManager
             }
+        settingsApiContext = SettingsApiContext(context)
 
         val userManager = context.getSystemService(UserManager::class.java)!!
         shadowUserManager = Shadow.extract(userManager)
@@ -92,7 +95,7 @@ class NfcTagAppsPackageNameTest {
         runBlocking {
             shadowNfcAdapter.setTagIntentAppPreferenceSupported(false)
 
-            val options = NfcTagAppsPackageName().getOptions(context)
+            val options = NfcTagAppsPackageName().getOptions(context, settingsApiContext)
 
             assertThat(options).isEmpty()
         }
@@ -127,7 +130,7 @@ class NfcTagAppsPackageNameTest {
                 mapOf("package1" to true, "package2" to false),
             )
 
-            val options = NfcTagAppsPackageName().getOptions(context)
+            val options = NfcTagAppsPackageName().getOptions(context, settingsApiContext)
 
             val packageNames = options.map { it.first.value }
             assertThat(packageNames).containsExactly("package1", "package2")

@@ -23,6 +23,7 @@ import android.content.pm.ResolveInfo
 import android.content.pm.ServiceInfo
 import android.service.notification.NotificationListenerService as AndroidNotificationListenerService
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.api.SettingsApiContext
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
@@ -60,7 +61,7 @@ class NotificationListenerServiceTest {
         val intent = Intent(AndroidNotificationListenerService.SERVICE_INTERFACE)
         shadowPackageManager.addResolveInfoForIntent(intent, resolveInfo)
 
-        val options = NotificationListenerService.getOptions(context)
+        val options = NotificationListenerService.getOptions(context, SettingsApiContext(context))
 
         assertThat(options).hasSize(1)
         assertThat(options[0].first).isEqualTo(flattened.safe())

@@ -18,6 +18,7 @@ package com.android.settings.accessibility.hearingdevices.data
 
 import android.content.Context
 import com.android.settings.R
+import com.android.settingslib.datastore.ApiContext
 import com.android.settings.bluetooth.Utils as BluetoothUtils
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settingslib.metadata.preferencesapi.safe
@@ -39,7 +40,8 @@ object HearingDevicePreset : DirectFiniteOptionsType<String> {
         context.getString(R.string.hearing_device_preset_description)
 
     override suspend fun getOptions(
-        context: Context
+        context: Context,
+        apiContext: ApiContext
     ): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
         val bluetoothManager = BluetoothUtils.getLocalBtManager(context) ?: return emptyList()
         val hapProfile = bluetoothManager.profileManager?.hapClientProfile ?: return emptyList()

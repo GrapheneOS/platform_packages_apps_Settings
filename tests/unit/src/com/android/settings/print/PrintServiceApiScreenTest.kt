@@ -32,6 +32,7 @@ import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.Parameters
 import com.android.settings.wifi.factory.WifiFeatureProvider
+import com.android.settings.api.SettingsApiContext
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
@@ -51,6 +52,7 @@ class PrintServiceApiScreenTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val settingsApiContext = SettingsApiContext(context)
     private val mockPrintRepository = mock<PrintRepository>()
     private lateinit var provider: WifiFeatureProvider
     private lateinit var screen: PrintServiceApiScreen
@@ -77,7 +79,7 @@ class PrintServiceApiScreenTest {
         mockPrintRepository.stub { on { printServiceDisplayInfosFlow() } doReturn fakeInfos }
 
         screen = PrintServiceApiScreen()
-        val allParameters = screen.getAllPossibleParameters(context).first()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
         screen.initializeParameters(allParameters)
         tester = ApiTester(screen)
     }
@@ -97,7 +99,7 @@ class PrintServiceApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun launchScreenExtra_parameterized_returnsCorrectExtras() = runTest {
-        val allParameters = screen.getAllPossibleParameters(context).first()
+        val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
         screen.initializeParameters(allParameters)
 
         val extras = screen.getLaunchScreenExtra(context)

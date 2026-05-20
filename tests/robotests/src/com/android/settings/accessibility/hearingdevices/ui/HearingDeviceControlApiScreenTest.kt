@@ -37,6 +37,7 @@ import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.MissingPermissionException
 import com.android.settings.testutils2.Parameters
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager
 import com.android.settingslib.bluetooth.HapClientProfile
@@ -124,7 +125,7 @@ class HearingDeviceControlApiScreenTest {
 
         screen = HearingDeviceControlApiScreen()
 
-        val possibleParameters = screen.getAllPossibleParameters(context).first()
+        val possibleParameters = screen.getAllPossibleParameters(context, SettingsApiContext(context)).first()
         if (!possibleParameters.isEmpty) {
             screen.initializeParameters(possibleParameters)
         }

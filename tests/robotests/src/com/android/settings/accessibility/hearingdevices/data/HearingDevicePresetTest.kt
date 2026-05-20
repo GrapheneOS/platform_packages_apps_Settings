@@ -21,6 +21,7 @@ import android.bluetooth.BluetoothHapPresetInfo
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils
 import com.android.settingslib.bluetooth.HapClientProfile
 import com.android.settingslib.bluetooth.LocalBluetoothManager
@@ -41,6 +42,7 @@ import org.robolectric.annotation.Config
 class HearingDevicePresetTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val settingsApiContext = SettingsApiContext(context)
 
     private val hapClientProfile: HapClientProfile = mock()
 
@@ -68,7 +70,7 @@ class HearingDevicePresetTest {
             on { getAllPresetInfo(bluetoothDevice) } doReturn listOf(preset1, preset2, preset3)
         }
 
-        val options = HearingDevicePreset.getOptions(context)
+        val options = HearingDevicePreset.getOptions(context, settingsApiContext)
 
         assertThat(options).hasSize(3)
         assertThat(options[0]).isEqualTo(Pair("restaurant".safe(), "Restaurant".safe()))
@@ -91,7 +93,7 @@ class HearingDevicePresetTest {
             on { getAllPresetInfo(bluetoothDevice2) } doReturn listOf(preset4, preset5)
         }
 
-        val options = HearingDevicePreset.getOptions(context)
+        val options = HearingDevicePreset.getOptions(context, settingsApiContext)
 
         // Union of {"restaurant", "outdoors", "home"} and {"restaurant", "classroom"}
         assertThat(options).hasSize(4)

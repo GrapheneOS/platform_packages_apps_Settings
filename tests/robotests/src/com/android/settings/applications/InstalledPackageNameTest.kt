@@ -32,6 +32,7 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.clearCache
 import com.android.settingslib.preference.PreferenceFragment
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.toList
@@ -132,7 +133,7 @@ class InstalledPackageNameTest {
         }
 
         val allPossibleParameters = runBlocking {
-            screen.getAllPossibleParameters(context).toList()
+            screen.getAllPossibleParameters(context, SettingsApiContext(context)).toList()
         }
         val possibleParameterPairs =
             allPossibleParameters.flatMap { it.values.entries }.map { it.key to it.value }
@@ -183,7 +184,7 @@ class InstalledPackageNameTest {
         }
 
         val allPossibleParameters = runBlocking {
-            screen.getAllPossibleParameters(context).toList()
+            screen.getAllPossibleParameters(context, SettingsApiContext(context)).toList()
         }
         val possibleParameterPairs =
             allPossibleParameters.flatMap { it.values.entries }.map { it.key to it.value }

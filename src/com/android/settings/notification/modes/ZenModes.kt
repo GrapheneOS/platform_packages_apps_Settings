@@ -18,6 +18,7 @@ package com.android.settings.notification.modes
 
 import android.content.Context
 import com.android.settings.R
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.preferencesapi.types.DirectFiniteOptionsType
 import com.android.settingslib.notification.modes.ZenModesBackend
 import com.android.settingslib.metadata.preferencesapi.unsafe
@@ -30,7 +31,7 @@ object ZenModes : DirectFiniteOptionsType<String> {
     override fun getDescription(context: Context): String =
         context.getString(R.string.zen_mode_type_description)
 
-    override suspend fun getOptions(context: Context) =
+    override suspend fun getOptions(context: Context, apiContext: ApiContext) =
         ZenModesBackend.getInstance(context).modes.map { mode -> mode.name.unsafe() to mode.name.unsafe() }
 
     override fun getKey(): String = "ZenModes"

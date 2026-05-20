@@ -24,6 +24,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.accounts.AccountDetailApiScreen.Companion.ACCOUNT_NAME
 import com.android.settings.testutils.shadow.ShadowAccountManager
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.preference.PreferenceFragment
@@ -71,7 +72,7 @@ class AccountsTest {
         )
 
         val allPossibleParameters = runBlocking {
-            screen.getAllPossibleParameters(context).toList()
+            screen.getAllPossibleParameters(context, SettingsApiContext(context)).toList()
         }
         assertThat(allPossibleParameters).hasSize(2)
 

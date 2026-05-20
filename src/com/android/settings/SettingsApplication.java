@@ -32,6 +32,7 @@ import androidx.annotation.Nullable;
 
 import com.android.settings.activityembedding.ActivityEmbeddingRulesController;
 import com.android.settings.activityembedding.ActivityEmbeddingUtils;
+import com.android.settings.api.SettingsApiContext;
 import com.android.settings.biometrics.fingerprint2.BiometricsEnvironment;
 import com.android.settings.core.instrumentation.ElapsedTimeUtils;
 import com.android.settings.development.DeveloperOptionsActivityLifecycle;
@@ -91,6 +92,9 @@ public class SettingsApplication extends Application {
                                     Flags.catalystMigration26q2();
                         }
                     }
+            );
+            PreferenceScreenRegistry.INSTANCE.setApiContextGenerator(
+                    SettingsApiContext::new
             );
             PreferenceScreenRegistry.INSTANCE.setPreferenceScreenMetadataFactories(
                     preferenceScreenFactories());

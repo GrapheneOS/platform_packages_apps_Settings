@@ -27,10 +27,13 @@ import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
 import com.android.settings.fuelgauge.AdvancedPowerUsageDetailScreen
+import com.android.settingslib.datastore.ApiContext
+import com.android.settingslib.graph.getStorage
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceHierarchyNode
 import com.android.settingslib.metadata.PreferenceScreenMetadata
+import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.ReadWritePermit.Companion.ALLOW
 import com.android.settingslib.metadata.accessPreconditionsAsString
@@ -72,6 +75,7 @@ class CatalystStateProviderExecutor(
 ) : DeviceStateExecutor {
     private val perScreenConfigMap = config.screenConfigs.associateBy { it.screenKey }
     private val screenKeyList = perScreenConfigMap.keys.toList()
+    private val apiContext = PreferenceScreenRegistry.apiContextGenerator(context)
 
     override suspend fun execute(
         appFunctionType: DeviceStateAppFunctionType,
@@ -124,7 +128,7 @@ class CatalystStateProviderExecutor(
                                     try {
                                         withTimeout(perScreenTimeoutMs) {
                                             try {
-                                                val hierarchyMap = getEnabledPreferencesHierarchy(config, context, appFunctionType, screenKey)
+                                                val hierarchyMap = getEnabledPreferencesHierarchy(config, context, apiContext, appFunctionType, screenKey)
                                                 if (hierarchyMap.isEmpty()) return@withTimeout null
 
                                                 val firstInstance = hierarchyMap.entries.first()
@@ -251,8 +255,8 @@ class CatalystStateProviderExecutor(
                             },
                         jsonValue = it,
                         hintText = listOfNotNull(
-                            metadata.resolvedAccessAndGetPreconditionsAsString(context),
-                            metadata.resolvedSetPreconditionsAsString(context),
+                            metadata.resolvedAccessAndGetPreconditionsAsString(context, apiContext),
+                            metadata.resolvedSetPreconditionsAsString(context, apiContext),
                         ).joinToString(". "),
                     )
                 )
@@ -262,8 +266,8 @@ class CatalystStateProviderExecutor(
         val basicDescription = listOfNotNull(
             screenMetaData.getPreferenceScreenTitle(context)?.toString(),
             screenMetaData.getPreferencePurpose(context).toString(),
-            screenMetaData.resolvedAccessAndGetPreconditionsAsString(context),
-            screenMetaData.resolvedSetPreconditionsAsString(context),
+            screenMetaData.resolvedAccessAndGetPreconditionsAsString(context, apiContext),
+            screenMetaData.resolvedSetPreconditionsAsString(context, apiContext),
         ).filter { it.isNotBlank() }
             .joinToString(". ")
             .replace("..", ".")
@@ -305,26 +309,39 @@ class CatalystStateProviderExecutor(
     }
 
     private fun getDeviceStateItemValueForPreference(metadata: PersistentPreference<*>): String? {
-        val allowedRead = metadata.getReadPermit(
-            context, Process.myPid(),
-            Process.myUid()
-        ) == ALLOW && metadata.isExposable(context) && (metadata as? PreferenceAvailabilityProvider)?.isAvailable(context) ?: true
+        val allowedRead = metadata.isReadAllowedExecutors(
+            context,
+            apiContext,
+            Process.myPid(),
+            Process.myUid(),
+        )
         return if (allowedRead) {
-            if (metadata.valueType == String::class.java) {
+            val storage = metadata.getStorage(context, apiContext)
+            val rawValue = storage.getValue(metadata.key, metadata.valueType as Class<*>)?.toString()
+            if (metadata.valueType == String::class.java && rawValue != null) {
                 // We should be smarter here and only mark external if the data is
                 // actually unsafe.
-                metadata.storage(context)
-                    .getValue(metadata.key, metadata.valueType as Class<Any>)
-                    ?.toString()?.let { markStringAsExternalData(it) }
+                markStringAsExternalData(rawValue)
             } else {
-                metadata.storage(context)
-                    .getValue(metadata.key, metadata.valueType as Class<Any>)
-                    ?.toString()
+                rawValue
             }
         } else {
             "Error: Not allowed to read value"
         }
     }
+
+    fun<T> PersistentPreference<T>.isReadAllowedExecutors(
+        context: Context,
+        apiContext: ApiContext,
+        callingPid: Int,
+        callingUid: Int,
+    ) = when(this) {
+        is ApiPreference<*, *> -> this.getReadPermit(context, apiContext)
+        else -> this.getReadPermit(context, callingPid, callingUid)
+    } == ALLOW
+            && this.isExposable(context)
+            && (this as? PreferenceAvailabilityProvider)?.isAvailable(context)
+            ?: true
 
     companion object {
         private const val TAG = "CatalystStateProviderExecutor"

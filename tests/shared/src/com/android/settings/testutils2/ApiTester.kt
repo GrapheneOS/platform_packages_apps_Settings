@@ -19,6 +19,7 @@ package com.android.settings.testutils2
 import android.content.Context
 import android.content.Intent
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.ApiPreference
@@ -127,8 +128,10 @@ class ApiTester(
         clearCache()
     }
 
+    private val settingsApiContext = SettingsApiContext(context)
+
     private val possibleParameters by lazy {
-        runBlocking { instance.getAllPossibleParameters(context).toList() }
+        runBlocking { instance.getAllPossibleParameters(context, settingsApiContext).toList() }
     }
 
     private fun <V> getPreference(key: String) =
@@ -294,7 +297,7 @@ class ApiTester(
         val preference = getPreference<V>(key)
         if (parameters != null) initializeScreenParameters(parameters)
         val keyParameters = preference.getScreenParameters() ?: ValidatedKeyParameters.EMPTY
-        val operationContext = ApiOperationContext(context = context, parameters = keyParameters)
+        val operationContext = ApiOperationContext(context = context, apiContext = settingsApiContext, parameters = keyParameters)
 
         checkFlags(preference)
         checkGetPermissions(preference)
@@ -322,7 +325,7 @@ class ApiTester(
         val setConfig = preference.set ?: throw CannotSetException()
         if (parameters != null) initializeScreenParameters(parameters)
         val keyParameters = preference.getScreenParameters() ?: ValidatedKeyParameters.EMPTY
-        val operationContext = ApiOperationContext(context = context, parameters = keyParameters)
+        val operationContext = ApiOperationContext(context = context, apiContext = settingsApiContext, parameters = keyParameters)
 
         checkFlags(preference)
         checkSetPermissions(preference)
@@ -342,6 +345,7 @@ class ApiTester(
         val operationContext =
             ApiOperationContext(
                 context = context,
+                apiContext = settingsApiContext,
                 parameters = instance.keyParameters ?: ValidatedKeyParameters.EMPTY,
             )
         val screenPermissions = runBlocking { instance.screenPermissions }
@@ -354,7 +358,7 @@ class ApiTester(
         }
         val screenPrecondition = evaluateList(instance.screenPreconditions, operationContext)
         dealWithPreconditionResult(screenPrecondition)
-        return instance.getLaunchIntent(context, null)
+        return instance.getLaunchIntent(context, settingsApiContext, null)
             ?: throw Exception("Intent should not be null.")
     }
 
@@ -367,7 +371,7 @@ class ApiTester(
         if (type is FiniteOptionsType<*, *>) {
             val enforcedType = type as FiniteOptionsType<*, V>
             return runBlocking {
-                enforcedType.getOptions(context).map {
+                enforcedType.getOptions(context, settingsApiContext).map {
                     extractSafety(it.first) as V to extractSafety(it.second) as String
                 }
             }

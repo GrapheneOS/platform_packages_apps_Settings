@@ -25,6 +25,7 @@ import android.content.pm.ServiceInfo
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
@@ -64,7 +65,7 @@ class AccessibilityServiceTest {
         val info = createMockAccessibilityServiceInfo(componentName)
         a11yManager.setInstalledAccessibilityServiceList(listOf(info))
 
-        val options = AccessibilityService.getOptions(context)
+        val options = AccessibilityService.getOptions(context, SettingsApiContext(context))
 
         assertThat(options).hasSize(1)
         assertThat(options[0].first).isEqualTo(componentName.flattenToString().safe())

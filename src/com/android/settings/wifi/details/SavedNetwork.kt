@@ -22,6 +22,7 @@ import com.android.settingslib.metadata.preferencesapi.types.FiniteOptionsType
 import com.android.settingslib.metadata.preferencesapi.unsafe
 import com.android.settingslib.metadata.preferencesapi.SafetyAnnotated
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
+import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.metadata.preferencesapi.types.EType
 
 /** A saved network. */
@@ -36,7 +37,7 @@ open class SavedNetwork(
 
     override fun getKey(): String = "SavedNetwork"
 
-    override suspend fun getOptions(context: Context): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
+    override suspend fun getOptions(context: Context, apiContext: ApiContext): List<Pair<SafetyAnnotated<String>, SafetyAnnotated<String>>> {
         return repository.fetchSavedNetworksInfo().map {
             it.lookupKey.unsafe() to it.ssid.unsafe()
         }.toList()

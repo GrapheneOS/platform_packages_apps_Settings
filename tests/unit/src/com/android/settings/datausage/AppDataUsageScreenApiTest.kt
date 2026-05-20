@@ -35,6 +35,7 @@ import com.android.settings.wifi.repository.DataUsageRepository
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settings.api.SettingsApiContext
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
@@ -62,6 +63,7 @@ class AppDataUsageScreenApiTest {
     private lateinit var context: Context
     private lateinit var screen: AppDataUsageScreenApi
     private lateinit var tester: ApiTester
+    private lateinit var systemServiceWrapper: SettingsApiContext
 
     private val packageName = "com.android.settings"
     private val testUid = 1000
@@ -71,6 +73,7 @@ class AppDataUsageScreenApiTest {
         context = ApplicationProvider.getApplicationContext<Context>()
         val factory = FakeFeatureFactory.setupForTest()
         FeatureFactory.setFactory(context.applicationContext, factory)
+        systemServiceWrapper = SettingsApiContext(context)
 
         factory.mWifiFeatureProvider.stub { on { dataUsageRepository } doReturn repository }
 
@@ -136,7 +139,7 @@ class AppDataUsageScreenApiTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun getPossibleParameters_returnsFlow() = runTest {
-        val possibleParameters = screen.getAllPossibleParameters(context).first()
+        val possibleParameters = screen.getAllPossibleParameters(context, systemServiceWrapper).first()
         assertThat(possibleParameters).isNotNull()
     }
 
@@ -206,7 +209,7 @@ class AppDataUsageScreenApiTest {
         val preference =
             screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
         val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
-        val operationContext = ApiOperationContext(context, parameters = parameters)
+        val operationContext = ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
 
         val result = preference.preconditions.first().check.invoke(operationContext)
 
@@ -220,7 +223,7 @@ class AppDataUsageScreenApiTest {
         val preference =
             screen.preferences.first { it.key == KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH }
         val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
-        val operationContext = ApiOperationContext(context, parameters = parameters)
+        val operationContext = ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
 
         val result = preference.preconditions.first().check.invoke(operationContext)
 
