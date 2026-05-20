@@ -40,6 +40,7 @@ import com.android.settingslib.applications.AppUtils
 import com.android.settingslib.spa.testutils.delay
 import com.android.settingslib.spa.testutils.waitUntilExists
 import com.android.settingslib.spaprivileged.model.app.userHandle
+import kotlinx.coroutines.Dispatchers
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
@@ -86,10 +87,12 @@ class AppInstallerInfoPreferenceTest {
         whenever(Utils.getApplicationLabel(context, INITIATING_PACKAGE_NAME))
             .thenReturn(INITIATING_PACKAGE_LABEL)
         whenever(AppUtils.isLimitedAppInfoPackage(any(), eq(PACKAGE_NAME))).thenReturn(false)
+        AppInstallerInfoPreferenceDispatcher.installerIoDispatcher = Dispatchers.Main
     }
 
     @After
     fun tearDown() {
+        AppInstallerInfoPreferenceDispatcher.installerIoDispatcher = Dispatchers.IO
         mockSession.finishMocking()
     }
 

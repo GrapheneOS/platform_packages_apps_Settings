@@ -20,6 +20,7 @@ import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.content.pm.InstallSourceInfo
 import android.util.Pair
+import androidx.annotation.VisibleForTesting
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -42,6 +43,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.shareIn
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -65,17 +67,25 @@ fun AppInstallerInfoPreference(app: ApplicationInfo) {
     })
 }
 
+object AppInstallerInfoPreferenceDispatcher {
+    @VisibleForTesting
+    var installerIoDispatcher: CoroutineDispatcher = Dispatchers.IO
+}
+
 private class AppInstallerInfoPresenter(
         private val context: Context,
         private val app: ApplicationInfo,
         private val coroutineScope: CoroutineScope,
 ) {
+    private val installerIoDispatcher: CoroutineDispatcher
+        get() = AppInstallerInfoPreferenceDispatcher.installerIoDispatcher
+
     private val userContext = context.asUser(app.userHandle)
     private val packageManager = userContext.packageManager
     private var installSourceInfo : InstallSourceInfo? = null
 
     private val installerPackageFlow = flow {
-        emit(withContext(Dispatchers.IO) {
+        emit(withContext(installerIoDispatcher) {
             val result : Pair<String, InstallSourceInfo> =
                     AppStoreUtil.getInstallerPackageNameAndInstallSourceInfo(
                             userContext, app.packageName)
@@ -86,7 +96,7 @@ private class AppInstallerInfoPresenter(
 
     private val installerLabelFlow = installerPackageFlow.map { installerPackage ->
         installerPackage ?: return@map null
-        withContext(Dispatchers.IO) {
+        withContext(installerIoDispatcher) {
             Utils.getApplicationLabel(context, installerPackage)
         }
     }.sharedFlow()
@@ -96,7 +106,7 @@ private class AppInstallerInfoPresenter(
         if (app.packageName == context.getString(R.string.config_mainline_module_update_package)) {
             false
         } else {
-            withContext(Dispatchers.IO) {
+            withContext(installerIoDispatcher) {
                 val limitedAppInfo =
                         AppUtils.isLimitedAppInfoPackage(packageManager, app.packageName)
                 !limitedAppInfo && installerLabel != null
@@ -125,7 +135,7 @@ private class AppInstallerInfoPresenter(
     }
 
     private val intentFlow = installerPackageFlow.map { installerPackage ->
-        withContext(Dispatchers.IO) {
+        withContext(installerIoDispatcher) {
             AppStoreUtil.getAppStoreLink(context, installerPackage, app.packageName)
         }
     }.sharedFlow()
