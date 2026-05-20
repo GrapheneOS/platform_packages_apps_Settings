@@ -21,7 +21,6 @@ import android.content.ContentValues
 import android.database.Cursor
 import android.net.Uri
 import android.os.Bundle
-import com.android.settings.flags.Flags
 
 class BiometricSettingsProvider : ContentProvider() {
   companion object {
@@ -64,14 +63,12 @@ class BiometricSettingsProvider : ContentProvider() {
 
   override fun call(method: String, arg: String?, extras: Bundle?): Bundle? {
     val bundle = Bundle()
-    if (Flags.biometricSettingsProvider()) {
-      if (GET_SUW_FACE_ENABLED == method) {
-        val faceEnabled =
-          requireContext()
-            .resources
-            .getBoolean(com.android.settings.R.bool.config_suw_support_face_enroll)
-        bundle.putBoolean(SUW_FACE_ENABLED, faceEnabled)
-      }
+    if (GET_SUW_FACE_ENABLED == method) {
+      val faceEnabled =
+        requireContext()
+          .resources
+          .getBoolean(com.android.settings.R.bool.config_suw_support_face_enroll)
+      bundle.putBoolean(SUW_FACE_ENABLED, faceEnabled)
     }
     return bundle
   }
