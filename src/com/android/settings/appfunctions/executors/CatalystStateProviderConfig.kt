@@ -259,6 +259,7 @@ import com.android.settings.supervision.webcontentfilters.SupervisionWebContentF
 import com.android.settings.supervision.webcontentfilters.SupervisionWebContentFiltersScreen
 import com.android.settings.supervision.webcontentfilters.SupervisionWebContentFiltersSearchSupportedAppsScreen
 import com.android.settings.system.ResetDashboardScreen
+import com.android.settings.system.SystemDashboardApiScreen
 import com.android.settings.system.SystemDashboardScreen
 import com.android.settings.tts.TextToSpeechApiScreen
 import com.android.settings.users.UserDetailsSettingsScreenApi
@@ -926,4 +927,5 @@ private fun getCatalystScreenConfigs() =
             screenKey = SystemNavigationGestureSettingsApiScreen.KEY,
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = KeyboardRepeatKeysApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardApiScreen.KEY),
     )
