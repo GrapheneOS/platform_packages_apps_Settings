@@ -41,7 +41,8 @@ import kotlinx.coroutines.withContext
 /** Fragment for displaying binary transparency information. */
 class BinaryTransparencyFragment() : DashboardFragment() {
 
-    private val expandableInformation: MutableMap<String, Boolean> = mutableMapOf<String, Boolean>()
+    private val expandableInformation: MutableMap<String, OptionData> =
+        mutableMapOf<String, OptionData>()
 
     override fun getPreferenceScreenResId() = R.xml.binary_transparency_screen
 
@@ -167,11 +168,13 @@ class BinaryTransparencyFragment() : DashboardFragment() {
                 }
             if (mapping.containsKey("distributionLevel")) {
                 expandableInformation[BUILD_PREVALENCE_KEY] =
-                    mapping["distributionLevel"] == "DISTRIBUTION_LEVEL_LARGE"
+                    OptionData.PrevalenceData(
+                        mapping["distributionLevel"] == "DISTRIBUTION_LEVEL_LARGE"
+                    )
             }
             if (mapping.containsKey("certifiedBuild")) {
                 expandableInformation[CERTIFIED_BUILD_KEY] =
-                    mapping["certifiedBuild"] == "APPROVED_BUILD"
+                    OptionData.PlayProtectData(mapping["certifiedBuild"] == "APPROVED_BUILD")
             }
         } else {
             Log.e(TAG, "Server returned empty response")
@@ -202,7 +205,22 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         withStarted {
             val bootloaderLocked = buildInformation[AttestedBuildInformation.BOOTLOADER_LOCKED_KEY]
             if (bootloaderLocked != null) {
-                expandableInformation[BOOTLOADER_LOCKED_KEY] = bootloaderLocked.toBoolean()
+                expandableInformation[BOOTLOADER_LOCKED_KEY] =
+                    OptionData.BootloaderData(bootloaderLocked.toBoolean())
+            }
+
+            val verifiedBootState =
+                buildInformation[AttestedBuildInformation.VERIFIED_BOOT_STATE_KEY]
+            if (verifiedBootState != null) {
+                val bootStatus =
+                    when (verifiedBootState) {
+                        "VERIFIED" -> BootStatus.VERIFIED
+                        "SELF_SIGNED" -> BootStatus.SELF_SIGNED
+                        "UNVERIFIED" -> BootStatus.UNVERIFIED
+                        "FAILED" -> BootStatus.FAILED
+                        else -> BootStatus.UNVERIFIED // Default fallback
+                    }
+                expandableInformation[BOOT_STATE_KEY] = OptionData.BootData(bootStatus)
             }
 
             use(ExpandableOptionsPreferenceController::class.java)
@@ -260,5 +278,6 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         public const val CERTIFIED_BUILD_KEY = "abt_official_certified_build_preference_group"
         public const val BUILD_PREVALENCE_KEY = "abt_build_prevalence_preference_group"
         public const val BOOTLOADER_LOCKED_KEY = "abt_bootloader_locked_preference_group"
+        public const val BOOT_STATE_KEY = "abt_boot_state_preference_group"
     }
 }
