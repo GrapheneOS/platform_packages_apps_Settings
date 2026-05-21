@@ -158,28 +158,36 @@ class IllustrationItem : Item {
     }
 
     private fun handleImageWithAnimation(illustrationView: LottieAnimationView) {
+        illustrationView.setFailureListener { throwable ->
+            illustrationView.visibility = View.GONE
+            Log.w(TAG, "Failed to load Lottie animation", throwable)
+        }
         resetAnimations(illustrationView)
         isLottieAnimation = false
         isLottieAnimationPaused = false
 
         when {
             imageDrawable != null -> {
-                illustrationView.setImageDrawable(imageDrawable)
                 illustrationView.visibility = View.VISIBLE
-                executeWithThemeDelay(illustrationView) { startAnimatableDrawable(imageDrawable) }
+                illustrationView.setImageDrawable(imageDrawable)
+                playDrawableAnimation(illustrationView, imageDrawable!!)
             }
             imageUri != null -> {
-                illustrationView.setImageURI(imageUri)
                 illustrationView.visibility = View.VISIBLE
-                val drawable = illustrationView.drawable
-                if (drawable != null) {
-                    executeWithThemeDelay(illustrationView) { startAnimatableDrawable(drawable) }
+                if (imageUri.toString().endsWith(".json")) {
+                    // Explicit JSON -> Skip ImageView entirely
+                    playLottieAnimation(illustrationView, imageUri!!)
                 } else {
-                    // The lottie image from the raw folder also returns null because the
-                    // ImageView
-                    isLottieAnimation = true
-                    illustrationView.prepareAnimation(imageUri!!)
-                    executeWithThemeDelay(illustrationView) { illustrationView.playAnimation() }
+                    // Might be an image, or might be a non-standard Lottie file path
+                    illustrationView.setImageURI(imageUri)
+
+                    val drawable = illustrationView.drawable
+                    if (drawable != null) {
+                        playDrawableAnimation(illustrationView, drawable)
+                    } else {
+                        // Fallback to Lottie if the image failed to load as a standard drawable
+                        playLottieAnimation(illustrationView, imageUri!!)
+                    }
                 }
             }
             imageResId != 0 -> {
@@ -187,20 +195,32 @@ class IllustrationItem : Item {
                     illustrationView.visibility = View.GONE
                     return
                 }
-                illustrationView.setImageResource(imageResId)
                 illustrationView.visibility = View.VISIBLE
+                illustrationView.setImageResource(imageResId)
                 val drawable = illustrationView.drawable
                 if (drawable != null) {
-                    executeWithThemeDelay(illustrationView) { startAnimatableDrawable(drawable) }
+                    playDrawableAnimation(illustrationView, drawable)
                 } else {
-                    // The lottie image from the raw folder also returns null because the
-                    // ImageView
-                    isLottieAnimation = true
-                    illustrationView.prepareAnimation(imageResId)
-                    executeWithThemeDelay(illustrationView) { illustrationView.playAnimation() }
+                    playLottieAnimation(illustrationView, imageResId)
                 }
             }
         }
+    }
+
+    private fun playLottieAnimation(view: LottieAnimationView, uri: Uri) {
+        isLottieAnimation = true
+        view.prepareAnimation(uri)
+        executeWithThemeDelay(view) { view.playAnimation() }
+    }
+
+    private fun playLottieAnimation(view: LottieAnimationView, @RawRes resId: Int) {
+        isLottieAnimation = true
+        view.prepareAnimation(resId)
+        executeWithThemeDelay(view) { view.playAnimation() }
+    }
+
+    private fun playDrawableAnimation(view: LottieAnimationView, drawable: Drawable) {
+        executeWithThemeDelay(view) { startAnimatableDrawable(drawable) }
     }
 
     private fun LottieAnimationView.prepareAnimation(uri: Uri) {
@@ -212,9 +232,6 @@ class IllustrationItem : Item {
                 return
             }
         apply {
-            setFailureListener { throwable ->
-                Log.w(TAG, "Failed to load Lottie animation from URI: $uri", throwable)
-            }
             setAnimation(inputStream, null)
             repeatCount = LottieDrawable.INFINITE
         }
@@ -222,9 +239,6 @@ class IllustrationItem : Item {
 
     private fun LottieAnimationView.prepareAnimation(@RawRes resId: Int) {
         apply {
-            setFailureListener { throwable ->
-                Log.w(TAG, "Failed to load Lottie animation from resource ID: $resId", throwable)
-            }
             setAnimation(resId)
             repeatCount = LottieDrawable.INFINITE
         }

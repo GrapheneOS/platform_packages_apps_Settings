@@ -80,7 +80,10 @@ fun <T> setupMockLottieAnimationView(
     mockDrawable: T? = null,
     isLottieAnimatable: Boolean = false,
 ): View where T : Drawable, T : Animatable {
-    shadowOf(context.contentResolver).registerInputStream(imageUri, "{}".byteInputStream())
+    val minimalLottieJson =
+        "{\"v\":\"4.8.0\",\"fr\":60,\"ip\":0,\"op\":1,\"w\":1,\"h\":1,\"layers\":[]}"
+    shadowOf(context.contentResolver)
+        .registerInputStream(imageUri, minimalLottieJson.byteInputStream())
 
     // IllustrationItem sets isLottieAnimation = true ONLY if getDrawable() returns null
     // after setting a URI/ResId. We return null here to trigger that logic branch.
