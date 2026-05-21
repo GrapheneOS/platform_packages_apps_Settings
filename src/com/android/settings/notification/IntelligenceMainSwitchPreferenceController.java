@@ -80,6 +80,9 @@ public class IntelligenceMainSwitchPreferenceController
             }
         } else {
             mBackend.setNotificationAssistantGranted(null);
+            if (mFragment instanceof RefreshableSettingsPage) {
+                ((RefreshableSettingsPage) mFragment).refreshSettings();
+            }
         }
         return true;
     }
@@ -98,6 +101,9 @@ public class IntelligenceMainSwitchPreferenceController
         mBackend.setNotificationAssistantGranted(cn);
         if (mPreference != null) {
             updateState(mPreference);
+        }
+        if (mFragment instanceof RefreshableSettingsPage) {
+            ((RefreshableSettingsPage) mFragment).refreshSettings();
         }
     }
 

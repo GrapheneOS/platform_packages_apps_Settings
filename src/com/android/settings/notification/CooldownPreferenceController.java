@@ -30,14 +30,20 @@ import com.android.settings.core.BasePreferenceController;
 // LINT.IfChange
 public class CooldownPreferenceController extends BasePreferenceController {
 
+    NotificationBackend mBackend;
+
     public CooldownPreferenceController(@NonNull Context context,
             @NonNull String preferenceKey) {
         super(context, preferenceKey);
+        mBackend = new NotificationBackend();
     }
 
     @Override
     public int getAvailabilityStatus() {
-        return nmContextualDisplayLaunch() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return mBackend.getAllowedNotificationAssistant() != null
+                && nmContextualDisplayLaunch()
+                ? AVAILABLE
+                : CONDITIONALLY_UNAVAILABLE;
     }
 
 }

@@ -18,21 +18,24 @@ package com.android.settings.notification;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import android.app.Flags;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
+import static org.mockito.Mockito.when;
 
-import com.android.settings.core.BasePreferenceController;
+import android.app.Flags;
+import android.app.INotificationManager;
+import android.content.ComponentName;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 
-@DisableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
+@EnableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
 @RunWith(RobolectricTestRunner.class)
 public class CooldownPreferenceControllerTest {
 
@@ -41,19 +44,27 @@ public class CooldownPreferenceControllerTest {
 
     private static final String PREFERENCE_KEY = "preference_key";
 
-    private PoliteNotificationsPreferenceController mController;
+    private CooldownPreferenceController mController;
+    @Mock
+    INotificationManager mInm;
 
     @Before
-    public void setUp() {
+    public void setUp() throws Exception {
         MockitoAnnotations.initMocks(this);
-        mController = new PoliteNotificationsPreferenceController(RuntimeEnvironment.application,
+        mController = new CooldownPreferenceController(RuntimeEnvironment.application,
                 PREFERENCE_KEY);
+        mController.mBackend.setNm(mInm);
+        when(mInm.getAllowedNotificationAssistant()).thenReturn(new ComponentName("a", "b"));
     }
 
     @Test
     public void isAvailable_flagEnabled_shouldReturnTrue() {
         assertThat(mController.isAvailable()).isTrue();
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(
-                BasePreferenceController.AVAILABLE);
+    }
+
+    @Test
+    public void isAvailable_noNas_shouldReturnFalse() throws Exception {
+        when(mInm.getAllowedNotificationAssistant()).thenReturn(null);
+        assertThat(mController.isAvailable()).isFalse();
     }
 }

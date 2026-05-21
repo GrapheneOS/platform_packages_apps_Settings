@@ -36,7 +36,7 @@
         android:key="enabled_settings">
 
         <com.android.settingslib.widget.MainSwitchPreference
-            android:key="global_pref"
+            android:key="intelligence_main_switch"
             android:persistent="false"
             android:title="@string/notification_intelligence_switch"
             settings:controller="com.android.settings.notification.IntelligenceMainSwitchPreferenceController"/>

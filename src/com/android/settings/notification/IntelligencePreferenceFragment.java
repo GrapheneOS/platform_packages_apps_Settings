@@ -30,7 +30,8 @@ import com.android.settingslib.search.SearchIndexable;
  * Fragment for notification intelligence features
  */
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
-public class IntelligencePreferenceFragment extends DashboardFragment {
+public class IntelligencePreferenceFragment extends DashboardFragment
+        implements RefreshableSettingsPage {
 
     @Override
     public int getMetricsCategory() {
@@ -53,8 +54,13 @@ public class IntelligencePreferenceFragment extends DashboardFragment {
         use(IntelligenceMainSwitchPreferenceController.class).setFragment(this);
     }
 
+    @Override
+    public void refreshSettings() {
+        forceUpdatePreferences();
+    }
+
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.bundle_notifications_settings) {
+            new BaseSearchIndexProvider(R.xml.notification_intelligence_settings) {
 
                 @Override
                 protected boolean isPageSearchEnabled(Context context) {

@@ -24,6 +24,7 @@ import static org.mockito.Mockito.when;
 
 import android.app.Flags;
 import android.app.INotificationManager;
+import android.content.ComponentName;
 import android.content.Context;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -54,16 +55,23 @@ public class IntelligenceSummarizationPreferenceControllerTest {
     INotificationManager mInm;
 
     @Before
-    public void setUp() {
+    public void setUp() throws Exception {
         MockitoAnnotations.initMocks(this);
         mContext = RuntimeEnvironment.application;
         mController = new IntelligenceSummarizationPreferenceController(mContext, PREFERENCE_KEY);
         mController.mBackend.setNm(mInm);
+        when(mInm.getAllowedNotificationAssistant()).thenReturn(new ComponentName("a", "b"));
     }
 
     @Test
     public void isAvailable_flagEnabledNasSupports_shouldReturnTrue() {
         assertThat(mController.isAvailable()).isTrue();
+    }
+
+    @Test
+    public void isAvailable_noNas_shouldReturnFalse() throws Exception {
+        when(mInm.getAllowedNotificationAssistant()).thenReturn(null);
+        assertThat(mController.isAvailable()).isFalse();
     }
 
     @Test
