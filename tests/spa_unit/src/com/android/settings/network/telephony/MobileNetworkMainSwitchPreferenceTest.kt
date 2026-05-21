@@ -107,7 +107,7 @@ class MobileNetworkMainSwitchPreferenceTest {
     @Test
     fun getValue_subActive_returnTrue() {
         mockSubscriptionRepository.stub {
-            on { isSubscriptionEnabledFlow(TEST_SUB_ID) }.thenReturn(flowOf(true))
+            on { areUiccApplicationsEnabledFlow(TEST_SUB_ID) }.thenReturn(flowOf(true))
         }
 
         val result = preference.storage(context).getBoolean(preference.key)
@@ -118,7 +118,7 @@ class MobileNetworkMainSwitchPreferenceTest {
     @Test
     fun getValue_subInactive_returnFalse() {
         mockSubscriptionRepository.stub {
-            on { isSubscriptionEnabledFlow(TEST_SUB_ID) }.thenReturn(flowOf(false))
+            on { areUiccApplicationsEnabledFlow(TEST_SUB_ID) }.thenReturn(flowOf(false))
         }
 
         val result = preference.storage(context).getBoolean(preference.key)

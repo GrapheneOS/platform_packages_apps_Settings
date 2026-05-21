@@ -40,24 +40,29 @@ import org.mockito.kotlin.stub
 class SubscriptionRepositoryTest {
     private var subInfoListener: SubscriptionManager.OnSubscriptionsChangedListener? = null
 
-    private val mockSubscriptionManager = mock<SubscriptionManager> {
-        on { addOnSubscriptionsChangedListener(any(), any()) } doAnswer {
-            subInfoListener = it.arguments[1] as SubscriptionManager.OnSubscriptionsChangedListener
-            subInfoListener?.onSubscriptionsChanged()
+    private val mockSubscriptionManager =
+        mock<SubscriptionManager> {
+            on { addOnSubscriptionsChangedListener(any(), any()) } doAnswer
+                {
+                    subInfoListener =
+                        it.arguments[1] as SubscriptionManager.OnSubscriptionsChangedListener
+                    subInfoListener?.onSubscriptionsChanged()
+                }
         }
-    }
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { subscriptionManager } doReturn mockSubscriptionManager
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { subscriptionManager } doReturn mockSubscriptionManager
+        }
 
     private val repository = SubscriptionRepository(context)
 
     @Test
     fun isSubscriptionEnabledFlow_invalidSubId() = runBlocking {
-        val isEnabled = repository
-            .isSubscriptionEnabledFlow(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
-            .firstWithTimeoutOrNull()
+        val isEnabled =
+            repository
+                .isSubscriptionEnabledFlow(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+                .firstWithTimeoutOrNull()
 
         assertThat(isEnabled).isFalse()
     }
@@ -95,11 +100,11 @@ class SubscriptionRepositoryTest {
     fun subscriptionsChangedFlow_managerNotCallOnSubscriptionsChangedInitially() = runBlocking {
         mockSubscriptionManager.stub {
             on { addOnSubscriptionsChangedListener(any(), any()) } doAnswer
-                    {
-                        subInfoListener =
-                            it.arguments[1] as SubscriptionManager.OnSubscriptionsChangedListener
-                        // not call onSubscriptionsChanged here
-                    }
+                {
+                    subInfoListener =
+                        it.arguments[1] as SubscriptionManager.OnSubscriptionsChangedListener
+                    // not call onSubscriptionsChanged here
+                }
         }
 
         val initialValue = repository.subscriptionsChangedFlow().firstWithTimeoutOrNull()
@@ -121,60 +126,77 @@ class SubscriptionRepositoryTest {
     @Test
     fun getSelectableSubscriptionInfoList_sortedBySimSlotIndex() {
         mockSubscriptionManager.stub {
-            on { getAvailableSubscriptionInfoList() } doReturn listOf(
-                SubscriptionInfo.Builder().apply {
-                    setSimSlotIndex(SIM_SLOT_INDEX_0)
-                    setId(SUB_ID_IN_SLOT_0)
-                }.build(),
-                SubscriptionInfo.Builder().apply {
-                    setSimSlotIndex(SIM_SLOT_INDEX_1)
-                    setId(SUB_ID_IN_SLOT_1)
-                }.build(),
-            )
+            on { getAvailableSubscriptionInfoList() } doReturn
+                listOf(
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setSimSlotIndex(SIM_SLOT_INDEX_0)
+                            setId(SUB_ID_IN_SLOT_0)
+                        }
+                        .build(),
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setSimSlotIndex(SIM_SLOT_INDEX_1)
+                            setId(SUB_ID_IN_SLOT_1)
+                        }
+                        .build(),
+                )
         }
 
         val subInfos = repository.getSelectableSubscriptionInfoList()
 
         assertThat(subInfos.map { it.simSlotIndex })
-            .containsExactly(SIM_SLOT_INDEX_0, SIM_SLOT_INDEX_1).inOrder()
+            .containsExactly(SIM_SLOT_INDEX_0, SIM_SLOT_INDEX_1)
+            .inOrder()
     }
 
     @Test
     fun getSelectableSubscriptionInfoList_oneNotInSlot_inSlotSortedFirst() {
         mockSubscriptionManager.stub {
-            on { getAvailableSubscriptionInfoList() } doReturn listOf(
-                SubscriptionInfo.Builder().apply {
-                    setSimSlotIndex(SubscriptionManager.INVALID_SIM_SLOT_INDEX)
-                    setId(SUB_ID_3_NOT_IN_SLOT)
-                }.build(),
-                SubscriptionInfo.Builder().apply {
-                    setSimSlotIndex(SIM_SLOT_INDEX_1)
-                    setId(SUB_ID_IN_SLOT_1)
-                }.build(),
-            )
+            on { getAvailableSubscriptionInfoList() } doReturn
+                listOf(
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setSimSlotIndex(SubscriptionManager.INVALID_SIM_SLOT_INDEX)
+                            setId(SUB_ID_3_NOT_IN_SLOT)
+                        }
+                        .build(),
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setSimSlotIndex(SIM_SLOT_INDEX_1)
+                            setId(SUB_ID_IN_SLOT_1)
+                        }
+                        .build(),
+                )
         }
 
         val subInfos = repository.getSelectableSubscriptionInfoList()
 
         assertThat(subInfos.map { it.simSlotIndex })
-            .containsExactly(SIM_SLOT_INDEX_1, SubscriptionManager.INVALID_SIM_SLOT_INDEX).inOrder()
+            .containsExactly(SIM_SLOT_INDEX_1, SubscriptionManager.INVALID_SIM_SLOT_INDEX)
+            .inOrder()
     }
 
     @Test
     fun getSelectableSubscriptionInfoList_sameGroupAndOneHasSlot_returnTheOneWithSimSlotIndex() {
         mockSubscriptionManager.stub {
-            on { getAvailableSubscriptionInfoList() } doReturn listOf(
-                SubscriptionInfo.Builder().apply {
-                    setSimSlotIndex(SubscriptionManager.INVALID_SIM_SLOT_INDEX)
-                    setId(SUB_ID_3_NOT_IN_SLOT)
-                    setGroupUuid(GROUP_UUID)
-                }.build(),
-                SubscriptionInfo.Builder().apply {
-                    setSimSlotIndex(SIM_SLOT_INDEX_0)
-                    setId(SUB_ID_IN_SLOT_0)
-                    setGroupUuid(GROUP_UUID)
-                }.build(),
-            )
+            on { getAvailableSubscriptionInfoList() } doReturn
+                listOf(
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setSimSlotIndex(SubscriptionManager.INVALID_SIM_SLOT_INDEX)
+                            setId(SUB_ID_3_NOT_IN_SLOT)
+                            setGroupUuid(GROUP_UUID)
+                        }
+                        .build(),
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setSimSlotIndex(SIM_SLOT_INDEX_0)
+                            setId(SUB_ID_IN_SLOT_0)
+                            setGroupUuid(GROUP_UUID)
+                        }
+                        .build(),
+                )
         }
 
         val subInfos = repository.getSelectableSubscriptionInfoList()
@@ -185,16 +207,21 @@ class SubscriptionRepositoryTest {
     @Test
     fun getSelectableSubscriptionInfoList_sameGroupAndNonHasSlot_returnTheOneWithMinimumSubId() {
         mockSubscriptionManager.stub {
-            on { getAvailableSubscriptionInfoList() } doReturn listOf(
-                SubscriptionInfo.Builder().apply {
-                    setId(SUB_ID_4_NOT_IN_SLOT)
-                    setGroupUuid(GROUP_UUID)
-                }.build(),
-                SubscriptionInfo.Builder().apply {
-                    setId(SUB_ID_3_NOT_IN_SLOT)
-                    setGroupUuid(GROUP_UUID)
-                }.build(),
-            )
+            on { getAvailableSubscriptionInfoList() } doReturn
+                listOf(
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setId(SUB_ID_4_NOT_IN_SLOT)
+                            setGroupUuid(GROUP_UUID)
+                        }
+                        .build(),
+                    SubscriptionInfo.Builder()
+                        .apply {
+                            setId(SUB_ID_3_NOT_IN_SLOT)
+                            setGroupUuid(GROUP_UUID)
+                        }
+                        .build(),
+                )
         }
 
         val subInfos = repository.getSelectableSubscriptionInfoList()
@@ -206,7 +233,7 @@ class SubscriptionRepositoryTest {
     fun isSubscriptionVisibleFlow_available_returnTrue() = runBlocking {
         mockSubscriptionManager.stub {
             on { getAvailableSubscriptionInfoList() } doReturn
-                    listOf(SubscriptionInfo.Builder().apply { setId(SUB_ID_IN_SLOT_0) }.build())
+                listOf(SubscriptionInfo.Builder().apply { setId(SUB_ID_IN_SLOT_0) }.build())
         }
 
         val isVisible =
@@ -219,7 +246,7 @@ class SubscriptionRepositoryTest {
     fun isSubscriptionVisibleFlow_unavailable_returnFalse() = runBlocking {
         mockSubscriptionManager.stub {
             on { getAvailableSubscriptionInfoList() } doReturn
-                    listOf(SubscriptionInfo.Builder().apply { setId(SUB_ID_IN_SLOT_0) }.build())
+                listOf(SubscriptionInfo.Builder().apply { setId(SUB_ID_IN_SLOT_0) }.build())
         }
 
         val isVisible =
@@ -230,13 +257,14 @@ class SubscriptionRepositoryTest {
 
     @Test
     fun phoneNumberFlow() = runBlocking {
-        mockSubscriptionManager.stub {
-            on { getPhoneNumber(SUB_ID_IN_SLOT_1) } doReturn NUMBER_1
-        }
-        val subInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_IN_SLOT_1)
-            setMcc(MCC)
-        }.build()
+        mockSubscriptionManager.stub { on { getPhoneNumber(SUB_ID_IN_SLOT_1) } doReturn NUMBER_1 }
+        val subInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_IN_SLOT_1)
+                    setMcc(MCC)
+                }
+                .build()
 
         val phoneNumber = context.phoneNumberFlow(subInfo).firstWithTimeoutOrNull()
 
@@ -245,10 +273,13 @@ class SubscriptionRepositoryTest {
 
     @Test
     fun phoneNumberFlow_withSubId() = runBlocking {
-        val subInfo = SubscriptionInfo.Builder().apply {
-            setId(SUB_ID_IN_SLOT_1)
-            setMcc(MCC)
-        }.build()
+        val subInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_IN_SLOT_1)
+                    setMcc(MCC)
+                }
+                .build()
         mockSubscriptionManager.stub {
             on { getActiveSubscriptionInfo(SUB_ID_IN_SLOT_1) } doReturn subInfo
             on { getPhoneNumber(SUB_ID_IN_SLOT_1) } doReturn NUMBER_1
@@ -257,6 +288,54 @@ class SubscriptionRepositoryTest {
         val phoneNumber = repository.phoneNumberFlow(SUB_ID_IN_SLOT_1).firstWithTimeoutOrNull()
 
         assertThat(phoneNumber).isEqualTo(NUMBER_1)
+    }
+
+    @Test
+    fun areUiccApplicationsEnabledFlow_invalidSubId() = runBlocking {
+        val isEnabled =
+            repository
+                .areUiccApplicationsEnabledFlow(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+                .firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isFalse()
+    }
+
+    @Test
+    fun areUiccApplicationsEnabledFlow_enabled() = runBlocking {
+        val subInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_IN_SLOT_0)
+                    setUiccApplicationsEnabled(true)
+                }
+                .build()
+        mockSubscriptionManager.stub {
+            on { getAvailableSubscriptionInfoList() } doReturn listOf(subInfo)
+        }
+
+        val isEnabled =
+            repository.areUiccApplicationsEnabledFlow(SUB_ID_IN_SLOT_0).firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isTrue()
+    }
+
+    @Test
+    fun areUiccApplicationsEnabledFlow_disabled() = runBlocking {
+        val subInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_IN_SLOT_0)
+                    setUiccApplicationsEnabled(false)
+                }
+                .build()
+        mockSubscriptionManager.stub {
+            on { getAvailableSubscriptionInfoList() } doReturn listOf(subInfo)
+        }
+
+        val isEnabled =
+            repository.areUiccApplicationsEnabledFlow(SUB_ID_IN_SLOT_0).firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isFalse()
     }
 
     private companion object {
