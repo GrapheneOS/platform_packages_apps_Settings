@@ -195,6 +195,15 @@ public class DreamAdapter<DreamItemT extends IDreamItem>
             previewButton.setOnClickListener(v -> item.onPreviewClicked());
             previewButton.setContentDescription(
                     mContext.getString(R.string.dream_preview_button_description, item.getTitle()));
+            ViewCompat.setAccessibilityDelegate(previewButton,
+                    new AccessibilityDelegateCompat() {
+                        @Override
+                        public void onInitializeAccessibilityNodeInfo(View host,
+                                AccessibilityNodeInfoCompat info) {
+                            super.onInitializeAccessibilityNodeInfo(host, info);
+                            info.setClassName(Button.class.getName());
+                        }
+                    });
         }
 
         private void configureCustomizeButton(IDreamItem item) {
