@@ -32,6 +32,13 @@ flag {
 }
 
 flag {
+  name: "catalyst_caption_preferences_screen"
+  namespace: "accessibility"
+  description: "Migrate caption preferences screen to Catalyst infrastructure"
+  bug: "440381963"
+}
+
+flag {
   name: "catalyst_flash_notifications"
   namespace: "accessibility"
   description: "Migrate flash notification screen to the Catalyst infrastructure"
@@ -43,13 +50,6 @@ flag {
   namespace: "accessibility"
   description: "Migrate hearing device screen to the Catalyst infrastructure"
   bug: "337244007"
-}
-
-flag {
-  name: "catalyst_caption_preferences_screen"
-  namespace: "accessibility"
-  description: "Migrate caption preferences screen to Catalyst infrastructure"
-  bug: "440381963"
 }
 
 flag {
@@ -149,3 +149,12 @@ flag {
     bug: "500955433"
 }
 
+flag {
+    name: "redundant_font_size_tooltip_fix"
+    namespace: "accessibility"
+    description: "Decides whether to suppress the font size tooltip if the QS tile is already added."
+    bug: "279957753"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}

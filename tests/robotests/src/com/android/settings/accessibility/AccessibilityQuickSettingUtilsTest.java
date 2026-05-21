@@ -20,8 +20,11 @@ import static com.google.common.truth.Truth.assertThat;
 
 import android.content.ComponentName;
 import android.content.Context;
+import android.provider.Settings;
 
 import androidx.test.core.app.ApplicationProvider;
+
+import com.android.internal.accessibility.AccessibilityShortcutController;
 
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -59,5 +62,23 @@ public final class AccessibilityQuickSettingUtilsTest {
                 DUMMY_COMPONENT_NAME)).isTrue();
         assertThat(AccessibilityQuickSettingUtils.hasValueInSharedPreferences(mContext,
                 DUMMY_COMPONENT_NAME2)).isTrue();
+    }
+
+    @Test
+    public void isQsTileAdded_tileInSecureSettings_returnsTrue() {
+        Settings.Secure.putString(mContext.getContentResolver(),
+                Settings.Secure.QS_TILES, "wifi,bt,font_scaling");
+
+        assertThat(AccessibilityQuickSettingUtils.isQsTileAdded(mContext,
+                AccessibilityShortcutController.FONT_SIZE_COMPONENT_NAME)).isTrue();
+    }
+
+    @Test
+    public void isQsTileAdded_tileNotPresent_returnsFalse() {
+        Settings.Secure.putString(mContext.getContentResolver(),
+                Settings.Secure.QS_TILES, "wifi,bt");
+
+        assertThat(AccessibilityQuickSettingUtils.isQsTileAdded(mContext,
+                AccessibilityShortcutController.FONT_SIZE_COMPONENT_NAME)).isFalse();
     }
 }

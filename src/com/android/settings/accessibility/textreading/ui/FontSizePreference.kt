@@ -24,6 +24,7 @@ import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityQuickSettingUtils
 import com.android.settings.accessibility.AccessibilityQuickSettingsTooltipWindow
+import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoint
 import com.android.settings.accessibility.TooltipSliderPreference
 import com.android.settings.accessibility.extensions.isInSetupWizard
@@ -224,6 +225,13 @@ internal class FontSizePreference(
         }
 
         val tileComponentName = AccessibilityShortcutController.FONT_SIZE_COMPONENT_NAME
+        if (
+            Flags.redundantFontSizeTooltipFix() &&
+                AccessibilityQuickSettingUtils.isQsTileAdded(context, tileComponentName)
+        ) {
+            AccessibilityQuickSettingUtils.optInValueToSharedPreferences(context, tileComponentName)
+        }
+
         val shouldSkipShowingTooltip =
             !preference.needsQSTooltipReshow &&
                 AccessibilityQuickSettingUtils.hasValueInSharedPreferences(
