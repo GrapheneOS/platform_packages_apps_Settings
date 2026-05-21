@@ -83,14 +83,16 @@ class ExpandableOptionsPreferenceControllerTest {
     fun displayPreference_withInformation_addsAllProvidedPreferences() {
         val infoMap =
             mapOf(
-                BinaryTransparencyFragment.CERTIFIED_BUILD_KEY to true,
-                BinaryTransparencyFragment.BUILD_PREVALENCE_KEY to false,
-                BinaryTransparencyFragment.BOOTLOADER_LOCKED_KEY to true,
+                BinaryTransparencyFragment.CERTIFIED_BUILD_KEY to OptionData.PlayProtectData(true),
+                BinaryTransparencyFragment.BUILD_PREVALENCE_KEY to OptionData.PrevalenceData(false),
+                BinaryTransparencyFragment.BOOTLOADER_LOCKED_KEY to OptionData.BootloaderData(true),
+                BinaryTransparencyFragment.BOOT_STATE_KEY to
+                    OptionData.BootData(BootStatus.VERIFIED),
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
 
-        assertThat(preferenceCategory.preferenceCount).isEqualTo(3)
+        assertThat(preferenceCategory.preferenceCount).isEqualTo(4)
 
         val certifiedBuildPreference =
             preferenceCategory.findPreference<ExpandablePreference>(
@@ -120,5 +122,73 @@ class ExpandableOptionsPreferenceControllerTest {
         assertThat(buildPrevalencePreference).isNotNull()
         assertThat(buildPrevalencePreference?.summary)
             .isEqualTo(context.getString(R.string.abt_build_prevalence_summary_negative))
+
+        val bootStatePreference =
+            preferenceCategory.findPreference<ExpandablePreference>(
+                BinaryTransparencyFragment.BOOT_STATE_KEY
+            )
+        assertThat(bootStatePreference).isNotNull()
+        assertThat(bootStatePreference?.summary)
+            .isEqualTo(context.getString(R.string.abt_boot_state_verified_summary))
+        assertThat(bootStatePreference?.icon).isNotNull()
+    }
+
+    @Test
+    fun displayPreference_bootStateSelfSigned_addsCorrectPreference() {
+        val infoMap =
+            mapOf(
+                BinaryTransparencyFragment.BOOT_STATE_KEY to
+                    OptionData.BootData(BootStatus.SELF_SIGNED)
+            )
+        controller.setExpandableInformation(infoMap)
+        controller.displayPreference(preferenceScreen)
+
+        val bootStatePreference =
+            preferenceCategory.findPreference<ExpandablePreference>(
+                BinaryTransparencyFragment.BOOT_STATE_KEY
+            )
+        assertThat(bootStatePreference).isNotNull()
+        assertThat(bootStatePreference?.summary)
+            .isEqualTo(context.getString(R.string.abt_boot_state_self_signed_summary))
+        assertThat(bootStatePreference?.icon).isNotNull()
+    }
+
+    @Test
+    fun displayPreference_bootStateUnverified_addsCorrectPreference() {
+        val infoMap =
+            mapOf(
+                BinaryTransparencyFragment.BOOT_STATE_KEY to
+                    OptionData.BootData(BootStatus.UNVERIFIED)
+            )
+        controller.setExpandableInformation(infoMap)
+        controller.displayPreference(preferenceScreen)
+
+        val bootStatePreference =
+            preferenceCategory.findPreference<ExpandablePreference>(
+                BinaryTransparencyFragment.BOOT_STATE_KEY
+            )
+        assertThat(bootStatePreference).isNotNull()
+        assertThat(bootStatePreference?.summary)
+            .isEqualTo(context.getString(R.string.abt_boot_state_unverified_summary))
+        assertThat(bootStatePreference?.icon).isNotNull()
+    }
+
+    @Test
+    fun displayPreference_bootStateFailed_addsCorrectPreference() {
+        val infoMap =
+            mapOf(
+                BinaryTransparencyFragment.BOOT_STATE_KEY to OptionData.BootData(BootStatus.FAILED)
+            )
+        controller.setExpandableInformation(infoMap)
+        controller.displayPreference(preferenceScreen)
+
+        val bootStatePreference =
+            preferenceCategory.findPreference<ExpandablePreference>(
+                BinaryTransparencyFragment.BOOT_STATE_KEY
+            )
+        assertThat(bootStatePreference).isNotNull()
+        assertThat(bootStatePreference?.summary)
+            .isEqualTo(context.getString(R.string.abt_boot_state_failed_summary))
+        assertThat(bootStatePreference?.icon).isNotNull()
     }
 }

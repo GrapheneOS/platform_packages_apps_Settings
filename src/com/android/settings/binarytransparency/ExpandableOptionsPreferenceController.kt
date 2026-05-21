@@ -25,50 +25,104 @@ import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
 import com.android.settingslib.widget.ExpandablePreference
 
+sealed class OptionData {
+    abstract val summaryResId: Int
+    abstract val iconResId: Int
+    abstract val explanationResId: Int
+
+    data class PlayProtectData(val isApproved: Boolean) : OptionData() {
+        override val summaryResId =
+            if (isApproved) R.string.abt_official_certified_android_build_summary_positive
+            else R.string.abt_official_certified_android_build_summary_negative
+        override val iconResId =
+            if (isApproved) R.drawable.ic_check_circle_green else R.drawable.ic_abt_recommendation
+        override val explanationResId =
+            if (isApproved)
+                R.string.abt_official_certified_android_build_summary_explanation_positive
+            else R.string.abt_official_certified_android_build_summary_explanation_negative
+    }
+
+    data class PrevalenceData(val isWidelyDistributed: Boolean) : OptionData() {
+        override val summaryResId =
+            if (isWidelyDistributed) R.string.abt_build_prevalence_summary_positive
+            else R.string.abt_build_prevalence_summary_negative
+        override val iconResId =
+            if (isWidelyDistributed) R.drawable.ic_check_circle_green
+            else R.drawable.ic_abt_recommendation
+        override val explanationResId =
+            if (isWidelyDistributed) R.string.abt_build_prevalence_summary_explanation_positive
+            else R.string.abt_build_prevalence_summary_explanation_negative
+    }
+
+    data class BootloaderData(val isLocked: Boolean) : OptionData() {
+        override val summaryResId =
+            if (isLocked) R.string.abt_bootloader_locked_summary_positive
+            else R.string.abt_bootloader_locked_summary_negative
+        override val iconResId =
+            if (isLocked) R.drawable.ic_check_circle_green else R.drawable.ic_abt_recommendation
+        override val explanationResId =
+            if (isLocked) R.string.abt_bootloader_locked_summary_explanation_positive
+            else R.string.abt_bootloader_locked_summary_explanation_negative
+    }
+
+    data class BootData(val status: BootStatus) : OptionData() {
+        override val summaryResId =
+            when (status) {
+                BootStatus.VERIFIED -> R.string.abt_boot_state_verified_summary
+                BootStatus.SELF_SIGNED -> R.string.abt_boot_state_self_signed_summary
+                BootStatus.UNVERIFIED -> R.string.abt_boot_state_unverified_summary
+                BootStatus.FAILED -> R.string.abt_boot_state_failed_summary
+            }
+
+        override val iconResId =
+            when (status) {
+                BootStatus.VERIFIED -> R.drawable.ic_check_circle_green
+                else -> R.drawable.ic_abt_recommendation
+            }
+
+        override val explanationResId =
+            when (status) {
+                BootStatus.VERIFIED -> R.string.abt_boot_state_verified_explanation
+                BootStatus.SELF_SIGNED -> R.string.abt_boot_state_self_signed_explanation
+                BootStatus.UNVERIFIED -> R.string.abt_boot_state_unverified_explanation
+                BootStatus.FAILED -> R.string.abt_boot_state_failed_explanation
+            }
+    }
+}
+
+enum class BootStatus {
+    VERIFIED,
+    SELF_SIGNED,
+    UNVERIFIED,
+    FAILED,
+}
+
 class ExpandableOptionsPreferenceController(context: Context, key: String) :
     BasePreferenceController(context, key) {
 
     private val preferenceKey = key
     private val context = context
 
-    private var expandableInformation: Map<String, Boolean> = emptyMap<String, Boolean>()
+    private var expandableInformation: Map<String, OptionData> = emptyMap<String, OptionData>()
 
     // Enum class representing the expandable options in the preference screen.
-    enum class ExpandableOptions(
-        val preferenceKey: String,
-        val titleResId: Int,
-        val positiveSummaryResId: Int,
-        val negativeSummaryResId: Int,
-        val positiveSummaryExplanationResId: Int,
-        val negativeSummaryExplanationResId: Int,
-    ) {
+    enum class ExpandableOptions(val preferenceKey: String, val titleResId: Int) {
         CERTIFIED_ANDROID_BUILD(
             BinaryTransparencyFragment.CERTIFIED_BUILD_KEY,
             R.string.abt_official_certified_android_build_title,
-            R.string.abt_official_certified_android_build_summary_positive,
-            R.string.abt_official_certified_android_build_summary_negative,
-            R.string.abt_official_certified_android_build_summary_explanation_positive,
-            R.string.abt_official_certified_android_build_summary_explanation_negative,
         ),
         BUILD_PREVALENCE(
             BinaryTransparencyFragment.BUILD_PREVALENCE_KEY,
             R.string.abt_build_prevalence_title,
-            R.string.abt_build_prevalence_summary_positive,
-            R.string.abt_build_prevalence_summary_negative,
-            R.string.abt_build_prevalence_summary_explanation_positive,
-            R.string.abt_build_prevalence_summary_explanation_negative,
         ),
         BOOTLOADER_LOCKED(
             BinaryTransparencyFragment.BOOTLOADER_LOCKED_KEY,
             R.string.abt_bootloader_locked_title,
-            R.string.abt_bootloader_locked_summary_positive,
-            R.string.abt_bootloader_locked_summary_negative,
-            R.string.abt_bootloader_locked_summary_explanation_positive,
-            R.string.abt_bootloader_locked_summary_explanation_negative,
         ),
+        BOOT_STATE(BinaryTransparencyFragment.BOOT_STATE_KEY, R.string.abt_boot_state_title),
     }
 
-    fun setExpandableInformation(expandableInformation: Map<String, Boolean>) {
+    fun setExpandableInformation(expandableInformation: Map<String, OptionData>) {
         this.expandableInformation = expandableInformation
     }
 
@@ -93,35 +147,14 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
 
             if (expandableInformation.containsKey(expandableOption.preferenceKey)) {
                 expandablePreferences.addPreference(preferenceGroup)
-                val optionValue = expandableInformation[expandableOption.preferenceKey]!!
-                Log.i(TAG, "optionValue: ${optionValue} for key: ${expandableOption.name}")
-                preferenceGroup.summary =
-                    context.getString(
-                        if (optionValue) {
-                            expandableOption.positiveSummaryResId
-                        } else {
-                            expandableOption.negativeSummaryResId
-                        }
-                    )
-                preferenceGroup.icon =
-                    context.getDrawable(
-                        if (optionValue) {
-                            R.drawable.ic_check_circle_green
-                        } else {
-                            R.drawable.ic_abt_recommendation
-                        }
-                    )
+                val optionData = expandableInformation[expandableOption.preferenceKey]!!
+                Log.i(TAG, "optionData: ${optionData} for key: ${expandableOption.name}")
+                preferenceGroup.summary = context.getString(optionData.summaryResId)
+                preferenceGroup.icon = context.getDrawable(optionData.iconResId)
                 preferenceGroup.addPreference(
                     Preference(context).apply {
                         key = "abt_${expandableOption.name}_key"
-                        summary =
-                            context.getString(
-                                if (optionValue) {
-                                    expandableOption.positiveSummaryExplanationResId
-                                } else {
-                                    expandableOption.negativeSummaryExplanationResId
-                                }
-                            )
+                        summary = context.getString(optionData.explanationResId)
                     }
                 )
             } else if (expandableOption != ExpandableOptions.CERTIFIED_ANDROID_BUILD) {
