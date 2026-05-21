@@ -717,8 +717,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         changeNextButtonState(mWifiPickerTracker != null
                 && mWifiPickerTracker.getConnectedWifiEntry() != null);
 
-        if (com.android.settings.flags.Flags.receiveTroubleshootingMessage()
-                && mTroubleshootingServiceConnection.isTroubleshootingServiceExists(getContext())) {
+        if (mTroubleshootingServiceConnection.isTroubleshootingServiceExists(getContext())) {
             Trace.beginAsyncSection("TroubleshootingServiceConnection#ServiceBinding", 0);
             mTroubleshootingServiceConnection.bindService(getContext());
         }
@@ -727,10 +726,8 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
     @Override
     public void onPause() {
         super.onPause();
-        if (com.android.settings.flags.Flags.receiveTroubleshootingMessage()) {
-            mTroubleshootingServiceConnection.unbindService(getContext());
-            Trace.endAsyncSection("TroubleshootingServiceConnection#ServiceBinding", 0);
-        }
+        mTroubleshootingServiceConnection.unbindService(getContext());
+        Trace.endAsyncSection("TroubleshootingServiceConnection#ServiceBinding", 0);
     }
 
     @Override
