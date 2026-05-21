@@ -247,7 +247,7 @@ public class UserSettingsTest {
     @Test
     public void testAssignDefaultPhoto_ContextNull_ReturnFalseAndNotCrash() {
         // Should not crash here
-        assertThat(UserSettings.assignDefaultPhoto(null, ACTIVE_USER_ID)).isFalse();
+        assertThat(UserIconUtils.assignDefaultPhoto(null, ACTIVE_USER_ID)).isFalse();
     }
 
     @Test
@@ -383,7 +383,7 @@ public class UserSettingsTest {
             SettingsShadowResources.overrideResource(
                     com.android.internal.R.dimen.user_icon_size,
                     size);
-            assertThat(UserSettings.assignDefaultPhoto(mContext, ACTIVE_USER_ID)).isTrue();
+            assertThat(UserIconUtils.assignDefaultPhoto(mContext, ACTIVE_USER_ID)).isTrue();
 
             int pxSize = mContext.getResources()
                     .getDimensionPixelSize(com.android.internal.R.dimen.user_icon_size);

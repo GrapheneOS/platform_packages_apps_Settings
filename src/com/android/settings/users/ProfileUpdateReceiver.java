@@ -38,7 +38,7 @@ public class ProfileUpdateReceiver extends BroadcastReceiver {
         // Profile changed, lets get the photo and write to user manager
         new Thread() {
             public void run() {
-                UserSettings.copyMeProfilePhoto(context, null);
+                UserIconUtils.copyMeProfilePhoto(context, null);
                 copyProfileName(context);
             }
         }.start();

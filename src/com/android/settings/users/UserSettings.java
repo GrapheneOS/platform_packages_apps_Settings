@@ -236,8 +236,6 @@ public class UserSettings extends SettingsPreferenceFragment
     private boolean mShouldUpdateUserList = true;
     private final Object mUserLock = new Object();
     private UserManager mUserManager;
-    private static SparseArray<Bitmap> sDarkDefaultUserBitmapCache = new SparseArray<>();
-
     private MultiUserSwitchBarController mSwitchBarController;
 
     @NonNull
@@ -605,7 +603,7 @@ public class UserSettings extends SettingsPreferenceFragment
                 UserInfo user = mUserManager.getUserInfo(UserHandle.myUserId());
                 if (user.iconPath == null || user.iconPath.equals("")) {
                     // Assign profile photo.
-                    copyMeProfilePhoto(getActivity(), user);
+                    UserIconUtils.copyMeProfilePhoto(getActivity(), user);
                 }
                 return user.name;
             }
@@ -620,7 +618,7 @@ public class UserSettings extends SettingsPreferenceFragment
         int myUserId = UserHandle.myUserId();
         Bitmap b = mUserManager.getUserIcon(myUserId);
         if (b != null) {
-            mMePreference.setIcon(encircleUserIcon(b));
+            mMePreference.setIcon(UserIconUtils.encircleUserIcon(getActivity(), b));
             mUserIcons.put(myUserId, b);
         }
     }
@@ -1560,7 +1558,7 @@ public class UserSettings extends SettingsPreferenceFragment
                     com.android.settingslib.R.drawable.ic_account_circle_outline);
             icon.setTint(
                     getColorAttrDefaultColor(getContext(), android.R.attr.colorControlNormal));
-            pref.setIcon(encircleUserIcon(
+            pref.setIcon(UserIconUtils.encircleUserIcon(getActivity(),
                     UserIcons.convertToBitmapAtUserIconSize(
                             getContext().getResources(), icon)));
             pref.setKey(KEY_USER_GUEST);
@@ -1807,7 +1805,8 @@ public class UserSettings extends SettingsPreferenceFragment
                 for (int userId : values[0]) {
                     Bitmap bitmap = mUserManager.getUserIcon(userId);
                     if (bitmap == null) {
-                        bitmap = getDefaultUserIconAsBitmap(getContext().getResources(), userId);
+                        bitmap = UserIconUtils.getDefaultUserIconAsBitmap(
+                                getContext().getResources(), userId);
                     }
                     mUserIcons.append(userId, bitmap);
                 }
@@ -1818,8 +1817,9 @@ public class UserSettings extends SettingsPreferenceFragment
 
     private Drawable getEncircledDefaultIcon() {
         if (mDefaultIconDrawable == null) {
-            mDefaultIconDrawable = encircleUserIcon(
-                    getDefaultUserIconAsBitmap(getContext().getResources(), UserHandle.USER_NULL));
+            mDefaultIconDrawable = UserIconUtils.encircleUserIcon(getActivity(),
+                    UserIconUtils.getDefaultUserIconAsBitmap(
+                            getContext().getResources(), UserHandle.USER_NULL));
         }
         return mDefaultIconDrawable;
     }
@@ -1827,7 +1827,7 @@ public class UserSettings extends SettingsPreferenceFragment
     private void setPhotoId(Preference pref, UserInfo user) {
         Bitmap bitmap = mUserIcons.get(user.id);
         if (bitmap != null) {
-            pref.setIcon(encircleUserIcon(bitmap));
+            pref.setIcon(UserIconUtils.encircleUserIcon(getActivity(), bitmap));
         }
     }
 
@@ -1892,12 +1892,7 @@ public class UserSettings extends SettingsPreferenceFragment
         return false;
     }
 
-    private Drawable encircleUserIcon(Bitmap icon) {
-        return new CircleFramedDrawable(
-                icon,
-                getActivity().getResources().getDimensionPixelSize(
-                        R.dimen.multiple_users_user_icon_size));
-    }
+
 
     @Override
     public void onDismiss(DialogInterface dialog) {
@@ -1917,72 +1912,7 @@ public class UserSettings extends SettingsPreferenceFragment
         return R.string.help_url_users;
     }
 
-    /**
-     * Returns a default user icon (as a {@link Bitmap}) for the given user.
-     *
-     * Note that for guest users, you should pass in {@code UserHandle.USER_NULL}.
-     *
-     * @param resources resources object to fetch the user icon.
-     * @param userId    the user id or {@code UserHandle.USER_NULL} for a non-user specific icon
-     */
-    private static Bitmap getDefaultUserIconAsBitmap(Resources resources, int userId) {
-        Bitmap bitmap = null;
-        // Try finding the corresponding bitmap in the dark bitmap cache
-        bitmap = sDarkDefaultUserBitmapCache.get(userId);
-        if (bitmap == null) {
-            bitmap = UserIcons.convertToBitmapAtUserIconSize(resources,
-                    UserIcons.getDefaultUserIcon(resources, userId, false));
-            // Save it to cache
-            sDarkDefaultUserBitmapCache.put(userId, bitmap);
-        }
-        return bitmap;
-    }
 
-    /**
-     * Assign the default photo to user with {@paramref userId}
-     *
-     * @param context used to get the {@link UserManager}
-     * @param userId  used to get the icon bitmap
-     * @return true if assign photo successfully, false if failed
-     */
-    @VisibleForTesting
-    static boolean assignDefaultPhoto(Context context, int userId) {
-        if (context == null) {
-            return false;
-        }
-        UserManager um = (UserManager) context.getSystemService(Context.USER_SERVICE);
-        Bitmap bitmap = getDefaultUserIconAsBitmap(context.getResources(), userId);
-        um.setUserIcon(userId, bitmap);
-
-        return true;
-    }
-
-    @WorkerThread
-    static void copyMeProfilePhoto(Context context, UserInfo user) {
-        Uri contactUri = ContactsContract.Profile.CONTENT_URI;
-
-        int userId = user != null ? user.id : UserHandle.myUserId();
-
-        InputStream avatarDataStream = ContactsContract.Contacts.openContactPhotoInputStream(
-                context.getContentResolver(),
-                contactUri, true);
-        // If there's no profile photo, assign a default avatar
-        if (avatarDataStream == null) {
-            assignDefaultPhoto(context, userId);
-            return;
-        }
-
-        UserManager um = (UserManager) context.getSystemService(Context.USER_SERVICE);
-        Bitmap decodedIcon = BitmapFactory.decodeStream(avatarDataStream);
-        CircleFramedDrawable drawable = CircleFramedDrawable.getInstance(context, decodedIcon);
-        Bitmap icon = UserIcons.convertToBitmapAtUserIconSize(context.getResources(), drawable);
-
-        um.setUserIcon(userId, icon);
-        try {
-            avatarDataStream.close();
-        } catch (IOException ioe) {
-        }
-    }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
             new BaseSearchIndexProvider(R.xml.user_settings) {
