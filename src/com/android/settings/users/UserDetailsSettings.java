@@ -21,6 +21,7 @@ import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROF
 import static android.os.UserHandle.USER_NULL;
 
 import static com.android.settings.flags.Flags.showUserDetailsSettingsForSelf;
+import static com.android.settings.flags.Flags.showSelectedUserInfoUserDetailsSettings;
 
 import android.app.Activity;
 import android.app.ActivityManager;
@@ -33,6 +34,10 @@ import android.app.admin.flags.Flags;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.pm.UserInfo;
+import android.content.res.Resources;
+import android.graphics.Bitmap;
+import android.graphics.drawable.Drawable;
+import android.os.AsyncTask;
 import android.os.Bundle;
 import android.os.RemoteException;
 import android.os.Trace;
@@ -58,10 +63,10 @@ import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.utils.CustomDialogHelper;
+import com.android.internal.util.UserIcons;
+
 
 import java.util.Collections;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
@@ -80,9 +85,12 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
     private static final String KEY_SWITCH_USER = "switch_user";
     private static final String KEY_ENABLE_TELEPHONY_CALLING = "enable_calling";
     private static final String KEY_REMOVE_USER = "remove_user";
+    private static final String KEY_SELECTED_USER = "selected_user";
+    private static final String KEY_SELECTED_USER_CATEGORY = "selected_user_category";
     private static final String KEY_GRANT_ADMIN = "user_grant_admin";
     private static final String KEY_APP_AND_CONTENT_ACCESS = "app_and_content_access";
     private static final String KEY_APP_COPYING = "app_copying";
+    private static final String KEY_USER_DETAILS_SETTINGS_SCREEN = "user_details_settings_screen";
 
     /** Integer extra containing the userId to manage */
     static final String EXTRA_USER_ID = "user_id";
@@ -108,7 +116,6 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
     private ActivityResultLauncher mUserRemovalCredentialConfirmationActivityResultLauncher;
     private boolean mGuestUserAutoCreated;
     private final AtomicBoolean mGuestCreationScheduled = new AtomicBoolean();
-    private final ExecutorService mExecutor = Executors.newSingleThreadExecutor();
 
     @VisibleForTesting
     RestrictedPreference mSwitchUserPref;
@@ -121,6 +128,9 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
     Preference mRemoveUserPref;
     @VisibleForTesting
     TwoStatePreference mGrantAdminPref;
+
+    @VisibleForTesting
+    UserPreference mSelectedUserPref;
 
     @VisibleForTesting
     /** The user being studied (not the user doing the studying). */
@@ -455,6 +465,55 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
         super.showDialog(dialogId);
     }
 
+    private void setSelectedUserAdminSummary(boolean isAdmin) {
+        if (isAdmin) {
+            mSelectedUserPref.setSummary(R.string.user_admin);
+        } else {
+            mSelectedUserPref.setSummary(null);
+        }
+    }
+
+    private void finishLoadProfile(String profileName) {
+        if (getActivity() == null) {
+            return;
+        }
+
+        if (mUserInfo.id == UserHandle.myUserId()) {
+            mSelectedUserPref.setTitle(getString(R.string.user_you, profileName));
+        } else {
+            mSelectedUserPref.setTitle(profileName);
+        }
+
+        setSelectedUserAdminSummary(mUserInfo.isAdmin());
+
+        Bitmap b = mUserManager.getUserIcon(mUserInfo.id);
+        if (b != null) {
+            mSelectedUserPref.setIcon(UserIconUtils.encircleUserIcon(getActivity(), b));
+        }
+    }
+
+    @VisibleForTesting
+    void initializeSelectedUserPreference() {
+        mSelectedUserPref = findPreference(KEY_SELECTED_USER);
+        UserInfo user = mUserInfo;
+
+        new AsyncTask<Void, Void, String>() {
+            @Override
+            protected void onPostExecute(String result) {
+                finishLoadProfile(result);
+            }
+
+            @Override
+            protected String doInBackground(Void... values) {
+                if (user.iconPath == null || user.iconPath.equals("")) {
+                    // Assign profile photo.
+                    UserIconUtils.copyMeProfilePhoto(getActivity(), user);
+                }
+                return user.name;
+            }
+        }.execute();
+    }
+
     @VisibleForTesting
     void initialize(Context context, Bundle arguments) {
         int userId = arguments != null ? arguments.getInt(EXTRA_USER_ID, USER_NULL) : USER_NULL;
@@ -472,6 +531,14 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
         mAppCopyingPref = findPreference(KEY_APP_COPYING);
         mGrantAdminPref = findPreference(KEY_GRANT_ADMIN);
 
+        if (showSelectedUserInfoUserDetailsSettings()) {
+            initializeSelectedUserPreference();
+        } else {
+            removePreference(KEY_SELECTED_USER_CATEGORY);
+            // Until showSelectedUserInfoUserDetailsSettings is launched, we need to set the
+            // title of the user details settings screen to the user's name.
+            findPreference(KEY_USER_DETAILS_SETTINGS_SCREEN).setTitle(mUserInfo.name);
+        }
         mGrantAdminPref.setChecked(mUserInfo.isAdmin());
 
         mSwitchUserPref.setVisible(mUserCaps.mUserSwitchingUiEnabled
@@ -657,6 +724,9 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
             }
         } else if ((mUserInfo.flags & UserInfo.FLAG_ADMIN) == 0) {
             mUserManager.setUserAdmin(mUserInfo.id);
+        }
+        if (showSelectedUserInfoUserDetailsSettings()) {
+            setSelectedUserAdminSummary(isSetAdmin);
         }
     }
 

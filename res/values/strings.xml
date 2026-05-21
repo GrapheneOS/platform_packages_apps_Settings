@@ -15762,6 +15762,7 @@
     <string name="user_settings_edit_name_restricted" translatable="false">Modifying user name is not allowed for this user.</string>
     <!-- User settings screen end -->
     <!-- User details settings screen start -->
+    <string name="user_details_settings_title" translatable="false">User details</string>
     <string name="user_details_settings_user_name_description" translatable="false">All users that can have details page.</string>
     <string name="user_details_multi_user_precondition" translatable="false">The device must support multiple users.</string>
     <string name="user_details_self_available_precondition" translatable="false">User details for the current user must be enabled.</string>
