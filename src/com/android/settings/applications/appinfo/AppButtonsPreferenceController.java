@@ -246,8 +246,10 @@ public class AppButtonsPreferenceController extends BasePreferenceController imp
                 mFragment.startActivityForResult(uninstallDaIntent, mRequestRemoveDeviceAdmin);
                 return;
             }
-            if (!showAdminSupportDialogIfRestricted(packageName)
-                    && (mAppEntry.info.flags & ApplicationInfo.FLAG_SYSTEM) != 0) {
+            if (showAdminSupportDialogIfRestricted(packageName)) {
+                return;
+            }
+            if ((mAppEntry.info.flags & ApplicationInfo.FLAG_SYSTEM) != 0) {
                 if (mAppEntry.info.enabled && !isDisabledUntilUsed()) {
                     showDialogInner(ButtonActionDialogFragment.DialogType.DISABLE);
                 } else if (mAppEntry.info.enabled) {
