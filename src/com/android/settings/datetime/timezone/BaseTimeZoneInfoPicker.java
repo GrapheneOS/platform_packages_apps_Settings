@@ -30,8 +30,9 @@ import androidx.annotation.Nullable;
 import com.android.settings.R;
 import com.android.settings.datetime.timezone.model.TimeZoneData;
 
+import android.text.TextUtils;
+
 import java.util.ArrayList;
-import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
@@ -123,17 +124,8 @@ public abstract class BaseTimeZoneInfoPicker extends BaseTimeZonePicker {
         }
 
         private static String createTitle(TimeZoneInfo timeZoneInfo) {
-            String name = timeZoneInfo.getExemplarLocation();
-            if (name == null) {
-                name = timeZoneInfo.getGenericName();
-            }
-            if (name == null && timeZoneInfo.getTimeZone().inDaylightTime(new Date())) {
-                name = timeZoneInfo.getDaylightName();
-            }
-            if (name == null) {
-                name = timeZoneInfo.getStandardName();
-            }
-            if (name == null) {
+            String name = timeZoneInfo.getName();
+            if (TextUtils.isEmpty(name)) {
                 name = String.valueOf(timeZoneInfo.getGmtOffset());
             }
             return name;
@@ -147,18 +139,16 @@ public abstract class BaseTimeZoneInfoPicker extends BaseTimeZonePicker {
         @Override
         public CharSequence getSummary() {
             String name = mTimeZoneInfo.getGenericName();
-            if (name == null) {
-                if (mTimeZoneInfo.getTimeZone().inDaylightTime(new Date())) {
-                    name = mTimeZoneInfo.getDaylightName();
-                } else {
-                    name = mTimeZoneInfo.getStandardName();
-                }
+            if (TextUtils.isEmpty(name)) {
+                name = mTimeZoneInfo.isInDaylightTime() ? mTimeZoneInfo.getDaylightName()
+                        : mTimeZoneInfo.getStandardName();
             }
 
             // Ignore name / GMT offset if the title shows the same information
-            if (name == null || name.equals(mTitle)) {
+            if (TextUtils.isEmpty(name) || name.equals(mTitle)) {
                 CharSequence gmtOffset = mTimeZoneInfo.getGmtOffset();
-                return gmtOffset == null || gmtOffset.toString().equals(mTitle) ? "" : gmtOffset;
+                return TextUtils.isEmpty(gmtOffset) || gmtOffset.toString().equals(mTitle) ? ""
+                        : gmtOffset;
             } else {
                 return SpannableUtil.getResourcesText(mResources,
                         R.string.zone_info_offset_and_name, mTimeZoneInfo.getGmtOffset(), name);

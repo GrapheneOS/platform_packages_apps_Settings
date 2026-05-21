@@ -39,6 +39,7 @@ public class TimeZoneInfo {
     private final String mDaylightName;
     private final String mExemplarLocation;
     private final CharSequence mGmtOffset;
+    private final boolean mIsInDaylightTime;
 
     public TimeZoneInfo(Builder builder) {
         mTimeZone = builder.mTimeZone;
@@ -48,6 +49,7 @@ public class TimeZoneInfo {
         mDaylightName = builder.mDaylightName;
         mExemplarLocation = builder.mExemplarLocation;
         mGmtOffset = builder.mGmtOffset;
+        mIsInDaylightTime = builder.mIsInDaylightTime;
     }
 
     public String getId() {
@@ -78,6 +80,28 @@ public class TimeZoneInfo {
         return mGmtOffset;
     }
 
+    public boolean isInDaylightTime() {
+        return mIsInDaylightTime;
+    }
+
+    /**
+     * Returns the name of this time zone, falling back from exemplar location, to generic name,
+     * to daylight name (if in DST), and finally to standard name. Returns null (or empty) if
+     * no name is available.
+     */
+    public String getName() {
+        if (!TextUtils.isEmpty(mExemplarLocation)) {
+            return mExemplarLocation;
+        }
+        if (!TextUtils.isEmpty(mGenericName)) {
+            return mGenericName;
+        }
+        if (mIsInDaylightTime && !TextUtils.isEmpty(mDaylightName)) {
+            return mDaylightName;
+        }
+        return mStandardName;
+    }
+
     public static class Builder {
         private final TimeZone mTimeZone;
         private String mGenericName;
@@ -85,6 +109,7 @@ public class TimeZoneInfo {
         private String mDaylightName;
         private String mExemplarLocation;
         private CharSequence mGmtOffset;
+        private boolean mIsInDaylightTime;
 
         public Builder(TimeZone timeZone) {
             if (timeZone == null) {
@@ -115,6 +140,11 @@ public class TimeZoneInfo {
 
         public Builder setGmtOffset(CharSequence gmtOffset) {
             mGmtOffset = gmtOffset;
+            return this;
+        }
+
+        public Builder setIsInDaylightTime(boolean isInDaylightTime) {
+            mIsInDaylightTime = isInDaylightTime;
             return this;
         }
 
@@ -166,6 +196,7 @@ public class TimeZoneInfo {
                     .setExemplarLocation(capitalizeForStandaloneDisplay(mLocale,
                             timeZoneNames.getExemplarLocationName(canonicalZoneId)))
                     .setGmtOffset(gmtOffset)
+                    .setIsInDaylightTime(javaTimeZone.inDaylightTime(mNow))
                     .build();
         }
 
@@ -207,6 +238,7 @@ public class TimeZoneInfo {
                 ", mDaylightName='" + mDaylightName + '\'' +
                 ", mExemplarLocation='" + mExemplarLocation + '\'' +
                 ", mGmtOffset=" + mGmtOffset +
+                ", mIsInDaylightTime=" + mIsInDaylightTime +
                 '}';
     }
 

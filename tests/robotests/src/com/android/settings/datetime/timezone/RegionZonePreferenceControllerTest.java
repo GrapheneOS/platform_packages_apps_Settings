@@ -60,4 +60,66 @@ public class RegionZonePreferenceControllerTest {
         assertThat(preference.getSummary().toString()).isEqualTo(expectedSummary);
         assertThat(preference.isEnabled()).isFalse();
     }
+
+    @Test
+    public void getSummary_emptyExemplar_returnsGenericName() {
+        TimeZoneInfo tzInfo = new TimeZoneInfo.Builder(
+                TimeZone.getFrozenTimeZone("America/Los_Angeles"))
+                .setGenericName("Pacific Time")
+                .setStandardName("Pacific Standard Time")
+                .setDaylightName("Pacific Daylight Time")
+                .setGmtOffset("GMT-08:00")
+                .build();
+        RegionZonePreferenceController controller =
+            new RegionZonePreferenceController(mActivity, "test_key");
+        controller.setTimeZoneInfo(tzInfo);
+
+        String expectedSummary = "Pacific Time (GMT-08:00)";
+        assertThat(controller.getSummary().toString()).isEqualTo(expectedSummary);
+    }
+
+    @Test
+    public void getSummary_emptyExemplarAndGeneric_returnsStandardName() {
+        TimeZoneInfo tzInfo = new TimeZoneInfo.Builder(
+                TimeZone.getFrozenTimeZone("America/Los_Angeles"))
+                .setStandardName("Pacific Standard Time")
+                .setGmtOffset("GMT-08:00")
+                .build();
+        RegionZonePreferenceController controller =
+            new RegionZonePreferenceController(mActivity, "test_key");
+        controller.setTimeZoneInfo(tzInfo);
+
+        String expectedSummary = "Pacific Standard Time (GMT-08:00)";
+        assertThat(controller.getSummary().toString()).isEqualTo(expectedSummary);
+    }
+
+    @Test
+    public void getSummary_allNamesEmpty_returnsGmtOffset() {
+        TimeZoneInfo tzInfo = new TimeZoneInfo.Builder(
+                TimeZone.getFrozenTimeZone("America/Los_Angeles"))
+                .setGmtOffset("GMT-08:00")
+                .build();
+        RegionZonePreferenceController controller =
+            new RegionZonePreferenceController(mActivity, "test_key");
+        controller.setTimeZoneInfo(tzInfo);
+
+        assertThat(controller.getSummary().toString()).isEqualTo("GMT-08:00");
+    }
+
+    @Test
+    public void getSummary_emptyExemplarAndGenericName_isInDaylightTime_returnsDaylightName() {
+        TimeZoneInfo tzInfo = new TimeZoneInfo.Builder(
+                TimeZone.getFrozenTimeZone("America/Los_Angeles"))
+                .setDaylightName("Pacific Daylight Time")
+                .setStandardName("Pacific Standard Time")
+                .setGmtOffset("GMT-08:00")
+                .setIsInDaylightTime(true)
+                .build();
+        RegionZonePreferenceController controller =
+                new RegionZonePreferenceController(mActivity, "test_key");
+        controller.setTimeZoneInfo(tzInfo);
+
+        String expectedSummary = "Pacific Daylight Time (GMT-08:00)";
+        assertThat(controller.getSummary().toString()).isEqualTo(expectedSummary);
+    }
 }
