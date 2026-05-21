@@ -18,6 +18,7 @@ package com.android.settings.appfunctions
 
 import android.app.KeyguardManager
 import android.app.appfunctions.AppFunctionException
+import android.app.appfunctions.AppFunctionException.ERROR_CANCELLED
 import android.app.appfunctions.AppFunctionException.ERROR_DENIED
 import android.app.appfunctions.AppFunctionException.ERROR_FUNCTION_NOT_FOUND
 import android.app.appfunctions.AppFunctionException.ERROR_SYSTEM_ERROR
@@ -32,6 +33,7 @@ import android.os.CancellationSignal
 import android.os.OutcomeReceiver
 import android.os.SystemClock
 import android.os.Trace
+import android.provider.Settings
 import android.util.Log
 import androidx.annotation.Keep
 import com.android.settings.appfunctions.executors.AndroidApiStateMetadataProviderExecutor
@@ -47,11 +49,18 @@ import com.android.settings.metrics.toMetricsId
 import com.android.settings.utils.getLocale
 import com.android.settingslib.metadata.AppFunctionMetricsLoggerInterface
 import java.util.Locale
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.TimeoutCancellationException
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withTimeout
 
 /**
  * An abstract [AppFunctionService] that provides device state information.
@@ -67,6 +76,15 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
         private set
 
     private val backgroundScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+
+    private val executionMutex = Mutex()
+    open val executionTimeoutMs: Long
+        get() =
+            Settings.Global.getLong(
+                applicationContext.contentResolver,
+                SETTING_EXECUTION_TIMEOUT_MS,
+                DEFAULT_EXECUTION_TIMEOUT_MS,
+            )
 
     open val deviceStateProviderExecutors: List<DeviceStateExecutor> by lazy {
         listOf(
@@ -180,6 +198,11 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
             )
         }
 
+        // Use NonCancellable to ensure that once execution starts, it runs to completion
+        // even if the service is stopped or its parent scope is cancelled. This guarantees
+        // we always release the mutex, log metrics, and invoke the callback (preventing client
+        // hangs). Inside, we use a cancellable coroutineScope to still support client-triggered
+        // cancellation (via cancellationSignal) and timeouts (via withTimeout).
         backgroundScope.launch(NonCancellable) {
             Trace.beginAsyncSection("DeviceStateAppFunction ${request.functionIdentifier}", 0)
             Log.d(TAG, "device state app function ${request.functionIdentifier} called.")
@@ -200,26 +223,58 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                 return@launch
             }
             try {
-                val startMs = SystemClock.elapsedRealtime()
+                coroutineScope {
+                    val currentJob = coroutineContext[Job]
+                    cancellationSignal.setOnCancelListener { currentJob?.cancel() }
 
-                val responseData =
-                    aggregators[appFunctionType]!!.aggregate(
-                        appFunctionType,
-                        request.parameters,
-                        applicationContext.getLocale().toString(),
-                    )
-                val response = buildResponse(responseData)
+                    withTimeout(executionTimeoutMs) {
+                        executionMutex.withLock {
+                            if (cancellationSignal.isCanceled) {
+                                throw CancellationException()
+                            }
 
-                val executeDurationMs = SystemClock.elapsedRealtime() - startMs
-                Log.d(TAG, "app function ${request.functionIdentifier} fulfilled.")
+                            val startMs = SystemClock.elapsedRealtime()
 
-                metricsLogger.logAppFunction(
-                    appFunctionType.toMetricsId(),
+                            val responseData =
+                                aggregators[appFunctionType]!!.aggregate(
+                                    appFunctionType,
+                                    request.parameters,
+                                    applicationContext.getLocale().toString(),
+                                )
+
+                            val response = buildResponse(responseData)
+                            callback.onResult(response)
+
+                            val executeDurationMs = SystemClock.elapsedRealtime() - startMs
+                            Log.d(TAG, "app function ${request.functionIdentifier} fulfilled.")
+
+                            metricsLogger.logAppFunction(
+                                appFunctionType.toMetricsId(),
+                                callingPackage,
+                                executeDurationMs,
+                                applicationContext,
+                            )
+                        }
+                    }
+                }
+            } catch (e: TimeoutCancellationException) {
+                metricsLogger.logAppFunctionError(
                     callingPackage,
-                    executeDurationMs,
+                    ERROR_SYSTEM_ERROR,
                     applicationContext,
+                    appFunctionType.toMetricsId(),
                 )
-                callback.onResult(response)
+                Log.e(TAG, "device state app function ${request.functionIdentifier} timed out.")
+                callback.onError(AppFunctionException(ERROR_SYSTEM_ERROR, "Request timed out"))
+            } catch (e: CancellationException) {
+                metricsLogger.logAppFunctionError(
+                    callingPackage,
+                    ERROR_CANCELLED,
+                    applicationContext,
+                    appFunctionType.toMetricsId(),
+                )
+                Log.d(TAG, "device state app function ${request.functionIdentifier} cancelled.")
+                callback.onError(AppFunctionException(ERROR_CANCELLED, "Request cancelled"))
             } catch (e: Exception) {
                 // TODO(b/491141423): granular exceptions handle
                 metricsLogger.logAppFunctionError(
@@ -272,5 +327,9 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
 
     companion object {
         private const val TAG = "AbstractDeviceStateAppFunctionService"
+        private const val ERROR_MESSAGE_SERVICE_BUSY = "Service busy"
+        private const val DEFAULT_EXECUTION_TIMEOUT_MS = 30000L
+        private const val SETTING_EXECUTION_TIMEOUT_MS =
+            "com.android.settings.APP_FUNCTION_EXECUTION_TIMEOUT_MS"
     }
 }
