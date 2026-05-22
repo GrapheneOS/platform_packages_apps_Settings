@@ -18,6 +18,10 @@ package com.android.settings.accessibility.textreading.ui
 
 import android.Manifest
 import android.app.Activity
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
 import androidx.fragment.app.testing.EmptyFragmentActivity
 import androidx.preference.PreferenceManager
 import androidx.preference.PreferenceScreen
@@ -25,6 +29,7 @@ import androidx.test.ext.junit.rules.ActivityScenarioRule
 import com.android.internal.accessibility.AccessibilityShortcutController.FONT_SIZE_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityQuickSettingUtils
+import com.android.settings.accessibility.Flags.FLAG_REDUNDANT_FONT_SIZE_TOOLTIP_FIX
 import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoint
 import com.android.settings.accessibility.TooltipSliderPreference
 import com.android.settings.accessibility.textreading.data.FontSizeDataStore
@@ -50,6 +55,9 @@ class FontSizePreferenceTest {
     @get:Rule
     val activityScenario: ActivityScenarioRule<EmptyFragmentActivity> =
         ActivityScenarioRule(EmptyFragmentActivity::class.java)
+
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     @EntryPoint private val entryPoint = EntryPoint.DISPLAY_SETTINGS
 
     private lateinit var context: Activity
@@ -222,5 +230,27 @@ class FontSizePreferenceTest {
 
         val shadowApplication: ShadowApplication = shadowOf(context.application)
         assertThat(shadowApplication.latestPopupWindow).isNull()
+    }
+
+    @Test
+    @EnableFlags(FLAG_REDUNDANT_FONT_SIZE_TOOLTIP_FIX)
+    fun verifyChangeFontSize_flagOnAndQsTileAdded_dontShowTooltip() {
+        Settings.Secure.putString(context.contentResolver, Settings.Secure.QS_TILES, "font_scaling")
+
+        verifyFontSizePreviewDataChangesWhenSliderValueIsChanged()
+
+        val shadowApplication: ShadowApplication = shadowOf(context.application)
+        assertThat(shadowApplication.latestPopupWindow).isNull()
+    }
+
+    @Test
+    @DisableFlags(FLAG_REDUNDANT_FONT_SIZE_TOOLTIP_FIX)
+    fun verifyChangeFontSize_flagOffAndQsTileAdded_showTooltip() {
+        Settings.Secure.putString(context.contentResolver, Settings.Secure.QS_TILES, "font_scaling")
+
+        verifyFontSizePreviewDataChangesWhenSliderValueIsChanged()
+
+        val shadowApplication: ShadowApplication = shadowOf(context.application)
+        assertThat(shadowApplication.latestPopupWindow).isNotNull()
     }
 }
