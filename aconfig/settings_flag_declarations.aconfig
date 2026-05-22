@@ -103,3 +103,13 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+    name: "face_settings_crash_fix"
+    namespace: "biometrics_framework"
+    description: "Feature flag for fixing NullPointerException in face settings attention preference when Identity Check is enabled."
+    bug: "468821495"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
