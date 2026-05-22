@@ -235,6 +235,8 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                                 (dialog, which) -> invokeCancelCallback());
 
         if (attemptsRemaining == 0) {
+            // Zero attempts remaining isn't a real use case for a dialog, the device will have
+            // locked.
             builder.setMessage(dialogMessageResource);
         } else {
             builder.setMessage(

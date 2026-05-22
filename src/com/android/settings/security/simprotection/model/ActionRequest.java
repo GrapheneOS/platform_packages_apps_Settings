@@ -16,6 +16,8 @@
 
 package com.android.settings.security.simprotection.model;
 
+import static com.google.common.base.Preconditions.checkArgument;
+
 import androidx.annotation.NonNull;
 
 /**
@@ -48,6 +50,8 @@ public abstract sealed class ActionRequest {
          * @param attemptsRemaining The number of attempts remaining before SIM lock.
          */
         public ShowIncorrectPinDialog(int attemptsRemaining) {
+            checkArgument(attemptsRemaining >= 1, "0 attempts remaining, can't show dialog");
+
             this.mAttemptsRemaining = attemptsRemaining;
         }
 
