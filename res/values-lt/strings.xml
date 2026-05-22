@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Pašalinti susiejimą"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Atjungti programą?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Programa „<xliff:g id="APP_NAME">%1$s</xliff:g>“ nebeprisijungs prie „<xliff:g id="DEVICE_NAME">%2$s</xliff:g>“"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Eksperiment. funkc. Gerina garso kokybę."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Palaikomas garso įrašų bendrinimas, „Auracast“ ir mažos delsos žaidimai"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Akumuliatorius"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Akumuliatorius, įkraunama"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Įjunkite „<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“ susiejimo režimą ir bandykite prisijungti dar kartą.\n\nJei šio įrenginio nėra netoliese, nieko daryti nereikia."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Perkelti ekraną nepertraukiamai judinant pelę"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Perkelti ekraną paliekant pelę ekrano centre"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Perkelti ekraną pelei pasiekus ekrano kraštus"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Perkelti ekraną nepertraukiamai judinant pelę, kai naudojamas viso ekrano didinimas"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Perkelti ekraną paliekant pelę ekrano centre, kai naudojamas viso ekrano didinimas"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Perkelti ekraną pelei pasiekus ekrano kraštus, kai naudojamas viso ekrano didinimas"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Vedamo teksto atitikimas"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Didintuvas automatiškai atitinka vedamą tekstą"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Rodyti klaviatūra suaktyvintą elementą"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Ištrinti"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Pervardyti"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Ištrinti"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Ištrinti „<xliff:g id="MODE">%1$s</xliff:g>“?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Redaguoti"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Tvarkaraščiai"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Tvarkaraštis"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ne dabar"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Sužinokite daugiau apie išplėstinę atminties apsaugą."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"„Android“ OS patvirtinimas"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Patikrinkite įrenginio versijos saugą"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"patvirtinimas, skaidrumas, dvejetainė programa"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Atliekant „Android“ OS patvirtinimą patikrinama, ar įrenginyje veikia oficiali ir saugi „Android“ versija.\n\nJei norite užtikrinti papildomą saugą, galite naudoti patikimą antrą įrenginį, kad atliktumėte nepriklausomą patvirtinimą."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nėra jokios informacijos."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"„Play Protect“ sertifikatas"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikuota"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nesertifikuota"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Šis įrenginys išlaikė „Android“ suderinamumo testavimą ir jame galima saugiai vykdyti programas iš „Google“ ir „Google Play“ parduotuvės."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Šis įrenginys neatitiko „Android“ suderinamumo bandymo ir gali būti nesaugus."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Versijos paplitimas"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plačiai platinama"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Nedažna"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ši versija šiuo metu įdiegta daugelyje „Android“ įrenginių. Plačiai platinamos versijos yra patvirtintos ir mažiau tikėtina, kad jos bus sugadintos."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Šis versijos numeris randamas tik nedaug tokio paties tipo įrenginių kaip jūsų įrenginys. Neįprastos versijos dažniausiai būna nesaugios. Atnaujinus įrenginį ši problema gali būti išspręsta."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Paleidyklė"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Užrakinta"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Atrakinta"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Kai paleidyklė užrakinta, šiame įrenginyje galima įdiegti tik oficialias, patvirtintas „Android“ versijas."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Kai paleidyklė atrakinta, šiame įrenginyje galima įdiegti neoficialių ir potencialiai pavojingų versijų. Jei norite užrakinti paleidyklę, vadovaukitės įrenginio gamintojo instrukcijomis."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Patvirtinimas naudojant kitą įrenginį"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Patvirtinto operacinės sistemos paleidimo maiša"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Galite dar kartą patikrinti, ar „Android“ versija yra autentiška, naudodami patikimą antrą įrenginį."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Ko reikia"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Kitas įrenginys su naršykle"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Naudokite kompiuterį, planšetę arba telefoną, kuriais pasitikite."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Patvirtinimo procesas baigtas"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Palyginkite toliau pateiktą įrenginio informaciją su informacija kitame įrenginyje, kad įsitikintumėte, jog ji atitinka."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Jei informacija abiejuose įrenginiuose nesutampa, šiame įrenginyje gali būti naudojama nesaugi „Android“ versija, kelianti saugos pavojų."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Klaida"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Nepavyko sugeneruoti patvirtinimo sertifikato."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Nepavyko patvirtinti patvirtinimo sertifikato."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Nepavyko gauti informacijos iš tinklo. Patikrinkite interneto ryšį ir bandykite dar kartą."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Serveris pateikė netikėtą atsaką. Vėliau bandykite dar kartą."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Nepavyko gauti šio įrenginio patvirtinto operacinės sistemos paleidimo maišos. Susisiekite su įrenginio gamintoju, kad gautumėte pagalbos."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šį darbo profilį tvarko:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Tvarkoma naudojant „<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>“"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atidaryti pagal numatyt. nustatymus"</string>
@@ -6185,12 +6194,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Kiekviena parduotuvė skirtingai vertina turinį. Programos įvertinimas gali skirtis skirtingose parduotuvėse."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtruokite programas pagal turinio įvertinimus"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Programų apribojimai"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Pavadinimas"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Neseniai įdiegta"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Leisti programą"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Užblokuota"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Žiniatinklio turinio filtrai"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Svetainių filtrai, blokuojamos svetainės, naršyklės filtrai, blokuoti nepadoraus turinio svetaines, filtruoti svetaines, blokuoti paieškos rezultatus, filtruoti nepadoraus turinio paieškos rezultatus, turinio apribojimai"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Svetainės"</string>
@@ -6339,8 +6352,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Leisti programai aptikti žmogaus sąsajos įrenginius (angl. „Human Interface Devices“, HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Jei leisite prieigą, kenkėjiškos programos gali perprogramuoti HID, kad pažeistų jūsų sistemą. Pavyzdžiui, programos gali imituoti klaviatūros ar pelės įvestis, kad galėtų valdyti sistemą, kai ji nėra atidaryta. Suteikdami prieigą įsitikinkite, kad pasitikite programomis."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"slėpti, žmogus, prieiga, įrenginys"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Tvarkyti išorinių įrenginių tinkinimą"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Leisti programai tinkinti išorinį įrenginį"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Šis leidimas leidžia programai tinkinti išorinių įrenginių pagrindines ir mygtukų funkcijas."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klaviatūra, pelė, išorinis įrenginys, tinkinimas"</string>
 </resources>

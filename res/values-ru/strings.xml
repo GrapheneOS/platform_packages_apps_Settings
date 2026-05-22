@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Удалить связь"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Отключить приложение?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Приложение \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" будет отключено от устройства <xliff:g id="DEVICE_NAME">%2$s</xliff:g>."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Улучш. качества звука (экспериментальн.)"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Поддержка передачи аудио, Auracast и игр с низкой задержкой"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Батарея"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Батарея, идет зарядка"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Переведите устройство \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" в режим подключения и повторите попытку.\n\nЕсли этого устройства поблизости нет, никаких действий не требуется."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Непрерывно перемещать экран при движении курсора"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Перемещать экран, оставляя курсор в центре"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Перемещать экран, когда курсор касается его краев"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"В режиме увеличения непрерывно перемещать экран при движении указателя"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"В режиме увеличения перемещать экран, оставляя указатель в центре"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"В режиме увеличения перемещать экран, когда указатель касается его краев"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Отслеживать ввод текста"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Перемещать лупу по мере ввода текста"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Следовать за элементами, выбранными с клавиатуры"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Удалить"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Переименовать"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Удалить"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Удалить режим \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Изменить"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Расписания"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Расписание"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Не сейчас"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Подробнее о расширенной защите памяти…"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Проверка ОС Android"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Проверьте, насколько безопасна сборка вашего устройства"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"проверка, прозрачность, исполняемый файл"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Проверка ОС Android помогает убедиться, что на устройстве установлена официальная и безопасная версия Android.\n\nДля дополнительной защиты вы можете использовать второе устройство, чтобы выполнить независимую проверку."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Нет информации."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификация Play Защиты"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертифицировано"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не сертифицировано"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Это устройство прошло проверку на совместимость с Android. На нем можно безопасно запускать приложения от Google и из Google Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Это устройство не прошло проверку на совместимость с Android и может быть небезопасным."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Распространенность сборки"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко распространенная"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Редкая"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Эта сборка установлена на многих устройствах Android. Широко распространенные сборки проверены, и их сложнее подделать."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Эта сборка установлена только на небольшом количестве устройств того же типа, что и ваше. Редкие сборки с большей вероятностью небезопасны. Возможно, проблема исчезнет после обновления устройства."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Загрузчик операционной системы"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заблокирован"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Разблокирован"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Когда загрузчик операционной системы заблокирован, на устройство можно устанавливать только официальные проверенные сборки Android."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Пока загрузчик операционной системы разблокирован, на устройство можно устанавливать неофициальные и потенциально опасные сборки. Чтобы заблокировать загрузчик, следуйте инструкциям от производителя устройства."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Подтверждение на другом устройстве"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш проверки при запуске"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Чтобы проверить, является ли ваша версия Android подлинной, используйте второе устройство."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Что вам понадобится"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Другое устройство с браузером"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Используйте компьютер, планшет или телефон, которому вы доверяете."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Проверка завершена"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Сравните сведения ниже с информацией на другом устройстве."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Если данные на устройствах не совпадают, возможно используется небезопасная версия Android."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Ошибка"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Не удалось сгенерировать сертификат подтверждения."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Не удалось проверить сертификат подтверждения."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Не удалось получить информацию из сети. Проверьте подключение к интернету и повторите попытку."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Неожиданный ответ сервера. Повторите попытку позже."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Не удалось получить хеш проверки при запуске этого устройства. Обратитесь за помощью к производителю."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Профилем управляет:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управляется приложением \"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>\""</string>
     <string name="launch_by_default" msgid="892824422067985734">"Открывать по умолчанию"</string>
@@ -6184,12 +6193,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Рейтинг приложения может различаться в зависимости от магазина"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Фильтруйте приложения по возрастным ограничениям."</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничения для приложений"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Название"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Недавно установленные"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Одобрить"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Заблокировано"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фильтры веб-контента"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фильтры сайтов, заблокировать сайты, фильтры браузера, заблокировать сайты для взрослых, отфильтровать сайты, заблокировать результаты поиска, отфильтровать результаты поиска для взрослых, ограничения на контент"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Сайты"</string>
@@ -6338,8 +6351,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Разрешить приложению обнаруживать HID-устройства"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Если вы предоставите доступ к HID-устройствам, вредоносные приложения смогут перепрограммировать их и поставить под угрозу безопасность вашей системы. Например, приложения могут имитировать ввод с клавиатуры или мыши, чтобы управлять системой, когда она закрыта. Предоставляйте доступ только тем приложениям, которым доверяете."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, человек, доступ, устройство"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Управление настройками периферии"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Разрешить приложению настраивать периферийное устройство"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Это разрешение позволяет приложению настраивать функции клавиш и кнопок периферийных устройств"</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"клавиатура, мышь, периферийное устройство, настройка"</string>
 </resources>

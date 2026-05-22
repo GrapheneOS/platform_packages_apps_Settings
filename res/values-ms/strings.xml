@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Keluarkan kaitan"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Putuskan Sambungan Apl?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Apl <xliff:g id="APP_NAME">%1$s</xliff:g> tidak lagi dapat disambungkan kepada <xliff:g id="DEVICE_NAME">%2$s</xliff:g> anda"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Eksperimen. Tingkatkan kualiti audio."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Sokongan untuk perkongsian audio, Auracast dan permainan kependaman rendah"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Bateri"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Bateri, pengecasan"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Letakkan <xliff:g id="DEVICE_NAME">%1$s</xliff:g> dalam mod penggandingan dan cuba sambung semula.\n\nJika peranti ini tidak berada berdekatan, anda tidak perlu melakukan apa-apa."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Gerakkan skrin secara berterusan semasa tetikus digerakkan"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Gerakkan skrin sambil membiarkan tetikus di tengah-tengah skrin"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Gerakkan skrin apabila tetikus menyentuh sisi skrin"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Gerakkan skrin secara berterusan semasa tetikus digerakkan apabila menggunakan pembesaran skrin penuh"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Gerakkan skrin sambil membiarkan tetikus di tengah-tengah skrin apabila menggunakan pembesaran skrin penuh"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Gerakkan skrin apabila tetikus menyentuh sisi skrin apabila menggunakan pembesaran skrin penuh"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Ikut penaipan"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Kanta pembesar mengikut teks semasa anda menaip"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Ikut fokus papan kekunci"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Padam"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Namakan semula"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Padam"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Padamkan \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Edit"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Jadual"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Jadual"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Bukan sekarang"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Ketahui lebih lanjut tentang perlindungan memori Lanjutan."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Pengesahan Android OS"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Semak keselamatan binaan peranti anda"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"pengesahan, ketelusan, perduaan"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Pengesahan Android OS menyemak bahawa peranti anda menjalankan versi Android yang rasmi dan selamat.\n\nUntuk keselamatan tambahan, anda boleh menggunakan peranti kedua yang dipercayai untuk melakukan pengesahan bebas."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Tiada maklumat yang tersedia."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"pensijilan Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Diperakui"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Tidak diperakui"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Peranti ini lulus ujian keserasian Android dan boleh menjalankan apl daripada Google dan Play Store dengan selamat."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Peranti ini tidak lulus ujian keserasian Android dan mungkin tidak selamat."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Bina kelaziman"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Diedarkan secara meluas"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Luar biasa"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Binaan ini dipasang pada sejumlah besar peranti Android pada masa ini. Binaan yang diedarkan secara meluas disahkan dan kurang berkemungkinan untuk diganggu."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Binaan ini hanya ditemukan pada sebilangan kecil peranti dengan jenis yang sama seperti peranti anda. Binaan yang luar biasa lebih berkemungkinan tidak selamat. Pengemaskinian peranti anda mungkin menyelesaikan masalah ini."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Pemuat but"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Dikunci"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Tidak berkunci"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Semasa pemuat but dikunci, hanya binaan Android rasmi yang disahkan boleh dipasang pada peranti ini."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Semasa pemuat but tidak berkunci, binaan tidak rasmi dan berkemungkinan berbahaya boleh dipasang pada peranti ini. Untuk mengunci pemuat but, ikut arahan daripada pengilang peranti."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Sahkan dengan peranti yang lain"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Cincangan but disahkan"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Anda boleh menyemak semula sama ada versi Android anda adalah asli atau tidak dengan menggunakan peranti kedua yang dipercayai."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Perkara yang anda perlukan"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Peranti lain dengan penyemak imbas"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Gunakan komputer, tablet atau telefon yang anda percayai."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Pengesahan selesai"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Bandingkan maklumat peranti di bawah dengan maklumat pada peranti anda yang lain untuk memastikan maklumat tersebut sepadan."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Jika maklumat pada kedua-dua peranti tidak sepadan, peranti ini mungkin menggunakan versi Android yang tidak selamat dengan risiko keselamatan."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Ralat"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Gagal menjana sijil pengakusaksian."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Gagal mengesahkan sijil pengakusaksian."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Gagal mengambil maklumat daripada rangkaian. Semak sambungan Internet anda, kemudian cuba lagi."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Pelayan mengembalikan respons tidak dijangka. Cuba lagi nanti."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Gagal mendapatkan cincangan but disahkan untuk peranti ini. Hubungi pengilang peranti untuk mendapatkan bantuan."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Profil kerja ini diurus oleh:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Diurus oleh <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Buka secara lalai"</string>
@@ -4682,14 +4691,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Benarkan apl ini membaca, mengubah suai dan memadamkan semula fail pada peranti ini atau mana-mana unit storan yang disambungkan. Jika dibenarkan, apl dapat mengakses fail tanpa pengetahuan anda secara jelas."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Boleh mengakses semua fail"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automasi skrin"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> boleh melihat dan berinteraksi dengan kandungan skrin apl yang telah anda benarkan untuk membantu anda menyelesaikan tugasan."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apl yang anda pilih &lt;strong&gt;Sentiasa Benarkan&lt;/strong&gt; dalam kebenaran dipaparkan di sini. Apl yang anda benarkan &lt;strong&gt;Pada masa ini sahaja&lt;/strong&gt; atau tidak benarkan tidak dipaparkan."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"Apabila anda mengalih keluar apl pada skrin ini, <xliff:g id="ID_1">%1$s</xliff:g> mungkin masih dapat berinteraksi dengan apl yang disambungkan kepada <xliff:g id="ID_2">%1$s</xliff:g> melalui cara lain."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> mungkin masih dapat berinteraksi dengan apl yang disambungkan kepada <xliff:g id="ID_2">%1$s</xliff:g> melalui cara lain, walaupun anda tidak membenarkan automasi skrin."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"Benarkan apl melihat dan berinteraksi dengan kandungan skrin untuk membantu anda menyelesaikan tugasan"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Tanya setiap kali"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Sentiasa benarkan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Jangan benarkan"</string>
@@ -4700,8 +4706,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Semua apl dialih keluar"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Tetapan Assistant"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Lagi pilihan"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"Kosongkan senarai apl"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Sentiasa dibenarkan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Tidak dibenarkan"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Mengautomasikan <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
@@ -4871,8 +4876,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Dikemas kini sebentar tadi"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Lihat butiran"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Penjimat Data"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"Data Wi-Fi bermeter tanpa had"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Data latar belakang dimatikan"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Hidup"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Mati"</string>
@@ -6186,6 +6190,12 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Dipasang baru-baru ini"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Benarkan apl"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Disekat"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Penapis kandungan web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Penapis laman web, Sekat laman, Penapis penyemak imbas, Sekat laman eksplisit, Tapis laman, Sekat hasil carian, Tapis hasil carian eksplisit, sekatan kandungan"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Laman web"</string>
@@ -6334,8 +6344,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Benarkan apl menemukan peranti antara muka manusia (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Jika anda membenarkan akses, apl hasad boleh mengatur cara semula HID anda untuk menjejaskan sistem anda. Sebagai contoh, apl boleh mensimulasikan input papan kekunci atau tetikus anda untuk mengawal sistem anda apabila sistem tidak dibuka. Pastikan anda mempercayai apl apabila membenarkan akses."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, manusia, akses, peranti"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Urus penyesuaian persisian"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Benarkan apl menyesuaikan persisian"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Kebenaran ini membolehkan apl menyesuaikan kefungsian kekunci dan butang persisian."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"papan kekunci, tetikus, persisian, penyesuaian"</string>
 </resources>

@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Hủy liên kết"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Ngắt kết nối ứng dụng?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Ứng dụng <xliff:g id="APP_NAME">%1$s</xliff:g> sẽ không kết nối với <xliff:g id="DEVICE_NAME">%2$s</xliff:g> nữa"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Thử nghiệm. Tăng chất lượng âm thanh."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Hỗ trợ tính năng chia sẻ âm thanh, Auracast và chơi game với độ trễ thấp"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Pin"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Pin, đang sạc"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Hãy đặt <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ở chế độ ghép nối rồi thử kết nối lại.\n\nNếu thiết bị này không ở gần, bạn không cần làm gì cả."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Di chuyển màn hình liên tục khi chuột di chuyển"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Di chuyển màn hình trong khi giữ chuột ở giữa màn hình"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Di chuyển màn hình khi chuột chạm vào các cạnh màn hình"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Di chuyển màn hình liên tục theo chuyển động của chuột khi sử dụng chế độ phóng to toàn màn hình"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Vừa di chuyển màn hình vừa giữ chuột ở giữa màn hình khi dùng chế độ phóng to toàn màn hình"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Di chuyển màn hình khi chuột chạm vào các cạnh màn hình trong lúc dùng chế độ phóng to toàn màn hình"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Di chuyển theo khi nhập"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Kính lúp di chuyển theo văn bản khi bạn nhập"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Theo sau tiêu điểm bàn phím"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Xóa"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Đổi tên"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Xoá"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Xoá \"<xliff:g id="MODE">%1$s</xliff:g>\"?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Chỉnh sửa"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Lịch biểu"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Lịch biểu"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Để sau"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Tìm hiểu thêm về chế độ Bảo vệ bộ nhớ nâng cao."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Xác minh hệ điều hành Android"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Kiểm tra mức độ bảo mật của bản dựng thiết bị"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"xác minh, tính minh bạch, nhị phân"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Tính năng xác minh hệ điều hành Android sẽ kiểm tra để đảm bảo rằng thiết bị của bạn đang chạy một phiên bản Android chính thức và an toàn.\n\nĐể tăng cường bảo mật, bạn có thể dùng thiết bị thứ hai đáng tin cậy để thực hiện quy trình xác minh độc lập."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Không có thông tin."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Chứng nhận Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Đã được chứng nhận"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Chưa được chứng nhận"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Thiết bị này đã vượt qua bài kiểm tra khả năng tương thích với Android, đồng thời có thể chạy các ứng dụng của Google và Cửa hàng Play một cách an toàn."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Thiết bị này chưa vượt qua quy trình kiểm tra khả năng tương thích với Android và có thể không an toàn."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Mức độ phổ biến của bản dựng"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Được phân phối rộng rãi"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Không phổ biến"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Bản dựng này hiện được cài đặt trên một số lượng lớn thiết bị Android. Các bản dựng được phân phối rộng rãi sẽ được xác minh và ít có khả năng bị giả mạo hơn."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Bản dựng này chỉ có trên một số ít thiết bị cùng loại với thiết bị của bạn. Các bản dựng không phổ biến có nhiều khả năng không an toàn. Việc cập nhật thiết bị có thể khắc phục vấn đề này."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Trình tải khởi động"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Đã khoá"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Đã mở khoá"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Khi trình tải khởi động bị khoá, chỉ những bản dựng Android chính thức đã được xác minh mới có thể được cài đặt trên thiết bị này."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Khi trình tải khởi động được mở khoá, các bản dựng không chính thức và có khả năng gây nguy hiểm có thể được cài đặt trên thiết bị này. Để khoá trình tải khởi động, hãy làm theo hướng dẫn của nhà sản xuất thiết bị."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Xác minh bằng một thiết bị khác"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hàm băm của tính năng Xác minh quy trình khởi động"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Bạn có thể sử dụng một thiết bị thứ hai đáng tin cậy để kiểm tra xem phiên bản Android bạn đang dùng có phải là phiên bản chính hãng hay không."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Bạn cần có"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Một thiết bị khác có trình duyệt"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Dùng máy tính, máy tính bảng hoặc điện thoại mà bạn tin tưởng."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Hoàn tất việc xác minh"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"So sánh thông tin thiết bị bên dưới với thông tin trên thiết bị kia của bạn để đảm bảo chúng khớp nhau."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Nếu thông tin trên cả hai thiết bị không khớp, thì có thể thiết bị này đang sử dụng một phiên bản Android không an toàn và có rủi ro về bảo mật."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Lỗi"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Không tạo được chứng chỉ chứng thực."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Không xác thực được chứng chỉ chứng thực."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Không tìm nạp được thông tin từ mạng. Hãy kiểm tra kết nối Internet rồi thử lại."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Máy chủ đã trả về một phản hồi không mong muốn. Hãy thử lại sau."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Không lấy được hàm băm của tính năng xác minh quy trình khởi động cho thiết bị này. Hãy liên hệ với nhà sản xuất thiết bị để được trợ giúp."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Hồ sơ công việc này được quản lý bằng:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Quản lý bởi <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Mở theo mặc định"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Mỗi cửa hàng sẽ đánh giá nội dung theo cách khác nhau. Điểm xếp hạng của một ứng dụng có thể khác nhau giữa các cửa hàng."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Lọc ứng dụng theo mức phân loại nội dung"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Giới hạn sử dụng ứng dụng"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Tên"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Mới cài đặt gần đây"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Cho phép ứng dụng"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bị chặn"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Bộ lọc nội dung trên web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Bộ lọc trang web, Chặn trang web, Bộ lọc trình duyệt, Chặn trang web có nội dung phản cảm, Lọc trang web, Chặn kết quả tìm kiếm, Lọc kết quả tìm kiếm có nội dung phản cảm, giới hạn nội dung"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Trang web"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Cho phép ứng dụng khám phá các thiết bị có giao diện người dùng (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Nếu bạn cho phép truy cập, các ứng dụng độc hại có thể lập trình lại thiết bị có giao diện người dùng (HID) để xâm phạm hệ thống của bạn. Ví dụ: các ứng dụng có thể mô phỏng thao tác nhập bằng bàn phím hoặc chuột để điều khiển hệ thống khi hệ thống không mở. Hãy đảm bảo bạn tin tưởng các ứng dụng khi cấp quyền truy cập."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, người dùng, truy cập, thiết bị"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Quản lý chế độ tuỳ chỉnh thiết bị ngoại vi"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Cho phép ứng dụng tuỳ chỉnh thiết bị ngoại vi"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"Quyền này cho phép ứng dụng tuỳ chỉnh chức năng của phím và nút trên thiết bị ngoại vi."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"bàn phím, chuột, thiết bị ngoại vi, tuỳ chỉnh"</string>
 </resources>

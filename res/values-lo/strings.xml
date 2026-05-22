@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"ລຶບການເຊື່ອມໂຍງ"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ຕັດການເຊື່ອມຕໍ່ແອັບບໍ?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"ແອັບ <xliff:g id="APP_NAME">%1$s</xliff:g> ຈະບໍ່ເຊື່ອມຕໍ່ຫາ <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ຂອງທ່ານອີກຕໍ່ໄປ"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ທົດລອງ. ປັບປຸງຄຸນນະພາບສຽງ."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"ຮອງຮັບການແບ່ງປັນສຽງ, Auracast ແລະ ການຫຼິ້ນເກມທີ່ມີເວລາໃນການຕອບສະໜອງຕ່ຳ"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"ແບັດເຕີຣີ"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"ແບັດເຕີຣີ, ກຳລັງສາກ"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"ຕັ້ງຄ່າ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ໃຫ້ຢູ່ໃນໂໝດການຈັບຄູ່ ແລ້ວລອງເຊື່ອມຕໍ່ອີກຄັ້ງ.\n\nຫາກອຸປະກອນນີ້ບໍ່ຢູ່ໃກ້ຄຽງ, ທ່ານບໍ່ຈຳເປັນຕ້ອງດຳເນີນການໃດໆ."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"ຍ້າຍໜ້າຈໍໄດ້ຢ່າງຕໍ່ເນື່ອງໃນເວລາເລື່ອນເມົ້າ"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"ຍ້າຍໜ້າຈໍໂດຍຮັກສາເມົ້າໄວ້ຢູ່ເຄິ່ງກາງໜ້າຈໍ"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"ຍ້າຍໜ້າຈໍເມື່ອເມົ້າສຳຜັດຂອບໜ້າຈໍ"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"ເລື່ອນໜ້າຈໍຢ່າງຕໍ່ເນື່ອງຕາມການເຄື່ອນໄຫວຂອງເມົ້າເມື່ອໃຊ້ການຂະຫຍາຍແບບເຕັມຈໍ"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"ເລື່ອນໜ້າຈໍໂດຍໃຫ້ເມົ້າຢູ່ເຄິ່ງກາງໜ້າຈໍເມື່ອໃຊ້ການຂະຫຍາຍແບບເຕັມຈໍ"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"ເລື່ອນໜ້າຈໍເມື່ອເມົ້າສຳຜັດຂອບໜ້າຈໍເມື່ອໃຊ້ການຂະຫຍາຍແບບເຕັມຈໍ"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ຕິດຕາມການພິມ"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"ແວ່ນຂະຫຍາຍຈະຕິດຕາມຂໍ້ຄວາມໃນເວລາທີ່ທ່ານພິມ"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"ຕາມໂຟກັສຂອງແປ້ນພິມ"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"ລຶບ"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"ປ່ຽນຊື່"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"ລຶບ"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"ລຶບ \"<xliff:g id="MODE">%1$s</xliff:g>\" ບໍ?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ແກ້ໄຂ"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"ການກຳນົດເວລາ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"ກຳນົດເວລາ"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ບໍ່ຟ້າວເທື່ອ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການປ້ອງກັນໜ່ວຍຄວາມຈຳຂັ້ນສູງ."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"ການຢັ້ງຢືນ Android OS"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"ກວດສອບຄວາມປອດໄພຂອງ build ຢູ່ອຸປະກອນຂອງທ່ານ"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"ການຢັ້ງຢືນ, ຄວາມໂປ່ງໃສ, ໄບນາຣີ"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"ການຢັ້ງຢືນ Android OS ຈະຊ່ວຍກວດສອບວ່າອຸປະກອນຂອງທ່ານໃຊ້ Android ເວີຊັນທີ່ເປັນທາງການ ແລະ ປອດໄພ.\n\nເພື່ອຄວາມປອດໄພເພີ່ມເຕີມ, ທ່ານສາມາດໃຊ້ອຸປະກອນທີ່ເຊື່ອຖືໄດ້ອີກເຄື່ອງໜຶ່ງເພື່ອດຳເນີນການຢັ້ງຢືນແບບອິດສະຫຼະໄດ້."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"ບໍ່ມີຂໍ້ມູນ."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"ການຮັບຮອງ Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ຜ່ານການຮັບຮອງ"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ບໍ່ຜ່ານການຮັບຮອງ"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ອຸປະກອນນີ້ຜ່ານການທົດສອບຄວາມເຂົ້າກັນໄດ້ກັບ Android ແລະ ສາມາດໃຊ້ແອັບຈາກ Google ແລະ Play Store ໄດ້ຢ່າງປອດໄພ."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ອຸປະກອນນີ້ບໍ່ຜ່ານການທົດສອບຄວາມເຂົ້າກັນໄດ້ກັບ Android ແລະ ອາດບໍ່ປອດໄພ."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"ຄວາມແຜ່ຫຼາຍຂອງ build"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ມີການນຳໃຊ້ຢ່າງກວ້າງຂວາງ"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"ບໍ່ໄດ້ໃຊ້ໂດຍທົ່ວໄປ"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"ປັດຈຸບັນ build ນີ້ຕິດຕັ້ງຢູ່ໃນອຸປະກອນ Android ຈຳນວນຫຼາຍ. build ທີ່ມີການນຳໃຊ້ຢ່າງກວ້າງຂວາງໄດ້ຮັບການຢັ້ງຢືນແລ້ວ ແລະ ມີໂອກາດໜ້ອຍທີ່ຈະຖືກດັດແປງ."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"build ນີ້ມີການນຳໃຊ້ສະເພາະໃນອຸປະກອນຈຳນວນໜ້ອຍທີ່ເປັນປະເພດດຽວກັນກັບອຸປະກອນຂອງທ່ານເທົ່ານັ້ນ. build ທີ່ບໍ່ໄດ້ໃຊ້ໂດຍທົ່ວໄປອາດມີຄວາມສ່ຽງດ້ານຄວາມປອດໄພ. ການອັບເດດອຸປະກອນຂອງທ່ານອາດຊ່ວຍແກ້ໄຂບັນຫານີ້ໄດ້."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ລັອກຢູ່"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ປົດລັອກຢູ່"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"ໃນລະຫວ່າງທີ່ bootloader ລັອກຢູ່, ອຸປະກອນເຄື່ອງນີ້ຈະສາມາດຕິດຕັ້ງໄດ້ສະເພາະ build ຂອງ Android ຢ່າງເປັນທາງການທີ່ໄດ້ຮັບການຢັ້ງຢືນແລ້ວເທົ່ານັ້ນ."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"ໃນລະຫວ່າງທີ່ bootloader ປົດລັອກຢູ່, ອຸປະກອນເຄື່ອງນີ້ສາມາດຕິດຕັ້ງ build ທີ່ບໍ່ເປັນທາງການ ແລະ ອາດເປັນອັນຕະລາຍໄດ້. ເພື່ອລັອກ bootloader, ໃຫ້ປະຕິບັດຕາມຄຳແນະນຳຈາກຜູ້ຜະລິດອຸປະກອນ."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ຢັ້ງຢືນດ້ວຍອຸປະກອນເຄື່ອງອື່ນ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ແຮຊການເປີດທີ່ຢັ້ງຢືນແລ້ວ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ທ່ານສາມາດກວດສອບຊ້ຳວ່າ Android ເວີຊັນຂອງທ່ານເປັນຂອງແທ້ຫຼືບໍ່ໂດຍໃຊ້ອຸປະກອນທີ່ເຊື່ອຖືໄດ້ອີກເຄື່ອງໜຶ່ງ."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"ສິ່ງທີ່ທ່ານຕ້ອງມີ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ອຸປະກອນເຄື່ອງອື່ນທີ່ມີໂປຣແກຣມທ່ອງເວັບ"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ໃຊ້ຄອມພິວເຕີ, ແທັບເລັດ ຫຼື ໂທລະສັບທີ່ທ່ານເຊື່ອຖື."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ການຢັ້ງຢືນສຳເລັດ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ປຽບທຽບຂໍ້ມູນອຸປະກອນທາງລຸ່ມກັບຂໍ້ມູນໃນອຸປະກອນເຄື່ອງອື່ນຂອງທ່ານເພື່ອໃຫ້ໝັ້ນໃຈວ່າກົງກັນ."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ຫາກຂໍ້ມູນໃນອຸປະກອນທັງ 2 ເຄື່ອງບໍ່ກົງກັນ, ສະແດງວ່າອຸປະກອນນີ້ອາດກຳລັງໃຊ້ Android ເວີຊັນທີ່ບໍ່ປອດໄພເຊິ່ງມີຄວາມສ່ຽງດ້ານຄວາມປອດໄພ."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"ຜິດພາດ"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"ສ້າງໃບຮັບຮອງການຮັບຮອງບໍ່ສຳເລັດ."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"ກວດສອບໃບຮັບຮອງການຮັບຮອງບໍ່ສຳເລັດ."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"ດຶງຂໍ້ມູນຈາກເຄືອຂ່າຍບໍ່ສຳເລັດ. ກະລຸນາກວດສອບການເຊື່ອມຕໍ່ອິນເຕີເນັດຂອງທ່ານແລ້ວລອງໃໝ່."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"ເຊີບເວີສົ່ງການຕອບກັບທີ່ບໍ່ຄາດຄິດ. ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"ບໍ່ສາມາດຮັບແຮຊການບູດທີ່ຢັ້ງຢືນແລ້ວສຳລັບອຸປະກອນນີ້ໄດ້. ກະລຸນາຕິດຕໍ່ຜູ້ຜະລິດອຸປະກອນເພື່ອຂໍຄວາມຊ່ວຍເຫຼືອ."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ໂປຣໄຟລ໌ບ່ອນເຮັດວຽກນີ້ຖືກຈັດການໂດຍ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"ຈັດ​ການ​ໂດຍ <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ເປີດ​ຕາມ​ມາດ​ຕະ​ຖານ"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ຮ້ານຄ້າແຕ່ລະແຫ່ງໃຫ້ຄະແນນເນື້ອຫາແຕກຕ່າງກັນ. ການຈັດປະເພດຂອງແອັບຈຶ່ງອາດແຕກຕ່າງກັນໄປໃນແຕ່ລະຮ້ານຄ້າ."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ກັ່ນຕອງແອັບຕາມການຈັດປະເພດເນື້ອຫາ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ຂີດຈຳກັດແອັບ"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ຊື່"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ຕິດຕັ້ງຫຼ້າສຸດ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ອະນຸຍາດແອັບ"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ຖືກບລັອກ"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ຕົວກັ່ນຕອງເນື້ອຫາເວັບ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ຕົວກັ່ນຕອງເວັບໄຊ, ບລັອກເວັບໄຊ, ຕົວກັ່ນຕອງໂປຣແກຣມທ່ອງເວັບ, ບລັອກເວັບໄຊທີ່ອາດບໍ່ເໝາະສົມ, ກັ່ນຕອງເວັບໄຊ, ບລັອກຜົນການຊອກຫາ, ກັ່ນຕອງຜົນການຊອກຫາທີ່ອາດບໍ່ເໝາະສົມ, ການຈຳກັດເນື້ອຫາ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ເວັບໄຊ"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ອະນຸຍາດໃຫ້ແອັບຄົ້ນພົບອຸປະກອນສ່ວນຕິດຕໍ່ກັບຄົນ (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ຫາກທ່ານອະນຸຍາດໃຫ້ເຂົ້າເຖິງ, ແອັບທີ່ເປັນອັນຕະລາຍອາດຕັ້ງໂປຣແກຣມ HID ຂອງທ່ານໃໝ່ເພື່ອໂຈມຕີລະບົບຂອງທ່ານ. ຕົວຢ່າງ: ແອັບອາດຈຳລອງອິນພຸດແປ້ນພິມ ຫຼື ອິນພຸດເມົ້າຂອງທ່ານເພື່ອຄວບຄຸມລະບົບຂອງທ່ານເມື່ອບໍ່ໄດ້ເປີດຢູ່. ກະລຸນາກວດສອບວ່າທ່ານເຊື່ອຖືແອັບໄດ້ເມື່ອອະນຸຍາດໃຫ້ເຂົ້າເຖິງ."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ຄົນ, ສິດເຂົ້າເຖິງ, ອຸປະກອນ"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"ຈັດການການປັບແຕ່ງອຸປະກອນຕໍ່ພ່ວງ"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"ອະນຸຍາດໃຫ້ແອັບປັບແຕ່ງອຸປະກອນຕໍ່ພ່ວງ"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"ການອະນຸຍາດນີ້ອະນຸຍາດໃຫ້ແອັບປັບແຕ່ງການເຮັດວຽກຂອງປຸ່ມ ແລະ ປຸ່ມຫຼັກຂອງອຸປະກອນຕໍ່ພ່ວງໄດ້."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ແປ້ນພິມ, ເມົ້າ, ອຸປະກອນຕໍ່ພ່ວງ, ການປັບແຕ່ງ"</string>
 </resources>

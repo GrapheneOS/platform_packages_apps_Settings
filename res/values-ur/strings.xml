@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"وابستگی ہٹائیں"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"ایپ کو غیر منسلک کریں؟"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> ایپ اب آپ کے <xliff:g id="DEVICE_NAME">%2$s</xliff:g> سے منسلک نہیں ہوگی"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"تجرباتی۔ اس سے آڈیو کی کوالٹی بہتر ہوتی ہے۔"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"‏آڈیو کے اشتراک، Auracast اور کم تاخیر والی گیمنگ کے لیے سپورٹ"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"بیٹری"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"بیٹری چارج ہو رہی ہے"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> کو جوڑا بنانے والے موڈ میں رکھیں اور دوبارہ منسلک کرنے کی کوشش کریں۔\n\nاگر یہ آلہ قریب نہیں ہے تو آپ کو کچھ کرنے کی ضرورت نہیں ہے۔"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"جیسے ماؤس حرکت کرے ویسے اسکرین کو مستقل حرکت دیں"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"ماؤس کو اسکرین کے مرکز میں رکھ کر اسکرین کو حرکت دیں"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"ماؤس کے اسکرین کے کناروں کو ٹچ کرنے پر اسکرین کو حرکت دیں"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"فل اسکرین میگنیفکیشن استعمال کرتے وقت ماؤس کے حرکت کرنے پر اسکرین کو مسلسل حرکت دیں"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"فل اسکرین میگنیفکیشن استعمال کرتے وقت ماؤس کو اسکرین کے مرکز میں رکھ کر اسکرین کو حرکت دیں"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"فل اسکرین میگنیفکیشن استعمال کرتے وقت ماؤس کے اسکرین کے کناروں کو ٹچ کرنے پر اسکرین کو حرکت دیں"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"ٹائپنگ کی پیروی کریں"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"میگنیفائر آپ کے ٹائپ کرتے وقت ٹیکسٹ کی پیروی کرتا ہے"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"کی بورڈ فوکس کی پیروی کریں"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"حذف کریں"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"نام تبدیل کریں"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"حذف کریں"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"‫\"<xliff:g id="MODE">%1$s</xliff:g>\" کو حذف کریں؟"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ترمیم کریں"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"شیڈولز"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"شیڈول کریں"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ابھی نہیں"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"اعلی میموری پروٹیکشن کے بارے میں مزید جانیں۔"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"‏‫Android OS کی توثیق"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"اپنے آلہ کی بلڈ کی سیکیورٹی چیک کریں"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"توثیق، شفافیت، بائنری"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"‏‫Android OS کی توثیق چیک کرتی ہے کہ آپ کا آلہ Android کا آفیشل اور محفوظ ورژن چلا رہا ہے۔\n\nاضافی سیکیورٹی کے لیے، آپ آزادانہ توثیق کرنے کے لیے ایک قابل اعتماد دوسرا آلہ استعمال کر سکتے ہیں۔"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"کوئی معلومات دستیاب نہیں ہے۔"</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏‫Play Protect سرٹیفیکیشن"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"مستند"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"غیر تصدیق شدہ"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"‏یہ آلہ Android موافقت کی جانچ میں کامیاب رہا ہے اور یہ Google اور Play اسٹور کی ایپس کو محفوظ طریقے سے چلا سکتا ہے۔"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏اس آلہ نے Android موافقت کی جانچ پاس نہیں کی ہے اور یہ غیر محفوظ ہو سکتا ہے۔"</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"غلبہ بنائیں"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"وسیع پیمانے پر تقسیم کیا گیا"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"غیرعمومی"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"‏یہ بلڈ فی الحال بڑی تعداد میں Android آلات پر انسٹال ہے۔ وسیع پیمانے پر ڈسٹری بیوٹ کردہ بلڈز کی تصدیق ہو جاتی ہے اور ان کے ساتھ چھیڑ چھاڑ کیے جانے کا امکان کم ہوتا ہے۔"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"یہ بلڈ صرف آپ کے آلے کی طرح کے آلات کی تھوڑی تعداد پر پایا جاتا ہے۔ غیر معمولی بلڈز کے غیر محفوظ ہونے کا زیادہ امکان ہوتا ہے۔ اپنے آلے کو اپ ڈیٹ کرنے سے یہ مسئلہ حل ہو سکتا ہے۔"</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"بوٹ لوڈر"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"مقفل ہے"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"غیر مقفل"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"‏بوٹ لوڈر مقفل ہونے کے دوران، اس آلہ پر صرف آفیشل، تصدیق شدہ Android بلڈز انسٹال کیے جا سکتے ہیں۔"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"بوٹ لوڈر غیر مقفل ہونے کے دوران، غیر سرکاری اور ممکنہ طور پر خطرناک بلڈز کو اس آلہ پر انسٹال کیا جا سکتا ہے۔ بوٹ لوڈر کو مقفل کرنے کے لیے، آلہ کے مینوفیکچرر کی ہدایات پر عمل کریں۔"</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"کسی دوسرے آلے سے تصدیق کریں"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"تصدیق شدہ بوٹ ہیش"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏آپ ایک قابل اعتماد دوسرا آلہ استعمال کر کے دو بار چیک کر سکتے ہیں کہ آیا آپ کا Android ورژن مستند ہے۔"</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"آپ کو کس چیز کی ضرورت ہوگی"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"براؤزر والا دوسرا آلہ"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ایسا کمپیوٹر، ٹیبلیٹ یا فون استعمال کریں جس پر آپ بھروسہ کرتے ہیں۔"</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"توثیق مکمل ہو گئی"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ذیل میں آلہ کی معلومات کا اپنے دوسرے آلہ پر موجود معلومات سے موازنہ کریں تاکہ یہ یقینی بنایا جا سکے کہ وہ مماثل ہیں۔"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"‏اگر دونوں آلات پر موجود معلومات مماثل نہیں ہیں تو ہو سکتا ہے یہ آلہ سیکیورٹی خطرات کے ساتھ Android کا غیر محفوظ ورژن استعمال کر رہا ہو۔"</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"خرابی"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"تصدیق کا سرٹیفکیٹ تخلیق کرنے میں ناکام۔"</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"تصدیقی سرٹیفکیٹ کی توثیق کرنے میں ناکام۔"</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"نیٹ ورک سے معلومات حاصل کرنے میں ناکام۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔"</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"سرور نے ایک غیر متوقع جواب دیا۔ بعد میں دوبارہ کوشش کریں۔"</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"اس آلہ کے لیے تصدیق شدہ بوٹ ہیش حاصل نہیں ہو سکا۔ مدد کے لیے آلہ کے مینوفیکچرر سے رابطہ کریں۔"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"یہ دفتری پروفائل اس کے زیر انتظام ہے:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"‫<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> کے زیر انتظام ہے"</string>
     <string name="launch_by_default" msgid="892824422067985734">"بطور ڈیفالٹ کھولیں"</string>
@@ -4682,14 +4691,11 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"اس ایپ کو اس آلہ یا کسی منسلک اسٹوریج والیوم کی تمام فائلز کو پڑھنے، اس میں ترمیم کرنے اور حذف کرنے کی اجازت دیں۔ اگر اجازت دی گئی تو ایپ آپ کو بتائے بغیر فائلز تک رسائی حاصل کر سکتی ہے۔"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"سبھی فائلز تک رسائی حاصل کی جا سکتی ہے"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"اسکرین آٹومیشن"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"‫<xliff:g id="ID_1">%1$s</xliff:g> ان ایپس کی اسکرین کے مواد کو دیکھ سکتی ہے اور ان کے ساتھ تعامل کر سکتی ہے جنہیں آپ نے ٹاسکس مکمل کرنے میں اپنی مدد کرنے کی اجازت دی ہے۔"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏وہ ایپس جن کے لیے آپ نے اجازتوں میں &lt;strong&gt;ہمیشہ اجازت دیں&lt;/strong&gt; کو منتخب کیا ہے وہ یہاں دکھائی گئی ہیں۔ وہ ایپس جنہیں آپ نے &lt;strong&gt;صرف اس بار&lt;/strong&gt; اجازت دی ہے یا اجازت نہیں دی ہے وہ نہیں دکھائی جاتی ہیں۔"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"جب آپ اس اسکرین پر کسی ایپ کو ہٹاتے ہیں تو بھی <xliff:g id="ID_1">%1$s</xliff:g> ان ایپس کے ساتھ تعامل کر سکتی ہے جو <xliff:g id="ID_2">%1$s</xliff:g> سے دوسرے طریقوں سے منسلک ہیں۔"</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"‫<xliff:g id="ID_1">%1$s</xliff:g> اب بھی اس ایپ کے ساتھ تعامل کر سکتی ہے جو <xliff:g id="ID_2">%1$s</xliff:g> سے دوسرے طریقوں سے منسلک ہے، چاہے آپ اسے اسکرین آٹومیشن کے لیے اجازت نہ دیں۔"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"ایپس کو ٹاسکس مکمل کرنے میں آپ کی مدد کرنے کے لیے اسکرین کے مواد کو دیکھنے اور اس کے ساتھ تعامل کرنے کی اجازت دیں"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ہر بار پوچھیں"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ہمیشہ اجازت دیں"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"اجازت نہ دیں"</string>
@@ -4700,8 +4706,7 @@
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"تمام ایپس ہٹا دی گئیں"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"اسسٹنٹ کی ترتیبات"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"مزید اختیارات"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
+    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"ایپ کی فہرست صاف کریں"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ہمیشہ اجازت یافتہ"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"اجازت نہیں ہے"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"‫<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> کو خودکار بنایا جا رہا ہے"</string>
@@ -4871,8 +4876,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ابھی ابھی اپ ڈیٹ کیا گيا"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"تفاصیل دیکھیں"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ڈیٹا سیور"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"‏غیر محدود میٹرڈ Wi-Fi ڈیٹا"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"پس منظر کا ڈیٹا آف ہے"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"آن"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"آف"</string>
@@ -6182,12 +6186,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ہر اسٹور مواد کی درجہ بندی مختلف طریقے سے کرتا ہے۔ ایپ کی درجہ بندی اسٹورز میں مختلف ہو سکتی ہے۔"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"مواد کی درجہ بندیوں کے لحاظ سے ایپس کو فلٹر کریں"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ایپ کی حدود"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"نام"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"حال ہی میں انسٹال کردہ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ایپ کے استعمال کی اجازت دیں"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"بلاک ہے"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ویب مواد فلٹرز"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ویب سائٹ کے فلٹرز، سائٹس بلاک کریں، براؤزر فلٹرز، فُحش سائٹس بلاک کریں، سائٹس کو فلٹر کریں، تلاش کے نتائج کو بلاک کریں، فُحش تلاش کے نتائج کو فلٹر کریں، مواد کی پابندیاں"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ویب سائٹس"</string>
@@ -6336,8 +6344,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"‏ایپ کو انسانی انٹرفیس آلات (HIDs) دریافت کرنے کی اجازت دیں"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"‏اگر آپ رسائی کی اجازت دیتے ہیں تو نقصان دہ ایپس آپ کے سسٹم کو متاثر کرنے کے لیے آپ کے HIDs کو دوبارہ پروگرام کر سکتی ہیں۔ مثال کے طور پر، آپ کا سسٹم کھلا نہ ہونے پر ایپس آپ کے سسٹم کو کنٹرول کرنے کے لیے آپ کے کی بورڈ یا ماؤس ان پٹس کی نقالی کر سکتی ہیں۔ رسائی کی اجازت دیتے وقت یقینی بنائیں کہ آپ ایپس پر بھروسہ کرتے ہیں۔"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"چھپایا گیا، انسان، رسائی، آلہ"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"پیریفرل حسب ضرورت سازی کا نظم کریں"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"ایپ کو پیریفرل کو حسب ضرورت بنانے کی اجازت دیں"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"یہ اجازت ایپ کو پیری فیرلز کی کلید اور بٹن کی فعالیتوں کو حسب ضرورت بنانے کی اجازت دیتی ہے۔"</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"کی بورڈ، ماؤس، پیریفرل، حسب ضرورت"</string>
 </resources>

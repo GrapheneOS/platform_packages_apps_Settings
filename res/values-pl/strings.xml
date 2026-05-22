@@ -26,8 +26,8 @@
     <string name="device_info_default" msgid="1406619232867343310">"Nieznany"</string>
     <string name="device_info_protected_single_press" msgid="3810785480060743677">"Kliknij, aby pokazać informacje"</string>
     <string name="show_dev_countdown" msgid="2936506773086395069">"{count,plural, =1{Od włączenia trybu programisty dzieli Cię już tylko # krok.}few{Od włączenia trybu programisty dzielą Cię już tylko # kroki.}many{Od włączenia trybu programisty dzieli Cię już tylko # kroków.}other{Od włączenia trybu programisty dzieli Cię już tylko # kroku.}}"</string>
-    <string name="show_dev_on" msgid="2840850085134853754">"Teraz jesteś programistą"</string>
-    <string name="show_dev_already" msgid="7041756429707644630">"W porządku, już jesteś programistą"</string>
+    <string name="show_dev_on" msgid="2840850085134853754">"Masz już włączony tryb programisty"</string>
+    <string name="show_dev_already" msgid="7041756429707644630">"W porządku, tryb programisty jest już włączony"</string>
     <string name="dev_settings_disabled_warning" msgid="6971867026249671244">"Najpierw włącz opcje dla programistów."</string>
     <string name="dev_settings_available_to_admin_only_warning" msgid="3408243404879083111">"Tylko administratorzy mają dostęp do ustawień dewelopera."</string>
     <string name="header_category_system" msgid="1665516346845259058">"System"</string>
@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Usuń powiązanie"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Odłączyć aplikację?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Aplikacja <xliff:g id="APP_NAME">%1$s</xliff:g> nie będzie już łączyć się z urządzeniem <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Funkcja eksperymentalna. Poprawia jakość dźwięku."</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Obsługa udostępniania dźwięku, Auracast i grania z niskim opóźnieniem"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Bateria"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Bateria, ładowanie"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Przełącz urządzenie <xliff:g id="DEVICE_NAME">%1$s</xliff:g> w tryb parowania i spróbuj połączyć się ponownie.\n\nJeśli urządzenia nie ma w pobliżu, nie musisz nic robić."</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Przesuwaj ekran razem z ruchem kursora myszy"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Przesuwaj ekran, utrzymując kursor myszy na środku"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Przesuwaj ekran, gdy kursor myszy dotyka krawędzi ekranu"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Przesuwaj ekran razem z ruchem kursora podczas używania powiększenia pełnoekranowego"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Przesuwaj ekran, utrzymując kursor na środku, podczas używania powiększenia pełnoekranowego"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Przesuwaj ekran po dotknięciu kursorem krawędzi ekranu podczas używania powiększenia pełnoekranowego"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Przesuwaj podczas pisania"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Lupa podąża za wpisywanym tekstem"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Powiększaj element zaznaczony za pomocą klawiatury"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Usuń"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Zmień nazwę"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Usuń"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"Usunąć „<xliff:g id="MODE">%1$s</xliff:g>”?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Edytuj"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Harmonogramy"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Harmonogram"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Nie teraz"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Dowiedz się więcej o zaawansowanej ochronie pamięci."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Weryfikacja systemu operacyjnego Android"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"Sprawdź zabezpieczenia kompilacji urządzenia"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"weryfikacja, przejrzystość, plik binarny"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Weryfikacja systemu operacyjnego Android sprawdza, czy na urządzeniu działa oficjalna i bezpieczna wersja Androida.\n\nAby zwiększyć bezpieczeństwo, możesz użyć zaufanego drugiego urządzenia do przeprowadzenia niezależnej weryfikacji."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Brak informacji."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certyfikat Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certyfikowane"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Niecertyfikowane"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"To urządzenie przeszło test zgodności z Androidem i może bezpiecznie uruchamiać aplikacje od Google i ze Sklepu Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"To urządzenie nie przeszło testów zgodności z Androidem i może być niebezpieczne."</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"Częstość występowania kompilacji"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Szeroko rozpowszechniona"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"Nietypowa"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"Ta kompilacja jest obecnie zainstalowana na dużej liczbie urządzeń z Androidem. Szeroko rozpowszechnione kompilacje są weryfikowane i rzadziej podlegają modyfikacjom."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"Ta kompilacja jest dostępna tylko na niewielkiej liczbie urządzeń tego samego typu co Twoje. Nietypowe kompilacje są bardziej narażone na niebezpieczeństwo. Aktualizacja urządzenia może rozwiązać ten problem."</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Program rozruchowy"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zablokowany"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odblokowany"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"Gdy program rozruchowy jest zablokowany, na tym urządzeniu można instalować tylko oficjalne, zweryfikowane kompilacje Androida."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"Gdy program rozruchowy jest odblokowany, na urządzeniu można instalować nieoficjalne i potencjalnie niebezpieczne kompilacje. Aby zablokować program rozruchowy, postępuj zgodnie z instrukcjami producenta urządzenia."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Zweryfikuj na innym urządzeniu"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Wartość skrótu weryfikacji podczas uruchamiania"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Aby sprawdzić, czy wersja Androida, z której korzystasz, jest autentyczna, możesz użyć drugiego zaufanego urządzenia."</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Czego potrzebujesz"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Inne urządzenie z przeglądarką"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Użyj zaufanego komputera, tabletu lub telefonu."</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Weryfikacja zakończona"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Porównaj informacje o urządzeniu poniżej z informacjami na drugim urządzeniu, aby upewnić się, że są zgodne."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Jeśli informacje na obu urządzeniach nie są zgodne, to urządzenie może korzystać z niebezpiecznej wersji Androida, która stwarza zagrożenia dla bezpieczeństwa."</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"Błąd"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"Nie udało się wygenerować certyfikatu atestowania."</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"Nie udało się zweryfikować certyfikatu atestowania."</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"Nie udało się pobrać informacji z sieci. Sprawdź połączenie z internetem i spróbuj ponownie."</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"Serwer zwrócił nieoczekiwaną odpowiedź. Spróbuj ponownie później."</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"Nie udało się uzyskać hasza weryfikacji podczas uruchamiania dla tego urządzenia. Aby uzyskać pomoc, skontaktuj się z producentem urządzenia."</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Tym profilem służbowym zarządza:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Zarządzane przez: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Otwieranie domyślne"</string>
@@ -6184,12 +6193,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Każdy sklep ocenia treści inaczej. Ocena aplikacji może się różnić w zależności od sklepu."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtruj aplikacje według ocen treści"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limity korzystania z aplikacji"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nazwa"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Zainstalowane niedawno"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Zezwalaj na korzystanie z aplikacji"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Zablokowana"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtry treści z internetu"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtry witryn, blokowanie witryn, filtry przeglądarki, blokowanie witryn dla pełnoletnich, filtrowanie witryn, blokowanie wyników wyszukiwania, filtrowanie wyników wyszukiwania dla pełnoletnich, ograniczenia treści"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Witryny"</string>
@@ -6338,8 +6351,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Zezwalaj aplikacji na wykrywanie urządzeń HID"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Jeśli zezwolisz na dostęp, złośliwe aplikacje mogą przeprogramować HID, aby naruszyć bezpieczeństwo systemu. Aplikacje mogą na przykład symulować sygnał klawiatury lub myszy, aby sterować systemem, gdy nie jest otwarty. Zanim przyznasz dostęp, upewnij się, że ufasz aplikacjom."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, człowiek, dostęp, urządzenie"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"Zarządzaj dostosowywaniem urządzeń peryferyjnych"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"Zezwalaj aplikacji na dostosowywanie urządzenia peryferyjnego"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"To uprawnienie umożliwia aplikacji dostosowywanie funkcji klawiszy i przycisków urządzeń peryferyjnych."</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klawiatura, mysz, urządzenie peryferyjne, dostosowywanie"</string>
 </resources>

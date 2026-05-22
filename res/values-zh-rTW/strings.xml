@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"移除關聯"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"要解除連結應用程式嗎？"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」應用程式將與「<xliff:g id="DEVICE_NAME">%2$s</xliff:g>」解除連結"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"實驗功能，用於改善音質。"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"支援音訊分享、Auracast 和低延遲遊戲模式"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"電池"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"電池充電中"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"請將「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」設為配對模式，然後再試一次。\n\n如果這部裝置不在附近，就不必採取任何行動。"</string>
@@ -2450,12 +2450,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"跟隨滑鼠游標持續移動畫面"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"以滑鼠游標為中心移動畫面"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"滑鼠游標碰觸畫面邊緣時移動畫面"</string>
-    <!-- no translation found for accessibility_magnification_cursor_following_continuous_full_screen (1591218331856433133) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_center_full_screen (3538627346302616503) -->
-    <skip />
-    <!-- no translation found for accessibility_magnification_cursor_following_edge_full_screen (1917891800108847319) -->
-    <skip />
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"在全螢幕放大模式下，畫面會隨滑鼠游標持續捲動"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"在全螢幕放大模式下，捲動畫面時滑鼠游標會保持在中心"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"在全螢幕放大模式下，畫面會在滑鼠游標碰觸畫面邊緣時才捲動"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"跟隨輸入文字"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"輸入時放大文字"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"跟隨鍵盤焦點"</string>
@@ -3867,8 +3864,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"刪除"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"重新命名"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"刪除"</string>
-    <!-- no translation found for zen_mode_delete_mode_confirmation (8548737939142408335) -->
-    <skip />
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"要刪除「<xliff:g id="MODE">%1$s</xliff:g>」嗎？"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"編輯"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"排程"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"排程"</string>
@@ -4432,28 +4428,47 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"暫時不要"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"進一步瞭解進階記憶體保護功能。"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android 作業系統驗證"</string>
-    <string name="binary_transparency_summary" msgid="4450501576319304114">"檢查裝置版本的安全性"</string>
-    <string name="keywords_binary_transparency" msgid="1169074731039245552">"驗證, 資訊公開, 二進位檔"</string>
+    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
+    <skip />
+    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
+    <skip />
     <string name="abt_about_app" msgid="3992467552225931416">"Android 作業系統驗證功能會檢查裝置是否搭載安全的官方 Android 版本。\n\n如要進一步確保安全，可以使用信任的第二部裝置執行獨立驗證。"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"沒有相關資訊。"</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 安全防護認證"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已認證"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未通過認證"</string>
+    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
+    <skip />
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"這部裝置通過 Android 相容性測試，可安全執行 Google 和 Play 商店的應用程式。"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"這部裝置未通過 Android 相容性測試，可能不安全。"</string>
-    <string name="abt_build_prevalence_title" msgid="5588403555484234540">"版本普及程度"</string>
+    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
+    <skip />
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"常見"</string>
-    <string name="abt_build_prevalence_summary_negative" msgid="8130717215531731460">"罕見"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="1808521387497974736">"目前有大量的 Android 裝置安裝這個版本。常見的版本經過驗證，較不可能遭到竄改。"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="6359167058703203686">"目前只有極少數的同型號裝置安裝這個版本，罕見版本可能比較不安全。更新裝置或許可以修正這個問題。"</string>
+    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"系統啟動載入程式"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"已鎖定"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解鎖"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="4792273512680922776">"系統啟動載入程式鎖定時，這部裝置只能安裝官方驗證的 Android 版本。"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2572543071410933872">"系統啟動載入程式解鎖時，這部裝置可安裝非官方且可能有安全風險的版本。如要鎖定系統啟動載入程式，請按照裝置製造商的指示操作。"</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"透過其他裝置驗證"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"驗證開機程序雜湊"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"你可以使用信任的第二部裝置，再次確認是否為正版 Android。"</string>
+    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
+    <skip />
+    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"軟硬體需求"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"另一部具有瀏覽器的裝置"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"請使用你信任的電腦、平板電腦或手機。"</string>
@@ -4471,12 +4486,6 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"驗證完成"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"比對下方的裝置資訊與另一部裝置上的資訊，確認兩者相符。"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"如果兩部裝置的資訊不一致，表示這部裝置使用的 Android 版本可能不安全，且存在安全性風險。"</string>
-    <string name="abt_error_dialog_title" msgid="3236488704251818081">"錯誤"</string>
-    <string name="abt_error_dialog_attestation_generation_failed" msgid="8351463833041326229">"無法產生驗證憑證。"</string>
-    <string name="abt_error_dialog_attestation_validation_failed" msgid="5912373780617471427">"無法驗證認證憑證。"</string>
-    <string name="abt_error_dialog_network_error" msgid="2421544505752351665">"無法從網路擷取資訊，請檢查網際網路連線，然後再試一次。"</string>
-    <string name="abt_error_dialog_server_error" msgid="3406256020825637463">"伺服器傳回非預期的回應，請稍後再試。"</string>
-    <string name="abt_error_dialog_vbmeta_digest_null" msgid="3919042990736083391">"無法取得這部裝置的驗證開機程序雜湊，請向裝置製造商尋求協助。"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"這個工作資料夾是由下列應用程式管理："</string>
     <string name="managing_admin" msgid="2633920317425356619">"由 <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> 管理"</string>
     <string name="launch_by_default" msgid="892824422067985734">"預設開啟"</string>
@@ -6182,12 +6191,16 @@
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"各商店的內容分級標準不同，因此應用程式在不同商店的內容分級可能有差異。"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"依內容分級篩選應用程式"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"應用程式使用限制"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_name (9127737188914290573) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_sort_by_recently_installed (6486254445566317831) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"名稱"</string>
+    <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近安裝"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允許應用程式"</string>
     <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"已封鎖"</string>
+    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <skip />
+    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"網路內容篩選器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"網站篩選器, 封鎖網站, 瀏覽器篩選器, 封鎖露骨內容網站, 篩選網站, 封鎖搜尋結果, 篩選露骨搜尋結果, 內容限制"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"網站"</string>
@@ -6336,8 +6349,11 @@
     <string name="permit_access_hid" msgid="870824396872060949">"允許應用程式尋找人機介面裝置 (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"如果允許存取，惡意應用程式可能會竄改 HID，危及系統安全。例如應用程式可能會在未開啟時，模擬你的鍵盤或滑鼠輸入，藉此控制系統。請先確定可信任應用程式，再授予存取權。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, 人機, 存取, 裝置"</string>
-    <string name="peripheral_customization_page_title" msgid="1529010382394832026">"管理周邊裝置自訂設定"</string>
-    <string name="peripheral_customization_switch_title" msgid="3558582520906359512">"允許應用程式自訂周邊裝置"</string>
-    <string name="peripheral_customization_description" msgid="4600202541444047126">"應用程式取得這項權限後，可自訂周邊裝置的按鍵和按鈕功能。"</string>
+    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
+    <skip />
+    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
+    <skip />
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"鍵盤, 滑鼠, 周邊裝置, 自訂"</string>
 </resources>
