@@ -20,10 +20,7 @@ import android.app.job.JobScheduler
 import android.content.Context
 import android.content.Intent
 import android.hardware.biometrics.BiometricManager
-import android.hardware.biometrics.Flags
 import android.os.UserManager
-import android.platform.test.annotations.RequiresFlagsDisabled
-import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.provider.Settings
@@ -51,7 +48,6 @@ import org.mockito.Mock
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.argumentCaptor
-import org.mockito.kotlin.atLeastOnce
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.never
 import org.mockito.kotlin.verify
@@ -143,29 +139,6 @@ class IdentityCheckSafetySourceTest {
     }
 
     @Test
-    @RequiresFlagsDisabled(Flags.FLAG_IDENTITY_CHECK_WATCH)
-    fun refreshSafetySources_whenPromoCardAlreadyShown_setsNullData() {
-        whenever(safetyCenterManagerWrapper.isEnabled(applicationContext)).thenReturn(true)
-
-        setIdentityCheckPromoCardShown(true)
-
-        IdentityCheckSafetySource.setSafetySourceData(
-            applicationContext,
-            refreshSafetyEvent,
-            biometricManager,
-            userManager,
-        )
-
-        verify(safetyCenterManagerWrapper)
-            .setSafetySourceData(
-                eq(applicationContext),
-                eq(IdentityCheckSafetySource.SAFETY_SOURCE_ID),
-                eq(null),
-                eq(refreshSafetyEvent),
-            )
-    }
-
-    @Test
     fun refreshSafetySources_whenInvalidDevice_setsNullData() {
         whenever(safetyCenterManagerWrapper.isEnabled(applicationContext)).thenReturn(true)
         whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
@@ -233,7 +206,6 @@ class IdentityCheckSafetySourceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_IDENTITY_CHECK_WATCH)
     fun refreshSafetySources_whenWatchSupportedValueNotSet_setsNullData() {
         whenever(safetyCenterManagerWrapper.isEnabled(applicationContext)).thenReturn(true)
 
@@ -351,7 +323,6 @@ class IdentityCheckSafetySourceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_IDENTITY_CHECK_WATCH)
     fun refreshSafetySources_whenWatchPromoCardAlreadyShown_setsNullData() {
         assume()
             .that(
@@ -385,7 +356,6 @@ class IdentityCheckSafetySourceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_IDENTITY_CHECK_WATCH)
     fun refreshSafetySources_whenWatchPromoCardNotShownAndGeneralPromoCardShown_setsWatchData() {
         assume()
             .that(
@@ -424,7 +394,6 @@ class IdentityCheckSafetySourceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_IDENTITY_CHECK_WATCH)
     fun refreshSafetySources_watchAvailable_notificationNotClicked_setsDataWithNotification() {
         whenever(safetyCenterManagerWrapper.isEnabled(applicationContext)).thenReturn(true)
 
@@ -465,7 +434,6 @@ class IdentityCheckSafetySourceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_IDENTITY_CHECK_WATCH)
     fun refreshSafetySources_watchAvailable_notificationClicked_setsDataWithoutNotification() {
         assume()
             .that(

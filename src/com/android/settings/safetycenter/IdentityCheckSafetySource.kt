@@ -25,12 +25,10 @@ import android.content.Context
 import android.content.Intent
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricManager.Authenticators.BIOMETRIC_STRONG
-import android.hardware.biometrics.Flags
 import android.os.SystemProperties
 import android.os.UserManager
 import android.provider.Settings
 import android.safetycenter.SafetyEvent
-import android.safetycenter.SafetyEvent.SAFETY_EVENT_TYPE_SOURCE_STATE_CHANGED
 import android.safetycenter.SafetySourceData
 import android.safetycenter.SafetySourceIssue
 import android.util.Log
@@ -121,18 +119,12 @@ class IdentityCheckSafetySource : BroadcastReceiver() {
                 sendNullData(context, safetyEvent)
                 return
             }
-            if (Flags.identityCheckWatch()) {
-                if (!isWatchRangingSupportedValueUpdated(context)) {
-                    sendNullData(context, safetyEvent)
-                    return
-                }
+            if (!isWatchRangingSupportedValueUpdated(context)) {
+                sendNullData(context, safetyEvent)
+                return
             }
 
-            if (
-                Flags.identityCheckWatch() &&
-                    shouldShowWatchRangingPromoCard(context) &&
-                    !hasWatchPromoCardBeenShown(context)
-            ) {
+            if (shouldShowWatchRangingPromoCard(context) && !hasWatchPromoCardBeenShown(context)) {
                 val safetySourceData =
                     SafetySourceData.Builder().addIssue(getWatchIssue(context)).build()
                 SafetyCenterManagerWrapper.get()

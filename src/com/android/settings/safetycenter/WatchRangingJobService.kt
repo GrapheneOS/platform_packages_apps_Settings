@@ -20,7 +20,6 @@ import android.app.job.JobParameters
 import android.app.job.JobService
 import android.content.Context
 import android.database.ContentObserver
-import android.hardware.biometrics.Flags
 import android.net.Uri
 import android.os.Handler
 import android.os.HandlerThread
@@ -94,28 +93,24 @@ class WatchRangingJobService : JobService() {
             val authenticationPolicyManager =
                 getSystemService(AuthenticationPolicyManager::class.java)
 
-            if (Flags.identityCheckWatch()) {
-                if (authenticationPolicyManager == null) {
-                    Log.e(TAG, "Authentication policy manager is null. Setting future to false.")
-                    future.set(false)
-                } else {
-                    authenticationPolicyManager.isWatchRangingAvailable(
-                        object : IProximityResultCallback.Stub() {
-                            override fun onError(errorCode: Int) {
-                                val supported =
-                                    errorCode !=
-                                        ProximityResultCode.PRIMARY_DEVICE_RANGING_NOT_SUPPORTED
-                                future.set(supported)
-                            }
-
-                            override fun onSuccess(p0: Int) {
-                                future.set(true)
-                            }
-                        }
-                    )
-                }
-            } else {
+            if (authenticationPolicyManager == null) {
+                Log.e(TAG, "Authentication policy manager is null. Setting future to false.")
                 future.set(false)
+            } else {
+                authenticationPolicyManager.isWatchRangingAvailable(
+                    object : IProximityResultCallback.Stub() {
+                        override fun onError(errorCode: Int) {
+                            val supported =
+                                errorCode !=
+                                    ProximityResultCode.PRIMARY_DEVICE_RANGING_NOT_SUPPORTED
+                            future.set(supported)
+                        }
+
+                        override fun onSuccess(p0: Int) {
+                            future.set(true)
+                        }
+                    }
+                )
             }
             return future
         }
