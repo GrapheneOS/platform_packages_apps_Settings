@@ -530,6 +530,24 @@ public class DreamPickerControllerTest {
 
     @Test
     @EnableFlags({Flags.FLAG_DREAMS_SWITCHER, Flags.FLAG_DREAMS_V2})
+    public void onBindView_previewButton_setsAccessibilityClassName() {
+        // Setup
+        final DreamInfo dream = createDreamInfo("dream1", true, 0);
+        final View itemView = setUpSingleDreamCard(dream);
+        final View previewButton = itemView.findViewById(R.id.preview_button);
+
+        final AccessibilityDelegateCompat delegate =
+                ViewCompat.getAccessibilityDelegate(previewButton);
+        final AccessibilityNodeInfoCompat info = AccessibilityNodeInfoCompat.obtain();
+
+        // Verify
+        assertThat(delegate).isNotNull();
+        delegate.onInitializeAccessibilityNodeInfo(previewButton, info);
+        assertThat(info.getClassName()).isEqualTo(Button.class.getName());
+    }
+
+    @Test
+    @EnableFlags({Flags.FLAG_DREAMS_SWITCHER, Flags.FLAG_DREAMS_V2})
     public void onBindView_customizeButton_setsCorrectContentDescription() {
         // Setup
         final DreamInfo dream = createDreamInfo("dream1", true, 0);
