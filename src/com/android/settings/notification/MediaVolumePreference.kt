@@ -67,11 +67,7 @@ class MediaVolumePreference(private val audioHelper: AudioHelper) :
 
     override fun tags(context: Context) = arrayOf(KEY_MEDIA_VOLUME)
 
-    override fun getIcon(context: Context) =
-        when {
-            VolumeHelper.isMuted(context, STREAM_MUSIC) -> R.drawable.ic_media_stream_off
-            else -> R.drawable.ic_media_stream
-        }
+    override fun getIcon(context: Context) = R.drawable.ic_media_stream
 
     override val availabilityDescription = "The device must support configuring media volume in Settings."
 
