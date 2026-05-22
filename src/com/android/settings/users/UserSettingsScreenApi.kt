@@ -150,6 +150,8 @@ class UserSettingsScreenApi :
             purpose = R.string.user_settings_name_edit_purpose,
             type = AnyString,
         ) {
+            //TODO b/515703123 add sensitivity after review
+            //System > Users > [edit guest name]
             get {
                 permissions(anyOf(MANAGE_USERS, CREATE_USERS, QUERY_USERS, GET_ACCOUNTS_PRIVILEGED))
                 execute { context.getSystemService(UserManager::class.java).userName }

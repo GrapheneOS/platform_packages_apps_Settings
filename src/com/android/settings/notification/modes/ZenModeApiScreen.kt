@@ -66,6 +66,8 @@ class ZenModeApiScreen :
             purpose = R.string.zen_mode_is_active_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { requireMode().isActive } }
 
             set {

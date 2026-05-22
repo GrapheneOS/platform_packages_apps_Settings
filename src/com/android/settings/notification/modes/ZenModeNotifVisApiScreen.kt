@@ -24,6 +24,7 @@ import android.service.notification.ZenPolicy.VisualEffect
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -70,6 +71,8 @@ class ZenModeNotifVisApiScreen :
             purpose = R.string.zen_mode_visual_effect_do_not_turn_on_screen,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isEffectSuppressed(VISUAL_EFFECT_FULL_SCREEN_INTENT) } }
             set {
                 execute { value -> setEffectSuppressed(VISUAL_EFFECT_FULL_SCREEN_INTENT, value) }
@@ -81,6 +84,8 @@ class ZenModeNotifVisApiScreen :
             purpose = R.string.zen_mode_visual_effect_do_not_wake,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isEffectSuppressed(VISUAL_EFFECT_AMBIENT) } }
             set { execute { value -> setEffectSuppressed(VISUAL_EFFECT_AMBIENT, value) } }
         }
@@ -90,6 +95,8 @@ class ZenModeNotifVisApiScreen :
             purpose = R.string.zen_mode_visual_effect_hide_in_list,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isEffectSuppressed(VISUAL_EFFECT_NOTIFICATION_LIST) } }
             set { execute { value -> setEffectSuppressed(VISUAL_EFFECT_NOTIFICATION_LIST, value) } }
         }
@@ -99,6 +106,8 @@ class ZenModeNotifVisApiScreen :
             purpose = R.string.zen_mode_visual_effect_do_not_pop_up,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isEffectSuppressed(VISUAL_EFFECT_PEEK) } }
             set { execute { value -> setEffectSuppressed(VISUAL_EFFECT_PEEK, value) } }
         }

@@ -65,6 +65,8 @@ class TermsOfAddressApiFirstScreen :
                     }
                 },
         ) {
+            //TODO b/515703123 add sensitivity after review
+            //System > Languages & region > Choose how you're addressed
             get {
                 execute {
                     val grammaticalInflectionManager =

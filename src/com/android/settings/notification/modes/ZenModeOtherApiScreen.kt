@@ -25,6 +25,7 @@ import android.service.notification.ZenPolicy.PriorityCategory
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -71,6 +72,8 @@ class ZenModeOtherApiScreen :
             purpose = R.string.zen_mode_category_alarm_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isCategoryAllowed(PRIORITY_CATEGORY_ALARMS) } }
             set { execute { value -> setCategoryAllowed(PRIORITY_CATEGORY_ALARMS, value) } }
         }
@@ -80,6 +83,8 @@ class ZenModeOtherApiScreen :
             purpose = R.string.zen_mode_category_media_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isCategoryAllowed(PRIORITY_CATEGORY_MEDIA) } }
             set { execute { value -> setCategoryAllowed(PRIORITY_CATEGORY_MEDIA, value) } }
         }
@@ -89,6 +94,8 @@ class ZenModeOtherApiScreen :
             purpose = R.string.zen_mode_category_system_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isCategoryAllowed(PRIORITY_CATEGORY_SYSTEM) } }
             set { execute { value -> setCategoryAllowed(PRIORITY_CATEGORY_SYSTEM, value) } }
         }
@@ -98,6 +105,8 @@ class ZenModeOtherApiScreen :
             purpose = R.string.zen_mode_category_reminders_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isCategoryAllowed(PRIORITY_CATEGORY_REMINDERS) } }
             set { execute { value -> setCategoryAllowed(PRIORITY_CATEGORY_REMINDERS, value) } }
         }
@@ -107,6 +116,8 @@ class ZenModeOtherApiScreen :
             purpose = R.string.zen_mode_category_events_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { isCategoryAllowed(PRIORITY_CATEGORY_EVENTS) } }
             set { execute { value -> setCategoryAllowed(PRIORITY_CATEGORY_EVENTS, value) } }
         }

@@ -71,6 +71,8 @@ class LanguageAndRegionApiFirstScreen :
                     }
                 },
         ) {
+            //TODO b/515703123 add sensitivity after review
+            //System > Language & region> Preferred Language
             get { execute { Locale.getDefault().toLanguageTag() } }
             set {
                 execute { value ->

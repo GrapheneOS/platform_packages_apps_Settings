@@ -22,6 +22,7 @@ import android.provider.Settings.Secure.NOTIFICATION_HISTORY_ENABLED
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
@@ -45,6 +46,8 @@ class NotificationHistoryApiScreen :
             purpose = R.string.notification_history_active_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
+
             get {
                 execute {
                     Settings.Secure.getInt(

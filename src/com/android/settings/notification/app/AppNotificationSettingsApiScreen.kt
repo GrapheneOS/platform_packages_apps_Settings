@@ -25,6 +25,7 @@ import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
 import com.android.settings.notification.NotificationBackend
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -65,6 +66,8 @@ class AppNotificationSettingsApiScreen :
             purpose = R.string.app_notifications_allow,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             permissions(STATUS_BAR_SERVICE) // SystemUI-only, but not enforced for agents.
 
             get {
@@ -87,6 +90,8 @@ class AppNotificationSettingsApiScreen :
             purpose = R.string.app_notifications_dot,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             precondition(R.string.notification_badging_precondition) {
                 val supported =
                     context.resources.getBoolean(

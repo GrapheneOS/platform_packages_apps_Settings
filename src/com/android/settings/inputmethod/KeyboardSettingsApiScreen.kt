@@ -41,6 +41,8 @@ class KeyboardSettingsApiScreen :
             purpose = R.string.ime_switcher_button_in_navbar_purpose,
             type = AnyBoolean,
         ) {
+
+            //System > Keyboard > Show keyboard switch
             flag { android.view.inputmethod.Flags.imeSwitcherButtonInNavbarSetting() }
             get {
                 execute {
