@@ -53,7 +53,6 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.transition.SettingsTransitionHelper
-import com.android.systemui.shared.Flags.brightnessDialogOnSystemUser
 import com.android.systemui.shared.Flags.brightnessSystemUiDialog
 import java.math.BigDecimal
 import java.text.NumberFormat
@@ -230,21 +229,17 @@ class BrightnessLevelPreference :
                 android.R.anim.fade_in,
                 android.R.anim.fade_out,
             )
-        if (brightnessDialogOnSystemUser()) {
-            if (brightnessSystemUiDialog()) {
-                val intent = intent(context)!!
-                intent.addFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY)
-                context.sendBroadcastAsUser(intent, UserHandle.SYSTEM)
-            } else {
-                options.setOverrideTaskTransition(true)
-                context.startActivityAsUser(
-                    intent(context)!!,
-                    options.toBundle(),
-                    UserHandle.SYSTEM,
-                )
-            }
+        if (brightnessSystemUiDialog()) {
+            val intent = intent(context)!!
+            intent.addFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY)
+            context.sendBroadcastAsUser(intent, UserHandle.SYSTEM)
         } else {
-            context.startActivityForResult(preference.key, intent(context), 0, options.toBundle())
+            options.setOverrideTaskTransition(true)
+            context.startActivityAsUser(
+                intent(context)!!,
+                options.toBundle(),
+                UserHandle.SYSTEM,
+            )
         }
         return true
     }
