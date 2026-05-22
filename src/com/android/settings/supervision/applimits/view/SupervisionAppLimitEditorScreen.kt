@@ -31,6 +31,7 @@ import androidx.fragment.app.setFragmentResult
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.repeatOnLifecycle
+import androidx.preference.Preference
 import androidx.preference.SwitchPreferenceCompat
 import com.android.settings.CatalystFragment
 import com.android.settings.R
@@ -117,6 +118,7 @@ open class SupervisionAppLimitEditorScreen :
                         SupervisionAppLimitEditorAllowSwitchPreference.KEY
                     )
                 switch?.isChecked = false
+                updateBlockedTextPreference(context, isVisible = true)
                 updateBlockingPolicy(false)
             }
 
@@ -144,9 +146,11 @@ open class SupervisionAppLimitEditorScreen :
                 SupervisionAppLimitEditorAllowSwitchPreference.KEY
             )
         switch?.let {
-            it.isChecked =
+            val isAppAllowed =
                 appItem.policy?.getType() == PackageUsagePolicy.TYPE_ALLOWED ||
                     appItem.policy == null
+            it.isChecked = isAppAllowed
+            updateBlockedTextPreference(context, isVisible = !isAppAllowed)
             if (!fragmentViewModel.canBeDisabled) {
                 it.isEnabled = false
             }
@@ -158,6 +162,7 @@ open class SupervisionAppLimitEditorScreen :
                 false
             } else {
                 updateBlockingPolicy(isAllowed)
+                updateBlockedTextPreference(context, isVisible = !isAllowed)
                 true
             }
         }
@@ -170,6 +175,17 @@ open class SupervisionAppLimitEditorScreen :
         val resultIntent =
             Intent().apply { putExtra(UPDATED_POLICY_KEY, fragmentViewModel.updatedPolicy) }
         fragment.activity?.setResult(RESULT_OK, resultIntent)
+    }
+
+    private fun updateBlockedTextPreference(
+        context: PreferenceLifecycleContext,
+        isVisible: Boolean,
+    ) {
+        val textPreference =
+            context.findPreference<Preference>(
+                SupervisionAppLimitEditorAppBlockedTextPreference.KEY
+            )
+        textPreference?.isVisible = isVisible
     }
 
     override fun onResume(context: PreferenceLifecycleContext) {
@@ -211,6 +227,7 @@ open class SupervisionAppLimitEditorScreen :
         preferenceHierarchy(context) {
             +SupervisionAppLimitEditorIntroPreference()
             +SupervisionAppLimitEditorAllowSwitchPreference()
+            +SupervisionAppLimitEditorAppBlockedTextPreference()
         }
 
     companion object {

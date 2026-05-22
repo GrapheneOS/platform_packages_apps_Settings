@@ -31,6 +31,7 @@ import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
 import androidx.lifecycle.ViewModelProvider
+import androidx.preference.Preference
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -226,7 +227,7 @@ class SupervisionAppLimitEditorScreenTest {
     }
 
     @Test
-    fun onCreate_updatesSwitchPreference_whenAllowed() {
+    fun onCreate_updatesSwitchPreference_whenPolicyIsAllowed() {
         mockInstalledApps(
             testPackageName,
             ColorDrawable(Color.RED),
@@ -234,59 +235,82 @@ class SupervisionAppLimitEditorScreenTest {
             PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_ALLOWED).build(),
         )
         val switchPreference = SwitchPreferenceCompat(context)
+        val blockedTextPreference = Preference(context)
         mockLifeCycleContext.stub {
             on {
                 findPreference<SwitchPreferenceCompat>(
                     SupervisionAppLimitEditorAllowSwitchPreference.KEY
                 )
             } doReturn switchPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorAppBlockedTextPreference.KEY)
+            } doReturn blockedTextPreference
         }
 
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
         shadowOf(getMainLooper()).idle()
 
         assertThat(switchPreference.isChecked).isTrue()
+        assertThat(blockedTextPreference.isVisible).isFalse()
     }
 
     @Test
-    fun onCreate_updatesSwitchPreference_whenBlocked() {
+    fun onCreate_updatesSwitchPreference_whenPolicyIsBlocked() {
         mockInstalledApps(
             testPackageName,
             ColorDrawable(Color.RED),
             testLabel,
             PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_BLOCKED).build(),
         )
-        val switchPreference = SwitchPreferenceCompat(context)
+        val switchPreference =
+            SupervisionAppLimitEditorAllowSwitchPreference().createWidget(context)
+                as SwitchPreferenceCompat
+        val blockedTextPreference = Preference(context)
         mockLifeCycleContext.stub {
             on {
                 findPreference<SwitchPreferenceCompat>(
                     SupervisionAppLimitEditorAllowSwitchPreference.KEY
                 )
             } doReturn switchPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorAppBlockedTextPreference.KEY)
+            } doReturn blockedTextPreference
         }
 
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
         shadowOf(getMainLooper()).idle()
 
         assertThat(switchPreference.isChecked).isFalse()
+        assertThat(switchPreference.summaryOff)
+            .isEqualTo(
+                context.getString(
+                    R.string.supervision_app_limits_blocked_app_summary
+                )
+            )
+        assertThat(blockedTextPreference.isVisible).isTrue()
     }
 
     @Test
-    fun onCreate_updatesSwitchPreference_whenNull() {
+    fun onCreate_updatesSwitchPreference_whenPolicyIsNull() {
         mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, null)
         val switchPreference = SwitchPreferenceCompat(context)
+        val blockedTextPreference = Preference(context)
         mockLifeCycleContext.stub {
             on {
                 findPreference<SwitchPreferenceCompat>(
                     SupervisionAppLimitEditorAllowSwitchPreference.KEY
                 )
             } doReturn switchPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorAppBlockedTextPreference.KEY)
+            } doReturn blockedTextPreference
         }
 
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
         shadowOf(getMainLooper()).idle()
 
         assertThat(switchPreference.isChecked).isTrue()
+        assertThat(blockedTextPreference.isVisible).isFalse()
     }
 
     @Test
@@ -387,19 +411,23 @@ class SupervisionAppLimitEditorScreenTest {
     @Test
     fun onPreferenceChange_disableNonSystemApp_acceptsChange() {
         mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, isSystemApp = false)
-        val switchPreference = SwitchPreferenceCompat(context)
+        val switchPreference =
+            SupervisionAppLimitEditorAllowSwitchPreference().createWidget(context)
+                as SwitchPreferenceCompat
+        val blockedTextPreference = Preference(context)
         mockLifeCycleContext.stub {
             on {
                 findPreference<SwitchPreferenceCompat>(
                     SupervisionAppLimitEditorAllowSwitchPreference.KEY
                 )
             } doReturn switchPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorAppBlockedTextPreference.KEY)
+            } doReturn blockedTextPreference
         }
 
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
         shadowOf(getMainLooper()).idle()
-
-        val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
 
         val fragmentManager = testFragment.childFragmentManager
         assertThat(fragmentManager.findFragmentByTag(SystemAppWarningDialogFragment.TAG)).isNull()
@@ -408,6 +436,13 @@ class SupervisionAppLimitEditorScreenTest {
 
         assertThat(result).isTrue()
         assertThat(fragmentManager.findFragmentByTag(SystemAppWarningDialogFragment.TAG)).isNull()
+        assertThat(switchPreference.summaryOff)
+            .isEqualTo(
+                context.getString(
+                    R.string.supervision_app_limits_blocked_app_summary
+                )
+            )
+        assertThat(blockedTextPreference.isVisible).isTrue()
     }
 
     private fun mockInstalledApps(

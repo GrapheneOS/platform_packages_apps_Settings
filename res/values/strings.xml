@@ -15397,7 +15397,9 @@
     <!-- Title for app limit editor switch [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_allow_switch_title">Allow app</string>
     <!-- Summary for app entry to indicate that the app is blocked [CHAR LIMIT=NONE] -->
-    <string name="supervision_manage_all_apps_blocked_app_summary">Blocked</string>
+    <string name="supervision_app_limits_blocked_app_summary">Blocked</string>
+    <!-- Text displayed when the app is blocked.[CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_app_blocked_text">This app is now blocked on this device. It can\u2019t be seen or used.</string>
     <!-- Title for warning dialog when blocking a system app in supervision [CHAR LIMIT=NONE] -->
     <string name="supervision_app_blocking_dialog_text">If you block this app, Android and other apps may no longer function as intended. Keep in mind, you can\u2019t delete this app since it came pre-installed on this device. By blocking, you turn this app off and hide it on your device.</string>
     <!-- Positive button text for warning dialog when blocking a system app in supervision [CHAR LIMIT=20] -->
