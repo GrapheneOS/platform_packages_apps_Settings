@@ -115,6 +115,7 @@ import com.android.settings.deviceinfo.hardwareinfo.HardwareInfoApiScreen
 import com.android.settings.deviceinfo.hardwareinfo.HardwareInfoScreen
 import com.android.settings.deviceinfo.legal.LegalSettingsScreen
 import com.android.settings.deviceinfo.legal.ModuleLicensesScreen
+import com.android.settings.deviceinfo.simstatus.SimStatusApiScreen
 import com.android.settings.deviceinfo.storage.FilesStorageManagerScreen
 import com.android.settings.deviceinfo.storage.StorageManagerScreen
 import com.android.settings.deviceinfo.storage.StoragePreferenceScreen
@@ -378,6 +379,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = TermsOfAddressApiFirstScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = MyDeviceInfoApiFirstScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = MyDeviceInfoScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = SimStatusApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
+        ),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = BatteryInfoApiScreen.KEY,

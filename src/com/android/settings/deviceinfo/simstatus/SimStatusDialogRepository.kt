@@ -18,28 +18,39 @@ package com.android.settings.deviceinfo.simstatus
 
 import android.content.Context
 import android.telephony.CarrierConfigManager
+import android.telephony.ServiceState
 import android.telephony.SubscriptionManager
+import android.telephony.TelephonyDisplayInfo
+import android.telephony.TelephonyManager
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.android.settings.network.telephony.CarrierConfigRepository
 import com.android.settings.network.telephony.SimSlotRepository
+import com.android.settings.network.telephony.displayInfoFlow
 import com.android.settings.network.telephony.ims.ImsMmTelRepository
 import com.android.settings.network.telephony.ims.ImsMmTelRepositoryImpl
+import com.android.settings.network.telephony.serviceStateFlow
+import com.android.settings.network.telephony.telephonyManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.conflate
 import kotlinx.coroutines.flow.flatMapLatest
-import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalCoroutinesApi::class)
-class SimStatusDialogRepository
+// LINT.IfChange
+/**
+ * Repository for SIM status dialog information.
+ *
+ * This class is open to allow for inheritance in unit tests.
+ */
+open class SimStatusDialogRepository
 @JvmOverloads
 constructor(
     private val context: Context,
@@ -49,20 +60,39 @@ constructor(
     private val imsMmTelRepositoryFactory: (subId: Int) -> ImsMmTelRepository = { subId ->
         ImsMmTelRepositoryImpl(context, subId)
     },
+    private val serviceStateFlowFactory: (subId: Int) -> Flow<ServiceState> = { subId ->
+        context.serviceStateFlow(subId)
+    },
+    private val displayInfoFlowFactory: (subId: Int) -> Flow<TelephonyDisplayInfo> = { subId ->
+        context.displayInfoFlow(subId)
+    },
 ) {
     private val carrierConfigRepository = CarrierConfigRepository(context)
 
     data class SimStatusDialogInfo(
         val signalStrength: String? = null,
+        val signalStrengthDbm: Int? = null,
+        val signalStrengthAsu: Int? = null,
         val imsRegistered: Boolean? = null,
+        val serviceState: SimServiceState = SimServiceState.UNKNOWN,
+        val voiceNetworkType: SimNetworkType = SimNetworkType.UNKNOWN,
+        val dataNetworkType: SimNetworkType = SimNetworkType.UNKNOWN,
+        val isRoaming: Boolean = false,
+        val iccid: String? = null,
     )
 
     private data class SimStatusDialogVisibility(
         val signalStrengthShowUp: Boolean,
         val imsRegisteredShowUp: Boolean,
+        val iccidShowUp: Boolean,
     )
 
-    fun collectSimStatusDialogInfo(
+    /**
+     * Collects the SIM status dialog information.
+     *
+     * This function is open to allow for mocking in unit tests.
+     */
+    open fun collectSimStatusDialogInfo(
         lifecycleOwner: LifecycleOwner,
         simSlotIndex: Int,
         action: (info: SimStatusDialogInfo) -> Unit,
@@ -74,7 +104,12 @@ constructor(
         }
     }
 
-    private fun simStatusDialogInfoBySlotFlow(simSlotIndex: Int): Flow<SimStatusDialogInfo> =
+    /**
+     * Returns a flow of SIM status dialog information for the given slot index.
+     *
+     * This function is open to allow for mocking in unit tests.
+     */
+    open fun simStatusDialogInfoBySlotFlow(simSlotIndex: Int): Flow<SimStatusDialogInfo> =
         simSlotRepository
             .subIdInSimSlotFlow(simSlotIndex)
             .flatMapLatest { subId ->
@@ -92,26 +127,87 @@ constructor(
             combine(
                 if (visibility.signalStrengthShowUp) {
                     signalStrengthRepository.signalStrengthDisplayFlow(subId)
-                } else flowOf(null),
+                } else flowOf(Triple("0", null, null)),
                 if (visibility.imsRegisteredShowUp) {
                     imsMmTelRepositoryFactory(subId).imsRegisteredFlow()
                 } else flowOf(null),
-            ) { signalStrength, imsRegistered ->
-                SimStatusDialogInfo(signalStrength = signalStrength, imsRegistered = imsRegistered)
+                serviceStateFlowFactory(subId),
+                displayInfoFlowFactory(subId),
+            ) { signalStrengthData, imsRegistered, serviceState, displayInfo ->
+                SimStatusDialogInfo(
+                    signalStrength = signalStrengthData.first,
+                    signalStrengthDbm = signalStrengthData.second,
+                    signalStrengthAsu = signalStrengthData.third,
+                    imsRegistered = imsRegistered,
+                    serviceState = SimServiceState.fromServiceState(serviceState),
+                    isRoaming = serviceState.roaming,
+                    dataNetworkType = getDataNetworkType(subId, displayInfo),
+                    voiceNetworkType = getVoiceNetworkType(subId),
+                    iccid = if (visibility.iccidShowUp) getIccid(subId) else null,
+                )
             }
         }
 
-    private fun showUpFlow(subId: Int) = flow {
-        val visibility =
+    private fun showUpFlow(subId: Int) =
+        flowOf(
             carrierConfigRepository.transformConfig(subId) {
                 SimStatusDialogVisibility(
                     signalStrengthShowUp =
                         getBoolean(
-                            CarrierConfigManager.KEY_SHOW_SIGNAL_STRENGTH_IN_SIM_STATUS_BOOL),
+                            CarrierConfigManager.KEY_SHOW_SIGNAL_STRENGTH_IN_SIM_STATUS_BOOL
+                        ),
                     imsRegisteredShowUp =
                         getBoolean(CarrierConfigManager.KEY_SHOW_IMS_REGISTRATION_STATUS_BOOL),
+                    iccidShowUp = getBoolean(CarrierConfigManager.KEY_SHOW_ICCID_IN_SIM_STATUS_BOOL),
                 )
             }
-        emit(visibility)
+                ?: SimStatusDialogVisibility(
+                    signalStrengthShowUp = false,
+                    imsRegisteredShowUp = false,
+                    iccidShowUp = false,
+                )
+        )
+
+    private fun getDataNetworkType(subId: Int, displayInfo: TelephonyDisplayInfo?): SimNetworkType {
+        val tm = context.telephonyManager(subId)
+        val actualDataNetworkType = tm.dataNetworkType
+        val overrideNetworkType =
+            displayInfo?.overrideNetworkType ?: TelephonyDisplayInfo.OVERRIDE_NETWORK_TYPE_NONE
+
+        val isOverrideNwTypeNrAdvancedOrNsa =
+            overrideNetworkType == TelephonyDisplayInfo.OVERRIDE_NETWORK_TYPE_NR_ADVANCED ||
+                overrideNetworkType == TelephonyDisplayInfo.OVERRIDE_NETWORK_TYPE_NR_NSA
+        if (
+            actualDataNetworkType == TelephonyManager.NETWORK_TYPE_LTE &&
+                isOverrideNwTypeNrAdvancedOrNsa
+        ) {
+            return SimNetworkType.NR_NSA
+        }
+        if (
+            actualDataNetworkType == TelephonyManager.NETWORK_TYPE_LTE && shouldShow4GForLTE(subId)
+        ) {
+            return SimNetworkType.LTE_4G
+        }
+        return SimNetworkType.fromInt(actualDataNetworkType)
     }
+
+    private fun getVoiceNetworkType(subId: Int): SimNetworkType {
+        val tm = context.telephonyManager(subId)
+        val actualVoiceNetworkType = tm.voiceNetworkType
+        if (
+            actualVoiceNetworkType == TelephonyManager.NETWORK_TYPE_LTE && shouldShow4GForLTE(subId)
+        ) {
+            return SimNetworkType.LTE_4G
+        }
+        return SimNetworkType.fromInt(actualVoiceNetworkType)
+    }
+
+    private fun shouldShow4GForLTE(subId: Int): Boolean {
+        return carrierConfigRepository.transformConfig(subId) {
+            getBoolean(CarrierConfigManager.KEY_SHOW_4G_FOR_LTE_DATA_ICON_BOOL)
+        } ?: false
+    }
+
+    private fun getIccid(subId: Int): String? = context.telephonyManager(subId).simSerialNumber
 }
+// LINT.ThenChange(SimStatusDialogController.java)
