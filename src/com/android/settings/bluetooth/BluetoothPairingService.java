@@ -81,7 +81,7 @@ public final class BluetoothPairingService extends Service {
             pairingIntent.putExtra(BluetoothDevice.EXTRA_PAIRING_INITIATOR, initiator);
         }
         pairingIntent.setAction(BluetoothDevice.ACTION_PAIRING_REQUEST);
-        pairingIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        pairingIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_NO_USER_ACTION);
         return pairingIntent;
     }
 
