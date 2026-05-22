@@ -41,6 +41,7 @@ import android.content.ComponentName;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.IBinder;
+import android.os.SystemProperties;
 import android.util.Log;
 
 import com.android.settings.overlay.FeatureFactory;
@@ -48,6 +49,7 @@ import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 
 import com.google.android.setupcompat.util.WizardManagerHelper;
 
+import java.util.Arrays;
 import java.util.List;
 
 /**
@@ -125,7 +127,12 @@ public class SetNewPasswordActivity extends Activity implements SetNewPasswordCo
     @Override
     public void launchChooseLock(Bundle chooseLockFingerprintExtras) {
         final boolean isInSetupWizard = WizardManagerHelper.isAnySetupWizard(getIntent());
-        Intent intent = isInSetupWizard ? new Intent(this, SetupChooseLockGeneric.class)
+        final boolean isDesktop = Arrays.asList(
+                SystemProperties.get("ro.build.characteristics").split(",")).contains("desktop");
+        final boolean isUserSetupCompleted = WizardManagerHelper.isUserSetupComplete(this);
+
+        Intent intent = (isInSetupWizard || (isDesktop && !isUserSetupCompleted))
+                ? new Intent(this, SetupChooseLockGeneric.class)
                 : new Intent(this, ChooseLockGeneric.class);
         intent.setAction(mNewPasswordAction);
         intent.putExtras(chooseLockFingerprintExtras);
@@ -145,6 +152,10 @@ public class SetNewPasswordActivity extends Activity implements SetNewPasswordCo
             intent.putExtra(EXTRA_KEY_IS_CALLING_APP_ADMIN, true);
         }
         intent.putExtra(EXTRA_KEY_DEVICE_PASSWORD_REQUIREMENT_ONLY, mDevicePasswordRequirementOnly);
+        // This should never happen. Adding fallback mechanism
+        if (isDesktop && !isInSetupWizard && !isUserSetupCompleted) {
+            intent.putExtra(WizardManagerHelper.EXTRA_IS_SETUP_FLOW, true);
+        }
         // Copy the setup wizard intent extra to the intent.
         WizardManagerHelper.copyWizardManagerExtras(getIntent(), intent);
         startActivity(intent);
