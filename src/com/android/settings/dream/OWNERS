@@ -1,4 +1,3 @@
-brycelee@google.com
-lusilva@google.com
-wleshner@google.com
-wxyz@google.com
+# Bug component: 66910
+
+include platform/frameworks/base:/core/java/android/service/dreams/OWNERS
