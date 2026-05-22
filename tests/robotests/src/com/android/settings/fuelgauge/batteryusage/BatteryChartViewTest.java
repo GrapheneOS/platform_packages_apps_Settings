@@ -58,6 +58,37 @@ public final class BatteryChartViewTest {
     }
 
     @Test
+    public void setViewModel_validModel_initializesSlotsAndClickable() {
+        // Verifies that setting a valid view model initializes the trapezoid slots and makes the view clickable.
+        BatteryChartViewModel batteryChartViewModel =
+                new BatteryChartViewModel(
+                        List.of(90, 80, 70),
+                        List.of(0L, 0L, 0L),
+                        BatteryChartViewModel.AxisLabelPosition.BETWEEN_TRAPEZOIDS,
+                        null);
+
+        mBatteryChartView.setViewModel(batteryChartViewModel);
+
+        assertThat(mBatteryChartView.mTrapezoidSlots).hasLength(2);
+        assertThat(mBatteryChartView.isClickable()).isTrue();
+    }
+
+    @Test
+    public void onClick_invalidTouchUpEventX_doesNotInvokeCallback() {
+        // Verifies that clicking without a valid touch up event X coordinate ignores the click.
+        final int[] selectedIndex = new int[] { Integer.MIN_VALUE };
+        mBatteryChartView.setOnSelectListener(
+                trapezoidIndex -> {
+                    selectedIndex[0] = trapezoidIndex;
+                });
+        mBatteryChartView.mTouchUpEventX = Float.MIN_VALUE;
+
+        mBatteryChartView.onClick(mMockView);
+
+        assertThat(selectedIndex[0]).isEqualTo(Integer.MIN_VALUE);
+    }
+
+    @Test
     public void onClick_invokesCallback() {
         final int originalSelectedIndex = 2;
         BatteryChartViewModel batteryChartViewModel =
