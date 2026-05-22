@@ -30,6 +30,7 @@ import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
 import com.android.settings.fuelgauge.AdvancedPowerUsageDetailScreen
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.getStorage
+import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceHierarchyNode
@@ -377,19 +378,29 @@ class CatalystStateProviderExecutor(
                 callingPid = Process.myPid(),
                 callingUid = Process.myUid(),
             )
-        return if (allowedRead) {
-            val storage = metadata.getStorage(context, apiContext)
-            val rawValue =
-                storage.getValue(metadata.key, metadata.valueType as Class<*>)?.toString()
-            if (metadata.valueType == String::class.java && rawValue != null) {
+
+        if (!allowedRead) {
+            return "Error: Not allowed to read value"
+        }
+
+        val storage = metadata.getStorage(context, apiContext)
+        val value = storage.getValue(metadata.key, metadata.valueType as Class<*>) ?: return null
+
+        return when {
+            metadata.valueType == String::class.java -> {
                 // We should be smarter here and only mark external if the data is
                 // actually unsafe.
-                markStringAsExternalData(rawValue)
-            } else {
-                rawValue
+                markStringAsExternalData(value as String)
             }
-        } else {
-            "Error: Not allowed to read value"
+
+            metadata.valueType == List::class.java &&
+                metadata is ApiPreference<*, *> &&
+                CatalystFlagProviderFactory.getInstance().settingsCatalystInfraUpdate26q4() -> {
+                val apiPref = metadata as ApiPreference<List<Any>, List<Any>>
+                (value as? List<Any>)?.let(apiPref.type.externalType::toString)
+            }
+
+            else -> value.toString()
         }
     }
 

@@ -97,11 +97,12 @@ class A11yActivityScreenTest {
         whenever(mockInfo.loadSummary(any())).thenReturn(DEFAULT_SUMMARY)
         a11yManager.setInstalledAccessibilityShortcutListAsUser(listOf(mockInfo))
 
-        preferenceScreenCreator = if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
-            A11yActivityScreen(appContext, keyParameters)
-        } else {
-            A11yActivityScreen(appContext, arguments)
-        }
+        preferenceScreenCreator =
+            if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
+                A11yActivityScreen(appContext, keyParameters)
+            } else {
+                A11yActivityScreen(appContext, arguments)
+            }
     }
 
     @After
@@ -186,9 +187,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @DisableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun parameters_hasTwoA11yActivities_returnTwoItems_bundleArguments() = runTest {
         setCatalystUseKeyParameters(false)
 
@@ -220,9 +219,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @EnableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun parameters_hasTwoA11yActivities_returnTwoItems_keyParameters() = runTest {
         setCatalystUseKeyParameters(true)
 
@@ -271,9 +268,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @EnableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun featureComponentName_flagTrue_validString_parsedCorrectly_usingKeyParameters() {
         setCatalystUseKeyParameters(true)
 
@@ -305,9 +300,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @EnableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun featureComponentName_flagTrue_invalidString_throwsException_usingKeyParameters() {
         setCatalystUseKeyParameters(true)
 
@@ -351,9 +344,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @DisableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun featureComponentName_flagFalse_validParcelable_parsedCorrectly() {
         setCatalystUseKeyParameters(false)
 
@@ -367,9 +358,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @DisableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun featureComponentName_flagFalse_missingKey_throwsException() {
         setCatalystUseKeyParameters(false)
 
@@ -382,9 +371,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @DisableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun featureComponentName_flagFalse_canRetrieveTheComponentNameFromString() {
         setCatalystUseKeyParameters(false)
 
@@ -402,9 +389,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @EnableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun parameters_flagTrue_emitsKeyParametersWithString() = runTest {
         setCatalystUseKeyParameters(true)
 
@@ -471,9 +456,7 @@ class A11yActivityScreenTest {
     }
 
     @Test
-    @DisableFlags(
-        com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun parameters_flagFalse_emitsBundleWithParcelable() = runTest {
         setCatalystUseKeyParameters(false)
 
@@ -511,9 +494,13 @@ class A11yActivityScreenTest {
     }
 
     private fun setCatalystUseKeyParameters(value: Boolean) {
-        CatalystFlagProviderFactory.setProvider(object : CatalystFlagProvider {
-            override fun catalystUseKeyParameters() = value
-        })
+        CatalystFlagProviderFactory.setProvider(
+            object : CatalystFlagProvider {
+                override fun catalystUseKeyParameters() = value
+
+                override fun settingsCatalystInfraUpdate26q4() = false
+            }
+        )
     }
 
     companion object {

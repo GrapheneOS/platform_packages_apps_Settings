@@ -219,6 +219,11 @@ public class MobileNetworkSettingsTest {
             public boolean catalystUseKeyParameters() {
                 return value;
             }
+
+            @Override
+            public boolean settingsCatalystInfraUpdate26q4() {
+                return false;
+            }
         });
     }
 
