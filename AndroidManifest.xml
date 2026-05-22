@@ -6348,7 +6348,7 @@
 
         <activity
             android:name=".binarytransparency.VerifyAnotherDeviceActivity"
-            android:exported="true" />
+            android:exported="false" />
 
         <!-- This is the longest AndroidManifest.xml ever. -->
 
