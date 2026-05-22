@@ -99,6 +99,9 @@ class SatelliteSettingIndicatorController(context: Context?, preferenceKey: Stri
         val connectionGuide: Preference = screen.findPreference(KEY_SATELLITE_CONNECTION_GUIDE)!!
         val supportedService: Preference = screen.findPreference(KEY_SUPPORTED_SERVICE)!!
 
+        if (Flags.newSatelliteIcon()) {
+            supportedService.icon = SatelliteSettingIconDrawable(mContext)
+        }
         if (
             isCarrierRoamingNtnConnectedTypeManual ||
                 (isCarrierRoamingNtnConnectedTypeHybrid && !mIsDataAvailable)
@@ -109,9 +112,6 @@ class SatelliteSettingIndicatorController(context: Context?, preferenceKey: Stri
             supportedService.setTitle(R.string.title_supported_service_for_manual_type)
             supportedService.setSummary(R.string.summary_supported_service_for_manual_type)
         } else {
-            if (Flags.newSatelliteIcon()) {
-                supportedService.icon = SatelliteSettingIconDrawable(mContext)
-            }
             connectionGuide.setTitle(R.string.title_satellite_connection_guide)
             connectionGuide.setSummary(R.string.summary_satellite_connection_guide)
             supportedService.setTitle(R.string.title_supported_service)
