@@ -196,7 +196,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"El teléfono de tu hijo o hija puede desbloquearse de manera no intencional, por ejemplo, si alguien se lo acerca al dedo."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"La tablet de tu hijo puede desbloquearse de manera no intencional, por ejemplo, si alguien se la acerca al dedo."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"El dispositivo de tu hijo o hija puede desbloquearse de manera no intencional, por ejemplo, si alguien se lo acerca al dedo."</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"El dispositivo de tu hijo o hija puede desbloquearse de forma accidental; por ejemplo, si alguien coloca el dedo en el sensor.\n\nPara obtener los mejores resultados, asegúrate de que el sensor de huellas dactilares esté limpio y sin residuos."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"El dispositivo de tu hijo o hija puede desbloquearse involuntariamente; por ejemplo, si alguien coloca el dedo de tu hijo o hija en el sensor.\n\nPara obtener los mejores resultados, asegúrate de que el sensor de huellas dactilares esté limpio y sin residuos."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"Usa tu huella dactilar para desbloquear la tablet o verificar tu identidad, por ejemplo, cuando accedes a apps."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"Usa tu huella dactilar para desbloquear el dispositivo o verificar tu identidad, por ejemplo, cuando accedes a apps"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"Usa tu huella dactilar para desbloquear el teléfono o verificar tu identidad, como cuando accedes a apps"</string>
@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"La Verificación de identidad evita el acceso no deseado a tus apps. Ahora disponible con cualquier app que use el Desbloqueo facial o con huellas dactilares."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"La Verificación de identidad evita el acceso no deseado a tus apps. Ahora disponible con cualquier app que use el desbloqueo facial y con huellas dactilares."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transferencia de archivos"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Datos móviles ilimitados"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Datos móviles y Wi-Fi de uso medido ilimitados"</string>
 </resources>

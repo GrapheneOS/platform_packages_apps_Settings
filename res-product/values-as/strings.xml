@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"পৰিচয় পৰীক্ষা কৰাৰ সুবিধাটোৱে আপোনাৰ এপৰ অনাকাংক্ষিত এক্সেছ প্ৰতিৰোধ কৰে। এতিয়া ফিংগাৰপ্ৰিণ্ট বা ফে’চ আনলক ব্যৱহাৰ কৰা যিকোনো এপত উপলব্ধ।"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"পৰিচয় পৰীক্ষা কৰাৰ সুবিধাটোৱে আপোনাৰ এপৰ অনাকাংক্ষিত এক্সেছ প্ৰতিৰোধ কৰে। এতিয়া মুখাৱয়বৰ দ্বাৰা আনলক কৰা আৰু ফিংগাৰপ্ৰিণ্ট আনলক ব্যৱহাৰ কৰা যিকোনো এপত উপলব্ধ।"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ফাইল স্থানান্তৰণ"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"বাধা-নিষেধহীন ম’বাইল ডেটা"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"বাধা-নিষেধহীন ম’বাইল আৰু নিৰিখ-নিৰ্দিষ্ট ৱাই-ফাই ডেটা"</string>
 </resources>

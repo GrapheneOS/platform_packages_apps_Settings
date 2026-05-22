@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"ओळख तपासणी तुमच्या अ‍ॅप्सचा नको असलेला अ‍ॅक्सेस प्रतिबंधित करते. आता फिंगरप्रिंट किंवा फेस अनलॉक वापरणाऱ्या कोणत्याही अ‍ॅपसह उपलब्ध आहे."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"ओळख तपासणी तुमच्या अ‍ॅप्सचा नको असलेला अ‍ॅक्सेस प्रतिबंधित करते. आता चेहरा आणि फिंगरप्रिंट अनलॉक वापरणाऱ्या कोणत्याही अ‍ॅपसह उपलब्ध आहे."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"फाइल स्थानांतरण"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"अनिर्बंध मोबाइल डेटा"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"मोबाइलचा अनिर्बंध डेटा आणि मर्यादित वाय-फाय डेटा"</string>
 </resources>

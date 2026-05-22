@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"पहचान की पुष्टि करने की सुविधा, बिना अनुमति के आपके ऐप्लिकेशन ऐक्सेस किए जाने से रोकती है. अब यह सुविधा, फ़िंगरप्रिंट या फे़स अनलॉक की सुविधा वाले हर ऐप्लिकेशन के लिए उपलब्ध है."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"पहचान की पुष्टि करने की सुविधा, बिना अनुमति के आपके ऐप्लिकेशन ऐक्सेस किए जाने से रोकती है. अब यह सुविधा, चेहरे से अनलॉक करने और फ़िंगरप्रिंट अनलॉक की सुविधा वाले हर ऐप्लिकेशन के लिए उपलब्ध है."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"फ़ाइल ट्रांसफ़र करें"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"बिना पाबंदी वाला मोबाइल डेटा प्लान"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"बिना पाबंदी वाला मोबाइल डेटा प्लान और सीमित डेटा वाला वाई-फ़ाई"</string>
 </resources>

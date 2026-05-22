@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"पहिचान पुष्टि गर्ने सुविधाले तपाईंका एपहरू अनावश्यक रूपमा एक्सेस गर्न दिँदैन। यो सुविधा अहिले फिंगरप्रिन्ट वा फेस अनलक प्रयोग गर्ने सबै एपमा उपलब्ध छ।"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"पहिचान पुष्टि गर्ने सुविधाले तपाईंका एपहरू अनावश्यक रूपमा एक्सेस गर्न दिँदैन। यो सुविधा अहिले अनुहार प्रयोग गरी अनलक गर्ने सुविधा र फिंगरप्रिन्ट अनलक प्रयोग गर्ने सबै एपमा उपलब्ध छ।"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"फाइल ट्रान्स्फर"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"असीमित मोबाइल डेटा"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"असीमित मोबाइल डेटा र सीमा तोकिएको Wi-Fi डेटा"</string>
 </resources>
