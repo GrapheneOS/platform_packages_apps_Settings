@@ -26,8 +26,8 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.mockito.Mockito.never;
 
-import android.app.admin.PolicyIdentifier;
 import android.app.admin.flags.Flags;
+import android.app.admin.policy.DateTime;
 import android.app.time.Capabilities;
 import android.app.time.TimeManager;
 import android.app.time.TimeZoneCapabilitiesAndConfig;
@@ -249,8 +249,8 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
     @Test
     @TestParameters({
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED +"}"
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     public void updateState_autoTimeZonePolicyForcedValues_shouldDisableSetting(
@@ -259,7 +259,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
         setupEnforcingAdminForAutoTimeZonePolicy();
 
         mController.updateState(mPreference);
@@ -269,8 +269,8 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
     @Test
     @TestParameters({
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED +"}"
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED +"}"
     })
     @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     public void updateState_autoTimeZonePolicyForcedValues_shouldNotDisableSetting_flagDisabled(
@@ -279,7 +279,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
         setupEnforcingAdminForAutoTimeZonePolicy();
 
         mController.updateState(mPreference);
@@ -289,9 +289,9 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
     @Test
     @TestParameters({
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     public void updateState_autoTimeZoneUnenforced_settingDisabled_userRestrictionChecked(
@@ -301,7 +301,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
         setupEnforcingAdminForAutoTimeZonePolicy();
 
         mController.updateState(mPreference);
@@ -313,9 +313,9 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
     @Test
     @TestParameters({
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
     })
     @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     public void
@@ -326,7 +326,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
         setupEnforcingAdminForAutoTimeZonePolicy();
 
         mController.updateState(mPreference);
@@ -350,8 +350,8 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
     @Test
     @TestParameters({
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED +"}"
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     public void isPolicyEnforcedByAdmin_returnTrue_ifEnforcedByPolicyValues(
@@ -360,7 +360,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
 
         setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
         setupEnforcingAdminForAutoTimeZonePolicy();
@@ -371,9 +371,9 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
     @Test
     @TestParameters({
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     public void isPolicyEnforcedByAdmin_returnFalse_ifUnEnforcedByPolicyValues(
@@ -382,7 +382,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
 
         setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
         setupEnforcingAdminForAutoTimeZonePolicy();
@@ -393,9 +393,9 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
 
     @Test
     @TestParameters({
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
-        "{autoTimeZonePolicyValue: " + PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     public void isPolicyEnforcedByAdmin_returnTrue_ifUnEnforcedByPolicyValues_userRestrictionSet(
@@ -404,7 +404,7 @@ public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTe
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
 
         setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
         setupEnforcingAdminForAutoTimeZonePolicy();
