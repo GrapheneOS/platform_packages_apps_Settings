@@ -28,6 +28,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.spa.app.specialaccess.ComputerControlAgentPageModel
+import com.android.settingslib.spa.framework.util.formatString
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -102,7 +103,13 @@ class ComputerControlAgentPageProviderTest {
 
         val summary = listModel.getSummary(context, app)
 
-        assertThat(summary).contains("1 app allowed")
+        assertThat(summary)
+            .isEqualTo(
+                context.formatString(
+                    R.string.computer_control_automation_apps_allowed,
+                    "count" to 1,
+                )
+            )
     }
 
     @Test
@@ -118,6 +125,12 @@ class ComputerControlAgentPageProviderTest {
 
         val summary = listModel.getSummary(context, app)
 
-        assertThat(summary).contains("2 apps allowed")
+        assertThat(summary)
+            .isEqualTo(
+                context.formatString(
+                    R.string.computer_control_automation_apps_allowed,
+                    "count" to 2,
+                )
+            )
     }
 }

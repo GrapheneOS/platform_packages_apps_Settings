@@ -280,7 +280,7 @@ internal fun AssistantRequirementCard(appLabel: String, modifier: Modifier = Mod
             Text(
                 text =
                     stringResource(
-                        R.string.computer_control_automation_banner_to_change_assistant_button_text
+                        R.string.computer_control_automation_default_digital_assistant_settings
                     )
             )
         }
