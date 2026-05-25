@@ -32,7 +32,8 @@ import kotlin.math.min
 class NumberedIconDrawable(context: Context, number: Int, @ColorRes textColorResId: Int) :
     Drawable() {
 
-    private val numberText: String = number.toString()
+    private val numberText: String =
+        String.format(context.resources.configuration.locales[0], "%d", number)
     private val textBounds = Rect()
 
     private val defaultColor = context.getColor(com.android.internal.R.color.materialColorOnSurface)
