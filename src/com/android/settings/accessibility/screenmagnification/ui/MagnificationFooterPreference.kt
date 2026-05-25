@@ -18,10 +18,14 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.content.pm.PackageManager
+import android.hardware.input.InputManager
 import android.icu.text.MessageFormat
+import android.os.Handler
+import android.os.Looper
 import android.text.Html
 import com.android.server.accessibility.Flags
 import com.android.settings.R
+import com.android.settings.accessibility.Flags as SettingsFlag
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceBinding
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceMetadata
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
@@ -39,6 +43,7 @@ class MagnificationFooterPreference(override val helpResource: Int) :
     PreferenceTitleProvider,
     PreferenceLifecycleProvider {
     private var mSettingsKeyedObserver: KeyedObserver<String>? = null
+    private var mInputDeviceListener: InputDeviceListener? = null
 
     override val key: String
         get() = KEY
@@ -60,6 +65,14 @@ class MagnificationFooterPreference(override val helpResource: Int) :
         mSettingsKeyedObserver = observer
         val storage = SettingsSecureStore.get(context)
         storage.addObserver(OneFingerPanningSwitchPreference.KEY, observer, HandlerExecutor.main)
+
+        if (SettingsFlag.enableMagnificationPreferenceDynamicUpdateViaInputListener()) {
+            val inputDeviceListener = InputDeviceListener(context, KEY)
+            mInputDeviceListener = inputDeviceListener
+            context
+                .getSystemService(InputManager::class.java)
+                ?.registerInputDeviceListener(inputDeviceListener, Handler(Looper.getMainLooper()))
+        }
     }
 
     override fun onStop(context: PreferenceLifecycleContext) {
@@ -67,6 +80,15 @@ class MagnificationFooterPreference(override val helpResource: Int) :
             val storage = SettingsSecureStore.get(context)
             storage.removeObserver(OneFingerPanningSwitchPreference.KEY, it)
             mSettingsKeyedObserver = null
+        }
+        if (SettingsFlag.enableMagnificationPreferenceDynamicUpdateViaInputListener()) {
+            mInputDeviceListener?.let {
+                context
+                    .getSystemService(InputManager::class.java)
+                    ?.unregisterInputDeviceListener(it)
+                it.cancelPendingUpdates()
+                mInputDeviceListener = null
+            }
         }
     }
 

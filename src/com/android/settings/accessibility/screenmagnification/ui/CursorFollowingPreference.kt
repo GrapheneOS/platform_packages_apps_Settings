@@ -17,9 +17,13 @@
 package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
+import android.hardware.input.InputManager
+import android.os.Handler
+import android.os.Looper
 import android.provider.Settings
 import androidx.preference.Preference
 import com.android.settings.R
+import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.ALL
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode.FULLSCREEN
@@ -53,6 +57,7 @@ class CursorFollowingPreference :
     KeyedObserver<String?> {
 
     private lateinit var lifecycleContext: PreferenceLifecycleContext
+    private var mInputDeviceListener: InputDeviceListener? = null
 
     override val valueType: Class<Int>
         get() = Int::class.javaObjectType
@@ -129,11 +134,27 @@ class CursorFollowingPreference :
         super.onStart(context)
         storage(context)
             .addObserver(MagnificationCapabilities.KEY_CAPABILITY, this, HandlerExecutor.main)
+        if (Flags.enableMagnificationPreferenceDynamicUpdateViaInputListener()) {
+            val inputDeviceListener = InputDeviceListener(context, KEY)
+            mInputDeviceListener = inputDeviceListener
+            context
+                .getSystemService(InputManager::class.java)
+                ?.registerInputDeviceListener(inputDeviceListener, Handler(Looper.getMainLooper()))
+        }
     }
 
     override fun onStop(context: PreferenceLifecycleContext) {
         super.onStop(context)
         storage(context).removeObserver(MagnificationCapabilities.KEY_CAPABILITY, this)
+        if (Flags.enableMagnificationPreferenceDynamicUpdateViaInputListener()) {
+            mInputDeviceListener?.let {
+                context
+                    .getSystemService(InputManager::class.java)
+                    ?.unregisterInputDeviceListener(it)
+                it.cancelPendingUpdates()
+                mInputDeviceListener = null
+            }
+        }
     }
 
     override fun onKeyChanged(key: String?, reason: Int) {

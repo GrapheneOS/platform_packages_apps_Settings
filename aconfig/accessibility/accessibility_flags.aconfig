@@ -119,6 +119,16 @@ flag {
 }
 
 flag {
+  name: "enable_magnification_preference_dynamic_update_via_input_listener"
+  namespace: "accessibility"
+  description: "Dynamically updates the preference state by registering an InputDeviceListener to monitor input device changes."
+  bug: "514207517"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}
+
+flag {
     name: "enable_setuplib_in_a11y_setup_page"
     namespace: "accessibility"
     description: "Decides whether to use new accessibility setup page uses the SetupLib implementation."
