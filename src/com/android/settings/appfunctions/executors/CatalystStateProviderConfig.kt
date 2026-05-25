@@ -73,6 +73,7 @@ import com.android.settings.applications.specialaccess.InteractAcrossProfilesApp
 import com.android.settings.applications.specialaccess.ManageWriteSettingsAppDetailScreen
 import com.android.settings.applications.specialaccess.ManageWriteSettingsAppListScreen
 import com.android.settings.applications.specialaccess.SpecialAccessSettingsScreen
+import com.android.settings.applications.specialaccess.WifiControlAppDetailApiFirstScreen
 import com.android.settings.applications.specialaccess.WifiControlAppDetailScreen
 import com.android.settings.applications.specialaccess.WifiControlAppListApiScreen
 import com.android.settings.applications.specialaccess.WifiControlAppListScreen
@@ -605,6 +606,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = WifiControlAppListApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = WifiControlAppDetailApiFirstScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = WifiControlAppListScreen.KEY),
