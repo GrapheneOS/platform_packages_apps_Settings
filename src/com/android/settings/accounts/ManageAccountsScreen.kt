@@ -22,7 +22,6 @@ import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.flags.Flags
-import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.PreferenceIconProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
@@ -44,9 +43,8 @@ class ManageAccountsScreen : PreferenceScreenMixin, PreferenceIconProvider {
     override val title: Int
         get() = R.string.accounts_and_backup_manage_accounts_title
 
-    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
-        get() = R.string.top_level_accounts_and_backup_purpose
+        get() = R.string.manage_accounts_purpose
 
     override fun getIcon(context: Context) = R.drawable.ic_manage_accounts
 

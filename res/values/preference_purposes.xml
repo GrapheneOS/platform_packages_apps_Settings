@@ -735,8 +735,9 @@
     <string name="one_handed_pref_screen_main_switch_purpose" translatable="false">Toggles the one-handed system gesture which pulls down the top half of the screen</string>
     <string name="one_handed_pref_screen_shortcut_purpose" translatable="false">Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture</string>
     <string name="one_handed_pref_screen_swipe_down_purpose" translatable="false">Sets the behavior for swiping down, whether to move the screen down or to show notifications</string>
-    <string name="manage_accounts_purpose" translatable="false">manage_accounts_pref</string>
+    <string name="manage_accounts_purpose" translatable="false">Allows users to manage the accounts added to the device.</string>
     <string name="accounts_category_purpose" translatable="false">accounts_category</string>
+    <string name="auto_sync_account_purpose" translatable="false">Lets apps automatically refresh data in the background to keep accounts up to date.</string>
     <string name="backup_category_purpose" translatable="false">backup_category</string>
     <!-- Long press power button screen start -->
     <string name="long_press_power_assistant_sensitivity_purpose" translatable="false">Sets the duration the power button must be held to trigger the assigned long-press action.</string>
