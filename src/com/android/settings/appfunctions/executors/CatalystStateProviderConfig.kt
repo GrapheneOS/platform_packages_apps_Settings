@@ -247,6 +247,7 @@ import com.android.settings.spa.app.specialaccess.NfcTagAppsSettingsApiScreen
 import com.android.settings.spa.app.specialaccess.NfcTagAppsSettingsAppDetailApiScreen
 import com.android.settings.spa.app.specialaccess.TurnScreenOnAppsApiScreen
 import com.android.settings.spa.app.specialaccess.TurnScreenOnAppsDetailApiScreen
+import com.android.settings.spa.app.specialaccess.UsageDataAppDetailApiScreen
 import com.android.settings.spa.app.specialaccess.UsageDataAppListApiScreen
 import com.android.settings.spa.notification.AppListNotificationsApiScreen
 import com.android.settings.supervision.SupervisionDashboardScreen
@@ -675,6 +676,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = UsageDataAppListApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = UsageDataAppDetailApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
         PerScreenCatalystConfig(
