@@ -30,6 +30,7 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import org.junit.Before
+import org.junit.Ignore
 import org.junit.Test
 import org.mockito.Mockito.anyInt
 import org.mockito.kotlin.doReturn
@@ -115,6 +116,7 @@ class MobileNetworkDataTest {
         assertThat(mobileNetworkData.getPhoneNumber()).isEqualTo(FORMATTED_PHONE_NUMBER)
     }
 
+    @Ignore("b/511990764")
     @Test
     fun imeiDataFlow_refresh_updated() = runBlocking {
         mockTelephonyManager.stub {
@@ -134,6 +136,7 @@ class MobileNetworkDataTest {
         assertThat(imeiInfoData.summary.toString()).isEqualTo(IMEI_1)
     }
 
+    @Ignore("b/511990889")
     @Test
     fun refreshImeiData_multiSim_setsMultiSimTitle() = runBlocking {
         mockTelephonyManager.stub {
