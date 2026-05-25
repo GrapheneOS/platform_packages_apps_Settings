@@ -20,6 +20,8 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.content.pm.PackageManager.ApplicationInfoFlags
+import android.content.pm.verify.domain.DomainVerificationManager
+import android.content.pm.verify.domain.DomainVerificationUserState
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -44,6 +46,7 @@ import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 import org.robolectric.shadows.ShadowPackageManager
 import org.robolectric.shadows.ShadowSystemProperties
 
@@ -54,13 +57,20 @@ class AppLaunchApiScreenTest {
 
     private lateinit var tester: ApiTester
     private val packageManager = mock<PackageManager>()
+    private val domainVerificationManager = mock<DomainVerificationManager>()
+    private val domainVerificationUserState = mock<DomainVerificationUserState>()
     private lateinit var context: Context
 
     @Before
     fun setUp() {
-        context = spy(ApplicationProvider.getApplicationContext()) {
-            on { packageManager } doReturn packageManager
-        }
+        context =
+            spy(ApplicationProvider.getApplicationContext()) {
+                on { packageManager } doReturn packageManager
+                on { getSystemService(DomainVerificationManager::class.java) } doReturn
+                    domainVerificationManager
+                on { checkPermission(any(), any(), any()) } doReturn
+                    PackageManager.PERMISSION_GRANTED
+            }
 
         tester = ApiTester(AppLaunchApiScreen(), context)
     }
@@ -93,10 +103,11 @@ class AppLaunchApiScreenTest {
 
     @Test
     fun getLaunchIntent_nullApp_shouldThrowFailedPreconditionException() {
-        val packageInfoWithNullApp = PackageInfo().apply {
-            packageName = PACKAGE_NAME
-            applicationInfo = null
-        }
+        val packageInfoWithNullApp =
+            PackageInfo().apply {
+                packageName = PACKAGE_NAME
+                applicationInfo = null
+            }
         installApp(null, packageInfoWithNullApp)
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to PACKAGE_NAME))
 
@@ -120,29 +131,95 @@ class AppLaunchApiScreenTest {
         assertThrows(FailedPreconditionException::class.java) { tester.getLaunchIntent() }
     }
 
-    private fun installApp(appInfo: ApplicationInfo?, packageInfo: PackageInfo? = null) {
-        val appInfoToInstall = appInfo ?: FakeAppInfo()
-        val packageInfoToInstall = packageInfo ?: PackageInfo().apply {
-            this.packageName = PACKAGE_NAME
-            this.applicationInfo = appInfo
+    @Test
+    fun get_appLaunchModeSelector_userStateNull_shouldThrowFailedPreconditionException() {
+        installApp(FakeAppInfo())
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to PACKAGE_NAME))
+        domainVerificationManager.stub {
+            on { getDomainVerificationUserState(PACKAGE_NAME) } doReturn null
         }
 
+        assertThrows(FailedPreconditionException::class.java) {
+            tester.get<Int>(AppLaunchApiScreen.RADIO_PREFERENCE_KEY)
+        }
+    }
+
+    @Test
+    fun get_appLaunchModeSelector_linkHandlingAllowed_returnsOpenInApp() {
+        installApp(FakeAppInfo())
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to PACKAGE_NAME))
+        domainVerificationUserState.stub { on { isLinkHandlingAllowed } doReturn true }
+        domainVerificationManager.stub {
+            on { getDomainVerificationUserState(PACKAGE_NAME) } doReturn domainVerificationUserState
+        }
+
+        val mode = tester.get<Int>(AppLaunchApiScreen.RADIO_PREFERENCE_KEY)
+
+        assertThat(mode).isEqualTo(AppLaunchApiScreen.OPEN_IN_APP_VALUE)
+    }
+
+    @Test
+    fun get_appLaunchModeSelector_linkHandlingNotAllowed_returnsOpenInBrowser() {
+        installApp(FakeAppInfo())
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to PACKAGE_NAME))
+        domainVerificationUserState.stub { on { isLinkHandlingAllowed } doReturn false }
+        domainVerificationManager.stub {
+            on { getDomainVerificationUserState(PACKAGE_NAME) } doReturn domainVerificationUserState
+        }
+
+        val mode = tester.get<Int>(AppLaunchApiScreen.RADIO_PREFERENCE_KEY)
+
+        assertThat(mode).isEqualTo(AppLaunchApiScreen.OPEN_IN_BROWSER_VALUE)
+    }
+
+    @Test
+    fun set_appLaunchModeSelector_openInApp_setsAllowedTrue() {
+        installApp(FakeAppInfo())
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to PACKAGE_NAME))
+        domainVerificationUserState.stub { on { isLinkHandlingAllowed } doReturn false }
+        domainVerificationManager.stub {
+            on { getDomainVerificationUserState(PACKAGE_NAME) } doReturn domainVerificationUserState
+        }
+
+        tester.set(AppLaunchApiScreen.RADIO_PREFERENCE_KEY, AppLaunchApiScreen.OPEN_IN_APP_VALUE)
+
+        verify(domainVerificationManager)
+            .setDomainVerificationLinkHandlingAllowed(PACKAGE_NAME, true)
+    }
+
+    @Test
+    fun set_appLaunchModeSelector_openInBrowser_setsAllowedFalse() {
+        installApp(FakeAppInfo())
+        tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to PACKAGE_NAME))
+        domainVerificationUserState.stub { on { isLinkHandlingAllowed } doReturn true }
+        domainVerificationManager.stub {
+            on { getDomainVerificationUserState(PACKAGE_NAME) } doReturn domainVerificationUserState
+        }
+
+        tester.set(
+            AppLaunchApiScreen.RADIO_PREFERENCE_KEY,
+            AppLaunchApiScreen.OPEN_IN_BROWSER_VALUE,
+        )
+
+        verify(domainVerificationManager)
+            .setDomainVerificationLinkHandlingAllowed(PACKAGE_NAME, false)
+    }
+
+    private fun installApp(appInfo: ApplicationInfo?, packageInfo: PackageInfo? = null) {
+        val appInfoToInstall = appInfo ?: FakeAppInfo()
+        val packageInfoToInstall =
+            packageInfo
+                ?: PackageInfo().apply {
+                    this.packageName = PACKAGE_NAME
+                    this.applicationInfo = appInfo
+                }
+
         packageManager.stub {
-            on {
-                getInstalledApplicationsAsUser(
-                    any<ApplicationInfoFlags>(),
-                    anyInt()
-                )
-            } doReturn listOf(appInfoToInstall)
-            on {
-                getPackageInfo(
-                    anyString(),
-                    any<PackageManager.PackageInfoFlags>()
-                )
-            } doReturn packageInfoToInstall
-            on {
-                getPackageInfo(anyString(), anyInt())
-            } doReturn packageInfoToInstall
+            on { getInstalledApplicationsAsUser(any<ApplicationInfoFlags>(), anyInt()) } doReturn
+                listOf(appInfoToInstall)
+            on { getPackageInfo(anyString(), any<PackageManager.PackageInfoFlags>()) } doReturn
+                packageInfoToInstall
+            on { getPackageInfo(anyString(), anyInt()) } doReturn packageInfoToInstall
         }
     }
 

@@ -32,6 +32,8 @@
     <string name="app_launch_screen_app_disabled" translatable="false">The app is disabled.</string>
     <string name="app_launch_screen_app_instant" translatable="false">The app is an instant app.</string>
     <string name="app_launch_screen_app_browser" translatable="false">The app is a browser app.</string>
+    <string name="app_launch_preference_preconditions" translatable="false">The \"app domain verification state\" must be available. This represents whether the app is configured to handle App Links for specific domains and the user\'s preference for those links.</string>
+    <string name="app_launch_preference_disabled" translatable="false">The app domain verification state is not available.</string>
     <string name="double_press_power_gesture_precondition" translatable="false">The device must support the double-press power button gesture.</string>
     <string name="wallet_feature_precondition" translatable="false">The device must support the wallet feature.</string>
     <string name="api_double_tap_power_screen_gesture_unsupported" translatable="false">This device does not support the double-press power button gesture.</string>
