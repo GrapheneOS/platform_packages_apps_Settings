@@ -17,6 +17,7 @@ package com.android.settings.network.telephony.satellite
 
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.provider.Settings
 import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC
 import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID
@@ -92,80 +93,21 @@ constructor(
         }
 
         viewScope = viewLifecycleOwner.lifecycleScope
-        viewScope?.launch {
-            val repository =
-                FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
-            if (!repository.isSatelliteAttachSupported(mSubId)) {
-                preference?.isVisible = false
-                return@launch
-            }
-
-            val isSatelliteEntitlementSupported = repository.isSatelliteEntitlementSupported(mSubId)
-
-            when (carrierRoamingNtnConnectedType) {
-                CARRIER_ROAMING_NTN_CONNECT_MANUAL -> {
-                    // Hide switch widget for manual mode.
-                    preference?.setSwitchVisibility(false)
-                    preference?.isVisible = actionManual()
-                }
-
-                CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC -> {
-                    preference?.setSwitchVisibility(Flags.enableSatelliteToggle())
-                    preference?.isVisible = true
-                    if (!isSatelliteEntitlementSupported) {
-                        preference?.setSummary(
-                            R.string.satellite_setting_summary_without_entitlement
-                        )
-                        // Freeze the switch widget to false if they have no entitlement
-                        preference?.setSwitchEnabled(false)
-                        return@launch
-                    }
-                    val isSatelliteEligible =
-                        SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)
-
-                    preference?.setSummary(
-                        if (isSatelliteEligible) R.string.satellite_setting_enabled_summary
-                        else R.string.satellite_setting_disabled_summary
-                    )
-                }
-
-                CARRIER_ROAMING_NTN_CONNECT_HYBRID -> {
-                    if (
-                        isSatelliteEntitlementSupported &&
-                            SatelliteCarrierSettingUtils.isSatelliteAccountEligible(
-                                mContext,
-                                mSubId,
-                            )
-                    ) {
-                        preference?.setSwitchVisibility(Flags.enableSatelliteToggle())
-                        preference?.setSummary(R.string.satellite_setting_enabled_summary)
-                    } else {
-                        // Degraded Hybrid state -> hide switch
-                        preference?.setSwitchVisibility(false)
-                        preference?.isVisible = actionManual()
-                    }
-                }
-            }
-        }
-    }
-
-    private suspend fun actionManual(): Boolean {
-        if (
-            satelliteRepository.requestIsSupportedFlow().first() &&
-                satelliteRepository.carrierRoamingNtnAvailableServicesChangedFlow(mSubId).first()
-        ) {
-            preference?.setSummary(R.string.satellite_setting_enabled_summary)
-            viewScope?.launch {
-                satelliteRepository
-                    .isSatelliteAccessConfigurationForCurrentLocationFlow(mSubId)
-                    .collect { it -> preference?.isEnabled = it }
-            }
-            return true
-        }
-        return false
     }
 
     override fun getAvailabilityStatus(subId: Int): Int {
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+
+        val isHardwareSupported = repository.isSatelliteHardwareSupported()
+        val isCarrierSupported = repository.isSatelliteAttachSupported(subId)
+        Log.d(TAG, "getAvailabilityStatus: subId=$subId, isHardwareSupported=$isHardwareSupported," +
+          " isCarrierSupported=$isCarrierSupported")
+
+        if (!isHardwareSupported || !isCarrierSupported) {
+            return UNSUPPORTED_ON_DEVICE
+        }
+
         return if (SubscriptionManager.isValidSubscriptionId(subId)) AVAILABLE
         else CONDITIONALLY_UNAVAILABLE
     }
@@ -174,20 +116,88 @@ constructor(
         super.displayPreference(screen)
         preference = screen.findPreference<SatellitePreference>(preferenceKey)
 
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        val isEntitled = repository.isSatelliteEntitlementSupported(mSubId)
+        val isSupported = repository.isSatelliteAttachSupported(mSubId)
+        val isEligible = SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)
+        carrierRoamingNtnConnectedType = repository.getSatelliteNtnConnectType(mSubId)
+
+        Log.d(TAG, "displayPreference: subId=$mSubId, isEntitled=$isEntitled, " +
+            "isSupported=$isSupported, connectType=$carrierRoamingNtnConnectedType, " +
+            "isEligible=$isEligible")
+
+        preference?.isVisible = isSupported
+
         val isSwitchVisible =
             Flags.enableSatelliteToggle() &&
+                repository.isSatelliteConnectivityUiEnabled() &&
+                isEntitled &&
+                isSupported &&
+                isEligible &&
                 (carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC ||
                     carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_HYBRID)
 
         preference?.setSwitchVisibility(isSwitchVisible)
-        preference?.onPreferenceChangeListener = this
 
-        // Sync visual state in case isSatelliteEnabled was updated before this method ran.
+        if (isSupported) {
+            val needsEntitlement = carrierRoamingNtnConnectedType != CARRIER_ROAMING_NTN_CONNECT_MANUAL
+            if (needsEntitlement && !isEntitled) {
+                preference?.setSummary(R.string.satellite_setting_summary_without_entitlement)
+            } else {
+                val isSatelliteEligible =
+                    SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)
+                preference?.setSummary(
+                    if (isSatelliteEligible) R.string.satellite_setting_enabled_summary
+                    else R.string.satellite_setting_disabled_summary
+                )
+            }
+        }
+
+        preference?.onPreferenceChangeListener = this
         preference?.isChecked = isSatelliteEnabled
+
+        if (isSupported) {
+            preference?.forceRefresh()
+        }
     }
 
     override fun updateState(preference: Preference) {
         super.updateState(preference)
+
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        val isEntitled = repository.isSatelliteEntitlementSupported(mSubId)
+        val isSupported = repository.isSatelliteAttachSupported(mSubId)
+        val isEligible = SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)
+        carrierRoamingNtnConnectedType = repository.getSatelliteNtnConnectType(mSubId)
+
+        val isSwitchVisible =
+            Flags.enableSatelliteToggle() &&
+                repository.isSatelliteConnectivityUiEnabled() &&
+                isEntitled &&
+                isSupported &&
+                isEligible &&
+                (carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC ||
+                    carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_HYBRID)
+
+        (preference as? SatellitePreference)?.setSwitchVisibility(isSwitchVisible)
+
+        if (isSupported) {
+            val needsEntitlement = carrierRoamingNtnConnectedType != CARRIER_ROAMING_NTN_CONNECT_MANUAL
+            if (needsEntitlement && !isEntitled) {
+                preference.summary =
+                    mContext.getString(R.string.satellite_setting_summary_without_entitlement)
+                return
+            } else {
+                Log.d(TAG, "updateState: subId=$mSubId, isEntitled=true, isEligible=$isEligible")
+                preference.summary = mContext.getString(
+                    if (isEligible) R.string.satellite_setting_enabled_summary
+                    else R.string.satellite_setting_disabled_summary
+                )
+            }
+        }
+
         if (SatelliteUtils.isLteBasedNtnSupported(mSubId)) {
             requestIsEnabled()
         }
@@ -202,6 +212,7 @@ constructor(
 
         if (pref !is SatellitePreference) return false
         val isChecked = newValue as Boolean
+        Log.d(TAG, "onPreferenceChange: User toggled Satellite to $isChecked for subId=$mSubId")
 
         isSatelliteEnabled = isChecked
         pref.setSwitchEnabled(false)
@@ -212,6 +223,7 @@ constructor(
                     ?: false
 
             pref.setSwitchEnabled(true)
+            Log.d(TAG, "onPreferenceChange: framework requestEnabled($isChecked) result: $success")
 
             if (!success) {
                 Log.e(TAG, "Failed to set enabled=$isChecked")
@@ -278,7 +290,9 @@ constructor(
                 val repository =
                     FeatureFactory.featureFactory.telephonyFeatureProvider
                         .satelliteSettingsRepository
-                if (!repository.isSatelliteAttachSupported(subId)) {
+
+                if (!repository.isSatelliteHardwareSupported() ||
+                    !repository.isSatelliteAttachSupported(subId)) {
                     return@runBlocking false
                 }
 

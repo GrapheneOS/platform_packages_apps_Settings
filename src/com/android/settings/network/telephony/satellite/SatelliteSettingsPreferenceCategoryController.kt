@@ -16,38 +16,53 @@
 package com.android.settings.network.telephony.satellite
 
 import android.content.Context
-import androidx.lifecycle.DefaultLifecycleObserver
-import androidx.lifecycle.LifecycleOwner
+import android.content.pm.PackageManager
+import android.util.Log
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceScreen
-import com.android.settings.core.BasePreferenceController
+import com.android.settings.network.telephony.TelephonyBasePreferenceController
+import com.android.settings.overlay.FeatureFactory
 
 /** Preference controller for Satellite functions in mobile network settings. */
 class SatelliteSettingsPreferenceCategoryController(context: Context, key: String) :
-    BasePreferenceController(context, key), DefaultLifecycleObserver {
+    TelephonyBasePreferenceController(context, key) {
+
     private var preferenceCategory: PreferenceCategory? = null
 
-    override fun getAvailabilityStatus() = AVAILABLE
+    /** Initialize the subscription ID. */
+    fun init(subId: Int) {
+        mSubId = subId
+    }
+
+    override fun getAvailabilityStatus(subId: Int): Int {
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+
+        if (!repository.isSatelliteHardwareSupported() ||
+            !repository.isSatelliteAttachSupported(subId)) {
+            return UNSUPPORTED_ON_DEVICE
+        }
+
+        return AVAILABLE
+    }
 
     override fun displayPreference(screen: PreferenceScreen) {
+        super.displayPreference(screen)
         preferenceCategory = screen.findPreference(preferenceKey) as PreferenceCategory?
+
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        if (!repository.isSatelliteHardwareSupported()) {
+            preferenceCategory?.isVisible = false
+            return
+        }
+        val isSupported = repository.isSatelliteAttachSupported(mSubId)
+        Log.d(TAG, "displayPreference: subId=$mSubId, isSupported=$isSupported")
+
+        preferenceCategory?.isVisible = isSupported
     }
 
-    override fun onResume(owner: LifecycleOwner) {
-        preferenceCategory?.isVisible = hasVisiblePreference(preferenceCategory)
-    }
-
-    fun hasVisiblePreference(category: PreferenceCategory?): Boolean {
-        if (category == null) {
-            return false
-        }
-
-        for (i in 0 until category.preferenceCount) {
-            val preference = category.getPreference(i)
-            if (preference.isVisible) {
-                return true
-            }
-        }
-        return false
+    companion object {
+        private const val TAG = "SatelliteCategoryCtrl"
     }
 }

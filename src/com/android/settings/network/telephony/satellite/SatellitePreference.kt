@@ -35,4 +35,9 @@ class SatellitePreference @JvmOverloads constructor(context: Context, attrs: Att
             notifyChanged()
         }
     }
+
+    /** Triggers a redraw of the preference in the list. */
+    fun forceRefresh() {
+        notifyChanged()
+    }
 }

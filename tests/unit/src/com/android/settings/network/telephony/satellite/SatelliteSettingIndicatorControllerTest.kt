@@ -31,6 +31,7 @@ import androidx.preference.PreferenceManager
 import androidx.preference.PreferenceScreen
 import androidx.test.annotation.UiThreadTest
 import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.internal.telephony.flags.Flags
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.ResourcesUtils
@@ -38,13 +39,15 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
 import org.mockito.MockitoAnnotations
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.whenever
+import java.util.Collections
 
-@UiThreadTest
+@RunWith(AndroidJUnit4::class)
 class SatelliteSettingIndicatorControllerTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
@@ -65,6 +68,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     fun updateState_autoModeAndAccEligibleDataAvailableAndSupported_correctString() {
         setAutoModeCarrierConfig()
         mController?.init(TEST_SUB_ID)
@@ -103,6 +107,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     fun updateState_autoModeAndAccEligibleDataAvailableAndConstrained_correctString() {
         setAutoModeCarrierConfig()
         mController?.init(TEST_SUB_ID)
@@ -145,6 +150,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     fun updateState_autoModeAndAccIneligibleDataUnavailable_prefDisabledAndCorrectString() {
         setAutoModeCarrierConfig()
         mController?.init(TEST_SUB_ID)
@@ -187,6 +193,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     fun updateState_autoModeAndAccEligibleDataUnavailable_prefEnabledAndCorrectString() {
         setAutoModeCarrierConfig()
         mController?.init(TEST_SUB_ID)
@@ -229,6 +236,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     fun updateState_manualModeAndSmsAvailble_prefEnabledAndCorrectString() {
         setManualModeCarrierConfig()
         mController?.init(TEST_SUB_ID)
@@ -281,6 +289,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     fun updateState_manualModeAndSmsUnAvailble_prefDisabledAndCorrectString() {
         setManualModeCarrierConfig()
         mController?.init(TEST_SUB_ID)
@@ -333,6 +342,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     @EnableFlags(Flags.FLAG_VZW_AST_SKYLO_FALLBACK)
     fun updateState_hybridModeAndAccNotEligibleSmsUnAvailble_preferenceDisabled() {
         setHybridModeCarrierConfig()
@@ -387,6 +397,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     @EnableFlags(Flags.FLAG_VZW_AST_SKYLO_FALLBACK)
     fun updateState_hybridModeAndAccNotEligibleSmsAvailbleDataUnavailable_prefEnabledAndCorrectString() {
         setHybridModeCarrierConfig()
@@ -441,6 +452,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     @EnableFlags(Flags.FLAG_VZW_AST_SKYLO_FALLBACK)
     fun updateState_hybridModeAndAccEligibleDataUnavailable_prefEnabledAndCorrectString() {
         setHybridModeCarrierConfig()
@@ -495,6 +507,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     @EnableFlags(Flags.FLAG_VZW_AST_SKYLO_FALLBACK)
     fun updateState_hybridModeAndAccEligibleAndDataAvailable_prefEnabledAndCorrectString() {
         setHybridModeCarrierConfig()
@@ -538,6 +551,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     @EnableFlags(Flags.FLAG_VZW_AST_SKYLO_FALLBACK)
     fun updateState_hybridModeAndAccEligibleAndDataAvailableDataConstrained_correctString() {
         setHybridModeCarrierConfig()
@@ -581,6 +595,7 @@ class SatelliteSettingIndicatorControllerTest {
     }
 
     @Test
+    @UiThreadTest
     @EnableFlags(Flags.FLAG_VZW_AST_SKYLO_FALLBACK)
     fun updateState_hybridModeAndAccEligibleAndDataAvailableDataSupported_correctString() {
         setHybridModeCarrierConfig()
@@ -657,6 +672,8 @@ class SatelliteSettingIndicatorControllerTest {
     private fun setAutoModeCarrierConfig() {
         whenever(mMockSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt()))
             .thenReturn(CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC)
+        whenever(mMockSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(true)
     }
 
     private fun setRestrictionReasonContain(isRestrictionReasonContain: Boolean) {
