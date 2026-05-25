@@ -926,6 +926,7 @@
     <string name="hearing_device_control_purpose" translatable="false">Allows users to directly adjust and control current active settings, such as switching preset programs, changing ambient volume or configuring the input microphone routing, for a specific connected hearing device.</string>
     <string name="hearing_device_bluetooth_address_purpose" translatable="false">The MAC address of the connected Bluetooth hearing device.</string>
     <string name="hearing_device_bluetooth_address_description" translatable="false">A MAC address of a connected Bluetooth hearing device.</string>
+    <string name="hearing_device_ambient_volume_purpose" translatable="false">Allows the user to view or adjust the current ambient volume level of the hearing device.</string>
     <string name="hearing_device_preset_purpose" translatable="false">Allows the user to view or change the active preset program (e.g. Restaurant, Outdoors) currently running on the hearing device.</string>
     <string name="hearing_device_preset_description" translatable="false">A preset program (e.g. Restaurant, Outdoors) of a hearing device.</string>
     <!-- Hearing device control screen end -->

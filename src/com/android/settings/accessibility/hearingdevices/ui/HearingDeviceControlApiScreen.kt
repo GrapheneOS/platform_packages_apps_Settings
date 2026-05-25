@@ -29,7 +29,9 @@ import com.android.settings.bluetooth.Utils
 import com.android.settings.flags.Flags as SettingsFlag
 import com.android.settingslib.bluetooth.LocalBluetoothManager
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
+import com.android.settingslib.bluetooth.hearingdevices.AmbientVolumeController
 import com.android.settingslib.bluetooth.hearingdevices.PresetController
+import com.android.settingslib.bluetooth.hearingdevices.metrics.HearingDeviceLocalDataManager.Data.INVALID_VOLUME
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel.Companion.NO_SENSITIVITY
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -37,6 +39,7 @@ import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.types.PercentageInt
 
 /**
  * The [PreferencesApiScreen] for hearing device control.
@@ -55,6 +58,7 @@ class HearingDeviceControlApiScreen :
     private var bluetoothManager: LocalBluetoothManager? = null
     private var profileManager: LocalBluetoothProfileManager? = null
     private var presetController: PresetController? = null
+    private var ambientVolumeController: AmbientVolumeController? = null
 
     private fun getBluetoothManager(context: Context): LocalBluetoothManager? =
         bluetoothManager ?: Utils.getLocalBtManager(context).also { bluetoothManager = it }
@@ -65,7 +69,15 @@ class HearingDeviceControlApiScreen :
     private fun getPresetController(context: Context): PresetController? =
         presetController
             ?: getProfileManager(context)?.let { pm ->
-                PresetController(pm, null as PresetController.PresetControlCallback?).also { presetController = it }
+                PresetController(pm, null as PresetController.PresetControlCallback?).also {
+                    presetController = it
+                }
+            }
+
+    private fun getAmbientVolumeController(context: Context): AmbientVolumeController? =
+        ambientVolumeController
+            ?: getProfileManager(context)?.let { pm ->
+                AmbientVolumeController(pm, null).also { ambientVolumeController = it }
             }
 
     init {
@@ -88,14 +100,13 @@ class HearingDeviceControlApiScreen :
         ) {
             sensitivityLevel(NO_SENSITIVITY)
             permissions(BLUETOOTH_CONNECT and BLUETOOTH_PRIVILEGED)
-            preconditions(R.string.hearing_device_preset_control_preconditions) {
-                val address =
-                    parameters[PARAM_BT_ADDRESS] ?: return@preconditions BT_ADDRESS_MISSING
+            precondition(R.string.hearing_device_preset_control_preconditions) {
+                val address = parameters[PARAM_BT_ADDRESS] ?: return@precondition BT_ADDRESS_MISSING
                 val device =
                     getBluetoothManager(context)?.getCachedDevice(address)
-                        ?: return@preconditions DEVICE_NOT_FOUND
+                        ?: return@precondition DEVICE_NOT_FOUND
                 val presetController =
-                    getPresetController(context) ?: return@preconditions CONTROL_NOT_SUPPORTED
+                    getPresetController(context) ?: return@precondition CONTROL_NOT_SUPPORTED
 
                 if (presetController.isConnectedToHap(device.device)) {
                     Allowed
@@ -134,16 +145,16 @@ class HearingDeviceControlApiScreen :
                 }
             }
             set {
-                valuePreconditions(R.string.hearing_device_preset_control_value_preconditions) {
+                valuePrecondition(R.string.hearing_device_preset_control_value_preconditions) {
                     requestedPresetName ->
                     val address =
-                        parameters[PARAM_BT_ADDRESS] ?: return@valuePreconditions BT_ADDRESS_MISSING
+                        parameters[PARAM_BT_ADDRESS] ?: return@valuePrecondition BT_ADDRESS_MISSING
                     val device =
                         getBluetoothManager(context)?.getCachedDevice(address)
-                            ?: return@valuePreconditions DEVICE_NOT_FOUND
+                            ?: return@valuePrecondition DEVICE_NOT_FOUND
                     val controller =
                         getPresetController(context)
-                            ?: return@valuePreconditions CONTROL_NOT_SUPPORTED
+                            ?: return@valuePrecondition CONTROL_NOT_SUPPORTED
 
                     val hasName =
                         controller.getPresetInfos(device.device).any {
@@ -181,11 +192,100 @@ class HearingDeviceControlApiScreen :
                 }
             }
         }
+
+        preference(
+            key = KEY_AMBIENT_VOLUME,
+            purpose = R.string.hearing_device_ambient_volume_purpose,
+            type = PercentageInt,
+        ) {
+            sensitivityLevel(NO_SENSITIVITY)
+            permissions(BLUETOOTH_CONNECT and BLUETOOTH_PRIVILEGED)
+            precondition(R.string.hearing_device_ambient_volume_control_preconditions) {
+                val address = parameters[PARAM_BT_ADDRESS] ?: return@precondition BT_ADDRESS_MISSING
+                val device =
+                    getBluetoothManager(context)?.getCachedDevice(address)
+                        ?: return@precondition DEVICE_NOT_FOUND
+                val ambientVolumeController =
+                    getAmbientVolumeController(context) ?: return@precondition CONTROL_NOT_SUPPORTED
+                if (ambientVolumeController.isAmbientControlAvailable(device.device)) {
+                    Allowed
+                } else {
+                    CONTROL_NOT_SUPPORTED
+                }
+            }
+            get {
+                execute {
+                    val address =
+                        parameters[PARAM_BT_ADDRESS]
+                            ?: error(
+                                context.getString(
+                                    R.string.hearing_device_control_bt_address_missing
+                                )
+                            )
+                    val device =
+                        getBluetoothManager(context)?.getCachedDevice(address)
+                            ?: error(
+                                context.getString(R.string.hearing_device_control_device_not_found)
+                            )
+                    val controller =
+                        getAmbientVolumeController(context)
+                            ?: error(context.getString(R.string.hearing_device_control_unsupported))
+
+                    val min = controller.getAmbientMin(device.device)
+                    val max = controller.getAmbientMax(device.device)
+                    val current = controller.getAmbient(device.device)
+                    if (min == INVALID_VOLUME || max == INVALID_VOLUME || max <= min) {
+                        error(
+                            context.getString(R.string.hearing_device_control_invalid_volume_range)
+                        )
+                    }
+                    if (current == INVALID_VOLUME) {
+                        error(context.getString(R.string.hearing_device_control_invalid_volume))
+                    }
+
+                    val percentage =
+                        ((current - min).toFloat() / (max - min).toFloat() * 100).toInt()
+                    percentage.coerceIn(0, 100)
+                }
+            }
+            set {
+                execute { percentValue ->
+                    val address =
+                        parameters[PARAM_BT_ADDRESS]
+                            ?: error(
+                                context.getString(
+                                    R.string.hearing_device_control_bt_address_missing
+                                )
+                            )
+                    val device =
+                        getBluetoothManager(context)?.getCachedDevice(address)
+                            ?: error(
+                                context.getString(R.string.hearing_device_control_device_not_found)
+                            )
+                    val controller =
+                        getAmbientVolumeController(context)
+                            ?: error(context.getString(R.string.hearing_device_control_unsupported))
+
+                    val min = controller.getAmbientMin(device.device)
+                    val max = controller.getAmbientMax(device.device)
+                    if (min == INVALID_VOLUME || max == INVALID_VOLUME || max <= min) {
+                        error(
+                            context.getString(R.string.hearing_device_control_invalid_volume_range)
+                        )
+                    }
+
+                    val calculatedValue = min + ((max - min) * (percentValue / 100f)).toInt()
+                    val ambientValue = calculatedValue.coerceIn(min, max)
+                    controller.setAmbient(device.device, ambientValue)
+                }
+            }
+        }
     }
 
     companion object {
         const val KEY = "hearing_device_control"
         const val PARAM_BT_ADDRESS = "device_address"
+        const val KEY_AMBIENT_VOLUME = "ambient_volume"
         const val KEY_PRESET = "preset"
 
         private val BT_ADDRESS_MISSING =
