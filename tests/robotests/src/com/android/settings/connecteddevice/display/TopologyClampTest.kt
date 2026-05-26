@@ -76,14 +76,16 @@ class TopologyClampTest {
 
     @Test
     fun clampToSecondDisplayToAvoidOverlap() {
-        val start = RectF(8f, 3f, 18f, 13f)
+        // Start overlapping second display by 4dp (more than INTERSECT_THRESHOLD=2.1dp)
+        val start = RectF(8f, 0f, 18f, 10f)
         val clamp = clampPosition(listOf(RectF(0f, 0f, 8f, 8f), RectF(8f, 0f, 16f, 4f)), start)
         assertEquals(RectF(8f, 4f, 18f, 14f), clamp)
     }
 
     @Test
     fun clampToInnerCorner() {
-        val start = RectF(4f, 4f, 14f, 14f)
+        // Start overlapping both displays by 4dp
+        val start = RectF(1f, 1f, 11f, 11f)
         val clamp = clampPosition(listOf(RectF(5f, 0f, 10f, 5f), RectF(0f, 5f, 5f, 10f)), start)
         assertEquals(RectF(5f, 5f, 15f, 15f), clamp)
     }
@@ -124,13 +126,32 @@ class TopologyClampTest {
         //  11
         //  11
 
+        // Use 4dp overlaps to ensure intersection is detected.
         val clamp =
             clampPosition(
                 listOf(RectF(0f, 0f, 20f, 20f), RectF(10f, 30f, 30f, 50f)),
-                RectF(10f, 11f, 20f, 31f),
+                RectF(10f, 8f, 20f, 28f),
             )
 
-        assertEquals(RectF(20f, 10f, 30f, 30f), clamp)
+        assertEquals(RectF(20f, 8f, 30f, 28f), clamp)
+    }
+
+    @Test
+    fun testNoAutomaticJumpingBetweenDisplays() {
+        // Two displays with a gap. Middle display is dragged into the vertical range of the gap.
+        // [A] gap [C]
+        //      [B]
+        val left = RectF(0f, 0f, 1000f, 1000f)
+        val right = RectF(1500f, 0f, 2500f, 1000f)
+
+        // Drags vertically within the gap.
+        val start = RectF(1005f, 400f, 1505f, 1400f)
+        val result = clampPosition(listOf(left, right), start, snapThreshold = 16f)
+
+        // It should stay in the gap (clamped to x=1000 for adjacency) and not jump to y=1000
+        // (bottom adjacency) unless dragged closer to it.
+        assertEquals(1000f, result.left)
+        assertEquals(400f, result.top)
     }
 
     @Test
