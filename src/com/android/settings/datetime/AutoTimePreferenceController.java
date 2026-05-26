@@ -22,8 +22,8 @@ import static android.app.time.Capabilities.CAPABILITY_NOT_SUPPORTED;
 import static android.app.time.Capabilities.CAPABILITY_POSSESSED;
 
 import android.annotation.NonNull;
-import android.app.admin.PolicyIdentifier;
 import android.app.admin.flags.Flags;
+import android.app.admin.policy.DateTime;
 import android.app.time.TimeCapabilities;
 import android.app.time.TimeCapabilitiesAndConfig;
 import android.app.time.TimeConfiguration;
@@ -98,7 +98,7 @@ public class AutoTimePreferenceController extends TogglePreferenceController {
 
     /**
      * Checks if the preference is enforced by an admin either by the {@link
-     * UserManager#DISALLOW_CONFIG_DATE_TIME} or by the {@link PolicyIdentifier#AUTO_TIME_POLICY}
+     * UserManager#DISALLOW_CONFIG_DATE_TIME} or by the {@link DateTime#AUTO_TIME_POLICY}
      * policy for the given user.
      *
      * @param userRestriction the user restriction to check.
