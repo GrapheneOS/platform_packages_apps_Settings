@@ -201,7 +201,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      */
     static EnterSimPinDialogFragment newConfirmNewPinAfterMismatch(String requestKey) {
         return createFragmentWithArgs(
-                R.string.provide_new_sim_pin_title,
+                R.string.confirm_new_sim_pin_title,
                 R.string.confirm_new_sim_pin_after_mismatch,
                 requestKey);
     }
