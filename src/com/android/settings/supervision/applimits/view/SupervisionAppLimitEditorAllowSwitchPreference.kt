@@ -24,7 +24,13 @@ import com.android.settingslib.preference.PreferenceBinding
 
 class SupervisionAppLimitEditorAllowSwitchPreference() : PreferenceBinding, PreferenceMetadata {
 
-    override fun createWidget(context: Context) = SwitchPreferenceCompat(context)
+    override fun createWidget(context: Context) =
+        SwitchPreferenceCompat(context).apply {
+            summaryOff =
+                context.getString(
+                    R.string.supervision_app_limits_blocked_app_summary
+                )
+        }
 
     override val key: String = KEY
     override val title: Int

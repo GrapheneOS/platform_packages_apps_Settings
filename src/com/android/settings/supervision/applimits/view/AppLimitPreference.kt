@@ -42,7 +42,7 @@ class AppLimitPreference(context: Context) : Preference(context) {
             if (sortOption == ManageAllAppsViewModel.SortOption.RECENTLY_INSTALLED) {
                 DATE_FORMATTER.format(appItemData.installationTime)
             } else if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
-                context.getString(R.string.supervision_manage_all_apps_blocked_app_summary)
+                context.getString(R.string.supervision_app_limits_blocked_app_summary)
             } else {
                 null
             }
