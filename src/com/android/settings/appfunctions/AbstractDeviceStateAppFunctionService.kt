@@ -44,6 +44,7 @@ import com.android.settings.appfunctions.executors.CatalystStateMetadataProvider
 import com.android.settings.appfunctions.executors.CatalystStateProviderExecutor
 import com.android.settings.appfunctions.executors.CatalystStateSetterExecutor
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
+import com.android.settings.flags.Flags
 import com.android.settings.metrics.AppFunctionMetricsLogger
 import com.android.settings.metrics.toMetricsId
 import com.android.settings.utils.getLocale
@@ -107,6 +108,13 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
         DeviceStateItemProviderAggregator(deviceStateItemProviderExecutors)
     }
 
+    open val deviceStateScreenProviderExecutors: List<DeviceStateExecutor> by lazy {
+        listOf(CatalystStateGetterExecutor(applicationContext))
+    }
+    val deviceStateScreenProviderAggregator by lazy {
+        DeviceStateScreenProviderAggregator(deviceStateScreenProviderExecutors)
+    }
+
     open val deviceStateMetadataProviderExecutors: List<DeviceStateExecutor> by lazy {
         listOf(
             CatalystStateMetadataProviderExecutor(
@@ -131,22 +139,30 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
         DeviceStateSetterAggregator(deviceStateSetterExecutors)
     }
 
-    open val aggregators by lazy {
-        mapOf(
-            DeviceStateAppFunctionType.GET_UNCATEGORIZED to deviceStateProviderAggregator,
-            DeviceStateAppFunctionType.GET_STORAGE to deviceStateProviderAggregator,
-            DeviceStateAppFunctionType.GET_BATTERY to deviceStateProviderAggregator,
-            DeviceStateAppFunctionType.GET_MOBILE_DATA to deviceStateProviderAggregator,
-            DeviceStateAppFunctionType.GET_NOTIFICATIONS to deviceStateProviderAggregator,
-            DeviceStateAppFunctionType.GET_APPS to deviceStateProviderAggregator,
-            DeviceStateAppFunctionType.GET_METADATA to deviceStateMetadataProviderAggregator,
-            DeviceStateAppFunctionType.GET_DEVICE_STATE to deviceStateItemProviderAggregator,
-            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS to deviceStateItemProviderAggregator,
-            DeviceStateAppFunctionType.SET_DEVICE_STATE to deviceStateSetterAggregator,
-            DeviceStateAppFunctionType.ADJUST_DEVICE_STATE_BY_PERCENTAGE to
-                deviceStateSetterAggregator,
-            DeviceStateAppFunctionType.OFFSET_DEVICE_STATE_BY_VALUE to deviceStateSetterAggregator,
-        )
+    open val aggregators: Map<DeviceStateAppFunctionType, DeviceStateAggregator> by lazy {
+        val map =
+            mutableMapOf(
+                DeviceStateAppFunctionType.GET_UNCATEGORIZED to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_STORAGE to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_BATTERY to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_MOBILE_DATA to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_NOTIFICATIONS to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_APPS to deviceStateProviderAggregator,
+                DeviceStateAppFunctionType.GET_METADATA to deviceStateMetadataProviderAggregator,
+                DeviceStateAppFunctionType.GET_DEVICE_STATE to deviceStateItemProviderAggregator,
+                DeviceStateAppFunctionType.SET_DEVICE_STATE to deviceStateSetterAggregator,
+                DeviceStateAppFunctionType.ADJUST_DEVICE_STATE_BY_PERCENTAGE to
+                    deviceStateSetterAggregator,
+                DeviceStateAppFunctionType.OFFSET_DEVICE_STATE_BY_VALUE to
+                    deviceStateSetterAggregator,
+            )
+        if (Flags.catalystMigration26q3()) {
+            map[DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS] =
+                deviceStateItemProviderAggregator
+            map[DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS] =
+                deviceStateScreenProviderAggregator
+        }
+        map
     }
 
     override fun onCreate() {

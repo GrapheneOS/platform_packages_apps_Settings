@@ -18,13 +18,12 @@ package com.android.settings.appfunctions.executors
 
 import android.app.Application
 import android.app.appsearch.GenericDocument
-import android.content.Intent
 import android.os.Build
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateItemProviderExecutorResult
 import com.android.settings.appfunctions.DeviceStateItemsProviderExecutorResult
-import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
+import com.android.settings.appfunctions.DeviceStateScreensProviderExecutorResult
 import com.android.settingslib.graph.PreferenceGetterResponse
 import com.android.settingslib.graph.proto.PreferenceErrorProto
 import com.android.settingslib.graph.proto.PreferenceProto
@@ -37,6 +36,7 @@ import com.android.settingslib.metadata.PreferenceScreenMetadata
 import com.android.settingslib.metadata.PreferenceScreenMetadataFactory
 import com.android.settingslib.metadata.PreferenceScreenMetadataParameterizedFactory
 import com.android.settingslib.metadata.PreferenceScreenRegistry
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.runBlocking
@@ -46,7 +46,7 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mockito.mock
-import org.mockito.Mockito.`when`
+import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.util.ReflectionHelpers
@@ -56,6 +56,7 @@ import org.robolectric.util.ReflectionHelpers
 class CatalystStateGetterExecutorTest {
 
     private lateinit var executor: CatalystStateGetterExecutor
+    private lateinit var mockParameterizedFactory: PreferenceScreenMetadataParameterizedFactory
     private lateinit var mockUnparameterizedFactory: PreferenceScreenMetadataFactory
     private val context = ApplicationProvider.getApplicationContext<Application>()
 
@@ -68,9 +69,8 @@ class CatalystStateGetterExecutorTest {
         ReflectionHelpers.setStaticField(Build::class.java, "TYPE", "userdebug")
 
         val parameterizedSchema = KeyParametersSchema { parameter("pkg", 0, type = AnyString) }
-        val mockParameterizedFactory =
-            mock(PreferenceScreenMetadataParameterizedFactory::class.java)
-        `when`(mockParameterizedFactory.parametersSchema).thenReturn(parameterizedSchema)
+        mockParameterizedFactory = mock(PreferenceScreenMetadataParameterizedFactory::class.java)
+        whenever(mockParameterizedFactory.parametersSchema).thenReturn(parameterizedSchema)
 
         mockUnparameterizedFactory = mock(PreferenceScreenMetadataFactory::class.java)
 
@@ -174,11 +174,19 @@ class CatalystStateGetterExecutorTest {
         ShadowPreferenceServiceClient.mockGetterResponse = response
 
         val itemParam1 =
-            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id1", "GetDeviceStateItemParams")
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id1",
+                    "GetDeviceStateItemParams",
+                )
                 .setPropertyString("key", "unparameterized_screen/key1")
                 .build()
         val itemParam2 =
-            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id2", "GetDeviceStateItemParams")
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id2",
+                    "GetDeviceStateItemParams",
+                )
                 .setPropertyString("key", "unparameterized_screen/key2")
                 .build()
         val params =
@@ -278,5 +286,138 @@ class CatalystStateGetterExecutorTest {
         assertThat(result.result?.deviceStateItem?.key).isEqualTo("screen_key/pref_key")
         assertThat(result.result?.deviceStateItem?.jsonValue)
             .isEqualTo("Error: Preconditions failed")
+    }
+
+    @Test
+    fun execute_getScreens_returnsSuccessResult() = runTest {
+        val mockScreen = mock(PreferenceScreenMetadata::class.java)
+        whenever(mockScreen.key).thenReturn("unparameterized_screen")
+        whenever(mockScreen.getScreenTitle(context)).thenReturn("Unparameterized Screen Title")
+        whenever(mockScreen.purpose).thenReturn(android.R.string.copy)
+        whenever(mockScreen.sensitivityLevel).thenReturn(SensitivityLevel.NO_SENSITIVITY)
+        whenever(mockScreen.tags(context)).thenReturn(emptyArray())
+        whenever(mockScreen.isFlagEnabled(context)).thenReturn(true)
+
+        whenever(mockUnparameterizedFactory.create(context)).thenReturn(mockScreen)
+
+        val itemParam =
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id1",
+                    "GetDeviceStateScreenParams",
+                )
+                .setPropertyString("screenKey", "unparameterized_screen")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateScreensParams", itemParam)
+                .build()
+
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS, params)
+                as DeviceStateScreensProviderExecutorResult
+
+        assertThat(result.screens).hasSize(1)
+        val screen = result.screens.first()
+        assertThat(screen.description).contains("Unparameterized Screen Title")
+        assertThat(screen.description).contains("Copy")
+        assertThat(screen.intentUri).contains("unparameterized_screen")
+    }
+
+    @Test
+    fun execute_getScreens_invalidKey_throwsException() = runTest {
+        val itemParam =
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id1",
+                    "GetDeviceStateScreenParams",
+                )
+                .setPropertyString("screenKey", "invalid_screen")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateScreensParams", itemParam)
+                .build()
+
+        assertThrows(IllegalArgumentException::class.java) {
+            runBlocking {
+                executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS, params)
+            }
+        }
+    }
+
+    @Test
+    fun execute_getScreens_multipleKeys_returnsInSameOrder() = runTest {
+        val mockScreen1 = mock(PreferenceScreenMetadata::class.java)
+        whenever(mockScreen1.key).thenReturn("screen1")
+        whenever(mockScreen1.getScreenTitle(context)).thenReturn("Title 1")
+        whenever(mockScreen1.purpose).thenReturn(android.R.string.copy)
+        whenever(mockScreen1.sensitivityLevel).thenReturn(SensitivityLevel.NO_SENSITIVITY)
+        whenever(mockScreen1.tags(context)).thenReturn(emptyArray())
+        whenever(mockScreen1.isFlagEnabled(context)).thenReturn(true)
+
+        val mockScreen2 = mock(PreferenceScreenMetadata::class.java)
+        whenever(mockScreen2.key).thenReturn("screen2")
+        whenever(mockScreen2.getScreenTitle(context)).thenReturn("Title 2")
+        whenever(mockScreen2.purpose).thenReturn(android.R.string.paste)
+        whenever(mockScreen2.sensitivityLevel).thenReturn(SensitivityLevel.NO_SENSITIVITY)
+        whenever(mockScreen2.tags(context)).thenReturn(emptyArray())
+        whenever(mockScreen2.isFlagEnabled(context)).thenReturn(true)
+
+        val factory1 = mock(PreferenceScreenMetadataFactory::class.java)
+        whenever(factory1.create(context)).thenReturn(mockScreen1)
+        val factory2 = mock(PreferenceScreenMetadataFactory::class.java)
+        whenever(factory2.create(context)).thenReturn(mockScreen2)
+
+        val testFactories =
+            FixedArrayMap<String, PreferenceScreenMetadataFactory>(2) { initializer ->
+                initializer.put("screen1", factory1)
+                initializer.put("screen2", factory2)
+            }
+        PreferenceScreenRegistry.preferenceScreenMetadataFactories =
+            PreferenceScreenRegistry.preferenceScreenMetadataFactories.merge(testFactories)
+
+        val itemParam1 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id1",
+                    "GetDeviceStateScreenParams",
+                )
+                .setPropertyString("screenKey", "screen1")
+                .build()
+        val itemParam2 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id2",
+                    "GetDeviceStateScreenParams",
+                )
+                .setPropertyString("screenKey", "screen2")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateScreensParams", itemParam1, itemParam2)
+                .build()
+
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS, params)
+                as DeviceStateScreensProviderExecutorResult
+
+        assertThat(result.screens).hasSize(2)
+        assertThat(result.screens[0].description).contains("Title 1")
+        assertThat(result.screens[1].description).contains("Title 2")
+
+        // Test in reverse order to ensure it matches the input order
+        val paramsReverse =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateScreensParams", itemParam2, itemParam1)
+                .build()
+
+        val resultReverse =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS, paramsReverse)
+                as DeviceStateScreensProviderExecutorResult
+
+        assertThat(resultReverse.screens).hasSize(2)
+        assertThat(resultReverse.screens[0].description).contains("Title 2")
+        assertThat(resultReverse.screens[1].description).contains("Title 1")
     }
 }
