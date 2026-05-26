@@ -40,6 +40,11 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
         return SettingsEnums.DIALOG_BLUETOOTH_DEVICE_TYPE
     }
 
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        isCancelable = false
+    }
+
     private var audioManager: AudioManager? = null
     private var selectedIndex: Int = -1
 
@@ -72,6 +77,8 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
             LayoutInflater.from(context)
                 .inflate(R.layout.bluetooth_pairing_device_info_dialog, null)
 
+        val finishOnDismiss = arguments?.getBoolean(ARG_FINISH_ON_DISMISS, true) ?: true
+
         val builder =
             AlertDialog.Builder(context)
                 .setCustomTitle(headerView)
@@ -80,11 +87,20 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
                     val selectedType = DEVICE_TYPE_MAPPING[selectedIndex].first
                     writeDeviceTypeMetadata(selectedType)
                     dismiss()
-                    activity?.finish()
+                    if (finishOnDismiss) {
+                        activity?.finish()
+                    } else {
+                        parentFragmentManager.setFragmentResult(
+                            REQUEST_KEY_DEVICE_TYPE,
+                            Bundle().apply { putInt(BUNDLE_KEY_DEVICE_TYPE, selectedType) },
+                        )
+                    }
                 }
                 .setNegativeButton(R.string.cancel) { _, _ ->
                     dismiss()
-                    activity?.finish()
+                    if (finishOnDismiss) {
+                        activity?.finish()
+                    }
                 }
 
         val dialog = builder.create()
@@ -114,7 +130,16 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
 
     companion object {
         const val TAG = "BTDeviceInfoDialogFrag"
+        const val ARG_FINISH_ON_DISMISS = "finish_on_dismiss"
+        const val REQUEST_KEY_DEVICE_TYPE = "request_key_device_type"
+        const val BUNDLE_KEY_DEVICE_TYPE = "bundle_key_device_type"
         private const val KEY_SELECTED_INDEX = "key_selected_index"
+
+        @JvmStatic
+        fun getAudioDeviceCategoryStringRes(category: Int): Int {
+            return DEVICE_TYPE_MAPPING.firstOrNull { it.first == category }?.second
+                ?: R.string.bluetooth_details_audio_device_type_unknown
+        }
 
         private val DEVICE_TYPE_MAPPING =
             listOf(
@@ -129,9 +154,18 @@ class BluetoothPairingDeviceInfoDialogFragment : InstrumentedDialogFragment() {
                 AUDIO_DEVICE_CATEGORY_OTHER to R.string.bluetooth_details_audio_device_type_other,
             )
 
-        fun newInstance(device: BluetoothDevice): BluetoothPairingDeviceInfoDialogFragment {
+        @JvmStatic
+        @JvmOverloads
+        fun newInstance(
+            device: BluetoothDevice,
+            finishOnDismiss: Boolean = true,
+        ): BluetoothPairingDeviceInfoDialogFragment {
             return BluetoothPairingDeviceInfoDialogFragment().apply {
-                arguments = Bundle().apply { putParcelable(BluetoothDevice.EXTRA_DEVICE, device) }
+                arguments =
+                    Bundle().apply {
+                        putParcelable(BluetoothDevice.EXTRA_DEVICE, device)
+                        putBoolean(ARG_FINISH_ON_DISMISS, finishOnDismiss)
+                    }
             }
         }
     }

@@ -28,50 +28,65 @@ import static org.mockito.Mockito.when;
 
 import android.bluetooth.BluetoothDevice;
 import android.media.AudioManager;
+import android.os.Bundle;
+import android.platform.test.flag.junit.SetFlagsRule;
 
+import androidx.fragment.app.Fragment;
 import androidx.preference.ListPreference;
+import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 
+import com.android.settings.R;
+import com.android.settings.flags.Flags;
 import com.android.settingslib.bluetooth.LeAudioProfile;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.annotation.Config;
+import org.robolectric.shadows.ShadowLooper;
 
 @RunWith(RobolectricTestRunner.class)
-public class BluetoothDetailsAudioDeviceTypeControllerTest extends
-        BluetoothDetailsControllerTestBase {
+@Config(
+        shadows = {
+            BluetoothDetailsAudioDeviceTypeControllerTest.ClearShadowFragment.class,
+            com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal.class
+        })
+public class BluetoothDetailsAudioDeviceTypeControllerTest
+        extends BluetoothDetailsControllerTestBase {
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
+    @org.robolectric.annotation.Implements(Fragment.class)
+    public static class ClearShadowFragment {
+        // Dummy empty shadow to override and disable the broken platform ShadowFragment.
+    }
 
     private static final String MAC_ADDRESS = "04:52:C7:0B:D8:3C";
     private static final String KEY_BT_AUDIO_DEVICE_TYPE = "bluetooth_audio_device_type";
 
-    @Mock
-    private AudioManager mAudioManager;
-    @Mock
-    private Lifecycle mAudioDeviceTypeLifecycle;
-    @Mock
+    @Mock private AudioManager mAudioManager;
+    @Mock private Lifecycle mAudioDeviceTypeLifecycle;
+    @Mock private BluetoothDevice mBluetoothDevice;
+    @Mock private LocalBluetoothManager mManager;
+    @Mock private LocalBluetoothProfileManager mProfileManager;
+    @Mock private LeAudioProfile mLeAudioProfile;
+
     private PreferenceCategory mProfilesContainer;
-    @Mock
-    private BluetoothDevice mBluetoothDevice;
-    @Mock
-    private LocalBluetoothManager mManager;
-    @Mock
-    private LocalBluetoothProfileManager mProfileManager;
-    @Mock
-    private LeAudioProfile mLeAudioProfile;
     private BluetoothDetailsAudioDeviceTypeController mController;
-    private ListPreference mAudioDeviceTypePref;
+    private Preference mAudioDeviceTypePref;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
+        super.setUp();
 
         mContext = spy(RuntimeEnvironment.application);
         when(mContext.getSystemService(AudioManager.class)).thenReturn(mAudioManager);
@@ -83,15 +98,28 @@ public class BluetoothDetailsAudioDeviceTypeControllerTest extends
         when(mProfileManager.getLeAudioProfile()).thenReturn(mLeAudioProfile);
         when(mLeAudioProfile.isEnabled(mCachedDevice.getDevice())).thenReturn(true);
 
-        mController = new BluetoothDetailsAudioDeviceTypeController(mContext, mFragment, mManager,
-                mCachedDevice, mAudioDeviceTypeLifecycle);
-        mController.mProfilesContainer = mProfilesContainer;
+        // Use real SupportFragmentManager from ActivityScenario instead of mocking it
+        when(mFragment.getChildFragmentManager()).thenReturn(mActivity.getSupportFragmentManager());
+        when(mFragment.getLifecycle()).thenReturn(mLifecycle);
 
-        mController.createAudioDeviceTypePreference(mContext);
+        // Fix theme and lifecycle constraints for native AlertDialog and result listener
+        mActivity.setTheme(androidx.appcompat.R.style.Theme_AppCompat);
+        mLifecycle.handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event.ON_RESUME);
+
+        mSetFlagsRule.enableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG);
+
+        mController =
+                new BluetoothDetailsAudioDeviceTypeController(
+                        mContext, mFragment, mManager, mCachedDevice, mAudioDeviceTypeLifecycle);
+
+        // Natively instantiate and attach a real PreferenceCategory
+        mProfilesContainer = new PreferenceCategory(mContext);
+        mProfilesContainer.setKey(mController.getPreferenceKey());
+        mScreen.addPreference(mProfilesContainer);
+
+        // Initialize the controller to setup dynamic bindings and add the row natively
+        mController.init(mScreen);
         mAudioDeviceTypePref = mController.getAudioDeviceTypePreference();
-
-        when(mProfilesContainer.findPreference(KEY_BT_AUDIO_DEVICE_TYPE)).thenReturn(
-                mAudioDeviceTypePref);
     }
 
     @Test
@@ -99,20 +127,75 @@ public class BluetoothDetailsAudioDeviceTypeControllerTest extends
         int deviceType = AUDIO_DEVICE_CATEGORY_SPEAKER;
         when(mAudioManager.getBluetoothAudioDeviceCategory(MAC_ADDRESS)).thenReturn(deviceType);
 
-        mController.createAudioDeviceTypePreference(mContext);
+        mController.refresh();
         mAudioDeviceTypePref = mController.getAudioDeviceTypePreference();
 
-        assertThat(mAudioDeviceTypePref.getValue()).isEqualTo(Integer.toString(deviceType));
+        assertThat(mAudioDeviceTypePref.getSummary().toString())
+                .isEqualTo(
+                        mContext.getString(R.string.bluetooth_details_audio_device_type_speaker));
     }
 
     @Test
-    public void selectDeviceTypeSpeaker_invokeSetBluetoothAudioDeviceType() {
+    public void clickPreference_showBluetoothPairingDeviceInfoDialogFragment() {
+        mAudioDeviceTypePref.getOnPreferenceClickListener().onPreferenceClick(mAudioDeviceTypePref);
+        ShadowLooper.idleMainLooper();
+
+        Fragment dialogFragment =
+                mFragment
+                        .getChildFragmentManager()
+                        .findFragmentByTag(BluetoothPairingDeviceInfoDialogFragment.TAG);
+
+        assertThat(dialogFragment).isNotNull();
+        assertThat(dialogFragment).isInstanceOf(BluetoothPairingDeviceInfoDialogFragment.class);
+    }
+
+    @Test
+    public void fragmentResult_invokeOnAudioDeviceCategoryChanged() {
+        // Natively fire the Fragment Result callback using the real FragmentManager
+        mFragment
+                .getChildFragmentManager()
+                .setFragmentResult(
+                        BluetoothPairingDeviceInfoDialogFragment.REQUEST_KEY_DEVICE_TYPE,
+                        new Bundle());
+        ShadowLooper.idleMainLooper();
+
+        verify(mCachedDevice).onAudioDeviceCategoryChanged();
+    }
+
+    @Test
+    public void createAudioDeviceTypePreference_flagDisabled_checkSelection() {
+        mSetFlagsRule.disableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG);
+
+        // Natively remove the old standard preference so the container can re-create the
+        // ListPreference
+        mProfilesContainer.removeAll();
+
         int deviceType = AUDIO_DEVICE_CATEGORY_SPEAKER;
-        mAudioDeviceTypePref.setValue(Integer.toString(deviceType));
+        when(mAudioManager.getBluetoothAudioDeviceCategory(MAC_ADDRESS)).thenReturn(deviceType);
 
-        mController.onPreferenceChange(mAudioDeviceTypePref, Integer.toString(deviceType));
+        mController.createAudioDeviceTypePreference(mContext);
+        mController.refresh();
+        ListPreference pref = (ListPreference) mController.getAudioDeviceTypePreference();
 
-        verify(mAudioManager).setBluetoothAudioDeviceCategory(eq(MAC_ADDRESS),
-                eq(AUDIO_DEVICE_CATEGORY_SPEAKER));
+        assertThat(pref.getValue()).isEqualTo(Integer.toString(deviceType));
+    }
+
+    @Test
+    public void selectDeviceTypeSpeaker_flagDisabled_invokeSetBluetoothAudioDeviceType() {
+        mSetFlagsRule.disableFlags(Flags.FLAG_SHOW_USER_SELECTION_DEVICE_TYPE_PAIRING_DIALOG);
+
+        // Natively remove the old standard preference
+        mProfilesContainer.removeAll();
+
+        mController.createAudioDeviceTypePreference(mContext);
+        ListPreference pref = (ListPreference) mController.getAudioDeviceTypePreference();
+        int deviceType = AUDIO_DEVICE_CATEGORY_SPEAKER;
+        pref.setValue(Integer.toString(deviceType));
+
+        mController.onPreferenceChange(pref, Integer.toString(deviceType));
+
+        verify(mAudioManager)
+                .setBluetoothAudioDeviceCategory(
+                        eq(MAC_ADDRESS), eq(AUDIO_DEVICE_CATEGORY_SPEAKER));
     }
 }
