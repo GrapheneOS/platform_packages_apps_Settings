@@ -20,6 +20,7 @@ import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.ContextWrapper
 import android.content.pm.PackageManager
+import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.preference.Preference
@@ -73,6 +74,7 @@ class SupervisionAocFooterPreferenceTest {
     }
     private val isSupervisorAccountProvider: IsSupervisorAccountProvider = mock {
         onBlocking { getIsSupervisorAccount() }.thenReturn(false)
+        on { getCachedIsSupervisorAccount() }.thenReturn(null)
     }
 
     @get:Rule val setFlagsRule = SetFlagsRule()
@@ -97,6 +99,7 @@ class SupervisionAocFooterPreferenceTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
     fun onResume_notVisible_preferenceIsHidden() = testScope.runTest {
         preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = false)
 
@@ -138,6 +141,27 @@ class SupervisionAocFooterPreferenceTest {
     fun onResume_supervisorAccount_preferenceIsHidden() = testScope.runTest {
         preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = true)
         val isSupervisorAccountProvider: IsSupervisorAccountProvider = mock {
+            on { getCachedIsSupervisorAccount() }.thenReturn(null)
+            onBlocking { getIsSupervisorAccount() }.thenReturn(true)
+        }
+        val aocFooterPreference =
+            SupervisionAocFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+        aocFooterPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
+        aocFooterPreference.bind(preference, mock())
+        assertThat(preference.isVisible).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onResume_cachedSupervisorAccount_preferenceIsHidden() = testScope.runTest {
+        preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = true)
+        val isSupervisorAccountProvider: IsSupervisorAccountProvider = mock {
+            on { getCachedIsSupervisorAccount() }.thenReturn(true)
             onBlocking { getIsSupervisorAccount() }.thenReturn(true)
         }
         val aocFooterPreference =

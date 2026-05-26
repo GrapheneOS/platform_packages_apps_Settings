@@ -566,7 +566,9 @@
     <string name="active_supervision_apps_group_purpose" translatable="false">active_supervision_apps_group</string>
     <string name="aoc_footer_purpose" translatable="false">aoc_footer</string>
     <string name="available_supervision_apps_group_purpose" translatable="false">available_supervision_apps_group</string>
+    <string name="available_parent_supervision_apps_group_purpose" translatable="false">available_parent_supervision_apps_group</string>
     <string name="promo_footer_purpose" translatable="false">promo_footer</string>
+    <string name="supervision_parent_app_purpose" translatable="false">supervision_parent_app</string>
     <string name="supervision_features_group_1_purpose" translatable="false">supervision_features_group_1</string>
     <string name="supervision_features_group_2_purpose" translatable="false">supervision_features_group_2</string>
     <string name="supervision_pin_recovery_banner_purpose" translatable="false">supervision_pin_recovery_banner</string>

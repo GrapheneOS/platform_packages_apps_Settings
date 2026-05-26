@@ -59,6 +59,9 @@ class SupervisionPromoFooterPreferenceTest {
 
     private var preferenceData: PreferenceData? = null
 
+    private var isSupervisorAccount: Boolean = false
+    private var isSupervisorAccountCached: Boolean? = false
+
     private val testDispatcher = UnconfinedTestDispatcher()
     private val testScope = TestScope(testDispatcher)
 
@@ -76,95 +79,119 @@ class SupervisionPromoFooterPreferenceTest {
                 }
             }
     }
+    private val isSupervisorAccountProvider: IsSupervisorAccountProvider = mock {
+        onBlocking { getIsSupervisorAccount() }.thenReturn(false)
+        on { getCachedIsSupervisorAccount() }.thenReturn(null)
+    }
 
     @Test
-    fun onResume_setTitle() =
-        testScope.runTest {
-            val title = "test title"
-            preferenceData = PreferenceData(title = title)
+    fun onResume_setTitle() = testScope.runTest {
+        val title = "test title"
+        preferenceData = PreferenceData(title = title)
 
-            val promoPreference =
-                SupervisionPromoFooterPreference(preferenceDataProvider, testDispatcher)
+        val promoPreference =
+            SupervisionPromoFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
 
-            promoPreference.onResume(preferenceLifecycleContext)
-            verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
-            promoPreference.bind(preference, mock())
+        promoPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
+        promoPreference.bind(preference, mock())
 
-            assertThat(preference.title).isEqualTo(title)
-        }
-
-    @Test
-    fun onResume_setSummary() =
-        testScope.runTest {
-            val summary = "test summary"
-            preferenceData = PreferenceData(summary = summary)
-
-            val promoPreference =
-                SupervisionPromoFooterPreference(preferenceDataProvider, testDispatcher)
-
-            promoPreference.onResume(preferenceLifecycleContext)
-            verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
-            promoPreference.bind(preference, mock())
-
-            assertThat(preference.summary).isEqualTo(summary)
-        }
+        assertThat(preference.title).isEqualTo(title)
+    }
 
     @Test
-    fun onResume_loadingIconSetFromSupervisionPackage() =
-        testScope.runTest {
-            preferenceData = PreferenceData(icon = 123)
-            preferenceDataProvider.stub { on { packageName } doReturn "test.package" }
-            val promoPreference =
-                SupervisionPromoFooterPreference(preferenceDataProvider, testDispatcher)
+    fun onResume_setSummary() = testScope.runTest {
+        val summary = "test summary"
+        preferenceData = PreferenceData(summary = summary)
 
-            promoPreference.onResume(preferenceLifecycleContext)
-            verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
-            promoPreference.bind(preference, mock())
-        }
+        val promoPreference =
+            SupervisionPromoFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
 
-    @Test
-    fun onResume_emptyPreferenceData_preferenceIsHidden() =
-        testScope.runTest {
-            val promoPreference =
-                SupervisionPromoFooterPreference(preferenceDataProvider, testDispatcher)
-            preferenceData = null
+        promoPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
+        promoPreference.bind(preference, mock())
 
-            promoPreference.onResume(preferenceLifecycleContext)
-
-            verify(preferenceLifecycleContext).notifyPreferenceChange(KEY) // will trigger binding
-            promoPreference.bind(preference, mock())
-
-            assertThat(preference.isVisible).isFalse()
-            verify(mockPackageManager, never())
-                .queryIntentActivitiesAsUser(any(), any<Int>(), any<Int>())
-        }
+        assertThat(preference.summary).isEqualTo(summary)
+    }
 
     @Test
-    fun onResume_noActivitiesCanHandleIntent_preferenceIsHidden() =
-        testScope.runTest {
-            val promoPreference =
-                SupervisionPromoFooterPreference(preferenceDataProvider, testDispatcher)
-            preferenceData = PreferenceData(action = "Test Action", intentData = "url")
+    fun onResume_loadingIconSetFromSupervisionPackage() = testScope.runTest {
+        preferenceData = PreferenceData(icon = 123)
+        preferenceDataProvider.stub { on { packageName } doReturn "test.package" }
+        val promoPreference =
+            SupervisionPromoFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
 
-            mockPackageManager.stub {
-                on { queryIntentActivitiesAsUser(any(), any<Int>(), any<Int>()) }
-                    .thenReturn(emptyList())
-            }
+        promoPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
+        promoPreference.bind(preference, mock())
+    }
 
-            promoPreference.onResume(preferenceLifecycleContext)
+    @Test
+    fun onResume_emptyPreferenceData_preferenceIsHidden() = testScope.runTest {
+        val promoPreference =
+            SupervisionPromoFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+        preferenceData = null
 
-            verify(preferenceLifecycleContext, times(2))
-                .notifyPreferenceChange(KEY) // will trigger binding
-            promoPreference.bind(preference, mock())
+        promoPreference.onResume(preferenceLifecycleContext)
 
-            assertThat(preference.isVisible).isFalse()
+        verify(preferenceLifecycleContext, times(1))
+            .notifyPreferenceChange(KEY) // will trigger binding
+        promoPreference.bind(preference, mock())
+
+        assertThat(preference.isVisible).isFalse()
+        verify(mockPackageManager, never())
+            .queryIntentActivitiesAsUser(any(), any<Int>(), any<Int>())
+    }
+
+    @Test
+    fun onResume_noActivitiesCanHandleIntent_preferenceIsHidden() = testScope.runTest {
+        val promoPreference =
+            SupervisionPromoFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+        preferenceData = PreferenceData(action = "Test Action", intentData = "url")
+
+        mockPackageManager.stub {
+            on { queryIntentActivitiesAsUser(any(), any<Int>(), any<Int>()) }
+                .thenReturn(emptyList())
         }
+
+        promoPreference.onResume(preferenceLifecycleContext)
+
+        verify(preferenceLifecycleContext, times(2))
+            .notifyPreferenceChange(KEY) // will trigger binding
+        promoPreference.bind(preference, mock())
+
+        assertThat(preference.isVisible).isFalse()
+    }
 
     @Test
     fun onResume_validIntent_hasActivityToHandleIntent_preferenceIsVisible_validIntentCreated() =
         testScope.runTest {
             val promoPreference =
-                SupervisionPromoFooterPreference(preferenceDataProvider, testDispatcher)
+                SupervisionPromoFooterPreference(
+                    preferenceDataProvider,
+                    isSupervisorAccountProvider,
+                    testDispatcher,
+                )
             val intentData = "https://www.familylink.com"
             preferenceData =
                 PreferenceData(
@@ -198,27 +225,127 @@ class SupervisionPromoFooterPreferenceTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
-    fun onResume_notifyParentOnVisibilityChange() =
+    fun onResume_notifyParentOnVisibilityChange() = testScope.runTest {
+        val promoPreference =
+            SupervisionPromoFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+
+        val intentData = "https://www.familylink.com"
+        preferenceData =
+            PreferenceData(title = "Test Title", action = "Test Action", intentData = intentData)
+
+        mockPackageManager.stub {
+            on { queryIntentActivitiesAsUser(any(), any<Int>(), any<Int>()) }
+                .thenReturn(listOf(ResolveInfo()))
+        }
+        promoPreference.onCreate(preferenceLifecycleContext)
+        promoPreference.onResume(preferenceLifecycleContext)
+        promoPreference.bind(preference, mock())
+        verify(preferenceLifecycleContext, times(1))
+            .notifyPreferenceChange(SupervisionDashboardScreen.AVAILABLE_SUPERVISION_APPS_GROUP)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onResume_isSupervisorAccount_notCached_preferenceIsHidden() = testScope.runTest {
+        val promoPreference =
+            SupervisionPromoFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+        preferenceData =
+            PreferenceData(
+                title = "Test",
+                action = "Test Action",
+                intentData = "https://www.familylink.com",
+            )
+        isSupervisorAccountProvider.stub {
+            on { getCachedIsSupervisorAccount() } doReturn null
+            onBlocking { getIsSupervisorAccount() } doReturn true
+        }
+
+        promoPreference.onResume(preferenceLifecycleContext)
+
+        // Only fresh isSupervisorAccountupdate triggers notify (cached was null)
+        verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
+        verify(preferenceDataProvider, never()).getPreferenceData(any())
+
+        promoPreference.bind(preference, mock())
+        assertThat(preference.title).isNull()
+        assertThat(preference.summary).isNull()
+        assertThat(preference.isVisible).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onResume_isSupervisorAccount_updateIsSupervisorAccountCachedValue_triggersNotifyTwice_preferenceIsVisible() =
         testScope.runTest {
             val promoPreference =
-                SupervisionPromoFooterPreference(preferenceDataProvider, testDispatcher)
-
-            val intentData = "https://www.familylink.com"
+                SupervisionPromoFooterPreference(
+                    preferenceDataProvider,
+                    isSupervisorAccountProvider,
+                    testDispatcher,
+                )
             preferenceData =
                 PreferenceData(
-                    title = "Test Title",
+                    title = "Test",
                     action = "Test Action",
-                    intentData = intentData,
+                    intentData = "https://www.familylink.com",
                 )
+            isSupervisorAccountProvider.stub {
+                on { getCachedIsSupervisorAccount() } doReturn false
+                onBlocking { getIsSupervisorAccount() } doReturn true
+            }
 
+            promoPreference.onResume(preferenceLifecycleContext)
+
+            // Cached isSupervisorAccount triggers one, fresh value update triggers another.
+            verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
+            verify(preferenceDataProvider, never()).getPreferenceData(any())
+
+            promoPreference.bind(preference, mock())
+            assertThat(preference.title).isNull()
+            assertThat(preference.summary).isNull()
+            assertThat(preference.isVisible).isFalse()
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onResume_notSupervisorAccount_freshIsSupervisorAccountMatchesCached_preferenceIsVisible() =
+        testScope.runTest {
+            val promoPreference =
+                SupervisionPromoFooterPreference(
+                    preferenceDataProvider,
+                    isSupervisorAccountProvider,
+                    testDispatcher,
+                )
+            preferenceData =
+                PreferenceData(
+                    title = "Test",
+                    action = "Test Action",
+                    intentData = "https://www.familylink.com",
+                )
+            isSupervisorAccountProvider.stub {
+                on { getCachedIsSupervisorAccount() } doReturn false
+                onBlocking { getIsSupervisorAccount() } doReturn false
+            }
             mockPackageManager.stub {
                 on { queryIntentActivitiesAsUser(any(), any<Int>(), any<Int>()) }
                     .thenReturn(listOf(ResolveInfo()))
             }
-            promoPreference.onCreate(preferenceLifecycleContext)
+
             promoPreference.onResume(preferenceLifecycleContext)
+
+            verify(preferenceLifecycleContext, times(2)).notifyPreferenceChange(KEY)
+            verify(preferenceDataProvider, times(1)).getPreferenceData(any())
+
             promoPreference.bind(preference, mock())
-            verify(preferenceLifecycleContext, times(1))
-                .notifyPreferenceChange(SupervisionDashboardScreen.AVAILABLE_SUPERVISION_APPS_GROUP)
+            assertThat(preference.title).isEqualTo("Test")
+            assertThat(preference.intent).isNotNull()
+            assertThat(preference.isVisible).isTrue()
         }
 }

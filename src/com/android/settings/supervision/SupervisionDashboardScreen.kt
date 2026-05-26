@@ -212,6 +212,19 @@ open class SupervisionDashboardScreen :
             val supervisionClient = getSupervisionClient(context)
             if (Flags.enableSupervisionSettingsUiUpdates()) {
                 +SupervisionRecoveryBannerPreference() order -250
+                if (Flags.enableSupervisionPackageUsageApis()) {
+                    +AutoHidingPreferenceCategory(
+                        AVAILABLE_PARENT_SUPERVISION_APPS_GROUP,
+                        R.string.available_parent_supervision_apps_group_purpose,
+                        R.string.supervision_parent_apps_title,
+                    ) order -150 +=
+                        {
+                            +SupervisionParentAppPreference(
+                                preferenceDataProvider = supervisionClient,
+                                isSupervisorAccountProvider = supervisionClient,
+                            ) order -150
+                        }
+                }
                 +NonIndexablePreferenceCategory(
                     SUPERVISION_DYNAMIC_GROUP_1,
                     R.string.supervision_features_group_1_purpose,
@@ -265,21 +278,29 @@ open class SupervisionDashboardScreen :
                     R.string.supervision_available_apps_title,
                 ) order 300 +=
                     {
-                        +SupervisionPromoFooterPreference(supervisionClient) order 30
+                        +SupervisionPromoFooterPreference(
+                            preferenceDataProvider = supervisionClient,
+                            isSupervisorAccountProvider = supervisionClient,
+                        ) order 30
                     }
                 +SupervisionAocFooterPreference(
                     preferenceDataProvider = supervisionClient,
-                    isSupervisorAccountProvider = supervisionClient) order 400
+                    isSupervisorAccountProvider = supervisionClient,
+                ) order 400
             } else {
                 +UntitledPreferenceCategoryMetadata(
                     key = "footer_group",
                     purpose = R.string.footer_group_purpose,
                 ) order 300 +=
                     {
-                        +SupervisionPromoFooterPreference(supervisionClient) order 30
+                        +SupervisionPromoFooterPreference(
+                            preferenceDataProvider = supervisionClient,
+                            isSupervisorAccountProvider = supervisionClient,
+                        ) order 30
                         +SupervisionAocFooterPreference(
                             preferenceDataProvider = supervisionClient,
-                            isSupervisorAccountProvider = supervisionClient) order 40
+                            isSupervisorAccountProvider = supervisionClient,
+                        ) order 40
                     }
             }
         }
@@ -347,5 +368,7 @@ open class SupervisionDashboardScreen :
         internal const val ACTIVE_SUPERVISION_APPS_GROUP = "active_supervision_apps_group"
 
         internal const val AVAILABLE_SUPERVISION_APPS_GROUP = "available_supervision_apps_group"
+        internal const val AVAILABLE_PARENT_SUPERVISION_APPS_GROUP =
+            "available_parent_supervision_apps_group"
     }
 }

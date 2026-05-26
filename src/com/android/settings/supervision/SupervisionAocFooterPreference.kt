@@ -15,21 +15,19 @@
  */
 package com.android.settings.supervision
 
+import android.app.supervision.flags.Flags
 import android.content.Context
 import android.text.Html
 import android.view.View
-import android.app.supervision.flags.Flags
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.supervision.ipc.PreferenceData
-import com.android.settings.supervision.ipc.SupervisionMessengerClient
 import com.android.settings.widget.FooterPreferenceBinding
 import com.android.settings.widget.FooterPreferenceMetadata
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
-import com.android.settingslib.supervision.SupervisionLog
 import com.android.settingslib.widget.FooterPreference
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
@@ -51,13 +49,18 @@ class SupervisionAocFooterPreference(
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     private var preferenceData: PreferenceData? = null
+    private var isSupervisorAccount: Boolean = false
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
         val footerPreference = preference as FooterPreference
         val context = preference.context
 
-        preference.isVisible = (preferenceData?.isVisible ?: false) && preferenceData?.title != null
+        preference.isVisible =
+            (!Flags.enableSupervisionPackageUsageApis() ||
+                (Flags.enableSupervisionPackageUsageApis() && !isSupervisorAccount)) &&
+                (preferenceData?.isVisible ?: false) &&
+                preferenceData?.title != null
         preference.title =
             Html.fromHtml(preferenceData?.title.toString(), Html.FROM_HTML_MODE_COMPACT)
         footerPreference.setIconVisibility(View.GONE)
@@ -65,19 +68,37 @@ class SupervisionAocFooterPreference(
 
     override fun onResume(context: PreferenceLifecycleContext) {
         context.lifecycleScope.launch {
-            if (Flags.enableSupervisionPackageUsageApis() &&
-                isSupervisorAccountProvider.getIsSupervisorAccount()) {
-                return@launch
+            // Asynchronously fetch fresh supervisor account status and update the UI if needed.
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                val cachedIsSupervisorAccount =
+                    isSupervisorAccountProvider.getCachedIsSupervisorAccount()
+                if (cachedIsSupervisorAccount != null) {
+                    isSupervisorAccount = cachedIsSupervisorAccount
+                }
             }
 
-            val cachedData = preferenceDataProvider.getCachedPreferenceData(listOf(KEY))[KEY]
+            // No need to load the cached preference data if the user is a supervisor account.
+            if (!Flags.enableSupervisionPackageUsageApis() || !isSupervisorAccount) {
+                val cachedData = preferenceDataProvider.getCachedPreferenceData(listOf(KEY))[KEY]
 
-            if (cachedData != null) {
-                preferenceData = cachedData
-                context.notifyPreferenceChange(KEY)
+                if (cachedData != null) {
+                    preferenceData = cachedData
+                    context.notifyPreferenceChange(KEY)
+                }
             }
 
-            // Asynchronously fetch fresh data and update the UI
+            // Asynchronously fetch fresh data and update the UI.
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                val freshIsSupervisorAccount = isSupervisorAccountProvider.getIsSupervisorAccount()
+                if (freshIsSupervisorAccount != isSupervisorAccount) {
+                    isSupervisorAccount = freshIsSupervisorAccount
+                    context.notifyPreferenceChange(KEY)
+                }
+                // No need to load the fresh preference data if the user is a supervisor account.
+                if (isSupervisorAccount) {
+                    return@launch
+                }
+            }
             val freshPreferenceData =
                 withContext(coroutineDispatcher) {
                     preferenceDataProvider.getPreferenceData(listOf(KEY))[KEY]

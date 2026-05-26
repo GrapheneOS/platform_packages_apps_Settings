@@ -15473,6 +15473,8 @@
     <string name="supervision_generic_error_page_button_label">Go back</string>
     <!-- Title displayed on supervision dashboard to show available apps and services to manage the device. [CHAR LIMIT=NONE] -->
     <string name="supervision_available_apps_title">Available apps &amp; services</string>
+    <!--Title displayed on supervisor view of supervision dashboard to show parent apps. [CHAR LIMIT=NONE]-->
+    <string name="supervision_parent_apps_title">Your parent apps</string>
 
     <!-- Auth method chooser dialog title text. [CHAR LIMIT=80] -->
     <string name="supervision_approval_method_chooser_title">Choose a verification method</string>

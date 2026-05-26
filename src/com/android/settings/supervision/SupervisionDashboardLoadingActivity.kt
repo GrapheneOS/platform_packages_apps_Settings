@@ -18,6 +18,7 @@ package com.android.settings.supervision
 
 import android.app.role.OnRoleHoldersChangedListener
 import android.app.role.RoleManager
+import android.app.supervision.flags.Flags
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -220,10 +221,7 @@ class SupervisionDashboardLoadingActivity : FragmentActivity(), CategoryMixin.Ca
     ): Boolean {
         val promoKey = SupervisionPromoFooterPreference.KEY
         val aocKey = SupervisionAocFooterPreference.KEY
-        if (
-            client.getCachedPreferenceData(listOf(promoKey))[promoKey] != null ||
-                client.getCachedPreferenceData(listOf(aocKey))[aocKey] != null
-        ) {
+        if (isPreferenceDataCached(client)) {
             return true
         }
 
@@ -233,9 +231,20 @@ class SupervisionDashboardLoadingActivity : FragmentActivity(), CategoryMixin.Ca
                 // Attempt to fetch the data. This is the part that throws the exception.
                 val result =
                     withContext(Dispatchers.IO) {
-                        val promoData = async { client.getPreferenceData(listOf(promoKey)) }
-                        val aocData = async { client.getPreferenceData(listOf(aocKey)) }
-                        promoData.await()[promoKey] != null && aocData.await()[aocKey] != null
+                        if (
+                            Flags.enableSupervisionPackageUsageApis() &&
+                                client.getIsSupervisorAccount()
+                        ) {
+                            val parentAppKey = SupervisionParentAppPreference.KEY
+                            val parentAppData = async {
+                                client.getPreferenceData(listOf(parentAppKey))
+                            }
+                            parentAppData.await()[parentAppKey] != null
+                        } else {
+                            val promoData = async { client.getPreferenceData(listOf(promoKey)) }
+                            val aocData = async { client.getPreferenceData(listOf(aocKey)) }
+                            promoData.await()[promoKey] != null && aocData.await()[aocKey] != null
+                        }
                     }
                 if (result) {
                     // Only return if data was fetched successfully. Otherwise, retry.
@@ -278,6 +287,20 @@ class SupervisionDashboardLoadingActivity : FragmentActivity(), CategoryMixin.Ca
         } catch (e: PackageManager.NameNotFoundException) {
             // Supervision package is not installed, do nothing
             return
+        }
+    }
+
+    private fun isPreferenceDataCached(client: SupervisionMessengerClient): Boolean {
+        val promoKey = SupervisionPromoFooterPreference.KEY
+        val aocKey = SupervisionAocFooterPreference.KEY
+        val parentAppKey = SupervisionParentAppPreference.KEY
+
+        return if (Flags.enableSupervisionPackageUsageApis()) {
+            client.getCachedIsSupervisorAccount() != null ||
+                client.getCachedPreferenceData(listOf(parentAppKey))[parentAppKey] != null
+        } else {
+            client.getCachedPreferenceData(listOf(promoKey))[promoKey] != null ||
+                client.getCachedPreferenceData(listOf(aocKey))[aocKey] != null
         }
     }
 }
