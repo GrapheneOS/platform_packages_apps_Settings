@@ -16,9 +16,8 @@
 
 package com.android.settings.fuelgauge
 
-import android.content.Context
 import android.os.Process
-import androidx.annotation.VisibleForTesting
+import android.util.Log
 import com.android.settings.R
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
@@ -28,9 +27,10 @@ import com.android.settings.fuelgauge.BatteryOptimizeHistoricalLogEntry.Action
 import com.android.settings.fuelgauge.BatteryOptimizeUtils.MODE_OPTIMIZED
 import com.android.settings.fuelgauge.BatteryOptimizeUtils.MODE_RESTRICTED
 import com.android.settings.fuelgauge.BatteryOptimizeUtils.MODE_UNRESTRICTED
-import com.android.settings.fuelgauge.batteryusage.BatteryDiffData
-import com.android.settings.fuelgauge.batteryusage.PowerUsageAdvancedApiScreen
+import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
+import com.android.settings.fuelgauge.batteryusage.asBattery
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.types.PercentageInt
@@ -40,40 +40,14 @@ import kotlin.math.roundToInt
 import kotlin.time.Duration.Companion.seconds
 
 // LINT.IfChange
-// TODO(b/497686784): Re-enable this screen in the future with caching enabled.
-// @ProvidePreferenceScreen(AdvancedPowerUsageDetailScreen.KEY, parameterized = true)
+@OptIn(FuelGaugeInternalApi::class)
+@ProvidePreferenceScreen(AdvancedPowerUsageDetailScreen.KEY, parameterized = true)
 open class AdvancedPowerUsageDetailScreen :
     PowerUsageDetailBaseApiScreen(key = KEY, fragment = AdvancedPowerUsageDetail::class) {
-
-    @set:VisibleForTesting
-    var batteryUsageDataFetcher: suspend (Context) -> BatteryDiffData? = {
-        PowerUsageAdvancedApiScreen.getBatteryDiffDataSinceLastFullCharge(it)
-    }
-
-    sealed class BatteryDiffDataState {
-        object Unretrieved : BatteryDiffDataState()
-
-        data class Retrieved(val data: BatteryDiffData?) : BatteryDiffDataState()
-    }
-
-    private suspend fun getBatteryDiffData(context: Context): BatteryDiffData? {
-        return if (useCaching) {
-            val currentState = cachedBatteryDiffData
-            if (currentState is BatteryDiffDataState.Retrieved) {
-                currentState.data
-            } else {
-                val newData = batteryUsageDataFetcher(context)
-                cachedBatteryDiffData = BatteryDiffDataState.Retrieved(newData)
-                newData
-            }
-        } else batteryUsageDataFetcher(context)
-    }
-
     init {
         flag { Flags.catalystMigration26q3() }
 
-        // TODO(b/497686784): Re-enable this screen in the future with caching enabled.
-        tags(APP_FUNCTION_NONE)
+        tags(APP_FUNCTION_BATTERY)
 
         parameters {
             parameter(
@@ -140,12 +114,13 @@ open class AdvancedPowerUsageDetailScreen :
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
                 execute {
-                    // TODO(b/508098845): Handle display of default values better in device state
-                    // response
-                    val background = getBatteryDiffData(context)
+                    //TODO(b/508098845): Handle display of default values better in device state response
+                    val batteryDiffData = apiContext
+                        .asBattery()
+                        .batteryDiffDataSinceLastFullCharge
+                        .get()
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry =
-                        background?.appDiffEntryList?.find { it.packageName == packageName }
+                    val appEntry = batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
                     (TimeUnit.MILLISECONDS.toSeconds(appEntry?.mScreenOnTimeInMs ?: 0)).seconds
                 }
             }
@@ -161,13 +136,13 @@ open class AdvancedPowerUsageDetailScreen :
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
                 execute {
-                    val background = getBatteryDiffData(context)
+                    val batteryDiffData = apiContext
+                        .asBattery()
+                        .batteryDiffDataSinceLastFullCharge
+                        .get()
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry =
-                        background?.appDiffEntryList?.find { it.packageName == packageName }
-                    val total =
-                        (appEntry?.mBackgroundUsageTimeInMs ?: 0) +
-                            (appEntry?.mForegroundServiceUsageTimeInMs ?: 0)
+                    val appEntry = batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
+                    val total = (appEntry?.mBackgroundUsageTimeInMs ?: 0) + (appEntry?.mForegroundServiceUsageTimeInMs ?: 0)
                     (TimeUnit.MILLISECONDS.toSeconds(total)).seconds
                 }
             }
@@ -183,12 +158,13 @@ open class AdvancedPowerUsageDetailScreen :
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
                 execute {
-                    val background = getBatteryDiffData(context)
+                    val batteryDiffData = apiContext
+                        .asBattery()
+                        .batteryDiffDataSinceLastFullCharge
+                        .get()
                     val packageName = parameters[EXTRA_PACKAGE_NAME]
-                    val appEntry =
-                        background?.appDiffEntryList?.find { it.packageName == packageName }
-                    val percentage =
-                        (appEntry?.percentage ?: 0.0) + (appEntry?.adjustPercentageOffset ?: 0.0)
+                    val appEntry = batteryDiffData?.appDiffEntryList?.find { it.packageName == packageName }
+                    val percentage = (appEntry?.percentage ?: 0.0) + (appEntry?.adjustPercentageOffset ?: 0.0)
                     percentage.roundToInt()
                 }
             }
@@ -198,12 +174,6 @@ open class AdvancedPowerUsageDetailScreen :
     companion object {
         const val KEY = "advanced_power_usage_detail"
         const val SWITCH_KEY = "background_usage_allowability_switch"
-        var cachedBatteryDiffData: BatteryDiffDataState = BatteryDiffDataState.Unretrieved
-        var useCaching = false
-            set(value) {
-                cachedBatteryDiffData = BatteryDiffDataState.Unretrieved
-                field = value
-            }
     }
 }
 // LINT.ThenChange(AdvancedPowerUsageDetail.java)

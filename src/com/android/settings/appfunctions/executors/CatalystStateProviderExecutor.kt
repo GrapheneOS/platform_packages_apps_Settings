@@ -86,7 +86,6 @@ class CatalystStateProviderExecutor(
     ): DeviceStateProviderExecutorResult {
         // Cache the app list as it is used for multiple screens and is expensive to compute.
         AppListRepositoryImpl.useCaching = true
-        AdvancedPowerUsageDetailScreen.useCaching = true
         try {
             val perScreenDeviceStatesList = mutableListOf<PerScreenDeviceStates>()
             val maxParallelism =
@@ -180,7 +179,6 @@ class CatalystStateProviderExecutor(
         } finally {
             // Disable caching for the next execution to avoid stale data.
             AppListRepositoryImpl.useCaching = false
-            AdvancedPowerUsageDetailScreen.useCaching = false
         }
     }
 

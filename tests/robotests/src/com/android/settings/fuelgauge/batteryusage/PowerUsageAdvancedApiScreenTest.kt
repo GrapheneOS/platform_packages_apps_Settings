@@ -25,6 +25,8 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.text.format.DateUtils
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.api.ApiCache
+import com.android.settings.api.SettingsApiContext
 import com.android.settings.flags.Flags
 import com.android.settings.fuelgauge.batteryusage.PowerUsageAdvancedApiScreen.Companion.SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY
 import com.android.settings.testutils.FakeFeatureFactory
@@ -39,16 +41,20 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
+@OptIn(FuelGaugeInternalApi::class)
 class PowerUsageAdvancedApiScreenTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
+
+    private val mockBatteryUtilsRepository = mock<BatteryUtilsRepository>()
 
     private lateinit var context: Context
     private lateinit var featureFactory: FakeFeatureFactory
     private lateinit var tester: ApiTester
-    private var fakeData: BatteryDiffData? = null
 
     @Before
     fun setUp() {
@@ -61,8 +67,15 @@ class PowerUsageAdvancedApiScreenTest {
             )
 
         val screen = PowerUsageAdvancedApiScreen()
-        screen.batteryUsageDataFetcher = { fakeData }
-        tester = ApiTester(screen, context)
+        tester =
+            ApiTester(
+                screen,
+                context,
+                SettingsApiContext(
+                    context,
+                    batteryUtils = mockBatteryUtilsRepository
+                )
+            )
         featureFactory = FakeFeatureFactory.setupForTest()
         featureFactory.stub {
             on { powerUsageFeatureProvider.isBatteryUsageEnabled() } doReturn true
@@ -98,20 +111,21 @@ class PowerUsageAdvancedApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_noBatteryDiffData_returnZero() {
+        setupTester(batteryUsageDataFetcher = { null })
         assertThat(tester.get<TimeDuration>(SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY)).isEqualTo(0)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_screenTimeLessThanHalfSeconds_returnZero() {
-        setBatteryDiffDataWithScreenTime(screenTimeMs = 499L)
+        setupTester(batteryUsageDataFetcher = { createBatteryDiffData(screenOnTime = 499L) })
         assertThat(tester.get<TimeDuration>(SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY)).isEqualTo(0)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_screenTimeRoundToOneSecond_returnOneSecond() {
-        setBatteryDiffDataWithScreenTime(screenTimeMs = 500L)
+        setupTester(batteryUsageDataFetcher = { createBatteryDiffData(screenOnTime = 500L) })
 
         assertThat(tester.get<TimeDuration>(SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY)).isEqualTo(1)
     }
@@ -119,28 +133,41 @@ class PowerUsageAdvancedApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getScreenTimeSinceLastFullCharge_screenTimeLargerThanOneMinutes_returnExpectedInt() {
-        setBatteryDiffDataWithScreenTime(
-            screenTimeMs = DateUtils.HOUR_IN_MILLIS + DateUtils.MINUTE_IN_MILLIS * 12L
+        setupTester(
+            batteryUsageDataFetcher = {
+                createBatteryDiffData(
+                    screenOnTime = DateUtils.HOUR_IN_MILLIS + DateUtils.MINUTE_IN_MILLIS * 12L
+                )
+            }
         )
 
         assertThat(tester.get<TimeDuration>(SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY))
             .isEqualTo(60 * 60 + 12 * 60)
     }
 
-    private fun setBatteryDiffDataWithScreenTime(screenTimeMs: Long) {
-        fakeData =
-            BatteryDiffData(
-                context,
-                /* startTimestamp= */ 100L,
-                /* endTimestamp= */ 200L,
-                /* startBatteryLevel= */ 10,
-                /* endBatteryLevel= */ 5,
-                /* screenOnTime= */ screenTimeMs,
-                /* appDiffEntries= */ mutableListOf(),
-                /* systemDiffEntries= */ mutableListOf(),
-                /* systemAppsPackageNames= */ emptySet(),
-                /* systemAppsUids= */ emptySet(),
-                /* isAccumulated= */ true,
-            )
+    private fun setupTester(
+        batteryUsageDataFetcher: suspend () -> BatteryDiffData? = {
+            createBatteryDiffData()
+        }
+    ) {
+        whenever(mockBatteryUtilsRepository.batteryDiffDataSinceLastFullCharge).doReturn(
+            ApiCache("log", batteryUsageDataFetcher)
+        )
+    }
+
+    private fun createBatteryDiffData(screenOnTime: Long = 0L): BatteryDiffData {
+        return BatteryDiffData(
+            context,
+            /* startTimestamp= */ 100L,
+            /* endTimestamp= */ 200L,
+            /* startBatteryLevel= */ 10,
+            /* endBatteryLevel= */ 5,
+            /* screenOnTime= */ screenOnTime,
+            /* appDiffEntries= */ mutableListOf(),
+            /* systemDiffEntries= */ mutableListOf(),
+            /* systemAppsPackageNames= */ emptySet(),
+            /* systemAppsUids= */ emptySet(),
+            /* isAccumulated= */ true,
+        )
     }
 }

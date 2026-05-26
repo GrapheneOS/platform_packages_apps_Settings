@@ -122,13 +122,12 @@ class ScreenInfo
 class ApiTester(
     private val instance: PreferencesApiScreen,
     private val context: Context = ApplicationProvider.getApplicationContext(),
+    private val settingsApiContext: SettingsApiContext = SettingsApiContext(context)
 ) {
 
     init {
         clearCache()
     }
-
-    private val settingsApiContext = SettingsApiContext(context)
 
     private val possibleParameters by lazy {
         runBlocking { instance.getAllPossibleParameters(context, settingsApiContext).toList() }
