@@ -21,6 +21,7 @@ import android.service.notification.ZenPolicy.STATE_ALLOW
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -70,6 +71,8 @@ class ZenModeCallsApiScreen :
             purpose = R.string.zen_mode_allowed_calls_purpose,
             type = CustomEnum(CallerType::class, "Options for calls that can interrupt"),
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get {
                 execute {
                     CallerType.fromApiValue(requireMode().policy.priorityCallSenders)
@@ -84,6 +87,8 @@ class ZenModeCallsApiScreen :
             purpose = R.string.zen_mode_repeat_callers_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get {
                 execute {
                     with(requireMode().policy) {

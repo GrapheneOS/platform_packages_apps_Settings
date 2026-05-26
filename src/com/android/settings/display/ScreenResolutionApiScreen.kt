@@ -20,6 +20,7 @@ import android.Manifest.permission.MODIFY_USER_PREFERRED_DISPLAY_MODE
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -64,6 +65,8 @@ class ScreenResolutionApiScreen :
                 R.string.screen_resolution_purpose
             )
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get {
                 execute {
                     val currentWidth = context.getDisplayWidth()

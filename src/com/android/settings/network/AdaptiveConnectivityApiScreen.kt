@@ -19,6 +19,7 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
@@ -39,6 +40,7 @@ class AdaptiveConnectivityApiScreen :
             purpose = R.string.adaptive_connectivity_wifi_enabled_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
             get {
                 execute { Settings.Secure.getInt(context.contentResolver, PREF_KEY_WIFI, 1) == 1 }
             }
@@ -58,6 +60,7 @@ class AdaptiveConnectivityApiScreen :
             purpose = R.string.adaptive_connectivity_mobile_network_enabled_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute { Settings.Secure.getInt(context.contentResolver, PREF_KEY_MOBILE, 1) == 1 }
             }

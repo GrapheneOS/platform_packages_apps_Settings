@@ -21,6 +21,7 @@ import android.hardware.display.ColorDisplayManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -79,6 +80,7 @@ class ColorModeApiScreen :
                 },
             purpose = R.string.color_mode_purpose,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { ColorModeUtils.getColorMode(context) } }
             set { execute { value -> context.colorDisplayManager.let { it.setColorMode(value) } } }
         }

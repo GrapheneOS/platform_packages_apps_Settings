@@ -34,6 +34,7 @@ import com.android.settings.R
 import com.android.settings.datetime.timezone.model.TimeZoneData
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -85,7 +86,7 @@ class DateTimeSettingsApiScreen :
             purpose = R.string.auto_date_time_purpose,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
-
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val timeManager = getTimeManager(context)
@@ -111,7 +112,7 @@ class DateTimeSettingsApiScreen :
     private fun buildManualDateTimePreferences() {
         preference(key = DATE_KEY, type = Date, purpose = R.string.manual_date_purpose) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
-
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val timeManager = getTimeManager(context)
@@ -173,6 +174,7 @@ class DateTimeSettingsApiScreen :
 
         preference(key = TIME_KEY, type = TimeOfDay, purpose = R.string.manual_time_purpose) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             get {
                 execute {
@@ -243,7 +245,7 @@ class DateTimeSettingsApiScreen :
             purpose = R.string.auto_time_zone_purpose,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
-
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val timeManager = getTimeManager(context)
@@ -286,7 +288,7 @@ class DateTimeSettingsApiScreen :
             purpose = R.string.use_location_time_zone_purpose,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
-
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val timeManager = getTimeManager(context)
@@ -349,6 +351,7 @@ class DateTimeSettingsApiScreen :
             purpose = R.string.time_zone_purpose,
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             get {
                 execute {
@@ -417,6 +420,7 @@ class DateTimeSettingsApiScreen :
                 },
             purpose = R.string.time_format_purpose,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             get {
                 execute {

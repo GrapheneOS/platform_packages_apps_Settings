@@ -18,6 +18,7 @@ package com.android.settings.gestures
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -60,6 +61,8 @@ class OneHandedApiScreen : PreferencesApiScreen(
             type = AnyBoolean,
             purpose = R.string.one_handed_pref_screen_main_switch_purpose,
         ) {
+            //TODO b/515703123 add sensitivity after review
+            //System > Gestures > One-handed mode > Use one-handed mode
             get {
                 execute {
                     OneHandedSettingsUtils.isOneHandedModeEnabled(context)
@@ -88,6 +91,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
                     )
                 }
             }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             get {
                 execute {
@@ -126,6 +130,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
                     }
                 }
             }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             get {
                 execute {

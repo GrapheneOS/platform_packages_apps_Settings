@@ -25,6 +25,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.datastore.Permissions.Companion.anyOf
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -54,6 +55,7 @@ class ConfigureWifiApiScreen :
             purpose = R.string.wifi_notify_open_networks_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     val helper = OpenNetworkNotifierHelper.getInstance(context.applicationContext)
@@ -107,6 +109,8 @@ class ConfigureWifiApiScreen :
             purpose = R.string.wifi_allow_wep_networks_purpose,
             type = AnyBoolean,
         ) {
+            //TODO b/515703123 add sensitivity after review
+            //Network & internet > Internet > Network Preferences > Allow WEP networks
             precondition(R.string.wifi_allow_wep_networks_precondition) {
                 val wifiManager = context.getSystemService(WifiManager::class.java)!!
                 if (wifiManager.isWepSupported) {

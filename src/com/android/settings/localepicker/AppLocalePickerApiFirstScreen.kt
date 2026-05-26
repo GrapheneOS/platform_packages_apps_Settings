@@ -88,6 +88,8 @@ class AppLocalePickerApiFirstScreen :
                     }
                 },
         ) {
+            //TODO b/515703123 add sensitivity after review
+            // System > Languages & region > App Languages > [Select an App] > [Language selection]
             get {
                 execute {
                     val localeInfoList =

@@ -20,6 +20,7 @@ import android.service.notification.ZenDeviceEffects
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -63,6 +64,8 @@ class ZenModeDisplayApiScreen :
             purpose = R.string.zen_mode_effect_grayscale_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { requireMode().deviceEffects.shouldDisplayGrayscale() } }
             set { execute { value -> updateEffect { setShouldDisplayGrayscale(value) } } }
         }
@@ -72,6 +75,8 @@ class ZenModeDisplayApiScreen :
             purpose = R.string.zen_mode_effect_keep_screen_dark_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { requireMode().deviceEffects.shouldSuppressAmbientDisplay() } }
             set { execute { value -> updateEffect { setShouldSuppressAmbientDisplay(value) } } }
         }
@@ -81,6 +86,8 @@ class ZenModeDisplayApiScreen :
             purpose = R.string.zen_mode_effect_dim_wallpaper_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { requireMode().deviceEffects.shouldDimWallpaper() } }
             set { execute { value -> updateEffect { setShouldDimWallpaper(value) } } }
         }
@@ -90,6 +97,8 @@ class ZenModeDisplayApiScreen :
             purpose = R.string.zen_mode_effect_dark_theme_purpose,
             type = AnyBoolean,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
             get { execute { requireMode().deviceEffects.shouldUseNightMode() } }
             set { execute { value -> updateEffect { setShouldUseNightMode(value) } } }
         }

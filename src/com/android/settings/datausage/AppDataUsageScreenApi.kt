@@ -78,7 +78,7 @@ class AppDataUsageScreenApi :
             purpose = R.string.app_background_data_switch_purpose,
             type = AnyBoolean,
         ) {
-            // not reviewed by security & privacy
+            sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
                 execute {
                     val packageName = getPackageName() ?: return@execute false
