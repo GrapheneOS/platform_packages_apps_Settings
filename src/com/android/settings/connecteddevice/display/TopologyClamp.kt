@@ -19,6 +19,8 @@ package com.android.settings.connecteddevice.display
 import android.graphics.RectF
 import kotlin.math.abs
 import kotlin.math.hypot
+import kotlin.math.max
+import kotlin.math.min
 
 // Unfortunately, in the world of IEEE 32-bit floats, A + X - X is not always == A
 // For example: A = 1075.4271f
@@ -223,10 +225,23 @@ fun clampPosition(
         prioritized
             .asSequence()
             .map { RectF(it.x.left, it.y.top, it.x.right, it.y.bottom) }
-            .filter { p -> otherDisplays.all { !RectF.intersects(p, it) } }
+            .filter { p -> otherDisplays.all { !intersects(p, it) } }
 
     // Note we return a copy of `movingDisplay` if there is no valid clamp position, which will only
     // happen if `otherDisplays` is empty or has no valid rectangles. It may not be wise to rely on
     // this behavior.
     return notIntersectingAny.firstOrNull() ?: RectF(movingDisplay)
 }
+
+/**
+ * Returns true if the two rectangles intersect, with threshold allowing in-between block to fit in.
+ */
+private fun intersects(a: RectF, b: RectF): Boolean {
+    val overlapX = min(a.right, b.right) - max(a.left, b.left)
+    val overlapY = min(a.bottom, b.bottom) - max(a.top, b.top)
+    return overlapX > INTERSECT_THRESHOLD && overlapY > INTERSECT_THRESHOLD
+}
+
+// Use a small threshold here because DisplayTopology forces a 1px overlap between parent and child
+// displays. This is cumulative for left + right or top + bottom, so 2dp is required
+private const val INTERSECT_THRESHOLD = 2.1f
