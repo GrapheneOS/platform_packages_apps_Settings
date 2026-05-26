@@ -150,7 +150,7 @@ public class AutoTimeZonePreferenceController extends TogglePreferenceController
     /**
      * Checks if the preference is enforced by an admin either by the {@link
      * UserManager#DISALLOW_CONFIG_DATE_TIME} or by the
-     * {@link DateTime#AUTO_TIME_ZONE_POLICY} policy for the given user.
+     * {@link PolicyIdentifier#AUTO_TIME_ZONE_POLICY} policy for the given user.
      *
      * @param userRestriction the user restriction to check.
      * @param userId the user id to check.

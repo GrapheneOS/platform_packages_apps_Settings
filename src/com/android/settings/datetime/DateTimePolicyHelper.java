@@ -19,7 +19,7 @@ package com.android.settings.datetime;
 import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
 import android.app.admin.EnforcingAdmin;
-import android.app.admin.policy.DateTime;
+import android.app.admin.PolicyIdentifier;
 import android.content.Context;
 import android.os.UserHandle;
 import android.os.UserManager;
@@ -140,19 +140,19 @@ class DateTimePolicyHelper {
     private static @Nullable EnforcingAdmin getEnforcingAdminForAutoTime(
             DevicePolicyManager dpm, int userId) {
         final Integer autoTimePolicyValue =
-                dpm.getResolvedDeviceWidePolicy(DateTime.AUTO_TIME);
+                dpm.getResolvedDeviceWidePolicy(PolicyIdentifier.AUTO_TIME);
         if (autoTimePolicyValue == null) {
             return null;
         }
         switch (autoTimePolicyValue) {
-            case DateTime.AUTO_TIME_ENABLED:
-            case DateTime.AUTO_TIME_DISABLED:
+            case PolicyIdentifier.AUTO_TIME_ENABLED:
+            case PolicyIdentifier.AUTO_TIME_DISABLED:
                 return dpm.getEnforcingAdminsForPolicy(
                                 DevicePolicyIdentifiers.AUTO_TIME_POLICY, userId)
                         .getMostImportantEnforcingAdmin();
-            case DateTime.AUTO_TIME_USER_CHOICE:
-            case DateTime.AUTO_TIME_ENABLED_UNENFORCED:
-            case DateTime.AUTO_TIME_DISABLED_UNENFORCED:
+            case PolicyIdentifier.AUTO_TIME_USER_CHOICE:
+            case PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED:
+            case PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED:
             default:
                 return null;
         }
@@ -161,19 +161,19 @@ class DateTimePolicyHelper {
     private static @Nullable EnforcingAdmin getEnforcingAdminForAutoTimeZone(
             DevicePolicyManager dpm, int userId) {
         final Integer autoTimeZonePolicyValue =
-                dpm.getResolvedDeviceWidePolicy(DateTime.AUTO_TIME_ZONE);
+                dpm.getResolvedDeviceWidePolicy(PolicyIdentifier.AUTO_TIME_ZONE);
         if (autoTimeZonePolicyValue == null) {
             return null;
         }
         switch (autoTimeZonePolicyValue) {
-            case DateTime.AUTO_TIME_ZONE_ENABLED:
-            case DateTime.AUTO_TIME_ZONE_DISABLED:
+            case PolicyIdentifier.AUTO_TIME_ZONE_ENABLED:
+            case PolicyIdentifier.AUTO_TIME_ZONE_DISABLED:
                 return dpm.getEnforcingAdminsForPolicy(
                                 DevicePolicyIdentifiers.AUTO_TIMEZONE_POLICY, userId)
                         .getMostImportantEnforcingAdmin();
-            case DateTime.AUTO_TIME_ZONE_USER_CHOICE:
-            case DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED:
-            case DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED:
+            case PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE:
+            case PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED:
+            case PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED:
             default:
                 return null;
         }
