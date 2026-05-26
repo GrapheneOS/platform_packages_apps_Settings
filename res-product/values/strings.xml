@@ -39,6 +39,9 @@
     <!-- Help URL, Accessibility caption preferences [DO NOT TRANSLATE] -->
     <string name="help_url_caption" translatable="false" product="default"></string>
     <string name="help_url_caption" translatable="false" product="desktop">https://support.google.com/android?p=laptop_caption_preferences</string>
+    <!-- Learn more link for when device supervision is unavailable. [CHAR LIMIT=NONE]-->
+    <string name="supervision_unavailable_learn_more_link" translatable="false" product="default">https://support.google.com/android?p=device_supervision_unavailable</string>
+    <string name="supervision_unavailable_learn_more_link" translatable="false" product="desktop">https://support.google.com/android?p=laptop_parental_controls</string>
 
     <!-- Support link for the regional preference page. [CHAR LIMIT=NONE]-->
     <string name="regional_pref_footer_learn_more_link" translatable="false" product="default">https://support.google.com/android?p=regional_preferences</string>
