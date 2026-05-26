@@ -18,9 +18,6 @@ package com.android.settings.safetycenter
 
 import android.app.job.JobParameters
 import android.content.Context
-import android.hardware.biometrics.Flags
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.proximity.IProximityResultCallback
@@ -42,7 +39,6 @@ import org.mockito.Mock
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.verify
-import org.mockito.kotlin.verifyNoInteractions
 import org.robolectric.Robolectric
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowApplication
@@ -73,7 +69,6 @@ class WatchRangingJobServiceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_IDENTITY_CHECK_WATCH)
     fun startJobService_watchRangingIsAvailable_setsGlobalValue() {
         val executor = ThreadUtils.getBackgroundExecutor()
         setWatchRangingSupportedByPrimaryDevice(false)
@@ -91,7 +86,6 @@ class WatchRangingJobServiceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_IDENTITY_CHECK_WATCH)
     fun startJobService_npWatchRangingIsAvailable_setsGlobalValue() {
         val executor = Executors.newSingleThreadExecutor()
         setWatchRangingSupportedByPrimaryDevice(true)
@@ -107,19 +101,6 @@ class WatchRangingJobServiceTest {
         )
         executor.awaitTermination(5000, TimeUnit.MILLISECONDS)
 
-        assertThat(getWatchRangingSupportedByPrimaryDevice()).isEqualTo(0)
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_IDENTITY_CHECK_WATCH)
-    fun startJobService_watchRangingIsAvailableAndFlagDisabled_doesNotSetGlobalValue() {
-        val executor = Executors.newSingleThreadExecutor()
-        setWatchRangingSupportedByPrimaryDevice(false)
-
-        watchRangingJobService.finishJobWhenWatchRangingStatusKnown(executor, params)
-        executor.awaitTermination(5000, TimeUnit.MILLISECONDS)
-
-        verifyNoInteractions(authenticationPolicyService)
         assertThat(getWatchRangingSupportedByPrimaryDevice()).isEqualTo(0)
     }
 
