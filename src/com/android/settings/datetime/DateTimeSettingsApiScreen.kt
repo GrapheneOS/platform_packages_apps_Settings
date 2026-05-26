@@ -13,6 +13,8 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+@file:Suppress("DEPRECATION")
+
 package com.android.settings.datetime
 
 import android.Manifest.permission.MANAGE_TIME_AND_ZONE_DETECTION
@@ -68,11 +70,11 @@ class DateTimeSettingsApiScreen :
 
         buildAutoTimePreferences()
         buildManualDateTimePreferences()
-
         buildAutoTimeZonePreferences()
         buildLocationTimeZonePreferences()
         buildTimeZonePreferences()
         buildTimeFormatPreferences()
+        buildNotificationPreferences()
     }
 
     private fun getTimeManager(context: Context): TimeManager =
@@ -102,7 +104,7 @@ class DateTimeSettingsApiScreen :
 
                     val success = timeManager.updateTimeConfiguration(newTimeConfig)
                     if (!success) {
-                        error(context.getString(R.string.failed_to_update_time_configuration))
+                        error(apiContext.getString(R.string.failed_to_update_time_configuration))
                     }
                 }
             }
@@ -125,7 +127,7 @@ class DateTimeSettingsApiScreen :
                 }
             }
             set {
-                precondition(R.string.manual_date_precondition) {
+                precondition(R.string.manual_date_time_precondition) {
                     val timeManager = getTimeManager(context)
                     if (
                         timeManager.timeCapabilitiesAndConfig.configuration.isAutoDetectionEnabled
@@ -133,7 +135,7 @@ class DateTimeSettingsApiScreen :
                         InvalidPreference(
                             KEY,
                             AUTO_TIME_KEY,
-                            context.getString(R.string.manual_date_precondition),
+                            apiContext.getString(R.string.manual_date_auto_time_enabled_error),
                         )
                     } else {
                         Allowed
@@ -166,7 +168,7 @@ class DateTimeSettingsApiScreen :
                     if (success) {
                         timeManager.confirmTime(unixEpochTime)
                     } else {
-                        error(context.getString(R.string.failed_to_set_date))
+                        error(apiContext.getString(R.string.failed_to_set_date))
                     }
                 }
             }
@@ -188,7 +190,7 @@ class DateTimeSettingsApiScreen :
                 }
             }
             set {
-                precondition(R.string.manual_time_precondition) {
+                precondition(R.string.manual_date_time_precondition) {
                     val timeManager = getTimeManager(context)
                     if (
                         timeManager.timeCapabilitiesAndConfig.configuration.isAutoDetectionEnabled
@@ -196,7 +198,7 @@ class DateTimeSettingsApiScreen :
                         InvalidPreference(
                             KEY,
                             AUTO_TIME_KEY,
-                            context.getString(R.string.manual_time_precondition),
+                            apiContext.getString(R.string.manual_time_auto_time_enabled_error),
                         )
                     } else {
                         Allowed
@@ -231,7 +233,7 @@ class DateTimeSettingsApiScreen :
                     if (success) {
                         timeManager.confirmTime(unixEpochTime)
                     } else {
-                        error(context.getString(R.string.failed_to_set_time))
+                        error(apiContext.getString(R.string.failed_to_set_time))
                     }
                 }
             }
@@ -274,7 +276,9 @@ class DateTimeSettingsApiScreen :
 
                     val success = timeManager.updateTimeZoneConfiguration(configuration.build())
                     if (!success) {
-                        error(context.getString(R.string.failed_to_update_time_zone_configuration))
+                        error(
+                            apiContext.getString(R.string.failed_to_update_time_zone_configuration)
+                        )
                     }
                 }
             }
@@ -289,6 +293,33 @@ class DateTimeSettingsApiScreen :
         ) {
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.use_location_time_zone_supported_precondition) {
+                val timeManager = getTimeManager(context)
+                val capability =
+                    timeManager.timeZoneCapabilitiesAndConfig.capabilities
+                        .configureGeoDetectionEnabledCapability
+                if (capability == CAPABILITY_NOT_SUPPORTED) {
+                    InvalidPreference(
+                        KEY,
+                        USE_LOCATION_TIME_ZONE_KEY,
+                        apiContext.getString(
+                            R.string.geo_time_zone_detection_not_supported_precondition
+                        ),
+                    )
+                } else if (capability == CAPABILITY_NOT_ALLOWED) {
+                    InvalidPreference(
+                        KEY,
+                        USE_LOCATION_TIME_ZONE_KEY,
+                        apiContext.getString(
+                            R.string.geo_time_zone_detection_not_allowed_precondition
+                        ),
+                    )
+                } else {
+                    Allowed
+                }
+            }
+
             get {
                 execute {
                     val timeManager = getTimeManager(context)
@@ -296,31 +327,18 @@ class DateTimeSettingsApiScreen :
                 }
             }
             set {
-                precondition(R.string.use_location_time_zone_precondition) {
+                precondition(R.string.use_location_time_zone_auto_tz_enabled_precondition) {
                     val timeManager = getTimeManager(context)
-
-                    val capability =
-                        timeManager.timeZoneCapabilitiesAndConfig.capabilities
-                            .configureGeoDetectionEnabledCapability
                     if (
-                        capability == CAPABILITY_NOT_SUPPORTED ||
-                            capability == CAPABILITY_NOT_ALLOWED
-                    ) {
-                        InvalidPreference(
-                            KEY,
-                            USE_LOCATION_TIME_ZONE_KEY,
-                            context.getString(
-                                R.string.geo_time_zone_detection_not_supported_precondition
-                            ),
-                        )
-                    } else if (
                         !timeManager.timeZoneCapabilitiesAndConfig.configuration
                             .isAutoDetectionEnabled
                     ) {
                         InvalidPreference(
                             KEY,
                             AUTO_ZONE_KEY,
-                            context.getString(R.string.use_location_time_zone_precondition),
+                            apiContext.getString(
+                                R.string.use_location_time_zone_auto_tz_disabled_precondition
+                            ),
                         )
                     } else {
                         Allowed
@@ -334,7 +352,9 @@ class DateTimeSettingsApiScreen :
 
                     val success = timeManager.updateTimeZoneConfiguration(configuration)
                     if (!success) {
-                        error(context.getString(R.string.failed_to_update_time_zone_configuration))
+                        error(
+                            apiContext.getString(R.string.failed_to_update_time_zone_configuration)
+                        )
                     }
                 }
             }
@@ -369,7 +389,7 @@ class DateTimeSettingsApiScreen :
                         InvalidPreference(
                             KEY,
                             AUTO_ZONE_KEY,
-                            context.getString(R.string.manual_time_zone_precondition),
+                            apiContext.getString(R.string.manual_time_zone_auto_tz_enabled_error),
                         )
                     } else {
                         Allowed
@@ -382,7 +402,7 @@ class DateTimeSettingsApiScreen :
                         InvalidPreference(
                             KEY,
                             TIME_ZONE_KEY,
-                            context.getString(R.string.time_zone_id_precondition),
+                            apiContext.getString(R.string.time_zone_id_invalid_error),
                         )
                     }
                 }
@@ -390,7 +410,7 @@ class DateTimeSettingsApiScreen :
                     val timeManager = getTimeManager(context)
                     val success = timeManager.setManualTimeZone(value)
                     if (!success) {
-                        error(context.getString(R.string.failed_to_set_time_zone))
+                        error(apiContext.getString(R.string.failed_to_set_time_zone))
                     }
                 }
             }
@@ -430,21 +450,6 @@ class DateTimeSettingsApiScreen :
             }
             set {
                 permissions(WRITE_SETTINGS)
-                valuePrecondition(R.string.time_format_value_precondition) { value ->
-                    if (
-                        value == TIME_FORMAT_AUTOMATIC ||
-                            value == TIME_FORMAT_12_HOUR ||
-                            value == TIME_FORMAT_24_HOUR
-                    ) {
-                        Allowed
-                    } else {
-                        InvalidPreference(
-                            KEY,
-                            TIME_FORMAT_KEY,
-                            context.getString(R.string.time_format_value_precondition),
-                        )
-                    }
-                }
                 execute { value ->
                     val settingsValue = if (value == TIME_FORMAT_AUTOMATIC) null else value
                     Settings.System.putString(
@@ -471,6 +476,203 @@ class DateTimeSettingsApiScreen :
         }
     }
 
+    private fun buildNotificationPreferences() {
+        preference(
+            key = TIME_ZONE_CHANGE_NOTIFICATIONS_KEY,
+            type = AnyBoolean,
+            purpose = R.string.time_zone_change_notifications_purpose,
+        ) {
+            permissions(MANAGE_TIME_AND_ZONE_DETECTION)
+
+            precondition(R.string.time_zone_change_notifications_precondition) {
+                val timeManager = getTimeManager(context)
+                val capability =
+                    timeManager.timeZoneCapabilitiesAndConfig.capabilities
+                        .configureNotificationsEnabledCapability
+                if (capability == CAPABILITY_NOT_SUPPORTED) {
+                    InvalidPreference(
+                        KEY,
+                        TIME_ZONE_CHANGE_NOTIFICATIONS_KEY,
+                        apiContext.getString(
+                            R.string.time_zone_change_notifications_not_supported_precondition
+                        ),
+                    )
+                } else if (capability == CAPABILITY_NOT_ALLOWED) {
+                    InvalidPreference(
+                        KEY,
+                        TIME_ZONE_CHANGE_NOTIFICATIONS_KEY,
+                        apiContext.getString(
+                            R.string.time_zone_change_notifications_not_allowed_precondition
+                        ),
+                    )
+                } else {
+                    Allowed
+                }
+            }
+
+            get {
+                execute {
+                    val timeManager = getTimeManager(context)
+                    timeManager.timeZoneCapabilitiesAndConfig.configuration
+                        .areNotificationsEnabled()
+                }
+            }
+            set {
+                precondition(R.string.time_zone_change_notifications_precondition) {
+                    val timeManager = getTimeManager(context)
+                    if (
+                        !timeManager.timeZoneCapabilitiesAndConfig.configuration
+                            .isAutoDetectionEnabled
+                    ) {
+                        InvalidPreference(
+                            KEY,
+                            AUTO_ZONE_KEY,
+                            apiContext.getString(
+                                R.string
+                                    .time_zone_change_notifications_auto_tz_disabled_precondition
+                            ),
+                        )
+                    } else {
+                        Allowed
+                    }
+                }
+                execute { value ->
+                    val timeManager = getTimeManager(context)
+
+                    val configuration =
+                        TimeZoneConfiguration.Builder().setNotificationsEnabled(value).build()
+
+                    val success = timeManager.updateTimeZoneConfiguration(configuration)
+                    if (!success) {
+                        error("TimeManager.updateTimeZoneConfiguration() failed")
+                    }
+                }
+            }
+        }
+
+        preference(
+            key = TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
+            type = AnyBoolean,
+            purpose = R.string.time_zone_offset_change_notification_purpose,
+        ) {
+            permissions(MANAGE_TIME_AND_ZONE_DETECTION)
+
+            precondition(R.string.time_zone_offset_change_notification_precondition) {
+                if (
+                    !android.timezone.flags.Flags.enableTimeZoneOffsetChangeBroadcast() &&
+                        !android.timezone.flags.Flags.timeZoneOffsetChangeNotifications()
+                ) {
+                    InvalidPreference(
+                        KEY,
+                        TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
+                        apiContext.getString(
+                            R.string.time_zone_offset_change_notification_not_supported_precondition
+                        ),
+                    )
+                } else {
+                    val timeManager = getTimeManager(context)
+                    val capability =
+                        timeManager.timeZoneCapabilitiesAndConfig.capabilities
+                            .configureTimeZoneOffsetChangeNotificationsEnabledCapability
+                    if (capability == CAPABILITY_NOT_SUPPORTED) {
+                        InvalidPreference(
+                            KEY,
+                            TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
+                            apiContext.getString(
+                                R.string
+                                    .time_zone_offset_change_notification_not_supported_precondition
+                            ),
+                        )
+                    } else if (capability == CAPABILITY_NOT_ALLOWED) {
+                        InvalidPreference(
+                            KEY,
+                            TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY,
+                            apiContext.getString(
+                                R.string
+                                    .time_zone_offset_change_notification_not_allowed_precondition
+                            ),
+                        )
+                    } else {
+                        Allowed
+                    }
+                }
+            }
+
+            get {
+                execute {
+                    val timeManager = getTimeManager(context)
+                    timeManager.timeZoneCapabilitiesAndConfig.configuration
+                        .areTimeZoneOffsetChangeNotificationsEnabled()
+                }
+            }
+            set {
+                execute { value ->
+                    val timeManager = getTimeManager(context)
+
+                    val configuration =
+                        TimeZoneConfiguration.Builder()
+                            .setTimeZoneOffsetChangeNotificationsEnabled(value)
+                            .build()
+
+                    val success = timeManager.updateTimeZoneConfiguration(configuration)
+                    if (!success) {
+                        error("TimeManager.updateTimeZoneConfiguration() failed")
+                    }
+                }
+            }
+        }
+
+        preference(
+            key = TIME_ZONE_OFFSET_INFO_KEY,
+            type = Date,
+            purpose = R.string.time_zone_offset_info_purpose,
+        ) {
+            get {
+                precondition(R.string.time_zone_offset_change_notification_precondition) {
+                    if (
+                        !android.timezone.flags.Flags.enableTimeZoneOffsetChangeBroadcast() &&
+                            !android.timezone.flags.Flags.timeZoneOffsetChangeNotifications()
+                    ) {
+                        InvalidPreference(
+                            KEY,
+                            TIME_ZONE_OFFSET_INFO_KEY,
+                            apiContext.getString(
+                                R.string
+                                    .time_zone_offset_change_notification_not_supported_precondition
+                            ),
+                        )
+                    } else {
+                        val timeZone = java.util.TimeZone.getDefault()
+                        val zoneRules = timeZone.toZoneId().rules
+                        val nextDstTransition = zoneRules.nextTransition(java.time.Instant.now())
+                        if (nextDstTransition == null) {
+                            InvalidPreference(
+                                KEY,
+                                TIME_ZONE_OFFSET_INFO_KEY,
+                                apiContext.getString(
+                                    R.string.time_zone_offset_info_no_next_transition_purpose
+                                ),
+                            )
+                        } else {
+                            Allowed
+                        }
+                    }
+                }
+                execute {
+                    val timeZone = java.util.TimeZone.getDefault()
+                    val zoneRules = timeZone.toZoneId().rules
+                    val nextDstTransition =
+                        zoneRules.nextTransition(java.time.Instant.now())
+                            ?: error("No next transition")
+
+                    val transitionTime = nextDstTransition.instant
+                    val zoneId = timeZone.toZoneId()
+                    transitionTime.atZone(zoneId).toLocalDate()
+                }
+            }
+        }
+    }
+
     companion object {
         const val KEY = "api_date_time_settings"
         const val AUTO_TIME_KEY = "auto_time"
@@ -480,6 +682,10 @@ class DateTimeSettingsApiScreen :
         const val TIME_ZONE_KEY = "timezone"
         const val TIME_FORMAT_KEY = "24_hour"
         const val USE_LOCATION_TIME_ZONE_KEY = "location_time_zone_detection"
+
+        const val TIME_ZONE_CHANGE_NOTIFICATIONS_KEY = "time_zone_change_notifications"
+        const val TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY = "time_zone_offset_change_notification"
+        const val TIME_ZONE_OFFSET_INFO_KEY = "time_zone_offset_change_footer"
         private const val TIME_FORMAT_AUTOMATIC = "automatic"
         private const val TIME_FORMAT_12_HOUR = "12"
         private const val TIME_FORMAT_24_HOUR = "24"
