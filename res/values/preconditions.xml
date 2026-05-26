@@ -193,4 +193,6 @@
     <string name="app_unavailable" translatable="false">The specified application could not be found on the device.</string>
     <string name="app_archived_invalid_state" translatable="false">The app is archived.</string>
     <string name="has_account_precondition" translatable="false">The device must have a valid account.</string>
+    <string name="keyboard_repeat_keys_precondition" translatable="false">Physical keyboard must be attached.</string>
+    <string name="keyboard_repeat_keys_unsupported" translatable="false">Keyboard repeat keys are not supported without a physical keyboard.</string>
 </resources>

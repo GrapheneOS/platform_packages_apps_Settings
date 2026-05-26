@@ -159,6 +159,7 @@ import com.android.settings.gestures.SystemNavigationGestureScreen
 import com.android.settings.gestures.SystemNavigationGestureSettingsApiScreen
 import com.android.settings.gestures.TapScreenGestureApiScreen
 import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
+import com.android.settings.inputmethod.KeyboardRepeatKeysApiScreen
 import com.android.settings.inputmethod.KeyboardSettingsApiScreen
 import com.android.settings.inputmethod.MouseKeysApiScreen
 import com.android.settings.inputmethod.SpellCheckerApiScreen
@@ -924,4 +925,5 @@ private fun getCatalystScreenConfigs() =
             enabled = true,
             screenKey = SystemNavigationGestureSettingsApiScreen.KEY,
         ),
+        PerScreenCatalystConfig(enabled = true, screenKey = KeyboardRepeatKeysApiScreen.KEY),
     )
