@@ -18,7 +18,6 @@ package com.android.settings.bluetooth;
 
 import static com.android.settings.bluetooth.Utils.preloadAndRun;
 import static com.android.settingslib.flags.Flags.refactorBatteryLevelDisplay;
-import static com.android.settingslib.flags.Flags.fixBatteryLevelInConnectionSummary;
 
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothDevice;
@@ -344,7 +343,7 @@ public class AdvancedBluetoothDetailsHeaderController extends BasePreferenceCont
                             return;
                         }
                         if (isUntetheredHeadset.get()) {
-                            if (fixBatteryLevelInConnectionSummary() && disconnected.get()) {
+                            if (disconnected.get()) {
                                 summary.setText("");
                             } else {
                                 summary.setText(summaryText.get());
