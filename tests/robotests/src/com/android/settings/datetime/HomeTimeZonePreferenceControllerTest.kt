@@ -16,7 +16,7 @@
 
 package com.android.settings.datetime
 
-import android.app.admin.policy.DateTime;
+import android.app.admin.PolicyIdentifier;
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.annotations.DisableFlags
 import android.provider.Settings
@@ -82,14 +82,14 @@ internal class HomeTimeZonePreferenceControllerTest : PreferenceControllerTest()
 
     @Test
     @TestParameters(
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_DISABLED}}",
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_ENABLED}}"
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_DISABLED}}",
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_ENABLED}}"
     )
     @EnableFlags(AdminFlags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     fun updateState_autoTimeZonePolicyForcedValues_shouldDisableSetting(
             autoTimeZonePolicyValue: Int) {
         doReturn(autoTimeZonePolicyValue).whenever(mDpm).getResolvedDeviceWidePolicy(
-                DateTime.AUTO_TIME_ZONE)
+                PolicyIdentifier.AUTO_TIME_ZONE)
         setupEnforcingAdminForAutoTimeZonePolicy()
 
         mController.updateState(mPreference)
@@ -99,14 +99,14 @@ internal class HomeTimeZonePreferenceControllerTest : PreferenceControllerTest()
 
     @Test
     @TestParameters(
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_DISABLED}}",
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_ENABLED}}"
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_DISABLED}}",
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_ENABLED}}"
     )
     @DisableFlags(AdminFlags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     fun updateState_autoTimeZonePolicyForcedValues_shouldNotDisableSetting_flagDisabled(
             autoTimeZonePolicyValue: Int) {
         doReturn(autoTimeZonePolicyValue).whenever(mDpm).getResolvedDeviceWidePolicy(
-                DateTime.AUTO_TIME_ZONE)
+                PolicyIdentifier.AUTO_TIME_ZONE)
         setupEnforcingAdminForAutoTimeZonePolicy()
 
         mController.updateState(mPreference)
@@ -116,16 +116,16 @@ internal class HomeTimeZonePreferenceControllerTest : PreferenceControllerTest()
 
     @Test
     @TestParameters(
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_USER_CHOICE}}",
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED}}",
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED}}"
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE}}",
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED}}",
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED}}"
     )
     @EnableFlags(AdminFlags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     fun updateState_autoTimeZoneUnenforced_settingDisabled_userRestrictionChecked(
             autoTimeZonePolicyValue: Int) {
         doReturn(mPreferenceHelper).whenever(mPreference).getRestrictedPreferenceHelper()
         doReturn(autoTimeZonePolicyValue).whenever(mDpm).getResolvedDeviceWidePolicy(
-                DateTime.AUTO_TIME_ZONE)
+                PolicyIdentifier.AUTO_TIME_ZONE)
         setupEnforcingAdminForAutoTimeZonePolicy()
 
         mController.updateState(mPreference)
@@ -137,16 +137,16 @@ internal class HomeTimeZonePreferenceControllerTest : PreferenceControllerTest()
 
     @Test
     @TestParameters(
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_USER_CHOICE}}",
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED}}",
-        "{autoTimeZonePolicyValue: ${DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED}}"
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_USER_CHOICE}}",
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_DISABLED_UNENFORCED}}",
+        "{autoTimeZonePolicyValue: ${PolicyIdentifier.AUTO_TIME_ZONE_ENABLED_UNENFORCED}}"
     )
     @DisableFlags(AdminFlags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
     fun updateState_autoTimeZoneUnenforced_settingDisabled_userRestrictionSkipped_flagDisabled(
             autoTimeZonePolicyValue: Int) {
         doReturn(mPreferenceHelper).whenever(mPreference).getRestrictedPreferenceHelper()
         doReturn(autoTimeZonePolicyValue).whenever(mDpm).getResolvedDeviceWidePolicy(
-                DateTime.AUTO_TIME_ZONE)
+                PolicyIdentifier.AUTO_TIME_ZONE)
         setupEnforcingAdminForAutoTimeZonePolicy()
 
         mController.updateState(mPreference)
