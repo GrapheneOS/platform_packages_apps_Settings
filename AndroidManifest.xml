@@ -3665,6 +3665,19 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".bluetooth.BluetoothPairingDeviceInfoDialog"
+            android:permission="android.permission.BLUETOOTH_PRIVILEGED"
+            android:excludeFromRecents="true"
+            android:windowSoftInputMode="stateVisible|adjustResize"
+            android:theme="@style/Theme.Settings.Transparent"
+            android:exported="false"
+            android:taskAffinity=".bluetooth.BluetoothPairingDeviceInfoDialog">
+            <intent-filter>
+                <action android:name="android.bluetooth.device.action.DEVICE_TYPE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
         <activity android:name=".bluetooth.RequestPermissionActivity"
                   android:excludeFromRecents="true"
                   android:permission="android.permission.BLUETOOTH_CONNECT"

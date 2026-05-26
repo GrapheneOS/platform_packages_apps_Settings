@@ -20,6 +20,8 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothProfile;
 import android.content.Context;
 import android.content.Intent;
+import android.media.AudioManager;
+import android.os.UserHandle;
 import android.text.Editable;
 import android.util.Log;
 import android.widget.CompoundButton;
@@ -72,6 +74,7 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
     private boolean mIsLeAudio;
     private boolean mIsLateBonding;
     private boolean mIsRepairing;
+    private Context mContext;
 
     /**
      * Creates an instance of a BluetoothPairingController.
@@ -84,7 +87,7 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
         mBluetoothManager = Utils.getLocalBtManager(context);
         mDevice = intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE);
 
-        String message = "";
+        mContext = context;
         if (mBluetoothManager == null) {
             throw new IllegalStateException("Could not obtain LocalBluetoothManager");
         } else if (mDevice == null) {
@@ -140,6 +143,13 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
             onPair(mUserInput);
         } else {
             onPair(null);
+        }
+
+        if (Flags.showUserSelectionDeviceTypePairingDialog()) {
+            AudioManager audioManager = mContext.getSystemService(AudioManager.class);
+            if (!audioManager.isBluetoothAudioDeviceCategoryFixed(mDevice.getAddress())) {
+                showDeviceTypeInfoDialog(mDevice);
+            }
         }
     }
 
@@ -482,6 +492,15 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
             default:
                 Log.e(TAG, "Incorrect pairing type received");
         }
+    }
+
+    private void showDeviceTypeInfoDialog(BluetoothDevice device) {
+        Intent dialogIntent = new Intent();
+        dialogIntent.setClass(mContext, BluetoothPairingDeviceInfoDialog.class);
+        dialogIntent.putExtra(BluetoothDevice.EXTRA_DEVICE, device);
+        dialogIntent.setAction("android.bluetooth.device.action.DEVICE_TYPE");
+        dialogIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        mContext.startActivityAsUser(dialogIntent, UserHandle.CURRENT);
     }
 
     /**
