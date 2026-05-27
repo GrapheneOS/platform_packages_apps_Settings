@@ -37,7 +37,12 @@ import com.google.android.setupdesign.GlifRecyclerLayout
 import com.google.android.setupdesign.items.Item
 import com.google.android.setupdesign.items.RecyclerItemAdapter
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
+import kotlinx.coroutines.test.resetMain
+import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.AfterClass
 import org.junit.Before
@@ -52,9 +57,12 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
 /** Tests for [AccessibilitySetupWizardFragment]. */
+@OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(RobolectricTestRunner::class)
 @Config(shadows = [SettingsShadowResources::class, ShadowRestrictedLockUtilsInternal::class])
 class AccessibilitySetupWizardFragmentTest {
+
+    private val testDispatcher = UnconfinedTestDispatcher()
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val mockRepository: AccessibilityRepository = mock()
@@ -62,6 +70,7 @@ class AccessibilitySetupWizardFragmentTest {
 
     @Before
     fun setUp() {
+        Dispatchers.setMain(testDispatcher)
         AccessibilityRepositoryProvider.resetInstanceForTesting()
         SettingsShadowResources.overrideResource(
             com.android.internal.R.string.config_defaultAccessibilityService,
@@ -74,10 +83,12 @@ class AccessibilitySetupWizardFragmentTest {
         mockRepository.stub {
             on { getAccessibilityServiceInfoFlow(any()) } doReturn MutableStateFlow(null)
         }
+        mockBuilder.stub { onBlocking { build(null) } doReturn ServiceData(isVisible = false) }
     }
 
     @After
     fun tearDown() {
+        Dispatchers.resetMain()
         AccessibilityRepositoryProvider.resetInstanceForTesting()
     }
 
@@ -110,33 +121,15 @@ class AccessibilitySetupWizardFragmentTest {
             on { getAccessibilityServiceInfoFlow(screenReaderComponent) } doReturn serviceFlow
         }
         mockBuilder.stub { onBlocking { build(talkBackInfo) } doReturn expectedData }
-        val viewModelFactory =
-            object : ViewModelProvider.Factory {
-                @Suppress("UNCHECKED_CAST")
-                override fun <T : ViewModel> create(modelClass: Class<T>): T {
-                    return AccessibilitySetupWizardViewModel(
-                        appContext as Application,
-                        mockRepository,
-                        mockBuilder,
-                    )
-                        as T
-                }
-            }
 
-        launchFragmentInContainer<AccessibilitySetupWizardFragment>(
-                themeResId = R.style.GlifTheme
-            ) {
-                AccessibilitySetupWizardFragment().apply { this.testFactory = viewModelFactory }
+        launchFragment().use { scenario ->
+            scenario.onFragment { fragment ->
+                val screenReaderItem = findItem(fragment, R.id.screen_reader_in_suw)
+                assertThat(screenReaderItem).isNotNull()
+                assertThat(screenReaderItem?.isVisible).isTrue()
+                assertThat(screenReaderItem?.title.toString()).isEqualTo(TEST_SCREEN_READER_LABEL)
             }
-            .use { scenario ->
-                scenario.onFragment { fragment ->
-                    val screenReaderItem = findItem(fragment, R.id.screen_reader_in_suw)
-                    assertThat(screenReaderItem).isNotNull()
-                    assertThat(screenReaderItem?.isVisible).isTrue()
-                    assertThat(screenReaderItem?.title.toString())
-                        .isEqualTo(TEST_SCREEN_READER_LABEL)
-                }
-            }
+        }
     }
 
     @Test
@@ -152,8 +145,27 @@ class AccessibilitySetupWizardFragmentTest {
         }
     }
 
-    private fun launchFragment(): FragmentScenario<AccessibilitySetupWizardFragment> =
-        launchFragmentInContainer<AccessibilitySetupWizardFragment>(themeResId = R.style.GlifTheme)
+    private val viewModelFactory =
+        object : ViewModelProvider.Factory {
+            @Suppress("UNCHECKED_CAST")
+            override fun <T : ViewModel> create(modelClass: Class<T>): T {
+                return AccessibilitySetupWizardViewModel(
+                    appContext as Application,
+                    mockRepository,
+                    mockBuilder,
+                )
+                    as T
+            }
+        }
+
+    private fun launchFragment(
+        factory: ViewModelProvider.Factory = viewModelFactory
+    ): FragmentScenario<AccessibilitySetupWizardFragment> =
+        launchFragmentInContainer<AccessibilitySetupWizardFragment>(
+            themeResId = R.style.GlifTheme
+        ) {
+            AccessibilitySetupWizardFragment().apply { this.testFactory = factory }
+        }
 
     private fun findItem(fragment: AccessibilitySetupWizardFragment, targetId: Int): Item? {
         val layout =
