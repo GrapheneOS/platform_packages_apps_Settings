@@ -80,6 +80,8 @@ android_library {
         "androidx.datastore_datastore-preferences",
         "androidx.datastore_datastore-preferences-core",
         "gson",
+        "kotlinx_serialization_core",
+        "kotlinx_serialization_json",
         "guava",
         "keyattestation",
 
@@ -137,7 +139,10 @@ android_library {
         "SettingsLibMetadata-processor",
         "androidx.room_room-compiler-plugin",
     ],
-    kotlin_plugins: ["kotlin-parcelize-compiler-plugin"],
+    kotlin_plugins: [
+        "kotlin-parcelize-compiler-plugin",
+        "kotlin-serialize-compiler-plugin",
+    ],
 
     errorprone: {
         extra_check_modules: ["//external/nullaway:nullaway_plugin"],
@@ -233,4 +238,9 @@ android_library_import {
 filegroup {
     name: "Settings_proguard_flags",
     srcs: ["proguard.flags"],
+}
+
+filegroup {
+    name: "SettingsApiContractFile",
+    srcs: ["settings_api.json"],
 }
