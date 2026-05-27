@@ -40,6 +40,7 @@ import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.SystemProperties;
 import android.provider.Settings;
 
 import com.android.settings.testutils.FakeFeatureFactory;
@@ -59,6 +60,7 @@ import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.Shadows;
+import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowActivity;
 
@@ -69,24 +71,42 @@ public class SetNewPasswordActivityTest {
     private static final String PKG_NAME = "packageName";
 
     @Mock
-    private MetricsFeatureProvider mockMetricsProvider;
+    private MetricsFeatureProvider mMockMetricsProvider;
     private int mProvisioned;
+    private int mUserSetupComplete;
+    private String mCharacteristics;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         FakeFeatureFactory fakeFeatureFactory = FakeFeatureFactory.setupForTest();
-        mockMetricsProvider = fakeFeatureFactory.getMetricsFeatureProvider();
-        when(mockMetricsProvider.getAttribution(any())).thenReturn(SettingsEnums.PAGE_UNKNOWN);
+        mMockMetricsProvider = fakeFeatureFactory.getMetricsFeatureProvider();
+        when(mMockMetricsProvider.getAttribution(any())).thenReturn(SettingsEnums.PAGE_UNKNOWN);
 
         mProvisioned = Settings.Global.getInt(RuntimeEnvironment.application.getContentResolver(),
                 Settings.Global.DEVICE_PROVISIONED, 0);
+        mUserSetupComplete = Settings.Secure.getInt(
+                RuntimeEnvironment.application.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 0);
+        mCharacteristics = SystemProperties.get("ro.build.characteristics");
+
+        // Default to post-setup state for tests
+        Settings.Global.putInt(RuntimeEnvironment.application.getContentResolver(),
+                Settings.Global.DEVICE_PROVISIONED, 1);
+        Settings.Secure.putInt(RuntimeEnvironment.application.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 1);
+
+        // Default to non-desktop (phone) state for tests
+        SystemProperties.set("ro.build.characteristics", "phone");
     }
 
     @After
     public void tearDown() {
         Settings.Global.putInt(RuntimeEnvironment.application.getContentResolver(),
                 Settings.Global.DEVICE_PROVISIONED, mProvisioned);
+        Settings.Secure.putInt(RuntimeEnvironment.application.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, mUserSetupComplete);
+        SystemProperties.set("ro.build.characteristics", mCharacteristics);
         ShadowPasswordUtils.reset();
     }
 
@@ -109,10 +129,11 @@ public class SetNewPasswordActivityTest {
     public void testSetupChooseLockGeneric() {
         Settings.Global.putInt(RuntimeEnvironment.application.getContentResolver(),
                 Settings.Global.DEVICE_PROVISIONED, 0);
+        Settings.Secure.putInt(RuntimeEnvironment.application.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 0);
         Intent intent = new Intent(ACTION_SET_NEW_PASSWORD);
         intent.putExtra(WizardManagerHelper.EXTRA_IS_SETUP_FLOW, true);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
 
         Intent nextIntent = shadowActivity.getNextStartedActivityForResult().intent;
@@ -130,12 +151,11 @@ public class SetNewPasswordActivityTest {
 
         Intent intent = new Intent(ACTION_SET_NEW_PASSWORD);
         intent.putExtra(EXTRA_PASSWORD_COMPLEXITY, PASSWORD_COMPLEXITY_HIGH);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         assertThat(shadowActivity.getNextStartedActivityForResult()).isNull();
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -154,18 +174,18 @@ public class SetNewPasswordActivityTest {
 
         Intent intent = new Intent(ACTION_SET_NEW_PASSWORD);
         intent.putExtra(EXTRA_PASSWORD_COMPLEXITY, PASSWORD_COMPLEXITY_HIGH);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         Intent actualIntent = getLaunchChooseLockIntent(shadowActivity);
         assertThat(actualIntent.getAction()).isEqualTo(ACTION_SET_NEW_PASSWORD);
         assertThat(actualIntent.hasExtra(EXTRA_KEY_REQUESTED_MIN_COMPLEXITY)).isTrue();
-        assertThat(actualIntent.getIntExtra(EXTRA_KEY_REQUESTED_MIN_COMPLEXITY, PASSWORD_COMPLEXITY_NONE))
+        assertThat(actualIntent.getIntExtra(
+                EXTRA_KEY_REQUESTED_MIN_COMPLEXITY, PASSWORD_COMPLEXITY_NONE))
                 .isEqualTo(PASSWORD_COMPLEXITY_HIGH);
         assertThat(actualIntent.hasExtra(EXTRA_KEY_CALLER_APP_NAME)).isTrue();
         assertThat(actualIntent.getStringExtra(EXTRA_KEY_CALLER_APP_NAME)).isEqualTo(APP_LABEL);
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -184,8 +204,7 @@ public class SetNewPasswordActivityTest {
 
         Intent intent = new Intent(ACTION_SET_NEW_PASSWORD);
         intent.putExtra(EXTRA_PASSWORD_COMPLEXITY, -1);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         Intent actualIntent = getLaunchChooseLockIntent(shadowActivity);
@@ -193,7 +212,7 @@ public class SetNewPasswordActivityTest {
         assertThat(actualIntent.hasExtra(EXTRA_KEY_REQUESTED_MIN_COMPLEXITY)).isFalse();
         assertThat(actualIntent.hasExtra(EXTRA_KEY_CALLER_APP_NAME)).isTrue();
         assertThat(actualIntent.getStringExtra(EXTRA_KEY_CALLER_APP_NAME)).isEqualTo(APP_LABEL);
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -212,8 +231,7 @@ public class SetNewPasswordActivityTest {
 
         Intent intent = new Intent(ACTION_SET_NEW_PASSWORD);
         intent.putExtra(EXTRA_PASSWORD_COMPLEXITY, PASSWORD_COMPLEXITY_NONE);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         Intent actualIntent = getLaunchChooseLockIntent(shadowActivity);
@@ -221,7 +239,7 @@ public class SetNewPasswordActivityTest {
         assertThat(actualIntent.hasExtra(EXTRA_KEY_REQUESTED_MIN_COMPLEXITY)).isFalse();
         assertThat(actualIntent.hasExtra(EXTRA_KEY_CALLER_APP_NAME)).isTrue();
         assertThat(actualIntent.getStringExtra(EXTRA_KEY_CALLER_APP_NAME)).isEqualTo(APP_LABEL);
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -239,8 +257,7 @@ public class SetNewPasswordActivityTest {
                 Settings.Global.DEVICE_PROVISIONED, 1);
 
         Intent intent = new Intent(ACTION_SET_NEW_PASSWORD);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         Intent actualIntent = getLaunchChooseLockIntent(shadowActivity);
@@ -248,7 +265,7 @@ public class SetNewPasswordActivityTest {
         assertThat(actualIntent.hasExtra(EXTRA_KEY_REQUESTED_MIN_COMPLEXITY)).isFalse();
         assertThat(actualIntent.hasExtra(EXTRA_KEY_CALLER_APP_NAME)).isTrue();
         assertThat(actualIntent.getStringExtra(EXTRA_KEY_CALLER_APP_NAME)).isEqualTo(APP_LABEL);
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -267,8 +284,7 @@ public class SetNewPasswordActivityTest {
 
         Intent intent = new Intent(ACTION_SET_NEW_PARENT_PROFILE_PASSWORD);
         intent.putExtra(EXTRA_PASSWORD_COMPLEXITY, PASSWORD_COMPLEXITY_HIGH);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         Intent actualIntent = getLaunchChooseLockIntent(shadowActivity);
@@ -276,7 +292,7 @@ public class SetNewPasswordActivityTest {
         assertThat(actualIntent.hasExtra(EXTRA_KEY_REQUESTED_MIN_COMPLEXITY)).isFalse();
         assertThat(actualIntent.hasExtra(EXTRA_KEY_CALLER_APP_NAME)).isTrue();
         assertThat(actualIntent.getStringExtra(EXTRA_KEY_CALLER_APP_NAME)).isEqualTo(APP_LABEL);
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PARENT_PROFILE_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -294,8 +310,7 @@ public class SetNewPasswordActivityTest {
                 Settings.Global.DEVICE_PROVISIONED, 1);
 
         Intent intent = new Intent(ACTION_SET_NEW_PARENT_PROFILE_PASSWORD);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         Intent actualIntent = getLaunchChooseLockIntent(shadowActivity);
@@ -305,7 +320,7 @@ public class SetNewPasswordActivityTest {
                 EXTRA_KEY_DEVICE_PASSWORD_REQUIREMENT_ONLY, false)).isFalse();
         assertThat(actualIntent.hasExtra(EXTRA_KEY_CALLER_APP_NAME)).isTrue();
         assertThat(actualIntent.getStringExtra(EXTRA_KEY_CALLER_APP_NAME)).isEqualTo(APP_LABEL);
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PARENT_PROFILE_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -321,15 +336,14 @@ public class SetNewPasswordActivityTest {
 
         Intent intent = new Intent(ACTION_SET_NEW_PARENT_PROFILE_PASSWORD)
                 .putExtra(DevicePolicyManager.EXTRA_DEVICE_PASSWORD_REQUIREMENT_ONLY, true);
-        SetNewPasswordActivity activity =
-                Robolectric.buildActivity(SetNewPasswordActivity.class, intent).create().get();
+        SetNewPasswordActivity activity = createActivity(intent);
 
         ShadowActivity shadowActivity = Shadows.shadowOf(activity);
         Intent actualIntent = getLaunchChooseLockIntent(shadowActivity);
 
         assertThat(actualIntent.getBooleanExtra(
                 EXTRA_KEY_DEVICE_PASSWORD_REQUIREMENT_ONLY, false)).isTrue();
-        verify(mockMetricsProvider).action(
+        verify(mMockMetricsProvider).action(
                 SettingsEnums.PAGE_UNKNOWN,
                 SettingsEnums.ACTION_SET_NEW_PARENT_PROFILE_PASSWORD,
                 SettingsEnums.SET_NEW_PASSWORD_ACTIVITY,
@@ -376,5 +390,12 @@ public class SetNewPasswordActivityTest {
 
     private Intent getLaunchChooseLockIntent(ShadowActivity shadowActivity) {
         return shadowActivity.getNextStartedActivityForResult().intent;
+    }
+
+    private SetNewPasswordActivity createActivity(Intent intent) {
+        ActivityController<SetNewPasswordActivity> controller =
+                Robolectric.buildActivity(SetNewPasswordActivity.class, intent);
+        controller.get().setTheme(android.R.style.Theme_Translucent_NoTitleBar);
+        return controller.create().get();
     }
 }
