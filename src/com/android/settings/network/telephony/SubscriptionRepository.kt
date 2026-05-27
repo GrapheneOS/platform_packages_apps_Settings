@@ -125,6 +125,22 @@ class SubscriptionRepository(private val context: Context) {
             .flowOn(Dispatchers.Default)
     }
 
+    /** Flow of whether the UICC applications are enabled for the given [subId]. */
+    fun areUiccApplicationsEnabledFlow(subId: Int): Flow<Boolean> {
+        if (!SubscriptionManager.isValidSubscriptionId(subId)) return flowOf(false)
+        return subscriptionsChangedFlow()
+            .map {
+                val subInfo =
+                    subscriptionManager.availableSubscriptionInfoList?.firstOrNull { subInfo ->
+                        subInfo.subscriptionId == subId
+                    }
+                subInfo?.areUiccApplicationsEnabled() ?: false
+            }
+            .distinctUntilChanged()
+            .conflate()
+            .flowOn(Dispatchers.Default)
+    }
+
     /** TODO: Move this to UI layer, when UI layer migrated to Kotlin. */
     fun collectSubscriptionEnabled(
         subId: Int,

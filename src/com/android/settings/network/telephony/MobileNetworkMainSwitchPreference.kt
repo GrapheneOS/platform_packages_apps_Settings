@@ -53,10 +53,7 @@ class MobileNetworkMainSwitchPreference(
     private val subscriptionActivationRepository: SubscriptionActivationRepository =
         SubscriptionActivationRepository(context),
     private val subscriptionRepository: SubscriptionRepository = SubscriptionRepository(context),
-) :
-    MainSwitchBarMetadata,
-    PreferenceLifecycleProvider,
-    Preference.OnPreferenceChangeListener {
+) : MainSwitchBarMetadata, PreferenceLifecycleProvider, Preference.OnPreferenceChangeListener {
 
     val isActivationChangeable = MutableStateFlow(false)
 
@@ -140,7 +137,9 @@ class MobileNetworkMainSwitchPreference(
         override fun contains(key: String) = key == KEY
 
         override fun <T : Any> getValue(key: String, valueType: Class<T>): T {
-            return runBlocking { subscriptionRepository.isSubscriptionEnabledFlow(subId).first() }
+            return runBlocking {
+                subscriptionRepository.areUiccApplicationsEnabledFlow(subId).first()
+            }
                 as T
         }
 
