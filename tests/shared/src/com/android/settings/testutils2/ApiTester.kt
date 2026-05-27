@@ -24,8 +24,8 @@ import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferencesapi.ApiOperationContext
 import com.android.settingslib.metadata.preferencesapi.ApiPreference
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.PreconditionConfig
-import com.android.settingslib.metadata.preferencesapi.ValuePreconditionConfig
+import com.android.settingslib.metadata.preferencesapi.preconditions.Precondition
+import com.android.settingslib.metadata.preferencesapi.preconditions.ValuePrecondition
 import com.android.settingslib.metadata.preferencesapi.extractSafety
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.ApiPreconditions
@@ -198,17 +198,17 @@ class ApiTester(
         dealWithPreconditionResult(prefPrecondition)
     }
 
-    private fun evaluateList(list: List<PreconditionConfig>, operationContext: ApiOperationContext): ApiPreconditions {
+    private fun evaluateList(list: List<Precondition>, operationContext: ApiOperationContext): ApiPreconditions {
         for (precondition in list) {
-            val result = runBlocking { precondition.check(operationContext) }
+            val result = runBlocking { precondition.evaluate(operationContext) }
             if (result != Allowed) return result
         }
         return Allowed
     }
 
-    private fun <V : Any> evaluateValueList(list: List<ValuePreconditionConfig<V>>, operationContext: ApiOperationContext, value: V): ApiPreconditions {
+    private fun <V : Any> evaluateValueList(list: List<ValuePrecondition<V>>, operationContext: ApiOperationContext, value: V): ApiPreconditions {
         for (precondition in list) {
-            val result = runBlocking { precondition.check(operationContext, value) }
+            val result = runBlocking { precondition.evaluate(operationContext, value) }
             if (result != Allowed) return result
         }
         return Allowed

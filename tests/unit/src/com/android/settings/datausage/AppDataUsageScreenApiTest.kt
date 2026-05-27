@@ -211,7 +211,7 @@ class AppDataUsageScreenApiTest {
         val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
         val operationContext = ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
 
-        val result = preference.preconditions.first().check.invoke(operationContext)
+        val result = preference.preconditions.first().evaluate(operationContext)
 
         assertThat(result).isEqualTo(Allowed)
     }
@@ -225,7 +225,7 @@ class AppDataUsageScreenApiTest {
         val parameters = screen.parametersSchema!!.prepare(KEY_APP_PACKAGE_NAME to packageName)
         val operationContext = ApiOperationContext(context, apiContext = systemServiceWrapper, parameters = parameters)
 
-        val result = preference.preconditions.first().check.invoke(operationContext)
+        val result = preference.preconditions.first().evaluate(operationContext)
 
         assertThat(result).isNotEqualTo(Allowed)
     }
