@@ -26,6 +26,7 @@ import android.graphics.Rect;
 import android.util.FeatureFlagUtils;
 import android.util.Log;
 
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.window.WindowSdkExtensions;
 import androidx.window.embedding.ActivityFilter;
@@ -58,7 +59,6 @@ import com.android.settings.privatespace.PrivateSpaceSetupActivity;
 import com.android.settings.privatespace.delete.PrivateSpaceDeleteActivity;
 import com.android.settings.remoteauth.RemoteAuthActivity;
 import com.android.settings.remoteauth.RemoteAuthActivityInternal;
-import com.android.settingslib.users.CreateUserActivity;
 
 import java.util.Collection;
 import java.util.HashSet;
@@ -103,7 +103,7 @@ public class ActivityEmbeddingRulesController {
     public static void registerTwoPanePairRule(Context context,
             ComponentName primaryComponent,
             ComponentName secondaryComponent,
-            String secondaryIntentAction,
+            @Nullable String secondaryIntentAction,
             SplitRule.FinishBehavior finishPrimaryWithSecondary,
             SplitRule.FinishBehavior finishSecondaryWithPrimary,
             boolean clearTop) {
@@ -138,7 +138,7 @@ public class ActivityEmbeddingRulesController {
      */
     public static void registerTwoPanePairRuleForSettingsHome(Context context,
             ComponentName secondaryComponent,
-            String secondaryIntentAction,
+            @Nullable String secondaryIntentAction,
             boolean finishPrimaryWithSecondary,
             boolean finishSecondaryWithPrimary,
             boolean clearTop) {
@@ -198,7 +198,7 @@ public class ActivityEmbeddingRulesController {
      */
     public static void registerTwoPanePairRuleForSettingsHome(Context context,
             ComponentName secondaryComponent,
-            String secondaryIntentAction,
+            @Nullable String secondaryIntentAction,
             boolean clearTop) {
         if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(context)) {
             return;
@@ -305,7 +305,6 @@ public class ActivityEmbeddingRulesController {
         addActivityFilter(activityFilters, PrivateSpaceDeleteActivity.class);
         String action = mContext.getString(R.string.config_avatar_picker_action);
         addActivityFilter(activityFilters, new Intent(action));
-        addActivityFilter(activityFilters, CreateUserActivity.class);
 
 
         ActivityRule activityRule = new ActivityRule.Builder(activityFilters).setAlwaysExpand(true)
