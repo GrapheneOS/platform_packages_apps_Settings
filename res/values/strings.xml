@@ -15511,8 +15511,6 @@
     <string name="supervision_multi_profile_error_title">Can\u2019t turn on controls</string>
     <!-- Title on dialog that informs the user that controls cannot be used due to a multi-profile conflict. [CHAR LIMIT=NONE] -->
     <string name="supervision_setup_multi_profile_error_title">Can\u2019t use controls</string>
-    <!-- Learn more link for when device supervision is unavailable. [CHAR LIMIT=NONE]-->
-    <string name="supervision_unavailable_learn_more_link" translatable="false">https://support.google.com/android?p=device_supervision_unavailable</string>
     <!-- Title on generic error screen that informs the user that controls cannot be enabled. [CHAR LIMIT=NONE] -->
     <string name="supervision_generic_error_page_title">Something went wrong</string>
     <!-- Message on generic error screen that informs the user that controls cannot be enabled. [CHAR LIMIT=NONE] -->
