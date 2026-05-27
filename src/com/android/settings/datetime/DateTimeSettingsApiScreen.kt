@@ -482,6 +482,7 @@ class DateTimeSettingsApiScreen :
             type = AnyBoolean,
             purpose = R.string.time_zone_change_notifications_purpose,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
 
             precondition(R.string.time_zone_change_notifications_precondition) {
@@ -555,6 +556,7 @@ class DateTimeSettingsApiScreen :
             type = AnyBoolean,
             purpose = R.string.time_zone_offset_change_notification_purpose,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             permissions(MANAGE_TIME_AND_ZONE_DETECTION)
 
             precondition(R.string.time_zone_offset_change_notification_precondition) {
@@ -627,6 +629,7 @@ class DateTimeSettingsApiScreen :
             type = Date,
             purpose = R.string.time_zone_offset_info_purpose,
         ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 precondition(R.string.time_zone_offset_change_notification_precondition) {
                     if (
@@ -682,7 +685,6 @@ class DateTimeSettingsApiScreen :
         const val TIME_ZONE_KEY = "timezone"
         const val TIME_FORMAT_KEY = "24_hour"
         const val USE_LOCATION_TIME_ZONE_KEY = "location_time_zone_detection"
-
         const val TIME_ZONE_CHANGE_NOTIFICATIONS_KEY = "time_zone_change_notifications"
         const val TIME_ZONE_OFFSET_CHANGE_NOTIFICATION_KEY = "time_zone_offset_change_notification"
         const val TIME_ZONE_OFFSET_INFO_KEY = "time_zone_offset_change_footer"

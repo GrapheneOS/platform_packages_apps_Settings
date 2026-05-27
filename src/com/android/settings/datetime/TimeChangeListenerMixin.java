@@ -16,10 +16,15 @@
 
 package com.android.settings.datetime;
 
+import android.app.time.TimeManager;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.database.ContentObserver;
+import android.os.Handler;
+import android.os.Looper;
+import android.provider.Settings;
 
 import com.android.settingslib.core.lifecycle.LifecycleObserver;
 import com.android.settingslib.core.lifecycle.events.OnPause;
@@ -30,10 +35,25 @@ public class TimeChangeListenerMixin extends BroadcastReceiver
 
     private final Context mContext;
     private final UpdateTimeAndDateCallback mCallback;
+    private final ContentObserver mSettingsObserver;
+    private final TimeManager.TimeZoneDetectorListener mTimeZoneDetectorListener;
 
     public TimeChangeListenerMixin(Context context, UpdateTimeAndDateCallback callback) {
         mContext = context;
         mCallback = callback;
+        mSettingsObserver = new ContentObserver(new Handler(Looper.getMainLooper())) {
+            @Override
+            public void onChange(boolean selfChange) {
+                if (mCallback != null) {
+                    mCallback.updateTimeAndDateDisplay(mContext);
+                }
+            }
+        };
+        mTimeZoneDetectorListener = () -> {
+            if (mCallback != null) {
+                mCallback.updateTimeAndDateDisplay(mContext);
+            }
+        };
     }
 
     @Override
@@ -45,11 +65,26 @@ public class TimeChangeListenerMixin extends BroadcastReceiver
         filter.addAction(Intent.ACTION_TIMEZONE_CHANGED);
 
         mContext.registerReceiver(this, filter, null, null);
+
+        mContext.getContentResolver().registerContentObserver(
+                Settings.Global.getUriFor(Settings.Global.AUTO_TIME), false, mSettingsObserver);
+
+        TimeManager timeManager = mContext.getSystemService(TimeManager.class);
+        if (timeManager != null) {
+            timeManager.addTimeZoneDetectorListener(
+                mContext.getMainExecutor(), mTimeZoneDetectorListener);
+        }
     }
 
     @Override
     public void onPause() {
         mContext.unregisterReceiver(this);
+        mContext.getContentResolver().unregisterContentObserver(mSettingsObserver);
+
+        TimeManager timeManager = mContext.getSystemService(TimeManager.class);
+        if (timeManager != null) {
+            timeManager.removeTimeZoneDetectorListener(mTimeZoneDetectorListener);
+        }
     }
 
     @Override
