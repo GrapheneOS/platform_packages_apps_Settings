@@ -132,7 +132,6 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
     private CopyOnWriteArrayList<BluetoothDevice> mSinksToWaitFor = new CopyOnWriteArrayList<>();
     private AtomicBoolean mStartingSharing = new AtomicBoolean(false);
     private AtomicBoolean mStoppingSharing = new AtomicBoolean(false);
-    @Nullable private AudioSharingProgramInfoHelper mProgramInfoHelper;
 
     @VisibleForTesting
     BroadcastReceiver mReceiver =
@@ -168,9 +167,6 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
                     AudioSharingUtils.toastMessage(
                             mContext, mContext.getString(R.string.audio_sharing_sharing_label));
                     mListener.onAudioSharingStateChanged();
-                    if (mProgramInfoHelper != null) {
-                        mProgramInfoHelper.start();
-                    }
                 }
 
                 @Override
@@ -217,9 +213,6 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
                             mContext,
                             mContext.getString(R.string.audio_sharing_sharing_stopped_label));
                     mListener.onAudioSharingStateChanged();
-                    if (mProgramInfoHelper != null) {
-                        mProgramInfoHelper.stop();
-                    }
                 }
 
                 @Override
@@ -377,9 +370,6 @@ public class AudioSharingSwitchBarController extends BasePreferenceController
         mExecutor = Executors.newSingleThreadExecutor();
         mMetricsFeatureProvider = FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
         mSwitchBar.getRootView().setAccessibilityDelegate(new MainSwitchAccessibilityDelegate());
-        if (mBroadcast != null) {
-            mProgramInfoHelper = new AudioSharingProgramInfoHelper(context, mBroadcast);
-        }
     }
 
     @Override
