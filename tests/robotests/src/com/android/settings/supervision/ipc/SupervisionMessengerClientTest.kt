@@ -124,4 +124,34 @@ class SupervisionMessengerClientTest {
 
         assertThat(cachedData).isEmpty()
     }
+
+    @Test
+    fun getCachedIsSupervisorAccount_cacheIsEmpty_returnsNull() {
+        val cachedData = client.getCachedIsSupervisorAccount()
+        assertThat(cachedData).isNull()
+    }
+
+    @Test
+    fun getCachedIsSupervisorAccount_cacheIsPopulated_returnsCorrectData() {
+        val isSupervisor = true
+        prefs.edit {
+            putBoolean(SupervisionMessengerClient.IS_SUPERVISOR_ACCOUNT_CACHE_KEY, isSupervisor)
+        }
+
+        val cachedData = client.getCachedIsSupervisorAccount()
+
+        assertThat(cachedData).isEqualTo(isSupervisor)
+    }
+
+    @Test
+    fun getCachedIsSupervisorAccount_valueIsFalse_returnsFalse() {
+        val isSupervisor = false
+        prefs.edit {
+            putBoolean(SupervisionMessengerClient.IS_SUPERVISOR_ACCOUNT_CACHE_KEY, isSupervisor)
+        }
+
+        val cachedData = client.getCachedIsSupervisorAccount()
+
+        assertThat(cachedData).isFalse()
+    }
 }

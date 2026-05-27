@@ -27,4 +27,10 @@ interface IsSupervisorAccountProvider {
      * @return Whether the current user is a supervisor account
      */
     suspend fun getIsSupervisorAccount(): Boolean
+
+    /**
+     * @return The cached value of whether the current user is a supervisor account, or null if not
+     *   cached.
+     */
+    fun getCachedIsSupervisorAccount(): Boolean?
 }

@@ -41,6 +41,7 @@ import kotlinx.coroutines.withContext
 /** A bottom banner promoting other supervision features offered by the supervision app. */
 class SupervisionPromoFooterPreference(
     private val preferenceDataProvider: PreferenceDataProvider,
+    private val isSupervisorAccountProvider: IsSupervisorAccountProvider,
     private val coroutineDispatcher: CoroutineDispatcher = Dispatchers.IO,
 ) : PreferenceMetadata, PreferenceBinding, PreferenceLifecycleProvider {
 
@@ -48,6 +49,9 @@ class SupervisionPromoFooterPreference(
     private var initialized = false
 
     private var preferenceData: PreferenceData? = null
+
+    /** Whether the user is a supervisor account. */
+    private var isSupervisorAccount: Boolean = false
 
     private var lifeCycleContext: PreferenceLifecycleContext? = null
 
@@ -78,12 +82,11 @@ class SupervisionPromoFooterPreference(
             intent = if (targetIntent.isValid(context)) targetIntent else null
 
             val leadingIconResId = preferenceData?.icon
-            val leadingIcon =
-                leadingIconResId?.let {
-                    val resourcePackage = preferenceDataProvider.packageName
-                    val icon = Icon.createWithResource(resourcePackage, it)
-                    icon.loadDrawable(context)
-                }
+            val leadingIcon = leadingIconResId?.let {
+                val resourcePackage = preferenceDataProvider.packageName
+                val icon = Icon.createWithResource(resourcePackage, it)
+                icon.loadDrawable(context)
+            }
 
             preference.intent = intent
             preference.title = preferenceData?.title ?: preference.title
@@ -103,8 +106,14 @@ class SupervisionPromoFooterPreference(
 
         // Icon, Title, Summary may be null but at least one of title or summary must be valid
         // and the action has to be valid for the preference to be visible.
-        preference.isVisible =
+        val hasValidData =
             intent != null && (preferenceData?.title != null || preferenceData?.summary != null)
+        preference.isVisible =
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                !isSupervisorAccount && hasValidData
+            } else {
+                hasValidData
+            }
         if (Flags.enableSupervisionSettingsUiUpdates()) {
             updateParentVisibility(lifeCycleContext)
         }
@@ -116,14 +125,38 @@ class SupervisionPromoFooterPreference(
 
     override fun onResume(context: PreferenceLifecycleContext) {
         context.lifecycleScope.launch {
-            // Immediately update the UI with cached data
-            preferenceData = preferenceDataProvider.getCachedPreferenceData(listOf(KEY))[KEY]
-            if (preferenceData != null) {
-                initialized = true
-            }
-            context.notifyPreferenceChange(KEY)
+            // Immediately update the UI with cached data first.
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                val cachedIsSupervisorAccount =
+                    isSupervisorAccountProvider.getCachedIsSupervisorAccount()
 
-            // Asynchronously fetch fresh data and update the UI
+                if (cachedIsSupervisorAccount != null) {
+                    isSupervisorAccount = cachedIsSupervisorAccount
+                }
+            }
+
+            if (!Flags.enableSupervisionPackageUsageApis() || !isSupervisorAccount) {
+                preferenceData = preferenceDataProvider.getCachedPreferenceData(listOf(KEY))[KEY]
+                if (preferenceData != null) {
+                    initialized = true
+                }
+                context.notifyPreferenceChange(KEY)
+            }
+
+            // Then asynchronously fetch fresh data and update the UI.
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                val freshIsSupervisorAccount = isSupervisorAccountProvider.getIsSupervisorAccount()
+                if (freshIsSupervisorAccount != isSupervisorAccount) {
+                    isSupervisorAccount = freshIsSupervisorAccount
+                }
+
+                // No need to fetch the preference data if the user is a supervisor.
+                if (freshIsSupervisorAccount) {
+                    preferenceData = null
+                    context.notifyPreferenceChange(KEY)
+                    return@launch
+                }
+            }
             val freshPreferenceData =
                 withContext(coroutineDispatcher) {
                     preferenceDataProvider.getPreferenceData(listOf(KEY))[KEY]

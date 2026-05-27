@@ -16,6 +16,7 @@
 package com.android.settings.supervision
 
 import android.app.Application
+import com.android.settings.supervision.ipc.IsSupervisorAccountApi
 import com.android.settings.supervision.ipc.PreferenceData
 import com.android.settings.supervision.ipc.PreferenceDataApi
 import com.android.settings.supervision.ipc.PreferenceDataRequest
@@ -29,7 +30,11 @@ import com.android.settingslib.ipc.PermissionChecker
 
 class TestSupervisionMessengerService :
     MessengerService(
-        listOf(TestPreferenceDataApiImp(), TestSupportedAppsApiImpl()),
+        listOf(
+            TestPreferenceDataApiImp(),
+            TestSupportedAppsApiImpl(),
+            TestIsSupervisorAccountApiImp(),
+        ),
         PermissionChecker { _, _, _ -> true },
     )
 
@@ -114,5 +119,31 @@ class TestSupportedAppsApiImpl :
     ): Map<String, List<SupportedApp>> {
         invokeException?.let { throw it }
         return supportedApps
+    }
+}
+
+class TestIsSupervisorAccountApiImp :
+    ApiHandler<Unit, Boolean>, ApiDescriptor<Unit, Boolean> by IsSupervisorAccountApi() {
+    @Volatile var hasPermission = true
+    @Volatile var invokeException: Exception? = null
+    @Volatile var isSupervisorAccount: Boolean = false
+
+    override fun hasPermission(
+        application: Application,
+        callingPid: Int,
+        callingUid: Int,
+        request: Unit,
+    ): Boolean {
+        return hasPermission
+    }
+
+    override suspend fun invoke(
+        application: Application,
+        callingPid: Int,
+        callingUid: Int,
+        request: Unit,
+    ): Boolean {
+        invokeException?.let { throw it }
+        return isSupervisorAccount
     }
 }
