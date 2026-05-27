@@ -24,6 +24,7 @@ import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
 import android.os.UserHandle
+import android.os.UserManager
 import android.view.ViewTreeObserver
 import android.widget.Toast
 import androidx.compose.foundation.Image
@@ -353,15 +354,15 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
         val agentLabel = appRepository.produceLabel(agentApp).value
         val targetLabel = appRepository.produceLabel(targetApp).value
 
-        val roleManager = rememberContext { context.getSystemService(RoleManager::class.java)!! }
+        val roleManager = rememberContext { context.getSystemService(RoleManager::class.java) }
+        val userManager = rememberContext { context.getSystemService(UserManager::class.java) }
         val isDefaultAssistant =
             remember(agentApp.packageName, agentApp.userId) {
+                val agentUser = UserHandle.of(agentApp.userId)
+                val userToCheck = userManager?.getProfileParent(agentUser) ?: agentUser
                 roleManager
-                    .getRoleHoldersAsUser(
-                        RoleManager.ROLE_ASSISTANT,
-                        UserHandle.of(agentApp.userId),
-                    )
-                    .contains(agentApp.packageName)
+                    ?.getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, userToCheck)
+                    ?.contains(agentApp.packageName) ?: false
             }
         val blockAccessForNonAssistantApp = !isDefaultAssistant
 
@@ -548,12 +549,15 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
 
         val consentController = rememberContext { ComputerControlConsentController(it, app) }
         var reloadState by remember { mutableIntStateOf(0) }
-        val roleManager = rememberContext { context.getSystemService(RoleManager::class.java)!! }
+        val roleManager = rememberContext { context.getSystemService(RoleManager::class.java) }
+        val userManager = rememberContext { context.getSystemService(UserManager::class.java) }
         val isDefaultAssistant =
             remember(app.packageName, app.userId, reloadState) {
+                val appUser = UserHandle.of(app.userId)
+                val userToCheck = userManager?.getProfileParent(appUser) ?: appUser
                 roleManager
-                    .getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, UserHandle.of(app.userId))
-                    .contains(app.packageName)
+                    ?.getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, userToCheck)
+                    ?.contains(app.packageName) ?: false
             }
         var consents by
             remember(app.uid, app.packageName, reloadState) {
@@ -909,7 +913,8 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
  */
 class ComputerControlAgentPageModel(private val context: Context) :
     AppListModel<ComputerControlAgentRecord> {
-    private val roleManager = context.getSystemService(RoleManager::class.java)!!
+    private val roleManager = context.getSystemService(RoleManager::class.java)
+    private val userManager = context.getSystemService(UserManager::class.java)
     private val vdm = context.getSystemService(VirtualDeviceManager::class.java)
     private var hasDefaultAssistant = false
     val permission = Manifest.permission.ACCESS_COMPUTER_CONTROL
@@ -1000,11 +1005,11 @@ class ComputerControlAgentPageModel(private val context: Context) :
         appListFlow: Flow<List<ApplicationInfo>>,
     ): Flow<List<ComputerControlAgentRecord>> =
         combine(userIdFlow, appListFlow, refreshFlow) { userId, appList, _ ->
+                val user = UserHandle.of(userId)
+                val userToCheck = userManager?.getProfileParent(user) ?: user
                 val defaultAssistantPackage =
-                    roleManager.getRoleHoldersAsUser(
-                        RoleManager.ROLE_ASSISTANT,
-                        UserHandle.of(userId),
-                    )
+                    roleManager?.getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, userToCheck)
+                        ?: emptyList()
                 val records =
                     appList
                         .filter { app -> isValidAgent(app) }

@@ -22,6 +22,7 @@ import android.companion.virtual.computercontrol.ComputerControlConsentManager
 import android.content.pm.ApplicationInfo
 import android.os.Bundle
 import android.os.UserHandle
+import android.os.UserManager
 import android.view.ViewTreeObserver
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Column
@@ -53,6 +54,7 @@ import com.android.settingslib.spa.framework.common.SettingsEntryBuilder
 import com.android.settingslib.spa.framework.common.SettingsPage
 import com.android.settingslib.spa.framework.common.SettingsPageProvider
 import com.android.settingslib.spa.framework.compose.navigator
+import com.android.settingslib.spa.framework.compose.rememberContext
 import com.android.settingslib.spa.framework.compose.rememberDrawablePainter
 import com.android.settingslib.spa.framework.theme.SettingsDimension
 import com.android.settingslib.spa.framework.theme.SettingsSpace
@@ -121,9 +123,12 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
                     perAppConsentV2Enabled || userConsent == ComputerControlConsentManager.ALLOWED
                 }
             }
+        val userManager = rememberContext { context.getSystemService(UserManager::class.java) }
         val defaultAssistantPackage =
             remember(userId, reloadState) {
-                roleManager.getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, UserHandle.of(userId))
+                val appUser = UserHandle.of(userId)
+                val userToCheck = userManager.getProfileParent(appUser) ?: appUser
+                roleManager.getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, userToCheck)
             }
 
         val records =
