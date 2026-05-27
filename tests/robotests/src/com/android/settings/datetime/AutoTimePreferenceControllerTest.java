@@ -29,7 +29,7 @@ import static org.mockito.Mockito.never;
 import android.app.admin.flags.Flags;
 import android.app.time.TimeCapabilitiesAndConfig;
 import android.app.time.TimeConfiguration;
-import android.app.admin.PolicyIdentifier;
+import android.app.admin.policy.DateTime;
 import android.app.time.TimeManager;
 import android.os.UserHandle;
 import android.platform.test.annotations.DisableFlags;
@@ -162,8 +162,8 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
 
     @Test
     @TestParameters({
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED +"}"
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
     public void updateState_autoTimePolicyForcedValues_shouldDisableSetting(
@@ -172,7 +172,7 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
         setupEnforcingAdminForAutoTimePolicy();
 
         mController.updateState(mPreference);
@@ -182,8 +182,8 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
 
     @Test
     @TestParameters({
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED +"}"
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED +"}"
     })
     @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
     public void updateState_autoTimePolicyForcedValues_shouldNotDisableSetting_flagDisabled(
@@ -192,7 +192,7 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
         setupEnforcingAdminForAutoTimePolicy();
 
         mController.updateState(mPreference);
@@ -202,9 +202,9 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
 
     @Test
     @TestParameters({
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_USER_CHOICE +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED +"}"
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED_UNENFORCED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
     public void updateState_autoTimeUnenforced_settingDisabled_userRestrictionChecked(
@@ -214,7 +214,7 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
         setupEnforcingAdminForAutoTimePolicy();
 
         mController.updateState(mPreference);
@@ -226,9 +226,9 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
 
     @Test
     @TestParameters({
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_USER_CHOICE +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED +"}"
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED_UNENFORCED +"}"
     })
     @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
     public void updateState_autoTimeUnenforced_settingDisabled_userRestrictionSkipped_flagDisabled(
@@ -238,7 +238,7 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
         setupEnforcingAdminForAutoTimePolicy();
 
         mController.updateState(mPreference);
@@ -262,8 +262,8 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
 
     @Test
     @TestParameters({
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED +"}"
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
     public void isPolicyEnforcedByAdmin_returnTrue_ifEnforcedByPolicyValues(
@@ -272,7 +272,7 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
 
         setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
         setupEnforcingAdminForAutoTimePolicy();
@@ -283,9 +283,9 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
 
     @Test
     @TestParameters({
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_USER_CHOICE +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED +"}"
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED_UNENFORCED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
     public void isPolicyEnforcedByAdmin_returnFalse_ifUnEnforcedByPolicyValues(
@@ -294,7 +294,7 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
 
         setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
         setupEnforcingAdminForAutoTimePolicy();
@@ -305,9 +305,9 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
 
     @Test
     @TestParameters({
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_USER_CHOICE +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_DISABLED_UNENFORCED +"}",
-        "{autoTimePolicyValue: " + PolicyIdentifier.AUTO_TIME_ENABLED_UNENFORCED +"}"
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED_UNENFORCED +"}"
     })
     @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
     public void isPolicyEnforcedByAdmin_returnTrue_ifUnEnforcedByPolicyValues_userRestrictionSet(
@@ -316,7 +316,7 @@ public class AutoTimePreferenceControllerTest extends PreferenceControllerTest {
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mDpm.getResolvedDeviceWidePolicy(
-                PolicyIdentifier.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
 
         setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
         setupEnforcingAdminForAutoTimePolicy();
