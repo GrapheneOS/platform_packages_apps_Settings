@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Ovaj kontrolor pravopisa možda može da prikuplja sav tekst koji kucate, uključujući lične podatke kao što su lozinke i brojevi kreditnih kartica. Potiče od aplikacije <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Želite li da koristite ovaj kontrolor pravopisa?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Podešavanja"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Jezik"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Prikaži taster za promenu tastature"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Dozvolite da se dugme za promenu tastature prikazuje na traci za navigaciju kada je izabrano polje za unos"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Aplikacije za tastaturu"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Podešavanja jezika i aplikacija za <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4428,47 +4429,41 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Ne sada"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Saznajte više o Naprednoj zaštiti memorije."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Verifikacija Android OS-a"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Proverite bezbednost broja verzije i statusa verzije uređaja"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"verifikacija, transparentnost, binarni program, bezbednost, verzija"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Verifikacija Android OS-a proverava da li uređaj koristi zvaničnu i bezbednu verziju Android-a.\n\nZa dodatnu bezbednost možete da koristite pouzdani drugi uređaj kako biste obavili nezavisnu verifikaciju."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nema dostupnih informacija."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Odobrenje Play zaštite"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Odobreno"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Nije odobreno"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Ovaj uređaj je prošao testiranje kompatibilnosti sa Android-om i može bezbedno da pokreće aplikacije sa Google-a i iz Play prodavnice."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Ovaj uređaj nije prošao test kompatibilnosti za Android i možda nije bezbedan."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Broj verzije"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko distribuirana"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nije mnogo korišćeno"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Verziju Android-a na uređaju koristi mnogo drugih uređaja. Veća je verovatnoća da su široko distribuirane verzije bezbedne."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Vašu konkretnu verziju Android-a ne deli mnogo uređaja. To može da ukazuje na prilagođeni ili zastareli softver. Preporučuju se ažuriranja uređaja."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Pokretački program"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zaključan"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Otključan"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Zaključan pokretački program omogućava da se na ovom uređaju učita samo zvanični, potpisani operativni sistem."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Otključan pokretački program omogućava instaliranje nezvaničnih verzija operativnih sistema, što zaobilazi bezbednosne provere koje se koriste tokom pokretanja."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Status pokretanja"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verifikovano"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Stanje verifikovanog pokretanja označava zvanični i nepromenjeni operativni sistem koji sprečava neovlašćene promene njegovih podešavanja."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Samopotpisan"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Stanje pokretanja sa samopotpisivanjem označava operativni sistem koji je potpisan prilagođenim ključem, a ne zvaničnim ključem proizvođača. To je tipično za prilagođeni softver koji ste instalirali, ali može da predstavlja rizik ako ga niste lično ovlastili."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Neverifikovano"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Neverifikovano stanje pokretanja ukazuje na to da je pokretački program uređaja otključan, što znači da bezbedan hardver ne može da verifikuje integritet operativnog sistema. Otključan pokretački program omogućava da se sistemski softver menja i izlaže podatke većem riziku od bezbednosnih pretnji."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nije uspelo"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Stanje neuspešnog pokretanja ukazuje na to da je softver uređaja promenjen, oštećen ili da je neko uneo neovlašćene izmene. Smatra se da je uređaj ugrožen i možda neće moći normalno da se pokrene radi zaštite podataka."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifikujte pomoću drugog uređaja"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Heš verifikovanog pokretanja"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Autentičnost verzije Android-a možete dodatno da proverite pomoću drugog pouzdanog uređaja."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Povezivanje nije uspelo"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Proverite WiFi ili mobilnu mrežu i probajte ponovo"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Verifikacija uređaja nije uspela"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Probajte ponovo kasnije ili se obratite proizvođaču uređaja ako se problem nastavi"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Šta vam treba"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Drugi uređaj sa pregledačem"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Koristite pouzdani računar, tablet ili telefon."</string>
@@ -4691,43 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Dozvolite da ova aplikacija čita, menja i briše sve datoteke na ovom uređaju ili svim povezanim uređajima za skladištenje. Ako to dozvolite, aplikacija može da pristupa datotekama bez vašeg znanja."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Može da pristupa svim datotekama"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizacija ekrana"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Dozvolite digitalnim pomoćnicima da vide sadržaj ekrana i ostvaruju interakciju sa njim kako bi vam pomogli da obavljate zadatke"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Kada podesite aplikaciju kao podrazumevani digitalni pomoćnik, ona može da vidi sadržaj ekrana aplikacija koje ste dozvolili i da ostvaruje interakciju sa njim kako bi vam pomogla da obavljate zadatke."</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Podrazumevani digitalni pomoćnik"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Drugi digitalni pomoćnici"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitalni pomoćnici"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Nemate nijednu aplikaciju koja može da koristi automatizaciju ekrana"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> može da vidi sadržaj ekrana aplikacija kojima ste dozvolili da vam pomažu u obavljanju zadataka i da ostvaruje interakciju sa njim."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Kada podesite aplikaciju <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kao podrazumevani digitalni pomoćnik, ona može da vidi sadržaj ekrana aplikacija koje ste dozvolili i da ostvaruje interakciju sa njim kako bi vam pomogla da obavljate zadatke."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ovde se prikazuju aplikacije za koje ste odabrali &lt;strong&gt;Uvek dozvoli&lt;/strong&gt; u dozvolama. Aplikacije koje ste dozvolili &lt;strong&gt;Samo ovaj put&lt;/strong&gt; ili niste dozvolili se ne prikazuju."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa aplikacijom koja je povezana sa aplikacijom <xliff:g id="ID_2">%1$s</xliff:g> na druge načine, čak i ako joj ne dozvolite automatizaciju ekrana."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Kada uklonite aplikaciju na ovom ekranu, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa aplikacijama koje su povezane sa aplikacijom <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> na druge načine."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Čak i ako za aplikaciju odaberete &lt;strong&gt;Pitaj svaki put&lt;/strong&gt; ili &lt;strong&gt;Ne dozvoli&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa tom aplikacijom ako je povezana sa pomoćnikom <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> na druge načine."</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplikacije koje ste dozvolili"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Još niste dozvolili da <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> koristi automatizaciju ekrana ni sa jednom aplikacijom"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Samo aplikacija koju ste podesili kao podrazumevani digitalni pomoćnik može da koristi automatizaciju ekrana."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikacija je uklonjena"</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Aplikacije su uklonjene"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Još opcija"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Ukloni sve aplikacije"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Uvek dozvoljeno"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nije dozvoljeno"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Podesite <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kao pomoćnik da biste koristili automatizaciju ekrana"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Ova podešavanja će se primeniti kada je <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> podrazumevani digitalni pomoćnik"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Podešavanja Pomoćnika"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Uvek pitaj"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Uvek dozvoli"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ne dozvoli"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplikacije koje ste dozvolili"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Još niste dozvolili nijednu aplikaciju"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Samo aplikacija koju ste podesili kao podrazumevani digitalni pomoćnik može da koristi automatizaciju ekrana."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikacija je uklonjena"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Sve aplikacije su uklonjene"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Podešavanja Pomoćnika"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Još opcija"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Uvek dozvoljeno"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nije dozvoljeno"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatizuje se aplikacija <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> može da vidi sadržaj ekrana aplikacije <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> i da ostvaruje interakciju sa njim kako bi vam pomogla da obavljate zadatke."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa aplikacijom <xliff:g id="ID_2">%2$s</xliff:g> na druge načine, čak i ako joj ne dozvolite automatizaciju ekrana."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{Dozvoljena je 1 aplikacija}one{Dozvoljena je # aplikacija}few{Dozvoljene su # aplikacije}other{Dozvoljeno je # aplikacija}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Koristi se automatizacija ekrana u aplikaciji <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Dozvolite da aplikacija <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> vidi sadržaj ekrana aplikacije <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> i ostvaruje interakciju sa njim kako bi vam pomogla da obavljate zadatke."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Čak i ako za aplikaciju odaberete &lt;strong&gt;Pitaj svaki put&lt;/strong&gt; ili &lt;strong&gt;Ne dozvoli&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> će možda i dalje moći da ostvaruje interakciju sa ovom aplikacijom ako je povezana sa pomoćnikom <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> na druge načine."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 aplikacija je uvek dozvoljena}one{# aplikacija je uvek dozvoljena}few{# aplikacije su uvek dozvoljene}other{# aplikacija je uvek dozvoljeno}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Dozvoljena je 1 aplikacija}one{Dozvoljena je # aplikacija}few{Dozvoljene su # aplikacije}other{Dozvoljeno je # aplikacija}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nijedna aplikacija nema dozvolu"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nijedna aplikacija nema dozvolu"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Ukloni sve aplikacije"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Podrazumevani digitalni pomoćnik"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ne može da koristi automatizaciju ekrana"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Samo podrazumevani digitalni pomoćnik može da koristi automatizaciju ekrana"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Promeni pomoćnika"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Ove aplikacije mogu da vide sadržaj ekrana aplikacija koje ste dozvolili i da ostvaruju interakciju sa njim kako bi vam pomogle da obavljate zadatke."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Niste instalirali nijednu aplikaciju koja može da koristi automatizaciju ekrana"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Ove aplikacije mogu da vide sadržaj ekrana aplikacije <xliff:g id="ID_1">%1$s</xliff:g> i ostvaruju interakciju sa njim kako bi vam pomogle da obavljate zadatke."</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitalni pomoćnik}one{# digitalni pomoćnik}few{# digitalna pomoćnika}other{# digitalnih pomoćnika}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nijedna aplikacija nije uvek dozvoljena"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Nema digitalnih pomoćnika"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Kada podesite aplikaciju kao podrazumevani digitalni pomoćnik, ona može da vidi aplikaciju <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> i ostvaruje interakciju sa njom kako bi vam pomogla da obavljate zadatke."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Nemate nijednu aplikaciju koja može da koristi automatizaciju ekrana sa aplikacijom <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Obaveštenja preko celog ekrana"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Dozvoli obaveštenja preko celog ekrana od ove aplikacije"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Dozvolite ovoj aplikaciji da prikazuje obaveštenja preko celog ekrana kada je uređaj zaključan. Aplikacije mogu da ih koriste radi isticanja alarma, dolaznih poziva ili drugih hitnih obaveštenja."</string>
@@ -4880,8 +4874,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Ažurirano je malopre"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Prikaži detalje"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Ušteda podataka"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"WiFi podaci sa ograničenjem namenjeni za neograničenu upotrebu"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Pozadinski podaci su isključeni"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Uključeno"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Isključeno"</string>
@@ -5910,6 +5903,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Drugo"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Sat"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ograničenje brzine preuzimanja na mreži"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurišite ograničenje brzine dolaznog propusnog opsega mreže koje se primenjuje na sve mreže koje pružaju internet vezu."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurišite ograničenje brzine preuzimanja na mreži"</string>
@@ -6195,13 +6192,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Ime"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedavno instalirano"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dozvoli aplikaciju"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokirano"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ako blokirate ovu aplikaciju, Android i druge aplikacije možda više neće raditi ispravno. Imajte na umu da ne možete da izbrišete ovu aplikaciju jer je bila unapred instalirana na ovom uređaju. Ako je blokirate, isključićete ovu aplikaciju i sakrićete je na uređaju."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokiraj aplikaciju"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Otkaži"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filteri veb-sadržaja"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"filteri veb-sajtova, blokiranje sajtova, filteri pregledača, blokiranje eksplicitnih sajtova, filtriranje sajtova, blokiranje rezultata pretrage, filtriranje eksplicitnih rezultata pretrage, ograničenja sadržaja"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Veb-sajtovi"</string>
@@ -6350,11 +6347,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Dozvoli aplikaciji da otkriva uređaje za ljudski interfejs (HID-ove)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ako dozvolite pristup, zlonamerne aplikacije mogu da reprogramiraju uređaje za ljudski interfejs i ugroze sistem. Na primer, aplikacije mogu da simuliraju unose tastaturom ili mišem da bi kontrolisale sistem kada nije otvoren. Uverite se da imate poverenja u aplikacije kada dozvoljavate pristup."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"uređaj za ljudski interfejs, ljudski, pristup, uređaj"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Upravljanje ulaznim uređajima"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Dozvoli aplikaciji da pristupa ulaznim uređajima"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Dozvolite ovoj aplikaciji da menja ponašanje ulaznih uređaja. Ako to dozvolite, ona može da menja tastere ili dugmad kako bi obavljala opasne radnje bez vašeg znanja."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatura, miš, periferni uređaj, prilagođavanje"</string>
 </resources>

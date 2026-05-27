@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"പാസ്‌വേഡുകൾ, ക്രെഡിറ്റ് കാർഡ് നമ്പറുകൾ എന്നിവ പോലുള്ള വ്യക്തിഗതമായ ഡാറ്റയുൾപ്പെടെ നിങ്ങൾ ടൈപ്പുചെയ്യുന്ന എല്ലാ വാചകവും ഈ അക്ഷരത്തെറ്റ് പരിശോധനയ്‌ക്ക് ശേഖരിക്കാനായേക്കും. ഇത് <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> അപ്ലിക്കേഷനിൽ നിന്നും വരുന്നു. ഈ അക്ഷരത്തെറ്റ് പരിശോധന ഉപയോഗിക്കണോ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ക്രമീകരണം"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ഭാഷ"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"കീബോർഡ് സ്വിച്ച് കീ കാണിക്കുക"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ഇൻപുട്ട് ഫീൽഡ് തിരഞ്ഞെടുക്കുമ്പോൾ, നാവിഗേഷൻ ബാറിൽ കീബോർഡ് സ്വിച്ചർ ബട്ടൺ കാണിക്കാൻ അനുവദിക്കുക"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"കീബോർഡ് ആപ്പുകൾ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> എന്നിവയ്ക്കുള്ള ഭാഷാ, ആപ്പ് ക്രമീകരണം"</string>
@@ -2279,9 +2280,9 @@
     <string name="gesture_button_next" msgid="695288092704187356">"അടുത്തത്"</string>
     <string name="gesture_button_restart" msgid="1895850891992530133">"റീസ്റ്റാർട്ട്"</string>
     <string name="gesture_button_done" msgid="6387900351203032188">"പൂർത്തിയായി"</string>
-    <string name="action_corner_title" msgid="7411160165577367757">"അരികുകൾക്കുള്ള കുറുക്കുവഴികൾ ഇഷ്ടാനുസൃതമാക്കുക"</string>
+    <string name="action_corner_title" msgid="7411160165577367757">"മൂലകൾക്കുള്ള കുറുക്കുവഴികൾ ഇഷ്ടാനുസൃതമാക്കുക"</string>
     <string name="action_corner_summary" msgid="695618538930535335">"സിസ്റ്റം നാവിഗേറ്റ് ചെയ്യാൻ കഴ്‌സറുകൾ ഉപയോഗിക്കുക"</string>
-    <string name="action_corner_intro" msgid="2170609118659718140">"അരികുകൾക്കുള്ള കുറുക്കുവഴികൾ ഇഷ്ടാനുസൃതമാക്കാൻ ഇനിപ്പറയുന്ന ഇടങ്ങൾ തിരഞ്ഞെടുക്കുക"</string>
+    <string name="action_corner_intro" msgid="2170609118659718140">"മൂലകൾക്കുള്ള കുറുക്കുവഴികൾ ഇഷ്ടാനുസൃതമാക്കാൻ ഇനിപ്പറയുന്ന ഭാഗങ്ങൾ തിരഞ്ഞെടുക്കുക"</string>
     <string name="action_corner_bottom_left_title" msgid="2857258272736432174">"താഴെ ഇടത് മൂല"</string>
     <string name="action_corner_bottom_right_title" msgid="7222233500548465684">"താഴെ വലത് മൂല"</string>
     <string name="action_corner_top_left_title" msgid="4633975226092344210">"മുകളിൽ ഇടത് മൂല"</string>
@@ -4428,47 +4429,41 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ഇപ്പോൾ വേണ്ട"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"വിപുലമായ മെമ്മറി പരിരക്ഷയെ കുറിച്ച് കൂടുതലറിയുക."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS പരിശോധിച്ചുറപ്പിക്കൽ"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"നിങ്ങളുടെ ഉപകരണ ബിൽഡ് നമ്പറിന്റെയും ബിൽഡ് നിലയുടെയും സുരക്ഷ പരിശോധിക്കുക"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"പരിശോധിച്ചുറപ്പിക്കൽ, സുതാര്യത, ബൈനറി, സുരക്ഷ, ബിൽഡ്"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"നിങ്ങളുടെ ഉപകരണം ഔദ്യോഗികവും സുരക്ഷിതവുമായ Android പതിപ്പാണ് റൺ ചെയ്യുന്നതെന്ന് Android OS പരിശോധിച്ചുറപ്പിക്കൽ പരിശോധിക്കുന്നു.\n\nഅധിക സുരക്ഷയ്ക്ക്, സ്വതന്ത്രമായ പരിശോധിച്ചുറപ്പിക്കൽ നടത്താൻ നിങ്ങൾക്ക് വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിക്കാം."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"വിവരങ്ങൾ ഒന്നും ലഭ്യമല്ല."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect അംഗീകാരം"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"അംഗീകരിച്ചു"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"അംഗീകരിച്ചില്ല"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായി, Google-ൽ നിന്നും Play Store-ൽ നിന്നുമുള്ള ആപ്പുകൾ സുരക്ഷിതമായി റൺ ചെയ്യാനാകും."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായിട്ടില്ല, ഇത് സുരക്ഷിതമായിരിക്കില്ല."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ബിൽഡ് നമ്പർ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"വ്യാപകമായി വിതരണം ചെയ്തത്"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"വ്യാപകമായി ഉപയോഗിക്കുന്നില്ല"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"മറ്റ് നിരവധി ഉപകരണങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിലെ Android പതിപ്പ് ഉപയോഗിക്കുന്നു. വ്യാപകമായി വിതരണം ചെയ്യുന്ന ബിൽഡുകൾ സുരക്ഷിതമാകാനുള്ള സാധ്യത കൂടുതലാണ്."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"നിങ്ങളുടെ നിർദ്ദിഷ്ട Android പതിപ്പ് പല ഉപകരണങ്ങളും പങ്കിടുന്നില്ല. ഇഷ്‌ടാനുസൃതമോ കാലഹരണപ്പെട്ടതോ ആയ സോഫ്‌റ്റ്‌വെയർ ഇത് നിർദ്ദേശിച്ചേക്കാം. ഉപകരണ അപ്ഡേറ്റുകൾ നിർദ്ദേശിക്കുന്നു."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ബൂട്ട് ലോഡർ"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ലോക്ക് ചെയ്തു"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"അൺലോക്ക് ചെയ്തിരിക്കുന്നു"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"ലോക്ക് ചെയ്ത ബൂട്ട് ലോഡർ, ഔദ്യോഗികവും ഒപ്പിട്ടതുമായ ഓപ്പറേറ്റിംഗ് സിസ്റ്റം മാത്രമേ ഈ ഉപകരണത്തിൽ ലോഡ് ചെയ്യാനാകൂ എന്ന് ഉറപ്പാക്കുന്നു."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"അൺലോക്ക് ചെയ്ത ബൂട്ട് ലോഡർ, ഓപ്പറേറ്റിംഗ് സിസ്റ്റങ്ങളുടെ അനൗദ്യോഗിക പതിപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ അനുവദിക്കുന്നു, ഇത് സ്റ്റാർട്ടപ്പ് ചെയ്യുന്ന സമയത്ത് ഉപയോഗിക്കുന്ന സുരക്ഷാ പരിശോധനകളെ മറികടക്കുന്നു."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"ബൂട്ട് നില"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"പരിശോധിച്ചുറപ്പിച്ചത്"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് നില, ഔദ്യോഗികവും പരിഷ്‌ക്കരിക്കാത്തതുമായ ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തെ സൂചിപ്പിക്കുന്നു, അതിന്റെ ക്രമീകരണത്തിൽ അനധികൃത മാറ്റങ്ങൾ വരുത്തുന്നത് തടയാൻ ഇത് സഹായിക്കുന്നു."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"സ്വയം ഒപ്പിട്ടത്"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ഔദ്യോഗിക നിർമ്മാതാവിന്റെ കീക്ക് പകരം ഒരു ഇഷ്‌ടാനുസൃത കീ ഉപയോഗിച്ച് ഒപ്പിട്ട ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തെയാണ് സ്വയം ഒപ്പിട്ട ബൂട്ട് നില സൂചിപ്പിക്കുന്നത്. നിങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്ത ഇഷ്‌ടാനുസൃത സോഫ്‌റ്റ്‌വെയറിന് ഇത് സാധാരണമാണ്, എന്നാൽ നിങ്ങൾ വ്യക്തിപരമായി അംഗീകരിച്ചില്ലെങ്കിൽ ഇത് അപകടസാധ്യതകൾ സൃഷ്ടിച്ചേക്കാം."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"സ്ഥിരീകരിക്കാത്തത്"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"പരിശോധിച്ചുറപ്പിക്കാത്ത ബൂട്ട് നില സൂചിപ്പിക്കുന്നത് നിങ്ങളുടെ ഉപകരണത്തിന്റെ ബൂട്ട് ലോഡർ അൺലോക്ക് ചെയ്തിരിക്കുന്നു എന്നാണ്, സുരക്ഷിതമായ ഹാർഡ്‌വെയറിന് ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തിന്റെ സമഗ്രത പരിശോധിച്ചുറപ്പിക്കാനാകുന്നില്ല എന്നാണ് ഇതിനർത്ഥം. അൺലോക്ക് ചെയ്ത ബൂട്ട് ലോഡർ, സിസ്റ്റം സോഫ്‌റ്റ്‌വെയർ പരിഷ്‌കരിക്കാൻ അനുവദിക്കുകയും സുരക്ഷാ ഭീഷണികളിൽ നിന്ന് നിങ്ങളുടെ ഡാറ്റയെ ഉയർന്ന അപകടസാധ്യതയിലാക്കുകയും ചെയ്യുന്നു."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"പരാജയപ്പെട്ടു"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ബൂട്ട് ചെയ്യാൻ കഴിയാത്ത അവസ്ഥ, നിങ്ങളുടെ ഉപകരണ സോഫ്‌റ്റ്‌വെയർ മാറ്റിയതോ കേടായതോ ദുരുപയോഗം ചെയ്തതോ ആണെന്ന് സൂചിപ്പിക്കുന്നു. ഉപകരണം അപഹരിക്കപ്പെട്ടതായി കണക്കാക്കുന്നു, നിങ്ങളുടെ ഡാറ്റ സംരക്ഷിക്കുന്നതിനായി സാധാരണ രീതിയിൽ ആരംഭിക്കാൻ വിസമ്മതിച്ചേക്കാം."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"മറ്റൊരു ഉപകരണം ഉപയോഗിച്ച് പരിശോധിച്ചുറപ്പിക്കുക"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് ഹാഷ്"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിച്ച് നിങ്ങളുടെ Android പതിപ്പ് ആധികാരികമാണോ എന്ന് നിങ്ങൾക്ക് വീണ്ടും പരിശോധിക്കാം."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"കണക്റ്റ് ചെയ്യാനാകുന്നില്ല"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"നിങ്ങളുടെ വൈഫൈ അല്ലെങ്കിൽ മൊബൈൽ നെറ്റ്‌വർക്ക് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"നിങ്ങളുടെ ഉപകരണം പരിശോധിച്ചുറപ്പിക്കാനാകുന്നില്ല"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"പിന്നീട് വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ പ്രശ്നം നിലനിൽക്കുകയാണെങ്കിൽ നിങ്ങളുടെ ഉപകരണ നിർമ്മാതാവിനെ ബന്ധപ്പെടുക"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"നിങ്ങൾക്ക് എന്തെല്ലാം ആവശ്യമാണ്"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ബ്രൗസറുള്ള മറ്റൊരു ഉപകരണം"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"നിങ്ങൾക്ക് വിശ്വാസമുള്ള കമ്പ്യൂട്ടറോ ടാബ്‌ലെറ്റോ ഫോണോ ഉപയോഗിക്കുക."</string>
@@ -4691,43 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ഈ ഉപകരണത്തിലെയോ ഇതുമായി ബന്ധിപ്പിച്ചിട്ടുള്ള ഏതെങ്കിലും സ്‌റ്റോറേജുകളിലെയോ എല്ലാ ഫയലുകളും വായിക്കാനും പരിഷ്ക്കരിക്കാനും ഇല്ലാതാക്കാനും ഈ ആപ്പിനെ അനുവദിക്കുക. അനുമതി നൽകിയിട്ടുണ്ടെങ്കിൽ, നിങ്ങളുടെ അറിവില്ലാതെ തന്നെ ആപ്പ് ഫയലുകൾ ആക്സസ് ചെയ്തേക്കാം."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"എല്ലാ ഫയലുകളും ആക്സസ് ചെയ്യാനാവും"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"സ്ക്രീൻ ഓട്ടോമേഷൻ"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും ഡിജിറ്റൽ അസിസ്‌റ്റന്റുകളെ അനുവദിക്കുക"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"ഒരു ആപ്പ് നിങ്ങളുടെ ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റായി സജ്ജീകരിക്കുമ്പോൾ, ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന്, നിങ്ങൾ അനുവദിച്ചിട്ടുള്ള ആപ്പുകളുടെ സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും അതിന് കഴിയും."</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്‌റ്റന്റ്"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"മറ്റ് ഡിജിറ്റൽ അസിസ്‌റ്റന്റുകൾ"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ഡിജിറ്റൽ അസിസ്‌റ്റന്റുകൾ"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകുന്ന ആപ്പുകളൊന്നും നിങ്ങൾക്കില്ല"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ സഹായിക്കുന്നതിന്, നിങ്ങൾ അനുവദിച്ചിട്ടുള്ള ആപ്പുകളുടെ സ്ക്രീൻ ഉള്ളടക്കം <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> എന്നതിന് കാണാനും അവയുമായി ഇടപഴകാനും കഴിയും."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> നിങ്ങളുടെ ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റായി സജ്ജീകരിക്കുമ്പോൾ, ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന്, നിങ്ങൾ അനുവദിച്ചിട്ടുള്ള ആപ്പുകളുടെ സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും അതിന് കഴിയും."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"അനുമതികളിൽ നിങ്ങൾ &lt;strong&gt;എപ്പോഴും അനുവദിക്കുക&lt;/strong&gt; തിരഞ്ഞെടുത്ത ആപ്പുകൾ ഇവിടെ കാണിച്ചിരിക്കുന്നു. &lt;strong&gt;ഈ തവണ മാത്രം&lt;/strong&gt; എന്ന് നിങ്ങൾ അനുവദിച്ചതോ അനുവദിക്കാതിരുന്നതോ ആയ ആപ്പുകൾ കാണിക്കില്ല."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"സ്ക്രീൻ ഓട്ടോമേഷനായി നിങ്ങൾ <xliff:g id="ID_1">%1$s</xliff:g> എന്നതിനെ അനുവദിക്കുന്നില്ലെങ്കിൽ പോലും, <xliff:g id="ID_2">%1$s</xliff:g> എന്നതിലേക്ക് കണക്റ്റ് ചെയ്തിരിക്കുന്ന ആപ്പുമായി മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ ഇടപഴകാൻ അതിന് തുടർന്നും കഴിഞ്ഞേക്കാം."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"ഈ സ്ക്രീനിൽ നിന്ന് നിങ്ങൾ ഒരു ആപ്പ് നീക്കം ചെയ്യുമ്പോൾ, <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> എന്നതിലേക്ക് കണക്റ്റ് ചെയ്തിരിക്കുന്ന ആപ്പുകളുമായി മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> എന്നതിന് തുടർന്നും ഇടപഴകാൻ കഴിഞ്ഞേക്കാം."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"ഒരു ആപ്പിന് &lt;strong&gt;എല്ലാ തവണയും ചോദിക്കുക&lt;/strong&gt; അല്ലെങ്കിൽ &lt;strong&gt;അനുവദിക്കരുത്&lt;/strong&gt; എന്ന് നിങ്ങൾ തിരഞ്ഞെടുക്കുകയാണെങ്കിൽ പോലും, ആ ആപ്പ് മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> എന്നതിലേക്ക് കണക്റ്റ് ചെയ്തിട്ടുണ്ടെങ്കിൽ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> എന്നതിന് ആ ആപ്പുമായി ഇടപഴകാൻ കഴിഞ്ഞേക്കും."</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"നിങ്ങൾ അനുവദിച്ച ആപ്പുകൾ"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> എന്നതിനെ ഇതുവരെ ഒരു ആപ്പിലും സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാൻ നിങ്ങൾ അനുവദിച്ചിട്ടില്ല"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"നിങ്ങളുടെ ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റായി സജ്ജീകരിച്ച ആപ്പിന് മാത്രമേ സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകൂ."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ആപ്പ് നീക്കം ചെയ്‌തു"</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"ആപ്പുകൾ നീക്കം ചെയ്‌തു"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"കൂടുതൽ ഓപ്ഷനുകൾ"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"എല്ലാ ആപ്പുകളും നീക്കം ചെയ്യുക"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"എപ്പോഴും അനുവദനീയം"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"അനുവാദം ലഭിച്ചില്ല"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാൻ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> നിങ്ങളുടെ അസിസ്റ്റന്റായി സജ്ജീകരിക്കുക"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്‌റ്റന്റ് ആകുമ്പോൾ ഈ ക്രമീകരണം ബാധകമാകും"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ക്രമീകരണം"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"എല്ലായ്‌പ്പോഴും ചോദിക്കുക"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"എല്ലായ്‌പ്പോഴും അനുവദിക്കുക"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"അനുവദിക്കരുത്"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"നിങ്ങൾ അനുവദിച്ച ആപ്പുകൾ"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"നിങ്ങൾ ഇതുവരെ ആപ്പുകളൊന്നും അനുവദിച്ചിട്ടില്ല"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"നിങ്ങളുടെ ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റായി സജ്ജീകരിച്ച ആപ്പിന് മാത്രമേ സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകൂ."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ആപ്പ് നീക്കം ചെയ്‌തു"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"എല്ലാ ആപ്പുകളും നീക്കം ചെയ്തു"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ക്രമീകരണം"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"കൂടുതൽ ഓപ്ഷനുകൾ"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"എപ്പോഴും അനുവദനീയം"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"അനുവാദം ലഭിച്ചില്ല"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ഓട്ടോമേറ്റ് ചെയ്യുന്നു"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> എന്നതിന് <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> എന്നതിന്റെ സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും കഴിയും."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"നിങ്ങൾ സ്ക്രീൻ ഓട്ടോമേഷന് <xliff:g id="ID_1">%1$s</xliff:g> എന്നതിനെ അനുവദിക്കുന്നില്ലെങ്കിൽ പോലും, മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ അതിന് <xliff:g id="ID_2">%2$s</xliff:g> എന്നതുമായി ഇടപഴകാൻ കഴിഞ്ഞേക്കാം."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{ഒരു ആപ്പിന് അനുവാദം നൽകി}other{# ആപ്പുകൾക്ക് അനുവാദം നൽകി}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> എന്നതിൽ സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കുന്നു"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> എന്നതിന്റെ സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> എന്നതിനെ അനുവദിക്കുക."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"നിങ്ങൾ &lt;strong&gt;എല്ലാ തവണയും ചോദിക്കുക&lt;/strong&gt; അല്ലെങ്കിൽ &lt;strong&gt;അനുവദിക്കരുത്&lt;/strong&gt; തിരഞ്ഞെടുക്കുകയാണെങ്കിൽ പോലും, മറ്റ് മാർഗ്ഗങ്ങളിലൂടെ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> എന്നതിലേക്ക് കണക്റ്റ് ചെയ്തിട്ടുണ്ടെങ്കിൽ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> എന്നതിന് ഈ ആപ്പുമായി ഇടപഴകാൻ കഴിഞ്ഞേക്കും."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{ഒരു ആപ്പ് എപ്പോഴും അനുവദനീയമാണ്}other{# ആപ്പുകൾ എല്ലായ്‌പ്പോഴും അനുവദനീയമാണ്}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{ഒരു ആപ്പിന് അനുവാദം നൽകി}other{# ആപ്പുകൾക്ക് അനുവാദം നൽകി}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ആപ്പുകൾക്കൊന്നും അനുവാദം നൽകിയിട്ടില്ല"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"ആപ്പുകൾക്കൊന്നും അനുമതി നൽകിയിട്ടില്ല"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"എല്ലാ ആപ്പുകളും നീക്കം ചെയ്യുക"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്‌റ്റന്റ്"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> എന്നതിന് സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകില്ല"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റിന് മാത്രമേ സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാനാകൂ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"അസിസ്‌റ്റന്റിനെ മാറ്റുക"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന്, നിങ്ങൾ അനുവദിച്ചിട്ടുള്ള ആപ്പുകളുടെ സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും ഈ ആപ്പുകൾക്ക് കഴിയും."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാൻ കഴിയുന്ന ആപ്പുകളൊന്നും നിങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് ഈ ആപ്പുകൾക്ക് <xliff:g id="ID_1">%1$s</xliff:g> സ്ക്രീൻ ഉള്ളടക്കം കാണാനും അവയുമായി ഇടപഴകാനും കഴിയും."</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{ഒരു ഡിജിറ്റൽ അസിസ്‌റ്റന്റ്}other{# ഡിജിറ്റൽ അസിസ്റ്റന്റുകൾ}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ആപ്പുകളൊന്നും എപ്പോഴും അനുവദനീയമല്ല"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ഡിജിറ്റൽ അസിസ്‌റ്റന്റുകളൊന്നുമില്ല"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"ഒരു ആപ്പ് നിങ്ങളുടെ ഡിഫോൾട്ട് ഡിജിറ്റൽ അസിസ്റ്റന്റായി സജ്ജീകരിക്കുമ്പോൾ, ടാസ്‌ക്കുകൾ പൂർത്തിയാക്കാൻ നിങ്ങളെ സഹായിക്കുന്നതിന് അതിന് <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> കാണാനും അവയുമായി ഇടപഴകാനും കഴിയും."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> എന്നതിനൊപ്പം സ്ക്രീൻ ഓട്ടോമേഷൻ ഉപയോഗിക്കാൻ കഴിയുന്ന ആപ്പുകളൊന്നും നിങ്ങൾക്കില്ല"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"പൂർണ്ണ സ്ക്രീൻ അറിയിപ്പുകൾ"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ഈ ആപ്പിൽ നിന്നുള്ള പൂർണ്ണ സ്ക്രീൻ അറിയിപ്പുകൾ അനുവദിക്കുക"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ഉപകരണം ലോക്ക് ചെയ്‌തിരിക്കുമ്പോൾ അറിയിപ്പുകൾ പൂർണ്ണ സ്‌ക്രീനിൽ കാണിക്കാൻ ഈ ആപ്പിനെ അനുവദിക്കുക. അലാറങ്ങൾ, ഇൻകമിംഗ് കോളുകൾ അല്ലെങ്കിൽ മറ്റ് അടിയന്തര അറിയിപ്പുകൾ ഹെെലെെറ്റ് ചെയ്യാൻ ആപ്പുകൾ ഇവ ഉപയോഗിച്ചേക്കാം."</string>
@@ -4880,8 +4874,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ഇപ്പോൾ അപ്‌ഡേറ്റ് ചെയ്‌തു"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"വിശദാംശങ്ങൾ കാണുക"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ഡാറ്റാ സേവർ"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"പരിധിയില്ലാത്ത മീറ്റർ ചെയ്ത വൈഫൈ ഡാറ്റ"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"പശ്ചാത്തല ഡാറ്റ ഓഫാക്കി"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ഓൺ"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ഓഫ്"</string>
@@ -5909,6 +5902,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"കാർ"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"മറ്റുള്ളവ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"കാണുക"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ഇന്റർനെറ്റ് കണക്റ്റിവിറ്റി നൽകുന്ന എല്ലാ നെറ്റ്‌വർക്കുകൾക്കും ബാധകമായ നെറ്റ്‌വർക്ക് ബാൻഡ്‌വിഡ്‌ത് ഇൻഗ്രസ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക"</string>
@@ -6194,13 +6191,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"പേര്"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"അടുത്തിടെ അപ്ഡേറ്റ് ചെയ്‌തത്"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ആപ്പ് അനുവദിക്കുക"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ബ്ലോക്ക് ചെയ്‌തിരിക്കുന്നു"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"നിങ്ങൾ ഈ ആപ്പ് ബ്ലോക്ക് ചെയ്‌താൽ, പിന്നീട് Android-ഉം മറ്റ് ആപ്പുകളും ഉദ്ദേശിച്ചത് പോലെ പ്രവർത്തിച്ചേക്കില്ല. ശ്രദ്ധിക്കുക, നിങ്ങളുടെ ഉപകരണത്തിൽ മുൻകൂട്ടി ഇൻസ്റ്റാൾ ചെയ്‌തതായതിനാൽ ഈ ആപ്പ് നിങ്ങൾക്ക് ഇല്ലാതാക്കാനാവില്ല. ബ്ലോക്ക് ചെയ്യുന്നത് വഴി, ഈ ആപ്പ് ഓഫാക്കി നിങ്ങൾക്കിത് ഉപകരണത്തിൽ മറച്ചു വയ്ക്കാം."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ആപ്പ് ബ്ലോക്ക് ചെയ്യൂ"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"റദ്ദാക്കുക"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"വെബ് ഉള്ളടക്ക ഫിൽട്ടറുകൾ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"വെബ്സൈറ്റ് ഫിൽട്ടറുകൾ, സൈറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, ബ്രൗസർ ഫിൽട്ടറുകൾ, പ്രായപൂർത്തിയായവർക്കുള്ള സെെറ്റുകൾ ബ്ലോക്ക് ചെയ്യൽ, സൈറ്റുകൾ ഫിൽട്ടർ ചെയ്യൽ, തിരയൽ ഫിൽട്ടറുകൾ ബ്ലോക്ക് ചെയ്യൽ, പ്രായപൂർത്തിയായവർക്കുള്ള തിരയൽ ഫലങ്ങൾ ഫിൽട്ടർ ചെയ്യൽ, ഉള്ളടക്ക നിയന്ത്രണങ്ങൾ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"വെബ്സൈറ്റുകൾ"</string>
@@ -6349,11 +6346,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ഹ്യൂമൻ ഇന്റർഫേസ് ഉപകരണങ്ങൾ (HID-കൾ) കണ്ടെത്താൻ ആപ്പിനെ അനുവദിക്കുക"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"നിങ്ങൾ ആക്‌സസ് അനുവദിക്കുകയാണെങ്കിൽ, നിങ്ങളുടെ സിസ്റ്റം അപകടത്തിലാക്കാൻ ക്ഷുദ്രകരമായ ആപ്പുകൾ നിങ്ങളുടെ HID-കൾ റീപ്രോഗ്രാം ചെയ്തേക്കാം. ഉദാഹരണത്തിന്, നിങ്ങളുടെ സിസ്റ്റം തുറന്നിട്ടില്ലാത്തപ്പോൾ അത് നിയന്ത്രിക്കാൻ ആപ്പുകൾക്ക് നിങ്ങളുടെ കീബോർഡ് അല്ലെങ്കിൽ മൗസ് ഇൻപുട്ടുകൾ അനുകരിക്കാനാകും. ആക്‌സസ് അനുവദിക്കുമ്പോൾ, നിങ്ങൾ ആപ്പുകളെ വിശ്വസിക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കുക."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, ഹ്യൂമൻ, ആക്സസ്, ഉപകരണം"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"ഇൻപുട്ട് ഉപകരണ മാനേജ്‌മെന്റ്"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"നിങ്ങളുടെ ഇൻപുട്ട് ഉപകരണം(ങ്ങൾ) ആക്‌സസ് ചെയ്യാൻ ആപ്പിനെ അനുവദിക്കുക"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"നിങ്ങളുടെ ഇൻപുട്ട് ഉപകരണങ്ങളുടെ പ്രവർത്തന രീതി മാറ്റാൻ ഈ ആപ്പിനെ അനുവദിക്കുക. അനുമതി നൽകിയിട്ടുണ്ടെങ്കിൽ, നിങ്ങളുടെ വ്യക്തമായ അറിവില്ലാതെ തന്നെ അപകടകരമായ പ്രവർത്തനങ്ങൾ നടത്താൻ ഇതിന് കീകൾ അല്ലെങ്കിൽ ബട്ടണുകൾ പരിഷ്‌കരിക്കാനാകും."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"കീബോർഡ്, മൗസ്, പെരിഫറൽ, ഇഷ്ടാനുസൃതമാക്കൽ"</string>
 </resources>

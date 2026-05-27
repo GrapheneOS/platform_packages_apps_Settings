@@ -1494,7 +1494,7 @@
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM картасының құлпын ашу"</string>
     <string name="sim_enter_old" msgid="6882545610939674813">"Ескі SIM PIN коды"</string>
     <string name="sim_enter_new" msgid="9010947802784561582">"Жаңа SIM PIN коды"</string>
-    <string name="sim_reenter_new" msgid="6131418271490374263">"Жаңа PIN кодын қайта теру"</string>
+    <string name="sim_reenter_new" msgid="6131418271490374263">"Жаңа PIN кодын қайта теріңіз."</string>
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM PIN коды"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4-8 саннан тұратын PIN кодын енгізіңіз."</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN кодтары сәйкес емес"</string>
@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Бұл орфографиялық тексеру қызметі сіз терген барлық мәтіндерді, кілтсөздер мен кредит карта нөмірі сияқты жеке ақпаратты қоса, жинауы мүмкін. Ол <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> қолданбасы арқылы жабдықталған.  Осы орфографиялық тексеру қызметі қолданылсын ба?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Параметрлер"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Тіл"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Пернетақта ауыстырғыш пернесін көрсету"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Кіріс дерек өрісі таңдалған кезде, пернетақта ауыстыру түймесінің навигация жолағында көрсетілуіне рұқсат береді."</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Пернетақта қолданбалары"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Тіл және қолданба параметрлері: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4428,47 +4429,41 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Қазір емес"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Қосымша жад қорғанысы туралы толық ақпарат алыңыз."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS растауы"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Құрылғы құрамасының нөмірі мен құрама күйінің қауіпсіздігін тексеріңіз."</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"растау, ашықтық, екілік бағдарлама, қауіпсіздік, құрама"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS растауы құрылғыңызда ресми және қауіпсіз Android нұсқасының қосылып тұрғанын тексереді.\n\nҚауіпсіздікті күшейту мақсатында тәуелсіз растауды орындау үшін сенімді екінші құрылғыны пайдалануға болады."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Қолжетімді ақпарат жоқ."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect мақұлдауы"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Мақұлданған"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Мақұлданбаған"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Бұл құрылғы Android үйлесімділік сынағынан өтті және Google мен Play Store-дағы қолданбаларды қауіпсіз түрде іске қоса алады."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Бұл құрылғы Android үйлесімділік сынағынан өтпеді, ол қауіпті болуы мүмкін."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Құрама нөмірі"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Кеңінен таратылған."</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Кеңінен қолданылмайды"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Құрылғыңыздағы Android нұсқасын басқа да көптеген құрылғы пайдаланады. Кеңінен таратылған құрамалардың қауіпсіз болу ықтималдығы жоғары."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Android нұсқаңызды көп құрылғы пайдаланбайды. Бұл – бағдарламалық құралдың арнаулы немесе ескірген болуы мүмкін екенін білдіруі мүмкін. Құрылғыны жаңарту ұсынылады."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Жүктегіш"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Құлыпталған"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Құлпы ашылған"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Құлыпталған жүктегіш осы құрылғыда тек ресми, қол қойылған операциялық жүйенің жүктелуін қамтамасыз етеді."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Құлпы ашылған жүктегіш операциялық жүйелердің ресми емес нұсқаларын орнатуға мүмкіндік береді және іске қосу кезіндегі қауіпсіздік тексерістерін айналып өтеді."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Жүктеу күйі"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Расталған"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Расталған жүктеу күйі оның параметрлеріне рұқсатсыз өзгерістер енгізудің алдын алуға көмектесетін ресми әрі өзгертілмеген операциялық жүйені көрсетеді."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Өздігінен қол қойылған"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Өздігінен қол қойылған жүктеу күйі операциялық жүйенің ресми өндіруші кілтімен емес, арнаулы кілтпен расталғанын білдіреді. Бұл – сіз орнатқан арнаулы бағдарламалық құралға тән жағдай, бірақ өзіңіз оған жеке рұқсат бермесеңіз, қауіп төнуі мүмкін."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Расталмаған"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Жүктеу күйінің расталмауы құрылғыңыздың жүктегішінің құлпы ашылғанын білдіреді, яғни қауіпсіздік жабдығы операциялық жүйенің тұтастығын растай алмайды. Құлпы ашылған жүктегіш жүйелік бағдарламалық құралды өзгертуге мүмкіндік береді және деректеріңізге төнетін қауіпсіздік қатерлерінің қаупін арттырады."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Орындалмады"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Жүктеу күйінің қатесі құрылғыңыздың бағдарламалық құралы өзгертілгенін, бұзылғанын немесе оған қол сұғылғанын көрсетеді. Құрылғы қауіпсіздігі бұзылған деп есептеледі және деректеріңізді қорғау үшін қалыпты режимде іске қосылудан бас тартуы мүмкін."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Басқа құрылғы арқылы растау"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Расталған жүктеу хеші"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Сенімді екінші құрылғыны пайдаланып, Android нұсқасының түпнұсқалығын қосымша тексере аласыз."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Қосылу мүмкін емес"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Wi-Fi немесе мобильдік желі байланысын тексеріңіз де, қайталап көріңіз."</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Құрылғыңызды растау мүмкін емес"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Кейінірек қайталап көріңіз немесе мәселе шешілмесе, құрылғы өндірушісіне хабарласыңыз."</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Талаптар"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Браузері бар басқа құрылғы"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Өзіңіз сенетін компьютерді, планшетті немесе телефонды пайдаланыңыз."</string>
@@ -4691,39 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Қолданбаға осы құрылғыдағы немесе жалғанған сыртқы жад құрылғыларындағы барлық файлды оқуға, өзгертуге немесе жоюға рұқсат береді. Егер осы рұқсат берілсе, қолданба файлдарды сіздің келісіміңізсіз пайдалана алады."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Барлық файлды пайдалана алатын қолданбалар"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Экранды автоматтандыру"</string>
-    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> тапсырмаларды орындауға көмектесу үшін рұқсат етілген қолданбалардың экран контентін көре алады және олармен әрекеттесе алады."</string>
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Цифрлық көмекшілерге тапсырмаларды орындауға көмектесу үшін экран контентін көруге және онымен әрекеттесуге рұқсат беру"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Қолданба әдепкі цифрлық көмекші ретінде орнатылған кезде, ол тапсырмаларды орындауға көмектесу үшін сіз рұқсат берген қолданбалардың экран контентін көре алады және олармен әрекеттесе алады."</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Әдепкі цифрлық көмекші"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Басқа цифрлық көмекшілер"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Цифрлық көмекшілер"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Экранды автоматтандыру функциясын пайдалана алатын ешқандай қолданбаңыз жоқ."</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> тапсырмаларды орындауға көмектесу үшін рұқсат етілген қолданбалардың экран контентін көре алады және олармен әрекеттесе алады."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> әдепкі цифрлық көмекші ретінде орнатылғанда, ол тапсырмаларды орындауға көмектесу үшін сіз рұқсат берген қолданбалардың экран контентін көре алады және олармен әрекеттесе алады."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Рұқсаттарда &lt;strong&gt;Әрқашан рұқсат ету&lt;/strong&gt; опциясын таңдаған қолданбалар осы жерде көрсетіледі. &lt;strong&gt;Тек осы жолы&lt;/strong&gt; рұқсат берген немесе рұқсат бермеген қолданбалар көрсетілмеген."</string>
-    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"Осы экранда қолданбаны өшірсеңіз де, <xliff:g id="ID_1">%1$s</xliff:g> қызметі <xliff:g id="ID_2">%1$s</xliff:g> қызметімен байланысқан қолданбалармен басқа жолдар арқылы әрекеттесе алады."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Экранды автоматтандыруға рұқсат бермесеңіз де, <xliff:g id="ID_1">%1$s</xliff:g> қызметі <xliff:g id="ID_2">%1$s</xliff:g> қызметімен байланысқан қолданбамен басқа жолдар арқылы әрекеттесе алады."</string>
-    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"Қолданбаларға тапсырмаларды орындауға көмектесу үшін экран контентін көруге және онымен әрекеттесуге рұқсат беру"</string>
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Осы экранда қолданбаны өшірсеңіз де, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> қызметі <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> қызметімен байланысқан қолданбалармен басқа жолдар арқылы әрекеттесе алады."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Қолданба үшін &lt;strong&gt;Әрқашан сұрау&lt;/strong&gt; немесе &lt;strong&gt;Рұқсат етпеу&lt;/strong&gt; опциясын таңдасаңыз да, егер<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> қолданбасымен басқа жолдар арқылы байланысқан болса <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> қолданбасы қолданбамен әрекеттесе алады."</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Рұқсат берілген қолданбалар"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> қызметіне әзірше ешқандай қолданбамен экранды автоматтандыру функциясын пайдалануға рұқсат бермедіңіз."</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Әдепкі цифрлық көмекші ретінде орнатқан қолданба ғана экранды автоматтандыру функциясын пайдалана алады."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Қолданба өшірілді."</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Қолданбалар өшірілді."</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Басқа опциялар"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Барлық қолданбаны өшіру"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Әрқашан рұқсат етілген"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Рұқсат етілмеген"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Экранды автоматтандыру үшін <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> көмекші етіңіз"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Параметр <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> әдепкі цифрлық көмекші болса керек."</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Көмекші параметрлері"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Әрдайым сұрау"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Әрқашан рұқсат беру"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Рұқсат етпеу"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Рұқсат берілген қолданбалар"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Әзірше ешқандай қолданбаға рұқсат бермедіңіз."</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Әдепкі цифрлық көмекші ретінде орнатқан қолданба ғана экранды автоматтандыру функциясын пайдалана алады."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Қолданба өшірілді."</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Барлық қолданба өшірілді."</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Көмекші параметрлері"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Басқа опциялар"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"Қолданбалар тізімін өшіру"</string>
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Әрқашан рұқсат етілген"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Рұқсат етілмеген"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> автоматтандырылып жатыр."</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> тапсырмаларды аяқтауға көмектесу үшін <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> қолданбасының экран контентін көре алады және олармен әрекеттесе алады."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"Экранды автоматтандыруға рұқсат бермесеңіз де, <xliff:g id="ID_1">%1$s</xliff:g> қызметі <xliff:g id="ID_2">%2$s</xliff:g> қызметімен басқа жолдар арқылы әрекеттесе алады."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 қолданбаға рұқсат берілген}other{# қолданбаға рұқсат берілген}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> қолданбасында экранды автоматтандыру функциясын пайдалану"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Тапсырмаларды орындауға көмектесу үшін <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> қолданбасына <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> қолданбасының экран контентін көруге және онымен әрекеттесуге рұқсат беріңіз."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;Әрқашан сұрау&lt;/strong&gt; немесе &lt;strong&gt;Рұқсат етпеу&lt;/strong&gt; опциясын таңдасаңыз да, егер <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>қолданбасы басқа жолдар арқылы байланысқан болса, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> қолданбасы басқа қолданбамен әрекеттесе алады."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 қолданбаға әрқашан рұқсат етілген.}other{# қолданбаға әрқашан рұқсат етілген.}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 қолданбаға рұқсат берілген}other{# қолданбаға рұқсат берілген}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Ешқандай қолданбаға рұқсат берілмеді."</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Ешқандай қолданбаға рұқсат берілмеді."</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Барлық қолданбаны өшіру"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Әдепкі цифрлық көмекші"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> экранды автоматтандыруды пайдалана алмайды"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Экранды автоматтандыруды тек әдепкі көмекші пайдалана алады."</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Көмекшіні өзгерту"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Бұл қолданбалар тапсырмаларды орындауға көмектесу үшін сіз рұқсат берген қолданбалардың экран контентін көре алады және олармен әрекеттесе алады."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Экранды автоматтандыру функциясын пайдалана алатын ешқандай қолданба орнатпағансыз."</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Бұл қолданбалар тапсырмаларды орындауға көмектесу үшін <xliff:g id="ID_1">%1$s</xliff:g> қолданбасының экран контентін көре алады және олармен әрекеттесе алады."</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 цифрлық көмекші}other{# цифрлық көмекші}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Әрқашан рұқсат етілген қолданбалар жоқ."</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Цифрлық көмекшілер жоқ."</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Қолданба әдепкі цифрлық көмекші ретінде орнатылған кезде, ол тапсырмаларды орындауға көмектесу үшін <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> қолданбасы арқылы көріп, онымен әрекеттесе алады."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> қолданбасымен экранды автоматтандыру функциясын пайдалана алатын ешқандай қолданбаңыз жоқ."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Толық экран хабарландырулары"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Осы қолданбада хабарландыруларды толық экранда көрсетуге рұқсат беру"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Құрылғы құлыптаулы тұрғанда, осы қолданбаға хабарландыруларды толық экранда көрсетуге рұқсат беріледі. Соның арқасында қолданбалар оятқыштарды, кіріс қоңырауларын немесе шұғыл хабарландыруларды ерекшелей алады."</string>
@@ -5904,6 +5902,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автокөлік"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Басқа"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Көру"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Желі арқылы жүктеп алу жылдамдығының шегі"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Интернет байланысын қамтамасыз ететін барлық желіге қолданылатын кіріс трафикті өткізу жылдамдығының шегін конфигурациялайды."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Желі арқылы жүктеп алу жылдамдығының шегін конфигурациялау"</string>
@@ -6189,13 +6191,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Аты"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Соңғы орнатылған"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Қолданбаға рұқсат беру"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Блокталған"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Бұл қолданбаны блоктасаңыз, Android жүйесі мен басқа қолданбалар тиісінше істемеуі мүмкін. Бұл қолданба құрылғыға алдын ала орнатылатындықтан, оны жою мүмкін еместігін ескеріңіз. Блоктау арқылы бұл қолданбаны өшіріп, құрылғыда жасыра аласыз."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Қолданбаны блоктау"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Бас тарту"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Веб-контент сүзгілері"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Веб-сайт сүзгілері, сайттарды блоктау, браузер сүзгілері, цензурасыз сайттарды блоктау, сайттарды іріктеу, іздеу нәтижелерін блоктау, цензурасыз іздеу нәтижелерін іріктеу, контент шектеулері"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сайттар"</string>
@@ -6344,11 +6346,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Қолданбаға адам интерфейсі құрылғыларын (HID) табуға рұқсат беру"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Рұқсат берсеңіз, зиянды қолданбалар жүйеңізді бұзу үшін HID құрылғыларын қайта бағдарламалауы мүмкін. Мысалы, жүйе ашылмаған кезде, оны басқару үшін қолданбалар пернетақта немесе тінтуір енгізетін деректерді имитациялай алады. Рұқсат берген кезде, қолданбалардың сенімді екеніне көз жеткізіңіз."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, интерфейс, рұқсат, құрылғы"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Кіріс құрылғысын басқару"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Қолданбаға кіріс құрылғыларын пайдалануға рұқсат беру"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Бұл қолданбаға кіріс құрылғыларының жұмысын өзгертуге рұқсат беріңіз. Рұқсат берілсе, бұл қолданба сізге ескертпестен, қауіпті әрекеттерді орындау үшін кілттер мен түймелердің қызметін өзгерте алады."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"пернетақта, тінтуір, перифериялық құрылғы, бейімдеу"</string>
 </resources>

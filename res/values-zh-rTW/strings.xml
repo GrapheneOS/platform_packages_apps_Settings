@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"這個拼字檢查程式可能會收集你輸入的所有文字，包括密碼和信用卡號等個人資料。該程式是由應用程式「<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>」所提供，要使用這個拼字檢查程式嗎？"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"設定"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"語言"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"顯示鍵盤切換鍵"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"選取輸入欄位時，允許導覽列顯示「鍵盤切換工具」按鈕"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"鍵盤應用程式"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的語言和應用程式設定"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"暫時不要"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"進一步瞭解進階記憶體保護功能。"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android 作業系統驗證"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"檢查裝置的版本號碼和版本狀態安全性"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"驗證, 透明度, 二進位檔, 安全性, 版本"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android 作業系統驗證功能會檢查裝置是否搭載安全的官方 Android 版本。\n\n如要進一步確保安全，可以使用信任的第二部裝置執行獨立驗證。"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"沒有相關資訊。"</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play 安全防護核准"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"已核准"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"未核准"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"這部裝置通過 Android 相容性測試，可安全執行 Google 和 Play 商店的應用程式。"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"這部裝置未通過 Android 相容性測試，可能不安全。"</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"版本號碼"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"常見"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"不常見"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"已有多部其他裝置採用你裝置上的 Android 版本，常見的版本通常安全性較高。"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"多數裝置並未採用你指定的 Android 版本，這可能表示軟體為自訂版本或已過時。建議你更新裝置。"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"系統啟動載入程式"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"已鎖定"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解鎖"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"鎖定系統啟動載入程式，即可確保這部裝置只能載入官方簽署的作業系統。"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"解鎖系統啟動載入程式後，即可安裝非官方版本的作業系統，進而略過啟動時執行的安全檢查。"</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"透過其他裝置驗證"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"驗證開機程序雜湊"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"你可以使用信任的第二部裝置，再次確認是否為正版 Android。"</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"無法連線"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"請檢查 Wi-Fi 或行動網路，然後再試一次"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"無法驗證裝置"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"請稍後再試；如果問題持續發生，請與裝置製造商聯絡"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"軟硬體需求"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"另一部具有瀏覽器的裝置"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"請使用你信任的電腦、平板電腦或手機。"</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"授權給這個應用程式，允許讀取、修改及刪除這部裝置或任何已連結儲存空間的所有檔案。應用程式獲得授權後，可能會在你不知情的情況下存取檔案。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以存取所有檔案"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"螢幕自動化"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"預設數位助理"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"這裡會顯示你選擇「一律允許」&lt;strong&gt;&lt;/strong&gt;權限的應用程式，不會顯示你選擇「僅允許這一次」&lt;strong&gt;&lt;/strong&gt;或「不允許」的應用程式。"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"即使不允許「<xliff:g id="ID_1">%1$s</xliff:g>」執行螢幕自動化操作，該應用程式仍可能透過其他方式與連結「<xliff:g id="ID_2">%1$s</xliff:g>」的應用程式互動。"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"你允許的應用程式"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"只有設為預設數位助理的應用程式才能使用螢幕自動化功能。"</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"應用程式已從清單中移除"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"更多選項"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"移除所有應用程式"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"一律允許"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"不允許"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"數位助理設定"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"每次都詢問"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"一律允許"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"不允許"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"你允許的應用程式"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"你尚未允許任何應用程式"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"只有設為預設數位助理的應用程式才能使用螢幕自動化功能。"</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"應用程式已從清單中移除"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"已移除所有應用程式"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"數位助理設定"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"更多選項"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"一律允許"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"不允許"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"自動化「<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>」"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"「<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>」可查看「<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>」的畫面，並與當中的內容互動，協助你完成工作。"</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"即使不允許「<xliff:g id="ID_1">%1$s</xliff:g>」執行螢幕自動化操作，該應用程式仍可能透過其他方式與「<xliff:g id="ID_2">%2$s</xliff:g>」互動。"</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"未允許任何應用程式"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"未允許任何應用程式"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"移除所有應用程式"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"預設數位助理"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"「<xliff:g id="ID_1">%1$s</xliff:g>」無法使用螢幕自動化功能"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"只有預設數位助理可以使用螢幕自動化功能"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"變更數位助理"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"這些應用程式可查看你允許的應用程式畫面，並與其內容互動，協助你完成工作。"</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"你尚未安裝任何可使用螢幕自動化的應用程式"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"這些應用程式可以查看「<xliff:g id="ID_1">%1$s</xliff:g>」的畫面，並與當中的內容互動，協助你完成工作。"</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"全螢幕通知"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"允許這個應用程式顯示全螢幕通知"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"允許這個應用程式在裝置鎖定時顯示全螢幕通知。應用程式可能會利用這類通知顯示鬧鐘、來電或其他緊急通知。"</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"剛才更新"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"查看詳細資料"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"數據節省模式"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"不限制計量付費 Wi-Fi 數據用量"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"背景資料功能已關閉"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"已開啟"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"關閉"</string>
@@ -5909,6 +5933,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"車輛"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"其他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"智慧手錶"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"網路下載頻率限制"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"設定網路頻寬輸入頻率限制，這項設定會套用到提供網際網路連線的所有網路。"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"設定網路下載頻率限制"</string>
@@ -6194,13 +6222,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"名稱"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近安裝"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允許應用程式"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"已封鎖"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"如果封鎖這個應用程式，Android 和其他應用程式可能無法正常運作。請注意，這是預先安裝在裝置上的應用程式，因此無法刪除。不過，只要封鎖即可關閉這個應用程式，並在裝置上隱藏。"</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"封鎖應用程式"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"取消"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"網路內容篩選器"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"網站篩選器, 封鎖網站, 瀏覽器篩選器, 封鎖露骨內容網站, 篩選網站, 封鎖搜尋結果, 篩選露骨搜尋結果, 內容限制"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"網站"</string>
@@ -6349,11 +6377,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"允許應用程式尋找人機介面裝置 (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"如果允許存取，惡意應用程式可能會竄改 HID，危及系統安全。例如應用程式可能會在未開啟時，模擬你的鍵盤或滑鼠輸入，藉此控制系統。請先確定可信任應用程式，再授予存取權。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, 人機, 存取, 裝置"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"輸入裝置管理"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"允許應用程式存取輸入裝置"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"允許這個應用程式變更輸入裝置的行為。如果應用程式獲得授權，可能會修改按鍵或按鈕，在你不知情時執行危險動作。"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"鍵盤, 滑鼠, 周邊裝置, 自訂"</string>
 </resources>

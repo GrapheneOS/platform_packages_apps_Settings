@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"यस स्पेल चेकरले तपाईँले टाइप गर्ने सम्पूर्ण पाठ बटुल्न सक्छ, तपाईँका व्यक्तिगत डेटा लगायत, जस्तै पासवर्ड र क्रेडिट कार्ड नम्बर। यो यस अनुप्रयोगबाट आउँछ<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>। के यो स्पेल चेकर चलाउने हो?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"सेटिङहरू"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"भाषा"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"किबोर्ड बदल्ने की देखाउनुहोस्"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"कुनै इन्पुट फिल्ड चयन गरिएका बेला नेभिगेसन बारमा किबोर्ड बदल्ने बटन देखाउने अनुमति दिनुहोस्"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"किबोर्ड एपहरू"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> का भाषा तथा एपसम्बन्धी सेटिङ"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"अहिले होइन"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"मेमोरीको सुरक्षा गर्ने उन्नत सुविधाका बारेमा थप जान्नुहोस्।"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS को पुष्टि"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"आफ्नो डिभाइसको बिल्ड नम्बर र बिल्डको स्थिति सुरक्षित छ कि छैन भन्ने कुरा जाँच्नुहोस्"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"पुष्टि, पारदर्शिता, बाइनरी, सुरक्षा, बिल्ड"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS को पुष्टि गर्ने सुविधाले तपाईंको डिभाइसमा Android को आधिकारिक तथा सुरक्षित संस्करण चलिरहेको छ भन्ने कुरा जाँच गर्छ।\n\nथप सुरक्षाका लागि तपाईं विश्वसनीय दोस्रो डिभाइस प्रयोग गरी स्वतन्त्र रूपमा पुष्टि गर्न सक्नुहुन्छ।"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"कुनै पनि जानकारी उपलब्ध छैन।"</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect को स्वीकृति"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"स्वीकृत गरिएको छ"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"स्वीकृत गरिएको छैन"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"यो डिभाइसले Android को कम्प्याटिबिलिटी परीक्षण पास गरेको छ र यसमा Google तथा Play स्टोरका एपहरू सुरक्षित रूपमा चल्छन्।"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"यो डिभाइसले Android को कम्प्याटिबिलिटी परीक्षण पास गरेको छैन र यो असुरक्षित हुन सक्छ।"</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"बिल्ड नम्बर"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"व्यापक रूपमा वितरण गरिएको"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"धेरै डिभाइसमा प्रयोग गरिएको छैन"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"तपाईंको डिभाइसमा भएको Android को संस्करण अन्य धेरै डिभाइसहरूमा पनि प्रयोग गरिएको छ। व्यापक रूपमा वितरण गरिएका बिल्डहरू सुरक्षित हुने सम्भावना बढी हुन्छ।"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"तपाईंको Android को खास संस्करण धेरै डिभाइसहरूमा प्रयोग गरिएको छैन। यसले कस्टम वा पुरानो सफ्टवेयर प्रयोग गरिएको छ भन्ने कुरा जनाउन सक्छ। डिभाइस अपडेट गर्न सिफारिस गरिन्छ।"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बुटलोडर"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लक गरिएको छ"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलक गरिएको छ"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"बुटलोडर लक गरिएका खण्डमा यो डिभाइसमा आधिकारिक तथा साइन गरिएको अपरेटिङ सिस्टम मात्र लोड गर्न मिल्छ।"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"बुटलोडर अनलक गरेपछि अपरेटिङ सिस्टमका अनाधिकारिक संस्करणहरू इन्स्टल गर्न मिल्छ। यसो गर्दा स्टार्टअपका क्रममा गरिने सुरक्षा जाँचहरू बाइपास हुन्छन्।"</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"अर्को डिभाइसमार्फत पुष्टि गर्नुहोस्"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"पुष्टि गरिएको बुट ह्यास"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"तपाईं विश्वसनीय दोस्रो डिभाइस प्रयोग गरी आफ्नो Android को संस्करण आधिकारिक हो कि होइन भन्ने कुरा दोहोर्‍याएर जाँच्न सक्नुहुन्छ।"</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"कनेक्ट गर्न सकिएन"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"आफ्नो Wi-Fi वा मोबाइल नेटवर्क जाँच्नुहोस् र फेरि प्रयास गर्नुहोस्"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"तपाईंको डिभाइस पुष्टि गर्न सकिएन"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"पछि फेरि प्रयास गर्नुहोस् वा यो समस्या यथावत् रहेमा आफ्नो डिभाइसको उत्पादकलाई सम्पर्क गर्नुहोस्"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"तपाईंलाई चाहिने कुराहरू:"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ब्राउजर भएको अर्को डिभाइस"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"आफूलाई विश्वास लाग्ने कम्प्युटर, ट्याब्लेट वा फोन प्रयोग गर्नुहोस्।"</string>
@@ -4691,39 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"यो एपलाई यो डिभाइस वा जोडिएको कुनै भण्डारणमा रहेका सबै फाइलहरू पढ्ने, परिमार्जन गर्ने तथा मेट्ने अनुमति दिनुहोस्। अनुमति दिइएका खण्डमा यो एपले तपाईंको स्पष्ट अनुमतिविनै फाइलहरू एक्सेस गर्नसक्छ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सबै फाइलहरूमाथि पहुँच राख्न सक्छ।"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रिन अटोमेसन"</string>
-    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> ले तपाईंलाई कार्यहरू पूरा गर्न सघाउन तपाईंले अनुमति दिनुभएका एपहरूको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छ।"</string>
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"डिफल्ट डिजिटल एसिस्टेन्ट"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
+    <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"तपाईंले \"अनुमतिहरू\" मा &lt;strong&gt;सधैँ अनुमति दिनुहोस्&lt;/strong&gt; भनी छनौट गरेका एपहरू यहाँ देखाइन्छन्। तपाईंले &lt;strong&gt;यो पटक मात्र&lt;/strong&gt; अनुमति दिएका वा अनुमति नदिएका एपहरू देखाइँदैनन्।"</string>
-    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"तपाईंले यो स्क्रिनमा कुनै एप हटाउनुभयो भने <xliff:g id="ID_1">%1$s</xliff:g> ले अझै पनि <xliff:g id="ID_2">%1$s</xliff:g> सँग अन्य तरिकाले कनेक्ट गरिएका एपहरूसँग अन्तर्क्रिया गर्न सक्ने छ।"</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"तपाईंले <xliff:g id="ID_1">%1$s</xliff:g> लाई स्क्रिन अटोमेसन प्रयोग गर्ने अनुमति नदिए पनि यसले <xliff:g id="ID_2">%1$s</xliff:g> सँग कनेक्ट गरिएको एपसँग अन्य तरिकाले अन्तर्क्रिया गर्न सक्ने छ।"</string>
-    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"एपहरूलाई तपाईंलाई कार्यहरू पूरा गर्न सघाउन स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्ने अनुमति दिनुहोस्"</string>
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
+    <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"तपाईंले अनुमति दिनुभएका एपहरू"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"तपाईंले आफ्नो डिफल्ट डिजिटल एसिस्टेन्टका रूपमा सेट गर्नुभएको एपले मात्र स्क्रिन अटोमेसन प्रयोग गर्न सक्छ।"</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"एप हटाइएको छ"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"थप विकल्पहरू"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"सबै एपहरू हटाउनुहोस्"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"सधैँ अनुमति दिनुहोस्"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति दिइएको छैन"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"एसिस्टेन्टका सेटिङ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"प्रत्येक पटक सोध्नुहोस्"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"सधैँ अनुमति दिनुहोस्"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमति नदिनुहोस्"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"तपाईंले अनुमति दिनुभएका एपहरू"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"तपाईंले अहिलेसम्म कुनै पनि एपलाई अनुमति दिनुभएको छैन"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"तपाईंले आफ्नो डिफल्ट डिजिटल एसिस्टेन्टका रूपमा सेट गर्नुभएको एपले मात्र स्क्रिन अटोमेसन प्रयोग गर्न सक्छ।"</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"एप हटाइएको छ"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"सबै एपहरू हटाइएका छन्"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"एसिस्टेन्टका सेटिङ"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"थप विकल्पहरू"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"एपको सूची मेटाउनुहोस्"</string>
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"सधैँ अनुमति दिनुहोस्"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति दिइएको छैन"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> अटोमेट गरिँदै छ"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ले तपाईंलाई कार्यहरू पूरा गर्न सघाउन <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> को स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छ।"</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"तपाईंले <xliff:g id="ID_1">%1$s</xliff:g> लाई स्क्रिन अटोमेसन प्रयोग गर्ने अनुमति नदिए पनि यसले <xliff:g id="ID_2">%2$s</xliff:g> सँग अन्य तरिकाले अन्तर्क्रिया गर्न सक्ने छ।"</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{एउटा एपलाई अनुमति दिइएको छ}other{# वटा एपलाई अनुमति दिइएको छ}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{एउटा एपलाई अनुमति दिइएको छ}other{# वटा एपलाई अनुमति दिइएको छ}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"कुनै पनि एपलाई अनुमति दिइएको छैन"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"कुनै पनि एपलाई अनुमति दिइएको छैन"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"सबै एपहरू हटाउनुहोस्"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"डिफल्ट डिजिटल एसिस्टेन्ट"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ले स्क्रिन अटोमेसन प्रयोग गर्न सक्दैन"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"तपाईंको डिफल्ट डिजिटल एसिस्टेन्टले मात्र स्क्रिन अटोमेसन प्रयोग गर्न सक्छ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"एसिस्टेन्ट बदल्नुहोस्"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"यी एपहरूले तपाईंलाई कार्यहरू पूरा गर्न सघाउन तपाईंले अनुमति दिनुभएका एपहरूको स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छन्।"</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"तपाईंले स्क्रिन अटोमेसन प्रयोग गर्न मिल्ने कुनै पनि एप इन्स्टल गर्नुभएको छैन"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"यी एपहरूले तपाईंलाई कार्यहरू पूरा गर्न सघाउन <xliff:g id="ID_1">%1$s</xliff:g> को स्क्रिनमा भएको सामग्री हेर्न र उक्त सामग्रीसँग अन्तर्क्रिया गर्न सक्छन्।"</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"फुल स्क्रिनमा नोटिफिकेसनहरू देखाउने अनुमति"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"यो एपलाई नोटिफिकेसनहरू फुल स्क्रिनमा देखाउने अनुमति दिनुहोस्"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"यो एपलाई डिभाइस लक भएका बेला फुल स्क्रिन ढाक्ने खालका सूचनाहरू देखाउने अनुमति दिनुहोस्। एपहरूले अलार्म, आगमन कल वा अन्य महत्त्वपूर्ण सूचनाहरू हाइलाइट गर्ने प्रयोजनका लागि फुल स्क्रिनमा सूचनाहरू देखाउन सक्छन्।"</string>
@@ -5904,6 +5933,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"कार"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"अन्य"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"स्मार्ट वाच"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"इन्टरनेटबाट सामग्री डाउनलोड गर्ने स्पिडको सीमा"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"इन्टरनेटबाट सामग्री डाउनलोड गर्ने स्पिडको सीमा तोक्नुहोस्। इन्टरनेट सेवा प्रदान गर्ने जुनसुकै सेवाहरूमा यस्तो सीमा तोक्न सकिन्छ।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"इन्टरनेटबाट सामग्री डाउनलोड गर्ने स्पिडको सीमा तोक्नुहोस्"</string>
@@ -6189,13 +6222,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"नाम"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"हालसालै इन्स्टल गरिएको"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"एपलाई अनुमति दिनुहोस्"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ब्लक गरिएको"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"तपाईंले यो एप ब्लक गर्नुभयो भने Android र अन्य एपहरू अबदेखि अपेक्षित रूपमा नचल्न सक्छन्। यो एप यो डिभाइसमा प्रि-इन्स्टल गरिएको एप भएकाले तपाईं यसलाई मेटाउन सक्नुहुन्न भन्ने कुरा ख्याल राख्नुहोस्। तपाईंले यसलाई ब्लक गर्नुभयो भने यो एप अफ हुने छ र तपाईंको डिभाइसबाट लुक्ने छ।"</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"एप ब्लक गर्नुहोस्"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"रद्द गर्नुहोस्"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कन्टेन्टसम्बन्धी फिल्टरहरू"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइटसम्बन्धी फिल्टरहरू, साइटहरू ब्लक गर्नुहोस्, ब्राउजरसम्बन्धी फिल्टरहरू, अश्लील साइटहरू ब्लक गर्नुहोस्, साइटहरू फिल्टर गर्नुहोस्, खोज परिणामहरू ब्लक गर्नुहोस्, अश्लील खोज परिणामहरू फिल्टर गर्नुहोस्, कन्टेन्टसम्बन्धी प्रतिबन्धहरू"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटहरू"</string>
@@ -6344,11 +6377,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"एपलाई ह्युमन इन्टरफेस डिभाइस (HID) पत्ता लगाउने अनुमति दिनुहोस्"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"तपाईंले एक्सेस दिनुभयो भने हानिकारक एपहरूले तपाईंको सिस्टममा समस्या ल्याउनका निम्ति तपाईंका HID हरू रिप्रोग्राम गर्न सक्छन्। उदाहरणका लागि, एपहरूले तपाईंको सिस्टम नखुलेका बेला पनि तपाईंको सिस्टम नियन्त्रण गर्न तपाईंको किबोर्ड वा माउसका इन्पुटहरूको नक्कल गर्न सक्छन्। एपहरूलाई एक्सेस दिँदा तपाईंलाई ती एपहरूमाथि विश्वास छ भन्ने कुरा सुनिश्चित गर्नुहोस्।"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, ह्युमन, एक्सेस, डिभाइस"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"इन्पुट डिभाइसको व्यवस्थापन"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"एपलाई आफ्नो इन्पुट डिभाइस(हरू)को एक्सेस दिनुहोस्"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"यो एपलाई आफ्ना इन्पुट डिभाइसहरूको व्यवहार परिवर्तन गर्ने अनुमति दिनुहोस्। तपाईंले यो अनुमति दिनुभयो भने यसले तपाईंलाई जानकारी नदिइकनै खतरनाक कारबाहीहरू गर्न की वा बटनहरू परिमार्जन गर्न सक्छ।"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"किबोर्ड, माउस, सहायक डिभाइस, कस्टमाइजेसन"</string>
 </resources>

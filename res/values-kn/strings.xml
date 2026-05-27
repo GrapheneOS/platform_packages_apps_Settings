@@ -1885,7 +1885,7 @@
     <string name="lockpassword_pattern_set_toast" msgid="3090582314362416762">"ನಮೂನೆಯನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ"</string>
     <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"ಮುಖ ಅಥವಾ ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್ನು ಬಳಸಲು ಪಾಸ್‌ವರ್ಡ್ ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"ಫಿಂಗರ್ ಪ್ರಿಂಟ್ ಅಥವಾ ಫೇಸ್ ಲಾಕ್ ಬಳಸಲು ಪ್ಯಾಟರ್ನ್ ಸೆಟ್ ಮಾಡಿ"</string>
-    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"ಮುಖ ಅಥವಾ ಫಿಂಗರ್ಪಿಂಟ್ ಅನ್ನು ಬಳಸಲು ಪಿನ್ ಸೆಟ್ ಮಾಡಿ"</string>
+    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"ಮುಖ ಅಥವಾ ಫಿಂಗರ್‌⁠ಪ್ರಿಂ⁠ಟ್ ಬಳಸಲು ಪಿನ್ ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಮರೆತುಹೋಗಿರುವಿರಾ?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"ನಿಮ್ಮ ಪ್ಯಾಟರ್ನ್ ಮರೆತಿದ್ದೀರಾ?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"ನಿಮ್ಮ ಪಿನ್‌ ಅನ್ನು ಮರೆತಿದ್ದೀರಾ?"</string>
@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಮತ್ತು ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಸಂಖ್ಯೆಗಳಂತಹ ವೈಯಕ್ತಿಕ ಡೇಟಾ ಒಳಗೊಂಡಂತೆ ನೀವು ಟೈಪ್ ಮಾಡುವ ಎಲ್ಲ ಪಠ್ಯವನ್ನು ಸಂಗ್ರಹಿಸಲು ಈ ಕಾಗುಣಿತ ಪರೀಕ್ಷಕಕ್ಕೆ ಸಾಧ್ಯವಾಗಬಹುದು. ಇದು <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ಅಪ್ಲಿಕೇಶನ್‌ನಿಂದ ಬರುತ್ತದೆ. ಈ ಕಾಗುಣಿತ ಪರೀಕ್ಷಕವನ್ನು ಬಳಸುವುದೇ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ಭಾಷೆ"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"ಕೀಬೋರ್ಡ್ ಸ್ವಿಚ್ ಕೀಯನ್ನು ತೋರಿಸಿ"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ಇನ್‌ಪುಟ್ ಫೀಲ್ಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿದಾಗ, ನ್ಯಾವಿಗೇಶನ್‌ ಬಾರ್‌ನಲ್ಲಿ ಕೀಬೋರ್ಡ್ ಸ್ವಿಚರ್ ಬಟನ್ ಅನ್ನು ತೋರಿಸಲು ಅನುಮತಿಸಿ"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"ಕೀಬೋರ್ಡ್ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> ಗಾಗಿ ಭಾಷೆ ಮತ್ತು ಆ್ಯಪ್‌ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
@@ -4447,6 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"ಲಾಕ್ ಮಾಡಲಾದ ಬೂಟ್‌ಲೋಡರ್ ಈ ಸಾಧನದಲ್ಲಿ ಅಧಿಕೃತ, ಸಹಿ ಮಾಡಿದ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಮಾತ್ರ ಲೋಡ್ ಆಗುತ್ತದೆ ಎಂದು ಖಚಿತಪಡಿಸುತ್ತದೆ."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"ಅನ್‌ಲಾಕ್ ಮಾಡಲಾದ ಬೂಟ್‌ಲೋಡರ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಂಗಳ ಅನಧಿಕೃತ ಆವೃತ್ತಿಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ಅನುವು ಮಾಡಿಕೊಡುತ್ತದೆ, ಇದು ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಸಮಯದಲ್ಲಿ ಬಳಸಲಾಗುವ ಭದ್ರತಾ ಪರಿಶೀಲನೆಗಳನ್ನು ಬೈಪಾಸ್ ಮಾಡುತ್ತದೆ."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"ಬೂಟ್ ಸ್ಥಿತಿ"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"ಪರಿಶೀಲಿಸಲಾಗಿದೆ"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂಬ ಬೂಟ್ ಸ್ಥಿತಿಯು ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿರುವುದು ಅಧಿಕೃತ ಮತ್ತು ಯಾವುದೇ ಮಾರ್ಪಾಡುಗಳಿಲ್ಲದ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಎಂಬುದನ್ನು ಸೂಚಿಸುತ್ತದೆ, ಇದು ಅದರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಅನಧಿಕೃತ ಬದಲಾವಣೆಗಳು ಆಗದಂತೆ ತಡೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ಸ್ವತಃ ಸಹಿ ಮಾಡಿರುವುದು"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ಸ್ವತಃ ಸಹಿ ಮಾಡಲಾಗಿದೆ ಎಂಬ ಬೂಟ್ ಸ್ಥಿತಿಯು ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಅನ್ನು ಅಧಿಕೃತ ತಯಾರಕರ ಕೀ ಬದಲಿಗೆ ಕಸ್ಟಮ್ ಕೀ ಬಳಸಿಕೊಂಡು ದೃಢೀಕರಿಸಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುತ್ತದೆ. ನೀವು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವ ಕಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್‌ಗಳಲ್ಲಿ ಇದು ಸಾಮಾನ್ಯವಾಗಿ ಕಂಡುಬರುತ್ತದೆ, ಆದರೆ ನಿಮ್ಮ ಅನುಮತಿಯಿಲ್ಲದೆ ಇದು ನಡೆದಿದ್ದರೆ ಸುರಕ್ಷತೆಯ ಅಪಾಯವಿರಬಹುದು."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ ಎಂಬ ಬೂಟ್ ಸ್ಥಿತಿಯು ನಿಮ್ಮ ಸಾಧನದ ಬೂಟ್‌ಲೋಡರ್ ಅನ್‌ಲಾಕ್ ಆಗಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುತ್ತದೆ, ಇದರರ್ಥ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಸರಿಯಾಗಿದೆಯೇ ಅಥವಾ ಇಲ್ಲವೇ ಎಂಬುದನ್ನು ಸುರಕ್ಷಿತ ಹಾರ್ಡ್‌ವೇರ್‌ಗೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ. ಅನ್‌ಲಾಕ್ ಮಾಡಲಾದ ಬೂಟ್‌ಲೋಡರ್, ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಮಾರ್ಪಡಿಸಲು ಅವಕಾಶ ನೀಡುತ್ತದೆ, ಇದರಿಂದ ನಿಮ್ಮ ಡೇಟಾ ಭದ್ರತಾ ಅಪಾಯಗಳಿಗೆ ಹೆಚ್ಚು ಸುಲಭವಾಗಿ ತುತ್ತಾಗಬಹುದು."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ವಿಫಲವಾಗಿದೆ"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ಬೂಟ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ ಎಂಬ ಸ್ಥಿತಿಯು ನಿಮ್ಮ ಸಾಧನದ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಮಾರ್ಪಡಿಸಲಾಗಿದೆ, ದೋಷಪೂರಿತವಾಗಿ ಅಥವಾ ಟ್ಯಾಂಪರ್ ಮಾಡಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುತ್ತದೆ. ನಿಮ್ಮ ಸಾಧನದ ಭದ್ರತೆಗೆ ಧಕ್ಕೆಯಾಗಿದೆ ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದ್ದು, ನಿಮ್ಮ ಡೇಟಾವನ್ನು ರಕ್ಷಿಸುವ ಸಲುವಾಗಿ ಅದು ಸಾಮಾನ್ಯ ರೀತಿಯಲ್ಲಿ ಪ್ರಾರಂಭವಾಗದಿರಬಹುದು."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ಇನ್ನೊಂದು ಸಾಧನದೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ಪರಿಶೀಲಿಸಿದ ಬೂಟ್ ಹ್ಯಾಶ್"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ವಿಶ್ವಾಸಾರ್ಹ ಎರಡನೇ ಸಾಧನವನ್ನು ಬಳಸಿಕೊಂಡು ನಿಮ್ಮ Android ಆವೃತ್ತಿಯು ಅಧಿಕೃತವಾಗಿದೆಯೇ ಎಂದು ನೀವು ಡಬಲ್ ಚೆಕ್ ಮಾಡಬಹುದು."</string>
@@ -4676,39 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ಈ ಸಾಧನ ಅಥವಾ ಕನೆಕ್ಟ್ ಮಾಡಿದ ಶೇಖರಣಾ ವಾಲ್ಯೂಮ್‌ಗಳಲ್ಲಿ ಎಲ್ಲಾ ಫೈಲ್‌ಗಳನ್ನು ಓದಲು, ಮಾರ್ಪಡಿಸಲು ಮತ್ತು ಅಳಿಸಲು ಈ ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ. ಅನುಮತಿಸಿದರೆ, ಬಳಕೆದಾರರ ಪೂರ್ವಾನುಮತಿ ಇಲ್ಲದೆ ಆ್ಯಪ್‌ಗಳು ಫೈಲ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಬಹುದು."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ಎಲ್ಲಾ ಫೈಲ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಬಹುದು"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್"</string>
-    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರ ಜೊತೆ ಸಂವಹನ ನಡೆಸಲು ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"ಆ್ಯಪ್ ಅನ್ನು ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಆಗಿ ಸೆಟ್ ಮಾಡಿದಾಗ, ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ಅದು ನೋಡಬಹುದು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಬಹುದು."</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"ಇತರ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್‌ಗಳು"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್‌ಗಳು"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಬಳಸಬಹುದಾದ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ ಬಳಿ ಇಲ್ಲ"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರ ಜೊತೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ಅನ್ನು ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಆಗಿ ಸೆಟ್ ಮಾಡಿದಾಗ, ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ಅದು ನೋಡಬಹುದು ಮತ್ತು ಅದರ ಜೊತೆ ಸಂವಹನ ನಡೆಸಬಹುದು."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ಅನುಮತಿಗಳಲ್ಲಿ ನೀವು &lt;strong&gt;ಯಾವಾಗಲೂ ಅನುಮತಿಸಿ&lt;/strong&gt; ಎಂಬುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಇಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ. ನೀವು &lt;strong&gt;ಈ ಬಾರಿ ಮಾತ್ರ&lt;/strong&gt; ಎಂಬುದಾಗಿ ಅನುಮತಿಸಿದ ಅಥವಾ ಅನುಮತಿಸದ ಆ್ಯಪ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ."</string>
-    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"ಈ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೀವು ಆ್ಯಪ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿದಾಗ, <xliff:g id="ID_2">%1$s</xliff:g> ಗೆ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ಗಳ ಜೊತೆ ಇತರ ವಿಧಾನಗಳಲ್ಲಿ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಆಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"ನೀವು ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್‌ಗೆ ಅನುಮತಿಸದಿದ್ದರೂ ಸಹ, <xliff:g id="ID_2">%1$s</xliff:g> ಗೆ ಇತರ ರೀತಿಯಲ್ಲಿ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ನೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಈಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
-    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಆ್ಯಪ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ"</string>
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"ನೀವು ಈ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಆ್ಯಪ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿದರೂ ಸಹ, <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ಗೆ ಇತರ ರೀತಿಯಲ್ಲಿ ಕನೆಕ್ಟ್ ಆಗಿರುವ ಆ್ಯಪ್‌ಗಳ ಜೊತೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ಗೆ ಆಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"ಯಾವುದೇ ಆ್ಯಪ್‌ಗಾಗಿ ನೀವು &lt;strong&gt;ಪ್ರತಿ ಬಾರಿ ಕೇಳಿ&lt;/strong&gt; ಅಥವಾ &lt;strong&gt;ಅನುಮತಿಸಬೇಡಿ&lt;/strong&gt; ಎಂಬುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿದರೂ, ಆ ಆ್ಯಪ್ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ಗೆ ಇತರ ರೀತಿಯಲ್ಲಿ ಕನೆಕ್ಟ್ ಆಗಿದ್ದರೆ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ಗೆ ಆ ಆ್ಯಪ್ ಜೊತೆ ಸಂವಹನ ನಡೆಸಲು ಆಗಲೂ ಅದಕ್ಕೆ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ನೀವು ಅನುಮತಿಸಿರುವ ಆ್ಯಪ್‌ಗಳು"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"ಯಾವುದೇ ಆ್ಯಪ್ ಜೊತೆ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಬಳಸಲು ನೀವು ಇನ್ನೂ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ಗೆ ಅನುಮತಿಸಿಲ್ಲ"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಆಗಿ ನೀವು ಸೆಟ್ ಮಾಡಿರುವ ಆ್ಯಪ್ ಮಾತ್ರ ಸ್ಕ್ರೀನ್ ಆಟೊಮೇಷನ್ ಅನ್ನು ಬಳಸಬಲ್ಲದು."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ಆ್ಯಪ್ ಅನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"ಆ್ಯಪ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ಯಾವಾಗಲೂ ಅನುಮತಿಸಲಾಗಿದೆ"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಬಳಸಲು <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ಅನ್ನು ನಿಮ್ಮ ಅಸಿಸ್ಟೆಂಟ್ ಆಗಿ ಸೆಟ್ ಮಾಡಿ"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಆಗಿದ್ದಾಗ ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಅನ್ವಯಿಸುತ್ತವೆ"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ಅಸಿಸ್ಟೆಂಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ಪ್ರತಿ ಬಾರಿ ಕೇಳಿ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ಯಾವಾಗಲೂ ಅನುಮತಿಸಿ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ಅನುಮತಿಸಬೇಡಿ"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ನೀವು ಅನುಮತಿಸಿರುವ ಆ್ಯಪ್‌ಗಳು"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ಅನುಮತಿಸಿಲ್ಲ"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಆಗಿ ನೀವು ಸೆಟ್ ಮಾಡಿರುವ ಆ್ಯಪ್ ಮಾತ್ರ ಸ್ಕ್ರೀನ್ ಆಟೊಮೇಷನ್ ಅನ್ನು ಬಳಸಬಲ್ಲದು."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ಆ್ಯಪ್ ಅನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ಅಸಿಸ್ಟೆಂಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"ಆ್ಯಪ್ ಪಟ್ಟಿಯನ್ನು ತೆರವುಗೊಳಿಸಿ"</string>
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ಯಾವಾಗಲೂ ಅನುಮತಿಸಲಾಗಿದೆ"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ಅನ್ನು ಸ್ವಯಂಚಾಲಿತಗೊಳಿಸಲಾಗುತ್ತಿದೆ"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ಸಹಾಯ ಮಾಡುವುದಕ್ಕೆ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ಗೆ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ನ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಸಂವಹನ ನಡೆಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"ನೀವು ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್‌ಗಾಗಿ ಅನುಮತಿಸದಿದ್ದರೂ ಸಹ, ಇತರ ವಿಧಾನಗಳಲ್ಲಿ <xliff:g id="ID_2">%2$s</xliff:g> ಜೊತೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಈಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 ಆ್ಯಪ್ ಅನ್ನು ಅನುಮತಿಸಲಾಗಿದೆ}one{# ಆ್ಯಪ್‌ಗಳನ್ನು ಅನುಮತಿಸಲಾಗಿದೆ}other{# ಆ್ಯಪ್‌ಗಳನ್ನು ಅನುಮತಿಸಲಾಗಿದೆ}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ನಲ್ಲಿ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಅನ್ನು ಬಳಸುವುದು"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ನ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರ ಜೊತೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ಗೆ ಅನುಮತಿಸಿ."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"ನೀವು &lt;strong&gt;ಪ್ರತಿ ಬಾರಿ ಕೇಳಿ&lt;/strong&gt; ಅಥವಾ &lt;strong&gt;ಅನುಮತಿಸಬೇಡಿ&lt;/strong&gt; ಎಂಬುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿದರೂ ಸಹ, ಈ ಆ್ಯಪ್ ಇತರ ರೀತಿಯಲ್ಲಿ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ಗೆ ಕನೆಕ್ಟ್ ಆಗಿದ್ದರೆ ಅದರ ಜೊತೆ ಸಂವಹನ ನಡೆಸಲು <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ಗೆ ಆಗಲೂ ಸಾಧ್ಯವಾಗಬಹುದು."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 ಆ್ಯಪ್ ಅನ್ನು ಯಾವಾಗಲೂ ಅನುಮತಿಸಲಾಗಿದೆ}one{# ಆ್ಯಪ್‌ಗಳನ್ನು ಯಾವಾಗಲೂ ಅನುಮತಿಸಲಾಗಿದೆ}other{# ಆ್ಯಪ್‌ಗಳನ್ನು ಯಾವಾಗಲೂ ಅನುಮತಿಸಲಾಗಿದೆ}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ಆ್ಯಪ್ ಅನ್ನು ಅನುಮತಿಸಲಾಗಿದೆ}one{# ಆ್ಯಪ್‌ಗಳನ್ನು ಅನುಮತಿಸಲಾಗಿದೆ}other{# ಆ್ಯಪ್‌ಗಳನ್ನು ಅನುಮತಿಸಲಾಗಿದೆ}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ಅನುಮತಿಸಲಾಗಿಲ್ಲ"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ಅನುಮತಿಸಲಾಗಿಲ್ಲ"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ಗೆ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಬಳಸಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಮಾತ್ರ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಬಳಸಬಲ್ಲದು"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ಅಸಿಸ್ಟೆಂಟ್ ಅನ್ನು ಬದಲಾಯಿಸಿ"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ ನೀವು ಅನುಮತಿಸಿದ ಆ್ಯಪ್‌ಗಳ ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಈ ಆ್ಯಪ್‌ಗಳಿಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಅನ್ನು ಬಳಸಬಲ್ಲ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳನ್ನು ನೀವು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿಲ್ಲ"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ, <xliff:g id="ID_1">%1$s</xliff:g> ಸ್ಕ್ರೀನ್ ಕಂಟೆಂಟ್ ಅನ್ನು ನೋಡಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ಈ ಆ್ಯಪ್‌ಗಳಿಗೆ ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್}one{# ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್‌ಗಳು}other{# ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್‌ಗಳು}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ಯಾವಾಗಲೂ ಅನುಮತಿಸಲಾದ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳಿಲ್ಲ"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ಯಾವುದೇ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್‌ಗಳಿಲ್ಲ"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"ಯಾವುದೇ ಆ್ಯಪ್ ಅನ್ನು ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಡಿಜಿಟಲ್ ಅಸಿಸ್ಟೆಂಟ್ ಆಗಿ ಸೆಟ್ ಮಾಡಿದಾಗ, ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮಗೆ ನೆರವಾಗುವುದಕ್ಕಾಗಿ ಅದು <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ಅನ್ನು ನೋಡಬಹುದು ಮತ್ತು ಅದರ ಜೊತೆ ಸಂವಹನ ನಡೆಸಬಹುದು."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ಜೊತೆ ಸ್ಕ್ರೀನ್ ಆಟೋಮೇಷನ್ ಅನ್ನು ಬಳಸಬಹುದಾದ ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ ಬಳಿ ಇಲ್ಲ"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ಫುಲ್ ಸ್ಕ್ರೀನ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ಈ ಆ್ಯಪ್‌ನಿಂದ ಫುಲ್-ಸ್ಕ್ರೀನ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ಸಾಧನ ಲಾಕ್ ಆಗಿರುವಾಗ ಫುಲ್ ಸ್ಕ್ರೀನ್ ಅನ್ನು ಆವರಿಸಿಕೊಳ್ಳುವ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ತೋರಿಸಲು ಈ ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ. ಅಲಾರಾಂಗಳು, ಒಳಬರುವ ಕರೆಗಳು ಅಥವಾ ಇತರ ತುರ್ತಿನ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಹೈಲೈಟ್ ಮಾಡಲು ಆ್ಯಪ್‌ಗಳು ಇವುಗಳನ್ನು ಬಳಸಬಹುದು."</string>
@@ -5889,6 +5902,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ಕಾರ್"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ಇತರೆ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ವೀಕ್ಷಿಸಿ"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ನೆಟ್‌ವರ್ಕ್ ಡೌನ್‌ಲೋಡ್ ದರದ ಮಿತಿ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ಇಂಟರ್ನೆಟ್ ಕನೆಕ್ಟಿವಿಟಿಯನ್ನು ಒದಗಿಸುವ ಎಲ್ಲಾ ನೆಟ್‌ವರ್ಕ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸಲಾಗುವ ನೆಟ್‌ವರ್ಕ್ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಪ್ರವೇಶ ದರದ ಮಿತಿಯನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ನೆಟ್‌ವರ್ಕ್ ಡೌನ್‌ಲೋಡ್ ದರದ ಮಿತಿಯನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ"</string>
@@ -6175,13 +6192,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ಹೆಸರು"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ಈಚೆಗೆ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವುದು"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ನೀವು ಈ ಆ್ಯಪ್‌ ಅನ್ನು ನಿರ್ಬಂಧಿಸಿದರೆ, ಇನ್ನು ಮುಂದೆ Android ಮತ್ತು ಇತರ ಆ್ಯಪ್‌ಗಳು ಉದ್ದೇಶಿಸಿದಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸದಿರಬಹುದು. ಈ ಆ್ಯಪ್ ಅನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಪೂರ್ವ-ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವುದರಿಂದ, ನೀವು ಅದನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿನಲ್ಲಿಡಿ. ನಿರ್ಬಂಧಿಸುವ ಮೂಲಕ, ಈ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಆಫ್ ಮಾಡಬಹುದು ಮತ್ತು ಅದನ್ನು ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಮರೆ ಮಾಡಬಹುದು."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ಆ್ಯಪ್ ನಿರ್ಬಂಧಿಸಿ"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ರದ್ದುಮಾಡಿ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ವೆಬ್ ಕಂಟೆಂಟ್ ಫಿಲ್ಟರ್‌ಗಳು"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ವೆಬ್‌ಸೈಟ್ ಫಿಲ್ಟರ್‌ಗಳು, ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಬ್ರೌಸರ್ ಫಿಲ್ಟರ್‌ಗಳು, ಅಶ್ಲೀಲ ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಸೈಟ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಅಶ್ಲೀಲ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಕಂಟೆಂಟ್ ನಿರ್ಬಂಧಗಳು"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ವೆಬ್‌ಸೈಟ್‌ಗಳು"</string>
