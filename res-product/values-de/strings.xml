@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Die Identitätsüberprüfung verhindert unerwünschten Zugriff auf deine Apps. Jetzt für alle Apps mit Entsperrung per Fingerabdruck oder Gesichtserkennung verfügbar."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Die Identitätsüberprüfung verhindert unerwünschten Zugriff auf deine Apps. Jetzt für alle Apps mit Entsperrung per Gesichtserkennung und per Fingerabdruck verfügbar."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Dateiübertragung"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Unbegrenzte mobile Daten"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Unbegrenzte mobile Daten und kostenpflichtige WLAN-Verbindungen"</string>
 </resources>

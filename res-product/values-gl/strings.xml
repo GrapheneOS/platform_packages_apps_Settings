@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"A comprobación de identidade evita que calquera poida acceder ás túas aplicacións. Agora está dispoñible en todas as aplicacións que usen o desbloqueo facial ou dactilar."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"A comprobación de identidade evita que calquera poida acceder ás túas aplicacións. Agora está dispoñible en todas as aplicacións que usen o desbloqueo dactilar ou coa cara."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transferencia de ficheiros"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Datos móbiles sen restricións"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Datos móbiles e wifi de pago por consumo sen restricións"</string>
 </resources>

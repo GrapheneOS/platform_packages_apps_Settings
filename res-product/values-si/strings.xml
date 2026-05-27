@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"අනන්‍යතා පරීක්ෂාව ඔබේ යෙදුම් වෙත අනවශ්‍ය ප්‍රවේශය වළක්වයි. දැන් ඇඟිලි සලකුණු හෝ මුහුණු අගුළු හැරීම භාවිතා කරන ඕනෑම යෙදුමක් සමඟ ලබා ගත හැක."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"අනන්‍යතා පරීක්ෂාව ඔබේ යෙදුම් වෙත අනවශ්‍ය ප්‍රවේශය වළක්වයි. දැන් මුහුණෙන් අගුළු හැරීම සහ ඇඟිලි සලකුණු අගුළු හැරීම භාවිතා කරන ඕනෑම යෙදුමක් සමග ලබා ගත හැක."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ගොනු මාරුව"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"සීමා නොකළ ජංගම දත්ත"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"සීමා රහිත ජංගම සහ මනුගත Wi-Fi දත්ත"</string>
 </resources>
