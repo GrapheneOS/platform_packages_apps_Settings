@@ -742,7 +742,7 @@
     <string name="content_protection_switch_purpose" translatable="false">Controls whether scanning for deceptive apps is enabled.</string>
     <!-- Enterprise owned security screens end -->
     <!-- Account detail screen begin -->
-    <string name="account_detail_screen_purpose" translatable="false">Allows the user to view and manage the details of a specific account on the device.</string>
+    <string name="account_detail_screen_purpose" translatable="false">Allows the user to view and manage the details of a specific account on the device, including the option to remove it entirely.</string>
     <string name="account_detail_screen_parameter_purpose" translatable="false">The account name.</string>
     <string name="accounts_as_user_type_description" translatable="false">The name of an account on the device.</string>
     <!-- Account detail screen end -->
