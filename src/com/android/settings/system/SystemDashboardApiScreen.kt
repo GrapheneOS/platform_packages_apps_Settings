@@ -15,11 +15,15 @@
  */
 package com.android.settings.system
 
+import android.Manifest.permission.WRITE_SECURE_SETTINGS
+import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
 @ProvidePreferenceScreen(SystemDashboardApiScreen.KEY)
@@ -33,10 +37,46 @@ class SystemDashboardApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q3() }
+
+        preference(
+            key = USE_SEARCH_GESTURE_PRESS_HOLD,
+            type = AnyBoolean,
+            purpose = R.string.search_gesture_press_hold_purpose,
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            get {
+                execute {
+                    val onByDefault: Boolean =
+                        context
+                            .getResources()
+                            .getBoolean(
+                                com.android.internal.R.bool
+                                    .config_searchAllEntrypointsEnabledDefault
+                            )
+                    (Settings.Secure.getInt(
+                        context.getContentResolver(),
+                        Settings.Secure.SEARCH_ALL_ENTRYPOINTS_ENABLED,
+                        if (onByDefault) 1 else 0,
+                    ) == 1)
+                }
+            }
+            set {
+                permissions(WRITE_SECURE_SETTINGS)
+                execute { value ->
+                    Settings.Secure.putInt(
+                        context.getContentResolver(),
+                        Settings.Secure.SEARCH_ALL_ENTRYPOINTS_ENABLED,
+                        if (value) 1 else 0,
+                    )
+                }
+            }
+        }
     }
 
     companion object {
         const val KEY = "api_top_level_system"
+        const val USE_SEARCH_GESTURE_PRESS_HOLD = "search_gesture_press_hold"
     }
 }
 // LINT.ThenChange(SystemDashboardFragment.java)
