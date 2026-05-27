@@ -21,6 +21,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItem
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemResponse
+import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemsResponse
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertThrows
@@ -104,5 +105,36 @@ class DeviceStateItemProviderAggregatorTest {
                 aggregator.aggregate(DeviceStateAppFunctionType.GET_DEVICE_STATE, params, "en-US")
             }
         }
+    }
+
+    @Test
+    fun aggregate_batchGet_combinesResultsFromAllExecutors() = runTest {
+        val batchItem1 = DeviceStateItem(key = "key1", purpose = "purpose1", jsonValue = "value1")
+        val batchItem2 = DeviceStateItem(key = "key2", purpose = "purpose2", jsonValue = "value2")
+        val batchResponse1 = DeviceStateItemsProviderExecutorResult(listOf(batchItem1))
+        val batchResponse2 = DeviceStateItemsProviderExecutorResult(listOf(batchItem2))
+
+        `when`(executor1.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS, params))
+            .thenReturn(batchResponse1)
+        `when`(executor2.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS, params))
+            .thenReturn(batchResponse2)
+        val aggregator = DeviceStateItemProviderAggregator(listOf(executor1, executor2))
+
+        val response =
+            aggregator.aggregate(DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS, params, "en-US")
+                as DeviceStateItemsResponse
+
+        assertThat(response.deviceStateItems).containsExactly(batchItem1, batchItem2)
+    }
+
+    @Test
+    fun aggregate_batchGet_emptyExecutors_returnsEmptyResponse() = runTest {
+        val aggregator = DeviceStateItemProviderAggregator(emptyList())
+
+        val response =
+            aggregator.aggregate(DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS, params, "en-US")
+                as DeviceStateItemsResponse
+
+        assertThat(response.deviceStateItems).isEmpty()
     }
 }

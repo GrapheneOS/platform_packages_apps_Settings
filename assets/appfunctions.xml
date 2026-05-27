@@ -93,4 +93,11 @@
         <schema_version>1</schema_version>
         <enabled_by_default>true</enabled_by_default>
     </appfunction>
+    <appfunction>
+        <function_id>getDeviceStateItems</function_id>
+        <schema_name>getDeviceStateItems</schema_name>
+        <schema_category>device_state</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
 </appfunctions>

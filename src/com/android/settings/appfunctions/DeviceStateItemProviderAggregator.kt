@@ -19,13 +19,14 @@ package com.android.settings.appfunctions
 import android.app.appsearch.GenericDocument
 import com.android.settings.appfunctions.executors.DeviceStateExecutor
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemResponse
+import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateItemsResponse
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 
 /**
- * Aggregates results from multiple [DeviceStateExecutor]s that provide a single
- * [DeviceStateItemResponse].
+ * Aggregates results from multiple [DeviceStateExecutor]s that provide single or multiple
+ * device state items.
  */
 class DeviceStateItemProviderAggregator(private val executors: List<DeviceStateExecutor>) :
     DeviceStateAggregator(executors) {
@@ -33,24 +34,45 @@ class DeviceStateItemProviderAggregator(private val executors: List<DeviceStateE
         appFunctionType: DeviceStateAppFunctionType,
         params: GenericDocument,
         deviceLocale: String,
-    ): DeviceStateItemResponse {
-        val executorResults = coroutineScope {
-            executors
-                .map { executor ->
-                    async {
-                        executor.execute(appFunctionType, params)
-                            as DeviceStateItemProviderExecutorResult
-                    }
+    ): Any {
+        return when (appFunctionType) {
+            DeviceStateAppFunctionType.GET_DEVICE_STATE -> {
+                val executorResults = coroutineScope {
+                    executors
+                        .map { executor ->
+                            async {
+                                executor.execute(appFunctionType, params)
+                                    as DeviceStateItemProviderExecutorResult
+                            }
+                        }
+                        .awaitAll()
                 }
-                .awaitAll()
-        }
 
-        val validResults = executorResults.mapNotNull { it.result }
+                val validResults = executorResults.mapNotNull { it.result }
 
-        return when (validResults.size) {
-            0 -> throw IllegalStateException("No valid executor found for $appFunctionType")
-            1 -> validResults.first()
-            else -> throw IllegalStateException("Multiple executors found for $appFunctionType")
+                when (validResults.size) {
+                    0 -> throw IllegalStateException("No valid executor found for $appFunctionType")
+                    1 -> validResults.first()
+                    else -> throw IllegalStateException("Multiple executors found for $appFunctionType")
+                }
+            }
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS -> {
+                val executorResults = coroutineScope {
+                    executors
+                        .map { executor ->
+                            async {
+                                executor.execute(appFunctionType, params)
+                                    as DeviceStateItemsProviderExecutorResult
+                            }
+                        }
+                        .awaitAll()
+                }
+
+                val allItems = executorResults.flatMap { it.items }
+
+                DeviceStateItemsResponse(deviceStateItems = allItems)
+            }
+            else -> throw IllegalArgumentException("Unsupported app function type: $appFunctionType")
         }
     }
 }

@@ -18,10 +18,13 @@ package com.android.settings.appfunctions.executors
 
 import android.app.Application
 import android.app.appsearch.GenericDocument
+import android.content.Intent
 import android.os.Build
-import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
+import com.android.settings.appfunctions.DeviceStateItemProviderExecutorResult
+import com.android.settings.appfunctions.DeviceStateItemsProviderExecutorResult
+import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
 import com.android.settingslib.graph.PreferenceGetterResponse
 import com.android.settingslib.graph.proto.PreferenceErrorProto
 import com.android.settingslib.graph.proto.PreferenceProto
@@ -30,6 +33,7 @@ import com.android.settingslib.metadata.FixedArrayMap
 import com.android.settingslib.metadata.KeyParameters
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.PreferenceCoordinate
+import com.android.settingslib.metadata.PreferenceScreenMetadata
 import com.android.settingslib.metadata.PreferenceScreenMetadataFactory
 import com.android.settingslib.metadata.PreferenceScreenMetadataParameterizedFactory
 import com.android.settingslib.metadata.PreferenceScreenRegistry
@@ -52,6 +56,7 @@ import org.robolectric.util.ReflectionHelpers
 class CatalystStateGetterExecutorTest {
 
     private lateinit var executor: CatalystStateGetterExecutor
+    private lateinit var mockUnparameterizedFactory: PreferenceScreenMetadataFactory
     private val context = ApplicationProvider.getApplicationContext<Application>()
 
     @Before
@@ -67,7 +72,7 @@ class CatalystStateGetterExecutorTest {
             mock(PreferenceScreenMetadataParameterizedFactory::class.java)
         `when`(mockParameterizedFactory.parametersSchema).thenReturn(parameterizedSchema)
 
-        val mockUnparameterizedFactory = mock(PreferenceScreenMetadataFactory::class.java)
+        mockUnparameterizedFactory = mock(PreferenceScreenMetadataFactory::class.java)
 
         // FixedArrayMap keys must be provided in sorted order
         val testFactories =
@@ -106,7 +111,9 @@ class CatalystStateGetterExecutorTest {
                 .setPropertyDocument("getDeviceStateItemParams", innerDoc)
                 .build()
 
-        val result = executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+                as DeviceStateItemProviderExecutorResult
 
         assertThat(result.result).isNotNull()
         assertThat(result.result?.deviceStateItem?.key).isEqualTo("parameterized_screen/key")
@@ -137,11 +144,62 @@ class CatalystStateGetterExecutorTest {
                 .setPropertyDocument("getDeviceStateItemParams", innerDoc)
                 .build()
 
-        val result = executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+                as DeviceStateItemProviderExecutorResult
 
         assertThat(result.result).isNotNull()
         assertThat(result.result?.deviceStateItem?.key).isEqualTo("unparameterized_screen/key")
         assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("false")
+    }
+
+    @Test
+    fun execute_validParams_batchGet_returnsSuccessResult() = runTest {
+        val proto1 =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setBooleanValue(true).build())
+                .build()
+        val proto2 =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setStringValue("value2").build())
+                .build()
+
+        val coord1 = PreferenceCoordinate("unparameterized_screen", "key1")
+        val coord2 = PreferenceCoordinate("unparameterized_screen", "key2")
+        val response =
+            PreferenceGetterResponse(
+                errors = emptyMap(),
+                preferences = mapOf(coord1 to proto1, coord2 to proto2),
+            )
+        ShadowPreferenceServiceClient.mockGetterResponse = response
+
+        val itemParam1 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id1", "GetDeviceStateItemParams")
+                .setPropertyString("key", "unparameterized_screen/key1")
+                .build()
+        val itemParam2 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id2", "GetDeviceStateItemParams")
+                .setPropertyString("key", "unparameterized_screen/key2")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateItemsParams", itemParam1, itemParam2)
+                .build()
+
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS, params)
+                as DeviceStateItemsProviderExecutorResult
+
+        assertThat(result).isNotNull()
+        assertThat(result.items).hasSize(2)
+
+        val item1 = result.items.find { it.key == "unparameterized_screen/key1" }
+        assertThat(item1).isNotNull()
+        assertThat(item1?.jsonValue).isEqualTo("true")
+
+        val item2 = result.items.find { it.key == "unparameterized_screen/key2" }
+        assertThat(item2).isNotNull()
+        assertThat(item2?.jsonValue).isEqualTo("value2")
     }
 
     @Test
@@ -183,11 +241,17 @@ class CatalystStateGetterExecutorTest {
 
     @Test
     fun execute_protoContainsError_returnsErrorInResult() = runTest {
-        val proto = PreferenceProto.newBuilder().setValue(
-            PreferenceValueProto.newBuilder().setError(
-                PreferenceErrorProto.newBuilder().setError("Preconditions failed").build()
-            )
-        ).build()
+        val proto =
+            PreferenceProto.newBuilder()
+                .setValue(
+                    PreferenceValueProto.newBuilder()
+                        .setError(
+                            PreferenceErrorProto.newBuilder()
+                                .setError("Preconditions failed")
+                                .build()
+                        )
+                )
+                .build()
 
         val coord = PreferenceCoordinate("screen_key", "pref_key")
         val response =
@@ -206,10 +270,13 @@ class CatalystStateGetterExecutorTest {
                 .setPropertyDocument("getDeviceStateItemParams", innerDoc)
                 .build()
 
-        val result = executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+                as DeviceStateItemProviderExecutorResult
 
         assertThat(result.result).isNotNull()
         assertThat(result.result?.deviceStateItem?.key).isEqualTo("screen_key/pref_key")
-        assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("Error: Preconditions failed")
+        assertThat(result.result?.deviceStateItem?.jsonValue)
+            .isEqualTo("Error: Preconditions failed")
     }
 }

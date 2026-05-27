@@ -106,6 +106,43 @@ suspend fun getPreference(
     }
 }
 
+/** Helper method to get multiple preferences value using the SettingsPreferenceServiceClient. */
+suspend fun getPreferences(
+    context: Context,
+    coordinates: List<PreferenceCoordinate>,
+): Map<PreferenceCoordinate, PreferenceDetails?> {
+    Log.d(TAG, "getPreferences started for ${coordinates.size} coordinates")
+    val catalystRequest =
+        PreferenceGetterRequest(coordinates.toTypedArray(), PreferenceGetterFlags.ALL)
+
+    return try {
+        val client = PreferenceServiceClient(context)
+        val response: PreferenceGetterResponse = client.use { it.getPreferences(catalystRequest) }
+
+        coordinates.associateWith { coord ->
+            val preferenceProto: PreferenceProto? = response.preferences[coord]
+            if (preferenceProto == null) {
+                null
+            } else {
+                val result = preferenceProto.toSettingsPreferenceValue()
+                val sensitivityLevelString = getSensitivityLevelString(preferenceProto)
+
+                PreferenceDetails(
+                    settingsPreferenceValue = result.value,
+                    sensitivityLevel = sensitivityLevelString,
+                    isAvailable = preferenceProto.available,
+                    isEnabled = preferenceProto.enabled,
+                    isWriteable = preferenceProto.writable,
+                    hasError = result.hasError
+                )
+            }
+        }
+    } catch (e: Exception) {
+        Log.e(TAG, "Error getting preferences", e)
+        emptyMap()
+    }
+}
+
 private fun getSensitivityLevelString(preferenceProto: PreferenceProto): String {
     val sensitivityLevelString =
         when (preferenceProto.sensitivityLevel) {
