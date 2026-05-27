@@ -111,3 +111,13 @@ flag {
     description: " Show PIN pad UI for setting and confirming a PIN on Desktop devices."
     bug: "402108099"
 }
+
+flag {
+    name: "default_focus_dialog_fingerprint_enroll"
+    namespace: "android_oobe"
+    description: "Enables setting default focus on the primary action button within dialogs shown by FingerprintEnrolll. This is primarily to ensure visibility with focus ring themes and improve keyboard navigation."
+    bug: "505825168"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
