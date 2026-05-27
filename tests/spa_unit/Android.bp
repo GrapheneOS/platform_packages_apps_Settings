@@ -24,7 +24,7 @@ android_test {
     certificate: "platform",
     platform_apis: true,
     test_suites: ["device-tests"],
-
+    defaults: ["modules-utils-extended-mockito-rule-defaults"],
     srcs: [
         "src/**/*.kt",
     ],
@@ -41,10 +41,6 @@ android_test {
         "mockito-target-extended-minus-junit4",
         "truth",
         "androidx.test.espresso.intents",
-    ],
-    jni_libs: [
-        "libdexmakerjvmtiagent",
-        "libstaticjvmtiagent",
     ],
     kotlincflags: [
         "-Xjvm-default=all",
