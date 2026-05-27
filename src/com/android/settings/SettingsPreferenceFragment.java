@@ -34,7 +34,6 @@ import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.WindowInsets;
 import android.widget.Button;
 
 import androidx.annotation.NonNull;
@@ -57,6 +56,7 @@ import com.android.settings.restriction.UserRestrictionBindingHelper;
 import com.android.settings.support.actionbar.HelpResourceProvider;
 import com.android.settings.widget.HighlightablePreferenceGroupAdapter;
 import com.android.settings.widget.LoadingViewController;
+import com.android.settings.widget.SingleFocusScrollLinearLayoutManager;
 import com.android.settingslib.CustomDialogPreferenceCompat;
 import com.android.settingslib.CustomEditTextPreferenceCompat;
 import com.android.settingslib.core.instrumentation.Instrumentable;
@@ -419,7 +419,7 @@ public abstract class SettingsPreferenceFragment extends InstrumentedPreferenceF
 
     @Override
     public RecyclerView.LayoutManager onCreateLayoutManager() {
-        mLayoutManager = new LinearLayoutManager(getContext());
+        mLayoutManager = new SingleFocusScrollLinearLayoutManager(getContext());
         return mLayoutManager;
     }
 
