@@ -81,14 +81,12 @@ public class SettingsBackupHelper extends BackupAgentHelper {
             addHelper(USER_ASPECT_RATIO_BACKUP_HELPER, userAspectRatioBackupHelper);
         }
 
-        if (Flags.threeFingerTapAppLaunch()) {
-            String key = TouchpadThreeFingerTapUtils.getFileToBackup();
-            final TouchpadThreeFingerTapLaunchingAppBackupHelper launchingAppBackupHelper =
-                    new TouchpadThreeFingerTapLaunchingAppBackupHelper(this, key);
-            addHelper(
-                    TOUCHPAD_THREE_FINGER_TAP_LAUNCHING_APP_BACKUP_HELPER,
-                    launchingAppBackupHelper);
-        }
+        String key = TouchpadThreeFingerTapUtils.getFileToBackup();
+        final TouchpadThreeFingerTapLaunchingAppBackupHelper launchingAppBackupHelper =
+                new TouchpadThreeFingerTapLaunchingAppBackupHelper(this, key);
+        addHelper(
+                TOUCHPAD_THREE_FINGER_TAP_LAUNCHING_APP_BACKUP_HELPER,
+                launchingAppBackupHelper);
     }
 
     @Override
