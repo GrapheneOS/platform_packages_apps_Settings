@@ -19,13 +19,17 @@ import android.annotation.MainThread
 import android.app.ActivityManager
 import android.app.ActivityTaskManager
 import android.app.TaskStackListener
+import android.app.supervision.ISupervisionManager
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.os.Handler
 import android.os.Looper
+import android.os.ServiceManager
+import android.util.Log
 import androidx.annotation.VisibleForTesting
+import com.android.settingslib.supervision.SupervisionLog.TAG
 import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Duration.Companion.seconds
 
@@ -104,16 +108,42 @@ class SupervisionSessionController private constructor(private val appContext: C
 
     @MainThread
     fun stopSession(sessionKey: String) {
-        sessions.remove(sessionKey)?.let { handler.removeCallbacks(it.timeoutRunnable) }
+        sessions.remove(sessionKey)?.let {
+            handler.removeCallbacks(it.timeoutRunnable)
+            onSessionExpired(sessionKey)
+        }
         if (sessions.isEmpty()) {
             handler.removeCallbacks(cleanupRunnable)
             handler.postDelayed(cleanupRunnable, CLEANUP_DELAY_MILLIS)
         }
     }
 
+    private fun onSessionExpired(sessionKey: String) {
+        if (sessionKey != SUPERVISION_AUTH_SESSION_KEY) {
+            reapplyRestriction(sessionKey)
+        }
+    }
+
+    private fun reapplyRestriction(sessionKey: String) {
+        Log.i(TAG, "Session expired. Reapplying restriction: $sessionKey")
+        val binder = ServiceManager.getService(Context.SUPERVISION_SERVICE)
+        val supervisionManager = ISupervisionManager.Stub.asInterface(binder)
+        try {
+            supervisionManager?.setUserRestrictionForUser(appContext.userId, sessionKey, true)
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to set user restriction for session $sessionKey", e)
+        }
+    }
+
     @MainThread
     private fun clearAllSessions() {
-        sessions.values.forEach { handler.removeCallbacks(it.timeoutRunnable) }
+        // Note: onSessionExpired results in a separate IPC to SupervisionService per session.
+        // If the number of simultaneous sessions grows, consider adding a batch API to reapply
+        // restrictions.
+        sessions.entries.forEach { (key, session) ->
+            handler.removeCallbacks(session.timeoutRunnable)
+            onSessionExpired(key)
+        }
         sessions.clear()
         unregisterEventAndTaskListeners()
         handler.removeCallbacks(cleanupRunnable)

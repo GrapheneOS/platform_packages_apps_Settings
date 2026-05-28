@@ -17,11 +17,13 @@ package com.android.settings.supervision
 
 import android.app.ActivityManager
 import android.app.role.RoleManager
+import android.app.supervision.ISupervisionManager
 import android.content.BroadcastReceiver
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.os.UserManager
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.supervision.SupervisionSessionController.Companion.SESSION_TIMEOUT_MILLIS
@@ -32,30 +34,40 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.Mockito.never
 import org.mockito.Mockito.`when` as whenever
+import org.mockito.kotlin.any
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
 import org.robolectric.shadows.ShadowLooper
+import org.robolectric.shadows.ShadowServiceManager
 import org.robolectric.shadows.ShadowSystemClock
 
 @RunWith(AndroidJUnit4::class)
 class SupervisionSessionControllerTest {
     private val mockActivityManager = mock<ActivityManager>()
     private val mockRoleManager = mock<RoleManager>()
+    private val mockSupervisionManager = mock<ISupervisionManager>()
     private var mockContext = mock<Context>()
 
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     @Before
     fun setUp() {
+        ShadowServiceManager.addBinderService(
+            Context.SUPERVISION_SERVICE,
+            ISupervisionManager::class.java,
+            mockSupervisionManager,
+        )
         SupervisionSessionController.instance = null
         whenever(mockContext.getSystemService(ActivityManager::class.java))
             .thenReturn(mockActivityManager)
         whenever(mockContext.getSystemService(RoleManager::class.java)).thenReturn(mockRoleManager)
         whenever(mockContext.applicationContext).thenReturn(mockContext)
+        whenever(mockContext.userId).thenReturn(USER_ID)
         mockRoleManager.stub {
             on { getRoleHolders(RoleManager.ROLE_SYSTEM_SUPERVISION) } doReturn
                 listOf(SUPERVISION_PACKAGE_NAME)
@@ -111,6 +123,7 @@ class SupervisionSessionControllerTest {
             ShadowLooper.idleMainLooper()
             assertThat(isSessionActive(SESSION_KEY)).isFalse()
             verify(mockContext).unregisterReceiver(screenOffReceiver)
+            verify(mockSupervisionManager).setUserRestrictionForUser(USER_ID, SESSION_KEY, true)
         }
     }
 
@@ -122,7 +135,24 @@ class SupervisionSessionControllerTest {
             ShadowLooper.idleMainLooper()
 
             assertThat(isSessionActive(SESSION_KEY)).isFalse()
+            verify(mockSupervisionManager).setUserRestrictionForUser(USER_ID, SESSION_KEY, true)
         }
+    }
+
+    @Test
+    fun sessionTimesOut_authSession_doesNotReapplyRestriction() {
+        val authSessionKey = SUPERVISION_AUTH_SESSION_KEY
+        val sessionsRepository = SupervisionSessionController.getInstance(mockContext)
+        assertThat(sessionsRepository.isSessionActive(authSessionKey)).isFalse()
+        sessionsRepository.startSession(TASK_ID, authSessionKey)
+        assertThat(sessionsRepository.isSessionActive(authSessionKey)).isTrue()
+
+        val timeoutMillis = SESSION_TIMEOUT_MILLIS + 1
+        ShadowSystemClock.advanceBy(Duration.ofMillis(timeoutMillis))
+        ShadowLooper.idleMainLooper()
+
+        assertThat(sessionsRepository.isSessionActive(authSessionKey)).isFalse()
+        verify(mockSupervisionManager, never()).setUserRestrictionForUser(any(), any(), any())
     }
 
     private fun withSupervisionSessionsRegistered(action: SupervisionSessionController.() -> Unit) {
@@ -153,10 +183,11 @@ class SupervisionSessionControllerTest {
     }
 
     private companion object {
+        const val USER_ID = 10
         const val TASK_ID = 100
         const val DASHBOARD_TASK_ID = 100
         val SUPERVISION_PACKAGE_NAME = "com.android.supervision"
-        val SESSION_KEY = "session key"
+        val SESSION_KEY = UserManager.DISALLOW_ADD_USER
         val RUNNING_SUPERVISION_TASK_INFO =
             ActivityManager.RecentTaskInfo().apply {
                 taskId = TASK_ID

@@ -53,6 +53,11 @@ class SupervisionRestrictionBypassActivity : FragmentActivity() {
                         restriction,
                         /* enabled= */ false,
                     )
+                    val sessionsRepository =
+                        SupervisionSessionController.getInstance(
+                            this@SupervisionRestrictionBypassActivity
+                        )
+                    sessionsRepository.startSession(taskId, restriction)
                     // By default, DISALLOW_GRANT_ADMIN prevents supervised users from elevating other
                     // users to admin status. However, when DISALLOW_ADD_USER is temporarily lifted to
                     // allow new user creation, both restrictions must be lifted to let the creator
@@ -63,6 +68,7 @@ class SupervisionRestrictionBypassActivity : FragmentActivity() {
                             UserManager.DISALLOW_GRANT_ADMIN,
                             /* enabled= */ false,
                         )
+                        sessionsRepository.startSession(taskId, UserManager.DISALLOW_GRANT_ADMIN)
                     }
                     Log.i(
                         TAG,
@@ -117,6 +123,12 @@ class SupervisionRestrictionBypassActivity : FragmentActivity() {
                     return
                 }
         val confirmIntent = Intent(this, ConfirmSupervisionCredentialsActivity::class.java)
+        if (Flags.enableSupervisionSettingsSessionUpdates()) {
+            confirmIntent.putExtra(
+                ConfirmSupervisionCredentialsActivity.EXTRA_FORCE_CONFIRMATION,
+                true,
+            )
+        }
         confirmCredentialsLauncher.launch(confirmIntent)
     }
 }
