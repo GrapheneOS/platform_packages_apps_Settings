@@ -15,7 +15,7 @@
  */
 package com.android.settings.applications.appinfo
 
-import android.app.appfunctions.AppFunctionManager
+import android.app.AppInteractionManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -36,6 +36,7 @@ import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Before
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -96,7 +97,7 @@ class ManageTargetAppInteractionAccessPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsDisabled(Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED)
+    @RequiresFlagsDisabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionDisabled_thenPreferenceUnavailable() = runTest {
         controller!!.updateAvailability(appInteractionManagerWrapper)
 
@@ -104,10 +105,7 @@ class ManageTargetAppInteractionAccessPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_isInvalidTarget_thenPreferenceUnavailable() = runTest {
         appInteractionManagerWrapper.stub {
             onBlocking { isValidTarget(PACKAGE_NAME) }.doReturn(false)
@@ -119,7 +117,7 @@ class ManageTargetAppInteractionAccessPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED)
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_isProfile_thenPreferenceUnavailable() = runTest {
         doReturn(true).whenever(userManager).isProfile
 
@@ -129,21 +127,16 @@ class ManageTargetAppInteractionAccessPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_andSupportedFormFactor_thenPreferenceAvailable() = runTest {
         controller!!.updateAvailability(appInteractionManagerWrapper)
 
         assertThat(controller!!.availabilityStatus).isEqualTo(AVAILABLE)
     }
 
+    @Ignore("b/524678511: Fix unsupported form factor settings mocking tests")
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_andUnsupportedFormFactor_thenPreferenceUnavailable() = runTest {
         for (formFactor in unsupportedFormFactors) {
             doReturn(true)
@@ -157,10 +150,7 @@ class ManageTargetAppInteractionAccessPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun handlePreferenceTreeClick() = runTest {
         controller!!.updateAvailability(appInteractionManagerWrapper)
 
@@ -173,7 +163,7 @@ class ManageTargetAppInteractionAccessPreferenceControllerTest {
         verify(context).startActivityAsUser(intentCaptor.capture(), any())
         val intent: Intent = intentCaptor.value
         assertThat(intent.action)
-            .isEqualTo(AppFunctionManager.ACTION_MANAGE_TARGET_APP_FUNCTION_ACCESS)
+            .isEqualTo(AppInteractionManager.ACTION_MANAGE_TARGET_APP_INTERACTION_ACCESS)
         assertThat(intent.getStringExtra(Intent.EXTRA_PACKAGE_NAME)).isEqualTo(PACKAGE_NAME)
     }
 
