@@ -191,6 +191,7 @@ import com.android.settings.network.tether.TetherApiScreen
 import com.android.settings.network.tether.TetherScreen
 import com.android.settings.nfc.NfcAndPaymentApiScreen
 import com.android.settings.notification.BubbleNotificationScreen
+import com.android.settings.notification.BubbleNotificationSettingsApiScreen
 import com.android.settings.notification.BundlePreferenceApiScreen
 import com.android.settings.notification.ConfigureNotificationSettingsApiScreen
 import com.android.settings.notification.IntelligenceBundlePreferenceApiScreen
@@ -199,6 +200,7 @@ import com.android.settings.notification.PoliteNotificationsApiScreen
 import com.android.settings.notification.SoundApiScreen
 import com.android.settings.notification.SoundScreen
 import com.android.settings.notification.SpatialAudioApiScreen
+import com.android.settings.notification.app.AppBubbleNotificationSettingsApiScreen
 import com.android.settings.notification.app.AppNotificationSettingsApiScreen
 import com.android.settings.notification.app.ConversationListApiScreen
 import com.android.settings.notification.history.NotificationHistoryApiScreen
@@ -536,6 +538,11 @@ private fun getCatalystScreenConfigs() =
             screenKey = ConversationListApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = AppBubbleNotificationSettingsApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
         PerScreenCatalystConfig(enabled = true, screenKey = DateTimeSettingsScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DeviceAdminApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = TrustAgentApiScreen.KEY),
@@ -587,6 +594,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = BubbleNotificationScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = BubbleNotificationSettingsApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
         PerScreenCatalystConfig(

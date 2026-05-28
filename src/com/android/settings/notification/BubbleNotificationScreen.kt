@@ -27,14 +27,14 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
 @ProvidePreferenceScreen(BubbleNotificationScreen.KEY)
@@ -56,7 +56,9 @@ open class BubbleNotificationScreen :
         get() = R.string.bubbles_app_toggle_title
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
-        preferenceHierarchy(context) { +BubbleNotificationScreenPreference(this@BubbleNotificationScreen) }
+        preferenceHierarchy(context) {
+            +BubbleNotificationScreenPreference(this@BubbleNotificationScreen)
+        }
 
     override fun fragmentClass(): Class<out Fragment>? = BubbleNotificationSettings::class.java
 
@@ -78,28 +80,32 @@ open class BubbleNotificationScreen :
         )
     }
 
-    override val availabilityDescription = "The device must support bubbles and must not be a low-ram device."
+    override val availabilityDescription =
+        "The device must support bubbles and must not be a low-ram device."
 
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean = BubbleHelper.isSupportedByDevice(context)
 
-    class BubbleNotificationScreenPreference(
-        private val screenMetadata : BubbleNotificationScreen
-    ) : PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider, PersistentPreference<String> {
-        override val key : String
+    class BubbleNotificationScreenPreference(private val screenMetadata: BubbleNotificationScreen) :
+        PreferenceMetadata,
+        PreferenceSummaryProvider,
+        PreferenceAvailabilityProvider,
+        PersistentPreference<String> {
+        override val key: String
             get() = "notification_bubbles_preference"
 
-        override val purpose : Int
+        override val purpose: Int
             get() = screenMetadata.purpose
 
         override fun tags(context: Context) = arrayOf(METADATA_IN_UI)
 
         override val indexable = false
 
-        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
+        override fun isEnabled(context: Context): Boolean = screenMetadata.isEnabled(context)
 
-        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
+        override fun getSummary(context: Context): CharSequence? =
+            screenMetadata.getSummary(context)
 
         override val supportsWrite: Boolean
             get() = false
@@ -112,7 +118,7 @@ open class BubbleNotificationScreen :
 
         override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
 
-        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
+        override fun isAvailable(context: Context): Boolean = screenMetadata.isAvailable(context)
     }
 
     override val sensitivityLevel
@@ -123,4 +129,5 @@ open class BubbleNotificationScreen :
     }
 }
 // LINT.ThenChange(BubbleNotificationSettings.java,
-//                 BubbleSummaryNotificationPreferenceController.java)
+//                 BubbleSummaryNotificationPreferenceController.java,
+//                 BubbleNotificationSettingsApiScreen.kt)

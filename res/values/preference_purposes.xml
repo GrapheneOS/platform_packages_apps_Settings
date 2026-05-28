@@ -381,6 +381,10 @@
     <string name="screen_resolution_purpose" translatable="false">Which level of screen resolution to use; high or full resolution; to balance clarity with battery life and performance.</string>
     <string name="notification_access_purpose" translatable="false">Allows users to grant or deny specific applications the permission to read, reply to, and control notifications, providing them with special access to the system\'s notification stream.</string>
     <string name="notification_bubbles_purpose" translatable="false">Allows users to enable or disable notification bubbles, which let some conversations appear as floating icons on top of other apps.</string>
+    <string name="notification_bubbles_preference_purpose" translatable="false">Allows users to enable or disable notification bubbles, which let some conversations appear as floating icons on top of other apps.</string>
+    <string name="notification_bubbles_app_purpose" translatable="false">Allows users to specify whether notifications from a specific app should always bubble, never bubble, or selectively bubble (assuming the app supports bubbles).</string>
+    <string name="notification_bubbles_app_preference_purpose" translatable="false">Whether notifications from a specific app should always bubble, never bubble, or selectively bubble.</string>
+    <string name="notification_bubbles_app_preference_description" translatable="false">The preference options for bubbles.</string>
     <string name="battery_header_purpose" translatable="false">Displays the current battery level as a percentage</string>
     <string name="percentage_category_purpose" translatable="false">percentage_category</string>
     <string name="power_usage_summary_category_purpose" translatable="false">power_usage_summary_category</string>
