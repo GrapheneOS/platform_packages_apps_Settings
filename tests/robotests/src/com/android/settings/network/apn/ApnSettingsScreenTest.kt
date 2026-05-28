@@ -77,7 +77,8 @@ class ApnSettingsScreenTest {
             on { createForSubscriptionId(subId) } doReturn mockTelephonyManager
         }
         CarrierConfigCache.setTestInstance(context, mockCarrierConfigCache)
-        preferenceScreenCreator = createScreen(Bundle().apply { putSubId(ApnSettings.SUB_ID, subId) })
+        preferenceScreenCreator =
+            createScreen(Bundle().apply { putSubId(ApnSettings.SUB_ID, subId) })
     }
 
     @After
@@ -86,9 +87,13 @@ class ApnSettingsScreenTest {
     }
 
     private fun setCatalystUseKeyParameters(value: Boolean) {
-        CatalystFlagProviderFactory.setProvider(object : CatalystFlagProvider {
-            override fun catalystUseKeyParameters() = value
-        })
+        CatalystFlagProviderFactory.setProvider(
+            object : CatalystFlagProvider {
+                override fun catalystUseKeyParameters() = value
+
+                override fun settingsCatalystInfraUpdate26q4() = false
+            }
+        )
     }
 
     @Test
@@ -174,9 +179,7 @@ class ApnSettingsScreenTest {
     }
 
     @Test
-    @DisableFlags(
-        Flags.FLAG_CATALYST_USE_STRING_BUNDLE
-    )
+    @DisableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
     fun subId_flagFalse_validInt_parsedCorrectly() {
         setCatalystUseKeyParameters(false)
         val args = Bundle().apply { putSubId(ApnSettings.SUB_ID, subId) }

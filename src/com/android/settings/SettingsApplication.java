@@ -91,6 +91,11 @@ public class SettingsApplication extends Application {
                             return com.android.settingslib.catalyst.flags.Flags.catalystUseKeyParameters() ||
                                     Flags.catalystMigration26q2();
                         }
+                        @Override
+                        public boolean settingsCatalystInfraUpdate26q4() {
+                            return com.android.settingslib.catalyst.flags.Flags
+                                    .settingsCatalystInfraUpdate26q4();
+                        }
                     }
             );
             PreferenceScreenRegistry.INSTANCE.setApiContextGenerator(SettingsApiContext::new);
