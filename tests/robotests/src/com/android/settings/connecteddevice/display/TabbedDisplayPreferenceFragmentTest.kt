@@ -436,7 +436,7 @@ class TabbedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
         val hint = fragment.view?.findViewById<View>(R.id.topology_hint)!!
 
         val nextFocus = topologyView.focusSearch(hint, direction)
-        assertThat(nextFocus).isEqualTo(settingsActivity.window?.decorView)
+        assertThat(nextFocus).isEqualTo(settingsActivity.findViewById(R.id.action_bar))
     }
 
     @Test
