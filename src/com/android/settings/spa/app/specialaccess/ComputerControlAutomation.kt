@@ -23,6 +23,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.os.UserHandle
+import android.os.UserManager
 import android.provider.Settings
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -197,7 +198,9 @@ internal fun AssistantLinkedRequirementFooter() {
                 tag = "URL",
                 linkInteractionListener = {
                     val intent = Intent(Settings.ACTION_VOICE_INPUT_SETTINGS)
-                    context.startActivity(intent)
+                    val userManager = context.getSystemService(UserManager::class.java)
+                    val parentUser = userManager?.getProfileParent(context.user) ?: context.user
+                    context.startActivityAsUser(intent, parentUser)
                 },
             )
         )
@@ -271,7 +274,9 @@ internal fun AssistantRequirementCard(appLabel: String, modifier: Modifier = Mod
         Button(
             onClick = {
                 val intent = Intent(Settings.ACTION_VOICE_INPUT_SETTINGS)
-                context.startActivity(intent)
+                val userManager = context.getSystemService(UserManager::class.java)
+                val parentUser = userManager?.getProfileParent(context.user) ?: context.user
+                context.startActivityAsUser(intent, parentUser)
             },
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(SettingsRadius.large3),
