@@ -116,9 +116,23 @@ open class SupervisionManageAllAppsScreen :
                     fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
                         fragmentViewModel.sortedApps.collect { apps ->
                             val sortOption = fragmentViewModel.sortOption.value
+
+                            val currentPreferences =
+                                (0 until group.preferenceCount)
+                                    .map { group.getPreference(it) }
+                                    .associateBy { it.key }
+
+                            val updatedPackageNames = apps.map { it.packageName }.toSet()
+
+                            // Remove preferences that are no longer in the list
+                            currentPreferences.forEach { (key, pref) ->
+                                if (key !in updatedPackageNames) {
+                                    group.removePreference(pref)
+                                }
+                            }
                             apps.forEachIndexed { index, app ->
                                 val pref =
-                                    group.findPreference<AppLimitPreference>(app.packageName)
+                                    currentPreferences[app.packageName] as? AppLimitPreference
                                         ?: AppLimitPreference(context).apply {
                                             key = app.packageName
                                             setOnPreferenceClickListener(
@@ -200,10 +214,11 @@ open class SupervisionManageAllAppsScreen :
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             +SupervisionManageAllAppsSortSpinnerPreference { fragmentViewModel } order 1
+            +SupervisionManageAllAppsFilterSpinnerPreference { fragmentViewModel } order 2
             +UntitledPreferenceCategoryMetadata(
                 INSTALLED_APPS_GROUP,
                 R.string.supervision_manage_all_apps_purpose,
-            ) order 2
+            ) order 3
         }
 
     override fun onPreferenceClick(preference: Preference): Boolean {

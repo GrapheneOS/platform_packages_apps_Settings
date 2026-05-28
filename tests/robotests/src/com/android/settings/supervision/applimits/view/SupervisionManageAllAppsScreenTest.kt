@@ -101,7 +101,7 @@ class SupervisionManageAllAppsScreenTest {
             packageName = "com.app.c",
             installationTime = Instant.ofEpochMilli(2000L),
             policy =
-                PackageUsagePolicy.Builder("com.app.c", PackageUsagePolicy.TYPE_ALLOWED).build(),
+                PackageUsagePolicy.Builder("com.app.c", PackageUsagePolicy.TYPE_BLOCKED).build(),
             isSystemApp = false,
         )
 
@@ -270,6 +270,26 @@ class SupervisionManageAllAppsScreenTest {
                 .format(Instant.ofEpochMilli(1000L))
 
         assertThat(preference.summary).isEqualTo(expectedDate)
+    }
+
+    @Test
+    fun onCreate_filterOptionBlocked_showsOnlyBlockedApps() {
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        fragmentViewModel.setFilterOption(ManageAllAppsViewModel.FilterOption.BLOCKED)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
+        assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App C")
     }
 
     @Test

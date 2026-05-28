@@ -17,6 +17,7 @@
 package com.android.settings.supervision.applimits.viewmodel
 
 import android.app.supervision.PackageUsagePolicy
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
@@ -30,6 +31,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -50,6 +52,31 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
         ),
     }
 
+    enum class FilterOption(
+        val position: Int,
+        val filterFunction: (List<AppItemData>) -> List<AppItemData>,
+    ) {
+        ALL(0, { apps -> apps }) {
+            override fun getLabel(context: Context, count: Int): String {
+                return context.getString(R.string.supervision_manage_all_apps_filter_all_apps)
+            }
+        },
+        BLOCKED(
+            1,
+            { apps -> apps.filter { it.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED } },
+        ) {
+            override fun getLabel(context: Context, count: Int): String {
+                return context.getString(
+                    R.string.supervision_manage_all_apps_filter_by_blocked,
+                    count,
+                )
+            }
+        };
+
+        abstract fun getLabel(context: Context, count: Int): String
+
+    }
+
     /** List of installed apps on the device. */
     private val _installedApps = MutableStateFlow<List<AppItemData>>(emptyList())
     val installedApps: StateFlow<List<AppItemData>> = _installedApps.asStateFlow()
@@ -57,16 +84,28 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
     private val _sortOption = MutableStateFlow(SortOption.NAME)
     val sortOption: StateFlow<SortOption> = _sortOption.asStateFlow()
 
+    private val _filterOption = MutableStateFlow(FilterOption.ALL)
+    val filterOption: StateFlow<FilterOption> = _filterOption.asStateFlow()
+
     val sortedApps: StateFlow<List<AppItemData>> =
-        combine(_installedApps, _sortOption) { apps, sortOption ->
-                apps.sortedWith(sortOption.comparator)
+        combine(_installedApps, _sortOption, _filterOption) { apps, sortOption, filterOption ->
+                filterOption.filterFunction(apps).sortedWith(sortOption.comparator)
             }
             .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    val blockedAppsCount: StateFlow<Int> =
+        _installedApps
+            .map { apps -> apps.count { it.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED } }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, 0)
 
     var selectedPackageName: String? = null
 
     fun setSortOption(option: SortOption) {
         _sortOption.value = option
+    }
+
+    fun setFilterOption(option: FilterOption) {
+        _filterOption.value = option
     }
 
     init {
