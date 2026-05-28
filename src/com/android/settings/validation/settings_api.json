@@ -4634,6 +4634,24 @@
       }
     },
     {
+      "screenKey": "smart_auto_rotate_pref_screen",
+      "prefKey": "auto_rotate",
+      "type": "AnyBoolean",
+      "purpose": "Whether automatic screen rotation is enabled.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "sound_work_screen",
       "prefKey": "work_use_personal_sounds",
       "type": "AnyBoolean",
