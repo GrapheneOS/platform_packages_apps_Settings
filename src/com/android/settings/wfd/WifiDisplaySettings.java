@@ -299,13 +299,7 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
         preferenceScreen.removeAll();
 
         // Add all known remote display routes.
-        final int routeCount = mRouter.getRouteCount();
-        for (int i = 0; i < routeCount; i++) {
-            MediaRouter.RouteInfo route = mRouter.getRouteAt(i);
-            if (route.matchesTypes(MediaRouter.ROUTE_TYPE_REMOTE_DISPLAY)) {
-                preferenceScreen.addPreference(createRoutePreference(route));
-            }
-        }
+        addMediaRoutePreferences(getPrefContext(), mRouter, preferenceScreen);
 
         // Additional features for wifi display routes.
         if (mWifiDisplayStatus != null
@@ -328,6 +322,35 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
         if (SettingsThemeHelper.isExpressiveTheme(requireContext())) {
             updateZeroState(requireContext(), preferenceScreen);
         }
+    }
+
+    @VisibleForTesting
+    void addMediaRoutePreferences(Context context, MediaRouter router,
+            PreferenceScreen preferenceScreen) {
+        String shareCastPackage = context.getResources().getString(
+                com.android.internal.R.string.config_shareCastPackage);
+        String shareCastRouteId = context.getResources().getString(
+                com.android.internal.R.string.config_shareCastRouteId);
+
+        final int routeCount = router.getRouteCount();
+        for (int i = 0; i < routeCount; i++) {
+            MediaRouter.RouteInfo route = router.getRouteAt(i);
+            if (route.matchesTypes(MediaRouter.ROUTE_TYPE_REMOTE_DISPLAY)
+                    && !isShareCastRoute(route, shareCastPackage, shareCastRouteId)) {
+                preferenceScreen.addPreference(createRoutePreference(route));
+            }
+        }
+    }
+
+    private boolean isShareCastRoute(MediaRouter.RouteInfo route, String shareCastPackage,
+            String shareCastRouteId) {
+        String routeInfoId = route.getRouteId();
+        if (TextUtils.isEmpty(routeInfoId) || TextUtils.isEmpty(shareCastPackage)
+                || TextUtils.isEmpty(shareCastRouteId)) {
+            return false;
+        }
+        return routeInfoId.startsWith(shareCastPackage)
+                && routeInfoId.indexOf(shareCastRouteId, shareCastPackage.length()) >= 0;
     }
 
     private RoutePreference createRoutePreference(MediaRouter.RouteInfo route) {
