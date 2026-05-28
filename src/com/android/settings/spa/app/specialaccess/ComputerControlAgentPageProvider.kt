@@ -280,7 +280,7 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
     }
 
     /** Gets the route prefix to this page. */
-    fun getAppInfoRoutePrefix() = PAGE_NAME
+    fun getAppInfoRoutePrefix() = COMPUTER_CONTROL_APP_INFO_PAGE
 
     @Composable
     fun navigator(app: ApplicationInfo) =
