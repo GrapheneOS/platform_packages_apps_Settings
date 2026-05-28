@@ -34,6 +34,7 @@ import android.app.admin.EnforcingAdmin;
 import android.app.admin.PolicyEnforcementInfo;
 import android.app.admin.SystemAuthority;
 import android.app.settings.SettingsEnums;
+import android.app.supervision.flags.Flags;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -1619,6 +1620,44 @@ public class UserSettings extends SettingsPreferenceFragment
         return isVisible;
     }
 
+    /**
+     * Helper to configure restriction or disabled state on a restricted preference based on the
+     * session updates flag.
+     */
+    private void configureRestrictedPreference(
+            RestrictedPreference preference,
+            String restriction,
+            EnforcingAdmin legacyAdmin) {
+        if (Flags.enableSupervisionSettingsSessionUpdates()) {
+            // It's necessary for a restricted preference's associated restriction to be
+            // made available to RestrictedPreferenceHelper in order to apply the correct
+            // Preference behavior when there is more than one reason the restriction is
+            // enforced.
+            preference.setUserRestriction(restriction);
+        } else {
+            preference.setDisabledByAdmin(legacyAdmin);
+        }
+    }
+
+    /**
+     * Helper to configure restriction or disabled state on a restricted preference based on the
+     * session updates flag.
+     */
+    private void configureRestrictedPreference(
+            RestrictedPreference preference,
+            String restriction,
+            EnforcedAdmin legacyAdmin) {
+        if (Flags.enableSupervisionSettingsSessionUpdates()) {
+            // It's necessary for a restricted preference's associated restriction to be
+            // made available to RestrictedPreferenceHelper in order to apply the correct
+            // Preference behavior when there is more than one reason the restriction is
+            // enforced.
+            preference.setUserRestriction(restriction);
+        } else {
+            preference.setDisabledByAdmin(legacyAdmin);
+        }
+    }
+
     private void applyAddGuestUserRestrictions() {
         if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
             if (!mUserCaps.mDisallowAddUser) {
@@ -1627,19 +1666,20 @@ public class UserSettings extends SettingsPreferenceFragment
             }
             // A restriction can be enforced by the system or an admin.
             if (mUserCaps.mDisallowAddUserRestrictionEnforcementInfo.isOnlyEnforcedBySystem()) {
-                mAddGuest.setDisabledByAdmin(
+                configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
                         mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
                                 .getMostImportantEnforcingAdmin());
                 mAddGuest.setSummary(getPrefContext().getString(
                         R.string.add_user_summary_action_restricted));
             } else {
-                mAddGuest.setDisabledByAdmin(
+                configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
                         mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
                                 .getMostImportantEnforcingAdmin());
             }
         } else {
             if (mUserCaps.mDisallowAddUserSetByAdmin) {
-                mAddGuest.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
+                configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
+                        mUserCaps.mEnforcedAdmin);
             } else if (mUserCaps.mDisallowAddUser) {
                 final List<UserManager.EnforcingUser> enforcingUsers =
                         mUserManager.getUserRestrictionSources(UserManager.DISALLOW_ADD_USER,
@@ -1648,8 +1688,9 @@ public class UserSettings extends SettingsPreferenceFragment
                     final UserManager.EnforcingUser enforcingUser = enforcingUsers.get(0);
                     final int restrictionSource = enforcingUser.getUserRestrictionSource();
                     if (restrictionSource == UserManager.RESTRICTION_SOURCE_SYSTEM) {
-                        mAddGuest.setDisabledByAdmin(new EnforcingAdmin("android",
-                                new SystemAuthority("system"), UserHandle.CURRENT));
+                        configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
+                                new EnforcingAdmin("android", new SystemAuthority("system"),
+                                        UserHandle.CURRENT));
                         mAddGuest.setSummary(getPrefContext().getString(
                                 R.string.add_user_summary_action_restricted));
                     } else {
@@ -1700,11 +1741,11 @@ public class UserSettings extends SettingsPreferenceFragment
                 // If disallow add user restriction is set, it can either be enforced by an admin
                 // or the system. If it's enforced by an admin, show the admin disabled UI.
                 if (mUserCaps.mDisallowAddUserSetByAdmin) {
-                    addUser.setDisabledByAdmin(
+                    configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
                             mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
                                     .getMostImportantEnforcingAdmin());
                 } else {
-                    addUser.setDisabledByAdmin(
+                    configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
                             mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
                                     .getMostImportantEnforcingAdmin());
                     addUser.setSummary(context.getString(
@@ -1730,12 +1771,13 @@ public class UserSettings extends SettingsPreferenceFragment
                     addUser.setSummary(null);
                 }
                 if (addUser.isEnabled()) {
-                    addUser.setDisabledByAdmin(
+                    configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
                             mUserCaps.mDisallowAddUser ? mUserCaps.mEnforcedAdmin : null);
                 }
             } else if (mUserCaps.mDisallowAddUserSetByAdmin) {
                 addUser.setVisible(true);
-                addUser.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
+                configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
+                        mUserCaps.mEnforcedAdmin);
             } else if (mUserCaps.mDisallowAddUser) {
                 final List<UserManager.EnforcingUser> enforcingUsers =
                         mUserManager.getUserRestrictionSources(UserManager.DISALLOW_ADD_USER,
@@ -1745,7 +1787,7 @@ public class UserSettings extends SettingsPreferenceFragment
                     final int restrictionSource = enforcingUser.getUserRestrictionSource();
                     if (restrictionSource == UserManager.RESTRICTION_SOURCE_SYSTEM) {
                         addUser.setVisible(true);
-                        addUser.setDisabledByAdmin(
+                        configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
                                 new EnforcingAdmin("android", new SystemAuthority("system"),
                                         UserHandle.CURRENT));
                         addUser.setSummary(context.getString(

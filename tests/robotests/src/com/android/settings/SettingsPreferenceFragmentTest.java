@@ -19,6 +19,7 @@ package com.android.settings;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
@@ -27,8 +28,10 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.Activity;
 import android.app.WindowConfiguration;
 import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.view.LayoutInflater;
@@ -46,6 +49,8 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.widget.WorkOnlyCategory;
+import com.android.settingslib.RestrictedPreference;
+import com.android.settingslib.RestrictedPreferenceHelper;
 
 import org.junit.After;
 import org.junit.Before;
@@ -310,6 +315,134 @@ public class SettingsPreferenceFragmentTest {
                 null /* savedInstanceState */);
 
         assertThat(recyclerView.getPaddingBottom()).isEqualTo(0);
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_shouldSetUserRestriction() {
+        final String prefKey = "test_restricted_pref";
+        final String restriction = "test_restriction_key";
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, prefKey);
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, restriction);
+
+        RestrictedPreference mockPreference = mock(RestrictedPreference.class);
+        RestrictedPreferenceHelper mockHelper = mock(RestrictedPreferenceHelper.class);
+        when(mockPreference.getRestrictedPreferenceHelper()).thenReturn(mockHelper);
+
+        doReturn(mockPreference).when(mFragment).findPreference(prefKey);
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_OK, data);
+
+        verify(mockHelper).setUserRestriction(restriction);
+        verify(mockPreference).performClick();
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_resultCanceled_shouldNotSetUserRestrictionOrClick() {
+        final String prefKey = "test_restricted_pref";
+        final String restriction = "test_restriction_key";
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, prefKey);
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, restriction);
+
+        RestrictedPreference mockPreference = mock(RestrictedPreference.class);
+        RestrictedPreferenceHelper mockHelper = mock(RestrictedPreferenceHelper.class);
+        when(mockPreference.getRestrictedPreferenceHelper()).thenReturn(mockHelper);
+
+        doReturn(mockPreference).when(mFragment).findPreference(prefKey);
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_CANCELED, data);
+
+        verify(mockHelper, never()).setUserRestriction(anyString());
+        verify(mockPreference, never()).performClick();
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_nullData_shouldNotCrash() {
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_OK, null /* data */);
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_prefNotFound_shouldNotCrash() {
+        final String prefKey = "non_existent_pref";
+        final String restriction = "test_restriction_key";
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, prefKey);
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, restriction);
+
+        doReturn(null).when(mFragment).findPreference(prefKey);
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_OK, data);
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_notRestrictedPreference_shouldNotCrashOrClick() {
+        final String prefKey = "normal_pref";
+        final String restriction = "test_restriction_key";
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, prefKey);
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, restriction);
+
+        Preference normalPreference = mock(Preference.class);
+        doReturn(normalPreference).when(mFragment).findPreference(prefKey);
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_OK, data);
+
+        verify(normalPreference, never()).performClick();
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_emptyPrefKey_shouldNotCrash() {
+        final String restriction = "test_restriction_key";
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, "");
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, restriction);
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_OK, data);
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_emptyRestriction_shouldNotCrash() {
+        final String prefKey = "test_restricted_pref";
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, prefKey);
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, "");
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_OK, data);
+    }
+
+    @Test
+    public void onActivityResult_hasSupervisionRestriction_nullHelper_shouldStillClick() {
+        final String prefKey = "test_restricted_pref";
+        final String restriction = "test_restriction_key";
+        final int requestCode = RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION;
+
+        Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, prefKey);
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, restriction);
+
+        RestrictedPreference mockPreference = mock(RestrictedPreference.class);
+        when(mockPreference.getRestrictedPreferenceHelper()).thenReturn(null);
+
+        doReturn(mockPreference).when(mFragment).findPreference(prefKey);
+
+        mFragment.onActivityResult(requestCode, Activity.RESULT_OK, data);
+
+        verify(mockPreference).performClick();
     }
 
     public static class TestFragment extends SettingsPreferenceFragment {
