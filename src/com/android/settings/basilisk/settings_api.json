@@ -1565,7 +1565,7 @@
   "preferences": [
     {
       "screenKey": "advanced_power_usage_detail",
-      "key": "background_usage_allowability_switch",
+      "prefKey": "background_usage_allowability_switch",
       "type": "AnyBoolean",
       "purpose": "Controls whether the app is allowed to perform background work. Apps with this toggle disabled may not work as expected. Notifications may be delayed.",
       "parameters": [
@@ -1590,7 +1590,7 @@
     },
     {
       "screenKey": "advanced_power_usage_detail",
-      "key": "battery_usage_background_time",
+      "prefKey": "battery_usage_background_time",
       "type": "TimeDuration",
       "purpose": "Seconds the app spent active in background since the last full charge",
       "parameters": [
@@ -1610,7 +1610,7 @@
     },
     {
       "screenKey": "advanced_power_usage_detail",
-      "key": "battery_usage_percentage",
+      "prefKey": "battery_usage_percentage",
       "type": "IntInRange:0:100:1",
       "purpose": "Percentage of battery used by an app",
       "parameters": [
@@ -1630,7 +1630,7 @@
     },
     {
       "screenKey": "advanced_power_usage_detail",
-      "key": "battery_usage_screen_time",
+      "prefKey": "battery_usage_screen_time",
       "type": "TimeDuration",
       "purpose": "Seconds the app has been used on screen since the last full charge",
       "parameters": [
@@ -1650,7 +1650,7 @@
     },
     {
       "screenKey": "api_adaptive_connectivity",
-      "key": "adaptive_connectivity_mobile_network_enabled",
+      "prefKey": "adaptive_connectivity_mobile_network_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to automatically select the best network connection to extend battery life.",
       "parameters": [],
@@ -1666,7 +1666,7 @@
     },
     {
       "screenKey": "api_adaptive_connectivity",
-      "key": "adaptive_connectivity_wifi_enabled",
+      "prefKey": "adaptive_connectivity_wifi_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to automatically switch to the mobile network when the Wi-Fi connection is poor or unavailable.",
       "parameters": [],
@@ -1682,7 +1682,7 @@
     },
     {
       "screenKey": "api_app_data_usage_screen",
-      "key": "app_background_data_switch",
+      "prefKey": "app_background_data_switch",
       "type": "AnyBoolean",
       "purpose": "Whether the app can use mobile data in the background",
       "parameters": [
@@ -1705,7 +1705,7 @@
     },
     {
       "screenKey": "api_app_data_usage_screen",
-      "key": "app_unrestricted_mobile_data_usage_switch",
+      "prefKey": "app_unrestricted_mobile_data_usage_switch",
       "type": "AnyBoolean",
       "purpose": "Whether the app can use mobile data without restrictions when Data Saver is on",
       "parameters": [
@@ -1732,7 +1732,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "key": "app_size",
+      "prefKey": "app_size",
       "type": "AnyInt",
       "purpose": "The size of the application's core code and executable files).",
       "parameters": [
@@ -1752,7 +1752,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "key": "cache_size",
+      "prefKey": "cache_size",
       "type": "AnyInt",
       "purpose": "The size of the temporary cache files created by the application.",
       "parameters": [
@@ -1772,7 +1772,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "key": "data_size",
+      "prefKey": "data_size",
       "type": "AnyInt",
       "purpose": "The size of the user data and settings stored by the application.",
       "parameters": [
@@ -1792,7 +1792,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "key": "total_size",
+      "prefKey": "total_size",
       "type": "AnyInt",
       "purpose": "The total storage space consumed by the application (including code, data, and cache).",
       "parameters": [
@@ -1812,7 +1812,7 @@
     },
     {
       "screenKey": "api_auto_brightness_entry",
-      "key": "auto_brightness_entry_preference",
+      "prefKey": "auto_brightness_entry_preference",
       "type": "AnyBoolean",
       "purpose": "Whether or not Adaptive brightness is enabled",
       "parameters": [],
@@ -1834,7 +1834,7 @@
     },
     {
       "screenKey": "api_battery_usage_summary",
-      "key": "screen_on_time_since_last_full_charge",
+      "prefKey": "screen_on_time_since_last_full_charge",
       "type": "TimeDuration",
       "purpose": "Total seconds any app has been active on screen since the last full charge",
       "parameters": [],
@@ -1849,7 +1849,7 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "key": "data_limit_summary",
+      "prefKey": "data_limit_summary",
       "type": "AnyString",
       "purpose": "Summary of the current data limit.",
       "parameters": [
@@ -1871,7 +1871,7 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "key": "data_limit_switch",
+      "prefKey": "data_limit_switch",
       "type": "AnyBoolean",
       "purpose": "Whether to enable mobile data usage limits.",
       "parameters": [
@@ -1898,7 +1898,7 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "key": "data_warning_limit",
+      "prefKey": "data_warning_limit",
       "type": "AnyString",
       "purpose": "Summary of the current data warning limit.",
       "parameters": [
@@ -1920,7 +1920,7 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "key": "data_warning_switch",
+      "prefKey": "data_warning_switch",
       "type": "AnyBoolean",
       "purpose": "Whether to enable mobile data usage warnings when approaching the set limit.",
       "parameters": [
@@ -1947,7 +1947,7 @@
     },
     {
       "screenKey": "api_bluetooth_switchbar_screen",
-      "key": "bluetooth_auto_on_settings_toggle",
+      "prefKey": "bluetooth_auto_on_settings_toggle",
       "type": "AnyBoolean",
       "purpose": "Whether Bluetooth will turn on automatically the next day.",
       "parameters": [],
@@ -1967,7 +1967,7 @@
     },
     {
       "screenKey": "api_color_mode_settings",
-      "key": "color_mode",
+      "prefKey": "color_mode",
       "type": "GeneratedType:color_mode_options_purpose",
       "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
       "parameters": [],
@@ -1987,7 +1987,7 @@
     },
     {
       "screenKey": "api_configure_network_settings",
-      "key": "wifi_allow_wep_networks",
+      "prefKey": "wifi_allow_wep_networks",
       "type": "AnyBoolean",
       "purpose": "Allows the device to connect to legacy Wi-Fi networks using the insecure WEP security protocol.",
       "parameters": [],
@@ -2014,7 +2014,7 @@
     },
     {
       "screenKey": "api_configure_network_settings",
-      "key": "wifi_notify_open_networks",
+      "prefKey": "wifi_notify_open_networks",
       "type": "AnyBoolean",
       "purpose": "Whether or not to show a notification when a high-quality public Wi-Fi network is available.",
       "parameters": [],
@@ -2033,7 +2033,7 @@
     },
     {
       "screenKey": "api_connection_preferences",
-      "key": "uwb_settings",
+      "prefKey": "uwb_settings",
       "type": "AnyBoolean",
       "purpose": "Controls the device's ability to perform position ranging through UWB technology.",
       "parameters": [],
@@ -2058,7 +2058,7 @@
     },
     {
       "screenKey": "api_daltonizer_preference",
-      "key": "daltonizer_mode_selector",
+      "prefKey": "daltonizer_mode_selector",
       "type": "CustomEnum:com.android.settings.accessibility.colorcorrection.ui.DaltonizerMode",
       "purpose": "Allows users to set color correction mode, selecting from Deuteranomaly, Protanomaly, Tritanomaly, or Grayscale",
       "parameters": [],
@@ -2080,7 +2080,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "key": "dark_theme_end_time",
+      "prefKey": "dark_theme_end_time",
       "type": "TimeOfDay",
       "purpose": "The time when dark theme is scheduled to turn off",
       "parameters": [],
@@ -2105,7 +2105,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "key": "dark_theme_mode_selector",
+      "prefKey": "dark_theme_mode_selector",
       "type": "CustomEnum:com.android.settings.display.darkmode.DarkThemeMode",
       "purpose": "The dark theme mode, either standard (for explicitly supported apps) or expanded (applying to most apps)",
       "parameters": [],
@@ -2123,7 +2123,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "key": "dark_theme_start_time",
+      "prefKey": "dark_theme_start_time",
       "type": "TimeOfDay",
       "purpose": "The time when dark theme is scheduled to turn on",
       "parameters": [],
@@ -2148,7 +2148,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "24_hour",
+      "prefKey": "24_hour",
       "type": "GeneratedType:time_format_type_description",
       "purpose": "Sets the time display format.",
       "parameters": [],
@@ -2166,7 +2166,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "auto_time",
+      "prefKey": "auto_time",
       "type": "AnyBoolean",
       "purpose": "Controls the user's ability to automatically set the date and time based on network and wireless signals.",
       "parameters": [],
@@ -2186,7 +2186,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "auto_zone",
+      "prefKey": "auto_zone",
       "type": "AnyBoolean",
       "purpose": "Controls the user's ability to automatically set the time zone based on network and wireless signals.",
       "parameters": [],
@@ -2206,7 +2206,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "date",
+      "prefKey": "date",
       "type": "Date",
       "purpose": "Allows users to get and manually set the current date.",
       "parameters": [],
@@ -2228,7 +2228,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "location_time_zone_detection",
+      "prefKey": "location_time_zone_detection",
       "type": "AnyBoolean",
       "purpose": "Whether to use location for time zone detection.",
       "parameters": [],
@@ -2253,7 +2253,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "time",
+      "prefKey": "time",
       "type": "TimeOfDay",
       "purpose": "Allows users to get and manually set the current time.",
       "parameters": [],
@@ -2275,7 +2275,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "time_zone_change_notifications",
+      "prefKey": "time_zone_change_notifications",
       "type": "AnyBoolean",
       "purpose": "Whether to receive a notification when the time zone automatically updates",
       "parameters": [],
@@ -2299,7 +2299,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "time_zone_offset_change_footer",
+      "prefKey": "time_zone_offset_change_footer",
       "type": "Date",
       "purpose": "The date of the next scheduled time zone offset transition for the current time zone.",
       "parameters": [],
@@ -2314,7 +2314,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "time_zone_offset_change_notification",
+      "prefKey": "time_zone_offset_change_notification",
       "type": "AnyBoolean",
       "purpose": "Whether to receive a notification when the time zone offset automatically updates",
       "parameters": [],
@@ -2338,7 +2338,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "key": "timezone",
+      "prefKey": "timezone",
       "type": "GeneratedType:time_zone_type_description",
       "purpose": "Allows users to manually set the time zone.",
       "parameters": [],
@@ -2361,7 +2361,7 @@
     },
     {
       "screenKey": "api_device_model",
-      "key": "manufactured_year",
+      "prefKey": "manufactured_year",
       "type": "Year",
       "purpose": "The year the device was manufactured.",
       "parameters": [],
@@ -2374,7 +2374,7 @@
     },
     {
       "screenKey": "api_device_model",
-      "key": "serial_number",
+      "prefKey": "serial_number",
       "type": "AnyString",
       "purpose": "The unique serial number of the device.",
       "parameters": [],
@@ -2389,7 +2389,7 @@
     },
     {
       "screenKey": "api_display_settings_screen",
-      "key": "brightness",
+      "prefKey": "brightness",
       "type": "IntInRange:0:100:1",
       "purpose": "The brightness level of the device screen",
       "parameters": [],
@@ -2413,7 +2413,7 @@
     },
     {
       "screenKey": "api_double_tap_power_screen",
-      "key": "gesture_double_power_tap_app",
+      "prefKey": "gesture_double_power_tap_app",
       "type": "CustomEnum:com.android.settings.gestures.PowerButtonLaunchApp",
       "purpose": "The action to be performed when using the double-press shortcut",
       "parameters": [],
@@ -2439,7 +2439,7 @@
     },
     {
       "screenKey": "api_installed_app_detail_settings_screen",
-      "key": "unused_apps_switch",
+      "prefKey": "unused_apps_switch",
       "type": "AnyBoolean",
       "purpose": "If enabled, will remove permissions, delete temporary files, stop notifications, and archive the app if it is unused for an extended period of time.",
       "parameters": [
@@ -2469,7 +2469,7 @@
     },
     {
       "screenKey": "api_language_and_region_settings",
-      "key": "default_system_language_preference",
+      "prefKey": "default_system_language_preference",
       "type": "GeneratedType:default_system_language_description",
       "purpose": "The primary language used by the device, apps, and websites.",
       "parameters": [],
@@ -2485,7 +2485,7 @@
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
-      "key": "auto_data_switch",
+      "prefKey": "auto_data_switch",
       "type": "AnyBoolean",
       "purpose": "If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.",
       "parameters": [
@@ -2512,7 +2512,7 @@
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
-      "key": "button_roaming_key",
+      "prefKey": "button_roaming_key",
       "type": "AnyBoolean",
       "purpose": "If enabled, allows the device to connect to data services when roaming outside your primary network area.",
       "parameters": [
@@ -2541,7 +2541,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "key": "build_number",
+      "prefKey": "build_number",
       "type": "AnyString",
       "purpose": "The Android build number currently running on the device.",
       "parameters": [],
@@ -2554,7 +2554,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "key": "device_name",
+      "prefKey": "device_name",
       "type": "AnyString",
       "purpose": "The current name of the device. Used for identification across services like Bluetooth and Wi-Fi Direct.",
       "parameters": [],
@@ -2583,7 +2583,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "key": "uptime",
+      "prefKey": "uptime",
       "type": "AnyString",
       "purpose": "How long the device has been running since the last reboot.",
       "parameters": [],
@@ -2596,7 +2596,7 @@
     },
     {
       "screenKey": "api_nfc_and_payment_screen",
-      "key": "require_device_unlock_for_nfc",
+      "prefKey": "require_device_unlock_for_nfc",
       "type": "AnyBoolean",
       "purpose": "Require device to be unlocked to use NFC",
       "parameters": [],
@@ -2620,7 +2620,7 @@
     },
     {
       "screenKey": "api_nfc_and_payment_screen",
-      "key": "use_nfc",
+      "prefKey": "use_nfc",
       "type": "AnyBoolean",
       "purpose": "Enable or disable NFC (Near Field Communication)",
       "parameters": [],
@@ -2642,7 +2642,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "key": "night_display_activated",
+      "prefKey": "night_display_activated",
       "type": "AnyBoolean",
       "purpose": "Whether the Night Light feature is enabled. Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
       "parameters": [],
@@ -2664,7 +2664,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "key": "night_display_auto_mode",
+      "prefKey": "night_display_auto_mode",
       "type": "CustomEnum:com.android.settings.display.NightDisplayAutoMode",
       "purpose": "Allows users to manage the automatic activation of the Night Light feature based on sunset and sunrise or a custom schedule. The Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
       "parameters": [],
@@ -2689,7 +2689,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "key": "night_display_end_time",
+      "prefKey": "night_display_end_time",
       "type": "TimeOfDay",
       "purpose": "Allows users to set the end time for the automatic deactivation of the Night Light feature.",
       "parameters": [],
@@ -2713,7 +2713,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "key": "night_display_start_time",
+      "prefKey": "night_display_start_time",
       "type": "TimeOfDay",
       "purpose": "Allows users to set the start time for the automatic activation of the Night Light feature.",
       "parameters": [],
@@ -2737,7 +2737,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "key": "night_display_temperature",
+      "prefKey": "night_display_temperature",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows users to adjust the intensity of the night light feature as a percentage. The higher the intensity, the warmer the screen colors will be.",
       "parameters": [],
@@ -2761,7 +2761,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "key": "battery_level",
+      "prefKey": "battery_level",
       "type": "IntInRange:0:100:1",
       "purpose": "The current battery level percentage.",
       "parameters": [],
@@ -2776,7 +2776,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "key": "battery_status",
+      "prefKey": "battery_status",
       "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.BatteryStatusType",
       "purpose": "The general state of the battery, such as whether it is charging, discharging, full, etc.",
       "parameters": [],
@@ -2791,7 +2791,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "key": "expected_remaining_time",
+      "prefKey": "expected_remaining_time",
       "type": "TimeDuration",
       "purpose": "The predicted amount of time the device will stay powered on based on current usage.",
       "parameters": [],
@@ -2807,7 +2807,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "key": "plugged_status",
+      "prefKey": "plugged_status",
       "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.PluggedStatusType",
       "purpose": "The power source type the battery is plugged into, such as a usb charger, wireless charger etc.",
       "parameters": [],
@@ -2823,7 +2823,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "key": "time_until_done_charging",
+      "prefKey": "time_until_done_charging",
       "type": "TimeDuration",
       "purpose": "The estimated remaining time duration until the battery reaches a done charging state.",
       "parameters": [],
@@ -2839,7 +2839,7 @@
     },
     {
       "screenKey": "api_screensaver",
-      "key": "low_light_mode",
+      "prefKey": "low_light_mode",
       "type": "AnyBoolean",
       "purpose": "Low light mode dims the screen brightness and filters blue light to reduce eye strain in low-light environments.",
       "parameters": [],
@@ -2859,7 +2859,7 @@
     },
     {
       "screenKey": "api_screensaver",
-      "key": "when_to_start",
+      "prefKey": "when_to_start",
       "type": "WhenToDream",
       "purpose": "Controls when the screensaver (Dream) is activated, such as while charging, while docked, while upright and charging, or never.",
       "parameters": [],
@@ -2879,7 +2879,7 @@
     },
     {
       "screenKey": "api_sound_screen",
-      "key": "vibrate_icon",
+      "prefKey": "vibrate_icon",
       "type": "AnyBoolean",
       "purpose": "Controls whether a vibration indicator icon appears in the status bar when the device is set to vibrate.",
       "parameters": [],
@@ -2899,7 +2899,7 @@
     },
     {
       "screenKey": "api_tether_settings",
-      "key": "enable_ethernet_tethering",
+      "prefKey": "enable_ethernet_tethering",
       "type": "AnyBoolean",
       "purpose": "Whether or not Ethernet tethering is enabled",
       "parameters": [],
@@ -2917,7 +2917,7 @@
     },
     {
       "screenKey": "api_tether_settings",
-      "key": "usb_tether_settings",
+      "prefKey": "usb_tether_settings",
       "type": "AnyBoolean",
       "purpose": "Whether or not USB tethering is enabled",
       "parameters": [],
@@ -2935,7 +2935,7 @@
     },
     {
       "screenKey": "app_notifications",
-      "key": "notification_dot",
+      "prefKey": "notification_dot",
       "type": "AnyBoolean",
       "purpose": "Controls whether a dot will be shown over the app icon in the home screen if the app has posted notifications.",
       "parameters": [
@@ -2962,7 +2962,7 @@
     },
     {
       "screenKey": "app_notifications",
-      "key": "permission_toggle",
+      "prefKey": "permission_toggle",
       "type": "AnyBoolean",
       "purpose": "Controls whether the app is allowed to post notifications.",
       "parameters": [
@@ -2989,7 +2989,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "key": "battery_info_cycle_count",
+      "prefKey": "battery_info_cycle_count",
       "type": "AnyInt",
       "purpose": "Displays the battery charge cycle count.",
       "parameters": [],
@@ -3004,7 +3004,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "key": "battery_info_first_use_date",
+      "prefKey": "battery_info_first_use_date",
       "type": "Date",
       "purpose": "Displays the date the battery was first used.",
       "parameters": [],
@@ -3019,7 +3019,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "key": "battery_info_manufacture_date",
+      "prefKey": "battery_info_manufacture_date",
       "type": "Date",
       "purpose": "Displays the date the battery was manufactured.",
       "parameters": [],
@@ -3034,7 +3034,7 @@
     },
     {
       "screenKey": "color_contrast_screen",
-      "key": "color_contrast_selector",
+      "prefKey": "color_contrast_selector",
       "type": "CustomEnum:com.android.settings.display.ContrastLevelApiWithRes",
       "purpose": "The contrast level of UI elements on the screen",
       "parameters": [],
@@ -3050,7 +3050,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "key": "notification_assistant",
+      "prefKey": "notification_assistant",
       "type": "AnyBoolean",
       "purpose": "Whether to use a notification assistant to enhance notifications.",
       "parameters": [],
@@ -3070,7 +3070,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "key": "notification_badging",
+      "prefKey": "notification_badging",
       "type": "AnyBoolean",
       "purpose": "Whether to show a dot on app icons when they have notifications.",
       "parameters": [],
@@ -3090,7 +3090,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "key": "show_snooze_options",
+      "prefKey": "show_snooze_options",
       "type": "AnyBoolean",
       "purpose": "Whether to allow snoozing notifications.",
       "parameters": [],
@@ -3106,7 +3106,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "key": "silent_icons",
+      "prefKey": "silent_icons",
       "type": "AnyBoolean",
       "purpose": "Whether to hide silent notifications in the status bar.",
       "parameters": [],
@@ -3126,7 +3126,7 @@
     },
     {
       "screenKey": "content_protection_preference_subpage",
-      "key": "content_protection_preference_user_consent_switch",
+      "prefKey": "content_protection_preference_user_consent_switch",
       "type": "AnyBoolean",
       "purpose": "Controls whether scanning for deceptive apps is enabled.",
       "parameters": [],
@@ -3151,7 +3151,7 @@
     },
     {
       "screenKey": "double_tap_screen",
-      "key": "gesture_double_tap_screen",
+      "prefKey": "gesture_double_tap_screen",
       "type": "AnyBoolean",
       "purpose": "Whether the 'double tap to wake' feature is enabled. When enabled, this allows waking the display to check notifications and other information by double-tapping the screen while it is off",
       "parameters": [],
@@ -3173,7 +3173,7 @@
     },
     {
       "screenKey": "double_twist_gesture_screen",
-      "key": "gesture_double_twist",
+      "prefKey": "gesture_double_twist",
       "type": "AnyBoolean",
       "purpose": "Enables the gesture to switch cameras when in the camera app by twisting the device twice",
       "parameters": [],
@@ -3196,7 +3196,7 @@
     },
     {
       "screenKey": "gesture_navigation_settings_page",
-      "key": "assistant_gesture_corner_swipe",
+      "prefKey": "assistant_gesture_corner_swipe",
       "type": "AnyBoolean",
       "purpose": "Whether to enable swipe up to invoke assistant.",
       "parameters": [],
@@ -3214,7 +3214,7 @@
     },
     {
       "screenKey": "gesture_navigation_settings_page",
-      "key": "gesture_left_back_sensitivity",
+      "prefKey": "gesture_left_back_sensitivity",
       "type": "IntInRange:0:2:1",
       "purpose": "Back sensitivity level of the left edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and value 2 has the highest sensitivity level.",
       "parameters": [],
@@ -3232,7 +3232,7 @@
     },
     {
       "screenKey": "gesture_navigation_settings_page",
-      "key": "gesture_right_back_sensitivity",
+      "prefKey": "gesture_right_back_sensitivity",
       "type": "IntInRange:0:2:1",
       "purpose": "Back sensitivity level of the right edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and 2 has the highest sensitivity level.",
       "parameters": [],
@@ -3250,7 +3250,7 @@
     },
     {
       "screenKey": "gesture_swipe_down_fingerprint_screen",
-      "key": "gesture_swipe_down_fingerprint",
+      "prefKey": "gesture_swipe_down_fingerprint",
       "type": "AnyBoolean",
       "purpose": "Enables the gesture of swiping down on the fingerprint sensor to open the notification panel",
       "parameters": [],
@@ -3272,7 +3272,7 @@
     },
     {
       "screenKey": "hdr_brightness_detail",
-      "key": "hdr_brightness_boost_level",
+      "prefKey": "hdr_brightness_boost_level",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows the user to control the High Dynamic Range (HDR) brightness intensity as a percentage to make HDR images and videos dimmer or brighter.",
       "parameters": [],
@@ -3296,7 +3296,7 @@
     },
     {
       "screenKey": "hdr_brightness_detail",
-      "key": "hdr_brightness_enabled",
+      "prefKey": "hdr_brightness_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows the user to enable High Dynamic Range (HDR) images and videos.",
       "parameters": [],
@@ -3318,7 +3318,7 @@
     },
     {
       "screenKey": "hearing_device_control",
-      "key": "ambient_volume",
+      "prefKey": "ambient_volume",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows the user to view or adjust the current ambient volume level of the hearing device.",
       "parameters": [
@@ -3351,7 +3351,7 @@
     },
     {
       "screenKey": "hearing_device_control",
-      "key": "preset",
+      "prefKey": "preset",
       "type": "HearingDevicePreset",
       "purpose": "Allows the user to view or change the active preset program (e.g. Restaurant, Outdoors) currently running on the hearing device.",
       "parameters": [
@@ -3385,7 +3385,7 @@
     },
     {
       "screenKey": "key_app_language_picker_page",
-      "key": "app_language_picker_preference",
+      "prefKey": "app_language_picker_preference",
       "type": "GeneratedType:app_locale_picker_description",
       "purpose": "Set the language for the selected app",
       "parameters": [
@@ -3412,7 +3412,7 @@
     },
     {
       "screenKey": "key_system_region_picker_page",
-      "key": "default_system_language_region_preference",
+      "prefKey": "default_system_language_region_preference",
       "type": "SystemRegionCountryCode",
       "purpose": "The geographical region used by the system to determine regional formatting for dates, times, and measurements.",
       "parameters": [],
@@ -3428,7 +3428,7 @@
     },
     {
       "screenKey": "keyboard_settings_screen",
-      "key": "ime_switcher_button_in_navbar_enabled",
+      "prefKey": "ime_switcher_button_in_navbar_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows users to show or hide the input method switcher button in the navigation bar.",
       "parameters": [],
@@ -3444,7 +3444,7 @@
     },
     {
       "screenKey": "long_press_power_pref_screen",
-      "key": "gesture_power_menu_long_press_category",
+      "prefKey": "gesture_power_menu_long_press_category",
       "type": "CustomEnum:com.android.settings.gestures.LongPressPowerActions",
       "purpose": "Allows users to configure the action performed when the power button is long pressed, such as launching the Assistant or opening the Power Menu",
       "parameters": [],
@@ -3464,7 +3464,7 @@
     },
     {
       "screenKey": "long_press_power_pref_screen",
-      "key": "gesture_power_menu_long_press_for_assist_sensitivity",
+      "prefKey": "gesture_power_menu_long_press_for_assist_sensitivity",
       "type": "LongPressButtonTime",
       "purpose": "Sets the duration the power button must be held to trigger the assigned long-press action.",
       "parameters": [],
@@ -3488,7 +3488,7 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "key": "content_capture",
+      "prefKey": "content_capture",
       "type": "AnyBoolean",
       "purpose": "Whether apps can use on-device intelligence to personalize experiences.",
       "parameters": [],
@@ -3510,7 +3510,7 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "key": "privacy_camera_extensions_fallback",
+      "prefKey": "privacy_camera_extensions_fallback",
       "type": "AnyBoolean",
       "purpose": "Whether software fallback is allowed for camera extensions.",
       "parameters": [],
@@ -3526,7 +3526,7 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "key": "privacy_media_controls_lockscreen",
+      "prefKey": "privacy_media_controls_lockscreen",
       "type": "AnyBoolean",
       "purpose": "Whether media controls are shown on the lock screen.",
       "parameters": [],
@@ -3542,7 +3542,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "key": "mouse_keys_acceleration_slider",
+      "prefKey": "mouse_keys_acceleration_slider",
       "type": "IntInRange:0:10:1",
       "purpose": "Controls the acceleration of the mouse pointer when moved using the physical keyboard.",
       "parameters": [],
@@ -3564,7 +3564,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "key": "mouse_keys_main_switch",
+      "prefKey": "mouse_keys_main_switch",
       "type": "AnyBoolean",
       "purpose": "Controls whether the mouse keys feature is enabled, allowing the mouse pointer to be moved using the physical keyboard.",
       "parameters": [],
@@ -3586,7 +3586,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "key": "mouse_keys_max_speed_slider",
+      "prefKey": "mouse_keys_max_speed_slider",
       "type": "IntInRange:1:10:1",
       "purpose": "Controls the maximum speed of the mouse pointer when moved using the physical keyboard.",
       "parameters": [],
@@ -3608,7 +3608,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "key": "mouse_keys_shortcut_preference",
+      "prefKey": "mouse_keys_shortcut_preference",
       "type": "AnyBoolean",
       "purpose": "Controls whether the accessibility shortcut is enabled for quickly toggling the mouse keys feature.",
       "parameters": [],
@@ -3630,7 +3630,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "key": "mouse_keys_use_primary_key_preference",
+      "prefKey": "mouse_keys_use_primary_key_preference",
       "type": "AnyBoolean",
       "purpose": "Controls whether the primary keys (letters and numbers) on the physical keyboard can be used to control the mouse pointer.",
       "parameters": [],
@@ -3652,7 +3652,7 @@
     },
     {
       "screenKey": "notification_cooldown_screen",
-      "key": "polite_notification_global_pref",
+      "prefKey": "polite_notification_global_pref",
       "type": "AnyBoolean",
       "purpose": "Enable the notification cooldown feature to reduce the volume of successive notifications",
       "parameters": [],
@@ -3670,7 +3670,7 @@
     },
     {
       "screenKey": "notification_history_screen",
-      "key": "notification_history",
+      "prefKey": "notification_history",
       "type": "AnyBoolean",
       "purpose": "Whether notifications will appear in Notification History. Turning it on will only affect future notifications; turning it off will also clear the history.",
       "parameters": [],
@@ -3686,7 +3686,7 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "key": "gesture_one_handed_mode_enabled_main_switch",
+      "prefKey": "gesture_one_handed_mode_enabled_main_switch",
       "type": "AnyBoolean",
       "purpose": "Toggles the one-handed system gesture which pulls down the top half of the screen",
       "parameters": [],
@@ -3706,7 +3706,7 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "key": "gesture_one_handed_mode_swipe_down",
+      "prefKey": "gesture_one_handed_mode_swipe_down",
       "type": "CustomEnum:com.android.settings.gestures.OneHandedApiScreen.SwipeDownState",
       "purpose": "Sets the behavior for swiping down, whether to move the screen down or to show notifications",
       "parameters": [],
@@ -3726,7 +3726,7 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "key": "one_handed_shortcuts_preference",
+      "prefKey": "one_handed_shortcuts_preference",
       "type": "AnyBoolean",
       "purpose": "Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture",
       "parameters": [],
@@ -3746,7 +3746,7 @@
     },
     {
       "screenKey": "pickup_gesture_screen",
-      "key": "gesture_pick_up",
+      "prefKey": "gesture_pick_up",
       "type": "AnyBoolean",
       "purpose": "Whether the screen should automatically wake or show the ambient display when the device is physically lifted",
       "parameters": [],
@@ -3768,7 +3768,7 @@
     },
     {
       "screenKey": "power_background_usage_detail",
-      "key": "background_usage_allowability_switch",
+      "prefKey": "background_usage_allowability_switch",
       "type": "AnyBoolean",
       "purpose": "Controls whether the app is allowed to perform background work. Apps with this toggle disabled may not work as expected. Notifications may be delayed.",
       "parameters": [
@@ -3795,7 +3795,7 @@
     },
     {
       "screenKey": "print_service_settings",
-      "key": "print_service_switch",
+      "prefKey": "print_service_switch",
       "type": "AnyBoolean",
       "purpose": "Enable or disable the print service.",
       "parameters": [
@@ -3820,7 +3820,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "key": "privacy_camera_toggle",
+      "prefKey": "privacy_camera_toggle",
       "type": "AnyBoolean",
       "purpose": "Controls whether apps can access the device camera.",
       "parameters": [],
@@ -3842,7 +3842,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "key": "privacy_mic_toggle",
+      "prefKey": "privacy_mic_toggle",
       "type": "AnyBoolean",
       "purpose": "Controls whether apps can access the device microphone.",
       "parameters": [],
@@ -3864,7 +3864,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "key": "show_clip_access_notification",
+      "prefKey": "show_clip_access_notification",
       "type": "AnyBoolean",
       "purpose": "Controls whether a notification is shown when an app accesses the clipboard.",
       "parameters": [],
@@ -3884,7 +3884,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "key": "show_password",
+      "prefKey": "show_password",
       "type": "AnyBoolean",
       "purpose": "Controls whether passwords are shown briefly as you type them.",
       "parameters": [],
@@ -3904,7 +3904,7 @@
     },
     {
       "screenKey": "regional_preference_first_day_of_week",
-      "key": "first_day_of_week_item_preference",
+      "prefKey": "first_day_of_week_item_preference",
       "type": "CustomEnum:com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen.FirstDayOfWeekOptions",
       "purpose": "The day considered the first day of the week",
       "parameters": [],
@@ -3920,7 +3920,7 @@
     },
     {
       "screenKey": "regional_preference_measurement_system",
-      "key": "measurement_system_item_preference",
+      "prefKey": "measurement_system_item_preference",
       "type": "CustomEnum:com.android.settings.regionalpreferences.MeasurementSystemApiFirstScreen.MeasurementSystemOptions",
       "purpose": "The preferred measurement system used by the device and apps",
       "parameters": [],
@@ -3936,7 +3936,7 @@
     },
     {
       "screenKey": "regional_preference_numbering_system",
-      "key": "numbering_system_preference",
+      "prefKey": "numbering_system_preference",
       "type": "GeneratedType:numbering_system_description",
       "purpose": "Set the numbering system for the selected language",
       "parameters": [
@@ -3963,7 +3963,7 @@
     },
     {
       "screenKey": "regional_preference_temperature",
-      "key": "temperature_unit_preference",
+      "prefKey": "temperature_unit_preference",
       "type": "CustomEnum:com.android.settings.regionalpreferences.TemperatureUnitApiFirstScreen.TemperatureUnitOptions",
       "purpose": "The preferred unit of measurement for temperature",
       "parameters": [],
@@ -3979,7 +3979,7 @@
     },
     {
       "screenKey": "repeat_keys_main_page",
-      "key": "repeat_keys_delay_preference",
+      "prefKey": "repeat_keys_delay_preference",
       "type": "IntInRange:0:8:1",
       "purpose": "Controls the speed or rate at which a physical keyboard key repeats once it has started repeating.",
       "parameters": [],
@@ -4001,7 +4001,7 @@
     },
     {
       "screenKey": "repeat_keys_main_page",
-      "key": "repeat_keys_main_switch",
+      "prefKey": "repeat_keys_main_switch",
       "type": "AnyBoolean",
       "purpose": "Controls whether pressing and holding a key on a physical keyboard will repeatedly input that key.",
       "parameters": [],
@@ -4023,7 +4023,7 @@
     },
     {
       "screenKey": "repeat_keys_main_page",
-      "key": "repeat_keys_timeout_preference",
+      "prefKey": "repeat_keys_timeout_preference",
       "type": "IntInRange:0:6:1",
       "purpose": "Controls the amount of time a physical keyboard key must be held down before it starts repeating.",
       "parameters": [],
@@ -4045,7 +4045,7 @@
     },
     {
       "screenKey": "screen_resolution",
-      "key": "screen_resolution_preference",
+      "prefKey": "screen_resolution_preference",
       "type": "CustomEnum:com.android.settings.display.ScreenResolutionOption",
       "purpose": "Which level of screen resolution to use; high or full resolution; to balance clarity with battery life and performance.",
       "parameters": [],
@@ -4067,7 +4067,7 @@
     },
     {
       "screenKey": "spatial_audio_screen",
-      "key": "spatial_audio",
+      "prefKey": "spatial_audio",
       "type": "AnyBoolean",
       "purpose": "Enables spatial audio on the device's built-in speakers for a more immersive sound experience",
       "parameters": [],
@@ -4089,7 +4089,7 @@
     },
     {
       "screenKey": "spatial_audio_screen",
-      "key": "spatial_audio_wired_headphones",
+      "prefKey": "spatial_audio_wired_headphones",
       "type": "AnyBoolean",
       "purpose": "Enable spatial audio on connected wired headphones for a more immersive sound experience",
       "parameters": [],
@@ -4111,7 +4111,7 @@
     },
     {
       "screenKey": "stylus_usi_details_api_screen",
-      "key": "handwriting_switch",
+      "prefKey": "handwriting_switch",
       "type": "AnyBoolean",
       "purpose": "Whether the user can use a stylus to handwrite directly into standard text input fields across the system.",
       "parameters": [
@@ -4138,7 +4138,7 @@
     },
     {
       "screenKey": "stylus_usi_details_api_screen",
-      "key": "ignore_button",
+      "prefKey": "ignore_button",
       "type": "AnyBoolean",
       "purpose": "Prevents accidental inputs by globally ignoring all physical button presses on the stylus.",
       "parameters": [
@@ -4161,7 +4161,7 @@
     },
     {
       "screenKey": "tap_screen_gesture",
-      "key": "gesture_tap",
+      "prefKey": "gesture_tap",
       "type": "AnyBoolean",
       "purpose": "Enables the gesture to check device's time, notifications, and other info by tapping the device screen.",
       "parameters": [],
@@ -4183,7 +4183,7 @@
     },
     {
       "screenKey": "terms_of_address",
-      "key": "terms_of_address_preference",
+      "prefKey": "terms_of_address_preference",
       "type": "GeneratedType:default_system_grammatical_gender_description",
       "purpose": "Set how you’re addressed",
       "parameters": [],
@@ -4203,7 +4203,7 @@
     },
     {
       "screenKey": "text_to_speech_settings",
-      "key": "tts_default_pitch",
+      "prefKey": "tts_default_pitch",
       "type": "IntInRange:25:400:1",
       "purpose": "Pitch value that affects the tone of the synthesized speech with normal value 100 in range of 25 to 400.",
       "parameters": [],
@@ -4219,7 +4219,7 @@
     },
     {
       "screenKey": "text_to_speech_settings",
-      "key": "tts_default_rate",
+      "prefKey": "tts_default_rate",
       "type": "IntInRange:10:600:1",
       "purpose": "Speech speed at which the text is spoken with normal value 100 in range of 10 to 600.",
       "parameters": [],
@@ -4235,7 +4235,7 @@
     },
     {
       "screenKey": "usb_details_fragment",
-      "key": "usb_details_power_role",
+      "prefKey": "usb_details_power_role",
       "type": "AnyBoolean",
       "purpose": "Allow this device to supply power to the connected USB device.",
       "parameters": [],
@@ -4257,7 +4257,7 @@
     },
     {
       "screenKey": "usb_details_fragment",
-      "key": "usb_transcode_files",
+      "prefKey": "usb_transcode_files",
       "type": "AnyBoolean",
       "purpose": "Allows users to convert videos to AVC format during USB transfer to ensure they can be played on more media players.",
       "parameters": [],
@@ -4277,7 +4277,7 @@
     },
     {
       "screenKey": "user_details_settings_screen",
-      "key": "enable_calling",
+      "prefKey": "enable_calling",
       "type": "AnyBoolean",
       "purpose": "Whether selected user can make calls.",
       "parameters": [
@@ -4315,7 +4315,7 @@
     },
     {
       "screenKey": "user_details_settings_screen",
-      "key": "user_grant_admin",
+      "prefKey": "user_grant_admin",
       "type": "AnyBoolean",
       "purpose": "Whether selected user is an admin.",
       "parameters": [
@@ -4355,7 +4355,7 @@
     },
     {
       "screenKey": "user_settings_screen",
-      "key": "edit_user_name",
+      "prefKey": "edit_user_name",
       "type": "AnyString",
       "purpose": "Updates a name for a user.",
       "parameters": [],
@@ -4383,7 +4383,7 @@
     },
     {
       "screenKey": "user_settings_screen",
-      "key": "enable_guest_calling",
+      "prefKey": "enable_guest_calling",
       "type": "AnyBoolean",
       "purpose": "Controls whether the guest user can make calls and access call history.",
       "parameters": [],
@@ -4411,7 +4411,7 @@
     },
     {
       "screenKey": "user_settings_screen",
-      "key": "multiple_users_main_switch",
+      "prefKey": "multiple_users_main_switch",
       "type": "AnyBoolean",
       "purpose": "Controls whether user switching is enabled. If it is disabled, then the UI for user switching gets hidden as well.",
       "parameters": [],
@@ -4444,7 +4444,7 @@
     },
     {
       "screenKey": "user_settings_screen",
-      "key": "remove_guest_on_exit",
+      "prefKey": "remove_guest_on_exit",
       "type": "AnyBoolean",
       "purpose": "Controls whether the guest user is removed after it is exited. If true, a user is deleted; if false, then it is saved and can be accessed again.",
       "parameters": [],
@@ -4468,7 +4468,7 @@
     },
     {
       "screenKey": "user_settings_screen",
-      "key": "user_settings_add_users_when_locked",
+      "prefKey": "user_settings_add_users_when_locked",
       "type": "AnyBoolean",
       "purpose": "Set whether new users can be added from the lock screen, without authentication.",
       "parameters": [],
@@ -4494,7 +4494,7 @@
     },
     {
       "screenKey": "wifi_always_scanning_screen",
-      "key": "wifi_scanning",
+      "prefKey": "wifi_scanning",
       "type": "AnyBoolean",
       "purpose": "Let apps use Wi-Fi for more accurate location detection, even when Wi-Fi is off.",
       "parameters": [],
@@ -4517,7 +4517,7 @@
     },
     {
       "screenKey": "wifi_privacy_screen",
-      "key": "wifi_privacy_send_device_name_switch",
+      "prefKey": "wifi_privacy_send_device_name_switch",
       "type": "AnyBoolean",
       "purpose": "Whether to send the device name to the Wi-Fi network",
       "parameters": [
@@ -4549,7 +4549,7 @@
     },
     {
       "screenKey": "zen_mode_calls_screen",
-      "key": "zen_mode_repeat_callers",
+      "prefKey": "zen_mode_repeat_callers",
       "type": "AnyBoolean",
       "purpose": "Whether repeat callers (i.e. the same person calling again within a time window) are allowed to break through while the mode is active.",
       "parameters": [
@@ -4577,7 +4577,7 @@
     },
     {
       "screenKey": "zen_mode_calls_screen",
-      "key": "zen_mode_settings_category_calls",
+      "prefKey": "zen_mode_settings_category_calls",
       "type": "CustomEnum:com.android.settings.notification.modes.CallerType",
       "purpose": "Which callers (e.g. only contacts, anyone, etc) are allowed to break through while the mode is active.",
       "parameters": [
@@ -4604,7 +4604,7 @@
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
-      "key": "modes_effect_dark_theme",
+      "prefKey": "modes_effect_dark_theme",
       "type": "AnyBoolean",
       "purpose": "Whether the device will use Dark Theme while the mode is active.",
       "parameters": [
@@ -4631,7 +4631,7 @@
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
-      "key": "modes_effect_dim_wallpaper",
+      "prefKey": "modes_effect_dim_wallpaper",
       "type": "AnyBoolean",
       "purpose": "Whether the launcher and lock-screen wallpapers will be dimmed while the mode is active.",
       "parameters": [
@@ -4658,7 +4658,7 @@
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
-      "key": "modes_effect_grayscale",
+      "prefKey": "modes_effect_grayscale",
       "type": "AnyBoolean",
       "purpose": "Whether the screen content will be displayed in grayscale instead of full color while the mode is active.",
       "parameters": [
@@ -4685,7 +4685,7 @@
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
-      "key": "modes_effect_keep_screen_dark",
+      "prefKey": "modes_effect_keep_screen_dark",
       "type": "AnyBoolean",
       "purpose": "Whether the always-on display will be temporarily suppressed while the mode is active.",
       "parameters": [
@@ -4712,7 +4712,7 @@
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
-      "key": "zen_effect_ambient",
+      "prefKey": "zen_effect_ambient",
       "type": "AnyBoolean",
       "purpose": "Whether filtered notifications are prevented from waking the device when the screen is off.",
       "parameters": [
@@ -4739,7 +4739,7 @@
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
-      "key": "zen_effect_intent",
+      "prefKey": "zen_effect_intent",
       "type": "AnyBoolean",
       "purpose": "Whether filtered notifications are prevented from turning on the screen when it is off.",
       "parameters": [
@@ -4766,7 +4766,7 @@
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
-      "key": "zen_effect_list",
+      "prefKey": "zen_effect_list",
       "type": "AnyBoolean",
       "purpose": "Whether filtered notifications are hidden in the notification list, when the user opens the shade.",
       "parameters": [
@@ -4793,7 +4793,7 @@
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
-      "key": "zen_effect_peek",
+      "prefKey": "zen_effect_peek",
       "type": "AnyBoolean",
       "purpose": "Whether filtered notifications are prevented from \"popping up\" when the device is in use.",
       "parameters": [
@@ -4820,7 +4820,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "key": "modes_category_alarm",
+      "prefKey": "modes_category_alarm",
       "type": "AnyBoolean",
       "purpose": "Whether alarm sounds are allowed while the mode is active.",
       "parameters": [
@@ -4847,7 +4847,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "key": "modes_category_events",
+      "prefKey": "modes_category_events",
       "type": "AnyBoolean",
       "purpose": "Whether interruptions from calendar event notifications are allowed while the mode is active.",
       "parameters": [
@@ -4874,7 +4874,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "key": "modes_category_media",
+      "prefKey": "modes_category_media",
       "type": "AnyBoolean",
       "purpose": "Whether media sounds (e.g. games, music and video playback, etc.) are allowed while the mode is active.",
       "parameters": [
@@ -4901,7 +4901,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "key": "modes_category_reminders",
+      "prefKey": "modes_category_reminders",
       "type": "AnyBoolean",
       "purpose": "Whether interruptions from reminder notifications are allowed while the mode is active.",
       "parameters": [
@@ -4928,7 +4928,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "key": "modes_category_system",
+      "prefKey": "modes_category_system",
       "type": "AnyBoolean",
       "purpose": "Whether system sounds (e.g. touch sounds from the keyboard and buttons) are allowed while the mode is active.",
       "parameters": [
@@ -4955,7 +4955,7 @@
     },
     {
       "screenKey": "zen_mode_screen",
-      "key": "is_active",
+      "prefKey": "is_active",
       "type": "AnyBoolean",
       "purpose": "Whether the mode is currently active. When active, a mode's interruption filters and other effects are being applied.",
       "parameters": [
@@ -4980,7 +4980,7 @@
     },
     {
       "screenKey": "zen_mode_screen",
-      "key": "mode_manual_duration",
+      "prefKey": "mode_manual_duration",
       "type": "CustomEnum:com.android.settings.notification.modes.DurationType",
       "purpose": "(Only supported in Do Not Disturb mode) The specific duration for Do Not Disturb mode to be active.",
       "parameters": [

@@ -24,7 +24,7 @@ TEMP_LOG=$(mktemp)
 atest SettingsRoboTests:com.android.settings.basilisk.SettingsApiGeneratorTest > "$TEMP_LOG" 2>&1
 ATEST_EXIT_CODE=$?
 
-JSON_OUT="$SCRIPT_DIR/settings_api.json"
+JSON_OUT="$SCRIPT_DIR/src/com/android/settings/basilisk/settings_api.json"
 
 # Find the atest results log directory
 LOG_DIR=$(grep "Atest results and logs directory: " "$TEMP_LOG" | sed 's/.*Atest results and logs directory: //')

@@ -9,8 +9,8 @@ The Settings Catalyst framework relies on Kotlin DSL configurations (`Preference
 
 Without static gating, developers could land changes that accidentally alter settings keys, mutate primitive data types (e.g., turning a boolean switch into an integer range), or drop security permissions completely unreviewed. This creates a high risk of silent runtime crashes, semantic regressions, and security bypasses for downstream services.
 
-Basilisk extracts the static layout of all Catalyst stubs into a single-source-of-truth contract file at the repository root:
-👉 **`packages/apps/Settings/settings_api.json`**
+Basilisk extracts the static layout of all Catalyst stubs into a single-source-of-truth contract file in the package directory:
+👉 **`packages/apps/Settings/src/com/android/settings/basilisk/settings_api.json`**
 
 ---
 

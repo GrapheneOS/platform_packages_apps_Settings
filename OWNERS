@@ -27,6 +27,6 @@ zhibinliu@google.com #{LAST_RESORT_SUGGESTION}
 per-file res*/**=*
 
 # Settings Catalyst API definitions (Project Basilisk)
-per-file settings_api.json = neagum@google.com, smaftei@google.com, scottjonathan@google.com, cipson@google.com
+per-file src/com/android/settings/basilisk/* = neagum@google.com, smaftei@google.com, scottjonathan@google.com, cipson@google.com
 
 

@@ -38,7 +38,7 @@ data class ApiScreenContract(
 @Serializable
 data class ApiPreferenceContract(
     val screenKey: String,
-    val key: String,
+    val prefKey: String,
     val type: String,
     val purpose: String,
     val parameters: List<ApiParamContract>,
