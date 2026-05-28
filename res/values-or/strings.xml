@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ, ଯେପରି ପାସୱର୍ଡ ଓ କ୍ରେଡିଟ କାର୍ଡ ନମ୍ୱର ସମେତ ଆପଣ ଯାହା ସବୁ ବି ଟାଇପ କରିବେ, ତାହାକୁ ଏହି ବନାନ ଚେକର ସଂଗ୍ରହ କରିପାରେ। ଏହା, ଏପ <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ରୁ ଆସିଥାଏ। ଏହି ବନାନ ଚେକର ବ୍ୟବହାର କରିବେ କି?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ସେଟିଂସ"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ଭାଷା"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"କୀବୋର୍ଡ ସ୍ୱିଚ କୀ ଦେଖାନ୍ତୁ"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ଏକ ଇନପୁଟ ଫିଲ୍ଡ ଚୟନ କରାଗଲେ ନାଭିଗେସନ ବାରରେ କୀବୋର୍ଡ ସ୍ୱିଚର ବଟନ ଦେଖାଇବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"କୀବୋର୍ଡ ଆପ୍ସ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> ପାଇଁ ଭାଷା ଏବଂ ଆପ ସେଟିଂସ"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ବର୍ତ୍ତମାନ ନୁହେଁ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ଉନ୍ନତ ମେମୋରୀ ସୁରକ୍ଷା ବିଷୟରେ ଅଧିକ ଜାଣନ୍ତୁ।"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS ଯାଞ୍ଚକରଣ"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"ଆପଣଙ୍କ ଡିଭାଇସ ବିଲ୍ଡ ନମ୍ବର ଏବଂ ବିଲ୍ଡ ସ୍ଥିତିର ସିକ୍ୟୁରିଟି ଯାଞ୍ଚ କରନ୍ତୁ"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"ଯାଞ୍ଚକରଣ, ଟ୍ରାନ୍ସପରେନ୍ସି, ବାଇନେରୀ, ସିକ୍ୟୁରିଟି, ବିଲ୍ଡ"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS ଯାଞ୍ଚକରଣ ଆପଣଙ୍କ ଡିଭାଇସରେ ଏକ ଅଫିସିଆଲ ଏବଂ ସୁରକ୍ଷିତ Android ଭର୍ସନ ଚାଲୁଥିବା ଯାଞ୍ଚ କରେ।\n\nଅତିରିକ୍ତ ସିକ୍ୟୁରିଟି ପାଇଁ ଆପଣ ଏକ ପୃଥକ ଯାଞ୍ଚକରଣ କରିବାକୁ ଗୋଟିଏ ବିଶ୍ୱସ୍ତ ଦ୍ୱିତୀୟ ଡିଭାଇସ ବ୍ୟବହାର କରିପାରିବେ।"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"କୌଣସି ସୂଚନା ଉପଲବ୍ଧ ନାହିଁ।"</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Google Play Protect ଅନୁମୋଦନ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"ଅନୁମୋଦନ କରାଯାଇଛି"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"ଅନୁମୋଦନ କରାଯାଇନାହିଁ"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ଏହି ଡିଭାଇସ Android କମ୍ପାଟିବିଲିଟୀ ଟେଷ୍ଟିଂରେ ପାସ କରିଛି ଏବଂ Google ଓ Google Play Storeରୁ ଆପ୍ସକୁ ସୁରକ୍ଷିତ ଭାବେ ଚଲାଇପାରିବ।"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ଏହି ଡିଭାଇସ Android କମ୍ପାଟିବିଲିଟୀ ଟେଷ୍ଟିଂ ପାସ କରିନାହିଁ ଏବଂ ଏହା ଅସୁରକ୍ଷିତ ହୋଇପାରେ।"</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ବିଲ୍ଡ ନମ୍ୱର"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ବ୍ୟାପକ ଭାବେ ଡିଷ୍ଟ୍ରିବ୍ୟୁଟ କରାଯାଇଛି"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ବ୍ୟାପକ ଭାବେ ବ୍ୟବହାର କରାଯାଏ ନାହିଁ"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"ଆପଣଙ୍କ ଡିଭାଇସରେ ଥିବା Android ଭର୍ସନକୁ ଆହୁରି ଅନେକ ଡିଭାଇସ ଦ୍ୱାରା ବ୍ୟବହାର କରାଯାଉଛି। ବ୍ୟାପକ ଭାବେ ଡିଷ୍ଟ୍ରିବ୍ୟୁଟ କରାଯାଇଥିବା ବିଲ୍ଡଗୁଡ଼ିକ ସୁରକ୍ଷିତ ହେବାର ସମ୍ଭାବନା ଅଧିକ ଅଟେ।"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"ଆପଣଙ୍କ ନିର୍ଦ୍ଦିଷ୍ଟ Android ଭର୍ସନକୁ ଅନେକ ଡିଭାଇସ ଦ୍ୱାରା ସେୟାର କରାଯାଏ ନାହିଁ। ଏହା କଷ୍ଟମ କିମ୍ବା ପୁରୁଣା ହୋଇଯାଇଥିବା ସଫ୍ଟୱେରର ପରାମର୍ଶ ଦେଇପାରେ। ଡିଭାଇସ ଅପଡେଟଗୁଡ଼ିକ ସୁପାରିଶ କରାଯାଇଛି।"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ବୁଟଲୋଡର"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ଲକ କରାଯାଇଛି"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ଅନଲକ କରାଯାଇଛି"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"ଏକ ଲକ କରାଯାଇଥିବା ବୁଟଲୋଡର ସୁନିଶ୍ଚିତ କରେ ଯେ କେବଳ ଅଫିସିଆଲ, ଦସ୍ତଖତ କରାଯାଇଥିବା ଅପରେଟିଂ ସିଷ୍ଟମ ଏହି ଡିଭାଇସରେ ଲୋଡ ହୋଇପାରିବ।"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"ଏକ ଅନଲକ କରାଯାଇଥିବା ବୁଟଲୋଡର ଅପରେଟିଂ ସିଷ୍ଟମର ଅଣଅଫିସିଆଲ ଭର୍ସନଗୁଡ଼ିକୁ ଇନଷ୍ଟଲ କରିବାକୁ ଅନୁମତି ଦିଏ, ଯାହା ଷ୍ଟାର୍ଟଅପ ସମୟରେ ବ୍ୟବହୃତ ସିକ୍ୟୁରିଟି ଯାଞ୍ଚଗୁଡ଼ିକୁ ବାଇପାସ କରେ।"</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ଅନ୍ୟ ଏକ ଡିଭାଇସ ସହ ଯାଞ୍ଚ କରନ୍ତୁ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ଯାଞ୍ଚ ହୋଇଥିବା ବୁଟ ହେସ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ଆପଣ ଏକ ବିଶ୍ୱସ୍ତ ଦ୍ୱିତୀୟ ଡିଭାଇସ ବ୍ୟବହାର କରି ଆପଣଙ୍କ Android ଭର୍ସନ ପ୍ରମାଣିତ ଅଟେ ନା ନାହିଁ ତାହା ଦୁଇଥର-ଯାଞ୍ଚ କରିପାରିବେ।"</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"କନେକ୍ଟ କରାଯାଇପାରିବ ନାହିଁ"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"ଆପଣଙ୍କ ୱାଇ-ଫାଇ କିମ୍ବା ମୋବାଇଲ ନେଟୱାର୍କ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"ଆପଣଙ୍କ ଡିଭାଇସକୁ ଯାଞ୍ଚ କରାଯାଇପାରିବ ନାହିଁ"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ କିମ୍ବା ଯଦି ସମସ୍ୟା ଜାରି ରୁହେ, ତେବେ ଆପଣଙ୍କ ଡିଭାଇସ ନିର୍ମାତାଙ୍କ ସହ କଣ୍ଟାକ୍ଟ କରନ୍ତୁ"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"ଆପଣଙ୍କୁ କଣ ଆବଶ୍ୟକ ହେବ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ଏକ ବ୍ରାଉଜର ଥିବା ଅନ୍ୟ ଏକ ଡିଭାଇସ"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ଆପଣ ବିଶ୍ୱାସ କରୁଥିବା ଏକ କମ୍ପ୍ୟୁଟର, ଟାବଲେଟ କିମ୍ବା ଫୋନ ବ୍ୟବହାର କରନ୍ତୁ।"</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ଏହି ଡିଭାଇସ୍ କିମ୍ବା ଯେ କୌଣସି ସଂଯୁକ୍ତ ଥିବା ଷ୍ଟୋରେଜ୍ ଭଲ୍ୟୁମରେ ଥିବା ସମସ୍ତ ଫାଇଲକୁ ପଢ଼ିବା, ପରିବର୍ତ୍ତନ କରିବା ଏବଂ ଡିଲିଟ୍ କରିବା ପାଇଁ ଏହି ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଯଦି ଅନୁମତି ଦିଆଯାଏ, ତେବେ ଆପ୍ ଆପଣଙ୍କୁ ସ୍ପଷ୍ଟ ନକରି ଫାଇଲଗୁଡ଼ିକୁ ଆକ୍ସେସ୍ କରିପାରେ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ସମସ୍ତ ଫାଇଲକୁ ଆକ୍ସେସ୍ କରିପାରିବ"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ସ୍କ୍ରିନ ଅଟୋମେସନ"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ଡିଫଲ୍ଟ ଡିଜିଟାଲ ଆସିଷ୍ଟାଣ୍ଟ"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ଆପଣ ଅନୁମତିରେ &lt;strong&gt;ସର୍ବଦା ଅନୁମତି ଦିଅନ୍ତୁ&lt;/strong&gt; ବାଛିଥିବା ଆପ୍ସ ଏଠାରେ ଦେଖାଯାଏ। ଆପଣ &lt;strong&gt;କେବଳ ଏହି ସମୟ&lt;/strong&gt; ପାଇଁ ଅନୁମତି ଦେଇଥିବା କିମ୍ବା ଅନୁମତି ଦେଇନଥିବା ଆପ୍ସ ଦେଖାଯାଏ ନାହିଁ।"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"ଆପଣ ସ୍କ୍ରିନ ଅଟୋମେସନ ପାଇଁ <xliff:g id="ID_1">%1$s</xliff:g>କୁ ଅନୁମତି ନଦେଲେ ମଧ୍ୟ ଏହା ଏବେ ବି ଅନ୍ୟ ଉପାୟରେ <xliff:g id="ID_2">%1$s</xliff:g> ସହ କନେକ୍ଟ ହୋଇଥିବା ଏକ ଆପ ସହ ଇଣ୍ଟରାକ୍ଟ କରିବାକୁ ସକ୍ଷମ ହୋଇପାରେ।"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ଆପଣ ଅନୁମତି ଦେଇଥିବା ଆପ୍ସ"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ଆପଣଙ୍କ ଡିଫଲ୍ଟ ଡିଜିଟାଲ ଆସିଷ୍ଟାଣ୍ଟ ଭାବେ ଆପଣ ସେଟ କରିଥିବା ଆପ କେବଳ ସ୍କ୍ରିନ ଅଟୋମେସନକୁ ବ୍ୟବହାର କରିପାରିବ।"</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ଆପକୁ କାଢ଼ି ଦିଆଯାଇଛି"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ଅଧିକ ବିକଳ୍ପ"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ସମସ୍ତ ଆପ୍ସକୁ କାଢ଼ି ଦିଅନ୍ତୁ"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ସର୍ବଦା ଅନୁମତି ପ୍ରାପ୍ତ"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ଅନୁମତି ଦିଆଯାଇନାହିଁ"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ସେଟିଂସ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ପ୍ରତ୍ୟେକ ଥର ପଚାରନ୍ତୁ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ସର୍ବଦା ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ଅନୁମତି ଦିଅନ୍ତୁ ନାହିଁ"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ଆପଣ ଅନୁମତି ଦେଇଥିବା ଆପ୍ସ"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"ଆପଣ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଆପ୍ସକୁ ଅନୁମତି ଦେଇନାହାଁନ୍ତି"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ଆପଣଙ୍କ ଡିଫଲ୍ଟ ଡିଜିଟାଲ ଆସିଷ୍ଟାଣ୍ଟ ଭାବେ ଆପଣ ସେଟ କରିଥିବା ଆପ କେବଳ ସ୍କ୍ରିନ ଅଟୋମେସନକୁ ବ୍ୟବହାର କରିପାରିବ।"</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ଆପକୁ କାଢ଼ି ଦିଆଯାଇଛି"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ସମସ୍ତ ଆପ୍ସକୁ କାଢ଼ି ଦିଆଯାଇଛି"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ସେଟିଂସ"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ଅଧିକ ବିକଳ୍ପ"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ସର୍ବଦା ଅନୁମତି ପ୍ରାପ୍ତ"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ଅନୁମତି ଦିଆଯାଇନାହିଁ"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>କୁ ଅଟୋମେଟ କରାଯାଉଛି"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"ଆପଣଙ୍କୁ ଟାସ୍କଗୁଡ଼ିକ ସମ୍ପୂର୍ଣ୍ଣ କରିବାରେ ସାହାଯ୍ୟ କରିବା ପାଇଁ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>ର ସ୍କ୍ରିନ ବିଷୟବସ୍ତୁକୁ ଦେଖିପାରିବ ଏବଂ ସେଗୁଡ଼ିକ ସହ ଇଣ୍ଟରାକ୍ଟ କରିପାରିବ।"</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"ଆପଣ ସ୍କ୍ରିନ ଅଟୋମେସନ ପାଇଁ <xliff:g id="ID_1">%1$s</xliff:g>କୁ ଅନୁମତି ନଦେଲେ ମଧ୍ୟ ଏହା ଏବେ ବି ଅନ୍ୟ ଉପାୟରେ <xliff:g id="ID_2">%2$s</xliff:g> ସହ ଇଣ୍ଟରାକ୍ଟ କରିବାକୁ ସକ୍ଷମ ହୋଇପାରେ।"</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 ଆପକୁ ଅନୁମତି ଦିଆଯାଇଛି}other{# ଆପ୍ସକୁ ଅନୁମତି ଦିଆଯାଇଛି}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ଆପକୁ ଅନୁମତି ଦିଆଯାଇଛି}other{# ଆପ୍ସକୁ ଅନୁମତି ଦିଆଯାଇଛି}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"କୌଣସି ଆପ୍ସକୁ ଅନୁମତି ଦିଆଯାଇନାହିଁ"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"କୌଣସି ଆପ୍ସକୁ ଅନୁମତି ଦିଆଯାଇନାହିଁ"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ସମସ୍ତ ଆପ୍ସକୁ କାଢ଼ି ଦିଅନ୍ତୁ"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ଡିଫଲ୍ଟ ଡିଜିଟାଲ ଆସିଷ୍ଟାଣ୍ଟ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> ସ୍କ୍ରିନ ଅଟୋମେସନକୁ ବ୍ୟବହାର କରିପାରିବ ନାହିଁ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"ଡିଫଲ୍ଟ ଡିଜିଟାଲ ଆସିଷ୍ଟାଣ୍ଟ ହିଁ ସ୍କ୍ରିନ ଅଟୋମେସନକୁ ବ୍ୟବହାର କରିପାରିବ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ଆସିଷ୍ଟାଣ୍ଟ ପରିବର୍ତ୍ତନ କରନ୍ତୁ"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ଆପଣଙ୍କୁ ଟାସ୍କଗୁଡ଼ିକ ସମ୍ପୂର୍ଣ୍ଣ କରିବାରେ ସାହାଯ୍ୟ କରିବା ପାଇଁ ଆପଣ ଅନୁମତି ଦେଇଥିବା ଆପ୍ସର ସ୍କ୍ରିନ ବିଷୟବସ୍ତୁକୁ ଏହି ଆପ୍ସ ଦେଖିପାରିବ ଏବଂ ସେଗୁଡ଼ିକ ସହ ଇଣ୍ଟରାକ୍ଟ କରିପାରିବ।"</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"ସ୍କ୍ରିନ ଅଟୋମେସନ ବ୍ୟବହାର କରିପାରୁଥିବା କୌଣସି ଆପ୍ସ ଆପଣ ଇନଷ୍ଟଲ କରିନାହାଁନ୍ତି"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ଆପଣଙ୍କୁ ଟାସ୍କଗୁଡ଼ିକ ସମ୍ପୂର୍ଣ୍ଣ କରିବାରେ ସାହାଯ୍ୟ କରିବା ପାଇଁ ଏହି ଆପ୍ସ <xliff:g id="ID_1">%1$s</xliff:g>ର ସ୍କ୍ରିନ ବିଷୟବସ୍ତୁକୁ ଦେଖିପାରିବ ଏବଂ ସେଗୁଡ଼ିକ ସହ ଇଣ୍ଟରାକ୍ଟ କରିପାରିବ।"</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ପୂର୍ଣ୍ଣ-ସ୍କ୍ରିନ ବିଜ୍ଞପ୍ତି"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ଏହି ଆପରୁ ପୂର୍ଣ୍ଣ-ସ୍କ୍ରିନ ବିଜ୍ଞପ୍ତିକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ଡିଭାଇସ ଲକ ହେଲେ ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନରେ ଦେଖାଯାଉଥିବା ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ଦେଖାଇବା ପାଇଁ ଏହି ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଆଲାରାମ, ଇନକମିଂ କଲ କିମ୍ବା ଅନ୍ୟ ଜରୁରୀ ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ହାଇଲାଇଟ କରିବା ପାଇଁ ଆପ୍ସ ଏଗୁଡ଼ିକୁ ବ୍ୟବହାର କରିପାରେ।"</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ଏହିକ୍ଷଣି ଅପଡେଟ୍‌ ହୋଇଛି"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"ବିବରଣୀ ଦେଖନ୍ତୁ"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ଡାଟା ସେଭର"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"ଅପ୍ରତିବନ୍ଧିତ ମିଟର୍ଡ ୱାଇ-ଫାଇ ଡାଟା"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"ପୃଷ୍ଠପଟ ଡାଟା ବନ୍ଦ କରାଯାଇଛି"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ଚାଲୁ"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ବନ୍ଦ"</string>
@@ -5909,6 +5933,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"କାର"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ଅନ୍ୟ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ୱାଚ"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମା"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ଇଣ୍ଟର୍ନେଟ କନେକ୍ଟିଭିଟି ପ୍ରଦାନ କରୁଥିବା ସମସ୍ତ ନେଟୱାର୍କରେ ଲାଗୁ ହେଉଥିବା ନେଟୱାର୍କ ବ୍ୟାଣ୍ଡୱିଡଥ ଇନଗ୍ରେସ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ"</string>
@@ -6194,13 +6222,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ନାମ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ବର୍ତ୍ତମାନ ଇନଷ୍ଟଲ କରାଯାଇଛି"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ବ୍ଲକ କରାଯାଇଛି"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ଯଦି ଆପଣ ଏହି ଆପକୁ ବ୍ଲକ କରନ୍ତି, ତେବେ Android ଓ ଅନ୍ୟ ଆପ୍ସ ଆଉ ଆଶାନୁରୂପେ କାର୍ଯ୍ୟ କରିନପାରେ। ମନେ ରଖନ୍ତୁ, ଏହା ଆପଣଙ୍କ ଡିଭାଇସରେ ପ୍ରି-ଇନଷ୍ଟଲ ଥିବା ଯୋଗୁଁ ଆପଣ ଏହି ଆପକୁ ଡିଲିଟ କରିପାରିବେ ନାହିଁ। ଏହାକୁ ବ୍ଲକ କରି, ଏହି ଆପକୁ ଆପଣ ବନ୍ଦ କରିବେ ଏବଂ ଆପଣଙ୍କର ଡିଭାଇସରେ ଲୁଚାଇବେ।"</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ଆପକୁ ବ୍ଲକ କରନ୍ତୁ"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ବାତିଲ କରନ୍ତୁ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ୱେବ ବିଷୟବସ୍ତୁ ଫିଲ୍ଟର"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ୱେବସାଇଟ ଫିଲ୍ଟର, ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ବ୍ରାଉଜର ଫିଲ୍ଟର, ଏକ୍ସପ୍ଲିସିଟ ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ସାଇଟଗୁଡ଼ିକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ବ୍ଲକ କରନ୍ତୁ, ଏକ୍ସପ୍ଲିସିଟ ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ବିଷୟବସ୍ତୁ ପ୍ରତିବନ୍ଧକ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ୱେବସାଇଟ"</string>
@@ -6349,11 +6377,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"ହ୍ୟୁମାନ ଇଣ୍ଟରଫେସ ଡିଭାଇସ (HID) ଡିସ୍କଭର କରିବାକୁ ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ଯଦି ଆପଣ ଆକ୍ସେସକୁ ଅନୁମତି ଦିଅନ୍ତି, ତେବେ କ୍ଷତିକାରକ ଆପ୍ସ ଆପଣଙ୍କ ସିଷ୍ଟମକୁ ବିପଦରେ ପକାଇବା ପାଇଁ ଆପଣଙ୍କର HIDଗୁଡ଼ିକୁ ରିପ୍ରୋଗ୍ରାମ କରିପାରେ। ଉଦାହରଣ ସ୍ୱରୂପ, ଆପଣଙ୍କ ସିଷ୍ଟମ ଖୋଲା ନଥିବା ସମୟରେ ଏହାକୁ ନିୟନ୍ତ୍ରଣ କରିବା ପାଇଁ ଆପ୍ସ ଆପଣଙ୍କ କୀବୋର୍ଡ କିମ୍ବା ମାଉସ ଇନପୁଟଗୁଡ଼ିକୁ ସିମୁଲେଟ କରିପାରେ। ଆକ୍ସେସ ଅନୁମତି ଦେବା ସମୟରେ ଆପଣ ଆପ୍ସକୁ ବିଶ୍ୱାସ କରୁଥିବା ସୁନିଶ୍ଚିତ କରନ୍ତୁ।"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, ହ୍ୟୁମାନ, ଆକ୍ସେସ, ଡିଭାଇସ"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"ଇନପୁଟ ଡିଭାଇସ ପରିଚାଳନା"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"ଆପଣଙ୍କ ଇନପୁଟ ଡିଭାଇସ(ଗୁଡ଼ିକୁ) ଆକ୍ସେସ କରିବା ପାଇଁ ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"ଆପଣଙ୍କ ଇନପୁଟ ଡିଭାଇସଗୁଡ଼ିକର ବ୍ୟବହାରକୁ ପରିବର୍ତ୍ତନ କରିବା ପାଇଁ ଏହି ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଯଦି ଅନୁମତି ଦିଆଯାଏ, ତେବେ ଏହା ଆପଣଙ୍କ ଏକ୍ସପ୍ଲିସିଟ ଜ୍ଞାନ ବିନା ବିପଦଜନକ କାର୍ଯ୍ୟ କରିବାକୁ କୀ କିମ୍ବା ବଟନଗୁଡ଼ିକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"କୀବୋର୍ଡ, ମାଉସ, ପେରିଫେରାଲ, କଷ୍ଟମାଇଜେସନ"</string>
 </resources>

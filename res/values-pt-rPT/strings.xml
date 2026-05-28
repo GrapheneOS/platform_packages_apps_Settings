@@ -1488,7 +1488,7 @@
     <string name="sim_lock_settings" msgid="7331982427303002613">"Definições de bloqueio do SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Bloqueio do SIM"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Alterar PIN do SIM"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Altere o PIN do SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN do SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Bloqueie o SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Desbloqueie o SIM"</string>
@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Este corretor ortográfico pode permitir a recolha de todo o texto que introduzir, incluindo dados pessoais, como palavras-passe e números de cartões de crédito. Decorre da aplicação <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Usar este corretor ortográfico?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Definições"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Idioma"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Mostrar tecla do switcher de teclado"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Permita que o botão do switcher de teclado seja apresentado na barra de navegação quando é selecionado um campo de entrada"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Apps de teclado"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Definições de idiomas e apps para <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4428,47 +4429,41 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Agora não"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Saiba mais sobre a proteção de memória avançada."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Validação do SO Android"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Verifique a segurança do número de compilação e do estado de compilação do seu dispositivo"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"validação, transparência, binário, segurança, compilação"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"A validação do SO Android confirma que o seu dispositivo está a executar uma versão oficial e segura do Android.\n\nPara ter mais segurança, pode usar um segundo dispositivo fidedigno para fazer uma validação independente."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Não existem informações disponíveis."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Aprovação do Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Aprovada"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Não aprovada"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Este dispositivo passou nos testes de compatibilidade com o Android e pode executar apps da Google e da Play Store de forma segura."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo não passou nos testes de compatibilidade do Android e pode ser inseguro."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Número de compilação"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuída"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Não é amplamente usada"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"A versão do Android no seu dispositivo é usada por muitos outros dispositivos. As compilações amplamente distribuídas têm maior probabilidade de serem seguras."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"A sua versão específica do Android não é partilhada por muitos dispositivos. Isto pode sugerir software personalizado ou desatualizado. Recomendamos que faça as atualizações do dispositivo."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Carregador de arranque"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloqueado"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Um carregador de arranque bloqueado garante que só é possível carregar o sistema operativo oficial e assinado neste dispositivo."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Um carregador de arranque desbloqueado permite a instalação de versões não oficiais de sistemas operativos, o que ignora as verificações de segurança usadas durante o arranque."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Estado de arranque"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Validado"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Um estado de arranque validado indica um sistema operativo oficial e não modificado que ajuda a impedir alterações não autorizadas às respetivas definições."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Autoassinado"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Um estado de arranque autoassinado indica um sistema operativo que foi assinado com uma chave personalizada em vez da chave oficial do fabricante. Esta situação é típica do software personalizado que instalou, mas pode representar riscos se não o tiver autorizado pessoalmente."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Não validado"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Um estado de arranque não validado sugere que o carregador de arranque do dispositivo está desbloqueado, o que significa que o hardware seguro não consegue validar a integridade do sistema operativo. Um carregador de arranque desbloqueado permite a modificação do software do sistema e aumenta o risco de ameaças de segurança para os seus dados."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Falhou"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Um estado de arranque falhado sugere que o software do seu dispositivo foi alterado, corrompido ou adulterado. O dispositivo é considerado comprometido e, para proteger os seus dados, pode recusar o arranque normal."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Faça a validação com outro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash do arranque validado"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pode verificar se a sua versão do Android é autêntica através de um segundo dispositivo fidedigno."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Não é possível estabelecer ligação"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Verifique a sua rede Wi-Fi ou móvel e tente novamente"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Não é possível validar o seu dispositivo"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Tente mais tarde ou contacte o fabricante do dispositivo se o problema persistir"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Requisitos"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Outro dispositivo com um navegador"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Use um computador, um tablet ou um telemóvel em que confie."</string>
@@ -4691,39 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permita que esta app leia, modifique e elimine todos os ficheiros neste dispositivo ou em qualquer volume de armazenamento ligado. Se a autorização for concedida, a app poderá aceder aos ficheiros sem o seu conhecimento explícito."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pode aceder a todos os ficheiros"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatização do ecrã"</string>
-    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"A app <xliff:g id="ID_1">%1$s</xliff:g> pode ver e interagir com o conteúdo do ecrã das apps que autorizou para ajudar a concluir tarefas."</string>
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Permita que os assistentes digitais vejam e interajam com o conteúdo do ecrã para ajudar a concluir tarefas"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Quando uma app é definida como o seu assistente digital predefinido, pode ver e interagir com o conteúdo do ecrã das apps que permitiu para ajudar a concluir tarefas."</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Assistente digital predefinido"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Outros assistentes digitais"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Assistentes digitais"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Não tem apps que possam usar a automatização do ecrã"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"A app <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> pode ver e interagir com o conteúdo do ecrã das apps que autorizou para ajudar a concluir tarefas."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Quando a app <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> é definida como o seu assistente digital predefinido, este pode ver e interagir com o conteúdo do ecrã das apps que autorizou para ajudar a concluir tarefas."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"As apps para as quais escolheu &lt;strong&gt;Permitir sempre&lt;/strong&gt; nas autorizações são apresentadas aqui. As apps que permitiu &lt;strong&gt;Apenas desta vez&lt;/strong&gt; ou não permitiu não são apresentadas."</string>
-    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"Quando remove uma app neste ecrã, a app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com as apps associadas à app <xliff:g id="ID_2">%1$s</xliff:g> de outras formas."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"A app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com uma app associada à app <xliff:g id="ID_2">%1$s</xliff:g> de outras formas, mesmo que não o permita para a automatização do ecrã."</string>
-    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"Permita que as apps vejam e interajam com o conteúdo do ecrã para ajudar a concluir tarefas"</string>
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Quando remove uma app neste ecrã, a app <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com as apps associadas à app <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras formas."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Mesmo que escolha &lt;strong&gt;Perguntar sempre&lt;/strong&gt; ou &lt;strong&gt;Não permitir&lt;/strong&gt; para uma app, a app <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com essa app se estiver associada à app <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras formas."</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps que permitiu"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Ainda não permitiu que a app <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> use a automatização do ecrã com nenhuma app"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Apenas a app que definiu como assistente digital predefinido pode usar a automatização do ecrã."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App removida"</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Apps removidas"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Mais opções"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Remover todas as apps"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Sempre permitido"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Não permitidas"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Defina a app <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> como o seu assistente para usar a automatização do ecrã"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Estas definições vão ser aplicadas quando a app <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> for o seu assistente digital predefinido"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Definições do Assistente"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Perguntar sempre"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Permitir sempre"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Não permitir"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps que permitiu"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Ainda não permitiu nenhuma app"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Apenas a app que definiu como assistente digital predefinido pode usar a automatização do ecrã."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App removida"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Todas as apps removidas"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Definições do Assistente"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Mais opções"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"Limpar lista de apps"</string>
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Sempre permitido"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Não permitidas"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"A automatizar a app <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"A app <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> pode ver e interagir com o conteúdo do ecrã da app <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> para ajudar a concluir tarefas."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"A app <xliff:g id="ID_1">%1$s</xliff:g> ainda pode interagir com a app <xliff:g id="ID_2">%2$s</xliff:g> de outras formas, mesmo que não o permita para a automatização do ecrã."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app permitida}other{# apps permitidas}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"A usar a automatização do ecrã na app <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Permita que a app <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> veja e interaja com o conteúdo do ecrã da app <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> para ajudar a concluir tarefas."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Mesmo que escolha &lt;strong&gt;Perguntar sempre&lt;/strong&gt; ou &lt;strong&gt;Não permitir&lt;/strong&gt;, a app <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com esta app se estiver associada à app <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras formas."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app sempre permitida}other{# apps sempre permitidas}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app permitida}other{# apps permitidas}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nenhuma app permitida"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nenhuma app permitida"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Remover todas as apps"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Assistente digital predefinido"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"A app <xliff:g id="ID_1">%1$s</xliff:g> não pode usar a automatização do ecrã"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Só o assistente digital predef. pode usar a automat. do ecrã."</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Alterar assistente"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Estas apps podem ver e interagir com o conteúdo do ecrã das apps que permitiu para ajudar a concluir tarefas."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Não instalou nenhuma app que possa usar a automatização do ecrã"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Estas apps podem ver e interagir com o conteúdo do ecrã da app <xliff:g id="ID_1">%1$s</xliff:g> para ajudar a concluir tarefas."</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 assistente digital}other{# assistentes digitais}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nenhuma app sempre permitida"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Sem assistentes digitais"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Quando uma app é definida como o seu assistente digital predefinido, pode ver e interagir com a app <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> para ajudar a concluir tarefas."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Não tem apps que possam usar a automatização do ecrã com a app <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Notificações em ecrã inteiro"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Permitir notificações desta app em ecrã inteiro"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Permita que esta app mostre notificações que ocupam o ecrã inteiro quando o dispositivo está bloqueado. As apps podem usá-las para destacar alarmes, chamadas recebidas ou outras notificações urgentes."</string>
@@ -5904,6 +5902,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Carro"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Outro"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Relógio"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitação de velocidade de transferência da rede"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configure a limitação de velocidade de entrada de largura de banda da rede que é aplicada a todas as redes que fornecem ligação à Internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configurar limitação de velocidade de transferência da rede"</string>
@@ -6189,13 +6191,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nome"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instaladas recentemente"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permitir app"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Bloqueada"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Se bloquear esta app, o Android e outras apps podem deixar de funcionar corretamente. Não se esqueça de que não pode eliminar esta app por ter sido pré-instalada neste dispositivo. Ao bloqueá-la, desativa-a e oculta-a no dispositivo."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Bloquear app"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancelar"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de conteúdo da Web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de Websites, bloquear sites, filtros do navegador, bloquear sites explícitos, filtrar sites, bloquear resultados da pesquisa, filtrar resultados da pesquisa explícitos, restrições de conteúdo"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6344,11 +6346,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que a app descubra dispositivos de interface humana (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Se permitir o acesso, as apps maliciosas podem reprogramar os seus HIDs para comprometer o sistema. Por exemplo, as apps podem simular as entradas de rato ou teclado para controlar o sistema quando não estão abertas. Certifique-se de que confia nas apps quando permite o acesso."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, humano, acesso, dispositivo"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Gestão de dispositivos de entrada"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Permitir que a app aceda aos seus dispositivos de entrada"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Permita que esta app altere o comportamento dos seus dispositivos de entrada. Se a autorização for concedida, a app pode modificar as teclas ou os botões para realizar ações perigosas sem o seu conhecimento explícito."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"teclado, rato, periférico, personalização"</string>
 </resources>

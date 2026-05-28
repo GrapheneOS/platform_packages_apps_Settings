@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"កម្មវិធី​ពិនិត្យ​អក្ខរាវិរុទ្ធ​នេះ​អាច​ប្រមូល​អត្ថបទ​​ទាំងអស់​ដែល​អ្នក​វាយ រួមមាន ទិន្នន័យ​​ផ្ទាល់​ខ្លួន​ ដូច​ជា​ពាក្យ​សម្ងាត់ និង​លេខ​កាត​ឥណទាន។ វា​បាន​មក​ពី​កម្មវិធី <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ។ ប្រើ​កម្មវិធី​ពិនិត្យ​អក្ខរាវិរុទ្ធ​នេះ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ការ​កំណត់"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ភាសា"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"បង្ហាញគ្រាប់ចុចប្ដូរក្ដារចុច"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"អនុញ្ញាតឱ្យបង្ហាញប៊ូតុងប្ដូរក្ដារចុចនៅក្នុងរបាររុករក នៅពេលជ្រើសរើសកន្លែងបញ្ចូល"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"កម្មវិធីក្ដារចុច"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"ការកំណត់ភាសា និងកម្មវិធីសម្រាប់ <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4428,47 +4429,41 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"កុំទាន់"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ស្វែងយល់បន្ថែមអំពីការការពារអង្គចងចាំកម្រិតខ្ពស់។"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"ការផ្ទៀងផ្ទាត់ប្រព័ន្ធប្រតិបត្តិការ Android"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"ពិនិត្យមើលសុវត្ថិភាពនៃលេខកំណែបង្កើត និងស្ថានភាពកំណែបង្កើតឧបករណ៍របស់អ្នក"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"ការផ្ទៀងផ្ទាត់, តម្លាភាព, គោលពីរ, សុវត្ថិភាព, កំណែបង្កើត"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"ការផ្ទៀងផ្ទាត់ប្រព័ន្ធប្រតិបត្តិការ Android ពិនិត្យមើលថា ឧបករណ៍របស់អ្នកកំពុងដំណើរការកំណែ Android ផ្លូវការ និងមានសុវត្ថិភាព។\n\nដើម្បីសុវត្ថិភាពបន្ថែម អ្នកអាចប្រើឧបករណ៍ទីពីរដែលទុកចិត្ត ដើម្បីធ្វើការផ្ទៀងផ្ទាត់ដោយឯករាជ្យ។"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"មិនមាន​ព័ត៌មានទេ។"</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"ការយល់ព្រមពី Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"បានយល់ព្រម"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"មិនបានយល់ព្រម"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ឧបករណ៍នេះបានឆ្លងកាត់ការធ្វើតេស្តភាពត្រូវគ្នានឹង Android និងអាចដំណើរការកម្មវិធីពី Google និង Play Store ដោយសុវត្ថិភាព។"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ឧបករណ៍នេះមិនបានឆ្លងកាត់ការធ្វើតេស្តភាពត្រូវគ្នានឹង Android និងអាចគ្មានសុវត្ថិភាព។"</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"លេខកំណែបង្កើត"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"បានចែកចាយយ៉ាងទូលំទូលាយ"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"មិនត្រូវបានប្រើយ៉ាងទូលំទូលាយ"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"កំណែ android នៅលើឧបករណ៍របស់អ្នកត្រូវបានប្រើដោយឧបករណ៍ជាច្រើនទៀត។ កំណែបង្កើតដែលបានចែកចាយយ៉ាងទូលំទូលាយកាន់តែទំនងជាមានសុវត្ថិភាព។"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"កំណែ Android ជាក់លាក់របស់អ្នកមិនត្រូវបានប្រើដោយឧបករណ៍ជាច្រើនទេ។ ចំណុចនេះអាចបង្ហាញថាកម្មវិធីមានលក្ខណៈផ្ទាល់ខ្លួន ឬហួសសម័យ។ ការដំឡើងកំណែឧបករណ៍ត្រូវបានណែនាំ។"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"កម្មវិធីដំណើរការប្រព័ន្ធ"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"បានចាក់សោ"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"បានដោះសោ"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"កម្មវិធីដំណើរការប្រព័ន្ធដែលបានចាក់សោធានាថា មានតែប្រព័ន្ធ​ប្រតិបត្តិការដែលបានចុះហត្ថលេខាជាផ្លូវការប៉ុណ្ណោះ ទើបអាចផ្ទុកនៅលើឧបករណ៍នេះបាន។"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"កម្មវិធីដំណើរការប្រព័ន្ធដែលបានដោះសោអាចឱ្យដំឡើងកំណែប្រព័ន្ធ​ប្រតិបត្តិការមិនផ្លូវការ ដែលរំលងការ​ត្រួត​ពិនិត្យ​សុវត្ថិភាពដែលបានប្រើក្នុងអំឡុងពេលចាប់ផ្ដើម។"</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"ស្ថានភាពចាប់ផ្ដើម"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"បាន​ផ្ទៀងផ្ទាត់"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"ស្ថានភាពចាប់ផ្ដើមដែលមានការផ្ទៀងផ្ទាត់បង្ហាញអំពីប្រព័ន្ធ​ប្រតិបត្តិការផ្លូវការ និងដែលមិនបានកែប្រែ ដែលជួយទប់ស្កាត់ការផ្លាស់ប្ដូរដែលគ្មានការអនុញ្ញាតចំពោះការកំណត់របស់ប្រព័ន្ធ​ប្រតិបត្តិការនេះ។"</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ចុះហត្ថលេខាដោយខ្លួនឯង"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ស្ថានភាពចាប់ផ្ដើមដែលបានចុះហត្ថលេខាដោយខ្លួនឯងបង្ហាញអំពីប្រព័ន្ធ​ប្រតិបត្តិការដែលបានចុះហត្ថលេខាដោយប្រើកូដផ្ទាល់ខ្លួនជាជាងកូដរបស់ក្រុមហ៊ុនផលិតផ្លូវការ។ នេះជាករណីធម្មតាសម្រាប់កម្មវិធីផ្ទាល់ខ្លួនដែលអ្នកបានដំឡើង ប៉ុន្តែអាចបង្កហានិភ័យ ប្រសិនបើអ្នកមិនបានអនុញ្ញាតដោយផ្ទាល់ទេ។"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"មិន​បាន​ផ្ទៀងផ្ទាត់"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"ស្ថានភាពចាប់ផ្ដើមដែលមិនបានផ្ទៀងផ្ទាត់បង្ហាញថា កម្មវិធីដំណើរការប្រព័ន្ធរបស់ឧបករណ៍អ្នកត្រូវបានដោះកូដ ដែលមានន័យថា ហាតវែរសុវត្ថិភាពមិនអាចផ្ទៀងផ្ទាត់សុក្រឹតភាពនៃប្រព័ន្ធ​ប្រតិបត្តិការបានទេ។ កម្មវិធីដំណើរការប្រព័ន្ធដែលបានដោះកូដអាចឱ្យកែប្រែកម្មវិធីប្រព័ន្ធ និងធ្វើឱ្យទិន្នន័យរបស់អ្នកប្រឈមនឹងហានិភ័យកាន់តែខ្ពស់ពីការគំរាមកំហែងផ្នែកសុវត្ថិភាព។"</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"មិនបានសម្រេច"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ស្ថានភាពចាប់ផ្ដើមដែលមិនបានសម្រេចបង្ហាញថា កម្មវិធីឧបករណ៍របស់អ្នកត្រូវបានកែប្រែ ខូច ឬរងការប៉ះពាល់។ ឧបករណ៍ត្រូវបានចាត់ទុកថារងការលុកលុយ និងប្រហែលជាមិនព្រមចាប់ផ្ដើមដូចធម្មតា ដើម្បីការពារទិន្នន័យរបស់អ្នក។"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ផ្ទៀងផ្ទាត់ដោយប្រើឧបករណ៍មួយទៀត"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"កូដតំណាងការចាប់ផ្ដើម​ដែលមាន​ការផ្ទៀងផ្ទាត់"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"អ្នកអាចផ្ទៀងផ្ទាត់ឡើងវិញថាតើកំណែ Android របស់អ្នកមានលក្ខណៈពិតឬអត់ ដោយប្រើឧបករណ៍ទីពីរដែលទុកចិត្ត។"</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"មិនអាច​ភ្ជាប់​បានទេ​"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"សូមពិនិត្យមើលបណ្ដាញ Wi-Fi ឬបណ្ដាញ​ទូរសព្ទ​ចល័តរបស់អ្នក រួចព្យាយាមម្ដងទៀត"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"មិនអាចផ្ទៀងផ្ទាត់ឧបករណ៍របស់អ្នកបានទេ"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ ឬទាក់ទងទៅក្រុមហ៊ុនផលិតឧបករណ៍របស់អ្នក ប្រសិនបើបញ្ហានៅតែកើតមាន"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"អ្វី​ដែល​អ្នក​ត្រូវ​ការ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ឧបករណ៍មួយទៀតដែលមានកម្មវិធីរុករកតាមអ៊ីនធឺណិត"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ប្រើកុំព្យូទ័រ ថេប្លេត ឬទូរសព្ទដែលអ្នកទុកចិត្ត។"</string>
@@ -4691,43 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"អនុញ្ញាតឱ្យ​កម្មវិធី​នេះ​អាន កែសម្រួល និងលុប​ឯកសារ​ទាំងអស់​នៅលើ​ឧបករណ៍​នេះ ឬឧបករណ៍ផ្ទុកទាំងឡាយ​ដែលបានភ្ជាប់។ ប្រសិនបើ​ផ្ដល់​ការអនុញ្ញាត កម្មវិធីនេះ​អាច​ចូលប្រើ​ឯកសារ ដោយ​មិនឱ្យ​អ្នកដឹង។"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"អាច​ចូលប្រើ​ឯកសារ​ទាំងអស់​បាន"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ស្វ័យប្រវត្តិកម្មអេក្រង់"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"អនុញ្ញាតឱ្យជំនួយការឌីជីថលមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់ ដើម្បីជួយអ្នកបំពេញកិច្ចការ"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"នៅពេលកម្មវិធីត្រូវបានកំណត់ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នក កម្មវិធីនោះអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីដែលអ្នកបានអនុញ្ញាត ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ជំនួយការឌីជីថលលំនាំដើម"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"ជំនួយការឌីជីថលផ្សេងទៀត"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ជំនួយការឌីជីថល"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"អ្នកមិនមានកម្មវិធីដែលអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់ទេ"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> អាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីដែលអ្នកបានអនុញ្ញាតឱ្យជួយអ្នកបំពេញកិច្ចការ។"</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"នៅពេល <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ត្រូវបានកំណត់ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នក វាអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីដែលអ្នកបានអនុញ្ញាត ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"កម្មវិធីដែលអ្នកបានជ្រើសរើស &lt;strong&gt;\"អនុញ្ញាតជានិច្ច\"&lt;/strong&gt; នៅក្នុងការអនុញ្ញាតបង្ហាញនៅទីនេះ។ កម្មវិធីដែលអ្នកបានអនុញ្ញាត &lt;strong&gt;\"លើកនេះតែប៉ុណ្ណោះ\"&lt;/strong&gt; ឬមិនបានអនុញ្ញាត មិនបង្ហាញទេ។"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
-    <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> ប្រហែលជានៅតែអាចធ្វើអន្តរកម្មជាមួយកម្មវិធីដែលបានភ្ជាប់ជាមួយ <xliff:g id="ID_2">%1$s</xliff:g> តាមវិធីផ្សេងទៀតបានដដែល ទោះបីជាអ្នកមិនអនុញ្ញាតឱ្យធ្វើស្វ័យប្រវត្តិកម្មអេក្រង់ក៏ដោយ។"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"នៅពេលអ្នកដកកម្មវិធីនៅលើអេក្រង់នេះចេញ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ប្រហែលជានៅតែអាចធ្វើអន្តរកម្មជាមួយកម្មវិធីដែលបានភ្ជាប់ជាមួយ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> តាមវិធីផ្សេងទៀតបានដដែល។"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"ទោះបីជាអ្នកជ្រើសរើស &lt;strong&gt;\"សួរគ្រប់ពេល\"&lt;/strong&gt; ឬ &lt;strong&gt;\"មិនអនុញ្ញាត\"&lt;/strong&gt; សម្រាប់កម្មវិធីណាមួយក៏ដោយ ក៏ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ប្រហែលជានៅតែអាចធ្វើអន្តរកម្មជាមួយកម្មវិធីនោះបានដដែល ប្រសិនបើកម្មវិធីនោះត្រូវបានភ្ជាប់ជាមួយ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> តាមវិធីផ្សេងទៀត។"</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"កម្មវិធីដែលអ្នកបានអនុញ្ញាត"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"អ្នកមិនទាន់បានអនុញ្ញាតឱ្យ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ប្រើស្វ័យប្រវត្តិកម្មអេក្រង់ជាមួយកម្មវិធីណាមួយនៅឡើយទេ"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"មានតែកម្មវិធីដែលអ្នកបានកំណត់ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នកប៉ុណ្ណោះ ទើបអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បាន។"</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"បានដកកម្មវិធីចេញ"</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"បានដកកម្មវិធីចេញ"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ជម្រើស​ច្រើនទៀត"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ដកកម្មវិធីទាំងអស់ចេញ"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"អនុញ្ញាត​ជានិច្ច"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"មិនបានអនុញ្ញាត"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"កំណត់ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ជាជំនួយការរបស់អ្នក ដើម្បីប្រើស្វ័យប្រវត្តិកម្មអេក្រង់"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"ការកំណត់ទាំងនេះនឹងត្រូវបានអនុវត្ត ពេល <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នក"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ការ​កំណត់ Google Assistant"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"សួរគ្រប់ពេល"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"អនុញ្ញាត​ជានិច្ច"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"មិនអនុញ្ញាត"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"កម្មវិធីដែលអ្នកបានអនុញ្ញាត"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"អ្នកមិនទាន់បានអនុញ្ញាតកម្មវិធីណាមួយនៅឡើយទេ"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"មានតែកម្មវិធីដែលអ្នកបានកំណត់ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នកប៉ុណ្ណោះ ទើបអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បាន។"</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"បានដកកម្មវិធីចេញ"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"បានដកកម្មវិធីទាំងអស់ចេញ"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ការ​កំណត់ Google Assistant"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ជម្រើស​ច្រើនទៀត"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
-    <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"អនុញ្ញាត​ជានិច្ច"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"មិនបានអនុញ្ញាត"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"កំពុងធ្វើស្វ័យប្រវត្តិកម្ម <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> អាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ដើម្បីជួយអ្នកបំពេញកិច្ចការ។"</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> ប្រហែលជានៅតែអាចធ្វើអន្តរកម្មជាមួយ <xliff:g id="ID_2">%2$s</xliff:g> តាមវិធីផ្សេងទៀតបានដដែល ទោះបីជាអ្នកមិនអនុញ្ញាតឱ្យធ្វើស្វ័យប្រវត្តិកម្មអេក្រង់ក៏ដោយ។"</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{បាន​អនុញ្ញាត​កម្មវិធី 1}other{បានអនុញ្ញាត​កម្មវិធី #}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"ការប្រើស្វ័យប្រវត្តិកម្មអេក្រង់នៅលើ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"អនុញ្ញាតឱ្យ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> មើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"ទោះបីជាអ្នកជ្រើសរើស &lt;strong&gt;\"សួរគ្រប់ពេល\"&lt;/strong&gt; ឬ &lt;strong&gt;\"មិនអនុញ្ញាត\"&lt;/strong&gt; ក៏ដោយ ក៏ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ប្រហែលជានៅតែអាចធ្វើអន្តរកម្មជាមួយកម្មវិធីនេះបានដដែល ប្រសិនបើកម្មវិធីនេះត្រូវបានភ្ជាប់ជាមួយ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> តាមវិធីផ្សេងទៀត។"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{បានអនុញ្ញាតកម្មវិធី 1 ជានិច្ច}other{បានអនុញ្ញាតកម្មវិធី # ជានិច្ច}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{បាន​អនុញ្ញាត​កម្មវិធី 1}other{បានអនុញ្ញាត​កម្មវិធី #}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"គ្មានកម្មវិធីដែលបានទទួល​ការអនុញ្ញាតទេ"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"គ្មានកម្មវិធីដែលបានទទួល​ការអនុញ្ញាតទេ"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ដកកម្មវិធីទាំងអស់ចេញ"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ជំនួយការឌីជីថលលំនាំដើម"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> មិនអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បានទេ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"មានតែជំនួយការឌីជីថលលំនាំដើមរបស់អ្នកប៉ុណ្ណោះ ទើបអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់បាន"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ប្ដូរជំនួយ​ការ"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"កម្មវិធីទាំងនេះអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់របស់កម្មវិធីដែលអ្នកបានអនុញ្ញាត ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"អ្នកមិនបានដំឡើងកម្មវិធីដែលអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់ទេ"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"កម្មវិធីទាំងនេះអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយខ្លឹមសារអេក្រង់ <xliff:g id="ID_1">%1$s</xliff:g> ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{ជំនួយការឌីជីថល 1}other{ជំនួយការឌីជីថល #}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"គ្មានកម្មវិធីដែលត្រូវបានអនុញ្ញាតជានិច្ចទេ"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"គ្មានជំនួយការឌីជីថល"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"នៅពេលកម្មវិធីត្រូវបានកំណត់ជាជំនួយការឌីជីថលលំនាំដើមរបស់អ្នក កម្មវិធីនោះអាចមើលឃើញ និងធ្វើអន្តរកម្មជាមួយ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ដើម្បីជួយអ្នកបំពេញកិច្ចការនានា។"</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"អ្នកមិនមានកម្មវិធីដែលអាចប្រើស្វ័យប្រវត្តិកម្មអេក្រង់ជាមួយ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ទេ"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ការជូនដំណឹងពេញអេក្រង់"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"អនុញ្ញាតការជូនដំណឹងពេញអេក្រង់ពីកម្មវិធីនេះ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"អនុញ្ញាតឱ្យកម្មវិធីនេះបង្ហាញការជូនដំណឹងពេញអេក្រង់ នៅពេលឧបករណ៍ត្រូវបានចាក់សោ។ កម្មវិធីអាចប្រើការជូនដំណឹងទាំងនេះ ដើម្បីរំលេចម៉ោងរោទ៍ ការហៅចូល ឬការជូនដំណឹងបន្ទាន់ផ្សេងទៀត។"</string>
@@ -4880,8 +4874,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ទើប​បាន​ធ្វើ​បច្ចុប្បន្នភាព​អម្បាញ់មិញ"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"មើល​ព័ត៌មាន​លម្អិត"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"មុខងារសន្សំសំចៃទិន្នន័យ"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"ទិន្នន័យ Wi-Fi ផ្អែកតាមទិន្នន័យដែលប្រើដែលគ្មានដែនកំណត់"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"ទិន្នន័យផ្ទៃខាងក្រោយបានបិទ"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"បើក"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"បិទ"</string>
@@ -5909,6 +5902,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"រថយន្ត"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ផ្សេង​ទៀត"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"មើល"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ដែនកំណត់នៃអត្រាទាញយកលើបណ្ដាញ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"កំណត់រចនាសម្ព័ន្ធដែនកំណត់នៃអត្រាចូលរបស់កម្រិតបញ្ជូនលើបណ្ដាញ ដែលត្រូវអនុវត្តចំពោះបណ្ដាញទាំងអស់ដែលផ្ដល់ការតភ្ជាប់អ៊ីនធឺណិត។"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"កំណត់រចនាសម្ព័ន្ធដែនកំណត់នៃអត្រាទាញយកលើបណ្ដាញ"</string>
@@ -6194,13 +6191,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ឈ្មោះ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"បាន​ដំឡើង​ថ្មីៗ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"អនុញ្ញាត​កម្មវិធី"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"បាន​ទប់ស្កាត់"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ប្រសិនបើអ្នកទប់ស្កាត់កម្មវិធីនេះ Android និងកម្មវិធីផ្សេងទៀតអាចនឹងលែងដំណើរការតាមការគ្រោងទុក។ សូមចាំថា អ្នក​មិនអាច​លុបកម្មវិធី​នេះ​បាន​ទេ ដោយសារកម្មវិធី​នេះត្រូវបាន​ដំឡើងជាមុន​នៅលើឧបករណ៍​នេះ។ ប្រសិនបើ​ទប់ស្កាត់ មានន័យថាអ្នក​បិទកម្មវិធីនេះ ហើយលាក់វានៅលើឧបករណ៍​របស់អ្នក។"</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ទប់ស្កាត់កម្មវិធី"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"បោះបង់"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"តម្រងខ្លឹមសារលើបណ្ដាញ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"តម្រងគេហទំព័រ, ទប់ស្កាត់គេហទំព័រ, តម្រងកម្មវិធីរុករកតាមអ៊ីនធឺណិត, ទប់ស្កាត់គេហទំព័រស្ដែងជ្រុល, ត្រងគេហទំព័រ, ទប់ស្កាត់លទ្ធផលស្វែងរក, ត្រងលទ្ធផលស្វែងរកស្ដែងជ្រុល, ការរឹតបន្តឹង​ខ្លឹមសារ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"គេហទំព័រ"</string>
@@ -6349,11 +6346,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"អនុញ្ញាតឱ្យកម្មវិធីស្វែងរកឧបករណ៍ធ្វើអន្តរកម្ម (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ប្រសិនបើអ្នកអនុញ្ញាតឱ្យចូលប្រើ កម្មវិធីគ្រោះថ្នាក់អាចប្រើកូដកែប្រែ HID របស់អ្នក ដើម្បីលុកលុយប្រព័ន្ធរបស់អ្នក។ ឧទាហរណ៍ កម្មវិធីអាចធ្វើត្រាប់តាមការបញ្ចូលពីក្ដារចុច ឬម៉ៅស៍របស់អ្នក ដើម្បីគ្រប់គ្រងប្រព័ន្ធរបស់អ្នក នៅពេលវាមិនបើក។ សូមប្រាកដថា អ្នកទុកចិត្តកម្មវិធី នៅពេលផ្ដល់សិទ្ធិចូលប្រើ។"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"បានលាក់, មនុស្ស, សិទ្ធិចូលប្រើ, ឧបករណ៍"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"ការគ្រប់គ្រងឧបករណ៍បញ្ចូល"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"អនុញ្ញាតឱ្យកម្មវិធីចូលប្រើឧបករណ៍បញ្ចូលរបស់អ្នក"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"អនុញ្ញាតឱ្យកម្មវិធីនេះផ្លាស់ប្ដូរទង្វើឧបករណ៍បញ្ចូលរបស់អ្នក។ ប្រសិនបើផ្ដល់ការអនុញ្ញាត កម្មវិធីនេះអាចកែប្រែគ្រាប់ចុច ឬប៊ូតុង ដើម្បីធ្វើសកម្មភាពគ្រោះថ្នាក់ដោយអ្នកមិនដឹងច្បាស់។"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ក្ដារចុច, ម៉ៅស៍, ឧបករណ៍ខាងក្រៅ, ការប្ដូរ​តាមបំណង"</string>
 </resources>

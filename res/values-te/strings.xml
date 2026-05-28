@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ఈ స్పెల్ చెకర్ మీరు టైప్ చేసే మొత్తం వచనాన్ని అలాగే పాస్‌వర్డ్‌లు మరియు క్రెడిట్ కార్డు నంబర్‌ల వంటి వ్యక్తిగత డేటాను సేకరించగలదు. ఇది యాప్ <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>లో అందించబడుతుంది. ఈ స్పెల్ చెకర్‌ను ఉపయోగించాలా?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"సెట్టింగ్‌లు"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"భాష"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"కీబోర్డ్ స్విచ్ కీని చూపండి"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ఇన్‌పుట్ ఫీల్డ్‌ను ఎంచుకున్నప్పుడు నావిగేషన్ బార్‌లో కీబోర్డ్ స్విచ్చర్ బటన్‌ను చూపడానికి అనుమతించండి"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"కీబోర్డ్ యాప్‌లు"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన లాంగ్వేజ్ &amp; యాప్ సెట్టింగ్‌లు"</string>
@@ -4428,47 +4429,41 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ఇప్పుడు కాదు"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"అధునాతన మెమరీ రక్షణ గురించి మరింత తెలుసుకోండి."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS వెరిఫికేషన్"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"మీ డివైజ్ బిల్డ్ నంబర్, బిల్డ్ స్టేట్ సెక్యూరిటీని చెక్ చేయండి"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"వెరిఫికేషన్, పారదర్శకత, బైనరీ, సెక్యూరిటీ, బిల్డ్"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"మీ డివైజ్ అధికారిక, సురక్షితమైన Android వెర్షన్‌తో నడుస్తుందో లేదో Android OS వెరిఫికేషన్ నిర్ధారిస్తుంది.\n\nమరింత భద్రత కోసం, స్వతంత్రంగా వెరిఫై చేయడానికి మీరు నమ్మకమైన వేరొక డివైజ్‌ను ఉపయోగించవచ్చు."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"సమాచారం అందుబాటులో లేదు."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect ఆమోదం"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"ఆమోదం పొందింది"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"ఆమోదం పొందలేదు"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ అయింది, కాబట్టి ఇది, Google, ఇంకా Play Store నుండి యాప్‌లను సురక్షితంగా రన్ చేయగలదు."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ కాలేదు, కాబట్టి ఇది సురక్షితం కాకపోవచ్చు."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"బిల్డ్ నంబర్"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"విస్తృతంగా డిస్ట్రిబ్యూట్ అయింది"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"అంతగా వాడుకలో లేదు"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"మీ డివైజ్‌లోని Android వెర్షన్‌ను చాలా ఇతర డివైజ్‌లు ఉపయోగిస్తున్నాయి. విస్తృతంగా అందుబాటులో ఉన్న బిల్డ్‌లు మరింత సురక్షితంగా ఉండే అవకాశం ఉంది."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"మీరు ఉపయోగిస్తున్న ఈ నిర్దిష్ట Android వెర్షన్ చాలా తక్కువ డివైజ్‌ల్లో మాత్రమే ఉంది. ఇది అనుకూల లేదా గడువు ముగిసిన సాఫ్ట్‌వేర్‌ను సూచించవచ్చు. డివైజ్ అప్‌డేట్‌లను చేసుకోవాలని సూచించడమైనది."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"బూట్‌లోడర్"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"లాక్ అయింది"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"అన్‌లాక్ చేయబడింది"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"లాక్ చేసిన బూట్‌లోడర్ ఈ డివైజ్‌లో అధికారిక, సంతకం చేసిన ఆపరేటింగ్ సిస్టమ్ మాత్రమే లోడ్ చేయగలదని నిర్ధారిస్తుంది."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"అన్‌లాక్ చేసిన బూట్‌లోడర్ ఆపరేటింగ్ సిస్టమ్‌ల అనధికారిక వెర్షన్‌లను ఇన్‌స్టాల్ చేయడానికి అనుమతిస్తుంది, ఇది స్టార్టప్ సమయంలో ఉపయోగించే సెక్యూరిటీ చెక్‌లను బైపాస్ చేస్తుంది."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"బూట్ స్టేట్"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"వెరిఫై అయింది"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"వెరిఫై చేయబడిన బూట్ స్టేట్ అనేది అధికారిక, మార్చని ఆపరేటింగ్ సిస్టమ్‌ను సూచిస్తుంది, ఇది దాని సెట్టింగ్‌లకు అనధికారిక మార్పులను చేయకుండా నిరోధించడంలో సహాయపడుతుంది."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"స్వీయ సంతకం గలది"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"స్వీయ సంతకం గల బూట్ స్టేట్ అనేది అధికారిక తయారీదారు కీకి బదులుగా అనుకూల కీతో సంతకం చేసిన ఆపరేటింగ్ సిస్టమ్‌ను సూచిస్తుంది. మీరు ఇన్‌స్టాల్ చేసిన అనుకూల సాఫ్ట్‌వేర్‌కు ఇది సాధారణం, కానీ మీరు వ్యక్తిగతంగా దాన్ని ప్రామాణీకరించకపోతే ప్రమాదాలు జరిగే అవకాశం ఉంది."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"వెరిఫై చేయనిది"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"వెరిఫై చేయని బూట్ స్టేట్ మీ డివైజ్ బూట్‌లోడర్ అన్‌లాక్ చేయబడిందని సూచిస్తుంది, అంటే సురక్షిత హార్డ్‌వేర్ ఆపరేటింగ్ సిస్టమ్ ఇంటెగ్రిటీని వెరిఫై చేయలేదు. అన్‌లాక్ చేసిన బూట్‌లోడర్ సిస్టమ్ సాఫ్ట్‌వేర్‌ను మార్చడానికి అనుమతినిస్తుంది, మీ డేటా సెక్యూరిటీ ముప్పులకు గురయ్యే ప్రమాదాన్ని మరింత పెంచుతుంది."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"విఫలమైంది"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"బూట్ స్టేట్ విఫలమైతే, మీ డివైజ్ సాఫ్ట్‌వేర్ మారిందని, పాడైందని లేదా ట్యాంపర్ అయిందని సూచిస్తుంది. డివైజ్ హ్యాక్ చేయబడినట్లు పరిగణించబడుతుంది, మీ డేటాను రక్షించడానికి సాధారణంగా ప్రారంభించడాన్ని నిరాకరించవచ్చు."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"వేరొక డివైజ్‌తో వెరిఫై చేయండి"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"వెరిఫై చేయబడిన బూట్ హ్యాష్"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"మీరు నమ్మదగిన మరొక డివైజ్‌ను ఉపయోగించి, మీ Android వెర్షన్ అసలైనదో కాదో డబుల్-చెక్ చేసుకోవచ్చు."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"కనెక్ట్ చేయడం సాధ్యపడదు"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"మీ Wi-Fiని లేదా మొబైల్ నెట్‌వర్క్‌ను చెక్ చేసి, మళ్లీ ట్రై చేయండి"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"మీ డివైజ్‌ను వెరిఫై చేయడం సాధ్యపడదు"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"తర్వాత మళ్లీ ట్రై చేయండి, లేదా సమస్య కొనసాగితే మీ డివైజ్ తయారీదారుని సంప్రదించండి"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"మీకు అవసరమైనవి"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"బ్రౌజర్ ఉన్న మరొక డివైజ్"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"మీరు విశ్వసించే కంప్యూటర్, టాబ్లెట్ లేదా ఫోన్‌ను ఉపయోగించండి."</string>
@@ -4691,39 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ఈ డివైజ్‌లో, లేదా కనెక్ట్ చేయబడిన ఏవైనా స్టోరేజ్ వాల్యూమ్‌ల్లో, అన్ని ఫైళ్లను రీడ్ చేయడానికి, మార్చడానికి, తొలగించడానికి ఈ యాప్‌నకు అనుమతిని ఇవ్వండి. అటువంటి అనుమతిని మీరు మంజూరు చేస్తే, మీకు ప్రత్యేకంగా తెలియపరచకుండానే మీ ఫైళ్లను ఈ యాప్ యాక్సెస్ చేయవచ్చు."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"అన్ని ఫైళ్లను యాక్సెస్ చేయగలవు"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"స్క్రీన్ ఆటోమేషన్"</string>
-    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"మీరు టాస్క్‌లను పూర్తి చేయడంలో సహాయపడటానికి అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను <xliff:g id="ID_1">%1$s</xliff:g> చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి స్క్రీన్ కంటెంట్‌ను చూడటానికి, ఇంటరాక్ట్ అవ్వడానికి డిజిటల్ అసిస్టెంట్‌లను అనుమతించండి"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"యాప్‌ను మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా సెట్ చేసినప్పుడు, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి మీరు అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను అది చూడగలదు, దానితో ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"ఇతర డిజిటల్ అసిస్టెంట్‌లు"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"డిజిటల్ అసిస్టెంట్‌లు"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"మీ వద్ద స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగల యాప్‌లు ఏవీ లేవు"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"మీరు టాస్క్‌లను పూర్తి చేయడంలో సహాయపడటానికి అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>‌ను మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా సెట్ చేసినప్పుడు, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి మీరు అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను అది చూడగలదు, దానితో ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"మీరు అనుమతులలో &lt;strong&gt;ఎల్లప్పుడూ అనుమతించండి&lt;/strong&gt;ని ఎంచుకున్న యాప్‌లు ఇక్కడ చూపబడతాయి. మీరు &lt;strong&gt;ఈసారి మాత్రమే&lt;/strong&gt; అనుమతించిన లేదా అనుమతించని యాప్‌లు చూపబడవు."</string>
-    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"మీరు ఈ స్క్రీన్‌లో ఏదైనా యాప్‌ను తీసివేసినప్పుడు, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"మీరు స్క్రీన్ ఆటోమేషన్ కోసం అనుమతించకపోయినా, ఇతర మార్గాల్లో <xliff:g id="ID_2">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌తో <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
-    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి, స్క్రీన్ కంటెంట్‌ను చూడటానికి, ఇంటరాక్ట్ అవ్వడానికి యాప్‌లను అనుమతించండి"</string>
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"మీరు ఈ స్క్రీన్‌లో ఏదైనా యాప్‌ను తీసివేసినప్పుడు, ఇతర మార్గాల్లో <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉన్న యాప్‌లతో <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ఇప్పటికీ ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"మీరు యాప్ కోసం &lt;strong&gt;ప్రతిసారీ అడగండి&lt;/strong&gt; లేదా &lt;strong&gt;అనుమతించవద్దు&lt;/strong&gt;ను ఎంచుకున్నప్పటికీ, అది ఇతర మార్గాల్లో <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉంటే, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ఇప్పటికీ ఆ యాప్‌తో ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"మీరు అనుమతించిన యాప్‌లు"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"మీరు ఇంకా ఏ యాప్‌తోనూ స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించడానికి <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>‌ను అనుమతించలేదు"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా మీరు సెట్ చేసిన యాప్ మాత్రమే స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగలదు."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"యాప్‌ను తీసివేశారు"</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"యాప్‌లను తీసివేశారు"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"మరిన్ని ఆప్షన్‌లు"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"యాప్‌లన్నింటినీ రిమూవ్ చేయండి"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ఎల్లవేళలా అనుమతించబడుతుంది"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"అనుమతించబడలేదు"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"స్క్రీన్ ఆటోమేషన్ వాడటానికి <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>‌ను మీ అసిస్టెంట్‌గా సెట్ చేయండి"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> అయితే, ఈ సెట్టింగ్స్ వర్తిస్తాయి"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant సెట్టింగ్‌లు"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ప్రతిసారి అడగాలి"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ఎల్లవేళలా అనుమతించండి"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"అనుమతించవద్దు"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"మీరు అనుమతించిన యాప్‌లు"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"మీరు ఇంకా ఏ యాప్‌లనూ అనుమతించలేదు"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా మీరు సెట్ చేసిన యాప్ మాత్రమే స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగలదు."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"యాప్‌ను తీసివేశారు"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"యాప్‌లన్నీ రిమూవ్ అయ్యాయి"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant సెట్టింగ్‌లు"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"మరిన్ని ఆప్షన్‌లు"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"యాప్ లిస్ట్‌ను క్లియర్ చేయండి"</string>
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ఎల్లవేళలా అనుమతించబడుతుంది"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"అనుమతించబడలేదు"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ఆటోమేట్ అవుతోంది"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> స్క్రీన్ కంటెంట్‌ను చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"మీరు స్క్రీన్ ఆటోమేషన్ కోసం అనుమతించకపోయినా, <xliff:g id="ID_1">%1$s</xliff:g> ఇప్పటికీ ఇతర మార్గాల్లో <xliff:g id="ID_2">%2$s</xliff:g>‌తో ఇంటరాక్ట్ అవ్వగలదు."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 యాప్‌ను అనుమతించారు}other{# యాప్‌లను అనుమతించారు}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>‌లో స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగిస్తున్నారు"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> స్క్రీన్ కంటెంట్‌ను చూడటానికి, ఇంటరాక్ట్ అవ్వడానికి <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>‌ను అనుమతించండి."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"మీరు &lt;strong&gt;ప్రతిసారీ అడగండి&lt;/strong&gt; లేదా &lt;strong&gt;అనుమతించవద్దు&lt;/strong&gt;ను ఎంచుకున్నప్పటికీ, ఈ యాప్ ఇతర మార్గాల్లో <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>‌కు కనెక్ట్ అయి ఉంటే, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ఇప్పటికీ దానితో ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 యాప్ ఎల్లవేళలా అనుమతించబడుతుంది}other{# యాప్‌లు ఎల్లవేళలా అనుమతించబడతాయి}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 యాప్‌ను అనుమతించారు}other{# యాప్‌లను అనుమతించారు}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ఏ యాప్‌నకు అనుమతి లేదు"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"ఏ యాప్‌నకు అనుమతి లేదు"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"యాప్‌లన్నింటినీ రిమూవ్ చేయండి"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించలేదు"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"డిఫాల్ట్ డిజిటల్ అసిస్టెంట్ మాత్రమే స్క్రీన్ ఆటోమేషన్ వాడగలదు"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"అసిస్టెంట్‌ను మార్చండి"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"మీరు అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను ఈ యాప్‌లు చూడగలవు, ఇంటరాక్ట్ అవ్వగలవు, తద్వారా టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడతాయి."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"మీరు స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగల యాప్‌లు ఏవీ ఇన్‌స్టాల్ చేయలేదు"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి ఈ యాప్‌లు <xliff:g id="ID_1">%1$s</xliff:g> స్క్రీన్ కంటెంట్‌ను చూడగలవు, ఇంటరాక్ట్ అవ్వగలవు."</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 డిజిటల్ అసిస్టెంట్}other{# డిజిటల్ అసిస్టెంట్‌లు}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ఎల్లవేళలా అనుమతించబడే యాప్‌లు ఏవీ లేవు"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"డిజిటల్ అసిస్టెంట్‌లు ఏవీ లేవు"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"యాప్‌ను మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా సెట్ చేసినప్పుడు, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి అది <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>‌ను చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>‌తో స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగల యాప్‌లు ఏవీ మీ వద్ద లేవు"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ఫుల్ స్క్రీన్ నోటిఫికేషన్‌లు"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ఈ యాప్ నుండి ఫుల్ స్క్రీన్ నోటిఫికేషన్‌లను అనుమతించండి"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"పరికరం లాక్‌లో ఉన్నప్పుడు నోటిఫికేషన్లను చూపడానికి ఈ యాప్‌ను అనుమతించండి. ఈ నోటిఫికేషన్లు ఫుల్ స్క్రీన్‌లో కనిపిస్తాయి. అలారాలు, ఇన్‌కమింగ్ కాల్స్ లేదా ఇతర అత్యవసర నోటిఫికేషన్‌లను హైలైట్ చేయడానికి యాప్‌లు వీటిని ఉపయోగించవచ్చు."</string>
@@ -5904,6 +5902,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"కారు"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ఇతరం"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"వాచ్"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"నెట్‌వర్క్ డౌన్‌లోడ్ రేట్ పరిమితి"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"నెట్‌వర్క్ బ్యాండ్‌విడ్త్ యొక్క ఎంటర్‌ రేట్ లిమిట్‌ను కాన్ఫిగర్ చేయండి. ఇంటర్నెట్ కనెక్టివిటీని అందించే అన్ని నెట్‌వర్క్‌లకు ఈ పరిమితి వర్తిస్తుంది."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"నెట్‌వర్క్ డౌన్‌లోడ్ రేట్ పరిమితిని కాన్ఫిగర్ చేయండి"</string>
@@ -6190,13 +6192,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"పేరు"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ఇటీవల ఇన్‌స్టాల్ చేసినవి"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"యాప్‌ను అనుమతించండి"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"బ్లాక్ అయి ఉంది"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"మీరు ఈ యాప్‌ను బ్లాక్ చేస్తే, Android, ఇతర యాప్‌లు ఇకపై ఉద్దేశించిన రీతిలో పని చేయకపోవచ్చు. ఈ యాప్ ఈ డివైజ్‌లో ప్రీ-ఇన్‌స్టాల్ చేసి, అందించినందున మీరు దీనిని తొలగించలేరని గుర్తుంచుకోండి. బ్లాక్ చేయడం ద్వారా, మీరు ఈ యాప్‌ను ఆఫ్ చేసి, మీ డివైజ్‌లో దానిని దాచవచ్చు."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"యాప్ బ్లాక్ చేయండి"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"రద్దు చేయండి"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"వెబ్ కంటెంట్ ఫిల్టర్‌లు"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"వెబ్‌సైట్ ఫిల్టర్‌లు, సైట్‌లను బ్లాక్ చేయండి, బ్రౌజర్ ఫిల్టర్‌లు, అందరికీ తగని సైట్‌లను బ్లాక్ చేయండి, సైట్‌లను ఫిల్టర్ చేయండి, సెర్చ్ ఫలితాలను బ్లాక్ చేయండి, అందరికీ తగని సెర్చ్ ఫలితాలను ఫిల్టర్ చేయండి, కంటెంట్ పరిమితులు"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"వెబ్‌సైట్‌లు"</string>
@@ -6345,11 +6347,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"హ్యూమన్ ఇంటర్‌ఫేస్ డివైజ్‌లను (HIDలు) కనుగొనడానికి యాప్‌ను అనుమతించండి"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"మీరు యాక్సెస్‌ను అనుమతిస్తే, హానికరమైన యాప్‌లు మీ సిస్టమ్‌కు హాని కలిగించడానికి మీ HIDలను రీప్రోగ్రామ్ చేయవచ్చు. ఉదాహరణకు, మీ సిస్టమ్ తెరిచి లేనప్పుడు దాన్ని కంట్రోల్ చేయడానికి యాప్‌లు మీ కీబోర్డ్ లేదా మౌస్ ఇన్‌పుట్‌లను సిమ్యులేట్ చేయగలవు. యాక్సెస్‌ను అనుమతించేటప్పుడు మీరు యాప్‌లను విశ్వసిస్తున్నారని నిర్ధారించుకోండి."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, హ్యూమన్, యాక్సెస్, డివైజ్"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"ఇన్‌పుట్ డివైజ్ మేనేజ్‌మెంట్"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"మీ ఇన్‌పుట్ డివైజ్(ల)ను యాక్సెస్ చేయడానికి యాప్‌ను అనుమతించండి"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"మీ ఇన్‌పుట్ డివైజ్‌ల ప్రవర్తనను మార్చడానికి ఈ యాప్‌ను అనుమతించండి. అనుమతిని మంజూరు చేస్తే, మీ ప్రత్యేకమైన అనుమతి లేకుండా ప్రమాదకరమైన చర్యలను నిర్వహించడానికి కీలు లేదా బటన్‌లను మార్చవచ్చు."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"కీబోర్డ్, మౌస్, పెరిఫెరల్, అనుకూలంగా మార్చడం"</string>
 </resources>

@@ -1518,16 +1518,16 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN을 Android에서 관리함"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"휴대전화를 사용하려면 PIN 필요"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"자동 SIM 보호를 사용하려면 잠금 화면을 설정해야 하며, 현재는 수동으로만 설정할 수 있습니다."</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM 잠금을 사용 설정하려면 PIN을 입력하세요"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"계속하려면 현재 SIM PIN을 입력하세요"</string>
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM 잠금을 사용 설정하려면 PIN 입력"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"계속하려면 현재 SIM PIN을 입력하세요."</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM 잠금을 사용 중지하려면 PIN 입력"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"이동통신사 기본값 사용"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM 보호 모드 선택"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"수동"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"자동(Android 관리)"</string>
-    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"새 SIM PIN을 설정하세요"</string>
-    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN은 4~8자리 숫자여야 합니다"</string>
-    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN을 다시 입력하세요"</string>
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"새 SIM PIN 설정"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN은 4~8자리 숫자여야 합니다."</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN 다시 입력"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN이 일치하지 않습니다. 새 SIM PIN을 확인하세요."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}other{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PIN 입력"</string>
@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> 앱에서 지원하는 이 맞춤법 검사기를 사용하면 비밀번호 및 신용카드 번호와 같은 개인 정보를 비롯하여 입력한 모든 텍스트가 수집될 수 있습니다. 사용하시겠습니까?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"설정"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"언어"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"키보드 전환 버튼 표시"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"입력란이 선택되면 탐색 메뉴에 키보드 전환 버튼이 표시되도록 허용합니다."</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"키보드 앱"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>의 언어 및 앱 설정"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"나중에"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"고급 메모리 보호에 대해 자세히 알아봅니다."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS 확인"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"기기 빌드 번호 및 빌드 상태의 보안 확인"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"인증, 투명성, 바이너리, 보안, 빌드"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS 확인은 기기가 공식적이고 안전한 Android 버전을 실행 중인지 확인합니다.\n\n보안을 강화하려면 신뢰할 수 있는 보조 기기를 사용하여 독립적인 확인을 수행할 수 있습니다."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"사용할 수 있는 정보가 없습니다."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play 프로텍트 승인"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"승인됨"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"승인되지 않음"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"이 기기는 Android 호환성 테스트를 통과했으며, Google 및 Play 스토어의 앱을 안전하게 실행할 수 있습니다."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"이 기기는 Android 호환성 테스트를 통과하지 않았으며 안전하지 않을 수 있습니다."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"빌드 번호"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"널리 배포됨"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"널리 사용되지 않음"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"지금 사용 중인 기기의 Android 버전이 다른 기기에서도 많이 사용되고 있습니다. 널리 배포된 빌드는 안전할 가능성이 높습니다."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"지금 사용 중인 Android 버전이 다른 기기에서 거의 공유되지 않습니다. 맞춤형이거나 오래된 소프트웨어일 가능성이 있습니다. 기기를 업데이트하는 것이 좋습니다."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"부트로더"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"잠김"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"잠금 해제됨"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"잠긴 부트로더를 사용하면 인증된 공식 운영체제만 이 기기에 로드할 수 있습니다."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"잠금 해제된 부트로더를 사용하면 비공식 버전의 운영체제를 설치할 수 있으며, 이 경우 부팅 중에 사용되는 보안 검사를 우회하게 됩니다."</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"다른 기기로 확인"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"자체 검사 부팅 해시"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"신뢰할 수 있는 다른 기기를 사용하여 Android 버전이 정품인지 재확인할 수 있습니다"</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"연결할 수 없음"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Wi-Fi 또는 모바일 네트워크를 확인한 후 다시 시도하세요"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"기기를 인증할 수 없음"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"나중에 다시 시도해 보세요. 문제가 계속되면 기기 제조업체에 문의하세요"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"필요한 항목"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"브라우저가 있는 다른 기기"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"신뢰할 수 있는 컴퓨터, 태블릿 또는 휴대전화를 사용하세요."</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"앱이 이 기기 또는 연결된 모든 저장장치에 있는 파일을 모두 읽고 수정하고 삭제하도록 허용합니다. 권한을 부여하면 앱이 나에게 명시적으로 알리지 않고도 파일에 액세스할 수 있습니다."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"모든 파일에 액세스 가능"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"스마트 화면 비서"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"기본 디지털 어시스턴트"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"권한에서 &lt;strong&gt;항상 허용&lt;/strong&gt;을 선택한 앱이 여기에 표시됩니다. &lt;strong&gt;이번만 허용&lt;/strong&gt;을 선택했거나 허용하지 않은 앱은 표시되지 않습니다."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"스마트 화면 비서를 허용하지 않더라도 <xliff:g id="ID_1">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="ID_2">%1$s</xliff:g>에 연결된 앱과 계속 상호작용할 수도 있습니다."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"허용한 앱"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"기본 디지털 어시스턴트로 설정한 앱만 스마트 화면 비서를 사용할 수 있습니다."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"앱 삭제됨"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"옵션 더보기"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"모든 앱 삭제"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"항상 허용됨"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"허용되지 않음"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"어시스턴트 설정"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"항상 확인"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"항상 허용"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"허용 안함"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"허용한 앱"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"아직 허용된 앱이 없습니다"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"기본 디지털 어시스턴트로 설정한 앱만 스마트 화면 비서를 사용할 수 있습니다."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"앱 삭제됨"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"모든 앱 삭제됨"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"어시스턴트 설정"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"옵션 더보기"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"항상 허용됨"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"허용되지 않음"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> 자동화 중"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>에서 사용자가 작업을 완료할 수 있도록 돕기 위해 <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>의 화면 콘텐츠를 보고 상호작용할 수 있습니다."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"스마트 화면 비서를 허용하지 않더라도 <xliff:g id="ID_1">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="ID_2">%2$s</xliff:g> 앱과 계속 상호작용할 수도 있습니다."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{앱 1개 허용됨}other{앱 #개 허용됨}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{앱 1개 허용됨}other{앱 #개 허용됨}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"허용된 앱 없음"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"허용된 앱 없음"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"모든 앱 삭제"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"기본 디지털 어시스턴트"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g>에서 스마트 화면 비서를 사용할 수 없음"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"기본 디지털 어시스턴트만 스마트 화면 비서를 사용할 수 있습니다"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"어시스턴트 변경"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"다음 앱은 작업을 완료하도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"스마트 화면 비서를 사용할 수 있는 앱을 설치하지 않았습니다"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"아래의 앱은 사용자가 작업을 완료할 수 있도록 돕기 위해 <xliff:g id="ID_1">%1$s</xliff:g>의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"전체 화면 알림"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"이 앱에 전체 화면 알림 허용"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"기기가 잠겨 있을 때 앱에서 알림을 전체 화면에 표시할 수 있도록 허용합니다. 앱에서는 이러한 방식으로 알람, 수신 전화 또는 기타 긴급 알림을 강조 표시할 수 있습니다."</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"조금 전 업데이트됨"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"세부정보 보기"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"데이터 절약 모드"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"무제한 데이터 전송량 제한이 있는 Wi-Fi 데이터"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"백그라운드 데이터 사용 중지됨"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"사용"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"사용 안함"</string>
@@ -5909,6 +5933,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"자동차"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"기타"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"워치"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"네트워크 다운로드 속도 제한"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"인터넷 연결을 제공하는 모든 네트워크에 적용할 네트워크 대역폭 인그레스 속도 제한을 설정합니다."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"네트워크 다운로드 속도 제한 설정"</string>
@@ -6194,13 +6222,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"이름"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"최근 설치됨"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"차단됨"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"이 앱을 차단하면 Android와 다른 앱이 제대로 작동하지 않을 수도 있습니다. 기기에 사전 설치된 앱이므로 이 앱을 삭제할 수 없습니다. 차단하면 이 앱이 사용 중지되고 기기에서 숨겨집니다."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"앱 차단"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"취소"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"웹 콘텐츠 필터"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"웹사이트 필터, 사이트 차단, 브라우저 필터, 선정적인 사이트 차단, 사이트 필터링, 검색 결과 차단, 선정적인 검색 결과 필터링, 콘텐츠 제한"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"웹사이트"</string>
@@ -6349,11 +6377,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"앱에서 인간 인터페이스 기기(HID)를 검색하도록 허용"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"액세스를 허용하면 악성 앱이 HID를 재프로그래밍하여 시스템을 손상시킬 수 있습니다. 예를 들어 시스템이 닫혀 있을 때 앱이 키보드 또는 마우스 입력을 시뮬레이션하여 시스템을 제어할 수 있습니다. 액세스를 허용할 때는 신뢰할 수 있는 앱인지 확인하세요."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, 인간, 액세스, 기기"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"입력 기기 관리"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"앱에서 입력 기기에 액세스하도록 허용"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"이 앱이 입력 기기의 동작을 변경하는 것을 허용합니다. 권한을 부여하면 앱이 사용자에게 명시적으로 알리지 않고도 키 또는 버튼을 수정하여 위험한 작업을 수행할 수 있습니다."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"키보드, 마우스, 주변기기, 맞춤설정"</string>
 </resources>

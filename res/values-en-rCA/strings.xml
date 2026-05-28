@@ -2132,7 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"This spell checker may be able to collect all the text you type, including personal data like passwords and credit card numbers. It comes from the app <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Use this spell checker?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Settings"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Language"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Show the keyboard switch key"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Show the keyboard switcher button"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Allow the keyboard switcher button to be shown in the navigation bar, when an input field is selected"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Keyboard apps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Language and app settings for <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4447,6 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Unlocked"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"A locked bootloader ensures that only the official, signed operating system can load on this device."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"An unlocked bootloader allows unofficial versions of operating systems to be installed, which bypasses the security checks used during startup."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Boot state"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verified"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"A verified boot state indicates an official and unmodified operating system that helps prevent unauthorized changes to its settings."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Self-signed"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"A self-signed boot state indicates an operating system that has been signed with a custom key rather than the official manufacturer\'s key. This is typical for custom software you\'ve installed, but may pose risks if you didn\'t personally authorize it."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Unverified"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"An unverified boot state suggests that your device\'s bootloader is unlocked, which means the secure hardware cannot verify the integrity of the operating system. An unlocked bootloader allows the system software to be modified and puts your data at a higher risk from security threats."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Failed"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"A failed boot state suggests that your device software has been altered, corrupted or tampered with. The device is considered compromised and may refuse to start up normally to protect your data."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verify with another device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"You can double-check if your Android version is authentic by using a trusted second device."</string>
@@ -4676,39 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Allow this app to read, modify and delete all files on this device or any connected storage volumes. If granted, app may access files without your explicit knowledge."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Can access all files"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Screen automation"</string>
-    <string name="computer_control_automation_sub_heading" msgid="1099832177091649949">"<xliff:g id="ID_1">%1$s</xliff:g> can see and interact with the screen content of apps that you’ve allowed to help you complete tasks."</string>
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Allow digital assistants to see and interact with screen content to help you complete tasks"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"When an app is set as your default digital assistant, it can see and interact with the screen content of apps you’ve allowed to help you complete tasks."</string>
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Default digital assistant"</string>
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Other digital assistants"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digital assistants"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"You don’t have any apps that can use screen automation"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> can see and interact with the screen content of apps you’ve allowed to help you complete tasks."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"When <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> is set as your default digital assistant, it can see and interact with the screen content of apps you’ve allowed to help you complete tasks."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps for which you chose &lt;strong&gt;Always Allow&lt;/strong&gt; in permissions are shown here. Apps you allowed &lt;strong&gt;Only this time&lt;/strong&gt; or didn’t allow aren’t shown."</string>
-    <string name="computer_control_automation_footer_summary" msgid="7079876304600261268">"When you remove an app on this screen, <xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with an app that is connected to <xliff:g id="ID_2">%1$s</xliff:g> in other ways, even if you don’t allow it for screen automation."</string>
-    <string name="computer_control_automation_page_summary" msgid="4173620278618196142">"Allow apps to see and interact with screen content to help you complete tasks"</string>
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"When you remove an app on this screen, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> may still be able to interact with apps that are connected to <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> in other ways."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Even if you choose &lt;strong&gt;Ask every time&lt;/strong&gt; or &lt;strong&gt;Don’t allow&lt;/strong&gt; for an app, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> may still be able to interact with that app if it’s connected to <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> in other ways."</string>
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps you’ve allowed"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"You haven’t allowed <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> to use screen automation with any app yet"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Only the app you’ve set as your default digital assistant can use screen automation."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App removed"</string>
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Apps removed"</string>
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"More options"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Remove all apps"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Always allowed"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Not allowed"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Set <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> as your assistant to use screen automation"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"These settings will apply when <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> is your default digital assistant"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant settings"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Ask every time"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Always allow"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Don’t allow"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps you’ve allowed"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"You haven’t allowed any apps yet"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Only the app you’ve set as your default digital assistant can use screen automation."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App removed"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"All apps removed"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant settings"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"More options"</string>
-    <string name="computer_control_automation_reset_all_apps" msgid="665136497592573949">"Clear app list"</string>
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Always allowed"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Not allowed"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automating <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> can see and interact with screen content of <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>, to help you complete tasks."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> may still be able to interact with <xliff:g id="ID_2">%2$s</xliff:g> in other ways, even if you don’t allow it for screen automation."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app allowed}other{# apps allowed}}"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Using screen automation on <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Allow <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> to see and interact with screen content of <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> to help you complete tasks."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Even if you choose &lt;strong&gt;Ask every time&lt;/strong&gt; or &lt;strong&gt;Don’t allow&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> may still be able to interact with this app if it’s connected to <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> in other ways."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app always allowed}other{# apps always allowed}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app allowed}other{# apps allowed}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"No apps allowed"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"No apps allowed"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Remove all apps"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Default digital assistant"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> can’t use screen automation"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Only your default digital assistant can use screen automation"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Change assistant"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"These apps can see and interact with the screen content of apps you’ve allowed to help you complete tasks."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"You haven’t installed any apps that can use screen automation"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"These apps can see and interact with <xliff:g id="ID_1">%1$s</xliff:g> screen content to help you complete tasks."</string>
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digital assistant}other{# digital assistants}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"No apps always allowed"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"No digital assistants"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"When an app is set as your default digital assistant, it can see and interact with <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> to help you complete tasks."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"You don’t have any apps that can use screen automation with <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Full-screen notifications"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Allow full-screen notifications from this app"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Allow this app to show notifications that take up the full screen when the device is locked. Apps may use these to highlight alarms, incoming calls, or other urgent notifications."</string>
@@ -5889,6 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Car"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Other"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Watch"</string>
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Select device type"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Selecting the right device type helps this phone with auto connection logic"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Network download rate limit"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configure the network bandwidth ingress rate limit which is applied to all networks that provide internet connectivity."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configure network download rate limit"</string>
@@ -6174,13 +6188,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Name"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recently installed"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Allow app"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blocked"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"If you block this app, Android and other apps may no longer function as intended. Keep in mind, you can’t delete this app since it came pre-installed on this device. By blocking, you turn this app off and hide it on your device."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Block app"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancel"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

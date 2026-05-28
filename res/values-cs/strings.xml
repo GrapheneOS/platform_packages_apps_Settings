@@ -1519,7 +1519,7 @@
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"K použití telefonu vyžadovat PIN"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Automatická ochrana SIM karty vyžaduje zámek obrazovky, teď je k dispozici pouze manuální"</string>
     <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Pokud chcete zapnout zámek SIM karty, zadejte PIN"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"Pokud chcete pokračovat, zadejte PIN SIM karty"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Abyste mohli pokračovat, zadejte stávající PIN SIM karty"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Pokud chcete vypnout zámek SIM karty, zadejte PIN"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Použít výchozí nastavení operátora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Vyberte režim ochrany SIM karty"</string>
@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Prostřednictvím této kontroly pravopisu lze shromažďovat zadaný text včetně osobních údajů, jako jsou hesla a čísla kreditních karet. Kontrola pravopisu je součástí aplikace <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Chcete tuto kontrolu pravopisu použít?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Nastavení"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Jazyk"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Zobrazovat tlačítko k přepínání klávesnice"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Povolit zobrazení tlačítka k přepínání klávesnice na navigačním panelu, když je vybráno vstupní pole"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Klávesnice"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Nastavení jazyka a aplikací pro <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Teď ne"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Další informace o pokročilé ochraně paměti."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Ověření operačního systému Android"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Zkontrolujte bezpečnost čísla sestavení a stav sestavení zařízení"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"ověření, transparentnost, binární kód, zabezpečení, sestavení"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Ověření operačního systému Android kontroluje, zda v zařízení běží oficiální a bezpečná verze Androidu.\n\nKvůli zvýšení zabezpečení můžete provést nezávislé ověření pomocí důvěryhodného druhého zařízení."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nejsou k dispozici žádné informace."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Schválení Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Schváleno"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Neschváleno"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Toto zařízení prošlo testováním kompatibility s Androidem a může bezpečně spouštět aplikace od Googlu a z Obchodu Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Toto zařízení neprošlo testováním kompatibility s Androidem a může být nebezpečné."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Číslo sestavení"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široce distribuované"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Není široce používáno"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Verzi Androidu ve vašem zařízení používá mnoho dalších zařízení. Sestavení distribuovaná široké veřejnosti jsou pravděpodobně bezpečnější."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Vaši konkrétní verzi Androidu nesdílí mnoho zařízení. Může to naznačovat, že používáte vlastní nebo zastaralý software. Doporučujeme aktualizovat zařízení."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zamčeno"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odemčeno"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Zamknutý bootloader zajišťuje, že do zařízení lze načíst pouze oficiální, podepsaný operační systém."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Odemknutý bootloader umožňuje instalovat neoficiální verze operačních systémů, které obcházejí kontroly zabezpečení používané při spuštění."</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Ověření pomocí jiného zařízení"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hodnota hash ověřeného spuštění"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pomocí důvěryhodného druhého zařízení můžete ověřit, zda je verze Androidu autentická."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Nelze se připojit"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Zkontrolujte připojení k Wi-Fi nebo k mobilní síti a zkuste to znovu"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Zařízení se nepodařilo ověřit"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Zkuste to znovu později, nebo pokud problém přetrvává, kontaktujte výrobce zařízení"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Co budete potřebovat"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Jiné zařízení s prohlížečem"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Použijte počítač, tablet nebo telefon, kterému důvěřujete."</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Když tuto možnost povolíte, aplikace bude moct načítat, upravovat a mazat soubory v tomto zařízení a v připojených úložištích. Aplikace bude mít přístup k souborům i bez vašeho vědomí."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mají přístup ke všem souborům"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizace obrazovky"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Výchozí digitální asistent"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Tady se zobrazují jen aplikace, u kterých byla v oprávněních vybrána možnost &lt;strong&gt;Vždy povolit&lt;/strong&gt;. Aplikace, u kterých byla vybrána možnost &lt;strong&gt;Pouze tentokrát&lt;/strong&gt; nebo které nebyly povoleny, se nezobrazují."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"Aplikace <xliff:g id="ID_1">%1$s</xliff:g> může dokázat s aplikací připojenou k aplikaci <xliff:g id="ID_2">%1$s</xliff:g> interagovat jinými způsoby, i když ji nepovolíte pro automatizaci obrazovky."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplikace, které jste povolili"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Automatizaci obrazovky může používat jen aplikace, kterou jste nastavili jako výchozího digitálního asistenta."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikace byla odstraněna"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Další možnosti"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Odstranit všechny aplikace"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Vždy povoleno"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nepovoleno"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Nastavení Asistenta"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Pokaždé se zeptat"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Vždy povolit"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nepovolovat"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplikace, které jste povolili"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Zatím jste žádné aplikace nepovolili"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Automatizaci obrazovky může používat jen aplikace, kterou jste nastavili jako výchozího digitálního asistenta."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikace byla odstraněna"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Všechny aplikace byly odstraněny"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Nastavení Asistenta"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Další možnosti"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Vždy povoleno"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nepovoleno"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Automatizace aplikace <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"Aplikace <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> může číst obsah obrazovek aplikace <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> a interagováním s ním vám pomáhat provádět úkoly."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"Aplikace <xliff:g id="ID_1">%1$s</xliff:g> může dokázat s aplikací <xliff:g id="ID_2">%2$s</xliff:g> interagovat jinými způsoby, i když ji pro automatizaci obrazovky nepovolíte."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 povolená aplikace}few{# povolené aplikace}many{# povolené aplikace}other{# povolených aplikací}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Je povolena 1 aplikace}few{Jsou povoleny # aplikace}many{Je povoleno # aplikace}other{Je povoleno # aplikací}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Přístup není povolen žádným aplikacím"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Přístup není povolen žádným aplikacím"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Odstranit všechny aplikace"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Výchozí digitální asistent"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nemůže používat automatizaci obrazovky"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Automatizaci obrazovky může používat jen váš výchozí digitální asistent"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Změnit asistenta"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Tyto aplikace můžou číst obsah obrazovek aplikací, u kterých jste to povolil, a interagováním s ním vám pomáhat provádět úkoly."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Nemáte nainstalované žádné aplikace, které můžou používat automatizaci obrazovky"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Tyto aplikace můžou číst obsah obrazovky aplikace <xliff:g id="ID_1">%1$s</xliff:g> a interagováním s ním vám pomáhat provádět úkoly."</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Oznámení na celou obrazovku"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Povolit oznámení z této aplikace na celou obrazovku"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Aplikaci můžete povolit zobrazovat oznámení přes celou obrazovku, když bude zařízení zamknuté. Aplikace tak mohou zvýraznit budíky, příchozí hovory a další důležitá oznámení."</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Aktualizováno teď"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Zobrazit podrobnosti"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Spořič dat"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"Neomezená měřená data přes Wi-Fi"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Data na pozadí jsou vypnuta"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Zapnutý"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Vypnutý"</string>
@@ -5911,6 +5935,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Jiné"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Hodinky"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limit rychlosti stahování v síti"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Možnost nakonfigurovat limit rychlosti připojení k síti u příchozích přenosů, který bude platit pro všechny sítě poskytující připojení k internetu."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurace limitu rychlosti stahování v síti"</string>
@@ -6196,13 +6224,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Název"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedávno nainstalováno"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Povolit aplikaci"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blokováno"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Pokud tuto aplikaci zablokujete, systém Android a ostatní aplikace můžou přestat fungovat správně. Připomínáme, že tuto aplikaci nelze smazat, protože byla v zařízení předem nainstalována. Blokováním ji vypnete a skryjete."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Zablokovat aplikaci"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Zrušit"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtry webového obsahu"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtry webu, blokování webů, filtry prohlížeče, blokování explicitních webů, filtrování webů, blokování výsledků vyhledávání, filtrování explicitních výsledků vyhledávání, omezení obsahu"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Weby"</string>
@@ -6351,11 +6379,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Povolit aplikaci vyhledávat zařízení HID"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Pokud přístup povolíte, škodlivé aplikace mohou vaše zařízení HID přeprogramovat a ohrozit váš systém. Aplikace by například mohly simulovat vstupy z klávesnice nebo myši a ovládat váš systém, i když není otevřený. Při povolování přístupu se ujistěte, že aplikacím důvěřujete."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, člověk, přístup, zařízení"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Správa vstupních zařízení"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Aplikace bude mít přístup ke vstupním zařízením"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Aplikace bude mít povoleno měnit chování vstupních zařízení. Pokud oprávnění udělíte, může upravovat klávesy nebo tlačítka tak, aby prováděly nebezpečné akce bez vašeho vědomí."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klávesnice, myš, periferní zařízení, přizpůsobení"</string>
 </resources>

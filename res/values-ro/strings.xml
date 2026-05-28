@@ -1485,7 +1485,7 @@
     <string name="short_summary_font_size" msgid="8444689613442419978">"Mărește sau micșorează textul"</string>
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Opțiuni pentru dimensiuni"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Opțiuni pentru stil"</string>
-    <string name="sim_lock_settings" msgid="7331982427303002613">"Setări de restricționare pentru SIM"</string>
+    <string name="sim_lock_settings" msgid="7331982427303002613">"Setări de blocare pentru SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Restricționarea cartelei SIM"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Blochează cartela SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Schimbă codul PIN pentru SIM"</string>
@@ -1505,7 +1505,7 @@
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Anulează"</string>
     <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Protejează cardul SIM"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Mod de protecție prin blocarea SIM-ului"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Blochează cardul SIM"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Blochează cartela SIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Gestionată de Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Nu este gestionată de Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Înscrierea a reușit"</string>
@@ -1518,19 +1518,19 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-ul SIM-ului este gestionat de Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Necesită un cod PIN pentru a folosi telefonul"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Pentru protecția automată a cardului SIM, este necesar un ecran de blocare. Momentan, este disponibilă doar protecția manuală."</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Introdu codul PIN pentru a activa restricționarea cartelei SIM"</string>
-    <string name="provide_current_sim_pin" msgid="435509505801766120">"Introdu codul PIN al cardului SIM pentru a continua"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Introdu codul PIN pentru a dezactiva restricționarea cartelei SIM"</string>
+    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Introdu codul PIN pentru a activa blocarea cartelei SIM"</string>
+    <string name="provide_current_sim_pin" msgid="435509505801766120">"Introdu codul PIN actual al cartelei SIM pentru a continua"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Introdu codul PIN pentru a dezactiva blocarea cartelei SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Folosește setarea prestabilită a operatorului"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Alege modul de protecție a cardului SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manual"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automat (gestionat de Android)"</string>
-    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Setează un nou cod PIN pentru cardul SIM"</string>
-    <string name="provide_new_sim_pin" msgid="6135811999970321977">"Codul PIN pentru cardul SIM trebuie să aibă între 4 și 8 cifre"</string>
-    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintrodu codul PIN al cardului SIM"</string>
+    <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Setează un nou cod PIN pentru SIM"</string>
+    <string name="provide_new_sim_pin" msgid="6135811999970321977">"Codul PIN pentru SIM trebuie să aibă între 4 și 8 cifre"</string>
+    <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintrodu codul PIN al cartelei SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Codurile PIN nu corespund. Confirmă noul PIN al cardului SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Codul PIN este greșit. # încercare rămasă.}few{Codul PIN este greșit. # încercări rămase.}other{Codul PIN este greșit. # de încercări rămase.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Introdu codul PIN al cardului SIM"</string>
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Introdu codul PIN al cartelei SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primul slot pentru cardul SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Al doilea slot pentru cardul SIM"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Folosești <xliff:g id="CARRIER">%1$s</xliff:g> pentru date mobile?"</string>
@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Acest instrument de verificare a ortografiei poate, de asemenea, să culeagă în întregime textul pe care îl introduci, inclusiv datele personale, cum ar fi parolele și numerele cardurilor de credit. Instrumentul provine de la aplicația <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Folosești acest instrument de verificare ortografică?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Setări"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Limbă"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"Afișează tasta de comutare a tastaturii"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Permite afișarea butonului de comutare a tastaturii în bara de navigare când este selectat un câmp de introducere a textului"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Aplicații de tastatură"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Setările de limbă și ale aplicației pentru <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Nu acum"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Află mai multe despre Protecția avansată a memoriei."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Verificarea sistemului de operare Android"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Verifică securitatea numărului versiunii și a stării versiunii dispozitivului"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"confirmare, transparență, binar, securitate, versiune"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Verificarea sistemului de operare Android verifică dacă dispozitivul rulează o versiune Android oficială și sigură.\n\nPentru un plus de securitate, poți folosi un al doilea dispozitiv de încredere pentru a face o verificare independentă."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nu sunt disponibile informații."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Aprobare Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Aprobat"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Neaprobat"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Acest dispozitiv a trecut testele de compatibilitate cu Android și poate rula în siguranță aplicații de la Google și din Magazinul Play."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Dispozitivul nu a trecut testul de compatibilitate Android și poate fi nesigur."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Numărul versiunii"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribuită pe scară largă"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nu este folosită pe scară largă"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Versiunea Android de pe dispozitiv este folosită de multe alte dispozitive. Versiunile distribuite pe scară largă au șanse mai mari să fie sigure."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Versiunea ta specifică de Android nu este folosită de multe dispozitive. Acest lucru poate sugera un software personalizat sau învechit. Se recomandă actualizările dispozitivului."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Blocat"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Deblocat"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Un bootloader blocat asigură faptul că numai sistemul de operare oficial, semnat, se poate încărca pe acest dispozitiv."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Un bootloader deblocat permite instalarea versiunilor neoficiale ale sistemelor de operare, care ocolesc verificările de securitate folosite la pornire."</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Confirmă cu alt dispozitiv"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valoare hash pentru pornirea verificată"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Poți să verifici dacă versiunea Android este autentică folosind un al doilea dispozitiv de încredere."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Nu se poate conecta"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Verifică rețeaua Wi-Fi sau mobilă și încearcă din nou"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Nu îți putem verifica dispozitivul"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Încearcă din nou mai târziu sau contactează producătorul dispozitivului dacă problema persistă"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"De ce vei avea nevoie"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Alt dispozitiv cu browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Folosește un computer, o tabletă sau un telefon de încredere."</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permite aplicației să citească, să modifice și să șteargă toate fișierele de pe dispozitiv sau din spațiile de stocare conectate. Dacă îi permiți, aplicația poate accesa fișierele fără consimțământul tău explicit."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Poate accesa toate fișierele"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizarea ecranului"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Asistentul digital prestabilit"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aplicațiile pentru care ai ales &lt;strong&gt;Permite întotdeauna&lt;/strong&gt; în permisiuni sunt afișate aici. Nu se afișează aplicațiile cărora le-ai acordat permisiunea &lt;strong&gt;Doar de data aceasta&lt;/strong&amp;gt sau cărora nu le-ai acordat permisiunea."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> poate interacționa în continuare cu o aplicație conectată la <xliff:g id="ID_2">%1$s</xliff:g> în alte moduri, chiar dacă nu permiți automatizarea ecranului."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplicațiile pe care le-ai permis"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Numai aplicația pe care ai setat-o ca asistent digital prestabilit poate folosi automatizarea ecranului."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplicația a fost eliminată"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Mai multe opțiuni"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Elimină toate aplicațiile"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Permis întotdeauna"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nepermis"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Setări pentru asistent"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Întreabă de fiecare dată"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Permite întotdeauna"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nu permite"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplicațiile pe care le-ai permis"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Nu ai permis încă nicio aplicație"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Numai aplicația pe care ai setat-o ca asistent digital prestabilit poate folosi automatizarea ecranului."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplicația a fost eliminată"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Toate aplicațiile au fost eliminate"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Setări pentru asistent"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Mai multe opțiuni"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Permis întotdeauna"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nepermis"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"Se automatizează <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> poate să vadă conținutul de pe ecran din <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> și să interacționeze cu acesta pentru a te ajuta să finalizezi activități."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> poate interacționa în continuare cu <xliff:g id="ID_2">%2$s</xliff:g> în alte moduri, chiar dacă nu permiți automatizarea ecranului."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{O aplicație permisă}few{# aplicații permise}other{# de aplicații permise}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{O aplicație permisă}few{# aplicații permise}other{# de aplicații permise}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Nicio aplicație permisă"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Nu este permisă nicio aplicație"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Elimină toate aplicațiile"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Asistentul digital prestabilit"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> nu poate folosi automatizarea ecranului"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Numai asistentul digital prestabilit poate folosi automatizarea ecranului."</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Schimbă asistentul"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Aceste aplicații pot să vadă conținutul de pe ecran al aplicațiilor cărora le-ai permis accesul și să interacționeze cu acesta pentru a te ajuta să finalizezi activități."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Nu ai instalat nicio aplicație care poate folosi automatizarea ecranului"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Aceste aplicații pot să vadă conținutul de pe ecran din <xliff:g id="ID_1">%1$s</xliff:g> și să interacționeze cu acesta pentru a te ajuta să finalizezi activități."</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Notificări pe ecran complet"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Permite notificările pe ecran complet de la această aplicație"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Permite aplicației să afișeze notificări care ocupă întregul ecran când dispozitivul e blocat. Aplicațiile le pot folosi pentru a evidenția alarme, apeluri primite sau alte informații urgente."</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Actualizat chiar acum"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Vezi detaliile"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Economizor de date"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"Date Wi-Fi contorizate nerestricționate"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Datele de fundal sunt dezactivate"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Activat"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Dezactivat"</string>
@@ -5910,6 +5934,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Mașină"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Altele"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ceas"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limita vitezei de descărcare a rețelei"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Configurează limita lățimii de bandă de intrare a rețelei, care se aplică tuturor rețelelor care asigură conexiune la internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Configurează limita vitezei de descărcare a rețelei"</string>
@@ -6195,13 +6223,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nume"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instalate recent"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permite folosirea aplicației"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Blocată"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Dacă blochezi această aplicație, este posibil ca Android și alte aplicații să nu mai funcționeze corespunzător. Reține că nu poți șterge aplicația, deoarece a fost preinstalată pe dispozitiv. Dacă alegi să o blochezi, oprești această aplicație și o ascunzi pe dispozitiv."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blochează aplicația"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Anulează"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtre de conținut web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtre pentru site-uri, Blochează site-uri, Filtre pentru browser, Blochează site-urile cu conținut explicit, Filtrează site-urile, Blochează rezultatele căutării, Filtrează rezultatele explicite ale căutării, restricții de conținut"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Site-uri"</string>
@@ -6350,11 +6378,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Permite ca aplicația să găsească dispozitivele de interfață umană (HID-uri)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Dacă permiți accesul, aplicațiile rău intenționate îți pot reprograma dispozitivele de interfață umană pentru a-ți compromite sistemul. De exemplu, aplicațiile ar putea să simuleze intrările de la tastatură sau mouse pentru a-ți controla sistemul când nu sunt deschise. Asigură-te că ai încredere în aplicații înainte de a le permite accesul."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, uman, acces, dispozitiv"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Gestionarea dispozitivelor de intrare"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Permite ca aplicația să acceseze dispozitivele de intrare"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Permite-i acestei aplicații să modifice comportamentul dispozitivelor de intrare. Dacă îi permiți, ar putea să modifice tastele sau butoanele pentru a realiza acțiuni periculoase fără consimțământul tău explicit."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatură, mouse, dispozitiv periferic, personalizare"</string>
 </resources>

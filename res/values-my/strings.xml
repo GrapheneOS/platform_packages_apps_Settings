@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ဤစာလုံးပေါင်းစစ်ဆေးရာတွင် သင့်ကိုယ်ရေးအချက်အလက်များဖြစ်သော စကားဝှက်များနှင့် ခရက်ဒစ်ကတ်နံပါတ်စသည်တို့အပါအဝင် သင်ရိုက်ထည့်သောစာများအားလုံးကို ရယူသွားမည်ဖြစ်သည်။ ဤသည်မှာ <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> အက်ပ်မှဖြစ်သည်။ ဤစာလုံးပေါင်းစစ်စနစ်ကို အသုံးပြုမလား။"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ဆက်တင်များ"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ဘာသာစကား"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"ကီးဘုတ်ပြောင်းသည့် ခလုတ်ကို ပြပါ"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ထည့်သွင်းမှုအကွက်ကို ရွေးချယ်ထားချိန်တွင် လမ်းညွှန်ဘား၌ ကီးဘုတ်ပြောင်းခလုတ်ကို ပြသခွင့်ပြုသည်"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"ကီးဘုတ်အက်ပ်များ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> အတွက် ဘာသာစကားနှင့် အက်ပ်ဆက်တင်များ"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"ယခုမလုပ်ပါ"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"‘အဆင့်မြင့်မှတ်ဉာဏ် အကာအကွယ်’ အကြောင်း ပိုမိုလေ့လာရန်။"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS အတည်ပြုခြင်း"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"သင့်စက် တည်ဆောက်ပုံအမှတ်နှင့် တည်ဆောက်ပုံအခြေအနေ၏ လုံခြုံရေးကို စစ်ဆေးပါ"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"အတည်ပြုခြင်း၊ ပွင့်လင်းမြင်သာမှု၊ ဘိုင်နရီ၊ လုံခြုံရေး၊ တည်ဆောက်ပုံ"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS အတည်ပြုချက်သည် သင့်စက်တွင် တရားဝင်ပြီး လုံခြုံသော Android ဗားရှင်းကို သုံးနေကြောင်း စစ်ဆေးသည်။\n\nအပိုဆောင်းလုံခြုံရေးအတွက် သီးခြားအတည်ပြုချက် လုပ်ဆောင်ရန် စိတ်ချရသော ဒုတိယစက်ကို သုံးနိုင်သည်။"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"အချက်အလက် မရှိပါ။"</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Google Play Protect အတည်ပြုချက်"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"အတည်ပြုထားသည်"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"အတည်ပြုမထားပါ"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်ထားပြီး Google နှင့် Google Play Store မှ အက်ပ်များကို လုံခြုံစွာ လုပ်ဆောင်နိုင်သည်။"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်မထားသဖြင့် မလုံခြုံနိုင်ပါ။"</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"တည်ဆောက်ပုံအမှတ်"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသည်"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုမထားပါ"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"သင့်စက်ရှိ Android ဗားရှင်းကို အခြားစက်များစွာက သုံးသည်။ ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသော တည်ဆောက်မှုများသည် ပိုမိုလုံခြုံနိုင်ခြေရှိသည်။"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"သင်၏ သီးခြား Android ဗားရှင်းကို စက်များစွာက မမျှဝေပါ။ ၎င်းသည် စိတ်ကြိုက်လုပ်ထားသော (သို့) ခေတ်မမီတော့သော ဆော့ဖ်ဝဲကို အကြံပြုနိုင်သည်။ စက်အပ်ဒိတ်များ အကြံပြုထားသည်။"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"စနစ်စတင်မှု"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"လော့ခ်ချထားသည်"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"လော့ခ်ဖွင့်ထားသည်"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"စနစ်စတင်မှုကို လော့ခ်ချထားပါက ဤစက်တွင် တရားဝင်၊ လက်မှတ်ရေးထိုးထားသော လည်ပတ်စနစ်ကိုသာ စတင်နိုင်ကြောင်း သေချာစေသည်။"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"စနစ်စတင်မှုကို လော့ခ်ဖွင့်ထားပါက စတင်ချိန်တွင် သုံးသော လုံခြုံရေးစစ်ဆေးမှုများကို ကျော်လွှားသည့် လည်ပတ်သည့်စနစ်များ၏ တရားဝင်မဟုတ်သော ဗားရှင်းများကို ထည့်သွင်းခွင့်ပြုသည်။"</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"အခြားစက်ဖြင့် အတည်ပြုပါ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"အတည်ပြုထားသော စနစ်စတင်မှု ဟက်ရှ်ကုဒ်"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ယုံကြည်ရသော ဒုတိယစက်ပစ္စည်းကို သုံးခြင်းဖြင့် သင်၏ Android ဗားရှင်းသည် စစ်မှန်မှု ရှိ၊ မရှိ သေချာစွာ စစ်ဆေးနိုင်သည်။"</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"ချိတ်ဆက်၍ မရလိုက်ပါ"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Wi-Fi (သို့) မိုဘိုင်းကွန်ရက်ကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"သင့်စက်ကို စိစစ်အတည်ပြု၍မရလိုက်ပါ"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"နောက်မှ ထပ်စမ်းကြည့်ပါ (သို့) ပြဿနာဆက်ရှိနေပါက သင့်စက်ပစ္စည်းထုတ်လုပ်သူကို ဆက်သွယ်ပါ"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"သင်လိုအပ်မည့် အရာများ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ဘရောင်ဇာပါသော အခြားစက်"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ယုံကြည်ရသော ကွန်ပျူတာ၊ တက်ဘလက် (သို့) ဖုန်းကို သုံးပါ။"</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ဤစက်ပစ္စည်း (သို့) ချိတ်ဆက်ထားသော သိုလှောင်နေရာရှိ ဖိုင်များအားလုံးကို ဖတ်ရန်၊ ပြင်ဆင်ရန်နှင့် ဖျက်ရန် ဤအက်ပ်ကို ခွင့်ပြုပါ။ ခွင့်ပြုပြီးပါက အက်ပ်သည် သင့်အား အသိမပေးဘဲ ဖိုင်များကို အသုံးပြုနိုင်ပါမည်။"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ဖိုင်အားလုံးကို အသုံးပြုနိုင်သည်"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"စခရင် အလိုအလျောက်စနစ်"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"မူရင်း ဒစ်ဂျစ်တယ်အထောက်အကူ"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ခွင့်ပြုချက်များတွင် &lt;strong&gt;အမြဲခွင့်ပြုရန်&lt;/strong&gt; ရွေးထားသော အက်ပ်များကို ဤနေရာတွင် ပြထားသည်။ &lt;strong&gt;ဤတစ်ကြိမ်သာ&lt;/strong&gt; ခွင့်ပြုထားသော (သို့) ခွင့်ပြုမထားသော အက်ပ်များကို မပြပါ။"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"စခရင် အလိုအလျောက်စနစ်အတွက် <xliff:g id="ID_1">%1$s</xliff:g> အား သင် ခွင့်မပြုလျှင်ပင် ၎င်းသည် <xliff:g id="ID_2">%1$s</xliff:g> ကို ချိတ်ဆက်ထားသော အက်ပ်တစ်ခုနှင့် အခြားနည်းလမ်းများဖြင့် ပြန်လှန်တုံ့ပြန်နိုင်ပါသေးသည်။"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"သင်က ခွင့်ပြုထားသော အက်ပ်များ"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"သင်၏မူရင်း ဒစ်ဂျစ်တယ်အထောက်အကူအဖြစ် သတ်မှတ်ထားသော အက်ပ်ကသာ စခရင်အလိုအလျောက်စနစ်ကို သုံးနိုင်သည်။"</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"အက်ပ်ကို ဖယ်ရှားလိုက်ပါပြီ"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"နောက်ထပ် ရွေးစရာများ"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"အက်ပ်အားလုံးကို ဖယ်ရှားရန်"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"အမြဲခွင့်ပြုထားသည်"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ခွင့်ပြုမထားပါ"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"အထောက်အကူ ဆက်တင်များ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"အကြိမ်တိုင်း မေးရန်"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"အမြဲခွင့်ပြုရန်"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ခွင့်မပြုပါ"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"သင်က ခွင့်ပြုထားသော အက်ပ်များ"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"မည်သည့်အက်ပ်ကိုမျှ ခွင့်ပြုမထားသေးပါ"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"သင်၏မူရင်း ဒစ်ဂျစ်တယ်အထောက်အကူအဖြစ် သတ်မှတ်ထားသော အက်ပ်ကသာ စခရင်အလိုအလျောက်စနစ်ကို သုံးနိုင်သည်။"</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"အက်ပ်ကို ဖယ်ရှားလိုက်ပါပြီ"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"အက်ပ်အားလုံးကို ဖယ်ရှားလိုက်သည်"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"အထောက်အကူ ဆက်တင်များ"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"နောက်ထပ် ရွေးစရာများ"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"အမြဲခွင့်ပြုထားသည်"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ခွင့်ပြုမထားပါ"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ကို အလိုအလျောက်လုပ်ခြင်း"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> သည် လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ၏ စခရင်အကြောင်းအရာကို ကြည့်နိုင်၊ ပြန်လှန်တုံ့ပြန်နိုင်သည်။"</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"စခရင် အလိုအလျောက်စနစ်အတွက် <xliff:g id="ID_1">%1$s</xliff:g> အား သင် ခွင့်မပြုလျှင်ပင် ၎င်းသည် <xliff:g id="ID_2">%2$s</xliff:g> နှင့် အခြားနည်းလမ်းများဖြင့် ပြန်လှန်တုံ့ပြန်နိုင်ပါသေးသည်။"</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{အက်ပ် ၁ ခု ခွင့်ပြုသည်}other{အက်ပ် # ခု ခွင့်ပြုသည်}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{အက်ပ် ၁ ခု ခွင့်ပြုထားသည်}other{အက်ပ် # ခု ခွင့်ပြုထားသည်}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ခွင့်ပြုထားသည့် အက်ပ်မရှိပါ"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"မည်သည့်အက်ပ်မျှ ခွင့်ပြုမထားပါ"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"အက်ပ်အားလုံးကို ဖယ်ရှားရန်"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"မူရင်း ဒစ်ဂျစ်တယ်အထောက်အကူ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> သည် စခရင်အလိုအလျောက်စနစ်ကို သုံး၍မရပါ"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"မူရင်းဒစ်ဂျစ်တယ်အထောက်အကူသာ စခရင်အလိုအလျောက်စနစ် သုံးနိုင်သည်"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"အထောက်အကူ ပြောင်းရန်"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"ဤအက်ပ်များသည် လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် သင်က ခွင့်ပြုထားသော အက်ပ်များ၏ စခရင်အကြောင်းအရာကို ကြည့်နိုင်၊ ပြန်လှန်တုံ့ပြန်နိုင်သည်။"</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"စခရင်အလိုအလျောက်စနစ် သုံးနိုင်သော အက်ပ်များကို ထည့်သွင်းမထားပါ"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"ဤအက်ပ်များသည် သင့်လုပ်ဆောင်စရာများ ပြီးမြောက်စေရန် <xliff:g id="ID_1">%1$s</xliff:g> စခရင်အကြောင်းအရာကို ကြည့်နိုင်၊ ပြန်လှန်တုံ့ပြန်နိုင်သည်။"</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"စခရင်အပြည့် အကြောင်းကြားချက်များ"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ဤအက်ပ်မှ စခရင်အပြည့် အကြောင်းကြားချက် ခွင့်ပြုရန်"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"စက်ပစ္စည်းလော့ခ်ချထားစဉ် စခရင်အပြည့် နေရာယူမည့် အကြောင်းကြားချက်များကို ဤအက်ပ်အား ပြသခွင့်ပြုနိုင်သည်။ နှိုးစက်၊ အဝင်ခေါ်ဆိုမှု (သို့) အခြားအရေးတကြီး အကြောင်းကြားချက်များကို မြင်သာအောင်လုပ်ရန် အက်ပ်များက ၎င်းတို့ကို သုံးနိုင်သည်။"</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"ယခုလေးတင် အပ်ဒိတ်လုပ်ထားသည်"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"အသေးစိတ် ကြည့်ရန်"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ဒေတာချွေတာမှု"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"ကန့်သတ်မထားသော အခပေး Wi-Fi ဒေတာ"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"နောက်ခံဒေတာကို ပိတ်ထားသည်"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ဖွင့်ပါ"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ပိတ်"</string>
@@ -5909,6 +5933,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ကား"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"အခြား"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"လက်ပတ်နာရီ"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက်"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"အင်တာနက်ချိတ်ဆက်မှုပေးသော ကွန်ရက်အားလုံးတွင် သက်ရောက်သည့် အဝင်ကွန်ရက်မြန်နှုန်း (ပမာဏ) စီစဉ်သတ်မှတ်နိုင်သည်။"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ကွန်ရက်ဒေါင်းလုဒ်လုပ်နှုန်း ကန့်သတ်ချက် စီစဉ်သတ်မှတ်ရန်"</string>
@@ -6195,13 +6223,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"အမည်"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"မကြာသေးမီက ထည့်သွင်းထားသည်များ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"အက်ပ်ကို ခွင့်ပြုရန်"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ပိတ်ထားသည်"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ဤအက်ပ်ကို ပိတ်ထားပါက Android နှင့် အခြားအက်ပ်များသည် ပုံမှန် အလုပ်လုပ်တော့မည် မဟုတ်ပါ။ ဤအက်ပ်ကို စက်ပစ္စည်းတွင် ကြိုတင်ထည့်သွင်းထားသဖြင့် ၎င်းကို ဖျက်၍မရပါ။ ပိတ်ထားပါက ဤအက်ပ်ကို ရပ်လိုက်ပြီး သင့်စက်ပစ္စည်းပေါ်တွင် ဖျောက်ထားပါမည်။"</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"အက်ပ်ကို ပိတ်ထားရန်"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"မလုပ်တော့"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ဝဘ်အကြောင်းအရာဖီလ်တာ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ဝဘ်ဆိုက်ဖီလ်တာ၊ ဝဘ်ဆိုက်များပိတ်ထားရန်၊ ဘရောင်ဇာဖီလ်တာများ၊ မဖွယ်မရာဝဘ်ဆိုက်များ ပိတ်ထားရန်၊ ဝဘ်ဆိုက်များကို စစ်ထုတ်ရန်၊ ရှာဖွေမှုရလဒ်များ ပိတ်ထားရန်၊ မဖွယ်မရာ ရှာဖွေမှုရလဒ်များကို စစ်ထုတ်ရန်၊ အကြောင်းအရာ ကန့်သတ်ချက်များ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ဝဘ်ဆိုက်"</string>
@@ -6350,11 +6378,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"အက်ပ်အား လူများအတွက် ကြားခံစက် (HID) များ ရှာခွင့်ပြုရန်"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"သုံးခွင့်ပြုပါက အန္တရာယ်ရှိသော အက်ပ်များသည် သင့်စနစ် လုံခြုံရေးကျိုးပေါက်စေရန် သင်၏ ‘လူများအတွက် ကြားခံစက် (HID)’ များကို ပရိုဂရမ်ပြန်လုပ်နိုင်သည်။ ဥပမာ- သင့်စနစ်ကို ဖွင့်မထားသည့်အခါ ၎င်းကိုထိန်းချုပ်ရန် အက်ပ်များက သင်၏ကီးဘုတ် (သို့) မောက်စ်ဖြည့်သွင်းမှုများကို အတုယူနိုင်သည်။ သုံးခွင့်ပြုသည့်အခါ အက်ပ်များကို ယုံကြည်ရကြောင်း သေချာပါစေ။"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID၊ လူ၊ သုံးခွင့်၊ စက်"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"ထည့်သွင်းသည့် ကိရိယာ စီမံခန့်ခွဲမှု"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"သင့်ထည့်သွင်းသည့် ကိရိယာ(များ) ကို အက်ပ်အား သုံးခွင့်ပြုပါ"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"သင်ထည့်သွင်းသည့် ကိရိယာများ၏ လုပ်ဆောင်ပုံကို ဤအက်ပ်အား ပြောင်းခွင့်ပြုပါ။ ခွင့်ပြုပါက ၎င်းသည် အန္တရာယ်ရှိသော လုပ်ဆောင်ချက်များ လုပ်ဆောင်ရန် ကီးများ (သို့) ခလုတ်များကို သင့်အား အတိအလင်းအသိမပေးဘဲ ပြင်နိုင်သည်။"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ကီးဘုတ်၊ မောက်စ်၊ တွဲဖက်ပစ္စည်း၊ စိတ်ကြိုက်ပြင်ဆင်ခြင်း"</string>
 </resources>

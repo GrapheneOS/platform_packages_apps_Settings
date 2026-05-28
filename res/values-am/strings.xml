@@ -1488,7 +1488,7 @@
     <string name="sim_lock_settings" msgid="7331982427303002613">"የሲም መቆለፊያ ቅንብሮች"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"የሲም መቆለፊያ"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ሲም ቆልፍ"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"SIM ፒን  ለውጥ"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"የሲም ፒን  ለውጥ"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM ፒን"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"ሲም ቆልፍ"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"ሲም ክፈት"</string>
@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ይህ ሥርዓተ ሆሄ ፈታሽ ሁሉንም የምትተይበውን ጽሁፍ እንደ ይለፍቃል እና የብድር ካርድ ቁጥሮችን ያሉ የግል መረጃዎችን ጨምሮ በሙሉ ሊሰበስብ ይችል ይሆናል:: ከ <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> መተግበሪያ ይመጣል:: ይህን ሥርዓተ ሆሄ ፈታሽ ተጠቀም?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ቅንብሮች"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ቋንቋ"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"የቁልፍ ሰሌዳ መቀየሪያ ቁልፉን አሳይ"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"የግብዓት መስክ ሲመረጥ፣ የቁልፍ ሰሌዳ መቀየሪያ አዝራር በዳሰሳ አሞሌው ውስጥ እንዲታይ ይፍቀዱ"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"የቁልፍ ሰሌዳ መተግበሪያዎች"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"ለ<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> የቋንቋ እና የመተግበሪያ ቅንብሮች"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"አሁን አይደለም"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"ስለ የላቀ ማህደረ ትውስታ ጥበቃ የበለጠ ይወቁ።"</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"የAndroid ሥርዓተ ክወና ማረጋገጫ"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"የመሣሪያዎን ግንባታ ቁጥር እና የግንባታ ሁኔታ ደህንነት ይፈትሹ"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"ማረጋገጫ፣ ግልፅነት፣ ሁለትዮሽ፣ ደኅንነት፣ ግንባታ"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"የAndroid ሥርዓተ ክወና ማረጋገጫ መሣሪያዎ ይፋዊ እና ደህንነቱ የተጠበቀ የAndroid ሥሪት እያሄደ መሆኑን ይፈትሻል።\n\nለተጨማሪ ደህንነት ገለልተኛ ማረጋገጫ ለማከናወን የታመነ ሁለተኛ መሣሪያ መጠቀም ይችላሉ።"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"ምንም መረጃ የለም።"</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"የPlay ጥቃት መከላከያ ማጽደቅ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"ጸድቋል"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"አልጸደቀም"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ይህ መሣሪያ የAndroid ተኳዃኝነት ሙከራን አልፏል እና መተግበሪያዎችን ከGoogle እና ከPlay መደብር ደኀንነቱ በተጠበቀ ሁኔታ ማሄድ ይችላል።"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ይህ መሣሪያ የAndroid ተኳዃኝነት ሙከራን አላለፈም እና ደህንነቱ ያልተጠበቀ ሊሆን ይችላል።"</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"የግንብ ቁጥር"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"በስፋት የተሰራጨ"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"በስፋት ጥቅም ላይ አይውልም"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"በመሣሪያዎ ላይ ያለው የandroid ሥሪት በብዙ ሌሎች መሣሪያዎች ጥቅም ላይ ይውላል። በስፋት የተሰራጩ ግንባታዎች ደኅንነታቸው የተጠበቀ የመሆን ዕድላቸው ከፍተኛ ነው።"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"የእርስዎ የተወሰነ የAndroid ሥሪት በብዙ መሣሪያዎች አይጋራም። ይህ ብጁ ወይም ጊዜው ያለፈበት ሶፍትዌርን ሊጠቁም ይችላል። የመሣሪያ ዝማኔዎች ይመከራሉ።"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ተቆልፏል"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ተከፍቷል"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"የተቆለፈ bootloader በዚህ መሣሪያ ላይ መጫን የሚችለው ይፋዊ፣ የተፈረመበት ሥርዓተ ክወና ብቻ መሆኑን ያረጋግጣል።"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"የተከፈተ bootloader ይፋዊ ያልሆኑ የሥርዓተ ክወና ሥሪቶች እንዲጫኑ ይፈቅዳል፣ ይህም በጅማሬ ወቅት ጥቅም ላይ የሚውሉትን የደኅንነት ፍተሻዎች ያልፋል።"</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"በሌላ መሣሪያ ያረጋግጡ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"የተረጋገጠ ማስነሳት ሃሽ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"የታመነ ሁለተኛ መሣሪያ በመጠቀም የAndroid ሥሪትዎ ትክክለኛ መሆኑን በድጋሚ ማረጋገጥ ይችላሉ።"</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"መገናኘት አልተቻለም"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"የእርስዎ Wi-Fi ወይም የተንቀሳቃሽ ስልክ አውታረ መረብ ፈትሽ እና እንደገና ይሞክሩ"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"መሣሪያዎን ማረጋገጥ አልተቻለም"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"በኋላ ላይ እንደገና ይሞክሩ ወይም ችግሩ ከቀጠለ የመሣሪያዎን አምራች ያነጋግሩ"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"የሚያስፈልጉዎት ነገሮች"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"አሳሽ ያለው ሌላ መሣሪያ"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"የሚያምኑትን ኮምፒውተር፣ ጡባዊ ወይም ስልክ ይጠቀሙ።"</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ይህ መተግበሪያ በዚህ መሣሪያ ላይ ወይም በማናቸውም የተገናኙ የማከማቻ መጠኖች ላይ ሁሉንም ፋይሎች እንዲያነብ፣ እንዲያሻሽል እና እንዲሰርዝ ይፍቀዱ። ፈቃድ ከተሰጠ፣ መተግበሪያ ያለ የእርስዎ ግልፅ የሆነ ዕውቀት ፋይሎችን መድረስ ይችላል።"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ሁሉንም ፋይሎች መድረስ ይችላል"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"የማያ ገጽ አውቶሜሽን"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ነባሪ ዲጂታል ረዳት"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"በፈቃዶች ውስጥ &lt;strong&gt;ሁልጊዜ ፍቀድ&lt;/strong&gt; የፈቀዱላቸው መተግበሪያዎች እዚህ ይታያሉ። &lt;strong&gt;ለዚህ ጊዜ ብቻ&lt;/strong&gt; የፈቀዱላቸው ወይም ያልፈቀዱላቸው መተግበሪያዎች አይታዩም።"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g>ን ለማያ ገጽ አውቶሜሽን ባይፈቅዱትም እንኳን አሁንም ከ<xliff:g id="ID_2">%1$s</xliff:g> ጋር በሌሎች መንገዶች ከተገናኘ መተግበሪያ ጋር መስተጋብር መፍጠር ይችላል።"</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"የፈቀዷቸው መተግበሪያዎች"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"የማያ ገጽ አውቶሜሽንን መጠቀም የሚችለው እንደ ነባሪ ዲጂታል ረዳት ያቀናበሩት መተግበሪያ ብቻ ነው።"</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"መተግበሪያ ተወግዷል"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ተጨማሪ አማራጮች"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ሁሉንም መተግበሪያዎች አስወግድ"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ሁልጊዜ ተፈቅዶለታል"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"አይፈቀድም"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"የረዳት ቅንብሮች"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ሁልጊዜ ጠይቅ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ሁልጊዜ ይፍቀዱ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"አትፍቀድ"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"የፈቀዷቸው መተግበሪያዎች"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"እስካሁን ምንም መተግበሪያዎችን አልፈቀዱም"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"የማያ ገጽ አውቶሜሽንን መጠቀም የሚችለው እንደ ነባሪ ዲጂታል ረዳት ያቀናበሩት መተግበሪያ ብቻ ነው።"</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"መተግበሪያ ተወግዷል"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"ሁሉም መተግበሪያዎች ተወግደዋል"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"የረዳት ቅንብሮች"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ተጨማሪ አማራጮች"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ሁልጊዜ ተፈቅዶለታል"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"አይፈቀድም"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>ን ራስ-ሰር በማድረግ ላይ"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> አንተ ተግባሮችን እንድታጠናቅቅ ለማገዝ የ<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ማያ ገጽ ይዘትን ማየት እና ከእሱ ጋር መስተጋብር መፍጠር ይችላል።"</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> ለማያ ገጽ አውቶሜሽን ባይፈቅዱትም እንኳ አሁንም በሌሎች መንገዶች ከ<xliff:g id="ID_2">%2$s</xliff:g> ጋር መስተጋብር መፍጠር ይችል ይሆናል።"</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 መተግበሪያ ተፈቅዷል}one{# መተግበሪያ ተፈቅዷል}other{# መተግበሪያዎች ይፈቀዳሉ}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 መተግበሪያ ተፈቅዷል}one{# መተግበሪያ ተፈቅዷል}other{# መተግበሪያዎች ተፈቅደዋል}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"ምንም መተግበሪያዎች አልተፈቀዱም"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"ምንም መተግበሪያዎች አልተፈቀዱም"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ሁሉንም መተግበሪያዎች አስወግድ"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ነባሪ ዲጂታል ረዳት"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> የማያ ገጽ አውቶሜሽንን መጠቀም አይችልም"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"የማያ ገጽ አውቶሜሽን መጠቀም የሚችለው የእርስዎ ነባሪ ዲጂታል ረዳት ብቻ ነው"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"ረዳትን ቀይር"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"እነዚህ መተግበሪያዎች እርስዎ ተግባሮችን እንዲያጠናቅቁ ለማገዝ የፈቀዷቸውን መተግበሪያዎች የማያ ገጽ ይዘት ማየት እና ከእሱ ጋር መስተጋብር መፍጠር ይችላሉ።"</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"የማያ ገጽ አውቶሜሽንን መጠቀም የሚችሉ ምንም መተግበሪያዎችን አልጫኑም"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"እነዚህ መተግበሪያዎች እርስዎ ተግባሮችን እንዲያጠናቅቁ ለማገዝ የ<xliff:g id="ID_1">%1$s</xliff:g> ማያ ገጽ ይዘትን ማየት እና ከእሱ ጋር መስተጋብር መፍጠር ይችላሉ።"</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"የሙሉ መስኮት ማሳያ ማሳወቂያዎች"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ከዚህ መተግበሪያ የሙሉ መስኮት ማሳያ ማሳወቂያዎችን ይፍቀዱ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ይህ መተግበሪያ መሣሪያው በሚቆለፍበት ጊዜ ሙሉ ገጽ ዕይታውን የሚይዙ ማሳወቂያዎችን እንዲያሳይ ይፍቀዱለት። መተግበሪያዎች ማንቂያዎችን፣ ገቢ ጥሪዎችን ወይም ሌሎች አስቸኳይ ማሳወቂያዎችን ለማድመቅ እነዚህን ሊጠቀሙ ይችላሉ።"</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"አሁን ተዘምኗል"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"ዝርዝሮችን አሳይ"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"ውሂብ ቆጣቢ"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"ያልተገደበ የሚለካ የWi-Fi ውሂብ"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"የበስተጀርባ ውሂብ ጠፍቷል"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"በርቷል"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ጠፍቷል"</string>
@@ -5909,6 +5933,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"መኪና"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ሌላ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"የእጅ ሰዓት"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"የአውታረ መረብ የማውረድ ፍጥነት ገደብ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"የበይነመረብ ግንኙነትን በሚሰጡ ሁሉም አውታረ መረቦች ላይ የሚተገበረውን የአውታረ መረብ መተላለፊያ ይዘት ማስገቢያ ፍጥነት ገደብ ያዋቅሩ።"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"የአውታረ መረብ የማውረድ ፍጥነት ገደብን ያዋቅሩ"</string>
@@ -6194,13 +6222,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ስም"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"በቅርቡ የተጫነ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"መተግበሪያውን ፍቀድ"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"ታግዷል"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ይህን መተግበሪያ ካገዱ Android እና ሌሎች መተግበሪያዎች ከእንግዲህ እንደተፈለገው ላይሠሩ ይችላሉ። ያስታውሱ፣ በዚህ መሣሪያ ላይ አስቀድሞ ተጭኖ ስለሚመጣ ይህን መተግበሪያ መሰረዝ አይችሉም። በማገድዎ፣ ይህን መተግበሪያ ያጠፉታል እና በእርስዎ መሣሪያ ላይ ይደብቁታል።"</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"መተግበሪያን አግድ"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ይቅር"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"የድር የይዘት ማጣሪያዎች"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"የድር ጣቢያ ማጣሪያዎች፣ ጣቢያዎች አግድ፣ የአሳሽ ማጣሪያዎች፣ ግልፅ ጣቢያዎችን አግድ፣ ጣቢያዎችን አጣራ፣ የፍለጋ ውጤቶችን አግድ፣ ግልፅ የፍለጋ ውጤቶችን አጣራ፣ የይዘት ገደቦች"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ድር ጣቢያዎች"</string>
@@ -6349,11 +6377,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"መተግበሪያ የሰው በይነገጽ መሣሪያዎችን (ኤችአይዲዎች) እንዲያገኝ ይፍቀዱ"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"መዳረሻ ከፈቀዱ፣ ተንኮል አዘል መተግበሪያዎች ሥርዓትዎን ለመጉዳት የእርስዎን ኤችአይዲዎች እንደገና ፕሮግራም ሊያደርጉ ይችላሉ። ለምሳሌ፣ መተግበሪያዎች ስርዓትዎን ለመቆጣጠር የእርስዎን የቁልፍ ሰሌዳ ወይም የመዳፊት ግብዓቶች መክፈት አይችሉም። መዳረሻን በሚፈቅዱበት ጊዜ መተግበሪያዎችን እንደሚያምኗቸው ያረጋግጡ።"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"የተደበቀ፣ ሰው፣ መዳረሻ፣ መሣሪያ"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"የግብዓት መሣሪያ አስተዳደር"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"መተግበሪያው የእርስዎን የግቤት መሣሪያ(ዎች) እንዲደርስ ይፍቀዱ"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"ይህ መተግበሪያ የግቤት መሣሪያዎችዎን ባህሪ እንዲለውጥ ይፍቀዱ። ፈቃድ ከተሰጠው ያለ እርስዎ ግልጽ እውቀት አደገኛ እርምጃዎችን ለመፈጸም ቁልፎችን ወይም አዝራሮችን ሊያሻሽል ይችላል።"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"የቁልፍ ሰሌዳ፣ መዳፊት፣ ተጓዳኝ፣ ማበጀት"</string>
 </resources>

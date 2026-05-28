@@ -2132,7 +2132,8 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Deze spellingcontrole verzamelt mogelijk alle tekst die je typt, inclusief persoonsgegevens zoals wachtwoorden en creditcardnummers. De service is afkomstig uit de app <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Wil je deze spellingcontrole gebruiken?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Instellingen"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Taal"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="3909360598089922591">"De schakeltoets voor het toetsenbord tonen"</string>
+    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
+    <skip />
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"De knop voor de toetsenbordkiezer tonen in de navigatiebalk als een invoerveld is geselecteerd"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Toetsenbord-apps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Taal- en app-instellingen voor <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4428,47 +4429,50 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Niet nu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Bekijk meer informatie over Geavanceerde geheugenbescherming."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Verificatie van Android-besturingssysteem"</string>
-    <!-- no translation found for binary_transparency_summary (4266308932196309959) -->
-    <skip />
-    <!-- no translation found for keywords_binary_transparency (666546412238634712) -->
-    <skip />
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Check de beveiliging van je apparaatbuildnummer en buildstatus"</string>
+    <string name="keywords_binary_transparency" msgid="666546412238634712">"verificatie, transparantie, binair, beveiliging, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Met verificatie van het Android-besturingssysteem wordt gecheckt of je apparaat een officiële en beveiligde Android-versie gebruikt.\n\nVoor extra beveiliging kun je een vertrouwd tweede apparaat gebruiken om een onafhankelijke verificatie uit te voeren."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Geen informatie beschikbaar."</string>
-    <!-- no translation found for abt_official_certified_android_build_title (2081574320805714974) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_positive (5856219524553141337) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_negative (6304994458789209383) -->
-    <skip />
+    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect-goedkeuring"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Goedgekeurd"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Niet goedgekeurd"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Dit apparaat heeft de Android-compatibiliteitstest doorstaan en kan apps van Google en de Play Store beveiligd uitvoeren."</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Dit apparaat heeft de Android-compatibiliteitstest niet doorstaan en is misschien niet beveiligd."</string>
-    <!-- no translation found for abt_build_prevalence_title (1522669810689602462) -->
-    <skip />
+    <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Buildnummer"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Op grote schaal gedistribueerd"</string>
-    <!-- no translation found for abt_build_prevalence_summary_negative (8845977170636390047) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5977164702399653913) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5251479369282900884) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Niet veel gebruikt"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"De Android-versie op je apparaat wordt door veel andere apparaten gebruikt. Op grote schaal gedistribueerde builds zijn meestal beveiligd."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Je specifieke Android-versie wordt niet door veel apparaten gedeeld. Dit kan wijzen op software die aangepast of verouderd is. We raden je aan je apparaat te updaten."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Vergrendeld"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ontgrendeld"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (1048103944449927358) -->
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Een vergrendelde bootloader zorgt dat alleen het officiële, ondertekende besturingssysteem op dit apparaat kan worden geladen."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Met een ontgrendelde bootloader kunnen niet-officiële versies van besturingssystemen worden geïnstalleerd, waarmee de beveiligingscontroles worden omzeild die tijdens het opstarten worden gebruikt."</string>
+    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
     <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2502546675390237486) -->
+    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
     <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiëren met een ander apparaat"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified Boot-hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Je kunt met een vertrouwd tweede apparaat extra controleren of je Android-versie authentiek is."</string>
-    <!-- no translation found for abt_error_dialog_network_error_title (1893614993598515907) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_network_error (657031789079932594) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure_title (3800906363982199408) -->
-    <skip />
-    <!-- no translation found for abt_error_dialog_device_failure (6084749532365038419) -->
-    <skip />
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Kan geen verbinding maken"</string>
+    <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Check je wifi- of mobiele netwerk en probeer het opnieuw"</string>
+    <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Kan je apparaat niet verifiëren"</string>
+    <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Probeer het later opnieuw of neem contact op met de fabrikant van je apparaat als het probleem aanhoudt"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Wat je nodig hebt"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Een ander apparaat met een browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Gebruik een computer, tablet of telefoon die je vertrouwt."</string>
@@ -4691,43 +4695,64 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sta toe dat deze app alle bestanden op dit apparaat of gekoppelde opslagvolumes kan lezen, aanpassen of verwijderen. Als je dit toestaat, kan de app zonder jouw medeweten toegang tot bestanden krijgen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mag toegang tot alle bestanden hebben"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Schermautomatisering"</string>
-    <!-- no translation found for computer_control_automation_sub_heading (1099832177091649949) -->
+    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standaard digitale assistent"</string>
+    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
     <skip />
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier worden apps getoond waarvoor je &lt;strong&gt;Altijd toestaan&lt;/strong&gt; in de rechten hebt gekozen. Apps die je &lt;strong&gt;Alleen deze keer&lt;/strong&gt; hebt toegestaan of niet hebt toegestaan, worden niet getoond."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (7079876304600261268) -->
+    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
     <skip />
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="8656185667468636935">"<xliff:g id="ID_1">%1$s</xliff:g> kan misschien nog steeds op andere manieren interactie hebben met een app die is verbonden met <xliff:g id="ID_2">%1$s</xliff:g>, ook als je dit niet toestaat voor schermautomatisering."</string>
-    <!-- no translation found for computer_control_automation_page_summary (4173620278618196142) -->
+    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
     <skip />
+    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps die je hebt toegestaan"</string>
+    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
+    <skip />
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Alleen de app die je als je standaard digitale assistent hebt ingesteld, kan schermautomatisering gebruiken."</string>
+    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App verwijderd"</string>
+    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
+    <skip />
+    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Meer opties"</string>
+    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle apps verwijderen"</string>
+    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altijd toegestaan"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Niet toegestaan"</string>
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
+    <skip />
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellingen"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Altijd vragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Altijd toestaan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Niet toestaan"</string>
-    <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps die je hebt toegestaan"</string>
-    <string name="computer_control_automation_agent_list_empty_title_per_app" msgid="6248428992700513039">"Je hebt nog geen apps toegestaan"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Alleen de app die je als je standaard digitale assistent hebt ingesteld, kan schermautomatisering gebruiken."</string>
-    <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App verwijderd"</string>
-    <string name="computer_control_automation_automatable_all_apps_removed" msgid="6183230251089094628">"Alle apps verwijderd"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellingen"</string>
-    <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Meer opties"</string>
-    <!-- no translation found for computer_control_automation_reset_all_apps (665136497592573949) -->
+    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
     <skip />
-    <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altijd toegestaan"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Niet toegestaan"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="5734454862730318857">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> automatiseren"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="6997401913785312403">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kan de schermcontent van <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="1157382537438161269">"<xliff:g id="ID_1">%1$s</xliff:g> kan misschien nog steeds op andere manieren interactie hebben met <xliff:g id="ID_2">%2$s</xliff:g>, ook als je dit niet toestaat voor schermautomatisering."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="5356183224081522318">"{count,plural, =1{1 app toegestaan}other{# apps toegestaan}}"</string>
+    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
+    <skip />
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app toegestaan}other{# apps toegestaan}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3612333816616744203">"Geen apps toegestaan"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="9103831520599493458">"Geen apps toegestaan"</string>
-    <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle apps verwijderen"</string>
-    <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standaard digitale assistent"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8226855831714271287">"<xliff:g id="ID_1">%1$s</xliff:g> kan schermautomatisering niet gebruiken"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="9056618475527094328">"Alleen je standaard digitale assistent kan schermautomatisering gebruiken"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_button_text" msgid="2889542689314230862">"Assistent wijzigen"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="473887676771937870">"Deze apps kunnen de schermcontent van apps die je hebt toegestaan, bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
-    <string name="computer_control_automation_agent_list_empty_title" msgid="156451952315684097">"Je hebt geen apps geïnstalleerd die schermautomatisering kunnen gebruiken"</string>
-    <string name="computer_control_automation_target_list_header" msgid="2625151188607263591">"Deze apps kunnen de schermcontent van <xliff:g id="ID_1">%1$s</xliff:g> bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
+    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
+    <skip />
+    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
+    <skip />
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Meldingen op volledig scherm"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Meldingen op volledig scherm van deze app toestaan"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Sta toe dat deze app meldingen op het volledige scherm toont als het apparaat is vergrendeld. Apps kunnen zo wekkers, inkomende gesprekken of andere urgente meldingen onder de aandacht brengen."</string>
@@ -4880,8 +4905,7 @@
     <string name="no_carrier_update_now_text" msgid="7898004907837200752">"Zojuist geüpdatet"</string>
     <string name="launch_wifi_text" msgid="976421974332512894">"Details bekijken"</string>
     <string name="data_saver_title" msgid="2593804270788863815">"Databesparing"</string>
-    <!-- no translation found for unrestricted_data_saver_wifi_only (8402303673696922550) -->
-    <skip />
+    <string name="unrestricted_data_saver_wifi_only" msgid="8402303673696922550">"Onbeperkte data via wifi met datalimiet"</string>
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"Achtergrondgegevens staan uit"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"Aan"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"Uit"</string>
@@ -5909,6 +5933,10 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Anders"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Smartwatch"</string>
+    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
+    <skip />
+    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
+    <skip />
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limiet voor downloadsnelheid van netwerk"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Stel een limiet in voor inkomend verkeer voor de netwerkbandbreedte. Deze wordt toegepast op alle netwerken die internetconnectiviteit bieden."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Limiet voor downloadsnelheid van netwerk instellen"</string>
@@ -6194,13 +6222,13 @@
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Naam"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recent geïnstalleerd"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App toestaan"</string>
-    <string name="supervision_manage_all_apps_blocked_app_summary" msgid="754495133017438815">"Geblokkeerd"</string>
-    <!-- no translation found for supervision_app_blocking_dialog_text (5516525266855683683) -->
+    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_positive (5414472127534881533) -->
+    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
     <skip />
-    <!-- no translation found for supervision_app_blocking_dialog_cancel (353655020758436786) -->
-    <skip />
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Als je deze app blokkeert, werken Android en andere apps mogelijk niet meer zoals bedoeld. Houd er rekening mee dat je deze app niet kunt verwijderen, omdat deze vooraf geïnstalleerd was op dit apparaat. Blokkeren betekent dat je deze app uitzet en verbergt op je apparaat."</string>
+    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"App blokkeren"</string>
+    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Annuleren"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Webcontentfilters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefilters, Sites blokkeren, Browserfilters, Expliciete sites blokkeren, Sites filteren, Zoekresultaten blokkeren, Expliciete zoekresultaten filteren, Contentbeperkingen"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6349,11 +6377,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"Toestaan dat de app Human Interface Devices (HID\'s) detecteert"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Als je toegang geeft, kunnen schadelijke apps je HID\'s herprogrammeren en zo je systeem compromitteren. Apps kunnen bijvoorbeeld je toetsenbord- of muisinvoer simuleren om je systeem te bedienen als het niet is geopend. Zorg dat je apps vertrouwt als je toegang geeft."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
-    <!-- no translation found for peripheral_customization_page_title (6348450185888583713) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_switch_title (7343746192470699254) -->
-    <skip />
-    <!-- no translation found for peripheral_customization_description (4750094560110006252) -->
-    <skip />
+    <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Beheer van invoerapparaten"</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"App toegang geven tot je invoerapparaat/invoerapparaten"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Toestaan dat deze app het gedrag van je invoerapparaten wijzigt. Als je dit toestaat, kan de app toetsen of knoppen aanpassen om gevaarlijke acties uit te voeren zonder dat je dit weet."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"toetsenbord, muis, randapparatuur, aanpassing"</string>
 </resources>
