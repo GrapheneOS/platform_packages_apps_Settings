@@ -181,6 +181,7 @@ import com.android.settings.network.AirplaneModeSettingsScreen
 import com.android.settings.network.MobileNetworkListScreen
 import com.android.settings.network.NetworkDashboardScreen
 import com.android.settings.network.NetworkProviderScreen
+import com.android.settings.network.apn.ApnEditScreenApi
 import com.android.settings.network.apn.ApnSettingsScreen
 import com.android.settings.network.ethernet.EthernetScreen
 import com.android.settings.network.telephony.CellularSecurityScreenApi
@@ -355,6 +356,11 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = ApnSettingsScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = ApnEditScreenApi.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = ConfigureWifiApiScreen.KEY),
