@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"身份检查功能可阻止他人在未经授权的情况下访问您的应用。现在，所有使用指纹或人脸解锁的应用都支持此功能。"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"身份检查功能可阻止他人在未经授权的情况下访问您的应用。现在，所有使用刷脸解锁和指纹解锁的应用都支持此功能。"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"文件传输"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"不受限地使用移动数据网络"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"不受限地使用移动数据网络和按流量计费的 WLAN 网络"</string>
 </resources>

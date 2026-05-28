@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Preverjanje identitete preprečuje neželen dostop do aplikacij. Zdaj je na voljo v vseh aplikacijah, ki uporabljajo odklepanje s prstnim odtisom ali obrazom."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Preverjanje identitete preprečuje neželen dostop do aplikacij. Zdaj je na voljo v vseh aplikacijah, ki uporabljajo odklepanje z obrazom in odklepanje s prstnim odtisom."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Prenos datotek"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Neomejen prenos podatkov v mobilnem omrežju"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Neomejen prenos podatkov v mobilnem omrežju in v omrežju Wi-Fi z omejenim prenosom podatkov"</string>
 </resources>

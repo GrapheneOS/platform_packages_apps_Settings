@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Өздүгүн текшерүү кызматы башкалардын колдонмолорго кирүү аракетин бөгөттөөгө жардам берет. Эми Манжа изин же Жүзүнөн таанып ачуу функциясы бар бардык колдонмолордо иштейт."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Өздүгүн текшерүү кызматы башкалардын колдонмолорго кирүү аракетин бөгөттөөгө жардам берет. Эми жүзүнөнөн таанып ачуу жана Манжа изи менен ачуу функциясы жеткиликтүү бардык колдонмолордо иштейт."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Файл өткөрүү"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Чексиз мобилдик Интернет"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Чексиз мобилдик Интернет жана чектелген Wi‑Fi тармактары"</string>
 </resources>

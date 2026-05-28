@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"La vérification de l\'identité empêche les accès indésirables à vos applis. Désormais disponible avec n\'importe quelle appli utilisant le déverrouillage par empreinte digitale ou par reconnaissance faciale."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"La vérification de l\'identité empêche les accès indésirables à vos applis. Désormais disponible avec n\'importe quelle appli utilisant le déverrouillage avec le visage et par empreinte digitale."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transfert de fichiers"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Données mobiles illimitées"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Données mobiles et données Wi-Fi facturées à l\'usage illimitées"</string>
 </resources>

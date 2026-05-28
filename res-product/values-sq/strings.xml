@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"\"Kontrolli i identitetit\" parandalon qasjen e padëshiruar në aplikacionet e tua. Tani ofrohet me çdo aplikacion që përdor \"Shkyçjen me gjurmën e gishtit\" ose \"Shkyçjen me fytyrë\"."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"\"Kontrolli i identitetit\" parandalon qasjen e padëshiruar në aplikacionet e tua. Tani ofrohet me çdo aplikacion që përdor shkyçjen me fytyrë dhe \"Shkyçjen me gjurmën e gishtit\"."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transferimi i skedarëve"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Të dhënat celulare të pakufizuara"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Të dhënat celulare dhe të dhënat Wi-Fi me matje të pakufizuara"</string>
 </resources>

@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Identitātes pārbaudes funkcija novērš nevēlamu piekļuvi jūsu lietotnēm. Tagad šī funkcija ir pieejama jebkurā lietotnē, kurā tiek izmantota autorizācija ar pirksta nospiedumu vai autorizācija pēc sejas."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Identitātes pārbaudes funkcija novērš nevēlamu piekļuvi jūsu lietotnēm. Tagad šī funkcija ir pieejama jebkurā lietotnē, kurā tiek izmantota atbloķēšana ar seju un autorizācija ar pirksta nospiedumu."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Failu pārsūtīšana"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Neierobežoti mobilie dati"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Neierobežoti mobilie dati un maksas Wi-Fi dati"</string>
 </resources>

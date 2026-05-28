@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"அடையாளச் சரிபார்ப்பு உங்கள் ஆப்ஸுக்கான தேவையற்ற அணுகலைத் தடுக்கிறது. கைரேகை அல்லது முகம் காட்டித் திறத்தல் அம்சத்தைப் பயன்படுத்தும் அனைத்து ஆப்ஸிலும் இப்போது கிடைக்கிறது."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"அடையாளச் சரிபார்ப்பு உங்கள் ஆப்ஸுக்கான தேவையற்ற அணுகலைத் தடுக்கிறது. முகம் கொண்டு திறத்தல் மற்றும் கைரேகை அன்லாக் அம்சத்தைப் பயன்படுத்தும் அனைத்து ஆப்ஸிலும் இப்போது கிடைக்கிறது."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ஃபைல் பரிமாற்றம்"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"கட்டுப்பாடற்ற மொபைல் டேட்டா"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"கட்டுப்பாடற்ற மொபைல் மற்றும் கட்டண நெட்வொர்க் வைஃபை டேட்டா"</string>
 </resources>

@@ -815,8 +815,6 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"「身分檢查」能防止他人未經授權存取你的應用程式。現適用於任何使用「指紋解鎖」或「面孔解鎖」的應用程式。"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"「身分檢查」能防止他人未經授權存取你的應用程式。現適用於任何使用面孔解鎖功能和「指紋解鎖」的應用程式。"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"檔案傳輸"</string>
-    <!-- no translation found for unrestricted_data_saver (7134117340601036608) -->
-    <skip />
-    <!-- no translation found for unrestricted_data_saver (5956878048531272717) -->
-    <skip />
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"無限流動數據"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"無限流動數據和按用量收費 Wi-Fi 數據"</string>
 </resources>
