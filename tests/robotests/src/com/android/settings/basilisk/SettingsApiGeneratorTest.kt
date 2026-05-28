@@ -26,6 +26,7 @@ import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.google.common.truth.Truth.assertThat
+import com.google.common.truth.Truth.assertWithMessage
 import java.io.File
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
@@ -57,7 +58,7 @@ class SettingsApiGeneratorTest {
     }
 
     @Test
-    fun verifyApiTxtMatchesCodebase() {
+    fun verifyApiJsonMatchesCodebase() {
         val generatedContract = generateContract()
         val generatedJson = jsonConfig.encodeToString(generatedContract)
 
@@ -78,7 +79,7 @@ class SettingsApiGeneratorTest {
 
         if (existingFile == null || !existingFile.exists()) {
             error(
-                "Failure: settings_api.json not found. Please run ./generate_settings_api_json.sh locally to create it."
+                "Failure: settings_api.json not found. Please run ./generate_settings_api_json.sh locally to create it. For detailed instructions, see: packages/apps/Settings/src/com/android/settings/basilisk/README.md"
             )
         }
 
@@ -86,11 +87,13 @@ class SettingsApiGeneratorTest {
         val normalizedGeneratedJson = generatedJson.trim()
 
         if (existingJson != normalizedGeneratedJson) {
-            assertThat(normalizedGeneratedJson).isEqualTo(existingJson)
-            assert(false) {
+            assertWithMessage(
                 "Failure: Settings Catalyst API definitions are out of sync. " +
-                    "Please run ./generate_settings_api_json.sh locally to update settings_api.json and amend your commit."
-            }
+                    "Please run ./generate_settings_api_json.sh locally to update settings_api.json and amend your commit. " +
+                    "For instructions on how to fix this, see: packages/apps/Settings/src/com/android/settings/basilisk/README.md"
+            )
+                .that(normalizedGeneratedJson)
+                .isEqualTo(existingJson)
         }
     }
 
@@ -140,13 +143,13 @@ class SettingsApiGeneratorTest {
                 // Map Preferences
                 for (preference in screenMetadata.preferences) {
                     val prefKey = preference.key
-                    val prefType = preference.type.getKey()
+                    val prefType = normalizeTypeKey(preference.type.getKey())
                     val prefPurpose = resolveString(preference.purpose)
                     val prefParameters =
                         preference.getParametersSchema()?.getParameters()?.values?.map { def ->
                             ApiParamContract(
                                 name = def.name,
-                                type = def.type.getKey(),
+                                type = normalizeTypeKey(def.type.getKey()),
                                 purpose = resolveString(def.purpose),
                                 required = def.required,
                             )
@@ -213,6 +216,18 @@ class SettingsApiGeneratorTest {
             }
         } else {
             ""
+        }
+    }
+
+    private fun normalizeTypeKey(typeKey: String): String {
+        val regex = Regex("""\b21[34]\d{7}\b""")
+        return regex.replace(typeKey) { matchResult ->
+            val resId = matchResult.value.toInt()
+            try {
+                context.resources.getResourceEntryName(resId)
+            } catch (e: Exception) {
+                matchResult.value
+            }
         }
     }
 
