@@ -19,6 +19,7 @@ import android.app.Dialog;
 import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
 import android.app.admin.PolicyEnforcementInfo;
+import android.app.supervision.flags.Flags;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -102,8 +103,12 @@ public class RemoveGuestOnExitPreferenceController extends BasePreferenceControl
             boolean disallowRemoveUser = !policyEnforcementInfo.getAllAdmins().isEmpty()
                     && !policyEnforcementInfo.isOnlyEnforcedBySystem();
             if (disallowRemoveUser) {
-                preference.setDisabledByAdmin(
-                        policyEnforcementInfo.getMostImportantEnforcingAdmin());
+                if (Flags.enableSupervisionSettingsSessionUpdates()) {
+                    preference.setUserRestriction(UserManager.DISALLOW_REMOVE_USER);
+                } else {
+                    preference.setDisabledByAdmin(
+                            policyEnforcementInfo.getMostImportantEnforcingAdmin());
+                }
             }
             return disallowRemoveUser;
         } else {
@@ -111,7 +116,11 @@ public class RemoveGuestOnExitPreferenceController extends BasePreferenceControl
                     RestrictedLockUtilsInternal.checkIfRestrictionEnforced(mContext,
                             UserManager.DISALLOW_REMOVE_USER, UserHandle.myUserId());
             if (disallowRemoveUserAdmin != null) {
-                preference.setDisabledByAdmin(disallowRemoveUserAdmin);
+                if (Flags.enableSupervisionSettingsSessionUpdates()) {
+                    preference.setUserRestriction(UserManager.DISALLOW_REMOVE_USER);
+                } else {
+                    preference.setDisabledByAdmin(disallowRemoveUserAdmin);
+                }
             }
             return disallowRemoveUserAdmin != null;
         }
@@ -124,16 +133,24 @@ public class RemoveGuestOnExitPreferenceController extends BasePreferenceControl
                 return;
             }
             if (mUserCaps.mDisallowAddUserSetByAdmin) {
-                restrictedSwitchPreference.setDisabledByAdmin(
-                        mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
-                                .getMostImportantEnforcingAdmin());
+                if (Flags.enableSupervisionSettingsSessionUpdates()) {
+                    restrictedSwitchPreference.setUserRestriction(UserManager.DISALLOW_ADD_USER);
+                } else {
+                    restrictedSwitchPreference.setDisabledByAdmin(
+                            mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
+                                    .getMostImportantEnforcingAdmin());
+                }
             } else {
                 // Adding user is restricted by system.
                 restrictedSwitchPreference.setVisible(false);
             }
         } else {
             if (mUserCaps.mDisallowAddUserSetByAdmin) {
-                restrictedSwitchPreference.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
+                if (Flags.enableSupervisionSettingsSessionUpdates()) {
+                    restrictedSwitchPreference.setUserRestriction(UserManager.DISALLOW_ADD_USER);
+                } else {
+                    restrictedSwitchPreference.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
+                }
             } else if (mUserCaps.mDisallowAddUser) {
                 // Adding user is restricted by system
                 restrictedSwitchPreference.setVisible(false);

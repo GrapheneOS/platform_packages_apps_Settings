@@ -18,15 +18,21 @@ package com.android.settings.supervision
 import android.app.Activity
 import android.app.Application
 import android.app.admin.DevicePolicyManager
+import android.app.supervision.ISupervisionManager
 import android.app.supervision.SupervisionManager
+import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mockito.never
@@ -38,21 +44,30 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowContextImpl
+import org.robolectric.shadows.ShadowServiceManager
 
 @RunWith(RobolectricTestRunner::class)
 class SupervisionRestrictionBypassActivityTest {
+    @get:Rule val mSetFlagsRule = SetFlagsRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val mockDevicePolicyManager: DevicePolicyManager = mock()
+    private val mockSupervisionManager: ISupervisionManager = mock()
 
     @Before
     fun setUp() {
+        ShadowServiceManager.addBinderService(
+            Context.SUPERVISION_SERVICE,
+            ISupervisionManager::class.java,
+            mockSupervisionManager,
+        )
+
         // Mock the DevicePolicyManager service using ShadowContextImpl
         Shadow.extract<ShadowContextImpl>((context as Application).baseContext)
             .setSystemService(Context.DEVICE_POLICY_SERVICE, mockDevicePolicyManager)
 
         // Clear any previous invocations on mocks between tests
-        clearInvocations(mockDevicePolicyManager)
+        clearInvocations(mockDevicePolicyManager, mockSupervisionManager)
     }
 
     @Test
@@ -102,7 +117,8 @@ class SupervisionRestrictionBypassActivityTest {
     }
 
     @Test
-    fun onCredentialConfirmed_resultOk_clearsRestriction() {
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onCredentialConfirmed_resultOk_clearsRestriction_flagDisabled() {
         val intent =
             Intent(context, SupervisionRestrictionBypassActivity::class.java).apply {
                 action = Settings.ACTION_BYPASS_SUPERVISION_RESTRICTION
@@ -128,9 +144,44 @@ class SupervisionRestrictionBypassActivityTest {
                         TEST_RESTRICTION,
                         context.userId,
                     )
+                verify(mockSupervisionManager, never())
+                    .setUserRestrictionForUser(any(), any(), any())
                 assertThat(activity.isFinishing).isTrue()
             }
         }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onCredentialConfirmed_resultOk_clearsRestriction_flagEnabled() {
+        val intent =
+            Intent(context, SupervisionRestrictionBypassActivity::class.java).apply {
+                action = Settings.ACTION_BYPASS_SUPERVISION_RESTRICTION
+                putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, TEST_RESTRICTION)
+                putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, "test_key")
+            }
+        // Launch with a valid intent so restriction is set
+        val scenario =
+            ActivityScenario.launchActivityForResult<SupervisionRestrictionBypassActivity>(intent)
+        scenario.onActivity { activity ->
+            val shadowActivity = shadowOf(activity)
+            val launchedConfirmCredentialsIntent =
+                shadowActivity.nextStartedActivityForResult?.intent
+
+            assertThat(launchedConfirmCredentialsIntent).isNotNull()
+            shadowActivity.receiveResult(launchedConfirmCredentialsIntent, Activity.RESULT_OK, null)
+
+            verify(mockSupervisionManager)
+                .setUserRestrictionForUser(context.userId, TEST_RESTRICTION, false)
+            verify(mockDevicePolicyManager, never()).clearUserRestriction(any(), any(), any())
+            assertThat(activity.isFinishing).isTrue()
+        }
+        assertThat(scenario.result.resultCode).isEqualTo(Activity.RESULT_OK)
+        val resultData = scenario.result.resultData
+        assertThat(resultData.getStringExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY))
+            .isEqualTo("test_key")
+        assertThat(resultData.getStringExtra(Settings.EXTRA_SUPERVISION_RESTRICTION))
+            .isEqualTo(TEST_RESTRICTION)
     }
 
     @Test
@@ -155,6 +206,8 @@ class SupervisionRestrictionBypassActivityTest {
                 )
 
                 verify(mockDevicePolicyManager, never()).clearUserRestriction(any(), any(), any())
+                verify(mockSupervisionManager, never())
+                    .setUserRestrictionForUser(any(), any(), any())
                 assertThat(activity.isFinishing).isTrue()
             }
         }
