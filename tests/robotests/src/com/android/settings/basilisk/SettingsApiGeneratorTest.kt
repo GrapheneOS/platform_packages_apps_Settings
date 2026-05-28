@@ -67,7 +67,10 @@ class SettingsApiGeneratorTest {
         println(generatedJson)
         println("END_JSON_PAYLOAD")
 
-        val possiblePaths = listOf("settings_api.json", "packages/apps/Settings/settings_api.json")
+        val possiblePaths = listOf(
+            "src/com/android/settings/basilisk/settings_api.json",
+            "packages/apps/Settings/src/com/android/settings/basilisk/settings_api.json"
+        )
         var existingFile: File? = null
         for (path in possiblePaths) {
             val file = File(path)
@@ -187,7 +190,7 @@ class SettingsApiGeneratorTest {
                     preferences.add(
                         ApiPreferenceContract(
                             screenKey = screenKey,
-                            key = prefKey,
+                            prefKey = prefKey,
                             type = prefType,
                             purpose = prefPurpose,
                             parameters = prefParameters,
@@ -202,7 +205,7 @@ class SettingsApiGeneratorTest {
 
         // Sort for determinism
         val sortedScreens = screens.sortedBy { it.screenKey }
-        val sortedPreferences = preferences.sortedWith(compareBy({ it.screenKey }, { it.key }))
+        val sortedPreferences = preferences.sortedWith(compareBy({ it.screenKey }, { it.prefKey }))
 
         return ApiContractFile(sortedScreens, sortedPreferences)
     }

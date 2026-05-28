@@ -242,5 +242,5 @@ filegroup {
 
 filegroup {
     name: "SettingsApiContractFile",
-    srcs: ["settings_api.json"],
+    srcs: ["src/com/android/settings/basilisk/settings_api.json"],
 }
