@@ -103,6 +103,11 @@ public class AutoManagedSimPinHelper {
         return !b.getBoolean(CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL);
     }
 
+    /** Returns whether any SIM protection is enabled, manual or automatic. */
+    public boolean isAnySimProtectionEnabled(int subId) {
+        return isPinAutoManagedForSubscription(subId) || isIccLockEnabled(subId);
+    }
+
     public boolean isPinAutoManagedForSubscription(int subscriptionId) {
         if (!android.security.Flags.autoSimPinManagement()) {
             return false;

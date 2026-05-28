@@ -180,13 +180,20 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
             return CONDITIONALLY_UNAVAILABLE;
         }
 
+        boolean isMainToggleOn = mAutoManagedSimPinHelper.isAnySimProtectionEnabled(mSubId);
+        boolean isPrimaryScreen = getPreferenceKey().startsWith(PREFERENCE_ON_PRIMARY_SCREEN);
+
+        // Hide entirely on the inner screen if the master toggle is OFF
+        if (!isPrimaryScreen && !isMainToggleOn) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+
         if (mayChangeSimPin()) {
             return AVAILABLE;
         }
 
         // See class documentation for an explanation of this behaviour.
-        if (getPreferenceKey().startsWith(PREFERENCE_ON_PRIMARY_SCREEN)
-                && android.security.Flags.enableAutoSimPinUi()) {
+        if (isPrimaryScreen && android.security.Flags.enableAutoSimPinUi()) {
             return CONDITIONALLY_UNAVAILABLE;
         }
         return DISABLED_DEPENDENT_SETTING;

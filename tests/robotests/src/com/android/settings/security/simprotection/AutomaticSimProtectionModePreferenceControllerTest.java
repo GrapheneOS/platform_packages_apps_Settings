@@ -82,6 +82,8 @@ public class AutomaticSimProtectionModePreferenceControllerTest
 
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(0))).thenReturn(SUBSCRIPTION_ID);
         when(mAutoManagedSimPinHelper.isAutoPinAllowed(SUBSCRIPTION_ID)).thenReturn(true);
+        when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
+                .thenReturn(true);
 
         mController =
                 new AutomaticSimProtectionModePreferenceController(
@@ -96,6 +98,14 @@ public class AutomaticSimProtectionModePreferenceControllerTest
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_deviceIsSecure() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void getAvailabilityStatus_mainToggleOff_returnsConditionallyUnavailable() {
+        when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
+                .thenReturn(false);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test

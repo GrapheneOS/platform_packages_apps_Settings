@@ -363,15 +363,13 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
 
-        Preference activePreference = null;
-        if (getPreferenceKey().startsWith(AUTO_PIN_KEY)) {
-            mPrimarySwitchPreference = screen.findPreference(getPreferenceKey());
-            activePreference = mPrimarySwitchPreference;
-        } else if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY)) {
-            mSwitchPreference = screen.findPreference(getPreferenceKey());
-            activePreference = mSwitchPreference;
+        Preference pref = screen.findPreference(getPreferenceKey());
+        if (pref instanceof PrimarySwitchPreference) {
+            mPrimarySwitchPreference = (PrimarySwitchPreference) pref;
+        } else if (pref instanceof SwitchPreferenceCompat) {
+            mSwitchPreference = (SwitchPreferenceCompat) pref;
         } else {
-            Log.e(TAG, "Ambiguous preference key: " + getPreferenceKey());
+            Log.e(TAG, "No correct preference found for key: " + getPreferenceKey());
             return;
         }
 
@@ -380,12 +378,10 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             return;
         }
 
-        if (activePreference != null) {
-            activePreference.setTitle(
-                    isEmbedded()
-                            ? R.string.esim_pin_management_toggle
-                            : R.string.sim_auto_pin_management_toggle);
-        }
+        pref.setTitle(
+                isEmbedded()
+                        ? R.string.esim_pin_management_toggle
+                        : R.string.sim_auto_pin_management_toggle);
 
         setPreferenceSummary(getSummary());
     }

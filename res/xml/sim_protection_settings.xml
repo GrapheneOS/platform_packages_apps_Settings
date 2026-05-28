@@ -18,9 +18,15 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/automatic_sim_lock_protection">
 
+    <SwitchPreferenceCompat
+        android:key="sim_pin_auto_management_toggle_inner"
+        android:title="@string/sim_auto_pin_management_toggle"
+        settings:controller="com.android.settings.security.simprotection.SimPinProtectionToggleController" />
+
     <PreferenceCategory
         android:key="radiobutton_group"
-        android:title="@string/choose_sim_pin_protection_mode">
+        android:title="@string/choose_sim_pin_protection_mode"
+        settings:controller="com.android.settings.widget.PreferenceCategoryController">
         <com.android.settingslib.widget.SelectorWithWidgetPreference
             android:key="sim_protection_mode_automatic_key"
             android:title="@string/sim_pin_protection_mode_automatic"
