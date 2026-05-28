@@ -3547,6 +3547,8 @@
     <string name="automatic_sim_lock_protection">SIM lock protection mode</string>
     <!-- SIM protection settings screen, primary setting for turning on automatic PIN management. [CHAR LIMIT=40] -->
     <string name="sim_auto_pin_management_toggle">Require SIM PIN</string>
+    <!-- SIM protection settings screen, primary setting for turning on manual PIN management for an eSIM. [CHAR LIMIT=40] -->
+    <string name="esim_pin_management_toggle">Require eSIM PIN</string>
     <!-- SIM protection settings screen, primary setting, description for automatic PIN management on [CHAR LIMIT=NONE] -->
     <string name="sim_pin_auto_management_on">Managed by Android</string>
     <!-- SIM protection settings screen, primary setting, description for auto PIN management off [CHAR LIMIT=NONE] -->
