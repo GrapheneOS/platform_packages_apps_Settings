@@ -39,6 +39,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -69,6 +70,8 @@ import com.android.settingslib.spaprivileged.model.app.PackageManagers
 import com.android.settingslib.spaprivileged.model.app.rememberAppRepository
 import com.android.settingslib.spaprivileged.model.app.toRoute
 import com.android.settingslib.spaprivileged.model.app.userId
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 /**
  * A page provider for the target app pages for screen automation.
@@ -374,15 +377,21 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
             remember(app, reloadState) {
                 getAgentsWithConsentForTarget(context, app).mapKeys { it.key.packageName }
             }
-        val isTargetAllowed =
-            agentsWithConsentMap.isNotEmpty() ||
-                remember(app) {
-                    vdm?.isPackageTargetableForComputerControlAutomation(
-                        app.packageName,
-                        app.userId,
-                    ) == true
-                }
-        if (!isTargetAllowed) {
+        val isTargetAllowed by
+            produceState<Boolean?>(initialValue = null, app, agentsWithConsentMap) {
+                value =
+                    if (agentsWithConsentMap.isNotEmpty()) {
+                        true
+                    } else {
+                        withContext(Dispatchers.IO) {
+                            vdm?.isPackageTargetableForComputerControlAutomation(
+                                app.packageName,
+                                app.userId,
+                            ) == true
+                        }
+                    }
+            }
+        if (isTargetAllowed != true) {
             return
         }
         val agentsAllowedCount =
