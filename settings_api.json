@@ -1,6 +1,21 @@
 {
   "screens": [
     {
+      "screenKey": "Apn_edit_screen",
+      "purpose": "Allows users to edit the details of a specific Access Point Name (APN).",
+      "parameters": [
+        {
+          "name": "apn_key",
+          "type": "ApnKey",
+          "purpose": "APNs",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "account_detail_screen",
       "purpose": "Allows the user to view and manage the details of a specific account on the device, including the option to remove it entirely.",
       "parameters": [
@@ -1953,7 +1968,7 @@
     {
       "screenKey": "api_color_mode_settings",
       "key": "color_mode",
-      "type": "GeneratedType:2132019332",
+      "type": "GeneratedType:color_mode_options_purpose",
       "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
@@ -2134,7 +2149,7 @@
     {
       "screenKey": "api_date_time_settings",
       "key": "24_hour",
-      "type": "GeneratedType:2132024776",
+      "type": "GeneratedType:time_format_type_description",
       "purpose": "Sets the time display format.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
@@ -2264,7 +2279,7 @@
       "type": "AnyBoolean",
       "purpose": "Whether to receive a notification when the time zone automatically updates",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
           "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
@@ -2288,7 +2303,7 @@
       "type": "Date",
       "purpose": "The date of the next scheduled time zone offset transition for the current time zone.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -2303,7 +2318,7 @@
       "type": "AnyBoolean",
       "purpose": "Whether to receive a notification when the time zone offset automatically updates",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [
           "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
@@ -2324,7 +2339,7 @@
     {
       "screenKey": "api_date_time_settings",
       "key": "timezone",
-      "type": "GeneratedType:2132024805",
+      "type": "GeneratedType:time_zone_type_description",
       "purpose": "Allows users to manually set the time zone.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
@@ -2455,7 +2470,7 @@
     {
       "screenKey": "api_language_and_region_settings",
       "key": "default_system_language_preference",
-      "type": "GeneratedType:2132019906",
+      "type": "GeneratedType:default_system_language_description",
       "purpose": "The primary language used by the device, apps, and websites.",
       "parameters": [],
       "sensitivity": "DoNotExpose",
@@ -3371,7 +3386,7 @@
     {
       "screenKey": "key_app_language_picker_page",
       "key": "app_language_picker_preference",
-      "type": "GeneratedType:2132018067",
+      "type": "GeneratedType:app_locale_picker_description",
       "purpose": "Set the language for the selected app",
       "parameters": [
         {
@@ -3922,7 +3937,7 @@
     {
       "screenKey": "regional_preference_numbering_system",
       "key": "numbering_system_preference",
-      "type": "GeneratedType:2132022623",
+      "type": "GeneratedType:numbering_system_description",
       "purpose": "Set the numbering system for the selected language",
       "parameters": [
         {
@@ -4169,7 +4184,7 @@
     {
       "screenKey": "terms_of_address",
       "key": "terms_of_address_preference",
-      "type": "GeneratedType:2132019905",
+      "type": "GeneratedType:default_system_grammatical_gender_description",
       "purpose": "Set how you’re addressed",
       "parameters": [],
       "sensitivity": "DoNotExpose",
