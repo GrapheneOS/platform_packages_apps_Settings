@@ -61,6 +61,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -113,12 +114,15 @@ import com.android.settingslib.spaprivileged.template.app.AppListItemModel
 import com.android.settingslib.spaprivileged.template.app.AppListState
 import com.android.settingslib.spaprivileged.template.app.NoAppInfo
 import com.android.settingslib.spaprivileged.template.common.UserProfilePager
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.withContext
 
 /**
  * A page provider for the special access page listing apps that can automate other apps.
@@ -241,7 +245,11 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
     @Composable
     fun InfoPageEntryItem(app: ApplicationInfo) {
         val model = rememberContext(::ComputerControlAgentPageModel)
-        if (!model.isValidAgent(app)) {
+        val isValidAgentState by
+            produceState<Boolean?>(initialValue = null, app) {
+                value = withContext(Dispatchers.IO) { model.isValidAgent(app) }
+            }
+        if (isValidAgentState != true) {
             return
         }
         // Refresh summary on focus gain (in case it changed externally, by removing/adding new
@@ -272,7 +280,7 @@ object ComputerControlAutomationAppListProvider : SettingsPageProvider {
     }
 
     /** Gets the route prefix to this page. */
-    fun getAppInfoRoutePrefix() = PAGE_NAME
+    fun getAppInfoRoutePrefix() = COMPUTER_CONTROL_APP_INFO_PAGE
 
     @Composable
     fun navigator(app: ApplicationInfo) =
@@ -1027,6 +1035,7 @@ class ComputerControlAgentPageModel(private val context: Context) :
                 hasItemsUsers.update { if (result.isNotEmpty()) it + userId else it - userId }
             }
             .map { it.second }
+            .flowOn(Dispatchers.IO)
 }
 
 class ComputerControlAutomationViewModel(context: Context) : ViewModel() {
