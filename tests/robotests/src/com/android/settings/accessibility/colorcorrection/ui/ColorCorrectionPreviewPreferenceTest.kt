@@ -17,10 +17,13 @@
 package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
+import android.os.SystemClock
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.view.LayoutInflater
+import android.view.MotionEvent
+import android.view.ViewConfiguration
 import androidx.preference.PreferenceViewHolder
 import androidx.test.core.app.ApplicationProvider
 import androidx.viewpager.widget.ViewPager
@@ -32,6 +35,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.shadows.ShadowLooper
 
 @RunWith(RobolectricTestRunner::class)
 class ColorCorrectionPreviewPreferenceTest {
@@ -85,5 +89,44 @@ class ColorCorrectionPreviewPreferenceTest {
         val viewPager = view.findViewById<ViewPager>(R.id.preview_pager)
         assertThat(viewPager).isNotNull()
         assertThat(viewPager.adapter).isNotNull()
+    }
+
+    @Test
+    fun onBindViewHolder_setsUpViewPager_triggerPeek_notifiesCallback() {
+        val viewPagerPreference = ViewPagerPreviewPreference(appContext)
+        var peekingResult: Boolean? = null
+        viewPagerPreference.onPeekingChanged = { peekingResult = it }
+
+        val inflater = LayoutInflater.from(appContext)
+        val view = inflater.inflate(R.layout.color_correction_preview, null)
+        val holder = PreferenceViewHolder.createInstanceForTests(view)
+
+        viewPagerPreference.onBindViewHolder(holder)
+
+        val viewPager = view.findViewById<ViewPager>(R.id.preview_pager)
+        val centerX = 100f
+        val centerY = 100f
+
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        assertThat(peekingResult).isTrue()
+
+        val upTime = downTime + ViewConfiguration.getLongPressTimeout()
+        val upEvent =
+            MotionEvent.obtain(downTime, upTime, MotionEvent.ACTION_UP, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(upEvent)
+        upEvent.recycle()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(peekingResult).isFalse()
     }
 }

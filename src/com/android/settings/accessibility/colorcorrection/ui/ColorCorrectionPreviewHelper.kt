@@ -16,10 +16,15 @@
 
 package com.android.settings.accessibility.colorcorrection.ui
 
+import android.annotation.SuppressLint
 import android.content.Context
+import android.os.Handler
+import android.os.Looper
 import android.text.Html
 import android.view.LayoutInflater
+import android.view.MotionEvent
 import android.view.View
+import android.view.ViewConfiguration
 import android.view.ViewGroup
 import android.widget.ImageButton
 import android.widget.TextView
@@ -28,9 +33,14 @@ import androidx.viewpager.widget.ViewPager
 import com.android.settings.R
 import com.android.settings.accessibility.shared.utils.PreviewPagerController
 import com.android.settings.widget.DotsPageIndicator
+import kotlin.math.abs
 
 /** Helper class to set up and manage the rich preview ViewPager for Color Correction. */
-class ColorCorrectionPreviewHelper(private val context: Context) {
+@SuppressLint("ClickableViewAccessibility")
+class ColorCorrectionPreviewHelper(
+    private val context: Context,
+    private val onPeekingChanged: (Boolean) -> Unit,
+) {
 
     fun setup(headerView: View): PreviewPagerController? {
         val viewPager = headerView.findViewById<ViewPager>(R.id.preview_pager)
@@ -41,10 +51,28 @@ class ColorCorrectionPreviewHelper(private val context: Context) {
         if (
             viewPager != null && pageIndicator != null && leftButton != null && rightButton != null
         ) {
+            val peekDetector =
+                PeekGestureDetector(
+                    context = context,
+                    onPeekStart = { onPeekingChanged(true) },
+                    onPeekEnd = { onPeekingChanged(false) },
+                )
+            viewPager.setOnTouchListener(peekDetector)
+
             viewPager.setBackgroundResource(R.drawable.accessibility_color_correction_preview)
             viewPager.clipToOutline = true
-            viewPager.adapter = PreviewAdapter()
+            viewPager.adapter = PreviewAdapter(peekDetector)
 
+            viewPager.addOnAttachStateChangeListener(
+                object : View.OnAttachStateChangeListener {
+                    override fun onViewAttachedToWindow(v: View) {}
+
+                    override fun onViewDetachedFromWindow(v: View) {
+                        onPeekingChanged(false)
+                        peekDetector.reset()
+                    }
+                }
+            )
             return PreviewPagerController(
                 viewPager = viewPager,
                 pageIndicator = pageIndicator,
@@ -70,7 +98,7 @@ class ColorCorrectionPreviewHelper(private val context: Context) {
         }
     }
 
-    private class PreviewAdapter : PagerAdapter() {
+    private class PreviewAdapter(private val peekDetector: View.OnTouchListener) : PagerAdapter() {
 
         override fun instantiateItem(container: ViewGroup, position: Int): Any {
             val page =
@@ -95,12 +123,14 @@ class ColorCorrectionPreviewHelper(private val context: Context) {
                                     )
                             }
                 }
+            page.setOnTouchListener(peekDetector)
             container.addView(page)
             return page
         }
 
         override fun destroyItem(container: ViewGroup, position: Int, `object`: Any) {
             val page = `object` as View
+            page.setOnTouchListener(null)
             container.removeView(page)
         }
 
@@ -136,5 +166,68 @@ class ColorCorrectionPreviewHelper(private val context: Context) {
                 return false
             }
         }
+    }
+}
+
+/** A custom touch listener that detects a custom long press (press-and-hold) gesture. */
+@SuppressLint("ClickableViewAccessibility")
+private class PeekGestureDetector(
+    context: Context,
+    private val onPeekStart: () -> Unit,
+    private val onPeekEnd: () -> Unit,
+) : View.OnTouchListener {
+    private val handler = Handler(Looper.getMainLooper())
+    private var runnable: Runnable? = null
+    private val touchSlop = ViewConfiguration.get(context).scaledTouchSlop
+    private var downX = 0f
+    private var downY = 0f
+    private var originallyTriggered = false
+
+    override fun onTouch(v: View, event: MotionEvent): Boolean {
+        when (event.action) {
+            MotionEvent.ACTION_DOWN -> {
+                downX = event.x
+                downY = event.y
+                originallyTriggered = false
+
+                runnable?.let { handler.removeCallbacks(it) }
+                val peekRunnable = Runnable {
+                    originallyTriggered = true
+                    onPeekStart()
+                }
+                runnable = peekRunnable
+                handler.postDelayed(peekRunnable, ViewConfiguration.getLongPressTimeout().toLong())
+            }
+            MotionEvent.ACTION_MOVE -> {
+                val deltaX = abs(event.x - downX)
+                val deltaY = abs(event.y - downY)
+                if (deltaX > touchSlop || deltaY > touchSlop) {
+                    cancel()
+                }
+            }
+            MotionEvent.ACTION_UP,
+            MotionEvent.ACTION_CANCEL -> {
+                cancel()
+                if (originallyTriggered) {
+                    onPeekEnd()
+                    originallyTriggered = false
+                }
+            }
+        }
+
+        // return false so users can still do swipes
+        return false
+    }
+
+    private fun cancel() {
+        runnable?.let {
+            handler.removeCallbacks(it)
+            runnable = null
+        }
+    }
+
+    fun reset() {
+        cancel()
+        originallyTriggered = false
     }
 }

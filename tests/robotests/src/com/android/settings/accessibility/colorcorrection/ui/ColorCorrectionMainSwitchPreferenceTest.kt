@@ -139,6 +139,43 @@ class ColorCorrectionMainSwitchPreferenceTest {
         assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.NO_SENSITIVITY)
     }
 
+    @Test
+    fun isPeeking_setTrue_storageReturnsTrue() {
+        preference.isPeeking = true
+        assertThat(preference.storage(appContext).getBoolean(preference.key)).isTrue()
+    }
+
+    @Test
+    fun isPeeking_setFalse_storageReturnsDatabaseValue() {
+        preference.isPeeking = false
+
+        setColorCorrectionStateInSetting(enable = false)
+        assertThat(preference.storage(appContext).getBoolean(preference.key)).isFalse()
+
+        setColorCorrectionStateInSetting(enable = true)
+        assertThat(preference.storage(appContext).getBoolean(preference.key)).isTrue()
+    }
+
+    @Test
+    fun isPeeking_setTrue_storageGetValueReturnsTrue() {
+        preference.isPeeking = true
+        val storage = preference.storage(appContext)
+        assertThat(storage.getValue(preference.key, Boolean::class.javaObjectType)).isTrue()
+        assertThat(storage.getValue(preference.key, Boolean::class.java)).isTrue()
+    }
+
+    @Test
+    fun isPeeking_setFalse_storageGetValueReturnsDatabaseValue() {
+        preference.isPeeking = false
+        val storage = preference.storage(appContext)
+
+        setColorCorrectionStateInSetting(enable = false)
+        assertThat(storage.getValue(preference.key, Boolean::class.javaObjectType)).isFalse()
+
+        setColorCorrectionStateInSetting(enable = true)
+        assertThat(storage.getValue(preference.key, Boolean::class.javaObjectType)).isTrue()
+    }
+
     private fun setColorCorrectionStateInSetting(enable: Boolean) {
         Settings.Secure.putInt(
             appContext.contentResolver,
