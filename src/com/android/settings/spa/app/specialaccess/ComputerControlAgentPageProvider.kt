@@ -358,6 +358,19 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
         val targetApp = targetPackageInfo.applicationInfo!!
 
         val context = LocalContext.current
+        var reloadState by remember { mutableIntStateOf(0) }
+        val view = LocalView.current
+        DisposableEffect(view) {
+            val listener =
+                ViewTreeObserver.OnWindowFocusChangeListener { hasFocus ->
+                    if (hasFocus) {
+                        reloadState++
+                    }
+                }
+            view.viewTreeObserver.addOnWindowFocusChangeListener(listener)
+            onDispose { view.viewTreeObserver.removeOnWindowFocusChangeListener(listener) }
+        }
+
         val appRepository = rememberAppRepository()
         val agentLabel = appRepository.produceLabel(agentApp).value
         val targetLabel = appRepository.produceLabel(targetApp).value
@@ -365,7 +378,7 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
         val roleManager = rememberContext { context.getSystemService(RoleManager::class.java) }
         val userManager = rememberContext { context.getSystemService(UserManager::class.java) }
         val isDefaultAssistant =
-            remember(agentApp.packageName, agentApp.userId) {
+            remember(agentApp.packageName, agentApp.userId, reloadState) {
                 val agentUser = UserHandle.of(agentApp.userId)
                 val userToCheck = userManager?.getProfileParent(agentUser) ?: agentUser
                 roleManager
@@ -376,7 +389,7 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
 
         val consentController = rememberContext { ComputerControlConsentController(it, agentApp) }
         var currentConsent by
-            remember(agentApp.uid, agentApp.packageName, targetPackageName) {
+            remember(agentApp.uid, agentApp.packageName, targetPackageName, reloadState) {
                 mutableIntStateOf(
                     consentController.getUserConsents()[targetPackageName]
                         ?: ComputerControlConsentManager.DEFAULT

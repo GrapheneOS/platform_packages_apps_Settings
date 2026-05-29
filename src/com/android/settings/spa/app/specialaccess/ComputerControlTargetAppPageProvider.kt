@@ -114,7 +114,7 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
             onDispose { view.viewTreeObserver.removeOnWindowFocusChangeListener(listener) }
         }
 
-        val roleManager = remember(context) { context.getSystemService(RoleManager::class.java)!! }
+        val roleManager = rememberContext { context.getSystemService(RoleManager::class.java) }
         val perAppConsentV2Enabled = remember {
             android.companion.virtualdevice.flags.Flags.computerControlPerAppConsentV2()
         }
@@ -130,8 +130,9 @@ object ComputerControlTargetAppPageProvider : SettingsPageProvider {
         val defaultAssistantPackage =
             remember(userId, reloadState) {
                 val appUser = UserHandle.of(userId)
-                val userToCheck = userManager.getProfileParent(appUser) ?: appUser
-                roleManager.getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, userToCheck)
+                val userToCheck = userManager?.getProfileParent(appUser) ?: appUser
+                roleManager?.getRoleHoldersAsUser(RoleManager.ROLE_ASSISTANT, userToCheck)
+                    ?: emptyList()
             }
 
         val records =
