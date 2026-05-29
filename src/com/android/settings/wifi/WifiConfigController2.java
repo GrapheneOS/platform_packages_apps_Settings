@@ -52,6 +52,7 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.EditorInfo;
 import android.widget.AdapterView;
 import android.widget.Button;
+import android.widget.Checkable;
 import android.widget.CheckBox;
 import android.widget.CompoundButton;
 import android.widget.CompoundButton.OnCheckedChangeListener;
@@ -60,7 +61,6 @@ import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.Spinner;
 import android.widget.TextView;
-
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
@@ -1112,6 +1112,14 @@ public class WifiConfigController2 implements TextWatcher,
                 mPasswordInput.getLayout().setHint(R.string.wifi_password_optional);
                 mPasswordInput.setHelperText(mContext.getString(R.string.wifi_unchanged));
             }
+            mPasswordInputLayout = (TextInputLayout) mView.findViewById(R.id.password_input_layout);
+            View endIconView = mPasswordInputLayout.findViewById(
+                    com.google.android.material.R.id.text_input_end_icon);
+            if (endIconView != null) {
+                endIconView.setAccessibilityDelegate(
+                        new PasswordToggleIconAccessibilityDelegate(mContext));
+            }
+            mPasswordInputLayout.setEndIconContentDescription(null);
         }
 
         if (mWifiEntrySecurity != WifiEntry.SECURITY_EAP
@@ -1314,6 +1322,28 @@ public class WifiConfigController2 implements TextWatcher,
         mEapMinTlsVerSpinner.setAccessibilityDelegate(selectedEventBlocker);
         mEapOcspSpinner.setAccessibilityDelegate(selectedEventBlocker);
         mEapUserCertSpinner.setAccessibilityDelegate(selectedEventBlocker);
+    }
+
+    @VisibleForTesting
+    static class PasswordToggleIconAccessibilityDelegate extends View.AccessibilityDelegate {
+        private final Context mContext;
+
+        PasswordToggleIconAccessibilityDelegate(Context context) {
+            mContext = context;
+        }
+
+        @Override
+        public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+            super.onInitializeAccessibilityNodeInfo(host, info);
+
+            boolean isChecked = host instanceof Checkable && ((Checkable) host).isChecked();
+            String desc = mContext.getString(isChecked ?
+                    R.string.wifi_hide_password : R.string.wifi_show_password);
+
+            info.setContentDescription(desc);
+            info.setStateDescription("");
+            info.setText(null);
+        }
     }
 
     @VisibleForTesting
