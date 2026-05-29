@@ -23,8 +23,11 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.provider.Settings.ACTION_COLOR_CORRECTION_SETTINGS
+import android.view.LayoutInflater
+import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.viewpager.widget.ViewPager
 import com.android.graphics.surfaceflinger.flags.Flags as SurfaceFlingerFlags
 import com.android.settings.R
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
@@ -52,6 +55,7 @@ import org.mockito.kotlin.mock
 import org.mockito.kotlin.never
 import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
+import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowLooper
 
 @RunWith(AndroidJUnit4::class)
@@ -275,8 +279,11 @@ class ColorCorrectionScreenTest {
     }
 
     @Test
+    @Config(qualifiers = "h800dp")
     @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
     fun getPreferenceHierarchy_flagOn_containsRedesignedPreferences() {
+        // Preview height is 240dp (R.dimen.accessibility_preview_height), so use screen height
+        // 800dp here to ensure it's tall enough to use the sticky header then no inline preference.
         val mockCoroutineScope = mock<CoroutineScope>()
 
         val hierarchy: PreferenceHierarchy =
@@ -312,8 +319,8 @@ class ColorCorrectionScreenTest {
         SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
         SettingsSecureStore.get(appContext)
             .setInt(
-                android.provider.Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
-                android.view.accessibility.AccessibilityManager.DALTONIZER_SIMULATE_MONOCHROMACY,
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                AccessibilityManager.DALTONIZER_SIMULATE_MONOCHROMACY,
             )
 
         val hierarchy: PreferenceHierarchy =
@@ -332,8 +339,8 @@ class ColorCorrectionScreenTest {
         SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
         SettingsSecureStore.get(appContext)
             .setInt(
-                android.provider.Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
-                android.view.accessibility.AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
             )
 
         val hierarchy: PreferenceHierarchy =
@@ -456,5 +463,94 @@ class ColorCorrectionScreenTest {
     fun getTags_returnsAppFunctionUncategorized() {
         assertThat(preferenceScreenCreator.tags(appContext))
             .isEqualTo(arrayOf(APP_FUNCTION_UNCATEGORIZED))
+    }
+
+    @Test
+    @Config(qualifiers = "h300dp")
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_flagOn_screenTooShort_containsPreviewPreference() {
+        // Preview height is 240dp (R.dimen.accessibility_preview_height), so use screen height
+        // 300dp here to ensure it's too short.
+        val mockCoroutineScope = mock<CoroutineScope>()
+
+        val hierarchy: PreferenceHierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+
+        assertThat(hierarchy.find("daltonizer_preview")).isNotNull()
+    }
+
+    @Test
+    @Config(qualifiers = "h800dp")
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_flagOn_screenTallEnough_doesNotContainPreviewPreference() {
+        // Preview height is 240dp (R.dimen.accessibility_preview_height), so use screen height
+        // 800dp here to ensure it's tall enough to use the sticky header.
+        val mockCoroutineScope = mock<CoroutineScope>()
+
+        val hierarchy: PreferenceHierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+
+        assertThat(hierarchy.find("daltonizer_preview")).isNull()
+    }
+
+    @Test
+    @Config(qualifiers = "h800dp")
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onStart_flagOn_screenTallEnough_setsPinnedHeader() {
+        // Preview height is 240dp (R.dimen.accessibility_preview_height), so use screen height
+        // 800dp here to ensure it's tall enough to use the sticky header.
+        val inflater = LayoutInflater.from(appContext)
+        val headerView = inflater.inflate(R.layout.color_correction_preview, null)
+        val mockFragment =
+            mock<ToggleDaltonizerPreferenceFragment> {
+                on { setPinnedHeaderView(R.layout.color_correction_preview) } doReturn headerView
+            }
+        val mockLifecycleContext = createMockLifecycleContext(mockFragment)
+
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+
+        verify(mockFragment).setPinnedHeaderView(R.layout.color_correction_preview)
+        val viewPager = headerView.findViewById<ViewPager>(R.id.preview_pager)
+        assertThat(viewPager).isNotNull()
+        assertThat(viewPager.adapter).isNotNull()
+    }
+
+    @Test
+    @Config(qualifiers = "h300dp")
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onStart_flagOn_screenTooShort_doesNotSetPinnedHeader() {
+        // Preview height is 240dp (R.dimen.accessibility_preview_height), so use screen height
+        // 300dp here to ensure it's too short to use the sticky header
+        val mockFragment = mock<ToggleDaltonizerPreferenceFragment>()
+        val mockLifecycleContext = createMockLifecycleContext(mockFragment)
+
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+
+        verify(mockFragment, never()).setPinnedHeaderView(any<Int>())
+    }
+
+    @Test
+    @Config(qualifiers = "h800dp")
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onStart_flagOff_doesNotSetPinnedHeader() {
+        val mockFragment = mock<ToggleDaltonizerPreferenceFragment>()
+        val mockLifecycleContext = createMockLifecycleContext(mockFragment)
+
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+
+        verify(mockFragment, never()).setPinnedHeaderView(any<Int>())
+    }
+
+    private fun createMockLifecycleContext(
+        mockFragment: ToggleDaltonizerPreferenceFragment
+    ): PreferenceLifecycleContext {
+        return mock<PreferenceLifecycleContext> {
+            on { lifecycleOwner } doReturn mockFragment
+            on { resources } doReturn appContext.resources
+            on { assets } doReturn appContext.assets
+            on { theme } doReturn appContext.theme
+            on { getSystemService(any()) } doReturn
+                appContext.getSystemService(Context.LAYOUT_INFLATER_SERVICE)
+        }
     }
 }

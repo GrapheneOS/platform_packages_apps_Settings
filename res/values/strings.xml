@@ -6548,6 +6548,10 @@
     <string name="color_correction_type_title">Correction types</string>
     <!-- Descriptive footer for color correction [CHAR LIMIT=NONE] -->
     <string name="color_correction_footer_description">Color correction modifies screen colors to help distinguish between different hues. This feature is designed for people with color vision deficiencies and is not intended for general-purpose display enhancement.</string>
+    <!-- Title for the sample email content shown in the color correction preview [CHAR LIMIT=50] -->
+    <string name="color_correction_preview_email_title">Sample Email</string>
+    <!-- Body text for the email preview page, containing HTML tags for links and colored alert text [CHAR LIMIT=NONE] -->
+    <string name="color_correction_preview_email_body">Good morning! Here is the &lt;a href=""&gt;shared document&lt;/a&gt; for the project. Please review the &lt;font color="red"&gt;urgent items&lt;/font&gt; marked in red and the &lt;font color="green"&gt;completed items&lt;/font&gt; in green.</string>
     <!-- Title shown for deuteranomaly (red-green color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_deuteranomaly_title">Red-green, green weak</string>
     <string name="color_correction_deuteranomaly_title">Red-green (Deuteranomaly)</string>

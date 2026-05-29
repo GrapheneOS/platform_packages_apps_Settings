@@ -17,23 +17,43 @@
 package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.view.LayoutInflater
+import androidx.preference.PreferenceViewHolder
 import androidx.test.core.app.ApplicationProvider
+import androidx.viewpager.widget.ViewPager
+import com.android.graphics.surfaceflinger.flags.Flags as SurfaceFlingerFlags
+import com.android.settings.R
 import com.android.settings.accessibility.PaletteListPreference
 import com.google.common.truth.Truth.assertThat
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 
 @RunWith(RobolectricTestRunner::class)
 class ColorCorrectionPreviewPreferenceTest {
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val preference = ColorCorrectionPreviewPreference()
 
     @Test
-    fun createWidget_isPaletteListPreference() {
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun createWidget_flagOff_isPaletteListPreference() {
         val widget = preference.createWidget(appContext)
 
         assertThat(widget).isInstanceOf(PaletteListPreference::class.java)
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun createWidget_flagOn_isViewPagerPreviewPreference() {
+        val widget = preference.createWidget(appContext)
+
+        assertThat(widget).isInstanceOf(ViewPagerPreviewPreference::class.java)
     }
 
     @Test
@@ -51,5 +71,19 @@ class ColorCorrectionPreviewPreferenceTest {
     @Test
     fun getKey_returnsCorrectValue() {
         assertThat(preference.key).isEqualTo(ColorCorrectionPreviewPreference.KEY)
+    }
+
+    @Test
+    fun onBindViewHolder_setsUpViewPager() {
+        val viewPagerPreference = ViewPagerPreviewPreference(appContext)
+        val inflater = LayoutInflater.from(appContext)
+        val view = inflater.inflate(R.layout.color_correction_preview, null)
+        val holder = PreferenceViewHolder.createInstanceForTests(view)
+
+        viewPagerPreference.onBindViewHolder(holder)
+
+        val viewPager = view.findViewById<ViewPager>(R.id.preview_pager)
+        assertThat(viewPager).isNotNull()
+        assertThat(viewPager.adapter).isNotNull()
     }
 }

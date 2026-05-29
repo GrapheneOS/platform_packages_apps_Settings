@@ -22,6 +22,7 @@ import android.content.Intent
 import android.provider.Settings
 import android.provider.Settings.ACTION_COLOR_CORRECTION_SETTINGS
 import androidx.fragment.app.Fragment
+import androidx.viewpager.widget.ViewPager
 import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.settings.R
@@ -31,6 +32,7 @@ import com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
 import com.android.settings.accessibility.colorcorrection.data.ColorCorrectionModeDataStore
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
 import com.android.settings.accessibility.shared.ui.FeedbackButtonPreference
+import com.android.settings.accessibility.shared.utils.PreviewPagerController
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.utils.highlightPreference
 import com.android.settingslib.R as SettingsLibR
@@ -48,6 +50,7 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import java.lang.ref.WeakReference
 import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
@@ -79,6 +82,7 @@ class ColorCorrectionScreen :
         get() = R.string.keywords_color_correction
 
     private var settingsKeyedObserver: KeyedObserver<String>? = null
+    private var controllerRef: WeakReference<PreviewPagerController>? = null
 
     override fun fragmentClass(): Class<out Fragment>? =
         ToggleDaltonizerPreferenceFragment::class.java
@@ -137,12 +141,39 @@ class ColorCorrectionScreen :
         }
     }
 
+    override fun onStart(context: PreferenceLifecycleContext) {
+        super.onStart(context)
+        if (
+            Flags.improveColorCorrectionNonDesktop() &&
+                ColorCorrectionPreviewHelper.shouldUseStickyHeader(context)
+        ) {
+            val fragment = context.lifecycleOwner as? ToggleDaltonizerPreferenceFragment
+            fragment?.let { frag ->
+                val headerView = frag.setPinnedHeaderView(R.layout.color_correction_preview)
+                val viewPager = headerView.findViewById<ViewPager>(R.id.preview_pager)
+                if (viewPager != null) {
+                    var controller = controllerRef?.get()
+                    if (controller == null || controller.viewPager != viewPager) {
+                        controller?.destroy()
+                        controller = ColorCorrectionPreviewHelper(context).setup(headerView)
+                        controllerRef = WeakReference(controller)
+                    } else {
+                        controller.update()
+                    }
+                }
+            }
+        }
+    }
+
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         Intent(ACTION_COLOR_CORRECTION_SETTINGS).apply { highlightPreference(metadata?.key) }
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             if (Flags.improveColorCorrectionNonDesktop()) {
+                if (!ColorCorrectionPreviewHelper.shouldUseStickyHeader(context)) {
+                    +ColorCorrectionPreviewPreference()
+                }
                 +ColorCorrectionMainSwitchPreference(context)
 
                 val appContext = context.applicationContext
