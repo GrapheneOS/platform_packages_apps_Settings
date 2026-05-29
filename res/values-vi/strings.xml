@@ -913,7 +913,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Hủy liên kết"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Ngắt kết nối ứng dụng?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Ứng dụng <xliff:g id="APP_NAME">%1$s</xliff:g> sẽ không kết nối với <xliff:g id="DEVICE_NAME">%2$s</xliff:g> nữa"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Hỗ trợ tính năng chia sẻ âm thanh, Auracast và chơi game với độ trễ thấp"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Hỗ trợ tính năng chia sẻ âm thanh, Auracast và chơi trò chơi với độ trễ thấp"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Pin"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Pin, đang sạc"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Hãy đặt <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ở chế độ ghép nối rồi thử kết nối lại.\n\nNếu thiết bị này không ở gần, bạn không cần làm gì cả."</string>
@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Đã mở khoá"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Trình tải khởi động đã khoá đảm bảo rằng chỉ hệ điều hành chính thức, được ký số mới có thể tải trên thiết bị này."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Trình tải khởi động đã mở khoá cho phép cài đặt các phiên bản hệ điều hành không chính thức, bỏ qua các bước kiểm tra bảo mật được sử dụng trong quá trình khởi động."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Trạng thái khởi động"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Đã xác minh"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Trạng thái khởi động đã xác minh cho thấy đây là một hệ điều hành chính thức và chưa bị sửa đổi, giúp ngăn chặn những thay đổi trái phép đối với các chế độ cài đặt của hệ điều hành đó."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Tự ký"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Trạng thái khởi động tự ký cho thấy một hệ điều hành đã được ký bằng khoá tuỳ chỉnh thay vì khoá của nhà sản xuất chính thức. Đây là điều bình thường đối với phần mềm tuỳ chỉnh mà bạn đã cài đặt, nhưng có thể gây ra rủi ro nếu bạn không tự mình uỷ quyền."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Chưa xác minh"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Trạng thái khởi động chưa xác minh cho thấy trình tải khởi động của thiết bị đã được mở khoá. Điều này nghĩa là phần cứng bảo mật không thể xác minh tính toàn vẹn của hệ điều hành. Trình tải khởi động đã mở khoá cho phép sửa đổi phần mềm hệ thống và khiến dữ liệu của bạn gặp nguy cơ cao hơn trước những mối đe doạ về bảo mật."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Không thành công"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Trạng thái khởi động không thành công cho thấy phần mềm trên thiết bị đã bị thay đổi, đã hỏng hoặc bị can thiệp. Thiết bị này được xem là đã bị xâm phạm và có thể không khởi động như bình thường để bảo vệ dữ liệu của bạn."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Xác minh bằng một thiết bị khác"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hàm băm của tính năng Xác minh quy trình khởi động"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Bạn có thể sử dụng một thiết bị thứ hai đáng tin cậy để kiểm tra xem phiên bản Android bạn đang dùng có phải là phiên bản chính hãng hay không."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Cho phép ứng dụng này đọc, sửa đổi và xóa tất cả các tệp trên thiết bị này hoặc bất kỳ thiết bị lưu trữ nào đã kết nối. Nếu bạn cho phép, ứng dụng có thể truy cập vào các tệp mà không cần thông báo rõ ràng cho bạn."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Có thể truy cập vào tất cả các tệp"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Tự động thao tác trên màn hình"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Cho phép trợ lý kỹ thuật số xem và tương tác với nội dung trên màn hình để giúp bạn hoàn thành công việc"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Khi bạn đặt một ứng dụng làm trợ lý kỹ thuật số mặc định, ứng dụng đó có thể xem và tương tác với nội dung trên màn hình của những ứng dụng mà bạn đã cho phép để giúp bạn hoàn thành công việc."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Trợ lý kỹ thuật số mặc định"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Trợ lý kỹ thuật số khác"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Trợ lý kỹ thuật số"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Bạn không có ứng dụng nào có thể dùng tính năng tự động thao tác trên màn hình"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> có thể xem và tương tác với nội dung trên màn hình của những ứng dụng mà bạn đã cho phép để giúp bạn hoàn thành công việc."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Khi bạn đặt <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> làm trợ lý kỹ thuật số mặc định, ứng dụng này có thể xem và tương tác với nội dung trên màn hình của những ứng dụng mà bạn đã cho phép để giúp bạn hoàn thành công việc."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Những ứng dụng mà bạn đã chọn &lt;strong&gt;Luôn cho phép&lt;/strong&gt; trong phần quyền sẽ xuất hiện ở đây. Những ứng dụng mà bạn đã cho phép &lt;strong&gt;Chỉ lần này&lt;/strong&gt; hoặc chưa cho phép sẽ không xuất hiện."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Khi bạn xoá một ứng dụng trên màn hình này, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> vẫn có thể tương tác với các ứng dụng được kết nối với <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> theo những cách khác."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Ngay cả khi bạn chọn &lt;strong&gt;Luôn hỏi&lt;/strong&gt; hoặc &lt;strong&gt;Không cho phép&lt;/strong&gt; đối với một ứng dụng, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> vẫn có thể tương tác với ứng dụng đó nếu được kết nối với <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> theo những cách khác."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Các ứng dụng bạn đã cho phép"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Bạn chưa cho phép <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> dùng tính năng tự động thao tác trên màn hình với bất kỳ ứng dụng nào"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Chỉ ứng dụng mà bạn đã đặt làm trợ lý kỹ thuật số mặc định mới có thể tự động thao tác trên màn hình."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Đã xoá ứng dụng"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Đã xoá ứng dụng"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Tuỳ chọn khác"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Xoá tất cả các ứng dụng"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Luôn cho phép"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Không được phép"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Đặt <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> làm trợ lý để dùng tính năng tự động thao tác trên màn hình"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Các cài đặt này sẽ áp dụng khi <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> là trợ lý kỹ thuật số mặc định"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Cài đặt Trợ lý"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Luôn hỏi"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Luôn cho phép"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Không cho phép"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Dùng tính năng tự động thao tác trên màn hình trên <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Cho phép <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> xem và tương tác với nội dung trên màn hình của <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> để giúp bạn hoàn thành công việc."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Ngay cả khi bạn chọn &lt;strong&gt;Luôn hỏi&lt;/strong&gt; hoặc &lt;strong&gt;Không cho phép&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> vẫn có thể tương tác với ứng dụng này nếu được kết nối với <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> theo những cách khác."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 ứng dụng luôn được phép}other{# ứng dụng luôn được phép}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ứng dụng được cho phép}other{# ứng dụng được cho phép}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 trợ lý kỹ thuật số}other{# trợ lý kỹ thuật số}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Không có ứng dụng nào luôn được phép"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Không có trợ lý kỹ thuật số nào"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Khi bạn đặt một ứng dụng làm trợ lý kỹ thuật số mặc định, ứng dụng đó có thể xem và tương tác với <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> để giúp bạn hoàn thành công việc."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Bạn không có ứng dụng nào có thể dùng tính năng tự động thao tác trên màn hình với <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Thông báo toàn màn hình"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Cho phép ứng dụng này hiện thông báo toàn màn hình"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Cho phép ứng dụng hiện các thông báo chiếm toàn màn hình khi thiết bị ở trạng thái khoá. Các ứng dụng có thể dùng những thông báo này để làm nổi bật chuông báo, cuộc gọi đến hoặc thông báo khẩn cấp khác."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Giới hạn sử dụng ứng dụng"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Tên"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Mới cài đặt gần đây"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Cho phép ứng dụng"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Hãy thử lại sau"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Quay lại"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Các ứng dụng và dịch vụ hiện có"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Chọn một phương thức xác minh"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Bạn phải xác minh rằng mình là cha/mẹ"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Tính năng Kiểm tra danh tính hoạt động với nhiều ứng dụng hơn"</string>

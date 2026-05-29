@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odomknutý"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Uzamknutý zavádzací program systému zaisťuje, že sa v tomto zariadení môže načítať iba oficiálny podpísaný operačný systém."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Odomknutý zavádzací program systému umožňuje inštalovať neoficiálne verzie operačných systémov, ktoré obchádzajú bezpečnostné kontroly používané pri spustení."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Stav zapnutia"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Overené"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Stav overeného zapnutia znamená, že používate oficiálny a neupravený operačný systém, ktorý pomáha predchádzať neoprávneným zmenám jeho nastavení."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"S vlastným podpisom"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Stav zapnutia s vlastným podpisom označuje operačný systém, ktorý bol podpísaný vlastným kľúčom, nie oficiálnym kľúčom výrobcu. Je to bežné v prípade vlastného softvéru, ktorý ste nainštalovali, ale môže to predstavovať riziko, keď ste ho osobne neautorizovali."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Neoverené"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Stav neovereného zapnutia naznačuje, že zavádzací program systému vášho zariadenia je odomknutý, čo znamená, že zabezpečený hardvér nemôže overiť integritu operačného systému. Odomknutý zavádzací program systému umožňuje upraviť systémový softvér a vystavuje vaše údaje väčšiemu riziku bezpečnostných hrozieb."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nepodarilo sa"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Stav nepodareného zapnutia naznačuje, že softvér zariadenia bol upravený, poškodený alebo zmanipulovaný. Zariadenie sa považuje za ohrozené a môže odmietnuť bežné spustenie, aby ochránilo vaše údaje."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Overenie pomocou iného zariadenia"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Haš spustenia s overením"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pravosť verzie Androidu si môžete overiť pomocou dôveryhodného druhého zariadenia."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Povoľte tejto aplikácii čítať, upravovať a odstraňovať všetky súbory v tomto zariadení alebo akýchkoľvek pripojených úložiskách. Po udelení tohto povolenia bude môcť aplikácia používať súbory bez vášho vedomia."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Má prístup k všetkým súborom"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizácia obrazovky"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Povoľte digitálnym asistentom čítať obsah obrazovky a interagovať s ním, aby vám tak pomáhali dokončovať úlohy"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Keď nastavíte nejakú aplikáciu ako predvoleného digitálneho asistenta, bude môcť čítať obsah obrazovky aplikácií, ktoré ste povolili, a interagovať si ním, aby vám tak pomáhala dokončovať úlohy."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Predvolený digitálny asistent"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Ďalší digitálni asistenti"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitálni asistenti"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Nemáte žiadne aplikácie, ktoré môžu používať automatizáciu obrazovky"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"Aplikácia <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> môže čítať obsah obrazovky aplikácií, ktoré ste povolili, a interagovať s ním, aby vám tak pomáhala dokončovať úlohy."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Keď nastavíte aplikáciu <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ako svojho predvoleného digitálneho asistenta, bude môcť čítať obsah obrazovky aplikácií, ktoré ste povolili, a interagovať s ním, aby vám tak pomáhala dokončovať úlohy."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Tu sa zobrazujú aplikácie, pre ktoré ste v povoleniach vybrali &lt;strong&gt;Vždy povoliť&lt;/strong&gt;. Aplikácie, pre ktoré ste povolili &lt;strong&gt;Iba tentoraz&lt;/strong&gt; alebo ktoré ste nepovolili, sa nezobrazujú."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Keď odstránite aplikáciu na tejto obrazovke, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> bude môcť aj tak s aplikáciami pripojenými k aplikácii <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> interagovať inými spôsobmi."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Aplikácia <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> bude môcť s touto aplikáciou interagovať aj vtedy, keď vyberiete &lt;strong&gt;Vždy sa opýtať&lt;/strong&gt; alebo &lt;strong&gt;Nepovoliť&lt;/strong&gt;, ak je pripojená k aplikácii <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> inými spôsobmi."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplikácie, ktoré ste povolili"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Aplikácii <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ste zatiaľ nepovolili používať automatizáciu obrazovky so žiadnou aplikáciou"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Automatizáciu obrazovky môže používať iba aplikácia, ktorú ste nastavili ako predvoleného digitálneho asistenta."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikácia bola odstránená"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Boli odstránené aplikácie"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Ďalšie možnosti"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Odstrániť všetky aplikácie"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Vždy povolená"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nepovolené"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ak chcete používať automatizáciu obrazovky, nastavte aplikáciu <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ako svojho asistenta"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Tieto nastavenia sa použijú, keď aplikácia <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> bude vaším predvoleným digitálnym asistentom"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Nastavenia Asistenta"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vždy sa opýtať"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Vždy povoliť"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nepovoliť"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Používa sa automatizácia obrazovky v aplikácii <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Povoľte aplikácii <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> čítať obsah obrazovky aplikácie <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> a interagovať s ním, aby vám tak pomáhala dokončovať úlohy."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Aplikácia <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> bude môcť s touto aplikáciou interagovať aj vtedy, keď vyberiete &lt;strong&gt;Vždy sa opýtať&lt;/strong&gt; alebo &lt;strong&gt;Nepovoliť&lt;/strong&gt;, ak je pripojená k aplikácii <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> inými spôsobmi."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 vždy povolená aplikácia}few{# vždy povolené aplikácie}many{# apps always allowed}other{# vždy povolených aplikácií}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Bola povolená 1 aplikácia}few{Boli povolené # aplikácie}many{# apps allowed}other{Bolo povolených # aplikácií}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitálny asistent}few{# digitálni asistenti}many{# digital assistants}other{# digitálnych asistentov}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nemáte žiadne vždy povolené aplikácie"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Žiadni digitálni asistenti"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Keď nastavíte nejakú aplikáciu ako svojho predvoleného digitálneho asistenta, bude môcť čítať obsah obrazovky aplikácie <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> a interagovať s ním, aby vám tak pomáhala dokončovať úlohy."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Nemáte žiadne aplikácie, ktoré môžu používať automatizáciu obrazovky s aplikáciou <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Upozornenia na celej obrazovke"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Povoliť zobrazovanie upozornení z tejto aplikácie na celej obrazovke"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Povoľte tejto aplikácii zobrazovať upozornenia na celú obrazovku, keď bude zariadenie uzamknuté. Aplikácie vás môžu pomocou nich informovať o budíkoch, prichádzajúcich hovoroch a ďalších dôležitých upozorneniach."</string>
@@ -6223,6 +6192,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limity aplikácií"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Názov"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedávno nainštalované"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Povoliť aplikáciu"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6269,6 +6242,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Skúste to neskôr"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Späť"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Dostupné aplikácie a služby"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Vyberte spôsob overenia"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Musíte overiť, že ste rodič"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Overenie totožnosti funguje s ďalšími aplikáciami"</string>
@@ -6377,7 +6352,7 @@
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"Povoľte túto službu, aby ste mohli inštalovať weby priamo na plochu a používať ich ako bežné aplikácie."</string>
     <string name="access_hid_title" msgid="3937436196813998587">"Prístup k zariadeniu s ľudským rozhraním"</string>
     <string name="permit_access_hid" msgid="870824396872060949">"Povoliť aplikácii rozpoznávať zariadenia s ľudským rozhraním (HID)"</string>
-    <string name="allow_access_hid_description" msgid="5950783046013896271">"Ak povolíte prístup, škodlivé aplikácie môžu vaše zariadenia HID preprogramovať a ohroziť tak váš systém. Aplikácie by napríklad mohli simulovať vstupy klávesnice alebo myši a ovládať tak váš systém, keď nie je otvorený. Pri povoľovaní prístupu sa uistite, že aplikáciám dôverujete."</string>
+    <string name="allow_access_hid_description" msgid="5950783046013896271">"Ak povolíte prístup, škodlivé aplikácie môžu vaše zariadenia s ľudským rozhraním preprogramovať a ohroziť tak váš systém. Aplikácie by napríklad mohli simulovať vstupy klávesnice alebo myši a ovládať tak váš systém, keď nie je otvorený. Pri povoľovaní prístupu sa uistite, že aplikáciám dôverujete."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"skryté, človek, prístup, zariadenie"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Správa vstupných zariadení"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Povoľte aplikácii prístup k vašim vstupným zariadeniam"</string>

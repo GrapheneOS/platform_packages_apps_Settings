@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ontsluit"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"’n Selflaaiapp wat gesluit is, verseker dat net die amptelike, ondertekende bedryfstelsel op hierdie toestel kan laai."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"’n Selflaaiapp wat ontsluit is, laat toe dat nieamptelike weergawes van bedryfstelsels geïnstalleer word, wat die sekuriteitkontroles wat tydens aanskakeling gebruik word, omseil."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Selflaaitoestand"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Geverifieer"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"’n Geverifieerde selflaaitoestand dui op ’n amptelike en ongewysigde bedryfstelsel wat help om ongemagtigde veranderinge aan sy instellings te verhoed."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Selfonderteken"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"’n Selfondertekende selflaaitoestand dui op ’n bedryfstelsel wat met ’n gepasmaakte sleutel eerder as die amptelike vervaardiger se sleutel onderteken is. Dit is tipies vir gepasmaakte sagteware wat jy geïnstalleer het, maar kan risiko’s inhou as jy dit nie persoonlik gemagtig het nie."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ongeverifieerd"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"’n Ongeverifieerde selflaaitoestand dui daarop dat jou toestel se selflaaiprogram ontsluit is, wat beteken dat die veilige hardeware nie die integriteit van die bedryfstelsel kan verifieer nie. ’n Ontsluite selflaaiprogram laat die stelselsagteware toe om gewysig te word en stel jou data aan ’n groter risiko van sekuriteitbedreigings bloot."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Het misluk"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"’n Mislukte selflaaitoestand dui aan dat jou toestelsagteware gewysig, beskadig of mee gepeuter is. Die toestel word as gekompromitteer beskou en kan weier om normaal te begin om jou data te beskerm."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifieer met ’n ander toestel"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Geverifieerde Selflaai-huts"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Jy kan met ’n vertroude tweede toestel dood seker maak dat jou Android-weergawe eg is."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Laat hierdie app toe om alle lêers op hierdie toestel of enige gekoppelde bergingvolumes te lees, te wysig en uit te vee. Indien toestemming verleen word, kan die app sonder jou uitdruklike medewete by lêers ingaan."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Kan by alle lêers ingaan"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Skermoutomatisering"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Laat digitale assistente toe om skerminhoud te sien en daarmee interaksie te hê om jou te help om take te voltooi"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Wanneer ’n app as jou verstek digitale assistent gestel is, kan dit die skerminhoud van apps wat jy toegelaat het, sien en daarmee interaksie hê om jou te help om take te voltooi."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Verstekdigitaleassistent"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Ander digitale assistente"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitale assistente"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Jy het geen apps wat skermoutomatisering kan gebruik nie"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kan die skerminhoud van apps wat jy toegelaat het, sien en daarmee interaksie hê om jou te help om take te voltooi."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Wanneer <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> as jou verstek digitale assistent gestel is, kan dit die skerminhoud van apps wat jy toegelaat het, sien en daarmee interaksie hê om jou te help om take te voltooi."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps waarvoor jy &lt;strong&gt;Laat altyd toe&lt;/strong&gt; in toestemmings gekies het, word hier gewys. Apps wat jy &lt;strong&gt;Net hierdie keer&lt;/strong&gt; toegelaat het of nie toegelaat het nie, word nie gewys nie."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Wanneer jy ’n app op hierdie skerm verwyder, sal <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> dalk steeds op ander maniere interaksie kan hê met apps wat aan <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> gekoppel is."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Selfs al kies jy &lt;strong&gt;Vra elke keer&lt;/strong&gt; of &lt;strong&gt;Moenie toelaat nie&lt;/strong&gt; vir ’n app, sal <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> dalk steeds op ander maniere interaksie met daardie app kan hê as dit aan <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> gekoppel is."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps wat jy toegelaat het"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Jy het nog nie <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> toegelaat om skermoutomatisering met enige app te gebruik nie"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Net die app wat jy as jou verstek- digitale assistent gestel het, kan skermoutomatisering gebruik."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App is verwyder"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Apps is verwyder"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Meer opsies"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Verwyder alle apps"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altyd toegelaat"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nie toegelaat nie"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Stel <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> as jou assistent om skermoutomatisering te gebruik"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Hierdie instellings sal van toepassing wees wanneer <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> jou verstek digitale assistent is"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellings"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Vra elke keer"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Laat altyd toe"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Moenie toelaat nie"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Gebruik tans skermoutomatisering op <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Laat <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> toe om die skerminhoud van <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> te sien en daarmee interaksie te hê om jou te help om take te voltooi."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Selfs al kies jy &lt;strong&gt;Vra elke keer&lt;/strong&gt; of &lt;strong&gt;Moenie toelaat nie&lt;/strong&gt;, sal <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> dalk steeds op ander maniere interaksie met hierdie app kan hê as dit aan <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> gekoppel is."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app word altyd toegelaat}other{# apps word altyd toegelaat}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app toegelaat}other{# apps toegelaat}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitale assistent}other{# digitale assistente}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Geen apps word altyd toegelaat nie"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Geen digitale assistente nie"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Wanneer ’n app as jou verstekdigitale assistent gestel is, kan dit <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> sien en daarmee interaksie hê om jou te help om take te voltooi."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Jy het nie enige apps wat skermoutomatisering met <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> kan gebruik nie"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Volskermkennisgewings"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Laat volskermkennisgewings van hierdie app af toe"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Laat hierdie app toe om kennisgewings te wys wat die volle skerm beslaan wanneer die toestel gesluit is. Apps kan dit gebruik om wekkers, inkomende oproepe en ander dringende kennisgewings uit te lig."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Applimiete"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Naam"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Onlangs geïnstalleer"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Laat app toe"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Probeer later weer"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Gaan terug"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Beskikbare apps en dienste"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Kies ’n verifikasiemetode"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Jy moet verifieer dat jy ’n ouer is"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identiteitkontrole werk met meer apps"</string>

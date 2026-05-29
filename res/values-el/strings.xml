@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ξεκλειδωμένο"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Ένα κλειδωμένο πρόγραμμα φόρτωσης εκκίνησης διασφαλίζει ότι μόνο το επίσημο, υπογεγραμμένο λειτουργικό σύστημα μπορεί να φορτωθεί σε αυτή τη συσκευή."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Ένα ξεκλειδωμένο πρόγραμμα φόρτωσης εκκίνησης επιτρέπει την εγκατάσταση ανεπίσημων εκδόσεων λειτουργικών συστημάτων, γεγονός που παρακάμπτει τους ελέγχους ασφαλείας που πραγματοποιούνται κατά την εκκίνηση."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Κατάσταση εκκίνησης"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Επαληθεύτηκε"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Η κατάσταση επαληθευμένης εκκίνησης υποδεικνύει ένα επίσημο και μη τροποποιημένο λειτουργικό σύστημα, το οποίο συμβάλλει στην αποτροπή μη εξουσιοδοτημένων αλλαγών στις ρυθμίσεις του."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Αυτο-υπογεγραμμένη"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Η αυτο-υπογεγραμμένη κατάσταση εκκίνησης υποδεικνύει ένα λειτουργικό σύστημα που έχει υπογραφεί με ένα προσαρμοσμένο κλειδί και όχι με το επίσημο κλειδί του κατασκευαστή. Αυτό είναι σύνηθες για προσαρμοσμένο λογισμικό που έχετε εγκαταστήσει εσείς, αλλά μπορεί να ενέχει κινδύνους αν δεν το έχετε εξουσιοδοτήσει προσωπικά."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Μη επιβεβαιωμένο"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Η μη επαληθευμένη κατάσταση εκκίνησης υποδηλώνει ότι το πρόγραμμα φόρτωσης εκκίνησης της συσκευής σας είναι ξεκλειδωμένο, γεγονός που σημαίνει ότι το ασφαλές υλικό δεν μπορεί να επιβεβαιώσει την ακεραιότητα του λειτουργικού συστήματος. Ένα ξεκλειδωμένο πρόγραμμα φόρτωσης εκκίνησης επιτρέπει την τροποποίηση του λογισμικού συστήματος και εκθέτει τα δεδομένα σας σε μεγαλύτερο κίνδυνο από απειλές ασφαλείας."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Αποτυχία"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Η αποτυχία κατάστασης εκκίνησης υποδηλώνει ότι το λογισμικό της συσκευής σας έχει τροποποιηθεί, αλλοιωθεί ή παραβιαστεί. Η συσκευή θεωρείται παραβιασμένη και ενδέχεται να μην ξεκινά κανονικά, προκειμένου να προστατευτούν τα δεδομένα σας."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Επαλήθευση με άλλη συσκευή"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Κατακερματισμός επαληθευμένης εκκίνησης"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Μπορείτε να επαληθεύσετε αν έχετε αυθεντική έκδοση του Android, χρησιμοποιώντας μια αξιόπιστη δεύτερη συσκευή."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Να επιτρέπεται σε αυτή την εφαρμογή η ανάγνωση, η τροποποίηση και η διαγραφή όλων των αρχείων σε αυτή τη συσκευή και σε κάθε συνδεδεμένη μονάδα αποθήκευσης. Εάν εκχωρηθούν σχετικά δικαιώματα, η εφαρμογή μπορεί να έχει πρόσβαση σε αρχεία χωρίς να έχετε ενημερωθεί ρητά."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Με πρόσβαση σε όλα τα αρχεία"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Αυτοματισμός οθόνης"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Να επιτρέπεται στους ψηφιακούς βοηθούς να βλέπουν και να αλληλεπιδρούν με το περιεχόμενο στην οθόνη, ώστε να μπορούν να σας βοηθήσουν να ολοκληρώνετε εργασίες"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Όταν μια εφαρμογή ορίζεται ως ο προεπιλεγμένος ψηφιακός βοηθός σας, μπορεί να βλέπει και να αλληλεπιδρά με το περιεχόμενο οθόνης των εφαρμογών που έχετε επιτρέψει, για να σας βοηθά να ολοκληρώνετε εργασίες."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Προεπιλεγμένος ψηφιακός βοηθός"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Άλλοι ψηφιακοί βοηθοί"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Ψηφιακοί βοηθοί"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Δεν έχετε εφαρμογές που μπορούν να χρησιμοποιήσουν τον αυτοματισμό οθόνης"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"Η εφαρμογή <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> μπορεί να βλέπει και να αλληλεπιδρά με το περιεχόμενο οθόνης των εφαρμογών που έχετε επιτρέψει να σας βοηθούν να ολοκληρώνετε εργασίες."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Όταν η εφαρμογή <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ορίζεται ως ο προεπιλεγμένος ψηφιακός βοηθός σας, μπορεί να βλέπει και να αλληλεπιδρά με το περιεχόμενο οθόνης των εφαρμογών που έχετε επιτρέψει, για να σας βοηθά να ολοκληρώνετε εργασίες."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Εδώ εμφανίζονται οι εφαρμογές για τις οποίες επιλέξατε &lt;strong&gt;Να επιτρέπεται πάντα&lt;/strong&gt; στις άδειες. Δεν εμφανίζονται οι εφαρμογές που επιτρέψατε &lt;strong&gt;Μόνο αυτή τη φορά&lt;/strong&gt; ή δεν επιτρέψατε καθόλου."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Όταν καταργείτε μια εφαρμογή σε αυτή την οθόνη, η εφαρμογή <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ενδέχεται να εξακολουθεί να αλληλεπιδρά με εφαρμογές που είναι συνδεδεμένες με την εφαρμογή <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> με άλλους τρόπους."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Ακόμα και αν επιλέξετε &lt;strong&gt;Να γίνεται ερώτηση κάθε φορά&lt;/strong&gt; ή &lt;strong&gt;Να μην επιτρέπεται&lt;/strong&gt; για μια εφαρμογή, η εφαρμογή <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ενδέχεται να μπορεί ακόμα να αλληλεπιδρά με αυτή, αν είναι συνδεδεμένη με την εφαρμογή <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> με άλλους τρόπους."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Εφαρμογές που έχετε επιτρέψει"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Δεν έχετε επιτρέψει ακόμη στην εφαρμογή <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> να χρησιμοποιεί τον αυτοματισμό οθόνης με οποιαδήποτε εφαρμογή"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Μόνο η εφαρμογή που έχετε ορίσει ως προεπιλεγμένο ψηφιακό βοηθό μπορεί να χρησιμοποιήσει τον αυτοματισμό οθόνης."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Η εφαρμογή καταργήθηκε"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Κατάργηση εφαρμογών"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Περισσότερες επιλογές"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Κατάργηση όλων των εφαρμογών"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Να επιτρέπεται πάντα"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Δεν επιτρέπονται"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ορίστε την εφαρμογή <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ως βοηθό για να χρησιμοποιήσετε τον αυτοματισμό οθόνης"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Αυτές οι ρυθμίσεις θα ισχύουν όταν η εφαρμογή <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> έχει οριστεί ως ο προεπιλεγμένος ψηφιακός βοηθός"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Ρυθμίσεις Βοηθού"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Ερώτηση κάθε φορά"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Να επιτρέπεται πάντα"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Να μην επιτρέπεται"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Χρήση αυτοματισμού οθόνης στην εφαρμογή <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Να επιτρέπεται στην εφαρμογή <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> να βλέπει και να αλληλεπιδρά με το περιεχόμενο οθόνης της εφαρμογής <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>, για να σας βοηθά να ολοκληρώνετε εργασίες."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Ακόμα και αν επιλέξετε &lt;strong&gt;Να γίνεται ερώτηση κάθε φορά&lt;/strong&gt; ή &lt;strong&gt;Να μην επιτρέπεται&lt;/strong&gt;, η εφαρμογή <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ενδέχεται να εξακολουθεί να μπορεί να αλληλεπιδρά με αυτή την εφαρμογή, αν είναι συνδεδεμένη με την εφαρμογή <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> με άλλους τρόπους."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 εφαρμογή που επιτρέπεται πάντα}other{# εφαρμογές που επιτρέπονται πάντα}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 επιτρεπόμενη εφαρμογή}other{# επιτρεπόμενες εφαρμογές}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 ψηφιακός βοηθός}other{# ψηφιακοί βοηθοί}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Δεν υπάρχουν εφαρμογές που να επιτρέπονται πάντα"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Δεν υπάρχουν ψηφιακοί βοηθοί"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Όταν μια εφαρμογή ορίζεται ως ο προεπιλεγμένος ψηφιακός βοηθός σας, μπορεί να βλέπει και να αλληλεπιδρά με την εφαρμογή <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>, για να σας βοηθά να ολοκληρώνετε εργασίες."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Δεν έχετε εφαρμογές που μπορούν να χρησιμοποιήσουν τον αυτοματισμό οθόνης με την εφαρμογή <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Ειδοποιήσεις σε πλήρη οθόνη"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Να επιτρέπονται οι ειδοποιήσεις σε πλήρη οθόνη από αυτή την εφαρμογή"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Να επιτρέπεται στην εφαρμογή η εμφάνιση ειδοποιήσεων σε πλήρη οθόνη όταν η συσκευή είναι κλειδωμένη. Οι εφαρμογές ενδέχεται να χρησιμοποιούν αυτή τη λειτουργία για επισήμανση ξυπνητηριών, εισερχόμενων κλήσεων ή άλλων επειγουσών ειδοποιήσεων."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Όρια χρήσης εφαρμογών"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Όνομα"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Εγκαταστάθηκε πρόσφατα"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Να επιτρέπεται η εφαρμογή"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Δοκιμάστε ξανά αργότερα"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Επιστροφή"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Διαθέσιμες εφαρμογές και υπηρεσίες"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Επιλογή τρόπου επαλήθευσης"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Πρέπει να επαληθεύσετε ότι είστε γονέας"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Ο έλεγχος ταυτότητας λειτουργεί με περισσότερες εφαρμογές"</string>

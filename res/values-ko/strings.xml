@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"잠금 해제됨"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"잠긴 부트로더를 사용하면 인증된 공식 운영체제만 이 기기에 로드할 수 있습니다."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"잠금 해제된 부트로더를 사용하면 비공식 버전의 운영체제를 설치할 수 있으며, 이 경우 부팅 중에 사용되는 보안 검사를 우회하게 됩니다."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"부팅 상태"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"자체 검사됨"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"자체 검사 부팅 상태는 설정에 대한 무단 변경을 방지하는 데 도움이 되는 공식적이고 수정되지 않은 운영체제를 나타냅니다."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"자체 서명됨"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"자체 서명된 부팅 상태는 공식 제조업체의 키가 아닌 커스텀 키로 서명된 운영체제를 나타냅니다. 사용자가 설치한 맞춤 소프트웨어에서는 흔하지만, 사용자가 직접 승인하지 않은 경우 위험할 수 있습니다."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"인증되지 않음"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"인증되지 않은 부팅 상태는 기기의 부트로더가 잠금 해제되어 있음을 나타냅니다. 즉, 보안 하드웨어에서 운영체제의 무결성을 확인할 수 없습니다. 잠금 해제된 부트로더를 사용하면 시스템 소프트웨어를 수정할 수 있으며 데이터가 더 큰 보안 위협에 처하게 됩니다."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"실패"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"부팅 실패 상태는 기기 소프트웨어가 변경, 손상 또는 조작되었음을 나타냅니다. 기기가 손상된 것으로 간주되며 데이터를 보호하기 위해 정상적으로 시작되지 않을 수 있습니다."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"다른 기기로 확인"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"자체 검사 부팅 해시"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"신뢰할 수 있는 다른 기기를 사용하여 Android 버전이 정품인지 재확인할 수 있습니다"</string>
@@ -4694,65 +4685,43 @@
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"모든 파일 관리 허용"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"앱이 이 기기 또는 연결된 모든 저장장치에 있는 파일을 모두 읽고 수정하고 삭제하도록 허용합니다. 권한을 부여하면 앱이 나에게 명시적으로 알리지 않고도 파일에 액세스할 수 있습니다."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"모든 파일에 액세스 가능"</string>
-    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"스마트 화면 비서"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"화면 자동화"</string>
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"디지털 어시스턴트가 작업 완료를 돕기 위해 화면 콘텐츠를 보고 상호작용하도록 허용"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"앱이 기본 디지털 어시스턴트로 설정되면 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"기본 디지털 어시스턴트"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"기타 디지털 어시스턴트"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"디지털 어시스턴트"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"화면 자동화를 사용할 수 있는 앱이 없습니다"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>에서 사용자가 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱이 기본 디지털 어시스턴트로 설정되면 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"권한에서 &lt;strong&gt;항상 허용&lt;/strong&gt;을 선택한 앱이 여기에 표시됩니다. &lt;strong&gt;이번만 허용&lt;/strong&gt;을 선택했거나 허용하지 않은 앱은 표시되지 않습니다."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"이 화면에서 앱을 삭제해도 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결된 앱과 상호작용할 수 있습니다."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"앱에 대해 &lt;strong&gt;항상 확인&lt;/strong&gt; 또는 &lt;strong&gt;허용 안함&lt;/strong&gt;을 선택하더라도 해당 앱이 다른 방법으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결되어 있다면 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 앱과 계속 상호작용할 수 있습니다."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"허용한 앱"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"기본 디지털 어시스턴트로 설정한 앱만 스마트 화면 비서를 사용할 수 있습니다."</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"아직 <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>에서 특정 앱에 대해 화면 자동화를 사용하도록 허용하지 않았습니다"</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"기본 디지털 어시스턴트로 설정한 앱만 화면 자동화를 사용할 수 있습니다."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"앱 삭제됨"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"앱 삭제됨"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"옵션 더보기"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"모든 앱 삭제"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"항상 허용됨"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"허용되지 않음"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"화면 자동화를 사용하려면 <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱을 어시스턴트로 설정하세요"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱이 기본 디지털 어시스턴트일 때 이 설정이 적용됩니다"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"어시스턴트 설정"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"항상 확인"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"항상 허용"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"허용 안함"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>에서 화면 자동화를 사용하려고 합니다"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>에서 사용자가 작업을 완료할 수 있도록 돕기 위해 <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>의 화면 콘텐츠를 보고 상호작용하도록 허용합니다"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;항상 확인&lt;/strong&gt; 또는 &lt;strong&gt;허용 안함&lt;/strong&gt;을 선택하더라도 해당 앱이 다른 방법으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결되어 있다면 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 앱과 계속 상호작용할 수 있습니다."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{항상 허용되는 앱 1개}other{항상 허용되는 앱 #개}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{앱 1개 허용됨}other{앱 #개 허용됨}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{디지털 어시스턴트 1개}other{디지털 어시스턴트 #개}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"항상 허용되는 앱 없음"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"디지털 어시스턴트 없음"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"앱이 기본 디지털 어시스턴트로 설정되면 작업을 완료할 수 있도록 돕기 위해 <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>에서 화면 자동화를 사용할 수 있는 앱이 없습니다"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"전체 화면 알림"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"이 앱에 전체 화면 알림 허용"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"기기가 잠겨 있을 때 앱에서 알림을 전체 화면에 표시할 수 있도록 허용합니다. 앱에서는 이러한 방식으로 알람, 수신 전화 또는 기타 긴급 알림을 강조 표시할 수 있습니다."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"앱 제한"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"이름"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"최근 설치됨"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"나중에 다시 시도하세요."</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"뒤로"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"사용 가능한 앱 및 서비스"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"인증 방법 선택"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"부모님임을 인증해야 합니다."</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"더 많은 앱에서 본인 확인 사용 가능"</string>
@@ -6373,8 +6348,8 @@
     <string name="unprovisioned_device_warning" msgid="1275456484320369400">"기기가 위성 긴급 SOS에 등록되어 있지 않습니다. 자동으로 등록을 완료하려면 기기가 인터넷에 연결되어 있는지 확인하세요."</string>
     <string name="enable_webapp_minter_title" msgid="1814043991443158736">"웹 앱 설치 프로그램 서비스 사용 설정"</string>
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"웹사이트를 홈 화면에 직접 설치하고 일반 앱처럼 사용하려면 이 서비스를 사용 설정하세요."</string>
-    <string name="access_hid_title" msgid="3937436196813998587">"휴먼 인터페이스 기기 액세스"</string>
-    <string name="permit_access_hid" msgid="870824396872060949">"앱에서 인간 인터페이스 기기(HID)를 검색하도록 허용"</string>
+    <string name="access_hid_title" msgid="3937436196813998587">"인간 인터페이스 장치 액세스"</string>
+    <string name="permit_access_hid" msgid="870824396872060949">"앱에서 인간 인터페이스 장치(HID)를 검색하도록 허용"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"액세스를 허용하면 악성 앱이 HID를 재프로그래밍하여 시스템을 손상시킬 수 있습니다. 예를 들어 시스템이 닫혀 있을 때 앱이 키보드 또는 마우스 입력을 시뮬레이션하여 시스템을 제어할 수 있습니다. 액세스를 허용할 때는 신뢰할 수 있는 앱인지 확인하세요."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, 인간, 액세스, 기기"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"입력 기기 관리"</string>

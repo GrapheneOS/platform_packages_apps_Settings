@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"આ જોડણી તપાસનાર પાસવર્ડ્સ અને ક્રેડિટ કાર્ડ નંબર્સ જેવા વ્યક્તિગત ડેટા સહિત તમે લખો છો તે તમામ ટેક્સ્ટ એકત્રિત કરી શકે છે. તે ઍપ્લિકેશન <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> માંથી આવે છે. આ જોડણી તપાસનારનો ઉપયોગ કરીએ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"સેટિંગ"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ભાષા"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"કીબોર્ડ સ્વિચર બટન બતાવો"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"જ્યારે ઇનપુટ ફીલ્ડ પસંદ કરવામાં આવે, ત્યારે કીબોર્ડ સ્વિચર બટનને નૅવિગેશન બારમાં બતાવવાની મંજૂરી આપો"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"કીબોર્ડ ઍપ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> માટે ભાષા અને ઍપના સેટિંગ"</string>
@@ -5902,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"કાર"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"અન્ય"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"વૉચ"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ડિવાઇસનો પ્રકાર પસંદ કરો"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"ડિવાઇસનો યોગ્ય પ્રકાર પસંદ કરવાથી આ ફોનને ઑટોમૅટિક રીતે કનેક્ટ થવાની પ્રક્રિયામાં મદદ મળે છે"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"નેટવર્કની ડાઉનલોડ કરવાના દરની મર્યાદા"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ઇન્ટરનેટ કનેક્ટિવિટી પ્રદાન કરતા બધા નેટવર્ક પર લાગુ થતી નેટવર્ક બૅન્ડવિડ્થના પ્રવેશવાના દરની મર્યાદા ગોઠવો."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"નેટવર્કના ડાઉનલોડ કરવાના દરની મર્યાદા ગોઠવો"</string>
@@ -6191,6 +6188,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ઍપની મર્યાદાઓ"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"નામ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"તાજેતરમાં ઇન્સ્ટૉલ કરેલી"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ઍપને મંજૂરી આપો"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6237,6 +6238,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"થોડા સમય પછી ફરી પ્રયાસ કરો"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"પાછા જાઓ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ઉપલબ્ધ ઍપ અને સેવાઓ"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ચકાસણી પદ્ધતિ પસંદ કરો"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"તમે માતાપિતા છો તેની ચકાસણી કરવી જરૂરી છે"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ઓળખની તપાસ હવે વધુ ઍપ સાથે કાર્ય કરે છે"</string>

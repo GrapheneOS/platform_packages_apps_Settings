@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Гэты iнструмент праверкi арфаграфіі можа збiраць увесь ўводзімы тэкст, у тым ліку асабістыя дадзеныя, такія як паролі і нумары крэдытных карт. Яно паходзіць ад прыкладання <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Выкарыстоўваць гэты iнструмент?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Налады"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Мова"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Паказваць кнопку пераключэння клавіятуры"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Дазволіць паказваць кнопку пераключэння клавіятуры на панэлі навігацыі, калі выбрана поле ўводу"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Праграмы для клавіятуры"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Налады мовы і праграм для праграм \"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>\""</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Разблакіраваны"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Заблакіраваны загрузчык гарантуе, што на гэтай прыладзе можа загрузіцца толькі афіцыйная аперацыйная сістэма з лічбавым подпісам."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Разблакіраваны загрузчык дазваляе ўсталёўваць неафіцыйныя версіі аперацыйных сістэм, якія абыходзяць праверкі бяспекі падчас запуску."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Стан загрузкі"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Спраўджаны"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Спраўджаны стан загрузкі азначае, што выкарыстоўваецца афіцыйная і нязмененая аперацыйная сістэма, якая дапамагае прадухіліць несанкцыянаваныя змяненні яе налад."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самападпісаны"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Самастойна падпісаны стан загрузкі азначае, што аперацыйная сістэма была падпісана карыстальніцкім ключом, а не афіцыйным ключом вытворцы. Гэта нармальная сітуацыя для карыстальніцкага праграмнага забеспячэння, якое вы ўсталявалі, але можа несці рызыку, калі вы не далі на гэта асабісты дазвол."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Не спраўджаны"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Неспраўджаны стан загрузкі азначае, што загрузчык вашай прылады разблакіраваны. Гэта сведчыць пра тое, што надзейнае апаратнае забеспячэнне не можа спраўдзіць цэласнасць аперацыйнай сістэмы. Разблакіраваны загрузчык дазваляе змяняць сістэмнае праграмнае забеспячэнне і павялічвае рызыку пагроз бяспецы для вашых даных."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Збой"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Калі прылада не загрузілася, гэта азначае, што праграмнае забеспячэнне прылады было зменена, пашкоджана або ўзламана. Прылада лічыцца ўзламанай, і ў мэтах абароны вашых даных у звычайным запуску можа быць адмоўлена."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Спраўджанне з дапамогай іншай прылады"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хэш спраўджанай загрузкі"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Праверыць сапраўднасць версіі Android можна з дапамогай іншай даверанай прылады."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Дазвольце гэтай праграме чытаць, змяняць і выдаляць усе файлы на гэтай прыладзе ці ў падключаных сховішчах. З такім дазволам праграма зможа атрымліваць доступ да файлаў без вашага ведама."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Магчымы доступ да ўсіх файлаў"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Аўтаматызацыя экрана"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Дазволіць лічбавым памочнікам праглядаць змесціва экрана і ўзаемадзейнічаць з ім, каб дапамагаць вам выконваць задачы"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Калі праграма выбрана ў якасці стандартнага лічбавага памочніка, яна зможа праглядаць змесціва экрана праграм, якім вы дазволілі дапамагаць вам выконваць задачы, і ўзаемадзейнічаць з ім."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Стандартны лічбавы памочнік"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Іншыя лічбавыя памочнікі"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Лічбавыя памочнікі"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"У вас няма праграм, якія могуць выкарыстоўваць аўтаматызацыю экрана"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"Праграма \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" можа праглядаць змесціва экрана праграм, якім вы дазволілі дапамагаць вам выконваць задачы, і ўзаемадзейнічаць з ім."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Калі праграма \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" выбрана ў якасці стандартнага лічбавага памочніка, яна зможа праглядаць змесціва экрана праграм, якім вы дазволілі дапамагаць вам выконваць задачы, і ўзаемадзейнічаць з ім."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Тут паказваюцца праграмы, для якіх у дазволах вы выбралі &lt;strong&gt;Заўсёды дазваляць&lt;/strong&gt;. Праграмы, якім вы дазволілі доступ &lt;strong&gt;Толькі адзін раз&lt;/strong&gt; або якім не далі дазвол, не паказваюцца."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Калі вы выдаліце праграму на гэтым экране, праграма \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" зможа іншымі спосабамі ўзаемадзейнічаць з праграмамі, падключанымі да праграмы \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\"."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Нават калі вы выбераце для праграмы варыянт &lt;strong&gt;Заўсёды пытацца&lt;/strong&gt; або &lt;strong&gt;Не дазваляць&lt;/strong&gt;, праграма \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" зможа іншымі спосабамі ўзаемадзейнічаць з праграмай, падключанай да праграмы \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\"."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Праграмы, якія вы дазволілі"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Вы пакуль не дазволілі праграме \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" выкарыстоўваць аўтаматызацыю экрана ні з адной праграмай"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Аўтаматызацыю экрана можа выкарыстоўваць толькі праграма, якую вы выбралі ў якасці стандартнага лічбавага памочніка."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Праграма выдалена"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Праграмы выдалены"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Дадатковыя параметры"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Выдаліць усе праграмы"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Заўсёды дазволена"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Забаронена"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Зрабіце праграму \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" памочнікам, каб выкарыстоўваць аўтаматызацыю экрана"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Гэтыя налады будуць прымяняцца, калі праграма \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" будзе вашым стандартным лічбавым памочнікам"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Налады Памочніка"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Заўсёды пытацца"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Заўсёды дазваляць"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Не дазваляць"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Выкарыстанне аўтаматызацыі экрана ў праграме \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Дазволіць праграме \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" праглядаць змесціва экрана праграмы \"<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>\" і ўзаемадзейнічаць з ім, каб дапамагаць вам выконваць задачы."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Нават калі вы выбераце &lt;strong&gt;Заўсёды пытацца&lt;/strong&gt; або &lt;strong&gt;Не дазваляць&lt;/strong&gt;, праграма \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" зможа іншымі спосабамі ўзаемадзейнічаць з гэтай праграмай, калі яна падключана да праграмы \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\"."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 праграма заўсёды дазволена}one{# праграма заўсёды дазволена}few{# праграмы заўсёды дазволены}many{# праграм заўсёды дазволены}other{# праграмы заўсёды дазволены}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Дазволена 1 праграма}one{Дазволена # праграма}few{Дазволены # праграмы}many{Дазволены # праграм}other{Дазволены # праграмы}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 лічбавы памочнік}one{# лічбавы памочнік}few{# лічбавыя памочнікі}many{# лічбавых памочнікаў}other{# лічбавага памочніка}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Няма заўсёды дазволеных праграм"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Няма лічбавых памочнікаў"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Калі праграма выбрана ў якасці стандартнага лічбавага памочніка, яна зможа праглядаць змесціва экрана праграмы \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\" і ўзаемадзейнічаць з ім, каб дапамагаць вам выконваць задачы."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"У вас няма праграм, якія могуць выкарыстоўваць аўтаматызацыю экрана з праграмай \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Поўнаэкранныя апавяшчэнні"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Дазволіць поўнаэкранныя апавяшчэнні ад гэтай праграмы"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Гэта праграма зможа паказваць поўнаэкранныя апавяшчэнні, калі прылада заблакіравана. Дзякуючы гэтаму дазволу праграмы могуць паказваць сігналы будзільнікаў, уваходныя выклікі і іншыя тэрміновыя апавяшчэнні."</string>
@@ -5935,10 +5903,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Аўтамабіль"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Іншае"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Гадзіннік"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Выберыце тып прылады"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Выбар правільнага тыпу прылады дапамагае тэлефону з логікай аўтаматычнага падключэння"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Абмежаванне хуткасці спампоўвання праз сетку"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Наладзьце абмежаванне ўваходнай паласы прапускання для ўсіх сетак, якія забяспечваюць падключэнне да інтэрнэту."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Наладзьце абмежаванне хуткасці спампоўвання праз сетку"</string>
@@ -6223,6 +6189,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ліміты для праграм"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Назва"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Нядаўна ўсталяваныя"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дазволіць праграму"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6269,6 +6239,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Паўтарыце спробу пазней"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Назад"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Даступныя праграмы і сэрвісы"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Выберыце спосаб спраўджання"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Вам трэба спраўдзіць, што вы з’яўляецеся адным з бацькоў"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Функцыя праверкі асобы працуе з большай колькасцю праграм"</string>

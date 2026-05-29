@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Entsperrt"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Ein gesperrter Bootloader sorgt dafür, dass auf diesem Gerät nur das offizielle, signierte Betriebssystem geladen werden kann."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Ein entsperrter Bootloader ermöglicht die Installation inoffizieller Versionen von Betriebssystemen, wodurch die beim Start verwendeten Sicherheitsprüfungen umgangen werden."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Bootstatus"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Bestätigt"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Der bestätigte Bootmodus zeigt an, dass das Betriebssystem offiziell und unverändert ist. Dies trägt dazu bei, unbefugte Änderungen an den Einstellungen zu verhindern."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Selbst signiert"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Ein selbst signierter Bootstatus weist auf ein Betriebssystem hin, das mit einem benutzerdefinierten Schlüssel und nicht mit dem offiziellen Schlüssel des Herstellers signiert wurde. Dies ist typisch für benutzerdefinierte Software, die du installiert hast, kann aber Risiken bergen, wenn du sie nicht selbst autorisiert hast."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Nicht bestätigt"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Ein nicht bestätigter Bootstatus deutet darauf hin, dass der Bootloader deines Geräts entsperrt ist. Das bedeutet, dass die sichere Hardware die Integrität des Betriebssystems nicht bestätigen kann. Wenn der Bootloader entsperrt ist, kann die Systemsoftware geändert werden und für deine Daten besteht ein höheres Sicherheitsrisiko."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Fehlgeschlagen"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Ein fehlgeschlagener Bootstatus deutet darauf hin, dass die Gerätesoftware geändert, beschädigt oder manipuliert wurde. Das Gerät wird als kompromittiert eingestuft und startet möglicherweise nicht normal, um deine Daten zu schützen."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Mit anderem Gerät verifizieren"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified-Boot-Hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kannst mit einem vertrauenswürdigen Zweitgerät überprüfen, ob deine Android-Version authentisch ist."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Du kannst dieser App erlauben, alle Dateien auf diesem Gerät und auf allen verbundenen Laufwerken zu lesen, zu ändern und zu löschen. Sie kann dann ohne deine explizite Zustimmung auf Dateien zugreifen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Auf alle Dateien zugreifen"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Bildschirmautomatisierung"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Digitalen Assistenten erlauben, Bildschirminhalte abzurufen und mit ihnen zu interagieren, um dir beim Erledigen von Aufgaben zu helfen"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Wenn eine App als dein standardmäßiger digitaler Assistent festgelegt ist, kann sie Bildschirminhalte von Apps, denen du erlaubt hast, dir beim Erledigen von Aufgaben zu helfen, abrufen und mit ihnen interagieren."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standardmäßiger digitaler Assistent"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Andere digitale Assistenten"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitale Assistenten"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Du hast keine Apps, die die Bildschirmautomatisierung nutzen können"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kann die Bildschirminhalte von Apps, die du erlaubt hast, abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Wenn <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> als dein standardmäßiger digitaler Assistent festgelegt ist, kann die App Bildschirminhalte von Apps, die du erlaubt hast, abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier werden Apps angezeigt, für die du in den Berechtigungen &lt;strong&gt;Immer zulassen&lt;/strong&gt; ausgewählt hast. Apps, für die du &lt;strong&gt;Nur dieses Mal&lt;/strong&gt; ausgewählt oder die du gar nicht zugelassen hast, werden nicht angezeigt."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Wenn du eine App auf diesem Bildschirm entfernst, kann <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> möglicherweise trotzdem auf andere Weise mit Apps interagieren, die mit <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> verbunden sind."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Auch wenn du für eine App die Option &lt;strong&gt;Jedes Mal fragen&lt;/strong&gt; oder &lt;strong&gt;Nicht erlauben&lt;/strong&gt; auswählst, kann <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> möglicherweise trotzdem mit dieser App interagieren, wenn sie auf andere Weise mit <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> verbunden ist."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps, die du zugelassen hast"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Du hast <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> noch nicht erlaubt, die Bildschirmautomatisierung mit einer App zu verwenden"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Nur die App, die du als deinen digitalen Standardassistenten festgelegt hast, kann die Bildschirmautomatisierung nutzen."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App entfernt"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Apps entfernt"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Weitere Optionen"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle Apps entfernen"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Immer erlaubt"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nicht zulässig"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> als Assistenten festlegen, um Bildschirmautomatisierung zu verwenden"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Diese Einstellungen gelten, wenn <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> der standardmäßige Assistent ist"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Einstellungen für Assistenten"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Jedes Mal fragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Immer erlauben"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nicht erlauben"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Bildschirmautomatisierung wird für <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> verwendet"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> erlauben, Bildschirminhalte von <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> abzurufen und mit ihnen zu interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Auch wenn du &lt;strong&gt;Jedes Mal fragen&lt;/strong&gt; oder &lt;strong&gt;Nicht erlauben&lt;/strong&gt; auswählst, kann <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> möglicherweise trotzdem mit dieser App interagieren, wenn sie auf andere Weise mit <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> verbunden ist."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 App immer erlaubt}other{# Apps immer erlaubt}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 App zugelassen}other{# Apps zugelassen}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitaler Assistent}other{# digitale Assistenten}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Keine Apps sind immer erlaubt"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Keine digitalen Assistenten"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Wenn eine App als standardmäßiger digitaler Assistenten festgelegt ist, kann sie <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> abrufen und mit der App interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Du hast keine Apps, die die Bildschirmautomatisierung mit <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> verwenden können"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Vollbildbenachrichtigungen"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Vollbildbenachrichtigungen von dieser App erlauben"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Diese App darf Benachrichtigungen anzeigen, die das gesamte Display ausfüllen, wenn das Gerät gesperrt ist. Apps können diese verwenden, um Wecker, eingehende Anrufe oder andere dringende Benachrichtigungen hervorzuheben."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-Limits"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Name"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Kürzlich installiert"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App zulassen"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Versuch es später noch einmal"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Zurück"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Verfügbare Apps &amp; Dienste"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Bestätigungsmethode auswählen"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Du musst bestätigen, dass du ein Elternteil bist"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Die Identitätsüberprüfung funktioniert mit weiteren Apps"</string>

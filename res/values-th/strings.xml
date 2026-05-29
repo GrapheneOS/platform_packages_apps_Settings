@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"เครื่องตวรจตัวสะกดซึ่งมาจากแอปพลิเคชัน <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> นี้อาจเก็บข้อความทั้งหมดที่คุณพิมพ์ รวมถึงข้อมูลส่วนบุคคล เช่น รหัสผ่านและหมายเลขบัตรเครดิต ต้องการใช้เครื่องตวรจตัวสะกดนี้หรือไม่"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"การตั้งค่า"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ภาษา"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"แสดงปุ่มสลับแป้นพิมพ์"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"อนุญาตให้แสดงปุ่มตัวสลับแป้นพิมพ์ในแถบนำทาง เมื่อเลือกช่องป้อนข้อมูล"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"แอปแป้นพิมพ์"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"การตั้งค่าภาษาและแอปสำหรับ <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ปลดล็อกอยู่"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Bootloader ที่ล็อกไว้จะช่วยให้มั่นใจได้ว่ามีเพียงระบบปฏิบัติการอย่างเป็นทางการที่ลงชื่อแล้วเท่านั้นที่โหลดในอุปกรณ์นี้ได้"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Bootloader ที่ปลดล็อกจะอนุญาตให้ติดตั้งระบบปฏิบัติการเวอร์ชันที่ไม่เป็นทางการ ซึ่งจะข้ามการตรวจสอบความปลอดภัยที่ใช้ระหว่างการเริ่มต้น"</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"สถานะการเปิดเครื่อง"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"ยืนยันแล้ว"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"สถานะการเปิดเครื่องที่ได้รับการยืนยันจะระบุระบบปฏิบัติการอย่างเป็นทางการและไม่มีการแก้ไข ซึ่งช่วยป้องกันการเปลี่ยนแปลงการตั้งค่าโดยไม่ได้รับอนุญาต"</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Self-signed"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"สถานะการเปิดเครื่องแบบ Self-signed จะระบุระบบปฏิบัติการที่ลงชื่อด้วยคีย์ที่กำหนดเองแทนที่จะเป็นคีย์ของผู้ผลิตอย่างเป็นทางการ ซึ่งเป็นเรื่องปกติสำหรับซอฟต์แวร์ที่กำหนดเองที่คุณติดตั้ง แต่ก็อาจก่อให้เกิดความเสี่ยงได้หากคุณไม่ได้ให้สิทธิ์ด้วยตนเอง"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ไม่ได้ยืนยัน"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"สถานะการเปิดเครื่องที่ไม่ได้รับการยืนยันแสดงว่า Bootloader ของอุปกรณ์ปลดล็อกแล้ว ซึ่งหมายความว่าฮาร์ดแวร์ที่ปลอดภัยไม่สามารถยืนยันความสมบูรณ์ของระบบปฏิบัติการได้ Bootloader ที่ปลดล็อกแล้วจะอนุญาตให้แก้ไขซอฟต์แวร์ระบบและทำให้ข้อมูลของคุณมีความเสี่ยงต่อภัยคุกคามด้านความปลอดภัยมากขึ้น"</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ไม่สำเร็จ"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"สถานะการเปิดเครื่องล้มเหลวแสดงว่าซอฟต์แวร์ของอุปกรณ์มีการเปลี่ยนแปลง เสียหาย หรือถูกดัดแปลง ระบบจะถือว่าอุปกรณ์ถูกบุกรุกและอาจปฏิเสธที่จะเริ่มต้นตามปกติเพื่อปกป้องข้อมูลของคุณ"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ยืนยันด้วยอุปกรณ์อื่น"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"แฮชการเปิดเครื่องที่ได้รับการยืนยัน"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"คุณตรวจสอบอีกครั้งว่าเวอร์ชัน Android เป็นของแท้หรือไม่โดยใช้อุปกรณ์ที่เชื่อถือได้อีกเครื่องหนึ่ง"</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"อนุญาตให้แอปนี้อ่าน แก้ไข และลบไฟล์ทั้งหมดในอุปกรณ์นี้หรือวอลุ่มของพื้นที่เก็บข้อมูลใดๆ ที่เชื่อมต่อ หากได้รับอนุญาต ​แอปอาจเข้าถึงไฟล์ได้โดยที่คุณไม่ทราบอย่างชัดแจ้ง"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"เข้าถึงไฟล์ทั้งหมดได้"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติ"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"อนุญาตให้ผู้ช่วยดิจิทัลดูและโต้ตอบกับเนื้อหาบนหน้าจอเพื่อช่วยคุณทำงานให้เสร็จ"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"เมื่อตั้งค่าแอปเป็นผู้ช่วยดิจิทัลเริ่มต้น แอปจะสามารถดูและโต้ตอบกับเนื้อหาบนหน้าจอของแอปที่คุณอนุญาตเพื่อช่วยคุณทำงานให้เสร็จ"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ผู้ช่วยดิจิทัลเริ่มต้น"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"ผู้ช่วยดิจิทัลอื่นๆ"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ผู้ช่วยดิจิทัล"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"คุณไม่มีแอปที่ใช้การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติได้"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> สามารถดูและโต้ตอบกับเนื้อหาบนหน้าจอของแอปที่คุณอนุญาตเพื่อช่วยคุณทำงานให้เสร็จ"</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"เมื่อตั้งค่า <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> เป็นผู้ช่วยดิจิทัลเริ่มต้น แอปจะสามารถดูและโต้ตอบกับเนื้อหาบนหน้าจอของแอปที่คุณอนุญาตเพื่อช่วยคุณทำงานให้เสร็จ"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"แอปที่คุณเลือก&lt;strong&gt;อนุญาตเสมอ&lt;/strong&gt;ในสิทธิ์จะแสดงที่นี่ ระบบจะไม่แสดงแอปที่คุณอนุญาต&lt;strong&gt;เฉพาะครั้งนี้&lt;/strong&gt;หรือไม่อนุญาต"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"เมื่อนำแอปออกในหน้าจอนี้ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> อาจยังคงสามารถโต้ตอบกับแอปที่เชื่อมต่อกับ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ในรูปแบบอื่นๆ"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"แม้ว่าคุณจะเลือก&lt;strong&gt;ถามทุกครั้ง&lt;/strong&gt;หรือ&lt;strong&gt;ไม่อนุญาต&lt;/strong&gt;สำหรับแอป แต่ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ยังอาจโต้ตอบกับแอปนั้นได้หากเชื่อมต่อกับ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ในรูปแบบอื่นๆ"</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"แอปที่คุณอนุญาต"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"คุณยังไม่ได้อนุญาตให้ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ใช้การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติกับแอปใดๆ"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"มีเพียงแอปที่คุณตั้งเป็นผู้ช่วยดิจิทัลเริ่มต้นเท่านั้นที่ใช้การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติได้"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"นำแอปออกแล้ว"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"นำแอปออกแล้ว"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ตัวเลือกเพิ่มเติม"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"นำแอปทั้งหมดออก"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"อนุญาตเสมอ"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ไม่อนุญาต"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"ตั้ง <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> เป็นผู้ช่วยเพื่อใช้การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติ"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"การตั้งค่าเหล่านี้จะมีผลเมื่อ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> เป็นผู้ช่วยดิจิทัลเริ่มต้น"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"การตั้งค่าผู้ช่วย"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ถามทุกครั้ง"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"อนุญาตเสมอ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ไม่อนุญาต"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"กำลังใช้การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติใน <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"อนุญาตให้ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ดูและโต้ตอบกับเนื้อหาบนหน้าจอของ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> เพื่อช่วยคุณทำงานให้เสร็จ"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"แม้ว่าคุณจะเลือก&lt;strong&gt;ถามทุกครั้ง&lt;/strong&gt;หรือ&lt;strong&gt;ไม่อนุญาต&lt;/strong&gt; แต่ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ยังอาจโต้ตอบกับแอปนี้ได้หากเชื่อมต่อกับ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ในรูปแบบอื่นๆ"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{อนุญาตเสมอ 1 แอป}other{อนุญาตเสมอ # แอป}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{อนุญาต 1 แอป}other{อนุญาต # แอป}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{ผู้ช่วยดิจิทัล 1 รายการ}other{ผู้ช่วยดิจิทัล # รายการ}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ไม่มีแอปที่อนุญาตเสมอ"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ไม่มีผู้ช่วยดิจิทัล"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"เมื่อตั้งค่าแอปเป็นผู้ช่วยดิจิทัลเริ่มต้น แอปจะสามารถดูและโต้ตอบกับ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> เพื่อช่วยคุณทำงานให้เสร็จ"</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"คุณไม่มีแอปที่สามารถใช้การโต้ตอบกับเนื้อหาบนหน้าจอโดยอัตโนมัติกับ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"การแจ้งเตือนแบบเต็มหน้าจอ"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"อนุญาตให้แอปนี้แสดงการแจ้งเตือนแบบเต็มหน้าจอ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"อนุญาตให้แอปนี้แสดงการแจ้งเตือนได้เต็มหน้าจอเมื่ออุปกรณ์ล็อกอยู่ แอปอาจใช้การแจ้งเตือนเหล่านี้เพื่อให้เห็นการปลุก สายเรียกเข้า หรือการแจ้งเตือนอื่นๆ ที่เร่งด่วนได้อย่างเด่นชัด"</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"รถยนต์"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"อื่นๆ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"นาฬิกา"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"เลือกประเภทอุปกรณ์"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"การเลือกประเภทอุปกรณ์ที่ถูกต้องจะช่วยให้โทรศัพท์เครื่องนี้ใช้ตรรกะการเชื่อมต่ออัตโนมัติได้"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ขีดจำกัดอัตราการดาวน์โหลดของเครือข่าย"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"กำหนดค่าขีดจำกัดอัตราแบนด์วิดท์สำหรับการดาวน์โหลดขั้นต่ำและสูงสุดของเครือข่ายซึ่งใช้กับเครือข่ายทั้งหมดที่ให้การเชื่อมต่ออินเทอร์เน็ต"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"กำหนดค่าขีดจำกัดอัตราการดาวน์โหลดของเครือข่าย"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"การจำกัดการใช้แอป"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ชื่อ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ติดตั้งล่าสุด"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"อนุญาตแอป"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ลองอีกครั้งในภายหลัง"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ย้อนกลับ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"แอปและบริการที่พร้อมใช้งาน"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"เลือกวิธีการยืนยัน"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"คุณต้องยืนยันว่าคุณเป็นผู้ปกครอง"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"การตรวจสอบตัวตนทำงานร่วมกับแอปอื่นๆ อีก"</string>
@@ -6379,6 +6351,6 @@
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, คน, การเข้าถึง, อุปกรณ์"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"การจัดการอุปกรณ์อินพุต"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"อนุญาตให้แอปเข้าถึงอุปกรณ์อินพุต"</string>
-    <string name="peripheral_customization_description" msgid="4750094560110006252">"อนุญาตให้แอปนี้เปลี่ยนลักษณะการทำงานของอุปกรณ์ป้อนข้อมูล หากได้รับอนุญาต แอปอาจแก้ไขคีย์หรือปุ่มเพื่อดำเนินการที่เป็นอันตรายโดยที่คุณไม่ทราบอย่างชัดแจ้ง"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"อนุญาตให้แอปนี้เปลี่ยนลักษณะการทำงานของอุปกรณ์อินพุต หากได้รับอนุญาต แอปอาจแก้ไขคีย์หรือปุ่มเพื่อดำเนินการที่เป็นอันตรายโดยที่คุณไม่ทราบอย่างชัดแจ้ง"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"แป้นพิมพ์ เมาส์ อุปกรณ์ต่อพ่วง การปรับแต่ง"</string>
 </resources>

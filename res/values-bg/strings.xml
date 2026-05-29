@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Тази програма за проверка на правописа може да събира целия въвеждан от вас текст, включително лични данни, като пароли и номера на кредитни карти. Тя произлиза от приложението <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Искате ли да я активирате?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Настройки"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Език"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Показване на бутона за превключване на клавиатурата"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Разрешаване на показването на бутона за превключване на клавиатурата в лентата за навигация, когато е избрано поле за въвеждане"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Приложения за клавиатура"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Настройки за езика и приложенията за <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Отключена"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Заключената програма за първоначално зареждане гарантира, че на това устройство може да се зарежда само официална подписана операционна система."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Отключената програма за първоначално зареждане позволява инсталирането на неофициални версии на операционни системи, което заобикаля проверките за сигурност, използвани при стартиране."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Състояние на стартиране"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Потвърдено"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Състоянието на стартиране „Потвърдено“ сочи за официална и непроменена операционна система, което помага за предотвратяването на неупълномощени промени в настройките ѝ."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самоподписано"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Състоянието на стартиране „Самоподписано“ сочи за операционна система, която е подписана с персонализиран ключ, а не с официалния ключ на производителя. Това е обичайно за персонализиран софтуер, който сте инсталирали, но може да представлява риск, ако не сте го упълномощили лично."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Непотвърдено"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Състоянието на стартиране „Непотвърдено“ предполага, че програмата за първоначално зареждане на устройството ви е отключена, което означава, че защитеният хардуер не може да потвърди целостта на операционната система. Отключената програма за първоначално зареждане позволява промяна на системния софтуер и излага данните ви на по-висок риск от заплахи за сигурността."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Неуспешно"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Състоянието на стартиране „Неуспешно“ предполага, че софтуерът на устройството ви е променен, повреден или манипулиран. Устройството се счита за компрометирано и с цел защита на данните ви може да откаже да стартира нормално."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Потвърждаване чрез друго устройство"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш на потвърдено стартиране"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Можете да проверите дали версията ви на Android е автентична, като използвате надеждно второ устройство."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Разрешете на това приложение да чете, променя и изтрива всички файлове на устройството или обемите на свързаните хранилища. Ако то получи разрешението, може да осъществява достъп до файловете без изричното ви знание."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Може да осъществява достъп до всички файлове"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Автоматизиране на екрана"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Разрешаване на дигиталните асистенти да виждат съдържанието на екрана и да взаимодействат с него, за да ви помагат да изпълнявате задачи"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Когато дадено приложение е зададено като основен дигитален асистент, то може да вижда съдържанието на екрана на разрешените от вас приложения и да взаимодейства с него, за да ви помага да изпълнявате задачи."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Основен дигитален асистент"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Други дигитални асистенти"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Дигитални асистенти"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Нямате приложения, които могат да използват функцията за автоматизиране на екрана"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> може да вижда съдържанието на екрана на разрешените от вас приложения и да взаимодейства с него, за да ви помага да изпълнявате задачи."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Когато приложението <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> е зададено като основен дигитален асистент, то може да вижда съдържанието на екрана на разрешените от вас приложения и да взаимодейства с него, за да ви помага да изпълнявате задачи."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Тук се показват приложенията, за които сте избрали &lt;strong&gt;Разрешаване винаги&lt;/strong&gt; в разрешенията. Не се показват приложенията, за които сте избрали &lt;strong&gt;Само този път&lt;/strong&gt; или не сте предоставили разрешение."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Когато премахнете приложение от този екран, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> пак може да взаимодейства с приложенията, свързани с(ъс) <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>, по други начини."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Дори ако изберете &lt;strong&gt;Извеждане на запитване всеки път&lt;/strong&gt; или &lt;strong&gt;Забраняване&lt;/strong&gt; за дадено приложение, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> може да взаимодейства с него по други начини, ако то е свързано с(ъс) <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Приложения, които сте разрешили"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Още не сте разрешили на <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> да използва функцията за автоматизиране на екрана с нито едно приложение"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Само приложението, което сте задали като основен дигитален асистент, може да използва функцията за автоматизиране на екрана."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Приложението е премахнато"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Приложенията са премахнати"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Още опции"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Премахване на всички приложения"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Винаги разрешено"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Без разрешение"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Задайте <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> като свой асистент, за да използвате функцията за автоматизиране на екрана"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Тези настройки ще се прилагат, когато <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> е основният ви дигитален асистент"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Настройки за асистента"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Извеждане на запитване всеки път"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Разрешаване винаги"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Забраняване"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Използване на функцията за автоматизиране на екрана за <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Разрешете на <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> да вижда съдържанието на екрана на <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> и да взаимодейства с него, за да ви помага да изпълнявате задачи."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Дори ако изберете &lt;strong&gt;Извеждане на запитване всеки път&lt;/strong&gt; или &lt;strong&gt;Забраняване&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> може да взаимодейства с това приложение по други начини, ако то е свързано с(ъс) <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 приложение е винаги разрешено}other{# приложения са винаги разрешени}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 разрешено приложение}other{# разрешени приложения}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 дигитален асистент}other{# дигитални асистента}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Няма винаги разрешени приложения"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Няма дигитални асистенти"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Когато дадено приложение е зададено като основен дигитален асистент, то може да вижда съдържанието на екрана на <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> и да взаимодейства с него, за да ви помага да изпълнявате задачи."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Нямате приложения, които могат да използват функцията за автоматизиране на екрана с(ъс) <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Известия на цял екран"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Разрешаване на известията на цял екран от това приложение"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Разрешаване на това приложение да показва известия, които заемат целия екран, когато устройството е заключено. Приложенията могат да ги използват, за да открояват будилници, входящи обаждания или други спешни известия."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобил"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Друго"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Часовник"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Избор на тип устройство"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Избирането на правилния тип устройство помага на този телефон с логиката за автоматично свързване"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ограничение за мрежата за скоростта при изтегляне"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Конфигуриране на ограничението за скорост на мрежовата пропускателна способност за входящи данни, което се прилага за всички мрежи, осигуряващи връзка с интернет."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Конфигуриране на ограничението за мрежата за скоростта при изтегляне"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Лимити за приложения"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Име"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Наскоро инсталирани"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Разрешаване на приложението"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Опитайте отново по-късно"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Назад"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Налични приложения и услуги"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Изберете начин на потвърждаване"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Трябва да потвърдите, че сте родител"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Функцията за проверка на самоличността работи с повече приложения"</string>

@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Отклучен"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Заклучениот вчитувач на систем гарантира дека на овој уред може да се вчита само официјалниот, потпишан оперативен систем."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Отклучениот вчитувач на систем овозможува инсталирање неофицијални верзии на оперативни системи, со што се заобиколуваат безбедносните проверки што се вршат при стартувањето."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Состојба на подигање"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Потврдена"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Потврдената состојба на подигање укажува на официјален и непроменет оперативен систем што помага да се спречат неовластени промени во неговите поставки."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самопотпишана"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Самопотпишаната состојба на подигање укажува на оперативен систем што е потпишан со приспособен клуч наместо со официјалниот клуч на производителот. Ова е типично за приспособен софтвер што сте го инсталирале, но може да носи ризици ако не сте го овластиле лично."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Непотврдена"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Непотврдената состојба на подигање укажува дека вчитувачот на системот на вашиот уред е отклучен, што значи дека безбедносниот хардвер не може да го потврди интегритетот на оперативниот систем. Отклучениот вчитувач на системот ви овозможува да го менувате системскиот софтвер и ги изложува вашите податоци на поголем ризик од безбедносни закани."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Неуспешно"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Неуспешната состојба на подигање укажува дека софтверот на вашиот уред е изменет, оштетен или неовластено менуван. Уредот се смета за компромитиран и може да одбие да се стартува нормално за да ги заштити вашите податоци."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Потврдете со друг уред"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хаш на потврдено подигање"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Може да проверите дали вашата верзија на Android е автентична со помош на втор доверлив уред."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Дозволете ѝ на апликацијава да ги чита, менува и брише сите датотеки на уредов или на поврзаните мемориски уреди. Ако ѝ дозволите, апликацијата може да пристапува до датотеките без ваше изречно знаење."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Може да пристапува до сите датотеки"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Автоматизација на екранот"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Дозволете им на дигиталните помошници да ги гледаат и да воспоставуваат интеракција со содржините на екранот за да ви помагаат да ги завршувате задачите"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Кога некоја апликација е поставена како ваш стандарден дигитален помошник, може да ги гледа и да стапува во интеракција со содржините на екранот на апликациите што сте ги дозволиле за да ви помага да ги завршувате задачите."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Стандарден дигитален помошник"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Други дигитални помошници"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Дигитални помошници"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Немате апликации што може да користат автоматизација на екранот"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> може да ги гледа и да воспоставува интеракција со содржините на екранот на апликациите што сте ги дозволиле за да ви помага да ги завршувате задачите."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Кога <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> е поставен како ваш стандарден дигитален помошник, може да ги гледа и да воспоставува интеракција со содржините на екранот на апликациите што сте ги дозволиле за да ви помага да ги завршувате задачите."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Апликациите за коишто сте избрале &lt;strong&gt;Секогаш дозволено&lt;/strong&gt; во дозволите се прикажани овде. Не се прикажуваат апликациите на коишто сте им дозволиле &lt;strong&gt;Само овој пат&lt;/strong&gt; или не сте им дозволиле."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Кога ќе отстраните апликација на екранов, апликацијата <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> сепак ќе може да воспоставува интеракција на други начини со апликациите што се поврзани со <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Дури и ако изберете „&lt;strong&gt;Прашувај секогаш&lt;/strong&gt;“ или „&lt;strong&gt;Не дозволувај&lt;/strong&gt;“ за некоја апликација, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> сепак ќе може да воспоставува интеракција со таа апликација ако е поврзана со <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> на други начини."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Апликации што сте ги дозволиле"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Сѐ уште не сте дозволиле <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> да користи автоматизација на екранот со која било апликација"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Само апликацијата што сте ја поставиле како стандарден дигитален помошник може да користи автоматизација на екранот."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Апликацијата е отстранета"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Апликациите се отстранети"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Повеќе опции"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Отстрани ги сите апликации"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Секогаш дозволено"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Не е дозволено"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Поставете ја <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> како помошник за да користите авто. на екранот"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Поставкиве ќе важат кога <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ќе ви биде стандарден дигитален помошник"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Поставки за „Помошникот“"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Прашувај секогаш"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Секогаш дозволувај"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Не дозволувај"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Користење автоматизација на екранот на <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Дозволете <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> да ги гледа и да воспоставува интеракција со содржините на екранот на <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> за да ви помага да ги завршувате задачите."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Дури и ако изберете „&lt;strong&gt;Прашувај секогаш&lt;/strong&gt;“ или „&lt;strong&gt;Не дозволувај&lt;/strong&gt;“, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> сепак ќе може да воспоставува интеракција со апликацијава ако е поврзана со <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> на други начини."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 апликација е секогаш дозволена}one{# апликација се секогаш дозволени}other{# апликации се секогаш дозволени}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Дозволена е 1 апликација}one{# дозволени апликации}other{# дозволени апликации}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 дигитален помошник}one{# дигитален помошник}other{# дигитални помошници}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Нема апликации што се секогаш дозволени"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Нема дигитални помошници"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Кога некоја апликација е поставена како ваш стандарден дигитален помошник, може да ги гледа и да воспоставува интеракција со <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> за да ви помага да ги завршувате задачите."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Немате апликации што може да користат автоматизација на екранот со <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Известувања на цел екран"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Дозволи известувања на цел екран од апликацијава"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Дозволете апликацијава да прикажува известувања што го заземаат целиот екран кога уредот е заклучен. Апликациите може да ги користат овие известувања за да ги истакнуваат алармите, дојдовните повици или други итни известувања."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничувања за апликациите"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Име"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Неодамна инсталирани"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволи ја апликацијата"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Обидете се повторно подоцна"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Врати се назад"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Достапни апликации и услуги"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Изберете начин за потврда"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Мора да потврдите дека сте родител"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"„Проверка на идентитетот“ функционира со повеќе апликации"</string>

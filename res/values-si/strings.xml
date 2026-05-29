@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"අගුලු හරින ලද"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"අගුළු දැමූ ආරම්භකයක් මෙම උපාංගයේ පූරණය කළ හැක්කේ නිල, අත්සන් කළ මෙහෙයුම් පද්ධතිය පමණක් බව සහතික කරයි."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"අගුළු හරින ලද ආරම්භකයක් මෙහෙයුම් පද්ධතිවල නිල නොවන අනුවාද ස්ථාපනය කිරීමට ඉඩ දෙන අතර, එය ආරම්භයේ දී භාවිතා කරන ආරක්ෂක පරීක්ෂාවන් මඟ හරියි."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"පණගැන්වීමේ තත්වය"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"සත්‍යාපනය කරන ලදි"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"සත්‍යාපිත ආරම්භක තත්වයක් එහි සැකසීම්වලට අනවසර වෙනස්කම් වැළැක්වීමට උදවු කරන නිල සහ වෙනස් නොකළ මෙහෙයුම් පද්ධතියක් පෙන්නුම් කරයි."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ස්වයංව-සන් කළ"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ස්වයං අත්සන් කළ ආරම්භක තත්වයක් නිල නිෂ්පාදකයාගේ යතුර වෙනුවට අභිරුචි යතුරකින් අත්සන් කර ඇති මෙහෙයුම් පද්ධතියක් පෙන්නුම් කරයි. මෙය ඔබ ස්ථාපනය කර ඇති අභිරුචි මෘදුකාංග සඳහා සාමාන්‍ය දෙයක් වන නමුත්, ඔබ එයට පුද්ගලිකව අවසර දී නොමැති නම් අවදානම් ඇති විය හැක."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"සත්‍යාපනය නොකළ"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"සත්‍යාපනය නොකළ ආරම්භක තත්වයක් ඔබේ උපාංගයේ ආරම්භකය අගුළු හැර ඇති බව යෝජනා කරයි, එයින් අදහස් කරන්නේ ආරක්ෂිත දෘඪාංගවලට මෙහෙයුම් පද්ධතියේ අඛණ්ඩතාව සත්‍යාපනය කළ නොහැකි බවයි. අගුළු හරින ලද ආරම්භකයක් පද්ධති මෘදුකාංග වෙනස් කිරීමට ඉඩ දෙන අතර ඔබේ දත්ත ආරක්ෂක තර්ජනවලින් ඉහළ අවදානමකට ලක් කරයි."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"අසමත් විය"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"අසාර්ථක ඇරඹුම් තත්වයක් ඔබේ උපාංග මෘදුකාංගය වෙනස් කර, සදොස් කර හෝ විකෘති කර ඇති බව යෝජනා කරයි. උපාංගය හානියකට පැමිණ ඇති බව සලකනු ලබන අතර ඔබේ දත්ත ආරක්ෂා කිරීමට සාමාන්‍යයෙන් ආරම්භ කිරීම ප්‍රතික්ෂේප කළ හැක."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"වෙනත් උපාංගයක් සමග සත්‍යාපනය කරන්න"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"සත්‍යාපිත පණගැන්වීම් හැෂ්"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"විශ්වාසදායක දෙවන උපාංගයක් භාවිත කිරීමෙන් ඔබට ඔබේ Android අනුවාදය සත්‍ය දැයි දෙවරක් පරීක්ෂා කළ හැක."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"මෙම යෙදුමට මෙම උපාංගයේ හෝ ඕනෑම සබැඳුණු ගබඩා ධාරිතාවක ඇති සියලු ගොනු කියවීමට, වෙනස් කිරීමට සහ මැකීමට ඉඩ දෙන්න. ප්‍රදානය කළහොත්, ඔබේ ප්‍රකාශිත දැනුම රහිතව යෙදුමට ගොනු වෙත ප්‍රවේශ විය හැකිය."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"සියලු ගොනු වෙත ප්‍රවේශ විය හැකිය"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"තිර ස්වයංකරණය"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට ඩිජිටල් සහායකයින්ට ඉඩ දෙන්න"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"යෙදුමක් ඔබේ පෙරනිමි ඩිජිටල් සහායක ලෙස සකසා ඇති විට, එයට ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට ඔබ ඉඩ දී ඇති යෙදුම්වල තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැක."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"පෙරනිමි ඩිජිටල් සහායක"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"වෙනත් ඩිජිටල් සහායකයින්"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ඩිජිටල් සහායකයින්"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"ඔබට තිර ස්වයංකරණය භාවිත කළ හැකි යෙදුම් කිසිවක් නැත"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> හට ඔබ කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට ඉඩ දී ඇති යෙදුම්වල තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැක."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ඔබේ පෙරනිමි ඩිජිටල් සහායක ලෙස සකසා ඇති විට, එයට ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට ඔබ ඉඩ දී ඇති යෙදුම්වල තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැක."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ඔබ අවසර තුළ &lt;strong&gt;සැම විට ඉඩ දෙන්න&lt;/strong&gt; තෝරා ගත් යෙදුම් මෙහි පෙන්වනු ලැබේ. ඔබ &lt;strong&gt;මෙම වතාවේ පමණක්&lt;/strong&gt; ඉඩ දුන් හෝ ඉඩ නොදුන් යෙදුම් පෙන්වනු නොලැබේ."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"ඔබ මෙම තිරය මත යෙදුමක් ඉවත් කළ විට, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> හට තවමත් වෙනත් ආකාරවලින් <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> වෙත සම්බන්ධිත යෙදුම් සමග අන්තර්ක්‍රියා කිරීමට හැකි වනු ඇත."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"ඔබ යෙදුමක් සඳහා &lt;strong&gt;සෑම විට ම අසන්න&lt;/strong&gt; හෝ &lt;strong&gt;ඉඩ නොදෙන්න&lt;/strong&gt; තෝරා ගත්ත ද, එම යෙදුම වෙනත් ආකාරවලින් <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> වෙත සම්බන්ධ වී ඇත්නම් <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> හට තවමත් එම යෙදුම සමග අන්තර් ක්‍රියා කිරීමට හැකි වනු ඇත."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ඔබ ඉඩ දී ඇති යෙදුම්"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"ඔබ තවමත් කිසිදු යෙදුමක් සමග තිර ස්වයංකරණය භාවිත කිරීමට <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> හට ඉඩ දී නැත"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ඔබේ පෙරනිමි ඩිජිටල් සහායක ලෙස ඔබ සකසා ඇති යෙදුමට පමණක් තිර ස්වයංකරණය භාවිත කළ හැක."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"යෙදුම ඉවත් කරන ලදි"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"යෙදුම් ඉවත් කරන ලදි"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"තවත් විකල්ප"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"සියලු යෙදුම් ඉවත් කරන්න"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"සැම විට ඉඩ දේ"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ඉඩ දී නැත"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"තිර ස්වයංකරණය භාවිතා කිරීමට <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ඔබේ සහායක ලෙස සකසන්න"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ඔබේ පෙරනිමි ඩිජිටල් සහායක වන විට මෙම සැකසීම් අදාළ වනු ඇත"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"සහායක සැකසීම්"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"සෑම වේලාවේම අසන්න"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"සැම විට ම ඉඩ දෙන්න"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ඉඩ නොදෙන්න"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> මත තිර ස්වයංකරණය භාවිතා කිරීම"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> හි තිර අන්තර්ගතය බැලීමට සහ අන්තර් ක්‍රියා කිරීමට <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> හට ඉඩ දෙන්න."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"ඔබ &lt;strong&gt;සෑම විට ම අසන්න&lt;/strong&gt; හෝ &lt;strong&gt;ඉඩ නොදෙන්න&lt;/strong&gt; තෝරා ගත්ත ද, මෙම යෙදුම වෙනත් ආකාරවලින් <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> වෙත සම්බන්ධ වී ඇත්නම් <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> හට තවමත් එය සමග අන්තර් ක්‍රියා කිරීමට හැකි වනු ඇත."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 යෙදුමකට සැම විට ඉඩ දී ඇත}one{යෙදුම් #කට සැම විට ඉඩ දී ඇත}other{යෙදුම් #කට සැම විට ඉඩ දී ඇත}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 යෙදුමකට ඉඩ දෙන ලදි}one{යෙදුම් #කට ඉඩ දී ඇත}other{යෙදුම් #කට ඉඩ දී ඇත}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 ඩිජිටල් සහායකයෙක්}one{ඩිජිටල් සහායකයින් #ක්}other{ඩිජිටල් සහායකයින් #ක්}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"සැම විට ම ඉඩ දී ඇති යෙදුම් නැත"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ඩිජිටල් සහායකයින් නැත"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"යෙදුමක් ඔබේ පෙරනිමි ඩිජිටල් සහායක ලෙස සකසා ඇති විට, එයට ඔබට කාර්යයන් සම්පූර්ණ කිරීමට උදවු කිරීමට <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> බැලීමට සහ අන්තර් ක්‍රියා කිරීමට හැක."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"ඔබට <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> සමග තිර ස්වයංකරණය භාවිත කළ හැකි යෙදුම් කිසිවක් නැත"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"පූර්ණ තිර දැනුම්දීම්"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"මෙම යෙදුමෙන් පූර්ණ තිර දැනුම්දීම්වලට ඉඩ දෙන්න"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"උපාංගය අගුළු දමා ඇති විට පූර්ණ තිරය ගන්නා දැනුම්දීම් පෙන්වීමට මෙම යෙදුමට ඉඩ දෙන්න. එලාම්, එන ඇමතුම්, හෝ වෙනත් හදිසි දැනුම්දීම් උද්දීපනය කිරීමට යෙදුම් මේවා භාවිතා කිරීමට ඉඩ ඇත."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"යෙදුම් සීමාවන්"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"නම"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"මෑත දී ස්ථාපනය කළ"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"යෙදුමට ඉඩ දෙන්න"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"පසුව නැවත උත්සාහ කරන්න"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ආපසු යන්න"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ලැබෙන යෙදුම් සහ සේවා"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"සත්‍යාපන ක්‍රමයක් තෝරාගන්න"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"ඔබ මාපියෙකු බව ඔබ සත්‍යාපනය කළ යුතු යි"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"අනන්‍යතා පරීක්ෂාව තවත් යෙදුම් සමඟ ක්‍රියා කරයි"</string>

@@ -4429,7 +4429,7 @@
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Non ora"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Scopri di più sulla protezione avanzata della memoria."</string>
     <string name="binary_transparency_title" msgid="3431998402074002481">"Verifica del sistema operativo Android"</string>
-    <string name="binary_transparency_summary" msgid="4266308932196309959">"Verifica la sicurezza del numero build e dello stato della build relativi al dispositivo"</string>
+    <string name="binary_transparency_summary" msgid="4266308932196309959">"Verifica la sicurezza di numero di build e stato della build del tuo dispositivo"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"verifica, trasparenza, file binario, sicurezza, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"La verifica del sistema operativo Android controlla che il tuo dispositivo esegua una versione ufficiale e sicura di Android.\n\nPer una maggiore sicurezza, puoi utilizzare un secondo dispositivo attendibile per effettuare una verifica indipendente."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nessuna informazione disponibile."</string>
@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Sbloccato"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Un bootloader bloccato assicura che su questo dispositivo possa essere caricato solo il sistema operativo ufficiale firmato."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Un bootloader sbloccato consente l\'installazione di versioni non ufficiali dei sistemi operativi, eludendo i controlli di sicurezza utilizzati durante l\'avvio."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Stato di avvio"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verificato"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Uno stato di avvio verificato indica un sistema operativo ufficiale e non modificato che aiuta a prevenire modifiche non autorizzate alle sue impostazioni."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Autofirmato"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Uno stato di avvio autofirmato indica un sistema operativo firmato con una chiave personalizzata anziché con la chiave ufficiale del produttore. Questo comportamento è tipico del software personalizzato che hai installato, ma potrebbe comportare dei rischi se non lo hai autorizzato personalmente."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Non verificato"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Uno stato di avvio non verificato indica che il bootloader del dispositivo è sbloccato, il che significa che l\'hardware sicuro non può verificare l\'integrità del sistema operativo. Un bootloader sbloccato consente di modificare il software di sistema e aumenta il rischio di minacce alla sicurezza per i tuoi dati."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Operazione non riuscita"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Uno stato di avvio non riuscito indica che il software del dispositivo è stato modificato, danneggiato o manomesso. Il dispositivo è considerato compromesso e potrebbe rifiutarsi di avviarsi normalmente per proteggere i tuoi dati."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica con un altro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash di Avvio verificato"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Puoi verificare se la tua versione di Android è autentica utilizzando un secondo dispositivo attendibile."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Consenti a questa app di leggere, modificare ed eliminare tutti i file memorizzati su questo dispositivo o su qualsiasi volume di archiviazione collegato. Se concedi l\'autorizzazione, l\'app potrà accedere ai file senza informarti."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Possono accedere a tutti i file"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automazione dello schermo"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Consenti agli assistenti digitali di vedere e interagire con i contenuti dello schermo per aiutarti a completare le attività"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Quando un\'app è impostata come assistente digitale predefinito, può vedere e interagire con i contenuti dello schermo delle app che hai autorizzato per aiutarti a completare le attività."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Assistente digitale predefinito"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Altri assistenti digitali"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Assistenti digitali"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Non hai app che possono usare l\'automazione dello schermo"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> può vedere e interagire con i contenuti dello schermo delle app che hai autorizzato ad aiutarti a completare le attività."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Quando <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> è impostato come assistente digitale predefinito, può vedere e interagire con i contenuti dello schermo delle app che hai autorizzato per aiutarti a completare le attività."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Qui vengono visualizzate le app per le quali hai scelto &lt;strong&gt;Consenti sempre&lt;/strong&gt; nelle autorizzazioni. Non vengono mostrate le app a cui hai concesso l\'accesso &lt;strong&gt;Solo questa volta&lt;/strong&gt; o a cui non hai concesso l\'accesso."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Quando rimuovi un\'app da questa schermata, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> potrebbe comunque essere in grado di interagire con le app connesse a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> in altri modi."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Anche se scegli &lt;strong&gt;Chiedi ogni volta&lt;/strong&gt; o &lt;strong&gt;Non consentire&lt;/strong&gt; per un\'app, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> potrebbe comunque essere in grado di interagire con l\'app se è connessa a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> in altri modi."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"App che hai consentito"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Non hai ancora consentito a <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> di usare l\'automazione dello schermo con nessuna app"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Solo l\'app che hai impostato come assistente digitale predefinito può utilizzare l\'automazione dello schermo."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App rimossa"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"App rimosse"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Altre opzioni"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Rimuovi tutte le app"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Sempre consentita"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Non autorizzate"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Imposta <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> come assistente per l\'automazione"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Le impostazioni si applicano quando <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> è l\'assistente predefinito"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Impostazioni assistente"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Chiedi ogni volta"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Consenti sempre"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Non consentire"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Utilizzo dell\'automazione dello schermo su <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Consenti a <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> di vedere e interagire con i contenuti dello schermo di <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> per aiutarti a completare le attività."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Anche se scegli &lt;strong&gt;Chiedi ogni volta&lt;/strong&gt; o &lt;strong&gt;Non consentire&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> potrebbe comunque essere in grado di interagire con questa app se è connessa a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> in altri modi."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app sempre consentita}other{# app sempre consentite}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app consentita}other{# app consentite}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 assistente digitale}other{# assistenti digitali}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nessuna app sempre consentita"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Nessun assistente digitale"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Quando un\'app è impostata come assistente digitale predefinito, può vedere e interagire con <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> per aiutarti a completare le attività."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Non hai app che possono usare l\'automazione dello schermo con <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Notifiche a schermo intero"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Consenti notifiche a schermo intero di questa app"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Consenti a questa app di mostrare notifiche a schermo intero quando il dispositivo è bloccato. L\'app potrebbe usarle per mettere in evidenza sveglie, chiamate in arrivo o altre notifiche urgenti."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limiti per le app"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nome"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Installazione recente"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Consenti app"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Riprova più tardi"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Indietro"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"App e servizi disponibili"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Scegli un metodo di verifica"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Devi confermare di essere un genitore"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"La Verifica dell\'identità funziona con più app"</string>

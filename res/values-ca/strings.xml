@@ -4450,24 +4450,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloquejat"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Un bootloader bloquejat garanteix que només es pugui carregar en aquest dispositiu el sistema operatiu oficial signat."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Un bootloader desbloquejat permet que s\'instal·lin versions no oficials de sistemes operatius, que eludeixen les comprovacions de seguretat que s\'utilitzen durant l\'inici."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Estat d\'inici"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verificat"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"L\'estat d\'inici Verificat indica un sistema operatiu oficial i sense modificacions que ajuda a prevenir canvis no autoritzats a la configuració."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Amb firma automàtica"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"L\'estat d\'inici Amb firma automàtica indica que el sistema operatiu s\'ha signat amb una clau personalitzada en lloc de la clau oficial del fabricant. Això sol passar amb el programari personalitzat que has instal·lat, però pot comportar riscos si no ho has autoritzat personalment."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Sense verificar"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"L\'estat d\'inici Sense verificar suggereix que el bootloader del dispositiu està desbloquejat, la qual cosa significa que el maquinari segur no pot verificar la integritat del sistema operatiu. Un bootloader desbloquejat permet que el programari del sistema es modifiqui i suposa un risc més gran que les teves dades pateixin amenaces de seguretat."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Error"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"L\'estat d\'inici Error suggereix que el programari del dispositiu s\'ha alterat, malmès o manipulat. Es considera que el dispositiu està en perill i pot ser que no s\'iniciï amb normalitat per protegir les teves dades."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica amb un altre dispositiu"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valor resum d\'inici verificat"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pots comprovar si la versió d\'Android és autèntica utilitzant un segon dispositiu de confiança."</string>
@@ -4697,64 +4688,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els fitxers d\'aquest dispositiu o de qualsevol volum d\'emmagatzematge connectat. L\'aplicació podrà accedir als fitxers sense el teu coneixement explícit."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pot accedir a tots els fitxers"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatització de la pantalla"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Permet que els assistents digitals vegin el contingut de la pantalla i hi interaccionin per ajudar-te a completar tasques"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Si una aplicació s\'estableix com a assistent digital predeterminat, pot veure el contingut de la pantalla de les aplicacions que has permès i interaccionar-hi per ajudar-te a completar tasques."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Assistent digital predeterminat"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Altres assistents digitals"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Assistents digitals"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"No tens cap aplicació que pugui utilitzar l\'automatització de pantalla"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> pot veure el contingut de la pantalla de les aplicacions que has permès i interaccionar-hi per ajudar-te a completar tasques."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Si <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> s\'estableix com a assistent digital predeterminat, pot veure el contingut de la pantalla de les aplicacions que has permès i interaccionar-hi per ajudar-te a completar tasques."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aquí es mostren les aplicacions per a les quals has triat &lt;strong&gt;Permet sempre&lt;/strong&gt; als permisos. No es mostren les aplicacions per a les quals has triat &lt;strong&gt;Només aquesta vegada&lt;/strong&gt; o que no has permès."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Si suprimeixes una aplicació en aquesta pantalla, és possible que <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> pugui continuar interaccionant d\'altres maneres amb les aplicacions que estan connectades a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Encara que triïs Pregunta sempre o No permetis per a una aplicació, és possible que <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> pugui continuar interaccionant amb aquesta aplicació si està connectada a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> d\'altres maneres."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplicacions que has permès"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Encara no has permès que <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> utilitzi l\'automatització de pantalla amb cap aplicació"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Només l\'aplicació que hagis establert com a assistent digital predeterminat pot utilitzar l\'automatització de pantalla."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"S\'ha suprimit l\'aplicació"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"S\'han suprimit les aplicacions"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Més opcions"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Suprimeix totes les aplicacions"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Permet sempre"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Sense permís"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Defineix <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> per usar l\'automatització de pantalla"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Aquestes opcions s\'aplicaran si <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> és l\'assistent predeterminat"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Configuració de l\'assistent"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Pregunta sempre"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Permet sempre"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"No permetis"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Utilitzar l\'automatització de pantalla a <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Permet que <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> vegi el contingut de la pantalla de <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> i hi interaccioni per ajudar-te a completar tasques."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Encara que triïs Pregunta sempre o No permetis, és possible que <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> pugui continuar interaccionant amb aquesta aplicació si està connectada a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> d\'altres maneres."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 aplicació permesa sempre}other{# aplicacions permeses sempre}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 aplicació permesa}other{# aplicacions permeses}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 assistent digital}other{# assistents digitals}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"No hi ha cap aplicació permesa sempre"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"No hi ha cap assistent digital"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Si una aplicació s\'estableix com a assistent digital predeterminat, pot veure <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> i interaccionar-hi per ajudar-te a completar tasques."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"No tens cap aplicació que pugui utilitzar l\'automatització de pantalla amb <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Notificacions de pantalla completa"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Permet les notificacions de pantalla completa d\'aquesta aplicació"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Permet que aquesta aplicació mostri notificacions que ocupen tota la pantalla quan el dispositiu està bloquejat. Les aplicacions poden utilitzar aquesta opció per destacar alarmes, trucades entrants o altres notificacions urgents."</string>
@@ -6223,6 +6192,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Límits d\'aplicacions"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nom"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instal·lades fa poc"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permet l\'aplicació"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6269,6 +6242,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Torna-ho a provar més tard"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Torna"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Aplicacions i serveis disponibles"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Selecciona un mètode de verificació"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Has de verificar que ets el pare o la mare"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Comprovació d\'identitat funciona amb més aplicacions"</string>

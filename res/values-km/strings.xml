@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"កម្មវិធី​ពិនិត្យ​អក្ខរាវិរុទ្ធ​នេះ​អាច​ប្រមូល​អត្ថបទ​​ទាំងអស់​ដែល​អ្នក​វាយ រួមមាន ទិន្នន័យ​​ផ្ទាល់​ខ្លួន​ ដូច​ជា​ពាក្យ​សម្ងាត់ និង​លេខ​កាត​ឥណទាន។ វា​បាន​មក​ពី​កម្មវិធី <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ។ ប្រើ​កម្មវិធី​ពិនិត្យ​អក្ខរាវិរុទ្ធ​នេះ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ការ​កំណត់"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ភាសា"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"បង្ហាញប៊ូតុងប្ដូរក្ដារចុច"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"អនុញ្ញាតឱ្យបង្ហាញប៊ូតុងប្ដូរក្ដារចុចនៅក្នុងរបាររុករក នៅពេលជ្រើសរើសកន្លែងបញ្ចូល"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"កម្មវិធីក្ដារចុច"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"ការកំណត់ភាសា និងកម្មវិធីសម្រាប់ <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -5902,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"រថយន្ត"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ផ្សេង​ទៀត"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"មើល"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ជ្រើសរើសប្រភេទឧបករណ៍"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"ការជ្រើសរើសប្រភេទឧបករណ៍ដែលត្រឹមត្រូវជួយទូរសព្ទនេះតាមរយៈតក្កវិទ្យានៃការតភ្ជាប់ដោយស្វ័យប្រវត្តិ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ដែនកំណត់នៃអត្រាទាញយកលើបណ្ដាញ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"កំណត់រចនាសម្ព័ន្ធដែនកំណត់នៃអត្រាចូលរបស់កម្រិតបញ្ជូនលើបណ្ដាញ ដែលត្រូវអនុវត្តចំពោះបណ្ដាញទាំងអស់ដែលផ្ដល់ការតភ្ជាប់អ៊ីនធឺណិត។"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"កំណត់រចនាសម្ព័ន្ធដែនកំណត់នៃអត្រាទាញយកលើបណ្ដាញ"</string>
@@ -6190,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"រយៈពេលកំណត់ក្នុងការប្រើប្រាស់កម្មវិធី"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ឈ្មោះ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"បាន​ដំឡើង​ថ្មីៗ"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"អនុញ្ញាត​កម្មវិធី"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6236,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ព្យាយាម​ម្ដងទៀត​នៅពេលក្រោយ"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ថយ​ក្រោយ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"កម្មវិធី និងសេវាកម្មដែលមានផ្ដល់ជូន"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ជ្រើសរើសវិធីផ្ទៀតផ្ទាត់"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"អ្នកត្រូវតែផ្ទៀងផ្ទាត់ថាអ្នកជាមាតាបិតា"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ការពិនិត្យអត្តសញ្ញាណដំណើរការជាមួយកម្មវិធីច្រើនទៀត"</string>

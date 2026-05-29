@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"此拼写检查工具可能会收集您键入的所有文字，包括密码和信用卡号等个人数据。它源自应用“<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>”。要使用此拼写检查工具吗？"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"设置"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"语言"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"显示键盘切换器按钮"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"选中输入框时，允许在导航栏中显示键盘切换按钮。"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"键盘应用"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的语言和应用设置"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解锁"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"引导加载程序处于锁定状态时，此设备将只能加载官方的已签名操作系统。"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"引导加载程序处于解锁状态时，设备可以安装非官方版操作系统，从而绕过启动期间的安全检查。"</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"启动状态"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"已验证"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"“已验证”启动状态表明操作系统是官方且未经修改的，有助于防止未经授权更改其设置。"</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"自签名"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"“自签名”启动状态表明操作系统已使用自定义密钥（而非官方制造商密钥）进行签名。如果您安装了自定义软件，通常会出现这种情况；但如果您未亲自授权，则可能会带来风险。"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"未验证"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"“未验证”启动状态表明设备的引导加载程序已解锁，这意味着安全硬件无法验证操作系统的完整性。解锁的引导加载程序允许修改系统软件，这会使您的数据面临更高的安全风险。"</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"失败"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"“失败”启动状态表明您的设备软件已被更改、损坏或篡改。设备被视为已遭到损坏，可能会无法正常启动以保护您的数据。"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"使用其他设备验证"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"启动时验证哈希值"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"您可以借助另一部可信设备，核查您的 Android 版本是否为正版。"</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"允许此应用读取、修改和删除此设备或任何已连接的存储设备上的所有文件。如果您授予该权限，应用无需明确通知您即可访问文件。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以访问所有文件"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"屏幕自动化"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"允许数字助理查看屏幕内容并与之互动，以帮助您完成任务"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"将某个应用设为默认数字助理后，它将能查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"默认数字助理"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"其他数字助理"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"数字助理"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"没有可使用屏幕自动化操作的应用"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"“<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>”可以查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"将“<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>”设为默认数字助理后，它将能查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"此处会显示您在权限中选择&lt;strong&gt;始终允许&lt;/strong&gt;的应用。您选择&lt;strong&gt;仅限这一次&lt;/strong&gt;或不允许的应用不会显示。"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"即使您在此屏幕中移除某个应用，“<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>”或许仍能以其他方式与关联到“<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>”的应用互动。"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"即使您为某个应用选择&lt;strong&gt;每次都询问&lt;/strong&gt;或&lt;strong&gt;不允许&lt;/strong&gt;，如果该应用以其他方式关联到“<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>”，则“<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>”或许仍能与该应用互动。"</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"您允许的应用"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"您尚未允许“<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>”对任何应用使用屏幕自动化操作"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"只有设为默认数字助理的应用才能使用屏幕自动化操作。"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"应用已移除"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"已移除所有应用"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"更多选项"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"移除所有应用"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"始终允许"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"不允许"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"将“<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>”设为助理，即可使用屏幕自动化操作"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"当“<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>”是默认数字助理时，系统将应用这些设置"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"助理设置"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"每次都询问"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"始终允许"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"不允许"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"在“<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>”上使用屏幕自动化操作"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"允许“<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>”查看“<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>”的屏幕内容并与之互动，以帮助您完成任务。"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"即使您选择&lt;strong&gt;每次都询问&lt;/strong&gt;或&lt;strong&gt;不允许&lt;/strong&gt;，如果该应用以其他方式关联到“<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>”，则“<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>”或许仍能与该应用互动。"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 个始终允许的应用}other{# 个始终允许的应用}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{已允许 1 个应用}other{已允许 # 个应用}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 个数字助理}other{# 个数字助理}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"没有始终允许的应用"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"没有数字助理"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"将某个应用设为默认数字助理后，该应用便可查看“<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>”的内容并与之互动，以帮助您完成任务。"</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"没有可对“<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>”使用屏幕自动化操作的应用"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"全屏通知"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"允许此应用显示全屏通知"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"允许此应用在设备锁定时全屏显示通知。应用可利用全屏通知突出显示闹钟、来电或其他紧急通知。"</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"汽车"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"其他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"手表"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"选择设备类型"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"选择正确的设备类型有助于此手机实现自动连接"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"网络下载速率限制"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"配置网络带宽入站流量速率限制，此速率限制将应用到提供互联网连接的所有网络中。"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"配置网络下载速率限制"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"应用使用时限"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"名称"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近安装"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允许应用"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"请稍后重试"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"返回"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"可用的应用和服务"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"选择验证方法"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"您必须验证自己的家长身份"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"身份检查功能可用于更多应用"</string>
@@ -6375,7 +6347,7 @@
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"启用此服务后，您可以将网站直接安装到主屏幕，像使用常规应用一样使用它们。"</string>
     <string name="access_hid_title" msgid="3937436196813998587">"人体学接口设备访问权限"</string>
     <string name="permit_access_hid" msgid="870824396872060949">"允许应用发现人体学接口设备 (HID)"</string>
-    <string name="allow_access_hid_description" msgid="5950783046013896271">"如果您允许访问，恶意应用可能会重新编写人体学接口设备的程序，从而危及您的系统。例如，应用可以在未运行的情况下，模拟键盘或鼠标输入来控制您的系统。请先确保信任应用，再授予访问权限。"</string>
+    <string name="allow_access_hid_description" msgid="5950783046013896271">"如果您允许访问，恶意应用可能会重新编写人体学接口设备的程序，从而危及您的系统。例如，应用可以在未运行的情况下，模拟键盘或鼠标输入来控制您的系统。请确保在信任应用的情况下授予其访问权限。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"人机交互设备, HID, 访问权限, 设备"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"输入设备管理"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"允许应用访问您的输入设备"</string>

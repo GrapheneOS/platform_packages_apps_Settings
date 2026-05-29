@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"این غلط‌یاب املا ممکن است بتواند همه متنی را که شما وارد می‌کنید از جمله، داده‌های شخصی مانند گذرواژه‌ها و شماره‌های کارت اعتباری را جمع‌آوری کند. این ویژگی توسط برنامه <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ارائه می‌شود. از این غلط‌یاب املا استفاده شود؟"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"تنظیمات"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"زبان"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"نشان دادن دکمه تغییردهنده صفحه‌کلید"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"هنگام انتخاب یک فیلد ورودی، اجازه دهید کلید تعویض صفحه‌کلید در نوار پیمایش نشان داده شود"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"برنامه‌های صفحه‌کلید"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"تنظیمات زبان و برنامه برای «<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>»"</string>
@@ -4444,34 +4443,25 @@
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"به‌طور گسترده توزیع شده است"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"به‌طور گسترده استفاده نمی‌شود"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"‏نسخه Android دستگاهتان در بسیاری از دستگاه‌های دیگر استفاده می‌شود. ساخت‌هایی که به‌طور گسترده توزیع می‌شوند احتمالاً ایمن‌تر هستند."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"‏نسخه خاص Android شما در دستگاه‌های زیادی وجود ندارد. این ممکن است نشان‌دهنده نرم‌افزار سفارشی یا قدیمی باشد. توصیه می‌شود به‌روزرسانی‌های دستگاه را نصب کنید."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"‏نسخه خاص Android شما در دستگاه‌های زیادی استفاده نمی‌شود. این ممکن است نشان‌دهنده سفارشی بودن یا قدیمی بودن نرم‌افزار باشد. توصیه می‌شود به‌روزرسانی‌های دستگاه را نصب کنید."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"قفل است"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"باز است"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"‏قفل بودن bootloader تضمین می‌کند که فقط سیستم‌عامل رسمی و امضاشده می‌تواند در این دستگاه بار شود."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"‏باز بودن قفل bootloader اجازه می‌دهد نسخه‌های غیررسمی سیستم‌عامل نصب شوند، که این کار باعث دور زدن بررسی‌های امنیتی مورداستفاده درحین راه‌اندازی می‌شود."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"‏‫bootloader قفل‌شده تضمین می‌کند که فقط سیستم‌عامل رسمی و امضاشده می‌تواند در این دستگاه بار شود."</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"‏‫bootloader قفل‌نشده اجازه می‌دهد نسخه‌های غیررسمی سیستم‌عامل نصب شوند، که این کار باعث دور زدن بررسی‌های امنیتی مورداستفاده درحین راه‌اندازی می‌شود."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"وضعیت راه‌اندازی"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"درستی‌سنجی‌شده"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"وضعیت راه‌اندازی درستی‌سنجی‌شده نشان‌دهنده وجود سیستم‌عامل رسمی و دست‌نخورده است که به جلوگیری از تغییرات غیرمجاز در تنظیمات آن کمک می‌کند."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"خودامضا"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"وضعیت راه‌اندازی خودامضا نشان‌دهنده سیستم‌عاملی است که با کلید سفارشی امضا شده است، نه با کلید رسمی سازنده. این امر برای نرم‌افزارهای سفارشی که نصب کرده‌اید معمول است، اما اگر شخصاً آن را مجاز نکرده باشید ممکن است خطراتی ایجاد کند."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"درستی‌سنجی‌نشده"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"‏وضعیت راه‌اندازی درستی‌سنجی‌نشده نشان می‌دهد که قفل bootloader دستگاهتان باز است، یعنی سخت‌افزار امن نمی‌تواند تمامیت سیستم‌عامل را درستی‌سنجی کند. باز بودن قفل bootloader اجازه می‌دهد نرم‌افزار سیستم تغییر کند و داده‌های شما را دربرابر تهدیدات امنیتی درمعرض خطر بیشتری قرار می‌دهد."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ناموفق"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"وضعیت راه‌اندازی ناموفق نشان می‌دهد که نرم‌افزار دستگاه شما تغییر کرده، خراب شده، یا دستکاری شده است. دستگاه آسیب‌دیده درنظر گرفته می‌شود و ممکن است برای محافظت از داده‌هایتان از راه‌اندازی عادی خودداری کند."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"درستی‌سنجی کردن با دستگاهی دیگر"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"درهم‌کردن راه‌اندازی درستی‌سنجی‌شده"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏بااستفاده از دستگاه دوم معتمد می‌توانید دوباره‌سنجی کنید که نسخه Android شما اصیل است یا نه."</string>
-    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"امکان برقراری اتصال وجود ندارد"</string>
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"اتصال برقرار نمی‌شود"</string>
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"‏شبکه Wi-Fi یا تلفن همراهتان را بررسی و دوباره امتحان کنید"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"امکان درستی‌سنجی دستگاه وجود ندارد"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"بعداً دوباره امتحان کنید یا اگر مشکل برطرف نشد با سازنده دستگاه تماس بگیرید"</string>
@@ -4697,64 +4687,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"به این برنامه اجازه می‌دهد همه فایل‌های موجود در این دستگاه یا فضاهای ذخیره‌سازی متصل‌شده به آن را بخواند، تغییر دهد، و حذف کند. اگر این مجوز به برنامه داده شود، ممکن است بدون اطلاع صریح شما به فایل‌ها دسترسی یابد."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"می‌توانند به همه فایل‌ها دسترسی داشته باشند"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"خودکارسازی صفحه نمایش"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"به دستیارهای دیجیتال اجازه دهید محتوای صفحه را ببینند و با آن تعامل داشته باشند تا در انجام تکالیف به شما کمک کنند"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"وقتی که برنامه‌ای به‌عنوان دستیار دیجیتال پیش‌فرض تنظیم می‌شود، می‌تواند محتوای صفحه برنامه‌هایی را که اجازه داده‌اید در انجام تکالیف به شما کمک کنند ببیند و با آن‌ها تعامل داشته باشد."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"دستیار دیجیتال پیش‌فرض"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"دیگر دستیارهای دیجیتال"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"دستیارهای دیجیتال"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"هیچ برنامه‌ای ندارید که بتواند از «خودکارسازی صفحه‌نمایش» استفاده کند"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"«‫<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>» می‌تواند محتوای صفحه برنامه‌هایی را که اجازه داده‌اید در انجام تکالیف به شما کمک کنند ببیند و با آن‌ها تعامل داشته باشد."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"وقتی که «<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>» به‌عنوان دستیار دیجیتال پیش‌فرض تنظیم می‌شود، می‌تواند محتوای صفحه برنامه‌هایی را که اجازه داده‌اید در انجام تکالیف به شما کمک کنند ببیند و با آن‌ها تعامل داشته باشد."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏برنامه‌هایی که برای آن‌ها در اجازه‌ها &lt;strong&gt;همیشه اجازه دادن&lt;/strong&gt; را انتخاب کرده‌اید در اینجا نشان داده می‌شوند. برنامه‌هایی که اجازه &lt;strong&gt;فقط این بار&lt;/strong&gt; را به آن‌ها داده‌اید یا اجازه نداده‌اید نشان داده نمی‌شوند."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"وقتی که برنامه‌ای را در این صفحه برمی‌دارید، «<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>» ممکن است همچنان بتواند از راه‌های دیگر با برنامه‌های متصل‌شده به «<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>» تعامل داشته باشد."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"‏حتی اگر &lt;strong&gt;هربار پرسیده شود&lt;/strong&gt; یا &lt;strong&gt;اجازه ندادن&lt;/strong&gt; را برای برنامه‌ای انتخاب کنید، اگر «<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>» از راه‌های دیگری به «<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>» متصل شده باشد، ممکن است همچنان بتواند با آن برنامه تعامل داشته باشد."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"برنامه‌هایی که به آن‌ها اجازه داده‌اید"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"هنوز به «<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>» اجازه نداده‌اید از «خودکارسازی صفحه‌نمایش» با هیچ برنامه‌ای استفاده کند"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"فقط برنامه‌ای که به‌عنوان دستیار دیجیتال پیش‌فرض تنظیم کرده‌اید می‌تواند از خودکارسازی صفحه‌نمایش استفاده کند."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"برنامه برداشته شد"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"برنامه‌ها برداشته شدند"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"گزینه‌های بیشتر"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"برداشتن همه برنامه‌ها"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"همیشه مجاز"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"اجازه ندارد"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"تنظیم <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> به‌عنوان دستیار خودکارسازی صفحه‌نمایش"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"تنظیمات ویژه <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> به‌عنوان دستیار دیجیتال پیش‌فرض"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"تنظیمات دستیار"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"هربار پرسیده شود"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"همیشه مجاز"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"اجازه ندادن"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"استفاده از «خودکارسازی صفحه‌نمایش» در «<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>»"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"به «<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>» اجازه دهید محتوای صفحه «<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>» را ببیند و با آن تعامل داشته باشد تا به شما در انجام تکالیف کمک کند."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"‏حتی اگر &lt;strong&gt;هربار پرسیده شود&lt;/strong&gt; یا &lt;strong&gt;اجازه ندادن&lt;/strong&gt; را انتخاب کنید، اگر «<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>» از راه‌های دیگری به «<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>» متصل شده باشد، ممکن است همچنان بتواند با این برنامه تعامل داشته باشد."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{‫۱ برنامه همیشه اجازه دارد}one{‫# برنامه همیشه اجازه دارد}other{‫# برنامه همیشه اجازه دارد}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{۱ به برنامه اجازه داده شد}one{# به برنامه‌ها اجازه داده شد}other{# به برنامه‌ها اجازه داده شد}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{‫۱ دستیار دیجیتال}one{‫# دستیار دیجیتال}other{‫# دستیار دیجیتال}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"هیچ برنامه‌ای «همیشه مجاز» نیست"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"دستیار دیجیتالی وجود ندارد"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"وقتی که برنامه‌ای به‌عنوان دستیار دیجیتال پیش‌فرض تنظیم می‌شود، می‌تواند «<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>» را ببیند و با آن تعامل داشته باشد تا به شما در انجام تکالیف کمک کند."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"هیچ برنامه‌ای ندارید که بتواند از «خودکارسازی صفحه‌نمایش» با «<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>» استفاده کند"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"اعلان‌های تمام‌صفحه"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"مجاز کردن اعلان‌های تمام‌صفحه از این برنامه"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"به این برنامه اجازه می‌دهد وقتی دستگاه قفل است، اعلان‌ها را روی کل صفحه نشان دهد. برنامه‌ها ممکن است از این قابلیت برای برجسته کردن هشدارها، تماس ورودی، یا دیگر اعلان‌های فوری استفاده کنند."</string>
@@ -5935,10 +5903,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"خودرو"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"غیره"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ساعت"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"انتخاب کردن نوع دستگاه"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"انتخاب نوع صحیح دستگاه به فرایند اتصال خودکار در این تلفن کمک می‌کند"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"محدودیت نرخ بارگیری شبکه"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"برای نرخ ورودی پهنای باند شبکه، محدودیت پیکربندی کنید. این محدودیت بر همه شبکه‌هایی که اتصال اینترنت ارائه می‌دهند اعمال می‌شود."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"پیکربندی محدودیت نرخ بارگیری شبکه"</string>
@@ -6083,7 +6049,7 @@
     <string name="audio_sharing_dialog_pair_device_content" msgid="3136997898244863470">"هدفون سازگار دیگری را جفت کنید یا رمزینه پاسخ‌سریع جاری‌سازی صوتی‌تان را دراختیار شخص مقابل قرار دهید"</string>
     <string name="audio_sharing_sharing_label" msgid="1038021053061111508">"درحال هم‌رسانی صدا"</string>
     <string name="audio_sharing_pair_button_label" msgid="7987236990273083588">"جفت کردن دستگاه جدید"</string>
-    <string name="audio_sharing_qrcode_button_label" msgid="3207039106555097659">"نمایش رمزینه پاسخ‌سریع"</string>
+    <string name="audio_sharing_qrcode_button_label" msgid="3207039106555097659">"نشان دادن رمزینه پاسخ‌سریع"</string>
     <string name="audio_sharing_notification_title" msgid="1204798942946033005">"درحال هم‌رسانی صدا هستید"</string>
     <string name="audio_sharing_notification_content" msgid="1577180829878785642">"افرادی که گوش می‌دهند می‌توانند رسانه شما را بشنوند. آن‌ها صدای تماس‌ها را نمی‌شنوند."</string>
     <string name="audio_sharing_stop_button_label" msgid="8770519671470608849">"توقف هم‌رسانی"</string>
@@ -6223,6 +6189,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"حدود برنامه"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"نام"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"اخیراً نصب‌شده"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"اجازه دادن به برنامه"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6269,6 +6239,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"بعداً دوباره امتحان کنید"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"برگشتن"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"برنامه‌ها و سرویس‌های دردسترس"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"روش درستی‌سنجی موردنظر را انتخاب کنید"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"باید درستی‌سنجی کنید که ولی هستید"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"احراز هویت با برنامه‌های بیشتری کار می کند."</string>
@@ -6381,6 +6353,6 @@
     <string name="keywords_access_hid" msgid="682455265293135353">"‏‫hid، دستگاه، میانای، انسانی، انسان، دسترسی، میانا"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"مدیریت دستگاه ورودی"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"اجازه دادن به برنامه برای دسترسی به دستگاه(های) ورودی"</string>
-    <string name="peripheral_customization_description" msgid="4750094560110006252">"به این برنامه اجازه داده می‌شود عملکرد دستگاه‌های ورودی را تغییر دهد. اگر این اجازه به برنامه داده شود، ممکن است بدون اطلاع صریح شما کلیدها یا دکمه‌ها را برای انجام کنش‌های خطرناک اصلاح کند."</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"به این برنامه اجازه داده می‌شود عملکرد دستگاه‌های ورودی را تغییر دهد. در صورت اعطای این اجازه، ممکن است کلیدها یا دکمه‌ها برای انجام کنش‌های خطرناک بدون اطلاع صریح شما اصلاح شوند."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"صفحه‌کلید، موشواره، لوازم جانبی، سفارشی‌سازی"</string>
 </resources>

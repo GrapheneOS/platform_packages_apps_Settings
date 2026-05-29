@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Maaaring magawa ng spell checker na ito na makolekta ang lahat ng tektong iyong tina-type, kabilang ang personal na data katulad ng mga password at mga numero ng credit card. Nagmumula ito sa app na <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Gamitin ang spell checker na ito?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Mga Setting"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Wika"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Ipakita ang switcher button ng keyboard"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Payagang ipakita ang button ng switcher ng keyboard sa navigation bar, kapag may piniling field ng input"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Mga keyboard app"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Mga setting ng wika at app para sa <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Naka-unlock"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Tinitiyak ng naka-lock na bootloader na ang opisyal at naka-sign na operating system lang ang puwedeng mag-load sa device na ito."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Nagbibigay-daan ang naka-unlock na bootloader na mag-install ng mga hindi opisyal na bersyon ng mga operating system, na nagba-bypass sa mga pagsusuri sa seguridad na ginagamit sa startup."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Boot state"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Na-verify"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Ang na-verify na boot state ay nagpapahiwatig ng opisyal at hindi binagong operating system na nakakatulong na pigilan ang mga hindi awtorisadong pagbabago sa mga setting nito."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Self-signed"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Ang boot state na self-signed ay tumutukoy sa isang operating system na na-sign gamit ang isang custom na key sa halip na ang opisyal na key ng manufacturer. Karaniwan ito para sa custom na software na na-install mo, pero posibleng magdulot ito ng mga panganib kung hindi mo ito personal na pinahintulutan."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Hindi na-verify"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Kapag hindi na-verify ang boot state, ibig sabihin, naka-unlock ang bootloader ng iyong device, na nangangahulugang hindi mave-verify ng secure na hardware ang integrity ng operating system. Nagbibigay-daan ang naka-unlock na bootloader na mabago ang software ng system at inilalagay nito ang iyong data sa mas mataas na panganib mula sa mga banta sa seguridad."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nabigo"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Iminumungkahi ng hindi nagtagumpay na boot state na binago, nasira, o pinakialaman ang software ng iyong device. Itinuturing na nakompromiso ang device at posibleng tumanggi itong mag-start up nang normal para protektahan ang iyong data."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"I-verify gamit ang ibang device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash ng na-verify na pag-boot"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Puwede mong i-double check kung tunay ang iyong bersyon ng Android sa pamamagitan ng paggamit ng pinagkakatiwalaang pangalawang device."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng file sa device na ito o sa anumang nakakonektang storage volume. Kung pagbibigyan ito, puwedeng mag-access ng mga file ang app nang hindi mo nalalaman."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Makaka-access sa lahat ng file"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Pag-automate ng screen"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Payagan ang mga digital na assistant na makita ang at makipag-interact sa content ng screen para tulungan kang kumumpleto ng mga gawain"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Kapag nakatakda ang isang app bilang iyong default na digital na assistant, magagawa nitong makita ang at makipag-interact sa content ng screen ng mga app na pinayagan mong tulungan kang kumumpleto ng mga gawain."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Default na digital na assistant"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Iba pang digital na assistant"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Mga digital na assistant"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Wala kang anumang app na puwedeng gumamit ng screen automation"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"Magagawa ng <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> na makita ang at makipag-interact sa content ng screen ng mga app na pinayagan mo para tulungan kang kumumpleto ng mga gawain."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Kapag itinakda ang <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> bilang iyong default na digital na assistant, magagawa nitong makita ang at makipag-interact sa content ng screen ng mga app na pinayagan mo para tulungan kang kumumpleto ng mga gawain."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ipinapakita rito ang mga app kung saan pinili mo ang &lt;strong&gt;Palaging Payagan&lt;/strong&gt; sa mga pahintulot. Hindi ipinapakita ang mga app na pinayagan mo &lt;strong&gt;Ngayon lang&lt;/strong&gt; o hindi mo pinayagan."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Kapag nag-alis ka ng app sa screen na ito, posibleng makipag-interact pa rin ang <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> sa mga app na nakakonekta sa <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> sa ibang paraan."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Kahit na piliin mo ang &lt;strong&gt;Magtanong sa bawat pagkakataon&lt;/strong&gt; o &lt;strong&gt;Huwag payagan&lt;/strong&gt; para sa isang app, posibleng makipag-interact pa rin ang <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> sa app na iyon kung nakakonekta ito sa <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> sa ibang paraan."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Mga app na pinayagan mo"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Hindi mo pa pinapayagan ang <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> na gumamit ng screen automation sa anumang app"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Ang app lang na na-set mo bilang iyong default na digital na assistant ang makakagamit ng screen automation."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Inalis ang app"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Inalis ang mga app"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Higit pang opsyon"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alisin ang lahat ng app"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Palaging pinapayagan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Hindi pinapahintulutan"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Itakda ang <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> bilang assistant mo para magamit ang screen automation"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Ilalapat ang mga setting na ito kapag <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ang default na digital na assistant mo"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Mga setting ng Assistant"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Magtanong palagi"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Palaging payagan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Huwag payagan"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Paggamit ng screen automation sa <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Payagan ang <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> na makita ang at makipag-interact sa content ng screen ng <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> para tulungan kang kumumpleto ng mga gawain."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Kahit na piliin mo ang &lt;strong&gt;Magtanong sa bawat pagkakataon&lt;/strong&gt; o &lt;strong&gt;Huwag payagan&lt;/strong&gt;, posibleng makipag-interact pa rin ang <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> sa app na ito kung nakakonekta ito sa <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> sa ibang paraan."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app ang palaging pinapayagan}one{# app ang palaging pinapayagan}other{# app ang palaging pinapayagan}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app ang pinapayagan}one{# app ang pinapayagan}other{# na app ang pinapayagan}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digital na assistant}one{# digital na assistant}other{# digital na assistant}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Walang app na palaging pinapayagan"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Walang digital na assistant"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Kapag nakatakda ang isang app bilang iyong default na digital na assistant, magagawa nitong makita ang at makipag-interact sa <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> para tulungan kang kumumpleto ng mga gawain."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Wala kang anumang app na puwedeng gumamit ng screen automation sa <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Mga full-screen na notification"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Payagan ang mga full-screen na notification mula sa app na ito"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Payagan ang app na ito na magpakita ng mga notification na sakop ang buong screen kapag naka-lock ang device. Puwedeng gamitin ng mga app ang mga ito para mag-highlight ng mga alarm, papasok na tawag, o iba pang agarang notification."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Kotse"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Iba pa"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Panoorin"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Pumili ng uri ng device"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Nakakatulong sa logic ng awtomatikong koneksyon ng teleponong ito ang pagpili sa tamang uri ng device"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limitasyon sa rate ng pag-download ng network"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"I-configure ang limitasyon sa rate ng ingress ng bandwith ng network na inilalapat sa lahat ng network na nagbibigay ng koneksyon sa internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"I-configure ang limitasyon sa rate ng pag-download ng network"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Mga limitasyon ng app"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Pangalan"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Kamakailang na-install"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Payagan ang app"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Subukan ulit sa ibang pagkakataon"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Bumalik"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Mga available na app at serbisyo"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Pumili ng paraan ng pag-verify"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Dapat mong i-verify na isa kang magulang"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Gumagana ang Pag-check sa Identity sa mas maraming app"</string>

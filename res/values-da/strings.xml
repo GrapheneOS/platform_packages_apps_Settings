@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Denne stavekontrol kan muligvis indsamle al den tekst, som du skriver, også personlige data som adgangskoder og kreditkortnumre. Den kommer fra appen <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Vil du bruge denne stavekontrol?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Indstillinger"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Sprog"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Vis knappen til tastaturskift"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Tillad, at knappen til tastaturskift vises på navigationslinjen, når et indtastningsfelt er valgt"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Tastaturapps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Sprog- og appindstillinger for <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Låst op"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"En låst bootloader sikrer, at det kun er det officielle, signerede operativsystem, der kan indlæses på denne enhed."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"En ulåst bootloader muliggør installation af uofficielle versioner af operativsystemer, hvilket omgår de sikkerhedstjek, der bruges under opstart."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Starttilstand"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verificeret"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"En verificeret starttilstand indikerer et officielt og uændret operativsystem, der hjælper med at forhindre uautoriserede ændringer af dets indstillinger."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Selvunderskrevet"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"En selvunderskrevet starttilstand angiver et operativsystem, der er signeret med en tilpasset nøgle i stedet for den officielle nøgle fra producenten. Dette er normalt for tilpasset software, du har installeret, men kan udgøre en risiko, hvis du ikke personligt har godkendt den."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ikke verificeret"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"En ikke-verificeret starttilstand tyder på, at din enheds bootloader er ulåst, hvilket betyder, at den sikre hardware ikke kan verificere operativsystemets integritet. En ulåst bootloader giver mulighed for at ændre systemsoftwaren og øger risikoen for, at dine data udsættes for sikkerhedstrusler."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Mislykket"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"En mislykket starttilstand tyder på, at din enheds software er blevet ændret, beskadiget eller manipuleret med. Enheden betragtes som kompromitteret og kan nægte at starte op som normalt for at beskytte dine data."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificer med en anden enhed"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-værdi for verificeret opstart"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kan dobbelttjekke, om din Android-version er autentisk, ved at bruge en anden enhed, du har tillid til."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Giv denne app tilladelse til at læse, ændre og slette alle filer på denne enhed eller andre tilsluttede lagringsløsninger. Hvis du giver tilladelse til dette, kan appen få adgang til dine filer, uden du specifikt bliver gjort opmærksom på det."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Kan få adgang til alle filer"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Skærmautomatisering"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Tillad, at digitale assistenter ser og interagerer med skærmindhold for at hjælpe dig med at udføre opgaver"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Når en app er angivet som din primære digitale assistent, kan den se og interagere med skærmindholdet i de apps, du har givet tilladelse til, for at hjælpe dig med at udføre opgaver."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Digital standardassistent"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Andre digitale assistenter"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitale assistenter"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Du har ingen apps, der kan bruge skærmautomatisering"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kan se og interagere med skærmindholdet i de apps, du har givet tilladelse til at hjælpe dig med at udføre opgaver."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Når <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> er angivet som din foretrukne digitale assistent, kan den se og interagere med skærmindholdet i de apps, du har givet tilladelse til, for at hjælpe dig med at udføre opgaver."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Apps, hvor du har valgt &lt;strong&gt;Altid tilladt&lt;/strong&gt; under tilladelser, vises her. Apps, du har givet tilladelse &lt;strong&gt;Kun denne gang&lt;/strong&gt; eller ikke har givet tilladelse, vises ikke."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Når du fjerner en app på denne skærm, kan <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> muligvis stadig interagere med apps, der er knyttet til <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> på andre måder."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Selvom du vælger &lt;strong&gt;Spørg hver gang&lt;/strong&gt; eller &lt;strong&gt;Tillad ikke&lt;/strong&gt; for en app, kan <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> muligvis stadig interagere med den pågældende app, hvis den er knyttet til <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> på andre måder."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps, du har givet tilladelse til"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Du har endnu ikke givet <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> tilladelse til at bruge skærmautomatisering med apps"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Det er kun den app, du har angivet som din digitale standardassistent, der kan bruge skærmautomatisering."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Appen er fjernet"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Apps er fjernet"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Flere valgmuligheder"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Fjern alle apps"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altid tilladt"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ikke tilladt"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Angiv <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> som din assistent for at bruge skærmautomatisering"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Disse indstillinger anvendes, når <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> er din primære digitale assistent"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Indstillinger for Assistent"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Spørg hver gang"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Tillad altid"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Tillad ikke"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Bruger skærmautomatisering i <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Tillad, at <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ser og interagerer med skærmindhold i <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> for at hjælpe dig med at udføre opgaver."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Selvom du vælger &lt;strong&gt;Spørg hver gang&lt;/strong&gt; eller &lt;strong&gt;Tillad ikke&lt;/strong&gt;, kan <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> muligvis stadig interagere med denne app, hvis den er knyttet til <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> på andre måder."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app er altid tilladt}one{# app er altid tilladt}other{# apps er altid tilladt}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app er tilladt}one{# app er tilladt}other{# apps er tilladt}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digital assistent}one{# digital assistent}other{# digitale assistenter}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Ingen apps er altid tilladt"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Ingen digitale assistenter"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Når en app er angivet som din primære digitale assistent, kan den se og interagere med <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> for at hjælpe dig med at udføre opgaver."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Du har ingen apps, der kan bruge skærmautomatisering med <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Notifikationer i fuld skærm"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Tillad notifikationer i fuld skærm fra denne app"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Tillad appen at vise notifikationer, der fylder hele skærmen, når enheden er låst. Apps kan benytte denne mulighed til at fremhæve alarmer, indgående opkald og andre presserende notifikationer."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Bil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Andet"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Se"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Vælg enhedstype"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Hvis du vælger den rette enhedstype, hjælper det denne telefon med logikken for automatisk forbindelse"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Grænse for downloadhastighed på netværket"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurer grænsen for indgående båndbredde på netværket, som vil gælde for alle netværk, der leverer internetforbindelse."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurer grænsen for downloadhastighed på netværket"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Appgrænser"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Navn"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Installeret for nylig"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tillad appen"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Prøv igen senere"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Gå tilbage"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Tilgængelige apps og tjenester"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Vælg en verificeringsmetode"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Du skal verificere, at du er forælder"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identitetstjek fungerer med flere apps"</string>
@@ -6373,9 +6345,9 @@
     <string name="unprovisioned_device_warning" msgid="1275456484320369400">"Din enhed er ikke registreret til SOS-meldinger via satellit. Sørg for, at du har forbindelse til internettet på din enhed for automatisk at gennemføre registreringen"</string>
     <string name="enable_webapp_minter_title" msgid="1814043991443158736">"Aktivér tjenesten til installation af webapps"</string>
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"Aktivér denne tjeneste for at installere websites direkte på din startskærm, så du kan bruge dem som almindelige apps."</string>
-    <string name="access_hid_title" msgid="3937436196813998587">"Adgang til Human Interface Device"</string>
-    <string name="permit_access_hid" msgid="870824396872060949">"Tillad, at appen kan finde HID-enheder (HID, Human Interface Device)"</string>
-    <string name="allow_access_hid_description" msgid="5950783046013896271">"Hvis du giver adgang, kan skadelige apps omprogrammere dine HID\'er, så dit system kompromitteres. Apps kan f.eks. simulere dine tastatur- eller museinput for at styre dit system, når det ikke er åbent. Sørg for, at du har tillid til de apps, du giver adgang til."</string>
+    <string name="access_hid_title" msgid="3937436196813998587">"Adgang til indtastningsenheder"</string>
+    <string name="permit_access_hid" msgid="870824396872060949">"Tillad, at appen kan finde indtastningsenheder (HID, Human Interface Device)"</string>
+    <string name="allow_access_hid_description" msgid="5950783046013896271">"Hvis du giver adgang, kan skadelige apps omprogrammere dine HID\'er, så dit system kompromitteres. Apps kan f.eks. simulere dine tastatur- eller museinput for at styre dit system, når det ikke er åbent. Sørg for, at du har tillid til de apps, som du giver adgang."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, menneske, adgang, enhed"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Administration af inputenheder"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Tillad, at appen får adgang til dine inputenheder"</string>

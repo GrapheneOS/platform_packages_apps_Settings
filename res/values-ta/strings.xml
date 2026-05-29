@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"கடவுச்சொற்கள் மற்றும் கிரெடிட் கார்டு எண்கள் போன்ற தனிப்பட்ட தரவு உள்பட நீங்கள் உள்ளிடும் எல்லா உரையையும் இந்த பிழைத்திருத்தி சேகரிக்கலாம். இது <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> பயன்பாட்டிலிருந்து வந்ததாகும். பிழைத்திருத்தியைப் பயன்படுத்தவா?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"அமைப்பு"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"மொழி"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"கீபோர்டை மாற்றுவதற்கான பட்டனைக் காட்டுதல்"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"உள்ளீட்டுப் புலம் தேர்ந்தெடுக்கப்படும்போது வழிசெலுத்தல் பட்டியில் கீபோர்டு சுவிட்ச்சர் பட்டன் காட்டப்பட அனுமதிக்கும்"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"கீபோர்டு ஆப்ஸ்"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>க்கான மொழி மற்றும் ஆப்ஸ் அமைப்புகள்"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"அன்லாக் செய்யப்பட்டுள்ளது"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"கையொப்பமிடப்பட்ட அதிகாரப்பூர்வ ஆப்ரேட்டிங் சிஸ்டத்தை மட்டுமே இந்தச் சாதனத்தில் ஏற்ற முடியும் என்பதை பூட்டப்பட்ட பூட்லோடர் உறுதிசெய்கிறது."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"அன்லாக் செய்யப்பட்ட பூட்லோடர் மூலம் அதிகாரப்பூர்வமற்ற ஆப்ரேட்டிங் சிஸ்டம் பதிப்புகள் நிறுவப்படலாம். இது சாதனத் தொடக்கத்தின்போது பயன்படுத்தப்படும் பாதுகாப்புச் சரிபார்ப்புகளைத் தவிர்க்கும்."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"தொடக்க நிலை"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"சரிபார்க்கப்பட்டது"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"சரிபார்க்கப்பட்ட தொடக்க நிலை என்பது அதிகாரப்பூர்வமான, மாற்றியமைக்கப்படாத ஆப்ரேட்டிங் சிஸ்டத்தைக் குறிக்கிறது. இது அதன் அமைப்புகளில் அங்கீகரிக்கப்படாத மாற்றங்கள் செய்யப்படுவதைத் தடுக்க உதவுகிறது."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"சுய கையொப்பம்"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"சுய கையொப்பத் தொடக்க நிலை என்பது அதிகாரப்பூர்வ உற்பத்தியாளரின் குறியீட்டிற்குப் பதிலாகப் பிரத்தியேகக் குறியீடு மூலம் கையொப்பமிடப்பட்ட ஆப்ரேட்டிங் சிஸ்டத்தைக் குறிக்கிறது. நீங்கள் நிறுவிய பிரத்தியேக மென்பொருளுக்கு இது வழக்கமானதாக இருந்தாலும், தனிப்பட்ட முறையில் இதை அங்கீகரிக்கவில்லை என்றால் ஆபத்தை ஏற்படுத்தலாம்."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"சரிபார்க்கப்படாதது"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"சரிபார்க்கப்படாத தொடக்க நிலை என்பது உங்கள் சாதனத்தின் பூட்லோடர் அன்லாக் செய்யப்பட்டுள்ளதைக் குறிக்கிறது. அதாவது, பாதுகாப்பான வன்பொருளால் ஆப்ரேட்டிங் சிஸ்டத்தின் முழுமைத்தன்மையைச் சரிபார்க்க முடியாது. அன்லாக் செய்யப்பட்ட பூட்லோடர் சிஸ்டம் சாஃப்ட்வேரை மாற்ற அனுமதிக்கிறது. இது பாதுகாப்பு அச்சுறுத்தல்களால் உங்கள் தரவை அதிக ஆபத்திற்கு உள்ளாக்கும்."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"தோல்வியடைந்தது"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"சாதனத்தின் தொடக்கம் தோல்வியடைந்தால் உங்கள் சாதன மென்பொருள் மாற்றியமைக்கப்பட்டுள்ளது, சிதைந்துள்ளது அல்லது சேதப்படுத்தப்பட்டுள்ளது என்று அர்த்தம். சாதனம் பாதுகாப்பற்ற நிலையில் இருக்கலாம். மேலும் உங்கள் தரவைப் பாதுகாக்க, வழக்கம்போல் தொடங்க மறுக்கலாம்."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"வேறொரு சாதனம் மூலம் சரிபாருங்கள்"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"சரிபார்க்கப்பட்ட தொடக்கத்தின் ஹேஷ்"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"நம்பகமான இரண்டாவது சாதனத்தைப் பயன்படுத்தி உங்கள் Android பதிப்பின் உண்மைத்தன்மையைச் சரிபார்க்கலாம்."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"இந்த சாதனத்திலோ இணைக்கப்பட்டுள்ள சேமிப்பகங்களிலோ உள்ள ஃபைல்கள் அனைத்தையும் படிக்கவும் நீக்கவும் அவற்றில் மாற்றங்களைச் செய்யவும் இந்த ஆப்ஸை அனுமதிக்கும். அனுமதி வழங்கப்படும் பட்சத்தில் உங்களுக்குத் தெரியாமலேயே ஃபைல்களை ஆப்ஸ் அணுகக்கூடும்."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"அனைத்து ஃபைல்களையும் அணுகமுடிந்த ஆப்ஸ்"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"திரை ஆட்டோமேஷன்"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, திரை உள்ளடக்கத்தைப் பார்க்கவும் அணுகவும் டிஜிட்டல் அசிஸ்டண்ட்டுகளை அனுமதிக்கும்"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"ஓர் ஆப்ஸை உங்கள் இயல்பு டிஜிட்டல் அசிஸ்டண்ட்டாக அமைத்தால், பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, நீங்கள் அனுமதித்துள்ள ஆப்ஸின் திரை உள்ளடக்கத்தை அந்த ஆப்ஸால் பார்க்கவும் அணுகவும் முடியும்."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"இயல்பு டிஜிட்டல் அசிஸ்டண்ட்"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"பிற டிஜிட்டல் அசிஸ்டண்ட்டுகள்"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"டிஜிட்டல் அசிஸ்டண்ட்டுகள்"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"திரை ஆட்டோமேஷனைப் பயன்படுத்தக்கூடிய ஆப்ஸ் எதுவும் உங்களிடம் இல்லை"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, நீங்கள் அனுமதித்துள்ள ஆப்ஸின் திரை உள்ளடக்கத்தை <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ஆப்ஸால் பார்க்கவும் அணுகவும் முடியும்."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ஆப்ஸை உங்கள் இயல்பு டிஜிட்டல் அசிஸ்டண்ட்டாக அமைத்தால், பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, நீங்கள் அனுமதித்துள்ள ஆப்ஸின் திரை உள்ளடக்கத்தை அந்த ஆப்ஸால் பார்க்கவும் அணுகவும் முடியும்."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"அனுமதிகளில் &lt;strong&gt;எப்போதும் அனுமதி&lt;/strong&gt; என்பதை நீங்கள் தேர்வுசெய்த ஆப்ஸ் இங்கே காட்டப்படுகின்றன. &lt;strong&gt;இந்த முறை மட்டும்&lt;/strong&gt; என்று நீங்கள் அனுமதித்த ஆப்ஸோ அனுமதிக்காத ஆப்ஸோ காட்டப்படவில்லை."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"இந்தத் திரையில் ஓர் ஆப்ஸை நீங்கள் அகற்றினாலும், <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> உடன் இணைக்கப்பட்டுள்ள ஆப்ஸைப் பிற வழிகளில் <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> தொடர்ந்து அணுக முடியும்."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"ஓர் ஆப்ஸுக்கு &lt;strong&gt;ஒவ்வொரு முறையும் கேள்&lt;/strong&gt; அல்லது &lt;strong&gt;அனுமதிக்காதே&lt;/strong&gt; என்பதை நீங்கள் தேர்வுசெய்தாலும், அந்த ஆப்ஸ் பிற வழிகளில் <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> உடன் இணைக்கப்பட்டிருந்தால் <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> அதைத் தொடர்ந்து அணுக முடியும்."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"நீங்கள் அனுமதித்துள்ள ஆப்ஸ்"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"இதுவரை எந்த ஆப்ஸிலும் திரை ஆட்டோமேஷனைப் பயன்படுத்த <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ஆப்ஸை நீங்கள் அனுமதிக்கவில்லை"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"நீங்கள் இயல்பு டிஜிட்டல் அசிஸ்டண்ட்டாக அமைத்துள்ள ஆப்ஸால் மட்டுமே திரை ஆட்டோமேஷனைப் பயன்படுத்த முடியும்."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ஆப்ஸ் அகற்றப்பட்டது"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"ஆப்ஸ் அகற்றப்பட்டன"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"கூடுதல் விருப்பங்கள்"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"அனைத்து ஆப்ஸையும் அகற்று"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"எப்போதும் அனுமதியுள்ளது"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"அனுமதிக்கப்படாதவை"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"திரை ஆட்டோமேஷனுக்கு <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ஐ அசிஸ்டண்ட்டாக மாற்றுக"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"இயல்பு அசிஸ்டண்ட் <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> என்றால் இவை பொருந்தும்"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"அசிஸ்டண்ட் அமைப்புகள்"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ஒவ்வொரு முறையும் கேள்"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"எப்போதும் அனுமதி"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"அனுமதிக்காதே"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ஆப்ஸில் திரை ஆட்டோமேஷனைப் பயன்படுத்துதல்"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ, <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ஆப்ஸின் திரை உள்ளடக்கத்தைப் பார்க்கவும் அணுகவும் <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ஆப்ஸை அனுமதிக்கும்."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;ஒவ்வொரு முறையும் கேள்&lt;/strong&gt; அல்லது &lt;strong&gt;அனுமதிக்காதே&lt;/strong&gt; என்பதை நீங்கள் தேர்வுசெய்தாலும், இந்த ஆப்ஸ் பிற வழிகளில் <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> உடன் இணைக்கப்பட்டிருந்தால் <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> அதைத் தொடர்ந்து அணுக முடியும்."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{எப்போதும் அனுமதியுள்ள ஆப்ஸ்: 1}other{எப்போதும் அனுமதியுள்ள ஆப்ஸ்: #}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ஆப்ஸ் அனுமதிக்கப்பட்டுள்ளது}other{# ஆப்ஸ் அனுமதிக்கப்பட்டுள்ளன}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 டிஜிட்டல் அசிஸ்டண்ட்}other{# டிஜிட்டல் அசிஸ்டண்ட்டுகள்}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"எப்போதும் அனுமதியுள்ள ஆப்ஸ் எதுவுமில்லை"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"டிஜிட்டல் அசிஸ்டண்ட்டுகள் இல்லை"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"ஓர் ஆப்ஸை உங்கள் இயல்பு டிஜிட்டல் அசிஸ்டண்ட்டாக அமைத்தால், பணிகளை நிறைவுசெய்ய உங்களுக்கு உதவ அந்த ஆப்ஸால் <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ஆப்ஸைப் பார்க்கவும் அணுகவும் முடியும்."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ஆப்ஸில் திரை ஆட்டோமேஷனைப் பயன்படுத்தக்கூடிய ஆப்ஸ் எதுவும் உங்களிடம் இல்லை"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"முழுத்திரை அறிவிப்புகள்"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"இந்த ஆப்ஸிலிருந்து முழுத்திரை அறிவிப்புகளைக் காட்ட அனுமதித்தல்"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"சாதனம் பூட்டப்பட்டிருக்கும்போது முழுத்திரையில் அறிவிப்புகளைக் காட்ட இந்த ஆப்ஸை அனுமதிக்கும். அலாரங்கள், உள்வரும் அழைப்புகள் அல்லது பிற அவசர அறிவிப்புகளைத் தனிப்படுத்திக் காட்ட ஆப்ஸ் இவற்றைப் பயன்படுத்தக்கூடும்."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"கார்"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"மற்றவை"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"வாட்ச்"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"சாதன வகையைத் தேர்ந்தெடுங்கள்"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"சரியான சாதன வகையைத் தேர்ந்தெடுப்பது இந்த மொபைலுக்குத் தானியங்கு இணைப்பு லாஜிக்கிற்கு உதவும்"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"நெட்வொர்க் பதிவிறக்க விகிதத்திற்கான வரம்பு"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"இணைய இணைப்பை வழங்கும் அனைத்து நெட்வொர்க்குகளுக்கும் பொருந்தக்கூடிய நெட்வொர்க் இணைய வேகப் பதிவிறக்க விகிதத்திற்கான வரம்பை உள்ளமையுங்கள்."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"நெட்வொர்க் பதிவிறக்க விகிதத்திற்கான வரம்பை உள்ளமையுங்கள்"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ஆப்ஸ் வரம்புகள்"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"பெயர்"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"சமீபத்தில் நிறுவப்பட்டவை"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ஆப்ஸை அனுமதித்தல்"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"பிறகு முயலவும்"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"பின்செல்"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"கிடைக்கும் ஆப்ஸும் சேவைகளும்"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"உறுதிப்படுத்தும் முறையைத் தேர்வுசெய்யுங்கள்"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"நீங்கள் பெற்றோர் என்பதை உறுதிப்படுத்த வேண்டும்"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"அடையாளச் சரிபார்ப்பு மேலும் பல ஆப்ஸுடன் செயல்படுகிறது"</string>
@@ -6375,7 +6347,7 @@
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"இந்தச் சேவையை ஆன் செய்வதன் மூலம், இணையதளங்களை உங்கள் முகப்புத் திரையில் நேரடியாக நிறுவி, அவற்றை வழக்கமான ஆப்ஸைப் போலவே பயன்படுத்தலாம்."</string>
     <string name="access_hid_title" msgid="3937436196813998587">"மனித இடைமுகச் சாதன அணுகல்"</string>
     <string name="permit_access_hid" msgid="870824396872060949">"மனித இடைமுகச் சாதனங்களை (HIDs - Human Interface Devices) கண்டறிய ஆப்ஸை அனுமதித்தல்"</string>
-    <string name="allow_access_hid_description" msgid="5950783046013896271">"நீங்கள் அணுகலை வழங்கினால், தீங்கிழைக்கும் ஆப்ஸ் உங்கள் சிஸ்டத்தைப் பாதிக்கும் வகையில் உங்கள் HIDகளை மறுநிரலாக்கம் செய்யலாம். உதாரணமாக, உங்கள் சிஸ்டம் திறக்கப்படாதபோது கூட அதைக் கட்டுப்படுத்த உங்கள் கீபோர்டு அல்லது மவுஸ் உள்ளீடுகளை ஆப்ஸ் சிமுலேட் செய்யலாம். அணுகலை வழங்கும்போது அந்த ஆப்ஸ் நம்பகமானது என்பதை உறுதிசெய்துகொள்ளுங்கள்."</string>
+    <string name="allow_access_hid_description" msgid="5950783046013896271">"நீங்கள் அணுகலை வழங்கினால், தீங்கிழைக்கும் ஆப்ஸ் உங்கள் சிஸ்டத்தைப் பாதிக்கும் வகையில் உங்கள் HIDகளை மறுநிரலாக்கம் செய்யலாம். உதாரணமாக, உங்கள் சிஸ்டம் திறந்திருக்காதபோது அதைக் கட்டுப்படுத்த உங்கள் கீபோர்டு அல்லது மவுஸ் உள்ளீடுகளை ஆப்ஸ் சிமுலேட் செய்யலாம். அணுகலை வழங்கும்போது அந்த ஆப்ஸ் நம்பகமானது என்பதை உறுதிசெய்துகொள்ளுங்கள்."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, மனிதன், அணுகல், சாதனம்"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"இன்புட் சாதன நிர்வாகம்"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"உங்கள் இன்புட் சாதனங்களை அணுக ஆப்ஸை அனுமதித்தல்"</string>

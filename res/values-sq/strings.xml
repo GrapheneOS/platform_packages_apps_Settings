@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Ky kontrollues germëzimi mund të jenë në gjendje të mbledhë të gjithë tekstin që shkruan, përfshirë të dhëna personale si fjalëkalime dhe numra kartash krediti. Kjo vjen nga aplikacioni <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Të përdoret ky kontrollues germëzimi?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Cilësimet"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Gjuha"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Shfaq butonin e ndërruesit të tastierës"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Lejo që butoni i ndërruesit të tastierës të shfaqet në shiritin e navigimit kur zgjidhet një fushë hyrjeje"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Aplikacionet e tastierës"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Cilësimet e gjuhës dhe aplikacionit për <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"I shkyçur"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Një ngarkues fillimi i kyçur siguron që vetëm sistemi operativ zyrtar dhe i nënshkruar mund të ngarkohet në këtë pajisje."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Një ngarkues fillimi i shkyçur lejon që të instalohen versione jozyrtare të sistemeve operative, gjë që anashkalon kontrollet e sigurisë që përdoren gjatë nisjes."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Gjendja e nisjes"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verifikuar"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Një gjendje e verifikuar e nisjes tregon një sistem operativ zyrtar dhe të pamodifikuar që ndihmon në parandalimin e ndryshimeve të paautorizuara në cilësimet e tij."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Vetënënshkruar"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Një gjendje e nisjes me vetënënshkrim tregon një sistem operativ që është nënshkruar me një çelës të personalizuar dhe jo me çelësin zyrtar të prodhuesit. Kjo është e zakonshme për softuerët e personalizuar që ke instaluar, por mund të paraqesë rreziqe nëse nuk e ke autorizuar personalisht."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"E paverifikuar"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Një gjendje e paverifikuar e nisjes sugjeron që ngarkuesi i fillimit i pajisjes sate është i shkyçur, që do të thotë se hardueri i sigurt nuk mund të verifikojë integritetin e sistemit operativ. Një ngarkues fillimi i bllokuar lejon që softueri i sistemit të modifikohet dhe i vendos të dhënat e tua në një rrezik më të lartë nga kërcënimet e sigurisë."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Dështoi"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Një gjendje e dështuar e nisjes sugjeron që softueri i pajisjes sate është ndryshuar, dëmtuar ose manipuluar. Pajisja konsiderohet e komprometuar dhe mund të refuzojë të niset normalisht për të mbrojtur të dhënat e tua."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiko me një pajisje tjetër"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-i i ndezjes së verifikuar"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Mund të kontrollosh përsëri nëse versioni yt i Android është autentik duke përdorur një pajisje të dytë të besuar."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Lejo që ky aplikacion të lexojë, modifikojë dhe fshijë të gjithë skedarët në këtë pajisje ose në çdo volum hapësire ruajtjeje të lidhur. Nëse lejohet, aplikacioni mund të ketë qasje te skedarët pa dijeninë tënde të qartë."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mund të ketë qasje te të gjithë skedarët"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatizimi i ekranit"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Lejo që asistentët dixhitalë të shikojnë dhe të ndërveprojnë me përmbajtjet e ekranit për të të ndihmuar të përfundosh detyrat"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Kur një aplikacion caktohet si asistenti yt dixhital i parazgjedhur, ai mund të shikojë dhe të ndërveprojë me përmbajtjet e ekranit të aplikacioneve që ke lejuar për të të ndihmuar të përfundosh detyrat."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Asistenti dixhital i parazgjedhur"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Asistentët e tjerë dixhitalë"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Asistentët dixhitalë"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Nuk ke asnjë aplikacion që mund të përdorë automatizimin e ekranit"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> mund të shikojë dhe të ndërveprojë me përmbajtjet e ekranit të aplikacioneve që ke lejuar për të të ndihmuar të përfundosh detyrat."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Kur <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> caktohet si asistenti yt dixhital i parazgjedhur, ai mund të shikojë dhe të ndërveprojë me përmbajtjet e ekranit të aplikacioneve që ke lejuar për të të ndihmuar të përfundosh detyrat."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Aplikacionet për të cilat ke zgjedhur &lt;strong&gt;Lejo gjithmonë&lt;/strong&gt; te lejet shfaqen këtu. Aplikacionet që i ke lejuar &lt;strong&gt;Vetëm këtë herë&lt;/strong&gt; ose që nuk i ke lejuar nuk shfaqen."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Kur heq një aplikacion në këtë ekran, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> mund të jetë përsëri në gjendje të ndërveprojë me aplikacionet që janë të lidhura me <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> në mënyra të tjera."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Edhe nëse zgjedh &lt;strong&gt;Pyet çdo herë&lt;/strong&gt; ose &lt;strong&gt;Mos lejo&lt;/strong&gt; për një aplikacion, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> mund të jetë përsëri në gjendje të ndërveprojë me atë aplikacion nëse ai është i lidhur me <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> në mënyra të tjera."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Aplikacionet që ke lejuar"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Nuk e ke lejuar ende <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> që të përdorë automatizimin e ekranit me asnjë aplikacion"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Vetëm aplikacioni që ke caktuar si asistentin dixhital të parazgjedhur mund të përdorë automatizimin e ekranit."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Aplikacioni u hoq"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Aplikacionet u hoqën"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Opsione të tjera"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Hiq të gjitha aplikacionet"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Lejohet gjithmonë"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nuk lejohet"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Cakto <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> si asistentin tënd për të përdorur automatizimin e ekranit"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Këto cilësime do të zbatohen kur <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> të jetë asistenti yt dixhital i parazgjedhur"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Cilësimet e \"Asistentit\""</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Pyet çdo herë"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Lejo gjithmonë"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Mos lejo"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Po përdor automatizimin e ekranit në <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Lejo që <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> të shikojë dhe të ndërveprojë me përmbajtjet e ekranit të <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> për të të ndihmuar të përfundosh detyrat."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Edhe nëse zgjedh &lt;strong&gt;Pyet çdo herë&lt;/strong&gt; ose &lt;strong&gt;Mos lejo&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> mund të jetë përsëri në gjendje të ndërveprojë me këtë aplikacion nëse ai është i lidhur me <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> në mënyra të tjera."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 aplikacion lejohet gjithmonë}other{# aplikacione lejohen gjithmonë}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 aplikacion i lejuar}other{# aplikacione të lejuara}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 asistent dixhital}other{# asistentë dixhitalë}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nuk ka aplikacione që lejohen gjithmonë"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Nuk ka asistentë dixhitalë"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Kur një aplikacion caktohet si asistenti yt dixhital i parazgjedhur, ai mund të shikojë dhe të ndërveprojë me <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> për të të ndihmuar të përfundosh detyrat."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Nuk ke asnjë aplikacion që mund të përdorë automatizimin e ekranit me <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Njoftimet në ekran të plotë"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Të lejohen njoftimet në ekran të plotë nga ky aplikacion"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Lejo këtë aplikacion të shfaqë njoftime që zënë ekranin e plotë kur pajisja është e kyçur. Aplikacionet mund t’i përdorin këto për të vendosur në fokus alarmet, telefonatat hyrëse apo njoftimet e tjera urgjente."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Makinë"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Tjetër"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ora"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Zgjidh llojin e pajisjes"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Zgjedhja e llojit të duhur të pajisjes e ndihmon këtë telefon me logjikën e lidhjes automatike"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Kufiri i shpejtësisë së shkarkimit në rrjet"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfiguro kufirin e shpejtësisë së daljes së bandës së gjerë të rrjetit që zbatohet për të gjitha rrjetet që ofrojnë lidhje me internetin."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfiguro kufirin e shpejtësisë së shkarkimit në rrjet"</string>
@@ -6010,7 +5976,7 @@
     <string name="dock_multi_instances_not_supported_text" msgid="3513493664467667084">"Ky aplikacion mund të hapet vetëm në 1 dritare"</string>
     <string name="generic_accessibility_service_on" msgid="4466229372357726824">"Aktive"</string>
     <string name="generic_accessibility_service_off" msgid="4759859497651675724">"Joaktive"</string>
-    <string name="generic_accessibility_feature_shortcut_off" msgid="4022872394514077907">"Joaktive"</string>
+    <string name="generic_accessibility_feature_shortcut_off" msgid="4022872394514077907">"Shkurtorja joaktive"</string>
     <string name="accessibility_shortcut_state_off" msgid="8158137799007601475">"Çaktivizuar"</string>
     <string name="daltonizer_state_on" msgid="131013270022603983">"Aktivizuar"</string>
     <string name="daltonizer_state_off" msgid="1162285688069856179">"Çaktivizuar"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Kufijtë e aplikacioneve"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Emri"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instaluar së fundi"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Lejo aplikacionin"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Provo përsëri më vonë"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Kthehu prapa"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Aplikacionet dhe shërbimet e disponueshme"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Zgjidh një mënyrë verifikimi"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Duhet të verifikosh që je prind"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"\"Kontrolli i identitetit\" funksionon me më shumë aplikacione"</string>

@@ -6191,6 +6191,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ಆ್ಯಪ್ ಮಿತಿಗಳು"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ಹೆಸರು"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ಈಚೆಗೆ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವುದು"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6237,6 +6241,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ಹಿಂದಿರುಗಿ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ಲಭ್ಯವಿರುವ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ಸೇವೆಗಳು"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ದೃಢೀಕರಣ ವಿಧಾನವನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"ನೀವು ಪೋಷಕರು ಎಂಬುದನ್ನು ದೃಢೀಕರಿಸಬೇಕು"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ಐಡೆಂಟಿಟಿ ಚೆಕ್ ಇನ್ನಷ್ಟು ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ"</string>

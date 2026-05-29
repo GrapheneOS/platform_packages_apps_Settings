@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"এই বানান পরীক্ষকটি হয়ত পাসওয়ার্ড এবং ক্রেডিট কার্ড নম্বর সহ আপনার টাইপ করা সমস্ত টেক্সট সংগ্রহ করতে সক্ষম হতে পারে। এটি <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> অ্যাপ থেকে এসেছে। এই বানান পরীক্ষকটি ব্যবহার করবেন?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"সেটিংস"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ভাষা"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"কীবোর্ড স্যুইচ করার বোতাম দেখান"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ইনপুট ফিল্ড বেছে নেওয়া হলে, নেভিগেশন বারে কীবোর্ড সুইচার বোতাম দেখানোর অনুমতি দিন"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"কীবোর্ড অ্যাপ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>-এর জন্য ভাষা ও অ্যাপ সেটিংস"</string>
@@ -5902,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"গাড়ি"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"অন্যান্য"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"দেখুন"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ডিভাইসের ধরন বেছে নিন"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"সঠিক ডিভাইসের ধরন বেছে নিলে, এই ফোনের অটোমেটিক কানেকশন লজিক আরও উন্নত হয়।"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"নেটওয়ার্কের জন্য নির্দিষ্ট করা ডাউনলোড করার হার"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"নেটওয়ার্ক ব্যান্ডউইথ ইনগ্রেস নির্দিষ্ট করা ডেটা ট্রাফিকের হারকে কনফিগার করুন। এটি ইন্টারনেট কানেকশন দেয় এমন সব নেটওয়ার্কের ক্ষেত্রে প্রযোজ্য।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"নেটওয়ার্কের জন্য নির্দিষ্ট করা ডাউনলোড করার হার কনফিগার করুন"</string>
@@ -6191,6 +6188,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"অ্যাপ ব্যবহারের সময়সীমা"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"নাম"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"সম্প্রতি ইনস্টল করা হয়েছে"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"অ্যাপকে অনুমতি দিন"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6237,6 +6238,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"পরে আবার চেষ্টা করুন"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ফিরে যান"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"উপলভ্য থাকা অ্যাপ ও পরিষেবা"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"যাচাইকরণ পদ্ধতি বেছে নিন"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"আপনাকে অবশ্যই অভিভাবক হিসেবে নিজের পরিচয় যাচাই করাতে হবে"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"আরও অনেক অ্যাপে পরিচয় যাচাই করার সুবিধা কাজ করে"</string>

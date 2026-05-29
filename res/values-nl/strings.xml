@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Deze spellingcontrole verzamelt mogelijk alle tekst die je typt, inclusief persoonsgegevens zoals wachtwoorden en creditcardnummers. De service is afkomstig uit de app <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Wil je deze spellingcontrole gebruiken?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Instellingen"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Taal"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"De knop voor de toetsenbordkiezer tonen"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"De knop voor de toetsenbordkiezer tonen in de navigatiebalk als een invoerveld is geselecteerd"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Toetsenbord-apps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Taal- en app-instellingen voor <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ontgrendeld"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Een vergrendelde bootloader zorgt dat alleen het officiële, ondertekende besturingssysteem op dit apparaat kan worden geladen."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Met een ontgrendelde bootloader kunnen niet-officiële versies van besturingssystemen worden geïnstalleerd, waarmee de beveiligingscontroles worden omzeild die tijdens het opstarten worden gebruikt."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Opstartstatus"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Geverifieerd"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Een geverifieerde opstartstatus geeft aan dat het een officieel en ongewijzigd besturingssysteem is dat ongeautoriseerde wijzigingen in de instellingen helpt voorkomen."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Zelfondertekend"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Een zelfondertekende opstartstatus geeft aan dat een besturingssysteem is ondertekend met een aangepaste sleutel in plaats van de officiële sleutel van de fabrikant. Dit is gebruikelijk voor aangepaste software die je hebt geïnstalleerd, maar kan risico\'s met zich meebrengen als je deze niet zelf hebt geautoriseerd."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Niet geverifieerd"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Een niet-geverifieerde opstartstatus geeft aan dat de bootloader van je apparaat is ontgrendeld. Dit betekent dat de beveiligde hardware de integriteit van het besturingssysteem niet kan verifiëren. Met een ontgrendelde bootloader kan de systeemsoftware worden aangepast en lopen je gegevens een groter risico op beveiligingsdreigingen."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Mislukt"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Een mislukte opstartstatus geeft aan dat de software van je apparaat is gewijzigd, beschadigd of gemanipuleerd. Het apparaat wordt beschouwd als gehackt en kan weigeren normaal op te starten om je gegevens te beschermen."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiëren met een ander apparaat"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified Boot-hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Je kunt met een vertrouwd tweede apparaat extra controleren of je Android-versie authentiek is."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sta toe dat deze app alle bestanden op dit apparaat of gekoppelde opslagvolumes kan lezen, aanpassen of verwijderen. Als je dit toestaat, kan de app zonder jouw medeweten toegang tot bestanden krijgen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mag toegang tot alle bestanden hebben"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Schermautomatisering"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Geef digitale assistenten toestemming om schermcontent te bekijken en er interactie mee te hebben om je te helpen taken uit te voeren"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Als een app is ingesteld als je standaard digitale assistent, kan deze de schermcontent bekijken van apps die je hebt toegestaan en er interactie mee hebben om je te helpen taken uit te voeren."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standaard digitale assistent"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Andere digitale assistenten"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitale assistenten"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Je hebt geen apps die schermautomatisering kunnen gebruiken"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kan de schermcontent bekijken van apps die je hebt toegestaan en er interactie mee hebben om je te helpen taken uit te voeren."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Als <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> is ingesteld als je standaard digitale assistent, kan deze de schermcontent bekijken van apps die je hebt toegestaan en er interactie mee hebben om je te helpen taken uit te voeren."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier worden apps getoond waarvoor je &lt;strong&gt;Altijd toestaan&lt;/strong&gt; in de rechten hebt gekozen. Apps die je &lt;strong&gt;Alleen deze keer&lt;/strong&gt; hebt toegestaan of niet hebt toegestaan, worden niet getoond."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Als je een app op dit scherm verwijdert, kan <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> nog steeds op andere manieren interactie hebben met apps die zijn verbonden met <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Ook als je &lt;strong&gt;Elke keer vragen&lt;/strong&gt; of &lt;strong&gt;Niet toestaan&lt;/strong&gt; kiest voor een app, kan <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> nog steeds interactie hebben met die app als deze op andere manieren is verbonden met <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps die je hebt toegestaan"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Je hebt <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> nog niet toegestaan om schermautomatisering te gebruiken met apps"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Alleen de app die je als je standaard digitale assistent hebt ingesteld, kan schermautomatisering gebruiken."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App verwijderd"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Apps verwijderd"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Meer opties"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle apps verwijderen"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Altijd toegestaan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Niet toegestaan"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Stel <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> in als je assistent om schermautomatisering te gebruiken"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Deze instellingen worden toegepast als <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> je standaard digitale assistent is"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistent-instellingen"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Altijd vragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Altijd toestaan"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Niet toestaan"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Schermautomatisering gebruiken in <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Geef <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> toestemming om de schermcontent van <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> te bekijken en er interactie mee te hebben om je te helpen taken uit te voeren."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Ook als je &lt;strong&gt;Elke keer vragen&lt;/strong&gt; of &lt;strong&gt;Niet toestaan&lt;/strong&gt; kiest, kan <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> nog steeds interactie hebben met deze app als die op andere manieren is verbonden met <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app altijd toegestaan}other{# apps altijd toegestaan}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app toegestaan}other{# apps toegestaan}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitale assistent}other{# digitale assistenten}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Geen apps die altijd zijn toegestaan"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Geen digitale assistenten"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Als een app als je standaard digitale assistent is ingesteld, kan deze <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> bekijken en er interactie mee hebben om je te helpen taken uit te voeren."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Je hebt geen apps die schermautomatisering kunnen gebruiken met <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Meldingen op volledig scherm"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Meldingen op volledig scherm van deze app toestaan"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Sta toe dat deze app meldingen op het volledige scherm toont als het apparaat is vergrendeld. Apps kunnen zo wekkers, inkomende gesprekken of andere urgente meldingen onder de aandacht brengen."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Anders"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Smartwatch"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Apparaattype selecteren"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Als je het juiste apparaattype selecteert, kan deze telefoon logica voor automatische verbinding gebruiken"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limiet voor downloadsnelheid van netwerk"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Stel een limiet in voor inkomend verkeer voor de netwerkbandbreedte. Deze wordt toegepast op alle netwerken die internetconnectiviteit bieden."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Limiet voor downloadsnelheid van netwerk instellen"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-limieten"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Naam"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recent geïnstalleerd"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App toestaan"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Probeer het later opnieuw"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Terug"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Beschikbare apps en services"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Een verificatiemethode kiezen"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Je moet laten verifiëren dat je een ouder bent"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identiteitscontrole werkt met meer apps"</string>
