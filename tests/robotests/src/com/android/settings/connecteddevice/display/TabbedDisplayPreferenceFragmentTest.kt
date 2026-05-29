@@ -424,29 +424,19 @@ class TabbedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
     @Test
     fun focus_forwardFromTopologyView_movesToContainer() {
         val direction = View.FOCUS_DOWN
-        val v =
-            View(mContext).apply {
-                isFocusable = true
-                isFocusableInTouchMode = true
-            }
-        topologyView.addView(v)
+        val hint = fragment.view?.findViewById<View>(R.id.topology_hint)!!
 
-        val nextFocus = topologyView.focusSearch(v, direction)
+        val nextFocus = topologyView.focusSearch(hint, direction)
         assertThat(nextFocus).isEqualTo(selectedDisplayPrefContainerSpy)
     }
 
     @Test
     fun focus_backwardFromTopologyView_movesToParentActivity() {
         val direction = View.FOCUS_UP
-        val v =
-            View(mContext).apply {
-                isFocusable = true
-                isFocusableInTouchMode = true
-            }
-        topologyView.addView(v)
+        val hint = fragment.view?.findViewById<View>(R.id.topology_hint)!!
 
-        val nextFocus = topologyView.focusSearch(v, direction)
-        assertThat(nextFocus).isEqualTo(settingsActivity.window?.decorView)
+        val nextFocus = topologyView.focusSearch(hint, direction)
+        assertThat(nextFocus).isEqualTo(settingsActivity.findViewById(R.id.action_bar))
     }
 
     @Test

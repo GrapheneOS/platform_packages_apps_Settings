@@ -343,10 +343,9 @@ open class TabbedDisplayPreferenceFragment(
                     if (FocusAwareFrameLayout.isMovingForward(direction)) {
                         return selectedDisplayPrefContainer
                     } else {
-                        // When moving backward from the display topology, move focus to the root
-                        // decor view of the activity, typically allowing focus to go to the
-                        // back button or other elements in the SettingsBaseActivity.
-                        return getCurrentActivity()?.window?.decorView as? ViewGroup
+                        // When moving backward from the display topology, move focus to the
+                        // activity's action bar to allow reaching the back button.
+                        return getCurrentActivity()?.findViewById(R.id.action_bar)
                     }
                 }
             }

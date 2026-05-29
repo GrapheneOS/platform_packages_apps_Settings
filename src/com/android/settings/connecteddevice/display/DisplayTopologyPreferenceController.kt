@@ -442,6 +442,22 @@ class DisplayTopologyPreferenceController(
 
             block.onA11yMoveListener = { direction -> simulateA11yDrag(id, pos, block, direction) }
 
+            block.onFocusChangeListener =
+                View.OnFocusChangeListener { _, hasFocus ->
+                    if (hasFocus) {
+                        selectDisplay(id, showDisplayArrows = false)
+                        onDisplayBlockSelectedListener?.onSelected(id)
+                    }
+                }
+            val arrowFocusListener =
+                View.OnFocusChangeListener { _, hasFocus ->
+                    if (hasFocus) {
+                        selectDisplay(id, showDisplayArrows = true)
+                        onDisplayBlockSelectedListener?.onSelected(id)
+                    }
+                }
+            block.arrowButtons.values.forEach { it.onFocusChangeListener = arrowFocusListener }
+
             // This is needed to ensure block is highlighted from the start if it's selected.
             // Example scenario would be when Display#2 is selected from the tab, and there's
             // another display added, Display#2 should still be highlighted.

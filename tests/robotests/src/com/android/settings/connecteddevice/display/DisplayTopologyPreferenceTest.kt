@@ -1061,6 +1061,25 @@ class DisplayTopologyPreferenceTest {
     }
 
     @Test
+    fun blockFocus_selectsDisplay_andHidesArrows() {
+        val (leftBlock, rightBlock) = setupPaneWithTwoDisplays()
+
+        leftBlock.requestFocus()
+        shadowOf(Looper.getMainLooper()).idle()
+
+        assertSelected(leftBlock, true)
+        assertSelected(rightBlock, false)
+        assertArrowVisibility(leftBlock, up = GONE, down = GONE, left = GONE, right = GONE)
+
+        rightBlock.requestFocus()
+        shadowOf(Looper.getMainLooper()).idle()
+
+        assertSelected(leftBlock, false)
+        assertSelected(rightBlock, true)
+        assertArrowVisibility(rightBlock, up = GONE, down = GONE, left = GONE, right = GONE)
+    }
+
+    @Test
     fun paneClick_hidesArrows() {
         val (leftBlock, _) = setupPaneWithTwoDisplays()
 

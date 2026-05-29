@@ -27,6 +27,7 @@ import android.view.View
 import android.view.ViewOutlineProvider
 import android.widget.FrameLayout
 import androidx.annotation.VisibleForTesting
+import androidx.core.view.isVisible
 import com.android.settings.R
 
 /** Represents a draggable block in the topology pane. */
@@ -126,6 +127,17 @@ class DisplayBlock(uiContext: Context, val injector: ConnectedDisplayInjector) :
     @VisibleForTesting
     internal val arrowButtons: Map<Direction, View>
         get() = a11yController.arrowButtons
+
+    /** Focusable movement arrows currently visible on this block. */
+    val focusableArrows: List<View>
+        get() =
+            listOfNotNull(
+                    arrowButtons[Direction.LEFT],
+                    arrowButtons[Direction.UP],
+                    arrowButtons[Direction.RIGHT],
+                    arrowButtons[Direction.DOWN],
+                )
+                .filter { it.isVisible && it.isFocusable }
 
     @VisibleForTesting
     internal val surfaceRenderer =

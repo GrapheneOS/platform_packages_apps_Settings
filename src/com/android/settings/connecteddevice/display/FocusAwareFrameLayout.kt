@@ -63,8 +63,10 @@ constructor(context: Context, attrs: AttributeSet? = null, defStyleAttr: Int = 0
     }
 
     fun setNextFocusFinder(finder: NextFocusFinder?) {
-        this.nextFocusFinder = finder
+        nextFocusFinder = finder
     }
+
+    protected fun getNextFocusFinder(): NextFocusFinder? = nextFocusFinder
 
     interface NextFocusFinder {
 

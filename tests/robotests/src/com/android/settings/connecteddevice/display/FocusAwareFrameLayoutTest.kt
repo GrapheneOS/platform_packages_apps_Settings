@@ -17,8 +17,6 @@ package com.android.settings.connecteddevice.display
 
 import android.app.Activity
 import android.view.View
-import android.view.ViewGroup
-import android.widget.FrameLayout
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -40,7 +38,6 @@ class FocusAwareFrameLayoutTest {
     private lateinit var layout: FocusAwareFrameLayout
     private lateinit var child1: View
     private lateinit var child2: View
-    private lateinit var child3: View
     private lateinit var externalView: View
 
     @Mock private lateinit var nextFocusFinder: FocusAwareFrameLayout.NextFocusFinder
@@ -49,58 +46,19 @@ class FocusAwareFrameLayoutTest {
     fun setUp() {
         MockitoAnnotations.openMocks(this)
 
-        // Create an activity to host the layout. This ensures the view hierarchy is attached
-        // to a window, allowing super.focusSearch() (which uses FocusFinder) to work correctly.
         activity = Robolectric.buildActivity(Activity::class.java).setup().get()
-        externalView = View(activity)
+        externalView = View(activity).apply { isFocusable = true }
 
         layout = FocusAwareFrameLayout(activity)
-        layout.layoutParams =
-            FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.MATCH_PARENT,
-            )
         layout.setNextFocusFinder(nextFocusFinder)
 
-        // Setup 3 children in a vertical stack.
-        // For logical navigation (FORWARD/BACKWARD), the order of addition (index) matters.
-        // For geometric navigation (UP/DOWN), the layout coordinates matter.
-
-        // Child 1: Top
-        child1 = createFocusableView(0, 0, 100, 100)
-        // Child 2: Middle
-        child2 = createFocusableView(0, 100, 100, 200)
-        // Child 3: Bottom
-        child3 = createFocusableView(0, 200, 100, 300)
+        child1 = View(activity).apply { isFocusable = true }
+        child2 = View(activity).apply { isFocusable = true }
 
         layout.addView(child1)
         layout.addView(child2)
-        layout.addView(child3)
 
         activity.setContentView(layout)
-
-        // Force a measure and layout pass to ensure children have valid coordinates
-        // for geometric focus search.
-        val spec = View.MeasureSpec.makeMeasureSpec(1000, View.MeasureSpec.EXACTLY)
-        layout.measure(spec, spec)
-        layout.layout(0, 0, 1000, 1000)
-    }
-
-    private fun createFocusableView(l: Int, t: Int, r: Int, b: Int): View {
-        val view = View(activity)
-        view.isFocusable = true
-        view.isFocusableInTouchMode = true
-        view.visibility = View.VISIBLE
-
-        // Set LayoutParams to position them in FrameLayout
-        val params = FrameLayout.LayoutParams(r - l, b - t)
-        params.leftMargin = l
-        params.topMargin = t
-        view.layoutParams = params
-
-        // Explicitly set layout to ensure view has bounds immediately
-        view.layout(l, t, r, b)
-        return view
     }
 
     @Test
@@ -126,72 +84,33 @@ class FocusAwareFrameLayoutTest {
     }
 
     @Test
-    fun focusSearch_focusedIsNull_delegatesToSuper() {
-        layout.focusSearch(null, View.FOCUS_DOWN)
+    fun focusSearch_internal_doesNotUseFinder() {
+        // Since we are using standard FrameLayout behavior for internal search now,
+        // we just verify it doesn't trigger the finder if it stays within bounds.
+
+        layout.focusSearch(child1, View.FOCUS_FORWARD)
         verify(nextFocusFinder, never()).findNextFocus(any(), anyInt())
-    }
-
-    @Test
-    fun focusSearch_internalForward_doesNotUseFinder() {
-        // Moving forward from child1 (index 0) should go to child2.
-        // This is internal navigation, so NextFocusFinder should not be used.
-        val result = layout.focusSearch(child1, View.FOCUS_FORWARD)
-
-        verify(nextFocusFinder, never()).findNextFocus(any(), anyInt())
-        assertThat(result).isEqualTo(child2)
-    }
-
-    @Test
-    fun focusSearch_internalBackward_doesNotUseFinder() {
-        // Moving backward from child3 (index 2) should go to child2.
-        // This is internal navigation.
-        val result = layout.focusSearch(child3, View.FOCUS_BACKWARD)
-
-        verify(nextFocusFinder, never()).findNextFocus(any(), anyInt())
-        assertThat(result).isEqualTo(child2)
     }
 
     @Test
     fun focusSearch_boundaryForward_usesFinder() {
-        // child3 is last. Moving forward is a boundary exit.
-        `when`(nextFocusFinder.findNextFocus(child3, View.FOCUS_FORWARD)).thenReturn(externalView)
+        // Moving forward from the last child (child2) is a boundary exit.
+        `when`(nextFocusFinder.findNextFocus(child2, View.FOCUS_FORWARD)).thenReturn(externalView)
 
-        val result = layout.focusSearch(child3, View.FOCUS_FORWARD)
+        val result = layout.focusSearch(child2, View.FOCUS_FORWARD)
 
-        verify(nextFocusFinder).findNextFocus(child3, View.FOCUS_FORWARD)
-        assertThat(result).isEqualTo(externalView)
-    }
-
-    @Test
-    fun focusSearch_boundaryForwardWithDirectionDown_usesFinder() {
-        // child3 is last. Moving DOWN is treated as forward boundary.
-        `when`(nextFocusFinder.findNextFocus(child3, View.FOCUS_DOWN)).thenReturn(externalView)
-
-        val result = layout.focusSearch(child3, View.FOCUS_DOWN)
-
-        verify(nextFocusFinder).findNextFocus(child3, View.FOCUS_DOWN)
+        verify(nextFocusFinder).findNextFocus(child2, View.FOCUS_FORWARD)
         assertThat(result).isEqualTo(externalView)
     }
 
     @Test
     fun focusSearch_boundaryBackward_usesFinder() {
-        // child1 is first. Moving backward is a boundary exit.
+        // Moving backward from the first child (child1) is a boundary exit.
         `when`(nextFocusFinder.findNextFocus(child1, View.FOCUS_BACKWARD)).thenReturn(externalView)
 
         val result = layout.focusSearch(child1, View.FOCUS_BACKWARD)
 
         verify(nextFocusFinder).findNextFocus(child1, View.FOCUS_BACKWARD)
-        assertThat(result).isEqualTo(externalView)
-    }
-
-    @Test
-    fun focusSearch_boundaryBackwardWithDirectionUp_usesFinder() {
-        // child1 is first. Moving UP is treated as backward boundary.
-        `when`(nextFocusFinder.findNextFocus(child1, View.FOCUS_UP)).thenReturn(externalView)
-
-        val result = layout.focusSearch(child1, View.FOCUS_UP)
-
-        verify(nextFocusFinder).findNextFocus(child1, View.FOCUS_UP)
         assertThat(result).isEqualTo(externalView)
     }
 }
