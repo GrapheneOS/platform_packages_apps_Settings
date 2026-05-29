@@ -30,7 +30,6 @@ import com.android.settingslib.search.SearchIndexable;
 /**
  * A fragment that includes settings for 2- and 3-button navigation modes.
  */
-// LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.MOBILE)
 public class ButtonNavigationSettingsFragment extends DashboardFragment {
 
@@ -65,4 +64,3 @@ public class ButtonNavigationSettingsFragment extends DashboardFragment {
             new BaseSearchIndexProvider(com.android.settings.flags.Flags.catalystSettingsSearch()
                     ? 0 : R.xml.button_navigation_settings);
 }
-// LINT.ThenChange(ButtonNavigationSettingsApiScreen.kt)
