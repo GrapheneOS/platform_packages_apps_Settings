@@ -99,6 +99,7 @@ class FakeSupervisionDashboardScreenMessengerService :
 class SupervisionDashboardScreenTest {
     private val preferenceScreenCreator = SupervisionDashboardScreen()
     private val testDispatcher = UnconfinedTestDispatcher()
+    private val testScope = TestScope(testDispatcher)
 
     private val context: Context = ApplicationProvider.getApplicationContext()
 
@@ -127,6 +128,7 @@ class SupervisionDashboardScreenTest {
             on { getSystemService(SupervisionManager::class.java) } doReturn mockSupervisionManager
             on { getSystemService(RoleManager::class.java) } doReturn mockRoleManager
             on { getResources() } doReturn mockResources
+            on { lifecycleScope } doReturn testScope
         }
 
         ShadowRoleManager.addRoleHolder(
