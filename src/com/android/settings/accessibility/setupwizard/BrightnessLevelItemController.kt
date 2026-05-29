@@ -18,11 +18,14 @@ package com.android.settings.accessibility.setupwizard
 
 import android.app.ActivityOptions
 import android.content.Context
+import android.content.Intent
+import android.os.UserHandle
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.setupwizard.items.RestrictedItem
 import com.android.settings.display.BrightnessLevelPreference
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
+import com.android.systemui.shared.Flags.brightnessSystemUiDialog
 
 /** Controller for managing the brightness level item in the Setup Wizard. */
 class BrightnessLevelItemController(
@@ -66,7 +69,13 @@ class BrightnessLevelItemController(
                     android.R.anim.fade_in,
                     android.R.anim.fade_out,
                 )
-            activity.startActivityForResult(intent, 0, options.toBundle())
+            if (brightnessSystemUiDialog()) {
+                intent.addFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY)
+                context.sendBroadcastAsUser(intent, UserHandle.SYSTEM)
+            } else {
+                options.setOverrideTaskTransition(true)
+                context.startActivityAsUser(intent, options.toBundle(), UserHandle.SYSTEM)
+            }
         }
     }
 }

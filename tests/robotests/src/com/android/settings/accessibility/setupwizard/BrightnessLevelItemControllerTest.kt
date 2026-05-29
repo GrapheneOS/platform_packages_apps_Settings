@@ -19,6 +19,10 @@ package com.android.settings.accessibility.setupwizard
 import android.content.Context
 import android.content.Intent
 import android.hardware.display.DisplayManager
+import android.os.UserHandle
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.view.Display
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
@@ -31,6 +35,7 @@ import com.android.settings.testutils.SystemProperty
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
+import com.android.systemui.shared.Flags
 import com.google.common.truth.Truth.assertThat
 import com.google.testing.junit.testparameterinjector.TestParameters
 import org.junit.AfterClass
@@ -56,6 +61,7 @@ import org.robolectric.Shadows.shadowOf
 class BrightnessLevelItemControllerTest {
 
     @get:Rule val activityScenarioRule = ActivityScenarioRule(EmptySetupWizardActivity::class.java)
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val item = RestrictedItem(appContext, null)
@@ -64,11 +70,12 @@ class BrightnessLevelItemControllerTest {
     private val mockDisplayManager = mock<DisplayManager>()
 
     private lateinit var controller: BrightnessLevelItemController
+    private lateinit var spyActivity: EmptySetupWizardActivity
 
     @Before
     fun setUp() {
         activityScenarioRule.scenario.onActivity { activity ->
-            val spyActivity = spy(activity)
+            spyActivity = spy(activity)
             mockDisplay.stub { on { displayId } doReturn Display.DEFAULT_DISPLAY }
             spyActivity.stub {
                 on { display } doReturn mockDisplay
@@ -152,13 +159,38 @@ class BrightnessLevelItemControllerTest {
     }
 
     @Test
-    fun onItemSelected_startsBrightnessDialog() {
+    @DisableFlags(Flags.FLAG_BRIGHTNESS_SYSTEM_UI_DIALOG)
+    fun onItemSelected_flagDisabled_startsActivityAsSystemUser() {
         activityScenarioRule.scenario.onActivity { activity ->
             controller.onItemSelected(activity)
 
-            val nextIntent = shadowOf(activity).nextStartedActivity
+            // Verify startActivityAsUser was called on the spy activity (context)
+            val captor = argumentCaptor<Intent>()
+            verify(spyActivity).startActivityAsUser(captor.capture(), any(), eq(UserHandle.SYSTEM))
 
-            assertThat(nextIntent.action).isEqualTo(Intent.ACTION_SHOW_BRIGHTNESS_DIALOG)
+            val startedIntent = captor.firstValue
+            assertThat(startedIntent.action).isEqualTo(Intent.ACTION_SHOW_BRIGHTNESS_DIALOG)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_BRIGHTNESS_SYSTEM_UI_DIALOG)
+    fun onItemSelected_flagEnabled_sendsBroadcastToSystemUser() {
+        activityScenarioRule.scenario.onActivity { activity ->
+            controller.onItemSelected(activity)
+
+            // Assert no activity was started on the passed activity
+            val nextIntent = shadowOf(activity).nextStartedActivity
+            assertThat(nextIntent).isNull()
+
+            // Verify sendBroadcastAsUser was called on the spy activity (context)
+            val captor = argumentCaptor<Intent>()
+            verify(spyActivity).sendBroadcastAsUser(captor.capture(), eq(UserHandle.SYSTEM))
+
+            val broadcastIntent = captor.firstValue
+            assertThat(broadcastIntent.action).isEqualTo(Intent.ACTION_SHOW_BRIGHTNESS_DIALOG)
+            assertThat(broadcastIntent.flags and Intent.FLAG_RECEIVER_REGISTERED_ONLY)
+                .isEqualTo(Intent.FLAG_RECEIVER_REGISTERED_ONLY)
         }
     }
 
