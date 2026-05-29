@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.basilisk
+package com.android.settings.validation
 
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
@@ -68,8 +68,8 @@ class SettingsApiGeneratorTest {
         println("END_JSON_PAYLOAD")
 
         val possiblePaths = listOf(
-            "src/com/android/settings/basilisk/settings_api.json",
-            "packages/apps/Settings/src/com/android/settings/basilisk/settings_api.json"
+            "src/com/android/settings/validation/settings_api.json",
+            "packages/apps/Settings/src/com/android/settings/validation/settings_api.json"
         )
         var existingFile: File? = null
         for (path in possiblePaths) {
@@ -82,7 +82,7 @@ class SettingsApiGeneratorTest {
 
         if (existingFile == null || !existingFile.exists()) {
             error(
-                "Failure: settings_api.json not found. Please run ./generate_settings_api_json.sh locally to create it. For detailed instructions, see: packages/apps/Settings/src/com/android/settings/basilisk/README.md"
+                "Failure: settings_api.json not found. Please run ./generate_settings_api_json.sh locally to create it. For detailed instructions, see: packages/apps/Settings/src/com/android/settings/validation/README.md"
             )
         }
 
@@ -91,9 +91,9 @@ class SettingsApiGeneratorTest {
 
         if (existingJson != normalizedGeneratedJson) {
             assertWithMessage(
-                "Failure: Settings Catalyst API definitions are out of sync. " +
+                "Failure: Settings Platform API definitions are out of sync. " +
                     "Please run ./generate_settings_api_json.sh locally to update settings_api.json and amend your commit. " +
-                    "For instructions on how to fix this, see: packages/apps/Settings/src/com/android/settings/basilisk/README.md"
+                    "For instructions on how to fix this, see: packages/apps/Settings/src/com/android/settings/validation/README.md"
             )
                 .that(normalizedGeneratedJson)
                 .isEqualTo(existingJson)

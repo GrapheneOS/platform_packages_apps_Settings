@@ -1,9 +1,9 @@
-# Project Basilisk: API Contract Schema Specification
+# Settings Platform API Contract Schema Specification
 
-This document defines the formal schema specification and semantic rules for the Settings Catalyst API contract file:
+This document defines the formal schema specification and semantic rules for the Settings Platform API contract file:
 👉 **`settings_api.json`**
 
-This schema is designed to capture the static access footprint of the Settings Platform. When we open-source the contract, this document provides OEMs and partner teams with a reliable layout specification to audit Catalyst stubs or integrate with automated clients.
+This schema is designed to capture the static access footprint of the Settings Platform. When we open-source the contract, this document provides OEMs and partner teams with a reliable layout specification to audit Settings Platform stubs or integrate with automated clients.
 
 ---
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.basilisk
+package com.android.settings.validation
 
 import kotlinx.serialization.Serializable
 

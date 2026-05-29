@@ -7,7 +7,7 @@
       "name": "SettingsRoboTests",
       "options": [
         {
-          "include-filter": "com.android.settings.basilisk.SettingsApiGeneratorTest"
+          "include-filter": "com.android.settings.validation.SettingsApiGeneratorTest"
         }
       ]
     },

@@ -26,7 +26,7 @@ zhibinliu@google.com #{LAST_RESORT_SUGGESTION}
 # Exempt resource files (because they are in a flat directory and too hard to manage via OWNERS)
 per-file res*/**=*
 
-# Settings Catalyst API definitions (Project Basilisk)
-per-file src/com/android/settings/basilisk/* = neagum@google.com, smaftei@google.com, scottjonathan@google.com, cipson@google.com
+# Settings Platform API definitions (Validation Gating)
+per-file src/com/android/settings/validation/* = neagum@google.com, smaftei@google.com, scottjonathan@google.com, cipson@google.com
 
 
